@@ -1,6 +1,7 @@
 # webApps 素材與授權
 
-起始程式、通用翻譯與工具來自本機 webapp-kit，包含既有 MIT 授權的共用部分，保留原聲明。示範圖示由 tools/icons.mjs 繪製，使用系統字型。TaiOne 僅作個人筆名，商標已查核過，不再重複查核。正式發行前依共用規則查核產品名稱、網站服務、隱私及第三方權利。
+2026-12-18 核對。程式、翻譯、文件、首頁各工具的線條圖示與主畫面圖示由 TaiOne 依 webapp-kit 開發，依 MIT 授權。保留根目錄 LICENSE 的完整著作權及授權聲明，單檔版收在說明內。系統字型由裝置提供，未打包外部字型、圖示或執行期套件。
 
-| 內容與來源 | 權利人與授權 | 修改與散布條件 | 聲明位置及查核日期 |
-| --- | --- | --- | --- |
+公開站只提供超連結與版本資訊。核對時讀取對方公開檔案作文字比對，未執行對方程式或將其資產打包。GitHub Pages 提供靜態託管，安全紀錄見 [GitHub 說明](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)。本頁不含追蹤碼，不傳送搜尋字詞。
+
+webApps 用於描述網站工具清單。公開搜尋可見其他 [Webapps 專案](https://www.opensourcenest.com/project/bcomwebapps/)，本頁使用自製圖示、獨立網址及清單，未借用對方的識別或暗示合作。查核限於這次用途。TaiOne 僅作文字筆名，沿用既有紀錄。

@@ -26,11 +26,23 @@ test('one portable file with same version and full license', () => {
   assert.equal(html,offlineHTML(),'Rebuild with node tools/offline.mjs');
   assert.ok(html.includes(read('LICENSE').trimEnd()));
   assert.ok(html.includes(read('version.js').trim()));
-  assert.doesNotMatch(html, /(?:href|src)\s*=|goatcounter|google-site-verification/i);
+  assert.doesNotMatch(html.replace(/<a class="entry [a-z]+" href="https:\/\/peterkuo\.github\.io\/[\w-]+\/">/g,''), /(?:href|src)\s*=|goatcounter|google-site-verification/i);
   assert.doesNotMatch(read('style.css'),/@import\b|url\(/i);
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
+test('17 public destinations are unique and equally accessible offline', () => {
+  const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)].map(m=>m[1]);
+  const links=paths('index.html');
+  assert.equal(links.length,17);
+  assert.equal(new Set(links).size,17);
+  for (const url of links) assert.match(url,/^https:\/\/peterkuo\.github\.io\/[\w-]+\/$/);
+  assert.deepEqual(paths('offline.html'),links);
+  for (const file of ['index.html','offline.html','app.js','site.js']) {
+    assert.doesNotMatch(read(file),/localhost|127\.0\.0\.1|192\.168\.|catalog\.local|catalog\.json/i);
+  }
+  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length,19);
+});
 test('keyboard shortcuts trigger the download link', () => {
   let keydown, calls = 0;
   runInNewContext(read('download.js'), {document:{
@@ -67,6 +79,8 @@ test('Help distinguishes manual website updates from fixed offline files', () =>
     for (const key of ['checking','latest','updated','updateFailed','checkUpdate']) assert.ok(t[key]?.trim());
     assert.ok(t.updates.includes('HTML') && t.fixedVersion.includes('HTML'));
   }
+  assert.equal(messages['zh-TW'].checkUpdate,'檢查更新並安裝');
+  assert.match(page, /<dialog\b(?:(?!<\/dialog>)[\s\S])*id="update"/);
   assert.match(messages['zh-TW'].fixedVersion, /即使連網也不會自動更新/);
 });
 
@@ -128,7 +142,7 @@ test('only a click checks for updates and work in progress prevents a reload', a
   for (const busy of [false,true]) {
     let checks = 0, reloads = 0;
     const elements = {update:{}, updateStatus:{dataset:{}}, language:{addEventListener(){}},
-      trash:{disabled:!busy}, undo:{disabled:true}};
+      query:{value:busy?'clock':''}, inspect:{disabled:false}};
     const document = {documentElement:{lang:'en'}, visibilityState:'visible',
       getElementById:id => elements[id], querySelector:() => ({open:true})};
     const active = {postMessage(message,[port]) {
@@ -137,7 +151,7 @@ test('only a click checks for updates and work in progress prevents a reload', a
       port.postMessage(10);
     }};
     const navigator = {serviceWorker:{register:async () => ({}), ready:Promise.resolve({active})}};
-    runInNewContext(read('site.js'), {document, navigator, messages, RELEASE:'v009', count:busy ? 1 : 0,
+    runInNewContext(read('site.js'), {document, navigator, messages, RELEASE:'v009',
       matchLanguage:() => null, URLSearchParams, MessageChannel, setTimeout, clearTimeout,
       location:{protocol:'https:', search:'', reload:() => reloads++}});
     assert.equal(checks,0);

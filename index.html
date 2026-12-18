@@ -4,10 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="TaiOne">
-  <meta name="theme-color" content="#f5f3ec">
-  <meta name="description" content="webApps — a simple offline counter for phones, tablets and desktops.">
-  <title>webApps</title>
+  <meta name="theme-color" content="#f3f6f3">
+  <meta name="description" content="Open a clock, calculator, timer, notepad, metronome and more in your browser. Search 17 web apps for phones, tablets and desktops.">
+  <title>webApps · App directory</title>
   <!-- web:head -->
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/">
+  <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/?lang=en">
+  <link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/?lang=zh-TW">
+  <link rel="alternate" hreflang="zh-CN" href="https://peterkuo.github.io/webApps/?lang=zh-CN">
+  <link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/?lang=ja">
+  <link rel="alternate" hreflang="ko" href="https://peterkuo.github.io/webApps/?lang=ko">
+  <link rel="alternate" hreflang="es" href="https://peterkuo.github.io/webApps/?lang=es">
+  <link rel="alternate" hreflang="pt" href="https://peterkuo.github.io/webApps/?lang=pt">
+  <link rel="alternate" hreflang="fr" href="https://peterkuo.github.io/webApps/?lang=fr">
+  <link rel="alternate" hreflang="de" href="https://peterkuo.github.io/webApps/?lang=de">
+  <link rel="alternate" hreflang="it" href="https://peterkuo.github.io/webApps/?lang=it">
+  <link rel="alternate" hreflang="ru" href="https://peterkuo.github.io/webApps/?lang=ru">
+  <link rel="alternate" hreflang="tr" href="https://peterkuo.github.io/webApps/?lang=tr">
+  <link rel="alternate" hreflang="ar" href="https://peterkuo.github.io/webApps/?lang=ar">
+  <link rel="alternate" hreflang="hi" href="https://peterkuo.github.io/webApps/?lang=hi">
+  <link rel="alternate" hreflang="bn" href="https://peterkuo.github.io/webApps/?lang=bn">
+  <link rel="alternate" hreflang="id" href="https://peterkuo.github.io/webApps/?lang=id">
+  <link rel="alternate" hreflang="vi" href="https://peterkuo.github.io/webApps/?lang=vi">
+  <link rel="alternate" hreflang="th" href="https://peterkuo.github.io/webApps/?lang=th">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icons/app-192.png">
   <link rel="apple-touch-icon" href="./icons/app-180.png">
@@ -22,25 +42,143 @@
 <body>
   <main>
     <header>
-      <strong dir="ltr">webApps</strong>
-      <small id="version" dir="ltr"></small>
+      <svg width="24" height="24" viewBox="0 0 20 20" fill="#136957" aria-hidden="true"><rect width="8" height="8" rx="2"/><rect x="12" y="12" width="8" height="8" rx="2"/><rect y="12" width="8" height="8" rx="2"/><circle cx="16" cy="4" r="4" fill="#dc8b3f"/></svg>
+      <b dir="ltr">webApps</b><small id="version" dir="ltr"></small>
       <select id="language" aria-label="Language"></select>
       <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
     </header>
-    <output id="value" dir="ltr">0</output>
-    <section dir="ltr">
-      <button id="subtract" aria-label="−1">−</button>
-      <button id="add" aria-label="+1">+</button>
-    </section>
-    <button id="reset" data-text="clear">Clear</button>
+    <div class="heading">
+      <h1 data-text="directory">App directory</h1><output id="total">17</output>
+    </div>
+    <div class="tools">
+      <label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="query" type="search" aria-label="Search apps" placeholder="Search apps" autocomplete="off">
+      </label>
+      <button id="reset" type="button" data-text="clear" hidden>Clear</button>
+      <!-- web:check -->
+      <button id="inspect" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></svg>
+        <span data-text="inspect">Check versions</span>
+      </button>
+      <!-- /web:check -->
+    </div>
+    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-18</span></div>
+    <nav>
+      <a class="entry forest" href="https://peterkuo.github.io/webClock/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2 M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0"/></svg>
+        <span class="name"><strong data-text="app0">Clock</strong><small dir="ltr">peterkuo.github.io/webClock/</small></span>
+        <code dir="ltr">v001</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry rust" href="https://peterkuo.github.io/webTimer/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
+        <span class="name"><strong data-text="app1">Timer</strong><small dir="ltr">peterkuo.github.io/webTimer/</small></span>
+        <code dir="ltr">v005</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webCalculator/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
+        <span class="name"><strong data-text="app2">Calculator</strong><small dir="ltr">peterkuo.github.io/webCalculator/</small></span>
+        <code dir="ltr">v002</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/webNotePaper/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
+        <span class="name"><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/webNotePaper/</small></span>
+        <code dir="ltr">v006</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry violet" href="https://peterkuo.github.io/webScrollingText/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
+        <span class="name"><strong data-text="app4">Scrolling text</strong><small dir="ltr">peterkuo.github.io/webScrollingText/</small></span>
+        <code dir="ltr">v002</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry night" href="https://peterkuo.github.io/webNightLight/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a8 8 0 0 1-9-11 8.6 8.6 0 1 0 9 11z M17 3v6m-3-3h6 M20 11v2m-1-1h2"/></svg>
+        <span class="name"><strong data-text="app5">Night light</strong><small dir="ltr">peterkuo.github.io/webNightLight/</small></span>
+        <code dir="ltr">v001</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/webFillLight/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+        <span class="name"><strong data-text="app6">Fill light</strong><small dir="ltr">peterkuo.github.io/webFillLight/</small></span>
+        <code dir="ltr">v005</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webLightbox/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 10V9h2m8 0h2v1M6 14v1h2m8 0h2v-1"/></svg>
+        <span class="name"><strong data-text="app7">Lightbox</strong><small dir="ltr">peterkuo.github.io/webLightbox/</small></span>
+        <code dir="ltr">v001</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry forest" href="https://peterkuo.github.io/webFindMe/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0 M16.5 7.5l-2.7 6.3-6.3 2.7 2.7-6.3z"/></svg>
+        <span class="name"><strong data-text="app8">Meetup compass</strong><small dir="ltr">peterkuo.github.io/webFindMe/</small></span>
+        <code dir="ltr">v002</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry rust" href="https://peterkuo.github.io/webClinometer/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M3 15 20 4v11H3 M14 15a6 6 0 0 0-1-3.5"/></svg>
+        <span class="name"><strong data-text="app9">Bubble level</strong><small dir="ltr">peterkuo.github.io/webClinometer/</small></span>
+        <code dir="ltr">v001</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry forest" href="https://peterkuo.github.io/webSoundMeter/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12M11 3v18m4-13v8m4-11v14m3-9v4"/></svg>
+        <span class="name"><strong data-text="app10">Sound meter</strong><small dir="ltr">peterkuo.github.io/webSoundMeter/</small></span>
+        <code dir="ltr">v001</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry night" href="https://peterkuo.github.io/webTempo/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 10 3h4l6 18H4 M12 17l8-12 M7 17h10 M17 7l3 2"/></svg>
+        <span class="name"><strong data-text="app11">Metronome</strong><small dir="ltr">peterkuo.github.io/webTempo/</small></span>
+        <code dir="ltr">v004</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry violet" href="https://peterkuo.github.io/webTuner/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8a6 6 0 0 0 12 0V3 M12 17v5 M4.5 3h3m9 0h3 M10 22h4"/></svg>
+        <span class="name"><strong data-text="app12">Tuner</strong><small dir="ltr">peterkuo.github.io/webTuner/</small></span>
+        <code dir="ltr">v003</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
+        <span class="name"><strong data-text="app13">Big text board</strong><small dir="ltr">peterkuo.github.io/big-text-board/</small></span>
+        <code dir="ltr">v21</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry rust" href="https://peterkuo.github.io/typing-studio/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></svg>
+        <span class="name"><strong data-text="app14">Typing studio</strong><small dir="ltr">peterkuo.github.io/typing-studio/</small></span>
+        <code dir="ltr">#fb9e46d3</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
+        <span class="name"><strong data-text="app15">Chinese typing test</strong><small dir="ltr">peterkuo.github.io/typing-test-zh/</small></span>
+        <code dir="ltr">#141aee03</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry forest" href="https://peterkuo.github.io/typingTestEng/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
+        <span class="name"><strong data-text="app16">English typing test</strong><small dir="ltr">peterkuo.github.io/typingTestEng/</small></span>
+        <code dir="ltr">#8f24cc3b</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+    </nav>
+    <p id="empty" data-text="empty" hidden>No matching apps</p>
+    <p class="hint" data-text="usage">Open a tool by tapping its name. Checking versions only reads published files. # means a content ID. Links and version checks need internet access.</p>
   </main>
   <dialog aria-labelledby="guide">
     <form method="dialog">
       <h2 id="guide" data-text="help">Help</h2>
       <button id="close" aria-label="Close">×</button>
     </form>
+    <p data-text="usage"></p>
     <!-- web:install -->
-    <button id="update" type="button" data-text="checkUpdate" hidden>Check and update</button>
+    <button id="update" type="button" data-text="checkUpdate" hidden>Check for updates and install</button>
     <span id="updateStatus" role="status"></span>
     <a id="offline" href="./offline.html" download="webApps.html">
       <span data-text="download">Download offline HTML</span> <small dir="ltr">Ctrl+S · ⌘S</small>
@@ -48,7 +186,7 @@
     <p><span data-text="updates"></span> <span data-text="fixedVersion"></span></p>
     <h3>iPhone / iPad</h3>
     <p data-text="installApple"></p>
-    <h3>Android</h3>
+    <h3 data-text="androidDevices">Android phones and tablets</h3>
     <p data-text="installAndroid"></p>
     <!-- /web:install -->
     <footer>

@@ -1,13 +1,13 @@
 # webApps 接手紀錄
 
-## 共用測試清單
+2026-12-18 首版 v001。已確認公開的 [peterkuo/webApps](https://github.com/peterkuo/webApps) 使用 main 根目錄發布至 [清單](https://peterkuo.github.io/webApps/)。英文 About 與 Website 已設定，未啟用統計或設定 Search Console。網站地圖含自動入口及 18 語系。
 
-依 webapp-kit 的 publishing.md 把 webApps 登記到所有 App 共用的 webApps.html。測試及發布後刷新該列，確認 Local 和 GitHub Pages 連結及版本。此處記錄是否已同步，私人網路位址只留在本機。
+## 兩種用途
 
-## 專案狀態
+- 電腦關機時，手機仍能使用本清單的 17 個公開站。index.html 只列已確認的正式網址。app.js 負責搜尋與切換語言。site.js 在使用者按下「核對版號」後，讀取 13 份版號檔、一個內嵌版號以及三組內容摘要。核對日期為首版快照時間，查詢結果只留在這個頁面。檢查失敗的項目以破折號顯示。
+- 本機共用 webApps.html 的登記已完成。測試或發布後在共用庫執行 `node tools/catalog.mjs --refresh`。本機清單保留開發連結與差異篩選。公開版不列出自己。新增 App 後另行確認正式站、更新公開清單與各語言名稱，兩份清單分開維護。
+- 已同步共用規範。預設不自動更新，只有在「？」說明內按「檢查更新並安裝」才會更新本清單。快取依網站路徑隔離，保留搜尋進度。各 App 獨立管理版本。離線 HTML 為固定版本。
 
-- 初始狀態為本機計數器示範。接下來實作真正的產品、各語系、正式圖示、功能測試與公開說明。
-- 執行指令見 README.md。主畫面圖示由 tools/icons.mjs 首次產生，後續切勿覆蓋自訂圖示。offline.html 由建置工具產生，須與來源一起提交。
-- GitHub 擁有者、可見性、Pages 網址、英文 About、SEO、網站地圖、GoatCounter、Google 驗證均待該產品確認。不要沿用其他網站的帳號、憑證或驗證碼。
-- 記錄使用者決策、共用規則變更、已執行的自動測試、模擬、實機驗證與待辦。首次需驗收 iOS、iPadOS、Android、桌面、主畫面啟動、單檔下載及斷網重開。
-- 問號內可手動檢查並更新。替換計數器時，依產品重寫 site.js 的 canApplyUpdate() 和對應測試，保護進度。保留手動更新、離線 HTML 不自行更新的各語系說明及獨立測試。
+## 驗收
+
+建置、預覽及發布指令見 README，授權見 docs/RIGHTS.md。9 項 Node 測試通過。Windows Edge 模擬手機和平板直橫向及桌面，檢查版面、18 語系切換、搜尋、開啟說明時不查版、17 個公開結果、手動更新顯示最新、Ctrl+S、斷網重開及單獨 file:// 瀏覽。實機 iPhone、iPad Safari、Android 手機及平板 Chrome 的主畫面啟動、安全區與頂端清晰度、macOS ⌘S 及母語校對尚待驗收。
