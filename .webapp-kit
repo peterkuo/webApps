@@ -1,0 +1,29 @@
+{
+  "name": "webApps",
+  "year": 2026,
+  "baseline": {
+    ".gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
+    ".gitignore": "77b7151cf9d32ebd2722be2cf4ea982087619fe87dd849d557becb2e950ea4d4",
+    ".nojekyll": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "AGENTS.md": "273272c54ad31dede4cbc768d6bcac2692c95f57e261e7bc671140f112f88bda",
+    "app.js": "1fda89df4fb6c39b566dce76722c082cfea9aa4bad642ef1ced46d1700c85f2d",
+    "docs/HANDOFF.md": "223208a0c982dd99b92b335f7666a118c32f86bc6e07d540ba37af3bb99a0ca2",
+    "docs/RIGHTS.md": "03a9f659b67e20a29dcb959aee807c1df1527958a3091bac83b6bf2b24ec4d67",
+    "download.js": "ae60ee93bd92a5dd7a72c00281a7d1e4d62f8b3cf6eac93b6eb97104d1539439",
+    "index.html": "9bc1cf75640de7f1dbc86d3e275dcb3da39e6629e828d1db282d8904c83c8193",
+    "LICENSE": "e73d073e797e72013a32ccd990bf617d0a238fd5f7c4b97777744f83b7acbc2d",
+    "locales.js": "ed20ce802f2bf830ccbe03a38d89a5de3d30f943337f433ff9eed93bdec9d6c1",
+    "manifest.webmanifest": "4c87c3afe65e253cf85b0f15e70c7c79708dc3d30064e36c83d203c12b753af6",
+    "README.md": "fb2eff6a8a4442cc93cfec34329fd28034c9ac8ec29c0e8a261a3bbedfeb1ca7",
+    "site.js": "1f271c0cdc5e4a70615c33e0636528490b5ae2e34d0e2bc0e0e1b311522d92cc",
+    "style.css": "1049cc10135fe69785a7e27eeab634b732d100b148f71c6acceb91d510634a0a",
+    "sw.js": "fda1e02a850658b8ffdd8ff5a8002f6248193d2ebc663d91152eb5a8155788ab",
+    "tools/icons.mjs": "960c020e76786eb55957233db22b528f3bc14ac87a7a4b2fded06df309feaaaa",
+    "tools/offline.mjs": "d0184d597af417711e6fa0f2c084437641a89c77f0c84393e2f637d1615b221c",
+    "tools/preview.mjs": "78c96a098f9b45e9dfe4e95e9b2a7913680a396938252f85b9739d0354adc4e6",
+    "tools/publish.mjs": "19ed0e2d02d461a8b612ef3c80c0ffccfc354ec11f51c6986e9dc7e67585a7e6",
+    "tools/verify.mjs": "e31f951785a3257ca16ad091c18f6171ee35829a8fe505eae3d6d64cefea2e06",
+    "version.js": "446473e722f98b55c33294a870b76b4ed9219352a9824fb9dbbcbede90c6bbe7",
+    "docs/WEBAPP-RULES.md": "90c86e572c79e755c96620a2f87bc584f1d505a03d5f8355b3ce92428e384754"
+  }
+}
