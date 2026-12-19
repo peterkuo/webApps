@@ -66,7 +66,8 @@ const messages = {
     "fun": "Fun",
     "other": "Other",
     "star": "Favorite",
-    "sortingHelp": "Choose a category view or sort the list. Reverse dates with the arrow. Stars, recent use and sorting stay in this browser."
+    "sortingHelp": "Choose a category view or sort the list. Reverse dates with the arrow. Stars, recent use and sorting stay in this browser.",
+    "app22": "Tally counter"
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -133,7 +134,8 @@ const messages = {
     "fun": "趣味與娛樂",
     "other": "其他",
     "star": "我的最愛",
-    "sortingHelp": "選擇功能分類或其他排序，按箭頭可反轉日期順序。點星號加入最愛。排序、最愛與最近使用紀錄只存在這個瀏覽器。"
+    "sortingHelp": "選擇功能分類或其他排序，按箭頭可反轉日期順序。點星號加入最愛。排序、最愛與最近使用紀錄只存在這個瀏覽器。",
+    "app22": "計數器"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -200,7 +202,8 @@ const messages = {
     "fun": "趣味与娱乐",
     "other": "其他",
     "star": "收藏",
-    "sortingHelp": "选择功能分类或其他排序，按箭头可反转日期顺序。点击星号收藏。排序、收藏和最近使用记录仅保存在此浏览器中。"
+    "sortingHelp": "选择功能分类或其他排序，按箭头可反转日期顺序。点击星号收藏。排序、收藏和最近使用记录仅保存在此浏览器中。",
+    "app22": "计数器"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -267,7 +270,8 @@ const messages = {
     "fun": "遊び",
     "other": "その他",
     "star": "お気に入り",
-    "sortingHelp": "カテゴリー表示や並べ替えを選び、矢印で日付順を逆にできます。星印のお気に入り、使用履歴、並び順はこのブラウザーにのみ保存されます。"
+    "sortingHelp": "カテゴリー表示や並べ替えを選び、矢印で日付順を逆にできます。星印のお気に入り、使用履歴、並び順はこのブラウザーにのみ保存されます。",
+    "app22": "カウンター"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -334,7 +338,8 @@ const messages = {
     "fun": "놀이",
     "other": "기타",
     "star": "즐겨찾기",
-    "sortingHelp": "분류나 정렬 방식을 선택하고 화살표로 날짜 순서를 바꿀 수 있습니다. 별표로 표시한 즐겨찾기와 최근 사용 기록, 정렬 방식은 이 브라우저에만 저장됩니다."
+    "sortingHelp": "분류나 정렬 방식을 선택하고 화살표로 날짜 순서를 바꿀 수 있습니다. 별표로 표시한 즐겨찾기와 최근 사용 기록, 정렬 방식은 이 브라우저에만 저장됩니다.",
+    "app22": "계수기"
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -401,7 +406,8 @@ const messages = {
     "fun": "Entretenimiento",
     "other": "Otros",
     "star": "Favorito",
-    "sortingHelp": "Elige una categoría de vista o un orden. La flecha invierte las fechas. Las estrellas, el uso reciente y el orden se guardan solo en este navegador."
+    "sortingHelp": "Elige una categoría de vista o un orden. La flecha invierte las fechas. Las estrellas, el uso reciente y el orden se guardan solo en este navegador.",
+    "app22": "Contador"
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -468,7 +474,8 @@ const messages = {
     "fun": "Diversão",
     "other": "Outros",
     "star": "Favorito",
-    "sortingHelp": "Escolha a visualização por categoria ou a ordem da lista. A seta inverte a ordem das datas. Favoritos, uso recente e ordem ficam só neste navegador."
+    "sortingHelp": "Escolha a visualização por categoria ou a ordem da lista. A seta inverte a ordem das datas. Favoritos, uso recente e ordem ficam só neste navegador.",
+    "app22": "Contador"
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -535,7 +542,8 @@ const messages = {
     "fun": "Divertissement",
     "other": "Autres",
     "star": "Favori",
-    "sortingHelp": "Choisissez le classement par catégorie ou un autre tri. La flèche inverse les dates. Les favoris, les utilisations récentes et le tri restent dans ce navigateur."
+    "sortingHelp": "Choisissez le classement par catégorie ou un autre tri. La flèche inverse les dates. Les favoris, les utilisations récentes et le tri restent dans ce navigateur.",
+    "app22": "Compteur"
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -602,7 +610,8 @@ const messages = {
     "fun": "Unterhaltung",
     "other": "Sonstiges",
     "star": "Favorit",
-    "sortingHelp": "Wähle Kategorien oder eine Sortierung. Der Pfeil kehrt die Datumsfolge um. Favoriten, letzte Nutzung und Sortierung bleiben in diesem Browser."
+    "sortingHelp": "Wähle Kategorien oder eine Sortierung. Der Pfeil kehrt die Datumsfolge um. Favoriten, letzte Nutzung und Sortierung bleiben in diesem Browser.",
+    "app22": "Handzähler"
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -669,7 +678,8 @@ const messages = {
     "fun": "Svago",
     "other": "Altro",
     "star": "Preferito",
-    "sortingHelp": "Scegli le categorie o un altro ordine. La freccia inverte le date. Preferiti, uso recente e ordinamento restano in questo browser."
+    "sortingHelp": "Scegli le categorie o un altro ordine. La freccia inverte le date. Preferiti, uso recente e ordinamento restano in questo browser.",
+    "app22": "Contatore"
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -736,7 +746,8 @@ const messages = {
     "fun": "Развлечения",
     "other": "Прочее",
     "star": "Избранное",
-    "sortingHelp": "Выберите категории или сортировку. Стрелка меняет порядок дат. Избранное, недавние открытия и сортировка сохраняются только в этом браузере."
+    "sortingHelp": "Выберите категории или сортировку. Стрелка меняет порядок дат. Избранное, недавние открытия и сортировка сохраняются только в этом браузере.",
+    "app22": "Счётчик"
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -803,7 +814,8 @@ const messages = {
     "fun": "Eğlence",
     "other": "Diğer",
     "star": "Favori",
-    "sortingHelp": "Kategori görünümünü veya sıralamayı seçin. Ok, tarih sırasını tersine çevirir. Favoriler, son kullanım ve sıralama yalnızca bu tarayıcıda saklanır."
+    "sortingHelp": "Kategori görünümünü veya sıralamayı seçin. Ok, tarih sırasını tersine çevirir. Favoriler, son kullanım ve sıralama yalnızca bu tarayıcıda saklanır.",
+    "app22": "Sayaç"
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -870,7 +882,8 @@ const messages = {
     "fun": "الترفيه",
     "other": "أخرى",
     "star": "المفضلة",
-    "sortingHelp": "اختر عرض الفئات أو الترتيب. يعكس السهم ترتيب التواريخ. تُحفظ المفضلة والاستخدامات الأخيرة والترتيب في هذا المتصفح فقط."
+    "sortingHelp": "اختر عرض الفئات أو الترتيب. يعكس السهم ترتيب التواريخ. تُحفظ المفضلة والاستخدامات الأخيرة والترتيب في هذا المتصفح فقط.",
+    "app22": "عدّاد"
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -937,7 +950,8 @@ const messages = {
     "fun": "मनोरंजन",
     "other": "अन्य",
     "star": "पसंदीदा",
-    "sortingHelp": "श्रेणी या क्रम चुनें। तीर से तारीखों का क्रम पलटें। पसंदीदा, हाल का उपयोग और क्रम केवल इसी ब्राउज़र में सहेजे जाते हैं।"
+    "sortingHelp": "श्रेणी या क्रम चुनें। तीर से तारीखों का क्रम पलटें। पसंदीदा, हाल का उपयोग और क्रम केवल इसी ब्राउज़र में सहेजे जाते हैं।",
+    "app22": "गिनती काउंटर"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1004,7 +1018,8 @@ const messages = {
     "fun": "বিনোদন",
     "other": "অন্যান্য",
     "star": "পছন্দের",
-    "sortingHelp": "বিভাগ বা সাজানোর ধরন বাছুন। তীর দিয়ে তারিখের ক্রম উল্টান। পছন্দ, সাম্প্রতিক ব্যবহার ও ক্রম শুধু এই ব্রাউজারে থাকে।"
+    "sortingHelp": "বিভাগ বা সাজানোর ধরন বাছুন। তীর দিয়ে তারিখের ক্রম উল্টান। পছন্দ, সাম্প্রতিক ব্যবহার ও ক্রম শুধু এই ব্রাউজারে থাকে।",
+    "app22": "গণনাযন্ত্র"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -1071,7 +1086,8 @@ const messages = {
     "fun": "Hiburan",
     "other": "Lainnya",
     "star": "Favorit",
-    "sortingHelp": "Pilih kategori atau urutan daftar. Panah membalik urutan tanggal. Favorit, penggunaan terakhir, dan urutan hanya disimpan di peramban ini."
+    "sortingHelp": "Pilih kategori atau urutan daftar. Panah membalik urutan tanggal. Favorit, penggunaan terakhir, dan urutan hanya disimpan di peramban ini.",
+    "app22": "Penghitung"
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -1138,7 +1154,8 @@ const messages = {
     "fun": "Giải trí",
     "other": "Khác",
     "star": "Yêu thích",
-    "sortingHelp": "Chọn chế độ phân loại hoặc sắp xếp. Nhấn mũi tên để đảo thứ tự ngày. Mục yêu thích, lần dùng gần đây và cách sắp xếp chỉ lưu trong trình duyệt này."
+    "sortingHelp": "Chọn chế độ phân loại hoặc sắp xếp. Nhấn mũi tên để đảo thứ tự ngày. Mục yêu thích, lần dùng gần đây và cách sắp xếp chỉ lưu trong trình duyệt này.",
+    "app22": "Bộ đếm"
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -1205,7 +1222,8 @@ const messages = {
     "fun": "ความบันเทิง",
     "other": "อื่น ๆ",
     "star": "รายการโปรด",
-    "sortingHelp": "เลือกหมวดหมู่หรือวิธีเรียงรายการ กดลูกศรเพื่อกลับลำดับวันที่ รายการโปรด ประวัติการใช้ล่าสุด และวิธีเรียงจะเก็บไว้ในเบราว์เซอร์นี้เท่านั้น"
+    "sortingHelp": "เลือกหมวดหมู่หรือวิธีเรียงรายการ กดลูกศรเพื่อกลับลำดับวันที่ รายการโปรด ประวัติการใช้ล่าสุด และวิธีเรียงจะเก็บไว้ในเบราว์เซอร์นี้เท่านั้น",
+    "app22": "เครื่องนับ"
   }
 };
 

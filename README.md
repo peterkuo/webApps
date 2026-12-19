@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 22 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap a row to open its public GitHub Pages site. The directory and all destination links work independently of the developer’s computer.
+Search 23 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap a row to open its public GitHub Pages site. The directory and all destination links work independently of the developer’s computer.
 
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
 - Search by name, category or URL. Choose your language in the header or follow a link such as [繁體中文](https://peterkuo.github.io/webApps/?lang=zh-TW). Automatic mode follows the primary browser language and falls back to English.
@@ -39,6 +39,7 @@ The directory stores language, sorting, stars and the last time each tool was op
 | [Mental math](https://peterkuo.github.io/webMentalMath/) | [webMentalMath](https://github.com/peterkuo/webMentalMath) |
 | [Dice Cup](https://peterkuo.github.io/webDice/) | [webDice](https://github.com/peterkuo/webDice) |
 | [Drinking Glass](https://peterkuo.github.io/webDrinks/) | [webDrinks](https://github.com/peterkuo/webDrinks) |
+| [Tally counter](https://peterkuo.github.io/webCounter/) | [webCounter](https://github.com/peterkuo/webCounter) |
 
 ## Development
 
