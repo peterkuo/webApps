@@ -46,7 +46,7 @@ const messages = {
     "updated": "Update saved. It will apply next time you open the app.",
     "updateFailed": "Update failed. Try again when online.",
     "app20": "Dice Cup",
-    "app21": "webDrinks"
+    "app21": "Drinking Glass"
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -93,7 +93,7 @@ const messages = {
     "updated": "新版已下載，下次開啟時生效。",
     "updateFailed": "更新失敗，請確認連線後再試。",
     "app20": "骰盅",
-    "app21": "webDrinks"
+    "app21": "飲料杯"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -140,7 +140,7 @@ const messages = {
     "updated": "新版已下载，下次打开时生效。",
     "updateFailed": "更新失败，请检查网络后重试。",
     "app20": "骰盅",
-    "app21": "webDrinks"
+    "app21": "饮料杯"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -187,7 +187,7 @@ const messages = {
     "updated": "次回起動時に新しいバージョンが適用されます。",
     "updateFailed": "更新できませんでした。接続を確認して再試行してください。",
     "app20": "ダイスカップ",
-    "app21": "webDrinks"
+    "app21": "飲み物のグラス"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -234,7 +234,7 @@ const messages = {
     "updated": "새 버전은 다음에 열 때 적용됩니다.",
     "updateFailed": "업데이트에 실패했습니다. 연결을 확인하고 다시 시도하세요.",
     "app20": "주사위 컵",
-    "app21": "webDrinks"
+    "app21": "음료 잔"
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -281,7 +281,7 @@ const messages = {
     "updated": "La actualización se aplicará la próxima vez que abras la aplicación.",
     "updateFailed": "No se pudo actualizar. Comprueba la conexión y vuelve a intentarlo.",
     "app20": "Cubilete de dados",
-    "app21": "webDrinks"
+    "app21": "Vaso para bebidas"
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -328,7 +328,7 @@ const messages = {
     "updated": "A nova versão será aplicada na próxima vez que abrir o app.",
     "updateFailed": "Falha ao atualizar. Confira a conexão e tente novamente.",
     "app20": "Copo de dados",
-    "app21": "webDrinks"
+    "app21": "Copo de bebidas"
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -375,7 +375,7 @@ const messages = {
     "updated": "La mise à jour s’appliquera à la prochaine ouverture.",
     "updateFailed": "Échec de la mise à jour. Vérifiez la connexion et réessayez.",
     "app20": "Gobelet à dés",
-    "app21": "webDrinks"
+    "app21": "Verre à boire"
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -422,7 +422,7 @@ const messages = {
     "updated": "Das Update wird beim nächsten Öffnen wirksam.",
     "updateFailed": "Update fehlgeschlagen. Prüfe die Verbindung und versuche es erneut.",
     "app20": "Würfelbecher",
-    "app21": "webDrinks"
+    "app21": "Trinkglas"
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -469,7 +469,7 @@ const messages = {
     "updated": "L’aggiornamento sarà applicato alla prossima apertura.",
     "updateFailed": "Aggiornamento non riuscito. Verifica la connessione e riprova.",
     "app20": "Bussolotto per dadi",
-    "app21": "webDrinks"
+    "app21": "Bicchiere"
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -516,7 +516,7 @@ const messages = {
     "updated": "Новая версия будет доступна при следующем запуске.",
     "updateFailed": "Не удалось обновить. Проверьте подключение и повторите попытку.",
     "app20": "Стаканчик для костей",
-    "app21": "webDrinks"
+    "app21": "Стакан для напитков"
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -563,7 +563,7 @@ const messages = {
     "updated": "Güncelleme bir sonraki açılışta uygulanacak.",
     "updateFailed": "Güncelleme başarısız. Bağlantıyı kontrol edip tekrar deneyin.",
     "app20": "Zar bardağı",
-    "app21": "webDrinks"
+    "app21": "İçecek bardağı"
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -610,7 +610,7 @@ const messages = {
     "updated": "سيُطبَّق التحديث عند فتح التطبيق في المرة القادمة.",
     "updateFailed": "تعذّر التحديث. تحقّق من الاتصال وحاول مجددًا.",
     "app20": "كوب النرد",
-    "app21": "webDrinks"
+    "app21": "كوب مشروبات"
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -657,7 +657,7 @@ const messages = {
     "updated": "अगली बार ऐप खोलने पर नया संस्करण लागू होगा।",
     "updateFailed": "अपडेट नहीं हुआ। कनेक्शन जाँचकर फिर प्रयास करें।",
     "app20": "पासों का कप",
-    "app21": "webDrinks"
+    "app21": "पेय का गिलास"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -704,7 +704,7 @@ const messages = {
     "updated": "পরের বার অ্যাপ খুললে নতুন সংস্করণ চালু হবে।",
     "updateFailed": "আপডেট হয়নি। সংযোগ দেখে আবার চেষ্টা করুন।",
     "app20": "পাশার কাপ",
-    "app21": "webDrinks"
+    "app21": "পানীয়ের গ্লাস"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -751,7 +751,7 @@ const messages = {
     "updated": "Pembaruan akan diterapkan saat aplikasi dibuka kembali.",
     "updateFailed": "Pembaruan gagal. Periksa koneksi dan coba lagi.",
     "app20": "Gelas dadu",
-    "app21": "webDrinks"
+    "app21": "Gelas minum"
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -798,7 +798,7 @@ const messages = {
     "updated": "Bản cập nhật sẽ có hiệu lực khi mở ứng dụng lần tới.",
     "updateFailed": "Không thể cập nhật. Hãy kiểm tra kết nối và thử lại.",
     "app20": "Cốc lắc xúc xắc",
-    "app21": "webDrinks"
+    "app21": "Ly nước"
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -845,7 +845,7 @@ const messages = {
     "updated": "เวอร์ชันใหม่จะมีผลเมื่อเปิดแอปครั้งถัดไป",
     "updateFailed": "อัปเดตไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
     "app20": "ถ้วยเขย่าลูกเต๋า",
-    "app21": "webDrinks"
+    "app21": "แก้วเครื่องดื่ม"
   }
 };
 

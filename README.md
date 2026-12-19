@@ -37,7 +37,7 @@ The directory stores the language preference locally. It temporarily saves your 
 | [Simple stopwatch](https://peterkuo.github.io/webSimpleStopwatch/) | [webSimpleStopwatch](https://github.com/peterkuo/webSimpleStopwatch) |
 | [Mental math](https://peterkuo.github.io/webMentalMath/) | [webMentalMath](https://github.com/peterkuo/webMentalMath) |
 | [Dice Cup](https://peterkuo.github.io/webDice/) | [webDice](https://github.com/peterkuo/webDice) |
-| [webDrinks](https://peterkuo.github.io/webDrinks/) | [webDrinks](https://github.com/peterkuo/webDrinks) |
+| [Drinking Glass](https://peterkuo.github.io/webDrinks/) | [webDrinks](https://github.com/peterkuo/webDrinks) |
 
 ## Development
 
