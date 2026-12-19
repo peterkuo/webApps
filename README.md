@@ -11,7 +11,11 @@ Search 23 browser tools for iPhone, iPad, Android phones and tablets, and deskto
 - On iPhone or iPad, open in Safari and choose Share → Add to Home Screen. On Android phones and tablets, use Chrome → ⋮ → Install or Add to Home screen. Launch once online to cache the directory.
 - Use **Ctrl+S**, **⌘S** or **? → Download offline HTML** to keep a standalone snapshot. Search and browse it offline in a browser with JavaScript enabled. Download a new file to get a newer release. Opening linked sites and checking versions require connectivity.
 
-The directory stores language, sorting, stars and the last time each tool was opened from this list in this browser when storage is available. It temporarily saves your search in the current tab while applying an update. Searches stay on the device. There are no analytics scripts. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) logs IP addresses for security. Linked sites have their own privacy practices.
+The directory stores language, sorting, stars and the last time each tool was opened from this list in this browser when storage is available. It temporarily saves your search in the current tab while applying an update. Searches stay on the device.  [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) logs IP addresses for security. Linked sites have their own privacy practices.
+
+## Page views
+
+On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) counts online page visits under the fixed path `/webApps/`. The request uses a fixed title and a random cache buster. It excludes URL parameters, fragments, user input and actions. Local previews, offline launches and downloaded files skip counting.
 
 ## All apps
 
