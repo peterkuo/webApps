@@ -5,13 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="TaiOne">
   <meta name="theme-color" content="#f3f6f3">
-  <meta name="description" content="Open a clock, calculator, timer, notepad, metronome and more in your browser. Search 17 web apps for phones, tablets and desktops.">
+  <meta name="description" content="Open a clock, calculator, timer, notepad, metronome and more in your browser. Search 20 web apps for phones, tablets and desktops.">
   <title>webApps · App directory</title>
   <meta name="robots" content="noindex">
   <style>
+/* Keep controls clear of the status bar and the translucent upper edge. */
+:root {
+  --clear-top: calc(env(safe-area-inset-top, 0px) + 16px);
+}
+@supports (height: 1svh) {
+  :root { --clear-top: calc(env(safe-area-inset-top, 0px) + clamp(12px, 3.5svh, 32px)) }
+}
 *{box-sizing:border-box}
 :root{font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#162f29;background:#f3f6f3;--line:#dbe4df;--muted:#586c63;--green:#126553}
-body{margin:0;padding:calc(22px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+body{margin:0;padding:calc(22px + var(--clear-top)) max(16px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
 main{max-width:1130px;margin:auto}
 h1,h2,p{margin:0}
 button,input,select,a{touch-action:manipulation;color:inherit;font:inherit}
@@ -105,7 +112,7 @@ pre{white-space:pre-wrap;font-size:12px}
       <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
     </header>
     <div class="heading">
-      <h1 data-text="directory">App directory</h1><output id="total">17</output>
+      <h1 data-text="directory">App directory</h1><output id="total">20</output>
     </div>
     <div class="tools">
       <label>
@@ -114,108 +121,126 @@ pre{white-space:pre-wrap;font-size:12px}
       </label>
       <button id="reset" type="button" data-text="clear" hidden>Clear</button>
     </div>
-    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-18</span></div>
+    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-19</span></div>
     <nav>
       <a class="entry forest" href="https://peterkuo.github.io/webClock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2 M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0"/></svg>
         <span class="name"><strong data-text="app0">Clock</strong><small dir="ltr">peterkuo.github.io/webClock/</small></span>
-        <code dir="ltr">v001</code>
+        <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/webTimer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
         <span class="name"><strong data-text="app1">Timer</strong><small dir="ltr">peterkuo.github.io/webTimer/</small></span>
-        <code dir="ltr">v005</code>
+        <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webCalculator/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
         <span class="name"><strong data-text="app2">Calculator</strong><small dir="ltr">peterkuo.github.io/webCalculator/</small></span>
-        <code dir="ltr">v002</code>
+        <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webNotePaper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
         <span class="name"><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/webNotePaper/</small></span>
-        <code dir="ltr">v006</code>
+        <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webScrollingText/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
         <span class="name"><strong data-text="app4">Scrolling text</strong><small dir="ltr">peterkuo.github.io/webScrollingText/</small></span>
-        <code dir="ltr">v002</code>
+        <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/webNightLight/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a8 8 0 0 1-9-11 8.6 8.6 0 1 0 9 11z M17 3v6m-3-3h6 M20 11v2m-1-1h2"/></svg>
         <span class="name"><strong data-text="app5">Night light</strong><small dir="ltr">peterkuo.github.io/webNightLight/</small></span>
-        <code dir="ltr">v001</code>
+        <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webFillLight/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
         <span class="name"><strong data-text="app6">Fill light</strong><small dir="ltr">peterkuo.github.io/webFillLight/</small></span>
-        <code dir="ltr">v005</code>
+        <code dir="ltr">v006</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webLightbox/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 10V9h2m8 0h2v1M6 14v1h2m8 0h2v-1"/></svg>
         <span class="name"><strong data-text="app7">Lightbox</strong><small dir="ltr">peterkuo.github.io/webLightbox/</small></span>
-        <code dir="ltr">v001</code>
+        <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/webFindMe/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0 M16.5 7.5l-2.7 6.3-6.3 2.7 2.7-6.3z"/></svg>
         <span class="name"><strong data-text="app8">Meetup compass</strong><small dir="ltr">peterkuo.github.io/webFindMe/</small></span>
-        <code dir="ltr">v002</code>
+        <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/webClinometer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M3 15 20 4v11H3 M14 15a6 6 0 0 0-1-3.5"/></svg>
         <span class="name"><strong data-text="app9">Bubble level</strong><small dir="ltr">peterkuo.github.io/webClinometer/</small></span>
-        <code dir="ltr">v001</code>
+        <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/webSoundMeter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12M11 3v18m4-13v8m4-11v14m3-9v4"/></svg>
         <span class="name"><strong data-text="app10">Sound meter</strong><small dir="ltr">peterkuo.github.io/webSoundMeter/</small></span>
-        <code dir="ltr">v001</code>
+        <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/webTempo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 10 3h4l6 18H4 M12 17l8-12 M7 17h10 M17 7l3 2"/></svg>
         <span class="name"><strong data-text="app11">Metronome</strong><small dir="ltr">peterkuo.github.io/webTempo/</small></span>
-        <code dir="ltr">v004</code>
+        <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webTuner/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8a6 6 0 0 0 12 0V3 M12 17v5 M4.5 3h3m9 0h3 M10 22h4"/></svg>
         <span class="name"><strong data-text="app12">Tuner</strong><small dir="ltr">peterkuo.github.io/webTuner/</small></span>
-        <code dir="ltr">v003</code>
+        <code dir="ltr">v004</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
         <span class="name"><strong data-text="app13">Big text board</strong><small dir="ltr">peterkuo.github.io/big-text-board/</small></span>
-        <code dir="ltr">v21</code>
+        <code dir="ltr">v22</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/typing-studio/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></svg>
         <span class="name"><strong data-text="app14">Typing studio</strong><small dir="ltr">peterkuo.github.io/typing-studio/</small></span>
-        <code dir="ltr">#fb9e46d3</code>
+        <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
         <span class="name"><strong data-text="app15">Chinese typing test</strong><small dir="ltr">peterkuo.github.io/typing-test-zh/</small></span>
-        <code dir="ltr">#141aee03</code>
+        <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/typingTestEng/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
         <span class="name"><strong data-text="app16">English typing test</strong><small dir="ltr">peterkuo.github.io/typingTestEng/</small></span>
-        <code dir="ltr">#8f24cc3b</code>
+        <code dir="ltr">v001</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webStopwatch/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M17 7l2-2 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M12 10v4l3 2"/></svg>
+        <span class="name"><strong data-text="app17">Lap stopwatch</strong><small dir="ltr">peterkuo.github.io/webStopwatch/</small></span>
+        <code dir="ltr">v003</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/webSimpleStopwatch/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M10 11v6l5-3z"/></svg>
+        <span class="name"><strong data-text="app18">Simple stopwatch</strong><small dir="ltr">peterkuo.github.io/webSimpleStopwatch/</small></span>
+        <code dir="ltr">v003</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry violet" href="https://peterkuo.github.io/webMentalMath/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6 M6 3v6 M15 6h6 M4 16l5 5 M4 21l5-5 M15 18h6 M18 15h.01 M18 21h.01"/></svg>
+        <span class="name"><strong data-text="app19">Mental math</strong><small dir="ltr">peterkuo.github.io/webMentalMath/</small></span>
+        <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
     </nav>
@@ -285,6 +310,9 @@ const messages = {
     "app14": "Typing studio",
     "app15": "Chinese typing test",
     "app16": "English typing test",
+    "app17": "Lap stopwatch",
+    "app18": "Simple stopwatch",
+    "app19": "Mental math",
     "name": "English",
     "language": "Language",
     "auto": "Automatic",
@@ -327,6 +355,9 @@ const messages = {
     "app14": "多語盲打",
     "app15": "中文打字測速",
     "app16": "英文打字測速",
+    "app17": "分圈碼錶",
+    "app18": "簡易碼錶",
+    "app19": "心算練習",
     "name": "繁體中文",
     "language": "語言",
     "auto": "自動偵測",
@@ -369,6 +400,9 @@ const messages = {
     "app14": "多语打字",
     "app15": "中文打字测速",
     "app16": "英文打字测速",
+    "app17": "分圈秒表",
+    "app18": "简易秒表",
+    "app19": "心算练习",
     "name": "简体中文",
     "language": "语言",
     "auto": "自动检测",
@@ -411,6 +445,9 @@ const messages = {
     "app14": "多言語タイピング",
     "app15": "中国語入力テスト",
     "app16": "英語入力テスト",
+    "app17": "ラップストップウォッチ",
+    "app18": "シンプルなストップウォッチ",
+    "app19": "暗算練習",
     "name": "日本語",
     "language": "言語",
     "auto": "自動",
@@ -453,6 +490,9 @@ const messages = {
     "app14": "다국어 타자",
     "app15": "중국어 타자 시험",
     "app16": "영어 타자 시험",
+    "app17": "랩 스톱워치",
+    "app18": "간편 스톱워치",
+    "app19": "암산 연습",
     "name": "한국어",
     "language": "언어",
     "auto": "자동",
@@ -495,6 +535,9 @@ const messages = {
     "app14": "Mecanografía",
     "app15": "Escritura en chino",
     "app16": "Escritura en inglés",
+    "app17": "Cronómetro con vueltas",
+    "app18": "Cronómetro sencillo",
+    "app19": "Cálculo mental",
     "name": "Español",
     "language": "Idioma",
     "auto": "Automático",
@@ -537,6 +580,9 @@ const messages = {
     "app14": "Digitação",
     "app15": "Digitação em chinês",
     "app16": "Digitação em inglês",
+    "app17": "Cronômetro com voltas",
+    "app18": "Cronômetro simples",
+    "app19": "Cálculo mental",
     "name": "Português",
     "language": "Idioma",
     "auto": "Automático",
@@ -579,6 +625,9 @@ const messages = {
     "app14": "Dactylographie",
     "app15": "Saisie en chinois",
     "app16": "Saisie en anglais",
+    "app17": "Chronomètre avec tours",
+    "app18": "Chronomètre simple",
+    "app19": "Calcul mental",
     "name": "Français",
     "language": "Langue",
     "auto": "Automatique",
@@ -621,6 +670,9 @@ const messages = {
     "app14": "Tippstudio",
     "app15": "Tipptest Chinesisch",
     "app16": "Tipptest Englisch",
+    "app17": "Stoppuhr mit Rundenzeiten",
+    "app18": "Einfache Stoppuhr",
+    "app19": "Kopfrechnen",
     "name": "Deutsch",
     "language": "Sprache",
     "auto": "Automatisch",
@@ -663,6 +715,9 @@ const messages = {
     "app14": "Dattilografia",
     "app15": "Scrittura in cinese",
     "app16": "Scrittura in inglese",
+    "app17": "Cronometro con giri",
+    "app18": "Cronometro semplice",
+    "app19": "Calcolo mentale",
     "name": "Italiano",
     "language": "Lingua",
     "auto": "Automatica",
@@ -705,6 +760,9 @@ const messages = {
     "app14": "Тренажёр печати",
     "app15": "Печать на китайском",
     "app16": "Печать на английском",
+    "app17": "Секундомер с кругами",
+    "app18": "Простой секундомер",
+    "app19": "Устный счёт",
     "name": "Русский",
     "language": "Язык",
     "auto": "Автоматически",
@@ -747,6 +805,9 @@ const messages = {
     "app14": "Klavye çalışması",
     "app15": "Çince yazma testi",
     "app16": "İngilizce yazma testi",
+    "app17": "Turlu kronometre",
+    "app18": "Basit kronometre",
+    "app19": "Zihinden işlem",
     "name": "Türkçe",
     "language": "Dil",
     "auto": "Otomatik",
@@ -789,6 +850,9 @@ const messages = {
     "app14": "تدريب الكتابة",
     "app15": "الكتابة بالصينية",
     "app16": "الكتابة بالإنجليزية",
+    "app17": "ساعة إيقاف مع لفات",
+    "app18": "ساعة إيقاف بسيطة",
+    "app19": "الحساب الذهني",
     "name": "العربية",
     "language": "اللغة",
     "auto": "تلقائي",
@@ -831,6 +895,9 @@ const messages = {
     "app14": "टाइपिंग अभ्यास",
     "app15": "चीनी टाइपिंग",
     "app16": "अंग्रेज़ी टाइपिंग",
+    "app17": "लैप स्टॉपवॉच",
+    "app18": "सरल स्टॉपवॉच",
+    "app19": "मानसिक गणित",
     "name": "हिन्दी",
     "language": "भाषा",
     "auto": "स्वचालित",
@@ -873,6 +940,9 @@ const messages = {
     "app14": "টাইপিং অনুশীলন",
     "app15": "চীনা টাইপিং",
     "app16": "ইংরেজি টাইপিং",
+    "app17": "ল্যাপ স্টপওয়াচ",
+    "app18": "সহজ স্টপওয়াচ",
+    "app19": "মনে মনে হিসাব",
     "name": "বাংলা",
     "language": "ভাষা",
     "auto": "স্বয়ংক্রিয়",
@@ -915,6 +985,9 @@ const messages = {
     "app14": "Latihan mengetik",
     "app15": "Tes ketik Mandarin",
     "app16": "Tes ketik Inggris",
+    "app17": "Stopwatch putaran",
+    "app18": "Stopwatch sederhana",
+    "app19": "Berhitung mental",
     "name": "Bahasa Indonesia",
     "language": "Bahasa",
     "auto": "Otomatis",
@@ -957,6 +1030,9 @@ const messages = {
     "app14": "Luyện gõ",
     "app15": "Gõ tiếng Trung",
     "app16": "Gõ tiếng Anh",
+    "app17": "Đồng hồ bấm giờ từng vòng",
+    "app18": "Đồng hồ bấm giờ đơn giản",
+    "app19": "Tính nhẩm",
     "name": "Tiếng Việt",
     "language": "Ngôn ngữ",
     "auto": "Tự động",
@@ -999,6 +1075,9 @@ const messages = {
     "app14": "ฝึกพิมพ์",
     "app15": "ทดสอบพิมพ์ภาษาจีน",
     "app16": "ทดสอบพิมพ์ภาษาอังกฤษ",
+    "app17": "นาฬิกาจับเวลาแบบรอบ",
+    "app18": "นาฬิกาจับเวลาแบบง่าย",
+    "app19": "ฝึกคิดเลขในใจ",
     "name": "ไทย",
     "language": "ภาษา",
     "auto": "อัตโนมัติ",

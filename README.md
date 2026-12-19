@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 17 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap a row to open its public GitHub Pages site. The directory and all destination links work independently of the developer’s computer.
+Search 20 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap a row to open its public GitHub Pages site. The directory and all destination links work independently of the developer’s computer.
 
 - Search by name or URL. Choose your language in the header or follow a link such as [繁體中文](https://peterkuo.github.io/webApps/?lang=zh-TW). Automatic mode follows the primary browser language and falls back to English.
 - **Check versions** reads published files without installing any app. The initial labels are a dated snapshot. A leading # identifies content on sites without version numbers. An em dash indicates a failed check. A previously cached app on your device may have an older version.
@@ -11,6 +11,31 @@ Search 17 browser tools for iPhone, iPad, Android phones and tablets, and deskto
 - Use **Ctrl+S**, **⌘S** or **? → Download offline HTML** to keep a standalone copy before updating. Search and browse it offline in a browser with JavaScript enabled. Download a new file to get a newer release. Opening linked sites and checking versions require connectivity.
 
 Only language preferences are saved by the directory. Searches stay on the device. There are no analytics scripts. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) logs IP addresses for security. Linked sites have their own privacy practices.
+
+## All apps
+
+| Open app | Source on GitHub |
+| --- | --- |
+| [Clock](https://peterkuo.github.io/webClock/) | [webClock](https://github.com/peterkuo/webClock) |
+| [Timer](https://peterkuo.github.io/webTimer/) | [webTimer](https://github.com/peterkuo/webTimer) |
+| [Calculator](https://peterkuo.github.io/webCalculator/) | [webCalculator](https://github.com/peterkuo/webCalculator) |
+| [Notepad](https://peterkuo.github.io/webNotePaper/) | [webNotePaper](https://github.com/peterkuo/webNotePaper) |
+| [Scrolling text](https://peterkuo.github.io/webScrollingText/) | [webScrollingText](https://github.com/peterkuo/webScrollingText) |
+| [Night light](https://peterkuo.github.io/webNightLight/) | [webNightLight](https://github.com/peterkuo/webNightLight) |
+| [Fill light](https://peterkuo.github.io/webFillLight/) | [webFillLight](https://github.com/peterkuo/webFillLight) |
+| [Lightbox](https://peterkuo.github.io/webLightbox/) | [webLightbox](https://github.com/peterkuo/webLightbox) |
+| [Meetup compass](https://peterkuo.github.io/webFindMe/) | [webFindMe](https://github.com/peterkuo/webFindMe) |
+| [Bubble level](https://peterkuo.github.io/webClinometer/) | [webClinometer](https://github.com/peterkuo/webClinometer) |
+| [Sound meter](https://peterkuo.github.io/webSoundMeter/) | [webSoundMeter](https://github.com/peterkuo/webSoundMeter) |
+| [Metronome](https://peterkuo.github.io/webTempo/) | [webTempo](https://github.com/peterkuo/webTempo) |
+| [Tuner](https://peterkuo.github.io/webTuner/) | [webTuner](https://github.com/peterkuo/webTuner) |
+| [Big text board](https://peterkuo.github.io/big-text-board/) | [big-text-board](https://github.com/peterkuo/big-text-board) |
+| [Typing studio](https://peterkuo.github.io/typing-studio/) | [typing-studio](https://github.com/peterkuo/typing-studio) |
+| [Chinese typing test](https://peterkuo.github.io/typing-test-zh/) | [typing-test-zh](https://github.com/peterkuo/typing-test-zh) |
+| [English typing test](https://peterkuo.github.io/typingTestEng/) | [typingTestEng](https://github.com/peterkuo/typingTestEng) |
+| [Lap stopwatch](https://peterkuo.github.io/webStopwatch/) | [webStopwatch](https://github.com/peterkuo/webStopwatch) |
+| [Simple stopwatch](https://peterkuo.github.io/webSimpleStopwatch/) | [webSimpleStopwatch](https://github.com/peterkuo/webSimpleStopwatch) |
+| [Mental math](https://peterkuo.github.io/webMentalMath/) | [webMentalMath](https://github.com/peterkuo/webMentalMath) |
 
 ## Development
 
