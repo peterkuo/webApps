@@ -197,3 +197,21 @@ test('migration replaces only the old directory cache and refreshes only directo
   assert.deepEqual(removed,[old]);
   assert.deepEqual(opened,pages.slice(0,2));
 });
+
+test('directory snapshots and live checks show at least three digits for integer releases', async()=>{
+  for (const file of ['index.html','offline.html']) {
+    const labels=[...read(file).matchAll(/<code dir="ltr">(v\d+)<\/code>/g)];
+    assert.ok(labels.length);
+    for (const [,label] of labels) assert.match(label,/^v(?:\d{3}|[1-9]\d{3,})$/);
+  }
+  const site=read('site.js');
+  const context={URL,AbortController,setTimeout,clearTimeout};
+  runInNewContext(site.slice(site.indexOf('function displayRelease'),site.indexOf('const inspect =')),context);
+  for(const [raw,expected] of [['v1','v001'],['v22','v022'],['v022','v022'],['v1000','v1000'],['v1.2','v1.2']]){
+    for(const id of ['big-text-board','webDemo']){
+      context.fetch=async()=>new Response(id==='webDemo'?"const RELEASE = '"+raw+"';":"const APP_VERSION = '"+raw+"';");
+      if(id==='webDemo'&&raw.includes('.'))continue;
+      assert.equal(await context.publishedVersion({href:'https://peterkuo.github.io/'+id+'/'}),expected);
+    }
+  }
+});

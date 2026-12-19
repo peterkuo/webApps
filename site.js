@@ -85,6 +85,10 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
 }
 
 // A user-requested check reads public text only. It never installs an app.
+function displayRelease(label) {
+  return label.replace(/^v(\d{1,2})$/, (_,digits) => 'v'+digits.padStart(3,'0'));
+}
+
 async function publishedVersion(entry) {
   const url = new URL(entry.href);
   if (url.origin !== 'https://peterkuo.github.io' || !/^\/[\w-]+\/$/.test(url.pathname)) throw Error('Unexpected site');
@@ -103,11 +107,11 @@ async function publishedVersion(entry) {
       const file = await read('version.js');
       const match = file.match(/\bRELEASE\s*=\s*['"](v\d+)['"]/);
       if (!match) throw Error('Missing version');
-      return match[1];
+      return displayRelease(match[1]);
     }
     const html = await read('');
     const version = html.match(/\bAPP_VERSION\s*=\s*['"](v[\d.]+)['"]/);
-    if (version) return version[1];
+    if (version) return displayRelease(version[1]);
     // Match the dashboard's content ID for pages without a release label.
     const paths = new Set();
     for (const m of html.matchAll(/<(?:script|link)\b[^>]*?\s(?:src|href)=["'](?:\.\/)?([^"'?#]+)[^"']*["']/gi)) {
