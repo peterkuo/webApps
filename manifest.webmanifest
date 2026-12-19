@@ -1,6 +1,6 @@
 {
-  "name": "webApps",
-  "short_name": "webApps",
+  "name": "App directory",
+  "short_name": "App directory",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
@@ -18,5 +18,6 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "dir": "ltr"
 }

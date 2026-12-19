@@ -2,7 +2,13 @@
 const prefix = 'webapp:' + self.registration.scope + ':';
 const installed = prefix + 'directory';
 const files = [
-  './', './index.html', './style.css', './app.js', './manifest.webmanifest',
+  './', './index.html', './style.css', './app.js', './directory-view.js', './manifest.webmanifest', './home-names.js',
+  './manifest-zh-TW.webmanifest', './manifest-zh-CN.webmanifest', './manifest-ja.webmanifest',
+  './manifest-ko.webmanifest', './manifest-es.webmanifest', './manifest-pt.webmanifest',
+  './manifest-fr.webmanifest', './manifest-de.webmanifest', './manifest-it.webmanifest',
+  './manifest-ru.webmanifest', './manifest-tr.webmanifest', './manifest-ar.webmanifest',
+  './manifest-hi.webmanifest', './manifest-bn.webmanifest', './manifest-id.webmanifest',
+  './manifest-vi.webmanifest', './manifest-th.webmanifest',
   './version.js', './locales.js', './site.js', './download.js', './offline.html', './LICENSE',
   './icons/app-180.png', './icons/app-192.png', './icons/app-512.png'
 ];
@@ -21,7 +27,9 @@ function installFiles(cache) {
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(installed).then(async cache => {
-    if (!await cache.match('./version.js')) await installFiles(cache);
+    // The previous worker may have updated version.js using its shorter file list.
+    const present = await Promise.all(files.map(async url => !!(await cache.match(url))));
+    if (!present.every(Boolean)) await installFiles(cache);
     await self.skipWaiting();
   }));
 });

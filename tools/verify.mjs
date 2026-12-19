@@ -1,3 +1,4 @@
+import { homeFiles } from './home.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
@@ -213,5 +214,46 @@ test('directory snapshots and live checks show at least three digits for integer
       if(id==='webDemo'&&raw.includes('.'))continue;
       assert.equal(await context.publishedVersion({href:'https://peterkuo.github.io/'+id+'/'}),expected);
     }
+  }
+});
+
+test('all localized install files match the directory and are cached', () => {
+  const worker = read('sw.js');
+  for (const [file, contents] of Object.entries(homeFiles())) {
+    assert.equal(read(file), contents, file);
+    assert.ok(worker.includes("'./" + file + "'"), file);
+  }
+});
+
+test('each public tool has a valid creation and release time, with localized sort controls',()=>{
+  const page=read('index.html');
+  for(const [row] of page.matchAll(/<a class="entry [a-z]+"[\s\S]*?<\/a>/g)){
+    const [,created,modified]=row.match(/data-created="([^"]+)" datetime="([^"]+)"/)||[];
+    assert.ok(Date.parse(created)<=Date.parse(modified),row);
+  }
+  for(const t of Object.values(messages)){
+    for(const key of 'sortBy category modified created byName recent favorites star oldFirst newFirst timeTools mathTools typingTools writingTools lights measures music fun other'.split(' ')){
+      assert.ok(t[key]?.trim(),key);
+    }
+  }
+  assert.ok(read('offline.html').includes(read('directory-view.js').trim()));
+  assert.doesNotMatch(read('directory-view.js'),/localhost|127\.0\.0\.1|192\.168\.|catalog\.local|catalog\.json/i);
+});
+
+test('upgrading a cached directory fills new files even if the old worker already updated version.js',async()=>{
+  const events = {};
+  const self = {registration:{scope:'https://example.org/app/'},
+    addEventListener(type,fn){events[type]=fn;},skipWaiting(){}};
+  let installed;
+  const cache = {
+    match:async file=>file==='./directory-view.js' ? undefined : new Response('v016'),
+    addAll:async requests=>{installed=requests.map(r=>r.url);}
+  };
+  runInNewContext(read('sw.js'),{self,caches:{open:async()=>cache},Request:class{constructor(url){this.url=url;}}});
+  let done;
+  events.install({waitUntil:promise=>{done=promise;}});
+  await done;
+  for (const path of ['./index.html','./version.js','./home-names.js','./directory-view.js','./manifest-zh-TW.webmanifest']) {
+    assert.ok(installed.includes(path),path);
   }
 });

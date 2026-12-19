@@ -7,6 +7,8 @@
   <meta name="theme-color" content="#f3f6f3">
   <meta name="description" content="Open a clock, calculator, timer, notepad, metronome and more in your browser. Search 22 web apps for phones, tablets and desktops.">
   <title>webApps · App directory</title>
+  <meta name="apple-mobile-web-app-title" content="App directory">
+  <meta name="application-name" content="App directory">
   <meta name="robots" content="noindex">
   <style>
 /* Keep controls clear of the status bar and the translucent upper edge. */
@@ -47,9 +49,18 @@ input::-webkit-search-cancel-button{display:none}
 #inspect{max-width:46%;line-height:1.3;gap:8px}
 .info{justify-content:space-between;min-height:42px;padding:4px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
 #stamp{text-align:end}
-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.entry{background:white;border:1px solid var(--line);padding:17px 14px;min-height:94px;border-radius:17px;text-decoration:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:3px 11px;box-shadow:0 2px 3px #152a1c04}
-.entry .tile{width:48px;height:48px;border-radius:14px;padding:10px;grid-row:1/3;stroke-width:1.65}
+.ordering{display:flex;align-items:center;gap:6px;margin-inline-start:auto;min-width:0}
+#sort{width:auto;max-width:100%;min-width:0;color:var(--green);padding-inline:12px;min-height:46px}
+#direction{font-size:20px;line-height:1;min-width:44px;padding:0;color:var(--green)}
+nav{display:flex;flex-direction:column}
+.group{display:flex;align-items:center;gap:10px;padding:20px 4px 8px;font-size:16px;color:var(--green)}
+.group:first-child{padding-top:4px}
+.group span{font-size:13px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.listing{display:flex;align-items:center;background:white;border:1px solid var(--line);border-radius:14px;margin-bottom:6px}
+.star{min-width:44px;min-height:48px;font:24px/1 system-ui;padding:0;border:0;background:transparent;color:#65796f;margin-inline-start:4px}
+.star[aria-pressed=true]{color:#a35e09}
+.entry{flex:1;min-width:0;padding-block:12px;padding-inline:0 16px;text-decoration:none;display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr) auto auto;align-items:center;gap:6px 12px;border-radius:12px}
+.entry .tile{width:42px;height:42px;border-radius:13px;padding:9px;stroke-width:1.65}
 .forest .tile{color:#196951;background:#def1e8}
 .rust .tile{color:#ab4a2c;background:#ffeadf}
 .blue .tile{color:#306697;background:#e2f0fa}
@@ -57,14 +68,14 @@ nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .violet .tile{color:#705295;background:#eee8fc}
 .night .tile{color:#485189;background:#e5eafb}
 .name{display:contents}
-.name strong{font-size:17px;line-height:1.3;overflow-wrap:anywhere;align-self:end}
-.name small{font-size:12px;line-height:1.4;color:var(--muted);grid-row:2;grid-column:2/4;align-self:start;overflow-wrap:anywhere;text-align:left}
-.entry code{grid-column:3;grid-row:1;font:500 12px/1.5 ui-monospace,Consolas,monospace;color:#3b6457;align-self:end;padding-inline-end:21px}
-.entry .arrow{grid-column:3;grid-row:1;justify-self:end;align-self:end;width:16px;height:18px;color:var(--green)}
-[dir=rtl] .name small{text-align:right}
+.name strong{font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.name small{font-size:13px;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
+.entry code{grid-column:4;grid-row:1;font:500 13px/1.5 ui-monospace,Consolas,monospace;color:#3b6457}
+.entry .arrow{grid-column:5;grid-row:1;width:16px;height:18px;color:var(--green)}
+.entry time{grid-column:2;grid-row:2;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 .entry.failed code{color:#9e4218}
 .entry:active{background:#f2faf6}
-@media(hover:hover){.entry:hover,label:hover,button:hover,select:hover{border-color:#7fa898}.entry:hover{box-shadow:0 2px 8px #244a3b0d}}
+@media(hover:hover){.entry:hover,label:hover,button:hover,select:hover{border-color:#7fa898}.entry:hover{background:#f2faf6}}
 .hint,#empty{font-size:14px;color:var(--muted);padding:18px 4px;line-height:1.75}
 #empty{text-align:center;margin:42px auto}
 dialog{border:0;border-radius:22px;max-height:80dvh;width:min(93vw,520px);padding:0 22px 22px;color:inherit;overflow-wrap:anywhere}
@@ -78,28 +89,40 @@ dialog p,footer a{font-size:15px;line-height:1.65;margin-bottom:14px;color:#4155
 #updateStatus{display:block;text-align:center;color:var(--green);font-size:14px}
 footer{padding-top:16px;margin-top:20px;border-top:1px solid var(--line)}
 pre{white-space:pre-wrap;font-size:12px}
-@media(max-width:1050px){nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){
+ .entry{grid-template-columns:auto minmax(0,1fr) auto auto;padding-block:12px;gap:3px 8px}
+ .entry .tile{grid-row:1/3}
+ .name strong{font-size:16px}
+ .name small,.entry time{grid-column:2/-1;grid-row:2;font-size:12px}
+ .entry:has(time:not([hidden])) small{display:none}
+ .entry code{grid-column:3;font-size:12px}
+ .entry .arrow{grid-column:4}
+}
 @media(max-width:710px){
  body{padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
  header{gap:7px}
  .heading{margin:18px 0 14px}
- nav{grid-template-columns:minmax(0,1fr);gap:8px}
- .entry{min-height:76px;padding:12px;gap:3px 10px;border-radius:15px}
- .entry .tile{width:44px;height:44px;padding:9px}
- .tools{gap:7px}
- #inspect{padding:7px 11px}
- label{padding:0 10px;gap:6px}
+ .tools{gap:8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto)}
+ .tools label{grid-column:1/-1;grid-row:1;height:46px;padding:0 10px;gap:6px}
+ .ordering{margin:0;grid-column:1;grid-row:2}
+ #sort{flex:1}
+ #inspect{grid-column:2;grid-row:2;max-width:42vw;min-height:46px;padding:6px 10px;overflow-wrap:anywhere}
+ #inspect svg{display:none}
  #reset{display:none}
  input::-webkit-search-cancel-button{display:block}
+ .entry{padding-inline-end:10px}
+ .star{margin:0}
+ .entry .tile{width:36px;height:36px;padding:8px;border-radius:11px}
 }
-@media(max-width:365px){
+@media(max-width:360px){
  header{gap:5px}header b{font-size:16px}header svg{width:20px}
- select{max-width:32vw}
- .entry{padding:11px 9px;gap:4px 7px}
- .entry .tile{width:38px;height:38px;padding:8px}
- .name small{font-size:11px}
- .tools svg{display:none}
- #inspect{padding:6px 8px}
+ #language{max-width:32vw}
+ .entry{gap:4px 6px}
+ .entry .tile,.entry .arrow{display:none}
+ .entry{grid-template-columns:minmax(0,1fr) auto}
+ .name small,.entry time{grid-column:1/-1;font-size:11px}
+ .entry code{grid-column:2}
+ #sort{padding-inline:4px}
 }
 </style>
 </head>
@@ -120,138 +143,164 @@ pre{white-space:pre-wrap;font-size:12px}
         <input id="query" type="search" aria-label="Search apps" placeholder="Search apps" autocomplete="off">
       </label>
       <button id="reset" type="button" data-text="clear" hidden>Clear</button>
+      <div class="ordering">
+        <select id="sort" aria-label="Sort by"></select>
+        <button id="direction" type="button" hidden></button>
+      </div>
     </div>
     <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-19</span></div>
     <nav>
       <a class="entry forest" href="https://peterkuo.github.io/webClock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2 M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0"/></svg>
         <span class="name"><strong data-text="app0">Clock</strong><small dir="ltr">peterkuo.github.io/webClock/</small></span>
+        <time hidden data-created="2026-12-18T10:02:28.000Z" datetime="2026-12-19T02:53:51.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/webTimer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
         <span class="name"><strong data-text="app1">Timer</strong><small dir="ltr">peterkuo.github.io/webTimer/</small></span>
+        <time hidden data-created="2026-12-17T15:10:17.000Z" datetime="2026-12-19T02:53:56.000Z"></time>
         <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webCalculator/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
         <span class="name"><strong data-text="app2">Calculator</strong><small dir="ltr">peterkuo.github.io/webCalculator/</small></span>
+        <time hidden data-created="2026-12-18T05:21:20.000Z" datetime="2026-12-19T02:53:51.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webNotePaper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
         <span class="name"><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/webNotePaper/</small></span>
+        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-19T02:53:58.000Z"></time>
         <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webScrollingText/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
         <span class="name"><strong data-text="app4">Scrolling text</strong><small dir="ltr">peterkuo.github.io/webScrollingText/</small></span>
+        <time hidden data-created="2026-12-18T06:56:39.000Z" datetime="2026-12-19T02:53:59.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/webNightLight/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a8 8 0 0 1-9-11 8.6 8.6 0 1 0 9 11z M17 3v6m-3-3h6 M20 11v2m-1-1h2"/></svg>
         <span class="name"><strong data-text="app5">Night light</strong><small dir="ltr">peterkuo.github.io/webNightLight/</small></span>
+        <time hidden data-created="2026-12-18T09:31:44.000Z" datetime="2026-12-19T07:30:25.000Z"></time>
         <code dir="ltr">v004</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webFillLight/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
         <span class="name"><strong data-text="app6">Fill light</strong><small dir="ltr">peterkuo.github.io/webFillLight/</small></span>
+        <time hidden data-created="2026-12-18T06:55:17.000Z" datetime="2026-12-19T02:54:06.000Z"></time>
         <code dir="ltr">v006</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webLightbox/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 10V9h2m8 0h2v1M6 14v1h2m8 0h2v-1"/></svg>
         <span class="name"><strong data-text="app7">Lightbox</strong><small dir="ltr">peterkuo.github.io/webLightbox/</small></span>
+        <time hidden data-created="2026-12-18T09:25:25.000Z" datetime="2026-12-19T02:54:06.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/webFindMe/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0 M16.5 7.5l-2.7 6.3-6.3 2.7 2.7-6.3z"/></svg>
         <span class="name"><strong data-text="app8">Meetup compass</strong><small dir="ltr">peterkuo.github.io/webFindMe/</small></span>
+        <time hidden data-created="2026-12-18T10:04:14.000Z" datetime="2026-12-19T02:54:13.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/webClinometer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M3 15 20 4v11H3 M14 15a6 6 0 0 0-1-3.5"/></svg>
         <span class="name"><strong data-text="app9">Bubble level</strong><small dir="ltr">peterkuo.github.io/webClinometer/</small></span>
+        <time hidden data-created="2026-12-18T09:20:53.000Z" datetime="2026-12-19T02:54:13.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/webSoundMeter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12M11 3v18m4-13v8m4-11v14m3-9v4"/></svg>
         <span class="name"><strong data-text="app10">Sound meter</strong><small dir="ltr">peterkuo.github.io/webSoundMeter/</small></span>
+        <time hidden data-created="2026-12-18T09:23:09.000Z" datetime="2026-12-19T02:54:13.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/webTempo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 10 3h4l6 18H4 M12 17l8-12 M7 17h10 M17 7l3 2"/></svg>
         <span class="name"><strong data-text="app11">Metronome</strong><small dir="ltr">peterkuo.github.io/webTempo/</small></span>
+        <time hidden data-created="2026-12-18T05:43:52.000Z" datetime="2026-12-19T02:54:20.000Z"></time>
         <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webTuner/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8a6 6 0 0 0 12 0V3 M12 17v5 M4.5 3h3m9 0h3 M10 22h4"/></svg>
         <span class="name"><strong data-text="app12">Tuner</strong><small dir="ltr">peterkuo.github.io/webTuner/</small></span>
+        <time hidden data-created="2026-12-18T08:22:42.000Z" datetime="2026-12-19T02:54:20.000Z"></time>
         <code dir="ltr">v004</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
         <span class="name"><strong data-text="app13">Big text board</strong><small dir="ltr">peterkuo.github.io/big-text-board/</small></span>
+        <time hidden data-created="2026-12-13T09:45:20.000Z" datetime="2026-12-19T15:50:48.000Z"></time>
         <code dir="ltr">v022</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/typing-studio/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></svg>
         <span class="name"><strong data-text="app14">Typing studio</strong><small dir="ltr">peterkuo.github.io/typing-studio/</small></span>
+        <time hidden data-created="2026-12-07T16:06:41.000Z" datetime="2026-12-19T02:54:29.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
         <span class="name"><strong data-text="app15">Chinese typing test</strong><small dir="ltr">peterkuo.github.io/typing-test-zh/</small></span>
+        <time hidden data-created="2026-12-15T15:48:19.000Z" datetime="2026-12-19T02:54:33.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/typingTestEng/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
         <span class="name"><strong data-text="app16">English typing test</strong><small dir="ltr">peterkuo.github.io/typingTestEng/</small></span>
+        <time hidden data-created="2026-12-16T05:39:05.000Z" datetime="2026-12-19T02:54:34.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webStopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M17 7l2-2 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M12 10v4l3 2"/></svg>
         <span class="name"><strong data-text="app17">Lap stopwatch</strong><small dir="ltr">peterkuo.github.io/webStopwatch/</small></span>
+        <time hidden data-created="2026-12-18T17:01:43.000Z" datetime="2026-12-19T02:54:40.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webSimpleStopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M10 11v6l5-3z"/></svg>
         <span class="name"><strong data-text="app18">Simple stopwatch</strong><small dir="ltr">peterkuo.github.io/webSimpleStopwatch/</small></span>
+        <time hidden data-created="2026-12-18T17:18:53.000Z" datetime="2026-12-19T02:54:40.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webMentalMath/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6 M6 3v6 M15 6h6 M4 16l5 5 M4 21l5-5 M15 18h6 M18 15h.01 M18 21h.01"/></svg>
         <span class="name"><strong data-text="app19">Mental math</strong><small dir="ltr">peterkuo.github.io/webMentalMath/</small></span>
+        <time hidden data-created="2026-12-18T20:00:21.000Z" datetime="2026-12-19T05:37:10.000Z"></time>
         <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webDice/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
         <span class="name"><strong data-text="app20">Dice Cup</strong><small dir="ltr">peterkuo.github.io/webDice/</small></span>
+        <time hidden data-created="2026-12-19T07:40:16.000Z" datetime="2026-12-19T15:23:17.000Z"></time>
         <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webDrinks/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
         <span class="name"><strong data-text="app21">Drinking Glass</strong><small dir="ltr">peterkuo.github.io/webDrinks/</small></span>
+        <time hidden data-created="2026-12-19T12:31:30.000Z" datetime="2026-12-19T15:00:08.000Z"></time>
         <code dir="ltr">v004</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
@@ -265,6 +314,7 @@ pre{white-space:pre-wrap;font-size:12px}
       <button id="close" aria-label="Close">×</button>
     </form>
     <p data-text="usage"></p>
+    <p data-text="sortingHelp"></p>
     <p data-text="fixedVersion"></p>
     <footer>
       <p data-text="author"></p>
@@ -343,7 +393,27 @@ const messages = {
     "updated": "Update saved. It will apply next time you open the app.",
     "updateFailed": "Update failed. Try again when online.",
     "app20": "Dice Cup",
-    "app21": "Drinking Glass"
+    "app21": "Drinking Glass",
+    "sortBy": "Sort by",
+    "category": "Category",
+    "modified": "Last updated",
+    "created": "Date created",
+    "byName": "Name",
+    "recent": "Recently used",
+    "favorites": "Favorites first",
+    "oldFirst": "Oldest first",
+    "newFirst": "Newest first",
+    "timeTools": "Time & timers",
+    "mathTools": "Calculators & practice",
+    "typingTools": "Typing",
+    "writingTools": "Writing & communication",
+    "lights": "Lighting",
+    "measures": "Measurement & navigation",
+    "music": "Music",
+    "fun": "Fun",
+    "other": "Other",
+    "star": "Favorite",
+    "sortingHelp": "Choose a category view or sort the list. Reverse dates with the arrow. Stars, recent use and sorting stay in this browser."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -390,7 +460,27 @@ const messages = {
     "updated": "新版已下載，下次開啟時生效。",
     "updateFailed": "更新失敗，請確認連線後再試。",
     "app20": "骰盅",
-    "app21": "飲料杯"
+    "app21": "飲料杯",
+    "sortBy": "排序方式",
+    "category": "功能分類",
+    "modified": "最近更新",
+    "created": "建立日期",
+    "byName": "名稱排序",
+    "recent": "最近使用",
+    "favorites": "我的最愛優先",
+    "oldFirst": "由舊到新",
+    "newFirst": "由新到舊",
+    "timeTools": "時間與計時",
+    "mathTools": "計算與學習",
+    "typingTools": "打字練習",
+    "writingTools": "書寫與溝通",
+    "lights": "燈光與照明",
+    "measures": "測量與定位",
+    "music": "音樂",
+    "fun": "趣味與娛樂",
+    "other": "其他",
+    "star": "我的最愛",
+    "sortingHelp": "選擇功能分類或其他排序，按箭頭可反轉日期順序。點星號加入最愛。排序、最愛與最近使用紀錄只存在這個瀏覽器。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -437,7 +527,27 @@ const messages = {
     "updated": "新版已下载，下次打开时生效。",
     "updateFailed": "更新失败，请检查网络后重试。",
     "app20": "骰盅",
-    "app21": "饮料杯"
+    "app21": "饮料杯",
+    "sortBy": "排序方式",
+    "category": "功能分类",
+    "modified": "最近更新",
+    "created": "创建日期",
+    "byName": "按名称排序",
+    "recent": "最近使用",
+    "favorites": "收藏优先",
+    "oldFirst": "从旧到新",
+    "newFirst": "从新到旧",
+    "timeTools": "时间与计时",
+    "mathTools": "计算与学习",
+    "typingTools": "打字练习",
+    "writingTools": "书写与交流",
+    "lights": "灯光与照明",
+    "measures": "测量与定位",
+    "music": "音乐",
+    "fun": "趣味与娱乐",
+    "other": "其他",
+    "star": "收藏",
+    "sortingHelp": "选择功能分类或其他排序，按箭头可反转日期顺序。点击星号收藏。排序、收藏和最近使用记录仅保存在此浏览器中。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -484,7 +594,27 @@ const messages = {
     "updated": "次回起動時に新しいバージョンが適用されます。",
     "updateFailed": "更新できませんでした。接続を確認して再試行してください。",
     "app20": "ダイスカップ",
-    "app21": "飲み物のグラス"
+    "app21": "飲み物のグラス",
+    "sortBy": "並べ替え",
+    "category": "カテゴリー",
+    "modified": "更新日",
+    "created": "作成日",
+    "byName": "名前順",
+    "recent": "最近使用",
+    "favorites": "お気に入り優先",
+    "oldFirst": "古い順",
+    "newFirst": "新しい順",
+    "timeTools": "時計とタイマー",
+    "mathTools": "計算と学習",
+    "typingTools": "タイピング練習",
+    "writingTools": "筆記とコミュニケーション",
+    "lights": "照明",
+    "measures": "計測と位置情報",
+    "music": "音楽",
+    "fun": "遊び",
+    "other": "その他",
+    "star": "お気に入り",
+    "sortingHelp": "カテゴリー表示や並べ替えを選び、矢印で日付順を逆にできます。星印のお気に入り、使用履歴、並び順はこのブラウザーにのみ保存されます。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -531,7 +661,27 @@ const messages = {
     "updated": "새 버전은 다음에 열 때 적용됩니다.",
     "updateFailed": "업데이트에 실패했습니다. 연결을 확인하고 다시 시도하세요.",
     "app20": "주사위 컵",
-    "app21": "음료 잔"
+    "app21": "음료 잔",
+    "sortBy": "정렬 기준",
+    "category": "기능별 분류",
+    "modified": "최근 업데이트",
+    "created": "생성일",
+    "byName": "이름순",
+    "recent": "최근 사용",
+    "favorites": "즐겨찾기 우선",
+    "oldFirst": "오래된 순",
+    "newFirst": "최신순",
+    "timeTools": "시계와 타이머",
+    "mathTools": "계산과 학습",
+    "typingTools": "타자 연습",
+    "writingTools": "글쓰기와 소통",
+    "lights": "조명",
+    "measures": "측정과 위치",
+    "music": "음악",
+    "fun": "놀이",
+    "other": "기타",
+    "star": "즐겨찾기",
+    "sortingHelp": "분류나 정렬 방식을 선택하고 화살표로 날짜 순서를 바꿀 수 있습니다. 별표로 표시한 즐겨찾기와 최근 사용 기록, 정렬 방식은 이 브라우저에만 저장됩니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -578,7 +728,27 @@ const messages = {
     "updated": "La actualización se aplicará la próxima vez que abras la aplicación.",
     "updateFailed": "No se pudo actualizar. Comprueba la conexión y vuelve a intentarlo.",
     "app20": "Cubilete de dados",
-    "app21": "Vaso para bebidas"
+    "app21": "Vaso para bebidas",
+    "sortBy": "Ordenar por",
+    "category": "Categoría",
+    "modified": "Última actualización",
+    "created": "Fecha de creación",
+    "byName": "Nombre",
+    "recent": "Uso reciente",
+    "favorites": "Favoritos primero",
+    "oldFirst": "Más antiguos primero",
+    "newFirst": "Más recientes primero",
+    "timeTools": "Relojes y temporizadores",
+    "mathTools": "Cálculo y aprendizaje",
+    "typingTools": "Mecanografía",
+    "writingTools": "Escritura y comunicación",
+    "lights": "Iluminación",
+    "measures": "Medición y orientación",
+    "music": "Música",
+    "fun": "Entretenimiento",
+    "other": "Otros",
+    "star": "Favorito",
+    "sortingHelp": "Elige una categoría de vista o un orden. La flecha invierte las fechas. Las estrellas, el uso reciente y el orden se guardan solo en este navegador."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -625,7 +795,27 @@ const messages = {
     "updated": "A nova versão será aplicada na próxima vez que abrir o app.",
     "updateFailed": "Falha ao atualizar. Confira a conexão e tente novamente.",
     "app20": "Copo de dados",
-    "app21": "Copo de bebidas"
+    "app21": "Copo de bebidas",
+    "sortBy": "Ordenar por",
+    "category": "Categoria",
+    "modified": "Última atualização",
+    "created": "Data de criação",
+    "byName": "Nome",
+    "recent": "Uso recente",
+    "favorites": "Favoritos primeiro",
+    "oldFirst": "Mais antigos primeiro",
+    "newFirst": "Mais recentes primeiro",
+    "timeTools": "Relógios e temporizadores",
+    "mathTools": "Cálculo e aprendizado",
+    "typingTools": "Digitação",
+    "writingTools": "Escrita e comunicação",
+    "lights": "Iluminação",
+    "measures": "Medição e orientação",
+    "music": "Música",
+    "fun": "Diversão",
+    "other": "Outros",
+    "star": "Favorito",
+    "sortingHelp": "Escolha a visualização por categoria ou a ordem da lista. A seta inverte a ordem das datas. Favoritos, uso recente e ordem ficam só neste navegador."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -672,7 +862,27 @@ const messages = {
     "updated": "La mise à jour s’appliquera à la prochaine ouverture.",
     "updateFailed": "Échec de la mise à jour. Vérifiez la connexion et réessayez.",
     "app20": "Gobelet à dés",
-    "app21": "Verre à boire"
+    "app21": "Verre à boire",
+    "sortBy": "Trier par",
+    "category": "Catégorie",
+    "modified": "Dernière mise à jour",
+    "created": "Date de création",
+    "byName": "Nom",
+    "recent": "Utilisation récente",
+    "favorites": "Favoris en premier",
+    "oldFirst": "Les plus anciens en premier",
+    "newFirst": "Les plus récents en premier",
+    "timeTools": "Horloges et minuteurs",
+    "mathTools": "Calcul et apprentissage",
+    "typingTools": "Dactylographie",
+    "writingTools": "Écriture et communication",
+    "lights": "Éclairage",
+    "measures": "Mesure et orientation",
+    "music": "Musique",
+    "fun": "Divertissement",
+    "other": "Autres",
+    "star": "Favori",
+    "sortingHelp": "Choisissez le classement par catégorie ou un autre tri. La flèche inverse les dates. Les favoris, les utilisations récentes et le tri restent dans ce navigateur."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -719,7 +929,27 @@ const messages = {
     "updated": "Das Update wird beim nächsten Öffnen wirksam.",
     "updateFailed": "Update fehlgeschlagen. Prüfe die Verbindung und versuche es erneut.",
     "app20": "Würfelbecher",
-    "app21": "Trinkglas"
+    "app21": "Trinkglas",
+    "sortBy": "Sortieren nach",
+    "category": "Kategorie",
+    "modified": "Letzte Änderung",
+    "created": "Erstellungsdatum",
+    "byName": "Name",
+    "recent": "Zuletzt verwendet",
+    "favorites": "Favoriten zuerst",
+    "oldFirst": "Älteste zuerst",
+    "newFirst": "Neueste zuerst",
+    "timeTools": "Uhren und Timer",
+    "mathTools": "Rechnen und Lernen",
+    "typingTools": "Tipptraining",
+    "writingTools": "Schreiben und Kommunikation",
+    "lights": "Beleuchtung",
+    "measures": "Messen und Orientierung",
+    "music": "Musik",
+    "fun": "Unterhaltung",
+    "other": "Sonstiges",
+    "star": "Favorit",
+    "sortingHelp": "Wähle Kategorien oder eine Sortierung. Der Pfeil kehrt die Datumsfolge um. Favoriten, letzte Nutzung und Sortierung bleiben in diesem Browser."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -766,7 +996,27 @@ const messages = {
     "updated": "L’aggiornamento sarà applicato alla prossima apertura.",
     "updateFailed": "Aggiornamento non riuscito. Verifica la connessione e riprova.",
     "app20": "Bussolotto per dadi",
-    "app21": "Bicchiere"
+    "app21": "Bicchiere",
+    "sortBy": "Ordina per",
+    "category": "Categoria",
+    "modified": "Ultimo aggiornamento",
+    "created": "Data di creazione",
+    "byName": "Nome",
+    "recent": "Usate di recente",
+    "favorites": "Preferiti prima",
+    "oldFirst": "Prima i meno recenti",
+    "newFirst": "Prima i più recenti",
+    "timeTools": "Orologi e timer",
+    "mathTools": "Calcolo e apprendimento",
+    "typingTools": "Dattilografia",
+    "writingTools": "Scrittura e comunicazione",
+    "lights": "Illuminazione",
+    "measures": "Misure e orientamento",
+    "music": "Musica",
+    "fun": "Svago",
+    "other": "Altro",
+    "star": "Preferito",
+    "sortingHelp": "Scegli le categorie o un altro ordine. La freccia inverte le date. Preferiti, uso recente e ordinamento restano in questo browser."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -813,7 +1063,27 @@ const messages = {
     "updated": "Новая версия будет доступна при следующем запуске.",
     "updateFailed": "Не удалось обновить. Проверьте подключение и повторите попытку.",
     "app20": "Стаканчик для костей",
-    "app21": "Стакан для напитков"
+    "app21": "Стакан для напитков",
+    "sortBy": "Сортировка",
+    "category": "Категория",
+    "modified": "Обновление",
+    "created": "Дата создания",
+    "byName": "Название",
+    "recent": "Недавние",
+    "favorites": "Сначала избранные",
+    "oldFirst": "Сначала старые",
+    "newFirst": "Сначала новые",
+    "timeTools": "Часы и таймеры",
+    "mathTools": "Вычисления и обучение",
+    "typingTools": "Печать",
+    "writingTools": "Письмо и общение",
+    "lights": "Освещение",
+    "measures": "Измерения и навигация",
+    "music": "Музыка",
+    "fun": "Развлечения",
+    "other": "Прочее",
+    "star": "Избранное",
+    "sortingHelp": "Выберите категории или сортировку. Стрелка меняет порядок дат. Избранное, недавние открытия и сортировка сохраняются только в этом браузере."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -860,7 +1130,27 @@ const messages = {
     "updated": "Güncelleme bir sonraki açılışta uygulanacak.",
     "updateFailed": "Güncelleme başarısız. Bağlantıyı kontrol edip tekrar deneyin.",
     "app20": "Zar bardağı",
-    "app21": "İçecek bardağı"
+    "app21": "İçecek bardağı",
+    "sortBy": "Sıralama",
+    "category": "Kategori",
+    "modified": "Son güncelleme",
+    "created": "Oluşturulma tarihi",
+    "byName": "Ad",
+    "recent": "Son kullanılanlar",
+    "favorites": "Önce favoriler",
+    "oldFirst": "Önce en eski",
+    "newFirst": "Önce en yeni",
+    "timeTools": "Saat ve zamanlayıcılar",
+    "mathTools": "Hesaplama ve öğrenme",
+    "typingTools": "Yazma alıştırmaları",
+    "writingTools": "Yazı ve iletişim",
+    "lights": "Aydınlatma",
+    "measures": "Ölçüm ve yön bulma",
+    "music": "Müzik",
+    "fun": "Eğlence",
+    "other": "Diğer",
+    "star": "Favori",
+    "sortingHelp": "Kategori görünümünü veya sıralamayı seçin. Ok, tarih sırasını tersine çevirir. Favoriler, son kullanım ve sıralama yalnızca bu tarayıcıda saklanır."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -907,7 +1197,27 @@ const messages = {
     "updated": "سيُطبَّق التحديث عند فتح التطبيق في المرة القادمة.",
     "updateFailed": "تعذّر التحديث. تحقّق من الاتصال وحاول مجددًا.",
     "app20": "كوب النرد",
-    "app21": "كوب مشروبات"
+    "app21": "كوب مشروبات",
+    "sortBy": "ترتيب حسب",
+    "category": "الفئة",
+    "modified": "آخر تحديث",
+    "created": "تاريخ الإنشاء",
+    "byName": "الاسم",
+    "recent": "المستخدمة مؤخرًا",
+    "favorites": "المفضلة أولًا",
+    "oldFirst": "الأقدم أولًا",
+    "newFirst": "الأحدث أولًا",
+    "timeTools": "الساعات والمؤقتات",
+    "mathTools": "الحساب والتعلم",
+    "typingTools": "تدريب الكتابة",
+    "writingTools": "الكتابة والتواصل",
+    "lights": "الإضاءة",
+    "measures": "القياس والملاحة",
+    "music": "الموسيقى",
+    "fun": "الترفيه",
+    "other": "أخرى",
+    "star": "المفضلة",
+    "sortingHelp": "اختر عرض الفئات أو الترتيب. يعكس السهم ترتيب التواريخ. تُحفظ المفضلة والاستخدامات الأخيرة والترتيب في هذا المتصفح فقط."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -954,7 +1264,27 @@ const messages = {
     "updated": "अगली बार ऐप खोलने पर नया संस्करण लागू होगा।",
     "updateFailed": "अपडेट नहीं हुआ। कनेक्शन जाँचकर फिर प्रयास करें।",
     "app20": "पासों का कप",
-    "app21": "पेय का गिलास"
+    "app21": "पेय का गिलास",
+    "sortBy": "क्रम चुनें",
+    "category": "श्रेणी",
+    "modified": "अंतिम अपडेट",
+    "created": "बनाने की तारीख",
+    "byName": "नाम",
+    "recent": "हाल में इस्तेमाल",
+    "favorites": "पहले पसंदीदा",
+    "oldFirst": "पहले पुराने",
+    "newFirst": "पहले नए",
+    "timeTools": "घड़ी और टाइमर",
+    "mathTools": "गणना और सीखना",
+    "typingTools": "टाइपिंग अभ्यास",
+    "writingTools": "लेखन और संचार",
+    "lights": "प्रकाश",
+    "measures": "माप और दिशा",
+    "music": "संगीत",
+    "fun": "मनोरंजन",
+    "other": "अन्य",
+    "star": "पसंदीदा",
+    "sortingHelp": "श्रेणी या क्रम चुनें। तीर से तारीखों का क्रम पलटें। पसंदीदा, हाल का उपयोग और क्रम केवल इसी ब्राउज़र में सहेजे जाते हैं।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1001,7 +1331,27 @@ const messages = {
     "updated": "পরের বার অ্যাপ খুললে নতুন সংস্করণ চালু হবে।",
     "updateFailed": "আপডেট হয়নি। সংযোগ দেখে আবার চেষ্টা করুন।",
     "app20": "পাশার কাপ",
-    "app21": "পানীয়ের গ্লাস"
+    "app21": "পানীয়ের গ্লাস",
+    "sortBy": "সাজানোর ধরন",
+    "category": "বিভাগ",
+    "modified": "শেষ আপডেট",
+    "created": "তৈরির তারিখ",
+    "byName": "নাম",
+    "recent": "সম্প্রতি ব্যবহৃত",
+    "favorites": "পছন্দেরগুলো আগে",
+    "oldFirst": "পুরোনো আগে",
+    "newFirst": "নতুন আগে",
+    "timeTools": "ঘড়ি ও টাইমার",
+    "mathTools": "হিসাব ও শিক্ষা",
+    "typingTools": "টাইপিং অনুশীলন",
+    "writingTools": "লেখা ও যোগাযোগ",
+    "lights": "আলো",
+    "measures": "পরিমাপ ও দিকনির্ণয়",
+    "music": "সংগীত",
+    "fun": "বিনোদন",
+    "other": "অন্যান্য",
+    "star": "পছন্দের",
+    "sortingHelp": "বিভাগ বা সাজানোর ধরন বাছুন। তীর দিয়ে তারিখের ক্রম উল্টান। পছন্দ, সাম্প্রতিক ব্যবহার ও ক্রম শুধু এই ব্রাউজারে থাকে।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -1048,7 +1398,27 @@ const messages = {
     "updated": "Pembaruan akan diterapkan saat aplikasi dibuka kembali.",
     "updateFailed": "Pembaruan gagal. Periksa koneksi dan coba lagi.",
     "app20": "Gelas dadu",
-    "app21": "Gelas minum"
+    "app21": "Gelas minum",
+    "sortBy": "Urutkan menurut",
+    "category": "Kategori",
+    "modified": "Terakhir diperbarui",
+    "created": "Tanggal dibuat",
+    "byName": "Nama",
+    "recent": "Terakhir digunakan",
+    "favorites": "Favorit dahulu",
+    "oldFirst": "Terlama dahulu",
+    "newFirst": "Terbaru dahulu",
+    "timeTools": "Jam dan pengatur waktu",
+    "mathTools": "Hitung dan belajar",
+    "typingTools": "Latihan mengetik",
+    "writingTools": "Menulis dan komunikasi",
+    "lights": "Pencahayaan",
+    "measures": "Pengukuran dan navigasi",
+    "music": "Musik",
+    "fun": "Hiburan",
+    "other": "Lainnya",
+    "star": "Favorit",
+    "sortingHelp": "Pilih kategori atau urutan daftar. Panah membalik urutan tanggal. Favorit, penggunaan terakhir, dan urutan hanya disimpan di peramban ini."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -1095,7 +1465,27 @@ const messages = {
     "updated": "Bản cập nhật sẽ có hiệu lực khi mở ứng dụng lần tới.",
     "updateFailed": "Không thể cập nhật. Hãy kiểm tra kết nối và thử lại.",
     "app20": "Cốc lắc xúc xắc",
-    "app21": "Ly nước"
+    "app21": "Ly nước",
+    "sortBy": "Sắp xếp theo",
+    "category": "Danh mục",
+    "modified": "Cập nhật gần nhất",
+    "created": "Ngày tạo",
+    "byName": "Tên",
+    "recent": "Dùng gần đây",
+    "favorites": "Ưu tiên yêu thích",
+    "oldFirst": "Cũ nhất trước",
+    "newFirst": "Mới nhất trước",
+    "timeTools": "Đồng hồ và hẹn giờ",
+    "mathTools": "Tính toán và học tập",
+    "typingTools": "Luyện gõ",
+    "writingTools": "Viết và giao tiếp",
+    "lights": "Chiếu sáng",
+    "measures": "Đo lường và định vị",
+    "music": "Âm nhạc",
+    "fun": "Giải trí",
+    "other": "Khác",
+    "star": "Yêu thích",
+    "sortingHelp": "Chọn chế độ phân loại hoặc sắp xếp. Nhấn mũi tên để đảo thứ tự ngày. Mục yêu thích, lần dùng gần đây và cách sắp xếp chỉ lưu trong trình duyệt này."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -1142,7 +1532,27 @@ const messages = {
     "updated": "เวอร์ชันใหม่จะมีผลเมื่อเปิดแอปครั้งถัดไป",
     "updateFailed": "อัปเดตไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
     "app20": "ถ้วยเขย่าลูกเต๋า",
-    "app21": "แก้วเครื่องดื่ม"
+    "app21": "แก้วเครื่องดื่ม",
+    "sortBy": "เรียงตาม",
+    "category": "หมวดหมู่",
+    "modified": "อัปเดตล่าสุด",
+    "created": "วันที่สร้าง",
+    "byName": "ชื่อ",
+    "recent": "ใช้ล่าสุด",
+    "favorites": "รายการโปรดก่อน",
+    "oldFirst": "เก่าก่อน",
+    "newFirst": "ใหม่ก่อน",
+    "timeTools": "นาฬิกาและตัวจับเวลา",
+    "mathTools": "การคำนวณและการเรียนรู้",
+    "typingTools": "ฝึกพิมพ์",
+    "writingTools": "การเขียนและการสื่อสาร",
+    "lights": "แสงสว่าง",
+    "measures": "การวัดและนำทาง",
+    "music": "ดนตรี",
+    "fun": "ความบันเทิง",
+    "other": "อื่น ๆ",
+    "star": "รายการโปรด",
+    "sortingHelp": "เลือกหมวดหมู่หรือวิธีเรียงรายการ กดลูกศรเพื่อกลับลำดับวันที่ รายการโปรด ประวัติการใช้ล่าสุด และวิธีเรียงจะเก็บไว้ในเบราว์เซอร์นี้เท่านั้น"
   }
 };
 
@@ -1165,6 +1575,193 @@ function detectLanguage(preferences, language) {
 if (typeof module !== 'undefined') module.exports = { messages, matchLanguage, detectLanguage };
 </script>
 <script>
+// Generated by tools/home.mjs from tools/directory-names.json.
+const homeNames = {
+  "en": "App directory",
+  "zh-TW": "應用程式清單",
+  "zh-CN": "应用程序列表",
+  "ja": "アプリ一覧",
+  "ko": "앱 목록",
+  "es": "Directorio de apps",
+  "pt": "Lista de apps",
+  "fr": "Répertoire d’apps",
+  "de": "App-Verzeichnis",
+  "it": "Elenco app",
+  "ru": "Каталог приложений",
+  "tr": "Uygulama listesi",
+  "ar": "دليل التطبيقات",
+  "hi": "ऐप सूची",
+  "bn": "অ্যাপ তালিকা",
+  "id": "Daftar aplikasi",
+  "vi": "Danh sách ứng dụng",
+  "th": "รายการแอป"
+};
+
+function updateInstallName(code) {
+  const name = homeNames[code];
+  document.title = name;
+  for (const meta of document.querySelectorAll('meta[name="apple-mobile-web-app-title"],meta[name="application-name"]')) {
+    meta.content = name;
+  }
+  const link = document.getElementById('installManifest');
+  if (!link || location.protocol === 'file:') return;
+  const url = code === 'en' ? './manifest.webmanifest' : './manifest-' + code + '.webmanifest';
+  if (link.getAttribute('href') !== url) link.setAttribute('href', url);
+}
+</script>
+<script>
+'use strict';
+
+// Standalone copy for each directory. No data or network dependency between sites.
+function directoryView(container, prefix, defaultMode) {
+  const sort = document.getElementById('sort');
+  const direction = document.getElementById('direction');
+  const modes = ['category','modified','created','byName','recent','favorites'];
+  const groups = {
+    timeTools: ['webClock','webTimer','webStopwatch','webSimpleStopwatch'],
+    mathTools: ['webCalculator','webMentalMath','webCounter'],
+    typingTools: ['typing-studio','typing-test-zh','typingTestEng'],
+    writingTools: ['webNotePaper','webScrollingText','big-text-board'],
+    lights: ['webNightLight','webFillLight','webLightbox'],
+    measures: ['webFindMe','webClinometer','webSoundMeter'],
+    music: ['webTempo','webTuner'],
+    fun: ['webDice','webDrinks'],
+    other: []
+  };
+  const order = Object.keys(groups);
+  const read = key => {
+    try { return localStorage.getItem(prefix + key); } catch { return null; }
+  };
+  const save = (key,value) => {
+    try { localStorage.setItem(prefix + key, value); } catch { /* in-memory fallback */ }
+  };
+  const saved = read('mode');
+  let mode = modes.includes(saved) ? saved : defaultMode;
+  let ascending = read('ascending') === 'true';
+  let items = [], labels, lang, visible;
+  const favorites = new Set();
+  const visits = new Map();
+  const headings = new Map();
+  for (const key of modes) sort.add(new Option('',key));
+
+  function decorate(item) {
+    const {id,row,star} = item;
+    item.category = order.find(key=>groups[key].includes(id)) || 'other';
+    if (read('star.'+id) === '1') favorites.add(id);
+    const date = Number(read('visit.'+id));
+    if (Number.isFinite(date) && date>0 && date<=Date.now()) visits.set(id,date);
+    star.textContent = favorites.has(id) ? '★' : '☆';
+    star.setAttribute('aria-pressed',String(favorites.has(id)));
+    star.onclick = () => {
+      if (favorites.has(id)) favorites.delete(id);
+      else favorites.add(id);
+      const on = favorites.has(id);
+      save('star.'+id,on?'1':'0');
+      star.textContent = on ? '★' : '☆';
+      star.setAttribute('aria-pressed',String(on));
+      if (mode === 'favorites') {
+        render();
+        star.focus({preventScroll:true});
+      }
+    };
+    function visit(event) {
+      if (!event.target.closest('a') || event.button > 1) return;
+      const now = Date.now();
+      visits.set(id, now);
+      save('visit.'+id, String(now));
+    }
+    row.addEventListener('click',visit);
+    row.addEventListener('auxclick',visit);
+  }
+
+  function filter() {
+    const counts = new Map();
+    let total = 0;
+    for (const item of items) {
+      item.row.hidden = !visible(item,labels[item.category]);
+      if (!item.row.hidden) {
+        total++;
+        counts.set(item.category,(counts.get(item.category)||0)+1);
+      }
+    }
+    for (const [key,h] of headings) {
+      h.hidden = !counts.has(key);
+      h.lastChild.textContent = counts.get(key) || 0;
+    }
+    return total;
+  }
+
+  function render() {
+    sort.value = mode;
+    const dated = mode === 'created' || mode === 'modified';
+    direction.hidden = !dated;
+    direction.textContent = ascending ? '↑' : '↓';
+    direction.title = labels[ascending?'oldFirst':'newFirst'];
+    direction.setAttribute('aria-label',direction.title);
+    const collator = new Intl.Collator(lang,{numeric:true,sensitivity:'base'});
+    const format = new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric',
+      hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    function compare(a,b) {
+      if (mode === 'category') return order.indexOf(a.category)-order.indexOf(b.category);
+      if (mode === 'byName') return collator.compare(a.name(),b.name());
+      if (mode === 'favorites') return Number(favorites.has(b.id))-Number(favorites.has(a.id));
+      if (mode === 'recent') return (visits.get(b.id)||0)-(visits.get(a.id)||0);
+      if (!a[mode] || !b[mode]) return Number(!!b[mode])-Number(!!a[mode]);
+      return (a[mode]-b[mode])*(ascending?1:-1);
+    }
+    const fragment = document.createDocumentFragment();
+    headings.clear();
+    for (const item of [...items].sort(compare)) {
+      const key = item.category;
+      if (mode === 'category' && !headings.has(key)) {
+        const h = document.createElement('h2');
+        h.className = 'group';
+        h.append(labels[key],document.createElement('span'));
+        headings.set(key,h);
+        fragment.append(h);
+      }
+      item.star.setAttribute('aria-label',labels.star+' · '+item.name());
+      const stamp = dated ? item[mode] : mode==='recent' ? visits.get(item.id) : 0;
+      item.date.hidden = !stamp;
+      item.date.textContent = stamp ? format.format(stamp) : '';
+      fragment.append(item.row);
+    }
+    container.replaceChildren(fragment);
+    filter();
+  }
+
+  sort.onchange = () => {
+    mode = sort.value;
+    save('mode',mode);
+    render();
+  };
+  direction.onclick = () => {
+    ascending = !ascending;
+    save('ascending',String(ascending));
+    render();
+  };
+  window.addEventListener('pageshow',event=>{
+    if (event.persisted && mode==='recent') render();
+  });
+  return {
+    setItems(list, matches) {
+      items = list;
+      visible = matches;
+      items.forEach(decorate);
+      if (labels) render();
+    },
+    translate(code,t) {
+      labels = t;
+      lang = code;
+      sort.setAttribute('aria-label',t.sortBy);
+      for (const option of sort.options) option.textContent = t[option.value];
+      render();
+    },
+    filter
+  };
+}
+</script>
+<script>
 'use strict';
 
 const el = id => document.getElementById(id);
@@ -1180,14 +1777,27 @@ for (const [code, text] of Object.entries(messages)) language.add(new Option(tex
 const query = el('query');
 const entries = [...document.querySelectorAll('.entry')];
 
+const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
+view.setItems(entries.map((entry,i) => {
+  const row = document.createElement('div');
+  row.className = 'listing';
+  const star = document.createElement('button');
+  star.className = 'star';
+  star.type = 'button';
+  const date = entry.querySelector('time');
+  const name = () => entry.querySelector('strong').textContent;
+  const id = new URL(entry.href).pathname.split('/')[1];
+  // Keep names in the document for the initial translation, before grouping.
+  entry.before(row);
+  row.append(star,entry);
+  return {row,star,id,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
+}), (item,group) => {
+  const text = [item.name(),messages.en['app'+item.i],item.entry.href,group,item.entry.querySelector('code').textContent];
+  return text.join(' ').toLowerCase().includes(query.value.trim().toLowerCase());
+});
+
 function filter() {
-  const needle = query.value.toLowerCase().trim();
-  let total = 0;
-  entries.forEach((entry,i) => {
-    const value = entry.textContent+' '+messages.en['app'+i]+' '+entry.href;
-    entry.hidden = !value.toLowerCase().includes(needle);
-    if (!entry.hidden) total++;
-  });
+  const total = view.filter();
   el('total').textContent = total;
   el('empty').hidden = !!total;
   el('reset').hidden = !query.value;
@@ -1200,14 +1810,15 @@ function translate() {
   const code = choice || detectLanguage(navigator.languages, navigator.language);
   const t = messages[code];
   document.documentElement.lang = code;
+  updateInstallName(code);
   document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
-  document.title = 'webApps · '+t.directory;
   query.placeholder = t.search;
   query.setAttribute('aria-label',t.search);
   language.options[0].textContent = t.auto;
   language.value = choice || 'auto';
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
+  view.translate(code,t);
   filter();
 }
 language.onchange = () => {

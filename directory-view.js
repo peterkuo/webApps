@@ -1,0 +1,150 @@
+'use strict';
+
+// Standalone copy for each directory. No data or network dependency between sites.
+function directoryView(container, prefix, defaultMode) {
+  const sort = document.getElementById('sort');
+  const direction = document.getElementById('direction');
+  const modes = ['category','modified','created','byName','recent','favorites'];
+  const groups = {
+    timeTools: ['webClock','webTimer','webStopwatch','webSimpleStopwatch'],
+    mathTools: ['webCalculator','webMentalMath','webCounter'],
+    typingTools: ['typing-studio','typing-test-zh','typingTestEng'],
+    writingTools: ['webNotePaper','webScrollingText','big-text-board'],
+    lights: ['webNightLight','webFillLight','webLightbox'],
+    measures: ['webFindMe','webClinometer','webSoundMeter'],
+    music: ['webTempo','webTuner'],
+    fun: ['webDice','webDrinks'],
+    other: []
+  };
+  const order = Object.keys(groups);
+  const read = key => {
+    try { return localStorage.getItem(prefix + key); } catch { return null; }
+  };
+  const save = (key,value) => {
+    try { localStorage.setItem(prefix + key, value); } catch { /* in-memory fallback */ }
+  };
+  const saved = read('mode');
+  let mode = modes.includes(saved) ? saved : defaultMode;
+  let ascending = read('ascending') === 'true';
+  let items = [], labels, lang, visible;
+  const favorites = new Set();
+  const visits = new Map();
+  const headings = new Map();
+  for (const key of modes) sort.add(new Option('',key));
+
+  function decorate(item) {
+    const {id,row,star} = item;
+    item.category = order.find(key=>groups[key].includes(id)) || 'other';
+    if (read('star.'+id) === '1') favorites.add(id);
+    const date = Number(read('visit.'+id));
+    if (Number.isFinite(date) && date>0 && date<=Date.now()) visits.set(id,date);
+    star.textContent = favorites.has(id) ? '★' : '☆';
+    star.setAttribute('aria-pressed',String(favorites.has(id)));
+    star.onclick = () => {
+      if (favorites.has(id)) favorites.delete(id);
+      else favorites.add(id);
+      const on = favorites.has(id);
+      save('star.'+id,on?'1':'0');
+      star.textContent = on ? '★' : '☆';
+      star.setAttribute('aria-pressed',String(on));
+      if (mode === 'favorites') {
+        render();
+        star.focus({preventScroll:true});
+      }
+    };
+    function visit(event) {
+      if (!event.target.closest('a') || event.button > 1) return;
+      const now = Date.now();
+      visits.set(id, now);
+      save('visit.'+id, String(now));
+    }
+    row.addEventListener('click',visit);
+    row.addEventListener('auxclick',visit);
+  }
+
+  function filter() {
+    const counts = new Map();
+    let total = 0;
+    for (const item of items) {
+      item.row.hidden = !visible(item,labels[item.category]);
+      if (!item.row.hidden) {
+        total++;
+        counts.set(item.category,(counts.get(item.category)||0)+1);
+      }
+    }
+    for (const [key,h] of headings) {
+      h.hidden = !counts.has(key);
+      h.lastChild.textContent = counts.get(key) || 0;
+    }
+    return total;
+  }
+
+  function render() {
+    sort.value = mode;
+    const dated = mode === 'created' || mode === 'modified';
+    direction.hidden = !dated;
+    direction.textContent = ascending ? '↑' : '↓';
+    direction.title = labels[ascending?'oldFirst':'newFirst'];
+    direction.setAttribute('aria-label',direction.title);
+    const collator = new Intl.Collator(lang,{numeric:true,sensitivity:'base'});
+    const format = new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric',
+      hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    function compare(a,b) {
+      if (mode === 'category') return order.indexOf(a.category)-order.indexOf(b.category);
+      if (mode === 'byName') return collator.compare(a.name(),b.name());
+      if (mode === 'favorites') return Number(favorites.has(b.id))-Number(favorites.has(a.id));
+      if (mode === 'recent') return (visits.get(b.id)||0)-(visits.get(a.id)||0);
+      if (!a[mode] || !b[mode]) return Number(!!b[mode])-Number(!!a[mode]);
+      return (a[mode]-b[mode])*(ascending?1:-1);
+    }
+    const fragment = document.createDocumentFragment();
+    headings.clear();
+    for (const item of [...items].sort(compare)) {
+      const key = item.category;
+      if (mode === 'category' && !headings.has(key)) {
+        const h = document.createElement('h2');
+        h.className = 'group';
+        h.append(labels[key],document.createElement('span'));
+        headings.set(key,h);
+        fragment.append(h);
+      }
+      item.star.setAttribute('aria-label',labels.star+' · '+item.name());
+      const stamp = dated ? item[mode] : mode==='recent' ? visits.get(item.id) : 0;
+      item.date.hidden = !stamp;
+      item.date.textContent = stamp ? format.format(stamp) : '';
+      fragment.append(item.row);
+    }
+    container.replaceChildren(fragment);
+    filter();
+  }
+
+  sort.onchange = () => {
+    mode = sort.value;
+    save('mode',mode);
+    render();
+  };
+  direction.onclick = () => {
+    ascending = !ascending;
+    save('ascending',String(ascending));
+    render();
+  };
+  window.addEventListener('pageshow',event=>{
+    if (event.persisted && mode==='recent') render();
+  });
+  return {
+    setItems(list, matches) {
+      items = list;
+      visible = matches;
+      items.forEach(decorate);
+      if (labels) render();
+    },
+    translate(code,t) {
+      labels = t;
+      lang = code;
+      sort.setAttribute('aria-label',t.sortBy);
+      for (const option of sort.options) option.textContent = t[option.value];
+      render();
+    },
+    filter
+  };
+}
