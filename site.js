@@ -91,6 +91,8 @@ function displayRelease(label) {
 
 async function publishedVersion(entry) {
   const url = new URL(entry.href);
+  url.search = '';
+  url.hash = '';
   if (url.origin !== 'https://peterkuo.github.io' || !/^\/[\w-]+\/$/.test(url.pathname)) throw Error('Unexpected site');
   const controller = new AbortController();
   const timeout = setTimeout(()=>controller.abort(),25000);

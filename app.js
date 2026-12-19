@@ -54,6 +54,11 @@ function translate() {
   language.value = choice || 'auto';
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
+  for (const entry of entries) {
+    const link = new URL(entry.href);
+    link.searchParams.set('lang',code);
+    entry.setAttribute('href',link.href);
+  }
   view.translate(code,t);
   filter();
 }

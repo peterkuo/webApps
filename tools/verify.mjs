@@ -210,9 +210,12 @@ test('directory snapshots and live checks show at least three digits for integer
   runInNewContext(site.slice(site.indexOf('function displayRelease'),site.indexOf('const inspect =')),context);
   for(const [raw,expected] of [['v1','v001'],['v22','v022'],['v022','v022'],['v1000','v1000'],['v1.2','v1.2']]){
     for(const id of ['big-text-board','webDemo']){
-      context.fetch=async()=>new Response(id==='webDemo'?"const RELEASE = '"+raw+"';":"const APP_VERSION = '"+raw+"';");
+      context.fetch=async url=>{
+        assert.equal(url,'https://peterkuo.github.io/'+id+'/'+(id==='webDemo'?'version.js':''));
+        return new Response(id==='webDemo'?"const RELEASE = '"+raw+"';":"const APP_VERSION = '"+raw+"';");
+      };
       if(id==='webDemo'&&raw.includes('.'))continue;
-      assert.equal(await context.publishedVersion({href:'https://peterkuo.github.io/'+id+'/'}),expected);
+      assert.equal(await context.publishedVersion({href:'https://peterkuo.github.io/'+id+'/?lang=zh-TW'}),expected);
     }
   }
 });
