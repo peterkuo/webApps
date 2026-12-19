@@ -69,7 +69,7 @@ test('cache and home screen assets are local', () => {
   for (const icon of manifest.icons) assert.ok(files.has(icon.src), icon.src);
 });
 
-test('Help distinguishes manual website updates from fixed offline files', () => {
+test('Help distinguishes automatic directory updates from fixed offline files', () => {
   const page = read('index.html');
   const file = read('offline.html');
   assert.match(page, /id="update".*data-text="checkUpdate"/);
@@ -80,6 +80,7 @@ test('Help distinguishes manual website updates from fixed offline files', () =>
     for (const key of ['checking','latest','updated','updateFailed','checkUpdate']) assert.ok(t[key]?.trim());
     assert.ok(t.updates.includes('HTML') && t.fixedVersion.includes('HTML'));
   }
+  assert.match(messages['zh-TW'].updates,/目錄會自動更新/);
   assert.equal(messages['zh-TW'].checkUpdate,'檢查更新並安裝');
   assert.match(page, /<dialog\b(?:(?!<\/dialog>)[\s\S])*id="update"/);
   assert.match(messages['zh-TW'].fixedVersion, /即使連網也不會自動更新/);
@@ -94,7 +95,7 @@ test('a download keeps the blank HTML for the displayed release', async () => {
       document:{getElementById:()=>link,addEventListener(){}},
       window:{caches:{}}, navigator:{serviceWorker:{ready:Promise.resolve({scope:'https://example.org/app/'})}},
       caches:{match:async (url, options) => {
-        assert.equal(options.cacheName, 'webapp:https://example.org/app/:manual');
+        assert.equal(options.cacheName, 'webapp:https://example.org/app/:directory');
         return new Response(match ? file : file.replace(read('version.js').trim(), "const RELEASE = 'other';"));
       }},
       URL:{createObjectURL(blob) { urls.push(blob); return 'blob:snapshot'; }}
@@ -105,7 +106,7 @@ test('a download keeps the blank HTML for the displayed release', async () => {
   }
 });
 
-test('opening and worker replacement keep the installed release until a manual request', async () => {
+test('automatic checks batch updates and failed downloads keep the installed directory', async () => {
   const events = {}, calls = [], replies = [];
   let online = 2, installed = 2;
   const version = n => new Response("const RELEASE = 'v00" + n + "';");
@@ -139,26 +140,60 @@ test('opening and worker replacement keep the installed release until a manual r
   assert.equal(installed,3);
 });
 
-test('only a click checks for updates and work in progress prevents a reload', async () => {
-  for (const busy of [false,true]) {
-    let checks = 0, reloads = 0;
-    const elements = {update:{}, updateStatus:{dataset:{}}, language:{addEventListener(){}},
-      query:{value:busy?'clock':''}, inspect:{disabled:false}};
-    const document = {documentElement:{lang:'en'}, visibilityState:'visible',
-      getElementById:id => elements[id], querySelector:() => ({open:true})};
-    const active = {postMessage(message,[port]) {
-      assert.equal(message,'check-and-update');
-      checks++;
-      port.postMessage(10);
-    }};
-    const navigator = {serviceWorker:{register:async () => ({}), ready:Promise.resolve({active})}};
-    runInNewContext(read('site.js'), {document, navigator, messages, RELEASE:'v009',
-      matchLanguage:() => null, URLSearchParams, MessageChannel, setTimeout, clearTimeout,
-      location:{protocol:'https:', search:'', reload:() => reloads++}});
-    assert.equal(checks,0);
-    await elements.update.onclick();
-    assert.equal(checks,1);
-    assert.equal(reloads,busy ? 0 : 1);
-    assert.equal(elements.updateStatus.textContent,messages.en.updated);
-  }
+test('the directory refreshes on opening, foreground and reconnect, preserving a search', async () => {
+  let version = 9, checks = 0, reloads = 0;
+  const handlers = {};
+  const listen = (type,fn)=>{ handlers[type] = fn; };
+  const saved = new Map();
+  const elements = {update:{}, updateStatus:{dataset:{}}, language:{addEventListener:listen},
+    reset:{addEventListener:listen},query:{value:'心算',addEventListener:listen},
+    inspect:{disabled:false,addEventListener:listen}};
+  const dialog = {open:false,addEventListener:listen};
+  const document = {documentElement:{lang:'en'}, visibilityState:'visible',addEventListener:listen,
+    getElementById:id => elements[id], querySelector:selector=>selector==='dialog'?dialog:{}};
+  const active = {postMessage(message,[port]) {
+    assert.equal(message,'check-and-update');
+    checks++;
+    port.postMessage(version);
+  }};
+  const navigator = {serviceWorker:{register:async () => ({}), ready:Promise.resolve({active})}};
+  runInNewContext(read('site.js'), {document, navigator, messages, RELEASE:'v009',
+    window:{addEventListener:listen}, sessionStorage:{getItem:()=>null,setItem:(k,v)=>saved.set(k,v)},
+    matchLanguage:() => null, URLSearchParams, MessageChannel, setTimeout, clearTimeout,
+    location:{protocol:'https:', search:'', reload:() => reloads++}});
+  await handlers.pageshow();
+  document.visibilityState = 'hidden';
+  await handlers.visibilitychange();
+  assert.equal(checks,1);
+  document.visibilityState = 'visible';
+  version = null; // Interrupted download
+  await handlers.visibilitychange();
+  assert.equal(checks,2);
+  assert.equal(reloads,0);
+  version = 10;
+  elements.inspect.disabled = true;
+  await handlers.online();
+  assert.equal(checks,3);
+  assert.equal(reloads,0);
+  elements.inspect.disabled = false;
+  handlers['versions-checked']();
+  assert.equal(saved.get('webApps.pendingSearch'),'心算');
+  assert.equal(reloads,1);
+});
+
+test('migration replaces only the old directory cache and refreshes only directory windows', async () => {
+  const scope = 'https://example.org/webApps/';
+  const old = 'webapp:'+scope+':manual', other='webapp:https://example.org/webClock/:manual';
+  const removed=[],opened=[],events={};
+  const pages=[scope+'?lang=ja',scope+'index.html',scope+'offline.html','https://example.org/webClock/'];
+  const self={registration:{scope},addEventListener:(t,f)=>events[t]=f,clients:{
+    claim(){}, matchAll:async()=>pages.map(url=>({url,navigate:async target=>opened.push(target)}))
+  }};
+  const caches={keys:async()=>[old,other,'webapp:'+scope+':directory'],delete:async key=>removed.push(key)};
+  runInNewContext(read('sw.js'),{self,caches});
+  let done;
+  events.activate({waitUntil:p=>done=p});
+  await done;
+  assert.deepEqual(removed,[old]);
+  assert.deepEqual(opened,pages.slice(0,2));
 });

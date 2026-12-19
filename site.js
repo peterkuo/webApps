@@ -1,9 +1,5 @@
 'use strict';
 
-function canApplyUpdate() {
-  return !document.getElementById('query').value && !document.getElementById('inspect').disabled;
-}
-
 const canonical = document.querySelector('link[rel="canonical"]');
 const home = canonical.href;
 const requested = matchLanguage(new URLSearchParams(location.search).get('lang'));
@@ -13,20 +9,42 @@ document.getElementById('language').addEventListener('change', () => { canonical
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   const button = document.getElementById('update');
   const status = document.getElementById('updateStatus');
+  const search = document.getElementById('query');
   const workers = navigator.serviceWorker;
-  workers.register('./sw.js', {updateViaCache:'none'})
-    .catch(error => console.warn('Offline cache unavailable', error));
+  const restoreKey = 'webApps.pendingSearch';
+  let readyToReload = false;
+  let reloading = false;
+  try {
+    const saved = sessionStorage.getItem(restoreKey);
+    if (saved !== null) {
+      sessionStorage.removeItem(restoreKey);
+      search.value = saved;
+      filter();
+    }
+  } catch { /* Browsers may disable tab storage. */ }
+
+  function applyUpdate() {
+    if (!readyToReload || reloading || document.visibilityState !== 'visible' ||
+        document.getElementById('inspect').disabled || document.querySelector('dialog').open) return;
+    try {
+      if (search.value) sessionStorage.setItem(restoreKey, search.value);
+    } catch {
+      if (search.value) return; // Wait for the search to end rather than losing it.
+    }
+    reloading = true;
+    location.reload();
+  }
 
   function report(key) {
     status.dataset.text = key;
     status.textContent = messages[document.documentElement.lang][key];
   }
 
-  button.hidden = false;
-  button.onclick = async () => {
-    if (button.disabled) return;
+  async function check(manual = false) {
+    if (readyToReload) return applyUpdate();
+    if (button.disabled || (!manual && document.visibilityState !== 'visible')) return;
     button.disabled = true;
-    report('checking');
+    if (manual) report('checking');
     const channel = new MessageChannel();
     let timer;
     try {
@@ -38,21 +56,32 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
         }).catch(reject);
       });
       if (!Number.isInteger(version)) throw Error('Update unavailable');
-      if (version <= Number(RELEASE.slice(1))) report('latest');
-      else {
+      readyToReload = version > Number(RELEASE.slice(1));
+      if (readyToReload) {
         report('updated');
-        // Only reload while the person who requested the update is still here.
-        if (document.visibilityState === 'visible' && document.querySelector('dialog').open &&
-            canApplyUpdate()) location.reload();
-      }
+        applyUpdate();
+      } else if (manual) report('latest');
     } catch {
-      report('updateFailed');
+      if (manual) report('updateFailed');
     } finally {
       clearTimeout(timer);
       channel.port1.close();
       button.disabled = false;
     }
-  };
+  }
+
+  workers.register('./sw.js', {updateViaCache:'none'})
+    .catch(error => console.warn('Offline cache unavailable', error));
+  button.hidden = false;
+  button.onclick = () => check(true);
+  // Check only this directory. Looking up linked apps still requires a click.
+  window.addEventListener('pageshow', () => check());
+  window.addEventListener('online', () => check());
+  document.addEventListener('visibilitychange', () => check());
+  document.querySelector('dialog').addEventListener('close', applyUpdate);
+  search.addEventListener('input', applyUpdate);
+  document.getElementById('reset').addEventListener('click', applyUpdate);
+  document.getElementById('inspect').addEventListener('versions-checked', applyUpdate);
 }
 
 // A user-requested check reads public text only. It never installs an app.
@@ -123,4 +152,5 @@ inspect.onclick = async () => {
   stamp.textContent=failed ? '⚠ '+failed+' / '+document.querySelectorAll('.entry').length :
     '✓ '+new Date().toLocaleString(lang,{dateStyle:'short',timeStyle:'short'});
   inspect.disabled=false;
+  inspect.dispatchEvent(new Event('versions-checked'));
 };

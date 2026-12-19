@@ -6,11 +6,11 @@ Search 20 browser tools for iPhone, iPad, Android phones and tablets, and deskto
 
 - Search by name or URL. Choose your language in the header or follow a link such as [繁體中文](https://peterkuo.github.io/webApps/?lang=zh-TW). Automatic mode follows the primary browser language and falls back to English.
 - **Check versions** reads published files without installing any app. The initial labels are a dated snapshot. A leading # identifies content on sites without version numbers. An em dash indicates a failed check. A previously cached app on your device may have an older version.
-- Use **? → Check for updates and install** to update this directory. Cached copies stay on the installed release until you request an update. If a search is active, the new version takes effect the next time you open the app. Clearing site data may load a newer release.
+- The website and Home Screen directory automatically check for new listings on opening, returning to the foreground and reconnecting. An update keeps the current search and language. When offline, you can still browse the last complete copy. Use **? → Check for updates and install** for an immediate check. Linked tools keep their own manual update controls.
 - On iPhone or iPad, open in Safari and choose Share → Add to Home Screen. On Android phones and tablets, use Chrome → ⋮ → Install or Add to Home screen. Launch once online to cache the directory.
-- Use **Ctrl+S**, **⌘S** or **? → Download offline HTML** to keep a standalone copy before updating. Search and browse it offline in a browser with JavaScript enabled. Download a new file to get a newer release. Opening linked sites and checking versions require connectivity.
+- Use **Ctrl+S**, **⌘S** or **? → Download offline HTML** to keep a standalone snapshot. Search and browse it offline in a browser with JavaScript enabled. Download a new file to get a newer release. Opening linked sites and checking versions require connectivity.
 
-Only language preferences are saved by the directory. Searches stay on the device. There are no analytics scripts. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) logs IP addresses for security. Linked sites have their own privacy practices.
+The directory stores the language preference locally. It temporarily saves your search in the current tab while applying an update. Searches stay on the device. There are no analytics scripts. [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) logs IP addresses for security. Linked sites have their own privacy practices.
 
 ## All apps
 

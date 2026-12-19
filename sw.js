@@ -1,6 +1,6 @@
-// Browser worker checks must never change the user's installed app release.
+// Only the directory refreshes automatically. Linked tools have separate scopes.
 const prefix = 'webapp:' + self.registration.scope + ':';
-const installed = prefix + 'manual';
+const installed = prefix + 'directory';
 const files = [
   './', './index.html', './style.css', './app.js', './manifest.webmanifest',
   './version.js', './locales.js', './site.js', './download.js', './offline.html', './LICENSE',
@@ -27,9 +27,26 @@ self.addEventListener('install', event => {
 });
 
 self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(
-    keys.filter(key => key.startsWith(prefix) && key !== installed).map(key => caches.delete(key))
-  )).then(() => self.clients.claim()));
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    const migrating = keys.includes(prefix + 'manual');
+    await self.clients.claim();
+    await Promise.all(keys.filter(key => key.startsWith(prefix) && key !== installed)
+      .map(key => caches.delete(key)));
+    // Legacy directory pages have no auto-check code. Move them to the new
+    // shell once, after the complete bundle is cached. Never navigate a tool.
+    if (migrating) {
+      const pages = await self.clients.matchAll({type:'window'});
+      const root = self.registration.scope;
+      // A navigation can only finish after activation releases the fetch queue.
+      for (const page of pages) {
+        const url = page.url.split(/[?#]/)[0];
+        if (url === root || url === root + 'index.html') {
+          page.navigate(page.url).catch(() => {});
+        }
+      }
+    }
+  })());
 });
 
 async function checkAndUpdate() {
@@ -41,7 +58,7 @@ async function checkAndUpdate() {
   return versionOf(await cache.match('./version.js'));
 }
 
-// Multiple tabs can share a manual check. Opening or resuming never starts one.
+// Multiple tabs share one directory check.
 let pending;
 self.addEventListener('message', event => {
   const port = event.ports[0];
