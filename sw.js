@@ -75,10 +75,24 @@ self.addEventListener('message', event => {
   event.waitUntil(pending.then(n => port.postMessage(n), () => port.postMessage(null)));
 });
 
+// Only a page that uses the history menu requests this script. Repair the
+// missing entry in its own cache, without installing a different release.
+async function fetchHistoryScript(cache) {
+  const response = await fetch('./versions.js', {cache:'no-store'});
+  if (response.status === 200 && !response.redirected &&
+      /^(text|application)\/(java|ecma)script\b/i.test(response.headers.get('Content-Type'))) {
+    try { await cache.put('./versions.js', response.clone()); }
+    catch { /* A full cache must not prevent online use. */ }
+  }
+  return response;
+}
+
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET' || !event.request.url.startsWith(self.registration.scope)) return;
   event.respondWith(caches.open(installed).then(async cache => {
     const hit = await cache.match(event.request, {ignoreSearch:true});
+    if (!hit && event.request.url.split('?')[0] === self.registration.scope+'versions.js')
+      return fetchHistoryScript(cache);
     if (!hit) return fetch(event.request);
     // A soft reload can reuse scripts from the renderer even after Cache Storage changed.
     if (!['script','style'].includes(event.request.destination)) return hit;

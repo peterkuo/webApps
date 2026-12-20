@@ -7,6 +7,34 @@ import { createRequire } from 'node:module';
 import { runInNewContext } from 'node:vm';
 import { offlineHTML } from './offline.mjs';
 
+test('a history script miss fills only the requesting cache and never stores an error page', async () => {
+  const scope='https://example.test/webApps/', events={}, writes=[], requests=[];
+  const self={registration:{scope},addEventListener:(type,handler)=>{events[type]=handler}};
+  let type='text/html';
+  const caches={match:async()=>undefined,open:async name=>({
+    match:async()=>undefined,
+    put:async(path,response)=>writes.push([name,path,await response.text()])
+  })};
+  runInNewContext(read('sw.js'), {self,caches,URL,Response,fetch:async url=>{
+    requests.push(url);
+    return new Response('script',{headers:{'Content-Type':type}});
+  }});
+  async function requestMenu() {
+    let work;
+    const request=new Request(scope+'versions.js');
+    events.fetch({request,respondWith:p=>{work=p}});
+    assert.equal(await (await work).text(),'script');
+  }
+  await requestMenu();
+  assert.deepEqual(writes,[]);
+  type='application/javascript; charset=utf-8';
+  await requestMenu();
+  assert.deepEqual(writes,[
+    ['webapp:'+scope+':directory','./versions.js','script']
+  ]);
+  assert.deepEqual(requests,Array(2).fill('./versions.js'));
+});
+
 const { messages, detectLanguage } = createRequire(import.meta.url)('../locales.js');
 const read = file => readFileSync(file,'utf8').replaceAll('\r\n','\n');
 
