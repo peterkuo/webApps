@@ -116,7 +116,7 @@ test('Help distinguishes automatic directory updates from fixed offline files', 
   const page = read('index.html');
   const file = read('offline.html');
   assert.match(page, /id="update".*data-text="checkUpdate"/);
-  assert.match(page, /id="offline"[\s\S]*data-text="updates"[\s\S]*data-text="fixedVersion"/);
+  assert.match(page, /id="update"[\s\S]*?data-text="updates"[\s\S]*?id="offline"[\s\S]*?data-text="downloadHelp"/);
   assert.match(file, /data-text="fixedVersion"/);
   assert.doesNotMatch(file, /data-text="updates"|serviceWorker|location\.reload|id="offline"|id="update"|\bfetch\(/);
   for (const t of Object.values(messages)) {
