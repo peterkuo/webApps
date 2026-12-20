@@ -128,7 +128,7 @@ async function publishedVersion(entry) {
   }
   try {
     const id = url.pathname.split('/')[1];
-    if (/^web/.test(id)) {
+    if (/^web/.test(id) || entry.querySelector('[data-version-file]')) {
       const file = await read('version.js');
       const match = file.match(/\bRELEASE\s*=\s*['"](v\d+)['"]/);
       if (!match) throw Error('Missing version');

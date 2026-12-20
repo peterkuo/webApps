@@ -61,11 +61,11 @@ test('one portable file with same version and full license', () => {
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
-test('23 public destinations are unique and equally accessible offline', () => {
+test('24 public destinations are unique and equally accessible offline', () => {
   const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)].map(m=>m[1]);
   const links=paths('index.html');
-  assert.equal(links.length,23);
-  assert.equal(new Set(links).size,23);
+  assert.equal(links.length,24);
+  assert.equal(new Set(links).size,24);
   for (const link of links) assert.ok(read('README.md').includes('('+link+')'), link);
   for (const url of links) assert.match(url,/^https:\/\/peterkuo\.github\.io\/[\w-]+\/$/);
   assert.deepEqual(paths('offline.html'),links);
@@ -295,13 +295,20 @@ test('directory snapshots and live checks show at least three digits for integer
   const context={URL,AbortController,setTimeout,clearTimeout};
   runInNewContext(site.slice(site.indexOf('function displayRelease'),site.indexOf('const inspect =')),context);
   for(const [raw,expected] of [['v1','v001'],['v22','v022'],['v022','v022'],['v1000','v1000'],['v1.2','v1.2']]){
-    for(const id of ['big-text-board','webDemo']){
+    for(const id of ['big-text-board','webDemo','LuckyTop']){
+      const hasFile=id==='webDemo'||id==='LuckyTop';
       context.fetch=async url=>{
-        assert.equal(url,'https://peterkuo.github.io/'+id+'/'+(id==='webDemo'?'version.js':''));
-        return new Response(id==='webDemo'?"const RELEASE = '"+raw+"';":"const APP_VERSION = '"+raw+"';");
+        assert.equal(url,'https://peterkuo.github.io/'+id+'/'+(hasFile?'version.js':''));
+        return new Response(hasFile?"const RELEASE = '"+raw+"';":"const APP_VERSION = '"+raw+"';");
       };
-      if(id==='webDemo'&&raw.includes('.'))continue;
-      assert.equal(await context.publishedVersion({href:'https://peterkuo.github.io/'+id+'/?lang=zh-TW'}),expected);
+      if(hasFile&&raw.includes('.'))continue;
+      assert.equal(await context.publishedVersion({
+        href:'https://peterkuo.github.io/'+id+'/?lang=zh-TW',
+        querySelector(selector){
+          assert.equal(selector,'[data-version-file]');
+          return id==='LuckyTop' ? {} : null;
+        }
+      }),expected);
     }
   }
 });

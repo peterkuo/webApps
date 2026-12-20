@@ -51,7 +51,7 @@ function directoryView(container, prefix, defaultMode) {
     lights: ['webNightLight','webFillLight','webLightbox'],
     measures: ['webFindMe','webClinometer','webSoundMeter'],
     music: ['webTempo','webTuner'],
-    fun: ['webDice','webDrinks'],
+    fun: ['webDice','webDrinks','LuckyTop'],
     other: []
   };
   const order = Object.keys(groups);
