@@ -1,0 +1,2280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; base-uri 'none'; form-action 'none'">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="TaiOne">
+  <meta name="theme-color" content="#f3f6f3">
+  <meta name="description" content="Open a clock, calculator, timer, notepad, metronome and more in your browser. Search 23 web apps for phones, tablets and desktops.">
+  <title>webApps · App directory</title>
+  <meta name="apple-mobile-web-app-title" content="App directory">
+  <meta name="application-name" content="App directory">
+  <meta name="robots" content="noindex">
+  <style>
+/* Keep controls clear of the status bar and the translucent upper edge. */
+:root {
+  --clear-top: calc(env(safe-area-inset-top, 0px) + 16px);
+}
+@supports (height: 1svh) {
+  :root { --clear-top: calc(env(safe-area-inset-top, 0px) + clamp(12px, 3.5svh, 32px)) }
+}
+*{box-sizing:border-box}
+:root{font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#162f29;background:#f3f6f3;--line:#dbe4df;--muted:#586c63;--green:#126553}
+body{margin:0;padding:calc(22px + var(--clear-top)) max(16px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+main{max-width:1130px;margin:auto}
+h1,h2,p{margin:0}
+button,input,select,a{touch-action:manipulation;color:inherit;font:inherit}
+button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #138970;outline-offset:2px}
+header,.heading,.tools,button,label,form,.info,#offline{display:flex;align-items:center;gap:10px}
+header b{font-weight:720;font-size:19px;letter-spacing:-.04em}
+#version{font-size:12px;color:var(--muted);margin-inline-end:auto}
+select,button,label,#offline{min-height:46px;border:1px solid #d3dfd8;border-radius:13px;background:#fff;padding:8px 14px;font-weight:600;font-size:14px;justify-content:center}
+select{width:min(37vw,160px);padding:7px}
+button:disabled{opacity:.8;cursor:wait}
+#help,#close{font-size:20px;min-width:44px;padding:0;border-radius:50%;height:44px;min-height:44px}
+.heading{margin:24px 0 18px;gap:14px}
+h1{font-size:clamp(27px,4vw,37px);letter-spacing:-.035em;line-height:1.24}
+#total{border-radius:18px;font-size:14px;min-width:37px;text-align:center;font-weight:700;color:var(--green);background:#dceee4;padding:4px 10px;font-variant-numeric:tabular-nums}
+.tools{position:relative}
+label{flex:1;min-width:0;padding:0 14px;height:50px;color:var(--muted)}
+label:focus-within{box-shadow:0 0 0 2px var(--green)}
+input{flex:1;min-width:0;outline:none!important;background:none;border:none;color:#162f29;font-size:16px;font-weight:400}
+input::placeholder{color:#687970}
+input::-webkit-search-cancel-button{display:none}
+#reset{background:transparent;border:0;color:var(--green);padding:4px 8px;overflow-wrap:anywhere}
+.tools svg,.entry svg{stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;width:20px;height:20px;flex:none}
+#inspect,#update{background:#164e40;color:white;border:none;min-height:50px}
+#inspect{max-width:46%;line-height:1.3;gap:8px}
+.info{justify-content:space-between;min-height:42px;padding:4px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+#stamp{text-align:end}
+.ordering{display:flex;align-items:center;gap:6px;margin-inline-start:auto;min-width:0}
+#sort{width:auto;max-width:100%;min-width:0;color:var(--green);padding-inline:12px;min-height:46px}
+#direction{font-size:20px;line-height:1;min-width:44px;padding:0;color:var(--green)}
+nav{display:flex;flex-direction:column}
+.group{display:flex;align-items:center;gap:10px;padding:20px 4px 8px;font-size:16px;color:var(--green)}
+.group:first-child{padding-top:4px}
+.group span{font-size:13px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.listing{display:flex;align-items:center;background:white;border:1px solid var(--line);border-radius:14px;margin-bottom:6px}
+.star{min-width:44px;min-height:48px;font:24px/1 system-ui;padding:0;border:0;background:transparent;color:#65796f;margin-inline-start:4px}
+.star[aria-pressed=true]{color:#a35e09}
+.entry{flex:1;min-width:0;padding-block:12px;padding-inline:0 16px;text-decoration:none;display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr) auto auto;align-items:center;gap:6px 12px;border-radius:12px}
+.entry .tile{width:42px;height:42px;border-radius:13px;padding:9px;stroke-width:1.65}
+.forest .tile{color:#196951;background:#def1e8}
+.rust .tile{color:#ab4a2c;background:#ffeadf}
+.blue .tile{color:#306697;background:#e2f0fa}
+.gold .tile{color:#986118;background:#fff1ce}
+.violet .tile{color:#705295;background:#eee8fc}
+.night .tile{color:#485189;background:#e5eafb}
+.name{display:contents}
+.name strong{font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.name small{font-size:13px;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
+.entry code{grid-column:4;grid-row:1;font:500 13px/1.5 ui-monospace,Consolas,monospace;color:#3b6457}
+.entry .arrow{grid-column:5;grid-row:1;width:16px;height:18px;color:var(--green)}
+.entry time{grid-column:2;grid-row:2;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.entry.failed code{color:#9e4218}
+.entry:active{background:#f2faf6}
+@media(hover:hover){.entry:hover,label:hover,button:hover,select:hover{border-color:#7fa898}.entry:hover{background:#f2faf6}}
+.hint,#empty{font-size:14px;color:var(--muted);padding:18px 4px;line-height:1.75}
+#empty{text-align:center;margin:42px auto}
+dialog{border:0;border-radius:22px;max-height:80dvh;width:min(93vw,520px);padding:0 22px 22px;color:inherit;overflow-wrap:anywhere}
+dialog::backdrop{background:#13282270}
+form{position:sticky;top:0;padding:15px 0;background:#fff;justify-content:space-between}
+h2{font-size:21px}
+h3{font-size:16px;margin:20px 0 4px}
+dialog p,footer a{font-size:15px;line-height:1.65;margin-bottom:14px;color:#41554c}
+#update,#offline{width:100%;margin:8px auto;flex-wrap:wrap;text-align:center}
+#offline{color:var(--green);text-decoration:none}
+#updateStatus{display:block;text-align:center;color:var(--green);font-size:14px}
+footer{padding-top:16px;margin-top:20px;border-top:1px solid var(--line)}
+pre{white-space:pre-wrap;font-size:12px}
+@media(max-width:1100px){
+ .entry{grid-template-columns:auto minmax(0,1fr) auto auto;padding-block:12px;gap:3px 8px}
+ .entry .tile{grid-row:1/3}
+ .name strong{min-width:0}
+ .name small,.entry time{grid-column:2/-1;grid-row:2}
+ .entry:has(time:not([hidden])) small{display:none}
+ .entry code{grid-column:3}
+ .entry .arrow{grid-column:4}
+}
+@media(max-width:960px){
+ body{padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
+ header{gap:7px}
+ .heading{margin:18px 0 14px}
+ .tools{gap:8px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto)}
+ .tools label{grid-column:1/-1;grid-row:1;height:46px;padding:0 10px;gap:6px}
+ .ordering{margin:0;grid-column:1;grid-row:2}
+ #sort{flex:1}
+ #inspect{grid-column:2;grid-row:2;max-width:42vw;min-height:46px;padding:6px 10px;overflow-wrap:anywhere}
+ #inspect svg{display:none}
+ #reset{display:none}
+ input::-webkit-search-cancel-button{display:block}
+ .entry{padding-inline-end:10px}
+ .star{margin:0}
+ .entry .tile{width:36px;height:36px;padding:8px;border-radius:11px}
+}
+@media(max-width:360px){
+ header{gap:5px}header b{font-size:16px}header svg{width:20px}
+ #language{max-width:32vw}
+ .entry{gap:4px 6px}
+ .entry .tile,.entry .arrow{display:none}
+ .entry{grid-template-columns:minmax(0,1fr) auto}
+ .name small,.entry time{grid-column:1/-1}
+ .entry code{grid-column:2}
+ #sort{padding-inline:4px}
+}
+
+:root{--name-size:18px;--detail-size:14px;--control-size:16px}
+.text-size{display:flex;align-items:center;flex:none;border:1px solid var(--line);background:white;border-radius:13px;overflow:hidden}
+.text-size button{color:var(--green);width:46px;min-height:44px;padding:0;border:0;border-radius:0;background:transparent;font:600 17px/1 system-ui,sans-serif;outline-offset:-4px}
+.text-size button+button{border-left:1px solid var(--line)}
+.text-size button:first-child{font-size:15px}
+.text-size button:last-child{font-size:20px}
+.text-size button:disabled{cursor:default;opacity:.36}
+.text-size button:enabled:active{background:#dceee4}
+@media(hover:hover){.text-size button:enabled:hover{background:#edf6f1}}
+.heading{gap:8px 14px;flex-wrap:wrap;justify-content:space-between}
+.heading-title{display:flex;align-items:center;gap:8px;min-width:0}
+.heading-title h1{overflow-wrap:anywhere}
+.heading-title #total{flex:none;min-width:48px;line-height:26px}
+.heading .text-size{margin-inline-start:auto}
+#version,#total,.info,.group span,.name small,.entry code,.entry time,#updateStatus{font-size:var(--detail-size)}
+.name strong,.group,dialog h3{font-size:var(--name-size)}
+#sort,#inspect,#reset,#update,#offline,#language,.hint,#empty,dialog p,footer a{font-size:var(--control-size)}
+#query{font-size:max(16px,var(--control-size))}
+dialog h2{font-size:max(21px,var(--name-size))}
+.entry code{overflow-wrap:anywhere;max-width:9ch}
+.group,.info,#inspect{overflow-wrap:anywhere}
+.info{gap:12px}
+#inspect span,.group span{min-width:0}
+#language{min-width:0;width:min(37vw,11em)}
+header svg,#help{flex:none}
+dialog :is(small,pre){font-size:var(--detail-size)}
+@media(max-width:540px){
+ .heading{column-gap:6px}
+ .heading-title{gap:5px}
+ .heading-title h1{font-size:clamp(22px,6.4vw,27px)}
+ .heading-title #total{padding:3px 6px;min-width:38px}
+ .info{flex-wrap:wrap;gap:2px 8px}
+ .info #stamp{margin-inline-start:auto}
+ :is([data-text-size="2"],[data-text-size="3"],[data-text-size="4"]) #inspect{grid-area:3/1/4/-1;max-width:none}
+ :is([data-text-size="2"],[data-text-size="3"],[data-text-size="4"]) .ordering{grid-column:1/-1}
+ header{gap:6px}
+ #language{flex:0 1 auto}
+}
+@media(max-width:430px){
+ :is([data-text-size="3"],[data-text-size="4"]) .entry{grid-template-columns:minmax(0,1fr) auto}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry :is(.tile,.arrow){display:none}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry :is(small,time){grid-column:1/-1}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry code{grid-column:2;max-width:6ch}
+}
+@media(max-width:385px){
+ header svg{display:none}
+ header b{font-size:16px}
+ #language{max-width:38vw}
+}
+
+/* Keep the release chooser inside Help. Allow long labels and large text. */
+#versions, #versions * { box-sizing:border-box }
+#versions { margin-block:1rem; border-block:1px solid color-mix(in srgb, currentColor 22%, transparent); overflow-wrap:anywhere }
+#versions summary { display:list-item; margin:0; padding-block:12px; min-height:46px; font-weight:600; cursor:pointer }
+#versions[open] { padding-bottom:10px }
+#versions p { margin:6px 0 12px; font-size:.94rem; line-height:1.5 }
+.current-version { font-weight:600 }
+#pastVersions { list-style:none; padding:0; margin:0 }
+#pastVersions li { display:flex; align-items:center; gap:6px; padding:8px 0; border-top:1px solid color-mix(in srgb, currentColor 22%, transparent); flex-wrap:wrap }
+#pastVersions div { flex:1 0 6rem; font-weight:600; font-variant-numeric:tabular-nums }
+#pastVersions time { display:block; font-weight:400; font-size:.85rem; color:inherit }
+#pastVersions a,#allVersions { position:static; height:auto; border:0; margin:0; display:flex; align-items:center; justify-content:center; font:inherit; color:inherit; background:color-mix(in srgb, currentColor 13%, transparent); text-decoration:none; padding:8px 12px; border-radius:12px; min-width:48px; min-height:44px; text-align:center; touch-action:manipulation }
+#pastVersions span { display:flex; flex-wrap:wrap; gap:6px; flex:2 0 max-content; max-width:100% }
+#pastVersions a { flex:1 0 auto; min-width:4rem; max-width:100%; overflow-wrap:break-word }
+#allVersions { width:100%; margin-top:4px; cursor:pointer }
+#versions [hidden] { display:none }
+#versions :focus-visible { outline:2px solid currentColor; outline-offset:-2px }
+#pastVersions a:active { opacity:.72 }
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="24" height="24" viewBox="0 0 20 20" fill="#136957" aria-hidden="true"><rect width="8" height="8" rx="2"/><rect x="12" y="12" width="8" height="8" rx="2"/><rect y="12" width="8" height="8" rx="2"/><circle cx="16" cy="4" r="4" fill="#dc8b3f"/></svg>
+      <b dir="ltr">webApps</b><small id="version" dir="ltr"></small>
+      <select id="language" aria-label="Language"></select>
+      <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
+    </header>
+    <div class="heading">
+      <div class="heading-title"><h1 data-text="directory">App directory</h1><output id="total">23</output></div>
+      <div class="text-size" dir="ltr">
+        <button id="smallerText" type="button">A−</button>
+        <button id="defaultText" type="button">A</button>
+        <button id="largerText" type="button">A+</button>
+      </div>
+    </div>
+    <div class="tools">
+      <label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input id="query" type="search" aria-label="Search apps" placeholder="Search apps" autocomplete="off">
+      </label>
+      <button id="reset" type="button" data-text="clear" hidden>Clear</button>
+      <div class="ordering">
+        <select id="sort" aria-label="Sort by"></select>
+        <button id="direction" type="button" hidden></button>
+      </div>
+    </div>
+    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-20</span></div>
+    <nav>
+      <a class="entry forest" href="https://peterkuo.github.io/webClock/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2 M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0"/></svg>
+        <span class="name"><strong data-text="app0">Clock</strong><small dir="ltr">peterkuo.github.io/webClock/</small></span>
+        <time hidden data-created="2026-12-18T10:02:28.000Z" datetime="2026-12-20T06:25:47.000Z"></time>
+        <code dir="ltr">v012</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry rust" href="https://peterkuo.github.io/webTimer/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
+        <span class="name"><strong data-text="app1">Timer</strong><small dir="ltr">peterkuo.github.io/webTimer/</small></span>
+        <time hidden data-created="2026-12-17T15:10:17.000Z" datetime="2026-12-20T06:53:24.000Z"></time>
+        <code dir="ltr">v011</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webCalculator/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
+        <span class="name"><strong data-text="app2">Calculator</strong><small dir="ltr">peterkuo.github.io/webCalculator/</small></span>
+        <time hidden data-created="2026-12-18T05:21:20.000Z" datetime="2026-12-20T06:53:08.000Z"></time>
+        <code dir="ltr">v007</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/webNotePaper/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
+        <span class="name"><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/webNotePaper/</small></span>
+        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-20T06:53:09.000Z"></time>
+        <code dir="ltr">v011</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry violet" href="https://peterkuo.github.io/webScrollingText/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
+        <span class="name"><strong data-text="app4">Scrolling text</strong><small dir="ltr">peterkuo.github.io/webScrollingText/</small></span>
+        <time hidden data-created="2026-12-18T06:56:39.000Z" datetime="2026-12-20T06:53:09.000Z"></time>
+        <code dir="ltr">v007</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry night" href="https://peterkuo.github.io/webNightLight/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a8 8 0 0 1-9-11 8.6 8.6 0 1 0 9 11z M17 3v6m-3-3h6 M20 11v2m-1-1h2"/></svg>
+        <span class="name"><strong data-text="app5">Night light</strong><small dir="ltr">peterkuo.github.io/webNightLight/</small></span>
+        <time hidden data-created="2026-12-18T09:31:44.000Z" datetime="2026-12-20T06:53:18.000Z"></time>
+        <code dir="ltr">v008</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/webFillLight/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+        <span class="name"><strong data-text="app6">Fill light</strong><small dir="ltr">peterkuo.github.io/webFillLight/</small></span>
+        <time hidden data-created="2026-12-18T06:55:17.000Z" datetime="2026-12-20T06:53:16.000Z"></time>
+        <code dir="ltr">v010</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webLightbox/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 10V9h2m8 0h2v1M6 14v1h2m8 0h2v-1"/></svg>
+        <span class="name"><strong data-text="app7">Lightbox</strong><small dir="ltr">peterkuo.github.io/webLightbox/</small></span>
+        <time hidden data-created="2026-12-18T09:25:25.000Z" datetime="2026-12-20T06:53:16.000Z"></time>
+        <code dir="ltr">v007</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry forest" href="https://peterkuo.github.io/webFindMe/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0 M16.5 7.5l-2.7 6.3-6.3 2.7 2.7-6.3z"/></svg>
+        <span class="name"><strong data-text="app8">Meetup compass</strong><small dir="ltr">peterkuo.github.io/webFindMe/</small></span>
+        <time hidden data-created="2026-12-18T10:04:14.000Z" datetime="2026-12-20T06:53:25.000Z"></time>
+        <code dir="ltr">v007</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry rust" href="https://peterkuo.github.io/webClinometer/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M3 15 20 4v11H3 M14 15a6 6 0 0 0-1-3.5"/></svg>
+        <span class="name"><strong data-text="app9">Bubble level</strong><small dir="ltr">peterkuo.github.io/webClinometer/</small></span>
+        <time hidden data-created="2026-12-18T09:20:53.000Z" datetime="2026-12-20T06:53:24.000Z"></time>
+        <code dir="ltr">v006</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry forest" href="https://peterkuo.github.io/webSoundMeter/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12M11 3v18m4-13v8m4-11v14m3-9v4"/></svg>
+        <span class="name"><strong data-text="app10">Sound meter</strong><small dir="ltr">peterkuo.github.io/webSoundMeter/</small></span>
+        <time hidden data-created="2026-12-18T09:23:09.000Z" datetime="2026-12-20T06:53:28.000Z"></time>
+        <code dir="ltr">v007</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry night" href="https://peterkuo.github.io/webTempo/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 10 3h4l6 18H4 M12 17l8-12 M7 17h10 M17 7l3 2"/></svg>
+        <span class="name"><strong data-text="app11">Metronome</strong><small dir="ltr">peterkuo.github.io/webTempo/</small></span>
+        <time hidden data-created="2026-12-18T05:43:52.000Z" datetime="2026-12-20T06:53:31.000Z"></time>
+        <code dir="ltr">v008</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry violet" href="https://peterkuo.github.io/webTuner/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8a6 6 0 0 0 12 0V3 M12 17v5 M4.5 3h3m9 0h3 M10 22h4"/></svg>
+        <span class="name"><strong data-text="app12">Tuner</strong><small dir="ltr">peterkuo.github.io/webTuner/</small></span>
+        <time hidden data-created="2026-12-18T08:22:42.000Z" datetime="2026-12-20T06:53:32.000Z"></time>
+        <code dir="ltr">v008</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
+        <span class="name"><strong data-text="app13">Big text board</strong><small dir="ltr">peterkuo.github.io/big-text-board/</small></span>
+        <time hidden data-created="2026-12-13T09:45:20.000Z" datetime="2026-12-20T07:00:04.000Z"></time>
+        <code dir="ltr">v026</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry rust" href="https://peterkuo.github.io/typing-studio/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></svg>
+        <span class="name"><strong data-text="app14">Typing studio</strong><small dir="ltr">peterkuo.github.io/typing-studio/</small></span>
+        <time hidden data-created="2026-12-07T16:06:41.000Z" datetime="2026-12-20T07:00:05.000Z"></time>
+        <code dir="ltr">v005</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
+        <span class="name"><strong data-text="app15">Chinese typing test</strong><small dir="ltr">peterkuo.github.io/typing-test-zh/</small></span>
+        <time hidden data-created="2026-12-15T15:48:19.000Z" datetime="2026-12-20T07:00:05.000Z"></time>
+        <code dir="ltr">v005</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry forest" href="https://peterkuo.github.io/typingTestEng/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
+        <span class="name"><strong data-text="app16">English typing test</strong><small dir="ltr">peterkuo.github.io/typingTestEng/</small></span>
+        <time hidden data-created="2026-12-16T05:39:05.000Z" datetime="2026-12-20T07:00:12.000Z"></time>
+        <code dir="ltr">v005</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webStopwatch/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M17 7l2-2 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M12 10v4l3 2"/></svg>
+        <span class="name"><strong data-text="app17">Lap stopwatch</strong><small dir="ltr">peterkuo.github.io/webStopwatch/</small></span>
+        <time hidden data-created="2026-12-18T17:01:43.000Z" datetime="2026-12-20T06:53:35.000Z"></time>
+        <code dir="ltr">v006</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry gold" href="https://peterkuo.github.io/webSimpleStopwatch/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M10 11v6l5-3z"/></svg>
+        <span class="name"><strong data-text="app18">Simple stopwatch</strong><small dir="ltr">peterkuo.github.io/webSimpleStopwatch/</small></span>
+        <time hidden data-created="2026-12-18T17:18:53.000Z" datetime="2026-12-20T06:53:38.000Z"></time>
+        <code dir="ltr">v006</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry violet" href="https://peterkuo.github.io/webMentalMath/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6 M6 3v6 M15 6h6 M4 16l5 5 M4 21l5-5 M15 18h6 M18 15h.01 M18 21h.01"/></svg>
+        <span class="name"><strong data-text="app19">Mental math</strong><small dir="ltr">peterkuo.github.io/webMentalMath/</small></span>
+        <time hidden data-created="2026-12-18T20:00:21.000Z" datetime="2026-12-20T06:53:39.000Z"></time>
+        <code dir="ltr">v009</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webDice/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
+        <span class="name"><strong data-text="app20">Dice Cup</strong><small dir="ltr">peterkuo.github.io/webDice/</small></span>
+        <time hidden data-created="2026-12-19T07:40:16.000Z" datetime="2026-12-20T06:53:42.000Z"></time>
+        <code dir="ltr">v009</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webDrinks/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
+        <span class="name"><strong data-text="app21">Drinking Glass</strong><small dir="ltr">peterkuo.github.io/webDrinks/</small></span>
+        <time hidden data-created="2026-12-19T12:31:30.000Z" datetime="2026-12-20T06:53:45.000Z"></time>
+        <code dir="ltr">v008</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+      <a class="entry blue" href="https://peterkuo.github.io/webCounter/">
+        <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
+        <span class="name"><strong data-text="app22">Tally counter</strong><small dir="ltr">peterkuo.github.io/webCounter/</small></span>
+        <time hidden data-created="2026-12-19T16:30:58.000Z" datetime="2026-12-20T06:53:46.000Z"></time>
+        <code dir="ltr">v005</code>
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+      </a>
+    </nav>
+    <p id="empty" data-text="empty" hidden>No matching apps</p>
+    <p class="hint" data-text="oldVersion">Tools check for updates automatically when you open or reload a browser tab. In an installed tool, use ? → Check for updates and install. For offline HTML, download a new copy.</p>
+    <p class="hint" data-text="usage">Open a tool by tapping its name. Checking versions only reads published files. # means a content ID. Links and version checks need internet access.</p>
+  </main>
+  <dialog aria-labelledby="guide">
+    <form method="dialog">
+      <h2 id="guide" data-text="help">Help</h2>
+      <button id="close" aria-label="Close">×</button>
+    </form>
+    <p data-text="usage"></p>
+    <p data-text="oldVersion"></p>
+    <p data-text="sortingHelp"></p>
+    <p data-text="fixedVersion"></p>
+    <footer>
+      <p data-text="author"></p>
+      <details dir="ltr" lang="en"><summary>© 2026 TaiOne · MIT License</summary><pre>MIT License
+
+Copyright (c) 2026 TaiOne
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</pre></details>
+    </footer>
+  </dialog>
+<script>
+const RELEASE = 'v038';
+</script>
+<script>
+'use strict';
+
+const messages = {
+  "en": {
+    "androidDevices": "Android phones and tablets",
+    "directory": "App directory",
+    "search": "Search apps",
+    "inspect": "Check versions",
+    "empty": "No matching apps",
+    "oldVersion": "Tools check for updates automatically when you open or reload a browser tab. In an installed tool, use ? → Check for updates and install. For offline HTML, download a new copy.",
+    "usage": "Open a tool by tapping its name. Checking versions only reads published files. # means a content ID. Links and version checks need internet access.",
+    "app0": "Clock",
+    "app1": "Timer",
+    "app2": "Calculator",
+    "app3": "Notepad",
+    "app4": "Scrolling text",
+    "app5": "Night light",
+    "app6": "Fill light",
+    "app7": "Lightbox",
+    "app8": "Meetup compass",
+    "app9": "Bubble level",
+    "app10": "Sound meter",
+    "app11": "Metronome",
+    "app12": "Tuner",
+    "app13": "Big text board",
+    "app14": "Typing studio",
+    "app15": "Chinese typing test",
+    "app16": "English typing test",
+    "app17": "Lap stopwatch",
+    "app18": "Simple stopwatch",
+    "app19": "Mental math",
+    "name": "English",
+    "language": "Language",
+    "auto": "Automatic",
+    "help": "Help",
+    "close": "Close",
+    "installApple": "In Safari, tap Share → Add to Home Screen → Add.",
+    "installAndroid": "In Chrome, open the ⋮ menu and choose Install or Add to Home screen. Follow the prompts.",
+    "download": "Download offline HTML",
+    "updates": "The directory updates automatically in the browser and as an installed app when you open it, return to it or reconnect. It only updates its own list.",
+    "fixedVersion": "The HTML file never updates itself, even online. Download it again for a newer version.",
+    "author": "TaiOne sounds like Taiwan. If these little tools make your day a bit easier, I hope they’ll bring Taiwan a little closer to your heart.",
+    "clear": "Clear",
+    "checkUpdate": "Check for updates and install",
+    "checking": "Checking…",
+    "latest": "Already up to date.",
+    "updated": "Update saved. It will apply next time you open the app.",
+    "updateFailed": "Update failed. Try again when online.",
+    "app20": "Dice Cup",
+    "app21": "Drinking Glass",
+    "sortBy": "Sort by",
+    "category": "Category",
+    "modified": "Last updated",
+    "created": "Date created",
+    "byName": "Name",
+    "recent": "Recently used",
+    "favorites": "Favorites first",
+    "oldFirst": "Oldest first",
+    "newFirst": "Newest first",
+    "timeTools": "Time & timers",
+    "mathTools": "Calculators & practice",
+    "typingTools": "Typing",
+    "writingTools": "Writing & communication",
+    "lights": "Lighting",
+    "measures": "Measurement & navigation",
+    "music": "Music",
+    "fun": "Fun",
+    "other": "Other",
+    "star": "Favorite",
+    "sortingHelp": "Choose a category view or sort the list. Reverse dates with the arrow. Stars, recent use and sorting stay in this browser.",
+    "app22": "Tally counter",
+    "smallerText": "Decrease text size",
+    "defaultText": "Restore default text size",
+    "largerText": "Increase text size"
+  },
+  "zh-TW": {
+    "androidDevices": "Android 手機和平板",
+    "directory": "應用程式清單",
+    "search": "搜尋名稱或網址",
+    "inspect": "核對版號",
+    "empty": "找不到符合的 App",
+    "oldVersion": "工具仍是舊版？連網開啟或重載分頁會自動檢查更新。安裝版請在工具內按「？」→「檢查更新並安裝」。離線 HTML 請重新下載。",
+    "usage": "點選名稱即可開啟。核對版號只會讀取各站的公開檔案，# 代表內容識別碼。開啟網站與核對版號需要網路。",
+    "app0": "時鐘",
+    "app1": "計時器",
+    "app2": "計算機",
+    "app3": "手寫便箋",
+    "app4": "跑馬燈",
+    "app5": "小夜燈",
+    "app6": "補光燈",
+    "app7": "描圖燈箱",
+    "app8": "集合指南針",
+    "app9": "水平儀",
+    "app10": "音量計",
+    "app11": "節拍器",
+    "app12": "調音器",
+    "app13": "大字對話板",
+    "app14": "多語盲打",
+    "app15": "中文打字測速",
+    "app16": "英文打字測速",
+    "app17": "分圈碼錶",
+    "app18": "簡易碼錶",
+    "app19": "心算練習",
+    "name": "繁體中文",
+    "language": "語言",
+    "auto": "自動偵測",
+    "help": "使用說明",
+    "close": "關閉",
+    "installApple": "在 Safari 點「分享」→「加入主畫面」→「加入」。",
+    "installAndroid": "在 Chrome 點「⋮」，選擇「安裝」或「加到主畫面」，再依畫面提示操作。",
+    "download": "下載離線版 HTML",
+    "updates": "無論用瀏覽器或安裝版，開啟、回到前景或恢復連線時，目錄會自動更新。目錄只更新清單，不會替工具安裝新版。",
+    "fixedVersion": "離線 HTML 即使連網也不會自動更新。想用新版時，請重新下載。",
+    "author": "TaiOne，諧音「臺灣」。希望你喜歡這些小工具，也因此多喜歡臺灣一點。",
+    "clear": "清除",
+    "checkUpdate": "檢查更新並安裝",
+    "checking": "檢查中…",
+    "latest": "已是最新版。",
+    "updated": "新版已下載，下次開啟時生效。",
+    "updateFailed": "更新失敗，請確認連線後再試。",
+    "app20": "骰盅",
+    "app21": "飲料杯",
+    "sortBy": "排序方式",
+    "category": "功能分類",
+    "modified": "最近更新",
+    "created": "建立日期",
+    "byName": "名稱排序",
+    "recent": "最近使用",
+    "favorites": "我的最愛優先",
+    "oldFirst": "由舊到新",
+    "newFirst": "由新到舊",
+    "timeTools": "時間與計時",
+    "mathTools": "計算與學習",
+    "typingTools": "打字練習",
+    "writingTools": "書寫與溝通",
+    "lights": "燈光與照明",
+    "measures": "測量與定位",
+    "music": "音樂",
+    "fun": "趣味與娛樂",
+    "other": "其他",
+    "star": "我的最愛",
+    "sortingHelp": "選擇功能分類或其他排序，按箭頭可反轉日期順序。點星號加入最愛。排序、最愛與最近使用紀錄只存在這個瀏覽器。",
+    "app22": "計數器",
+    "smallerText": "縮小字級",
+    "defaultText": "恢復預設字級",
+    "largerText": "放大字級"
+  },
+  "zh-CN": {
+    "androidDevices": "Android 手机和平板",
+    "directory": "应用程序列表",
+    "search": "搜索名称或网址",
+    "inspect": "核对版本",
+    "empty": "未找到匹配的应用",
+    "oldVersion": "工具仍是旧版？联网打开或刷新标签页会自动检查更新。已安装的工具请点“？”→“检查更新并安装”。离线 HTML 请重新下载。",
+    "usage": "点击名称即可打开。核对版本只读取各站的公开文件，# 表示内容标识。打开网站和核对版本需要联网。",
+    "app0": "时钟",
+    "app1": "计时器",
+    "app2": "计算器",
+    "app3": "手写便笺",
+    "app4": "滚动字幕",
+    "app5": "小夜灯",
+    "app6": "补光灯",
+    "app7": "描图灯箱",
+    "app8": "集合指南针",
+    "app9": "水平仪",
+    "app10": "音量计",
+    "app11": "节拍器",
+    "app12": "调音器",
+    "app13": "大字对话板",
+    "app14": "多语打字",
+    "app15": "中文打字测速",
+    "app16": "英文打字测速",
+    "app17": "分圈秒表",
+    "app18": "简易秒表",
+    "app19": "心算练习",
+    "name": "简体中文",
+    "language": "语言",
+    "auto": "自动检测",
+    "help": "使用说明",
+    "close": "关闭",
+    "installApple": "在 Safari 中点“分享”→“添加到主屏幕”→“添加”。",
+    "installAndroid": "在 Chrome 中点按“⋮”，选择“安装”或“添加到主屏幕”，再按提示操作。",
+    "download": "下载离线版 HTML",
+    "updates": "无论使用浏览器还是安装版，打开目录、返回前台或恢复联网时，目录都会自动更新。目录只更新列表，不会替工具安装新版。",
+    "fixedVersion": "离线 HTML 即使联网也不会自动更新。想用新版时，请重新下载。",
+    "author": "TaiOne，谐音“台湾”。希望你喜欢这些小工具，也因此多喜欢台湾一点。",
+    "clear": "清除",
+    "checkUpdate": "检查更新并安装",
+    "checking": "检查中…",
+    "latest": "已是最新版。",
+    "updated": "新版已下载，下次打开时生效。",
+    "updateFailed": "更新失败，请检查网络后重试。",
+    "app20": "骰盅",
+    "app21": "饮料杯",
+    "sortBy": "排序方式",
+    "category": "功能分类",
+    "modified": "最近更新",
+    "created": "创建日期",
+    "byName": "按名称排序",
+    "recent": "最近使用",
+    "favorites": "收藏优先",
+    "oldFirst": "从旧到新",
+    "newFirst": "从新到旧",
+    "timeTools": "时间与计时",
+    "mathTools": "计算与学习",
+    "typingTools": "打字练习",
+    "writingTools": "书写与交流",
+    "lights": "灯光与照明",
+    "measures": "测量与定位",
+    "music": "音乐",
+    "fun": "趣味与娱乐",
+    "other": "其他",
+    "star": "收藏",
+    "sortingHelp": "选择功能分类或其他排序，按箭头可反转日期顺序。点击星号收藏。排序、收藏和最近使用记录仅保存在此浏览器中。",
+    "app22": "计数器",
+    "smallerText": "缩小字号",
+    "defaultText": "恢复默认字号",
+    "largerText": "放大字号"
+  },
+  "ja": {
+    "androidDevices": "Android スマートフォンとタブレット",
+    "directory": "アプリ一覧",
+    "search": "アプリを検索",
+    "inspect": "バージョン確認",
+    "empty": "該当するアプリなし",
+    "oldVersion": "ブラウザでタブを開くか再読み込みすると、ツールの更新を自動で確認します。インストール版はツール内の「？」→「更新を確認してインストール」を選びます。オフライン HTML は再度ダウンロードしてください。",
+    "usage": "名前をタップして開きます。バージョン確認では公開ファイルの読み取りのみを行います。# はコンテンツ ID です。リンクと確認には接続が必要です。",
+    "app0": "時計",
+    "app1": "タイマー",
+    "app2": "電卓",
+    "app3": "手書きメモ",
+    "app4": "電光掲示板",
+    "app5": "常夜灯",
+    "app6": "補助ライト",
+    "app7": "トレース台",
+    "app8": "待ち合わせコンパス",
+    "app9": "水準器",
+    "app10": "騒音計",
+    "app11": "メトロノーム",
+    "app12": "チューナー",
+    "app13": "大文字ボード",
+    "app14": "多言語タイピング",
+    "app15": "中国語入力テスト",
+    "app16": "英語入力テスト",
+    "app17": "ラップストップウォッチ",
+    "app18": "シンプルなストップウォッチ",
+    "app19": "暗算練習",
+    "name": "日本語",
+    "language": "言語",
+    "auto": "自動",
+    "help": "使い方",
+    "close": "閉じる",
+    "installApple": "Safari で「共有」→「ホーム画面に追加」→「追加」。",
+    "installAndroid": "Chrome で「⋮」をタップし、「インストール」または「ホーム画面に追加」を選んで画面の指示に従います。",
+    "download": "オフライン版 HTML を保存",
+    "updates": "ブラウザ版でもインストール版でも、一覧を開いたとき、画面に戻ったとき、再接続したときに一覧だけが自動更新されます。各ツールは更新されません。",
+    "fixedVersion": "HTML ファイルはオンラインでも自動更新されません。新版を使うには再度ダウンロードしてください。",
+    "author": "TaiOne は「台湾」と響きが似ています。この小さなツールを気に入って、台湾のことも少し好きになってくれたらうれしいです。",
+    "clear": "クリア",
+    "checkUpdate": "更新を確認してインストール",
+    "checking": "確認中…",
+    "latest": "最新のバージョンです。",
+    "updated": "次回起動時に新しいバージョンが適用されます。",
+    "updateFailed": "更新できませんでした。接続を確認して再試行してください。",
+    "app20": "ダイスカップ",
+    "app21": "飲み物のグラス",
+    "sortBy": "並べ替え",
+    "category": "カテゴリー",
+    "modified": "更新日",
+    "created": "作成日",
+    "byName": "名前順",
+    "recent": "最近使用",
+    "favorites": "お気に入り優先",
+    "oldFirst": "古い順",
+    "newFirst": "新しい順",
+    "timeTools": "時計とタイマー",
+    "mathTools": "計算と学習",
+    "typingTools": "タイピング練習",
+    "writingTools": "筆記とコミュニケーション",
+    "lights": "照明",
+    "measures": "計測と位置情報",
+    "music": "音楽",
+    "fun": "遊び",
+    "other": "その他",
+    "star": "お気に入り",
+    "sortingHelp": "カテゴリー表示や並べ替えを選び、矢印で日付順を逆にできます。星印のお気に入り、使用履歴、並び順はこのブラウザーにのみ保存されます。",
+    "app22": "カウンター",
+    "smallerText": "文字を小さくする",
+    "defaultText": "標準の文字サイズに戻す",
+    "largerText": "文字を大きくする"
+  },
+  "ko": {
+    "androidDevices": "Android 스마트폰 및 태블릿",
+    "directory": "앱 목록",
+    "search": "앱 검색",
+    "inspect": "버전 확인",
+    "empty": "일치하는 앱 없음",
+    "oldVersion": "브라우저 탭을 열거나 새로고침하면 도구가 자동으로 업데이트를 확인합니다. 설치한 도구에서는 ‘?’ → ‘업데이트 확인 및 설치’를 누르세요. 오프라인 HTML은 다시 다운로드하세요.",
+    "usage": "이름을 눌러 앱을 여세요. 버전 확인은 공개 파일만 읽습니다. #은 콘텐츠 ID입니다. 링크 열기와 버전 확인에는 인터넷이 필요합니다.",
+    "app0": "시계",
+    "app1": "타이머",
+    "app2": "계산기",
+    "app3": "손글씨 메모",
+    "app4": "전광판",
+    "app5": "수면등",
+    "app6": "보조 조명",
+    "app7": "라이트박스",
+    "app8": "만남 나침반",
+    "app9": "수평계",
+    "app10": "소음계",
+    "app11": "메트로놈",
+    "app12": "튜너",
+    "app13": "큰 글씨 보드",
+    "app14": "다국어 타자",
+    "app15": "중국어 타자 시험",
+    "app16": "영어 타자 시험",
+    "app17": "랩 스톱워치",
+    "app18": "간편 스톱워치",
+    "app19": "암산 연습",
+    "name": "한국어",
+    "language": "언어",
+    "auto": "자동",
+    "help": "도움말",
+    "close": "닫기",
+    "installApple": "Safari에서 공유 → 홈 화면에 추가 → 추가를 탭하세요.",
+    "installAndroid": "Chrome에서 ⋮ 메뉴를 열고 설치 또는 홈 화면에 추가를 선택한 다음 화면 안내를 따르세요.",
+    "download": "오프라인 HTML 다운로드",
+    "updates": "브라우저와 설치 버전 모두 목록을 열거나 다시 표시하거나 인터넷에 재연결할 때 목록만 자동으로 업데이트합니다. 개별 도구는 업데이트하지 않습니다.",
+    "fixedVersion": "HTML 파일은 인터넷에 연결해도 자동으로 업데이트되지 않습니다. 새 버전은 다시 다운로드하세요.",
+    "author": "TaiOne은 대만의 영어 이름인 Taiwan과 발음이 비슷해요. 이 작은 도구들이 마음에 드셨다면 대만도 조금 더 좋아해 주시면 좋겠어요.",
+    "clear": "초기화",
+    "checkUpdate": "업데이트 확인 및 설치",
+    "checking": "확인 중…",
+    "latest": "최신 버전입니다.",
+    "updated": "새 버전은 다음에 열 때 적용됩니다.",
+    "updateFailed": "업데이트에 실패했습니다. 연결을 확인하고 다시 시도하세요.",
+    "app20": "주사위 컵",
+    "app21": "음료 잔",
+    "sortBy": "정렬 기준",
+    "category": "기능별 분류",
+    "modified": "최근 업데이트",
+    "created": "생성일",
+    "byName": "이름순",
+    "recent": "최근 사용",
+    "favorites": "즐겨찾기 우선",
+    "oldFirst": "오래된 순",
+    "newFirst": "최신순",
+    "timeTools": "시계와 타이머",
+    "mathTools": "계산과 학습",
+    "typingTools": "타자 연습",
+    "writingTools": "글쓰기와 소통",
+    "lights": "조명",
+    "measures": "측정과 위치",
+    "music": "음악",
+    "fun": "놀이",
+    "other": "기타",
+    "star": "즐겨찾기",
+    "sortingHelp": "분류나 정렬 방식을 선택하고 화살표로 날짜 순서를 바꿀 수 있습니다. 별표로 표시한 즐겨찾기와 최근 사용 기록, 정렬 방식은 이 브라우저에만 저장됩니다.",
+    "app22": "계수기",
+    "smallerText": "글자 크기 줄이기",
+    "defaultText": "기본 글자 크기로 복원",
+    "largerText": "글자 크기 키우기"
+  },
+  "es": {
+    "androidDevices": "Teléfonos y tabletas Android",
+    "directory": "Directorio de apps",
+    "search": "Buscar apps",
+    "inspect": "Ver versiones",
+    "empty": "Sin resultados",
+    "oldVersion": "Las herramientas buscan actualizaciones al abrir o recargar la pestaña. En una herramienta instalada, pulsa ? → Buscar e instalar actualizaciones. Para usar la última versión sin conexión, vuelve a descargar el HTML.",
+    "usage": "Toca el nombre para abrir la app. La consulta solo lee archivos públicos. # indica un ID de contenido. Los enlaces y la consulta requieren internet.",
+    "app0": "Reloj",
+    "app1": "Temporizador",
+    "app2": "Calculadora",
+    "app3": "Bloc de notas",
+    "app4": "Texto deslizante",
+    "app5": "Luz nocturna",
+    "app6": "Luz de relleno",
+    "app7": "Mesa de luz",
+    "app8": "Brújula de encuentro",
+    "app9": "Nivel",
+    "app10": "Sonómetro",
+    "app11": "Metrónomo",
+    "app12": "Afinador",
+    "app13": "Texto grande",
+    "app14": "Mecanografía",
+    "app15": "Escritura en chino",
+    "app16": "Escritura en inglés",
+    "app17": "Cronómetro con vueltas",
+    "app18": "Cronómetro sencillo",
+    "app19": "Cálculo mental",
+    "name": "Español",
+    "language": "Idioma",
+    "auto": "Automático",
+    "help": "Ayuda",
+    "close": "Cerrar",
+    "installApple": "En Safari, toca Compartir → Añadir a pantalla de inicio → Añadir.",
+    "installAndroid": "En Chrome, abre el menú ⋮, elige Instalar o Añadir a la pantalla de inicio y sigue las instrucciones.",
+    "download": "Descargar HTML sin conexión",
+    "updates": "Tanto en el navegador como en la aplicación instalada, el directorio se actualiza automáticamente al abrirlo, volver a él o recuperar la conexión. Solo se actualiza la lista, sin modificar las herramientas.",
+    "fixedVersion": "El archivo HTML no se actualiza automáticamente, ni siquiera con conexión. Vuelve a descargarlo para obtener una versión nueva.",
+    "author": "TaiOne suena a Taiwán. Si te gustan estas pequeñas herramientas, espero que también le tomes un poco más de cariño a Taiwán.",
+    "clear": "Borrar",
+    "checkUpdate": "Buscar e instalar actualizaciones",
+    "checking": "Buscando…",
+    "latest": "Ya tienes la última versión.",
+    "updated": "La actualización se aplicará la próxima vez que abras la aplicación.",
+    "updateFailed": "No se pudo actualizar. Comprueba la conexión y vuelve a intentarlo.",
+    "app20": "Cubilete de dados",
+    "app21": "Vaso para bebidas",
+    "sortBy": "Ordenar por",
+    "category": "Categoría",
+    "modified": "Última actualización",
+    "created": "Fecha de creación",
+    "byName": "Nombre",
+    "recent": "Uso reciente",
+    "favorites": "Favoritos primero",
+    "oldFirst": "Más antiguos primero",
+    "newFirst": "Más recientes primero",
+    "timeTools": "Relojes y temporizadores",
+    "mathTools": "Cálculo y aprendizaje",
+    "typingTools": "Mecanografía",
+    "writingTools": "Escritura y comunicación",
+    "lights": "Iluminación",
+    "measures": "Medición y orientación",
+    "music": "Música",
+    "fun": "Entretenimiento",
+    "other": "Otros",
+    "star": "Favorito",
+    "sortingHelp": "Elige una categoría de vista o un orden. La flecha invierte las fechas. Las estrellas, el uso reciente y el orden se guardan solo en este navegador.",
+    "app22": "Contador",
+    "smallerText": "Reducir el tamaño del texto",
+    "defaultText": "Restablecer el tamaño del texto",
+    "largerText": "Aumentar el tamaño del texto"
+  },
+  "pt": {
+    "androidDevices": "Celulares e tablets Android",
+    "directory": "Lista de apps",
+    "search": "Buscar apps",
+    "inspect": "Ver versões",
+    "empty": "Nenhum resultado",
+    "oldVersion": "As ferramentas verificam se há atualizações ao abrir ou recarregar a aba. Na ferramenta instalada, toque em ? → Verificar e instalar atualizações. Baixe o HTML novamente para atualizar a cópia offline.",
+    "usage": "Toque no nome para abrir o app. A consulta só lê arquivos públicos. # indica o ID do conteúdo. Os links e a consulta exigem internet.",
+    "app0": "Relógio",
+    "app1": "Temporizador",
+    "app2": "Calculadora",
+    "app3": "Bloco de notas",
+    "app4": "Texto rolante",
+    "app5": "Luz noturna",
+    "app6": "Luz de apoio",
+    "app7": "Mesa de luz",
+    "app8": "Bússola de encontro",
+    "app9": "Nível",
+    "app10": "Medidor de som",
+    "app11": "Metrônomo",
+    "app12": "Afinador",
+    "app13": "Texto grande",
+    "app14": "Digitação",
+    "app15": "Digitação em chinês",
+    "app16": "Digitação em inglês",
+    "app17": "Cronômetro com voltas",
+    "app18": "Cronômetro simples",
+    "app19": "Cálculo mental",
+    "name": "Português",
+    "language": "Idioma",
+    "auto": "Automático",
+    "help": "Ajuda",
+    "close": "Fechar",
+    "installApple": "No Safari, toque em Compartilhar → Adicionar à Tela de Início → Adicionar.",
+    "installAndroid": "No Chrome, abra o menu ⋮, escolha Instalar ou Adicionar à tela inicial e siga as instruções.",
+    "download": "Baixar HTML para uso offline",
+    "updates": "No navegador e no aplicativo instalado, o diretório se atualiza automaticamente ao abrir, voltar ao primeiro plano ou recuperar a conexão. Só a lista é atualizada, sem alterar as ferramentas.",
+    "fixedVersion": "O arquivo HTML não se atualiza sozinho, mesmo com internet. Baixe-o novamente para obter uma versão mais recente.",
+    "author": "TaiOne soa como Taiwan. Se você gostar destas pequenas ferramentas, espero que goste um pouquinho mais de Taiwan também.",
+    "clear": "Limpar",
+    "checkUpdate": "Verificar e instalar atualizações",
+    "checking": "Verificando…",
+    "latest": "Você já tem a versão mais recente.",
+    "updated": "A nova versão será aplicada na próxima vez que abrir o app.",
+    "updateFailed": "Falha ao atualizar. Confira a conexão e tente novamente.",
+    "app20": "Copo de dados",
+    "app21": "Copo de bebidas",
+    "sortBy": "Ordenar por",
+    "category": "Categoria",
+    "modified": "Última atualização",
+    "created": "Data de criação",
+    "byName": "Nome",
+    "recent": "Uso recente",
+    "favorites": "Favoritos primeiro",
+    "oldFirst": "Mais antigos primeiro",
+    "newFirst": "Mais recentes primeiro",
+    "timeTools": "Relógios e temporizadores",
+    "mathTools": "Cálculo e aprendizado",
+    "typingTools": "Digitação",
+    "writingTools": "Escrita e comunicação",
+    "lights": "Iluminação",
+    "measures": "Medição e orientação",
+    "music": "Música",
+    "fun": "Diversão",
+    "other": "Outros",
+    "star": "Favorito",
+    "sortingHelp": "Escolha a visualização por categoria ou a ordem da lista. A seta inverte a ordem das datas. Favoritos, uso recente e ordem ficam só neste navegador.",
+    "app22": "Contador",
+    "smallerText": "Diminuir o texto",
+    "defaultText": "Restaurar o tamanho padrão do texto",
+    "largerText": "Aumentar o texto"
+  },
+  "fr": {
+    "androidDevices": "Téléphones et tablettes Android",
+    "directory": "Répertoire d’apps",
+    "search": "Rechercher une app",
+    "inspect": "Vérifier les versions",
+    "empty": "Aucun résultat",
+    "oldVersion": "Chaque outil recherche les mises à jour à l’ouverture ou au rechargement de l’onglet. Dans un outil installé, choisissez ? → Rechercher et installer les mises à jour. Pour la version hors ligne, téléchargez à nouveau le fichier HTML.",
+    "usage": "Touchez le nom pour ouvrir une app. La vérification lit seulement les fichiers publics. # indique un identifiant de contenu. Les liens et la vérification nécessitent Internet.",
+    "app0": "Horloge",
+    "app1": "Minuteur",
+    "app2": "Calculatrice",
+    "app3": "Bloc-notes",
+    "app4": "Texte défilant",
+    "app5": "Veilleuse",
+    "app6": "Éclairage d’appoint",
+    "app7": "Table lumineuse",
+    "app8": "Boussole de rencontre",
+    "app9": "Niveau à bulle",
+    "app10": "Sonomètre",
+    "app11": "Métronome",
+    "app12": "Accordeur",
+    "app13": "Grand texte",
+    "app14": "Dactylographie",
+    "app15": "Saisie en chinois",
+    "app16": "Saisie en anglais",
+    "app17": "Chronomètre avec tours",
+    "app18": "Chronomètre simple",
+    "app19": "Calcul mental",
+    "name": "Français",
+    "language": "Langue",
+    "auto": "Automatique",
+    "help": "Aide",
+    "close": "Fermer",
+    "installApple": "Dans Safari, touchez Partager → Sur l’écran d’accueil → Ajouter.",
+    "installAndroid": "Dans Chrome, ouvrez le menu ⋮, choisissez Installer ou Ajouter à l’écran d’accueil, puis suivez les instructions.",
+    "download": "Télécharger le fichier HTML hors ligne",
+    "updates": "Dans le navigateur et dans l’application installée, le répertoire se met à jour automatiquement à l’ouverture, au retour au premier plan ou à la reconnexion. Seule la liste est mise à jour, sans modifier les outils.",
+    "fixedVersion": "Le fichier HTML ne se met jamais à jour automatiquement, même en ligne. Téléchargez-le à nouveau pour obtenir une version plus récente.",
+    "author": "TaiOne se prononce presque comme Taïwan. Si ces petits outils vous plaisent, j’espère qu’ils vous feront aimer Taïwan un peu plus.",
+    "clear": "Effacer",
+    "checkUpdate": "Rechercher et installer les mises à jour",
+    "checking": "Vérification…",
+    "latest": "La version est à jour.",
+    "updated": "La mise à jour s’appliquera à la prochaine ouverture.",
+    "updateFailed": "Échec de la mise à jour. Vérifiez la connexion et réessayez.",
+    "app20": "Gobelet à dés",
+    "app21": "Verre à boire",
+    "sortBy": "Trier par",
+    "category": "Catégorie",
+    "modified": "Dernière mise à jour",
+    "created": "Date de création",
+    "byName": "Nom",
+    "recent": "Utilisation récente",
+    "favorites": "Favoris en premier",
+    "oldFirst": "Les plus anciens en premier",
+    "newFirst": "Les plus récents en premier",
+    "timeTools": "Horloges et minuteurs",
+    "mathTools": "Calcul et apprentissage",
+    "typingTools": "Dactylographie",
+    "writingTools": "Écriture et communication",
+    "lights": "Éclairage",
+    "measures": "Mesure et orientation",
+    "music": "Musique",
+    "fun": "Divertissement",
+    "other": "Autres",
+    "star": "Favori",
+    "sortingHelp": "Choisissez le classement par catégorie ou un autre tri. La flèche inverse les dates. Les favoris, les utilisations récentes et le tri restent dans ce navigateur.",
+    "app22": "Compteur",
+    "smallerText": "Réduire la taille du texte",
+    "defaultText": "Rétablir la taille du texte par défaut",
+    "largerText": "Agrandir le texte"
+  },
+  "de": {
+    "androidDevices": "Android-Smartphones und -Tablets",
+    "directory": "App-Verzeichnis",
+    "search": "Apps suchen",
+    "inspect": "Versionen prüfen",
+    "empty": "Keine Treffer",
+    "oldVersion": "Beim Öffnen oder Neuladen eines Tabs sucht das Tool automatisch nach Updates. Im installierten Tool wähle ? → Updates suchen und installieren. Lade die HTML-Datei für die Offlineversion erneut herunter.",
+    "usage": "Zum Öffnen auf einen Namen tippen. Die Prüfung liest nur öffentliche Dateien. # steht für eine Inhalts-ID. Links und Prüfung benötigen Internetzugang.",
+    "app0": "Uhr",
+    "app1": "Timer",
+    "app2": "Rechner",
+    "app3": "Notizblock",
+    "app4": "Laufschrift",
+    "app5": "Nachtlicht",
+    "app6": "Aufhelllicht",
+    "app7": "Leuchttisch",
+    "app8": "Treffpunkt-Kompass",
+    "app9": "Wasserwaage",
+    "app10": "Schallpegelmesser",
+    "app11": "Metronom",
+    "app12": "Stimmgerät",
+    "app13": "Großschrift",
+    "app14": "Tippstudio",
+    "app15": "Tipptest Chinesisch",
+    "app16": "Tipptest Englisch",
+    "app17": "Stoppuhr mit Rundenzeiten",
+    "app18": "Einfache Stoppuhr",
+    "app19": "Kopfrechnen",
+    "name": "Deutsch",
+    "language": "Sprache",
+    "auto": "Automatisch",
+    "help": "Hilfe",
+    "close": "Schließen",
+    "installApple": "In Safari auf Teilen → Zum Home-Bildschirm → Hinzufügen tippen.",
+    "installAndroid": "Öffne in Chrome das Menü ⋮, wähle „Installieren“ oder „Zum Startbildschirm hinzufügen“ und folge den Anweisungen.",
+    "download": "HTML für die Offline-Nutzung laden",
+    "updates": "Im Browser und als installierte App aktualisiert sich das Verzeichnis automatisch beim Öffnen, bei der Rückkehr in den Vordergrund und bei erneuter Verbindung. Nur die Liste wird aktualisiert, die Tools bleiben unverändert.",
+    "fixedVersion": "Die HTML-Datei wird auch mit Internetverbindung nicht automatisch aktualisiert. Lade sie für eine neuere Version erneut herunter.",
+    "author": "TaiOne klingt wie Taiwan. Wenn dir diese kleinen Helfer gefallen, hoffe ich, dass dir auch Taiwan ein wenig mehr ans Herz wächst.",
+    "clear": "Löschen",
+    "checkUpdate": "Updates suchen und installieren",
+    "checking": "Suche läuft…",
+    "latest": "Die Version ist aktuell.",
+    "updated": "Das Update wird beim nächsten Öffnen wirksam.",
+    "updateFailed": "Update fehlgeschlagen. Prüfe die Verbindung und versuche es erneut.",
+    "app20": "Würfelbecher",
+    "app21": "Trinkglas",
+    "sortBy": "Sortieren nach",
+    "category": "Kategorie",
+    "modified": "Letzte Änderung",
+    "created": "Erstellungsdatum",
+    "byName": "Name",
+    "recent": "Zuletzt verwendet",
+    "favorites": "Favoriten zuerst",
+    "oldFirst": "Älteste zuerst",
+    "newFirst": "Neueste zuerst",
+    "timeTools": "Uhren und Timer",
+    "mathTools": "Rechnen und Lernen",
+    "typingTools": "Tipptraining",
+    "writingTools": "Schreiben und Kommunikation",
+    "lights": "Beleuchtung",
+    "measures": "Messen und Orientierung",
+    "music": "Musik",
+    "fun": "Unterhaltung",
+    "other": "Sonstiges",
+    "star": "Favorit",
+    "sortingHelp": "Wähle Kategorien oder eine Sortierung. Der Pfeil kehrt die Datumsfolge um. Favoriten, letzte Nutzung und Sortierung bleiben in diesem Browser.",
+    "app22": "Handzähler",
+    "smallerText": "Schrift verkleinern",
+    "defaultText": "Schriftgröße zurücksetzen",
+    "largerText": "Schrift vergrößern"
+  },
+  "it": {
+    "androidDevices": "Telefoni e tablet Android",
+    "directory": "Elenco app",
+    "search": "Cerca app",
+    "inspect": "Verifica versioni",
+    "empty": "Nessun risultato",
+    "oldVersion": "Gli strumenti cercano aggiornamenti all’apertura o al ricaricamento della scheda. Nello strumento installato scegli ? → Cerca e installa aggiornamenti. Scarica di nuovo il file HTML per aggiornare la copia offline.",
+    "usage": "Tocca il nome per aprire l’app. La verifica legge solo file pubblici. # indica un ID del contenuto. I link e la verifica richiedono Internet.",
+    "app0": "Orologio",
+    "app1": "Timer",
+    "app2": "Calcolatrice",
+    "app3": "Blocco note",
+    "app4": "Testo scorrevole",
+    "app5": "Luce notturna",
+    "app6": "Luce di supporto",
+    "app7": "Tavolo luminoso",
+    "app8": "Bussola per incontri",
+    "app9": "Livella",
+    "app10": "Fonometro",
+    "app11": "Metronomo",
+    "app12": "Accordatore",
+    "app13": "Testo grande",
+    "app14": "Dattilografia",
+    "app15": "Scrittura in cinese",
+    "app16": "Scrittura in inglese",
+    "app17": "Cronometro con giri",
+    "app18": "Cronometro semplice",
+    "app19": "Calcolo mentale",
+    "name": "Italiano",
+    "language": "Lingua",
+    "auto": "Automatica",
+    "help": "Guida",
+    "close": "Chiudi",
+    "installApple": "In Safari tocca Condividi → Aggiungi alla schermata Home → Aggiungi.",
+    "installAndroid": "In Chrome, apri il menu ⋮, scegli Installa o Aggiungi a schermata Home e segui le istruzioni.",
+    "download": "Scarica HTML per l’uso offline",
+    "updates": "Nel browser e nell’app installata, l’elenco si aggiorna automaticamente all’apertura, al ritorno in primo piano e alla riconnessione. Gli strumenti restano invariati.",
+    "fixedVersion": "Il file HTML non si aggiorna da solo, nemmeno online. Scaricalo di nuovo per ottenere una versione più recente.",
+    "author": "TaiOne suona come Taiwan. Se questi piccoli strumenti ti piacciono, spero che ti facciano amare un po’ di più anche Taiwan.",
+    "clear": "Azzera",
+    "checkUpdate": "Cerca e installa aggiornamenti",
+    "checking": "Verifica in corso…",
+    "latest": "Hai già la versione più recente.",
+    "updated": "L’aggiornamento sarà applicato alla prossima apertura.",
+    "updateFailed": "Aggiornamento non riuscito. Verifica la connessione e riprova.",
+    "app20": "Bussolotto per dadi",
+    "app21": "Bicchiere",
+    "sortBy": "Ordina per",
+    "category": "Categoria",
+    "modified": "Ultimo aggiornamento",
+    "created": "Data di creazione",
+    "byName": "Nome",
+    "recent": "Usate di recente",
+    "favorites": "Preferiti prima",
+    "oldFirst": "Prima i meno recenti",
+    "newFirst": "Prima i più recenti",
+    "timeTools": "Orologi e timer",
+    "mathTools": "Calcolo e apprendimento",
+    "typingTools": "Dattilografia",
+    "writingTools": "Scrittura e comunicazione",
+    "lights": "Illuminazione",
+    "measures": "Misure e orientamento",
+    "music": "Musica",
+    "fun": "Svago",
+    "other": "Altro",
+    "star": "Preferito",
+    "sortingHelp": "Scegli le categorie o un altro ordine. La freccia inverte le date. Preferiti, uso recente e ordinamento restano in questo browser.",
+    "app22": "Contatore",
+    "smallerText": "Riduci il testo",
+    "defaultText": "Ripristina le dimensioni predefinite del testo",
+    "largerText": "Ingrandisci il testo"
+  },
+  "ru": {
+    "androidDevices": "Телефоны и планшеты Android",
+    "directory": "Каталог приложений",
+    "search": "Поиск приложений",
+    "inspect": "Проверить версии",
+    "empty": "Нет результатов",
+    "oldVersion": "При открытии или перезагрузке вкладки инструмент автоматически проверяет наличие обновлений. В установленном инструменте выберите «?» → «Проверить и установить обновления». Для обновления автономной копии снова скачайте HTML-файл.",
+    "usage": "Нажмите на название приложения. Проверка только читает открытые файлы. # обозначает код содержимого. Для перехода и проверки нужен интернет.",
+    "app0": "Часы",
+    "app1": "Таймер",
+    "app2": "Калькулятор",
+    "app3": "Блокнот",
+    "app4": "Бегущая строка",
+    "app5": "Ночник",
+    "app6": "Подсветка",
+    "app7": "Световой стол",
+    "app8": "Компас встречи",
+    "app9": "Уровень",
+    "app10": "Шумомер",
+    "app11": "Метроном",
+    "app12": "Тюнер",
+    "app13": "Крупный текст",
+    "app14": "Тренажёр печати",
+    "app15": "Печать на китайском",
+    "app16": "Печать на английском",
+    "app17": "Секундомер с кругами",
+    "app18": "Простой секундомер",
+    "app19": "Устный счёт",
+    "name": "Русский",
+    "language": "Язык",
+    "auto": "Автоматически",
+    "help": "Справка",
+    "close": "Закрыть",
+    "installApple": "В Safari нажмите «Поделиться» → «На экран Домой» → «Добавить».",
+    "installAndroid": "В Chrome откройте меню ⋮, выберите «Установить» или «Добавить на главный экран» и следуйте инструкциям.",
+    "download": "Скачать HTML для работы офлайн",
+    "updates": "В браузере и в установленном приложении каталог автоматически обновляется при открытии, возврате на экран и восстановлении связи. Обновляется только список, сами инструменты не меняются.",
+    "fixedVersion": "HTML-файл не обновляется автоматически даже при подключении к интернету. Чтобы получить новую версию, скачайте файл ещё раз.",
+    "author": "TaiOne созвучно слову «Тайвань». Надеюсь, если вам понравятся эти маленькие инструменты, Тайвань тоже станет вам чуточку ближе.",
+    "clear": "Сброс",
+    "checkUpdate": "Проверить и установить обновления",
+    "checking": "Проверка…",
+    "latest": "У вас последняя версия.",
+    "updated": "Новая версия будет доступна при следующем запуске.",
+    "updateFailed": "Не удалось обновить. Проверьте подключение и повторите попытку.",
+    "app20": "Стаканчик для костей",
+    "app21": "Стакан для напитков",
+    "sortBy": "Сортировка",
+    "category": "Категория",
+    "modified": "Обновление",
+    "created": "Дата создания",
+    "byName": "Название",
+    "recent": "Недавние",
+    "favorites": "Сначала избранные",
+    "oldFirst": "Сначала старые",
+    "newFirst": "Сначала новые",
+    "timeTools": "Часы и таймеры",
+    "mathTools": "Вычисления и обучение",
+    "typingTools": "Печать",
+    "writingTools": "Письмо и общение",
+    "lights": "Освещение",
+    "measures": "Измерения и навигация",
+    "music": "Музыка",
+    "fun": "Развлечения",
+    "other": "Прочее",
+    "star": "Избранное",
+    "sortingHelp": "Выберите категории или сортировку. Стрелка меняет порядок дат. Избранное, недавние открытия и сортировка сохраняются только в этом браузере.",
+    "app22": "Счётчик",
+    "smallerText": "Уменьшить шрифт",
+    "defaultText": "Вернуть исходный размер шрифта",
+    "largerText": "Увеличить шрифт"
+  },
+  "tr": {
+    "androidDevices": "Android telefonlar ve tabletler",
+    "directory": "Uygulama listesi",
+    "search": "Uygulama ara",
+    "inspect": "Sürümleri denetle",
+    "empty": "Sonuç yok",
+    "oldVersion": "Tarayıcı sekmesini açtığınızda veya yenilediğinizde araç güncellemeleri otomatik olarak denetler. Yüklü araçta ? → Güncellemeleri denetle ve yükle seçeneğini kullanın. Çevrimdışı HTML dosyasını yeniden indirin.",
+    "usage": "Açmak için ada dokunun. Denetim yalnızca herkese açık dosyaları okur. # içerik kimliğidir. Bağlantılar ve denetim için internet gerekir.",
+    "app0": "Saat",
+    "app1": "Zamanlayıcı",
+    "app2": "Hesap makinesi",
+    "app3": "Not defteri",
+    "app4": "Kayan yazı",
+    "app5": "Gece lambası",
+    "app6": "Dolgu ışığı",
+    "app7": "Işıklı masa",
+    "app8": "Buluşma pusulası",
+    "app9": "Su terazisi",
+    "app10": "Ses ölçer",
+    "app11": "Metronom",
+    "app12": "Akort cihazı",
+    "app13": "Büyük yazı",
+    "app14": "Klavye çalışması",
+    "app15": "Çince yazma testi",
+    "app16": "İngilizce yazma testi",
+    "app17": "Turlu kronometre",
+    "app18": "Basit kronometre",
+    "app19": "Zihinden işlem",
+    "name": "Türkçe",
+    "language": "Dil",
+    "auto": "Otomatik",
+    "help": "Yardım",
+    "close": "Kapat",
+    "installApple": "Safari’de Paylaş → Ana Ekrana Ekle → Ekle seçeneklerine dokunun.",
+    "installAndroid": "Chrome’da ⋮ menüsünü açın, Yükle veya Ana ekrana ekle seçeneğine dokunun ve talimatları izleyin.",
+    "download": "Çevrimdışı HTML dosyasını indir",
+    "updates": "Dizin hem tarayıcıda hem de yüklü uygulamada açıldığında, ön plana geldiğinde veya bağlantı yeniden kurulduğunda otomatik olarak güncellenir. Yalnızca liste güncellenir, araçlar değişmez.",
+    "fixedVersion": "HTML dosyası internete bağlıyken bile otomatik olarak güncellenmez. Yeni sürüm için dosyayı yeniden indirin.",
+    "author": "TaiOne, Tayvan gibi okunuyor. Umarım bu küçük araçları beğenir ve Tayvan’ı da biraz daha seversiniz.",
+    "clear": "Sıfırla",
+    "checkUpdate": "Güncellemeleri denetle ve yükle",
+    "checking": "Kontrol ediliyor…",
+    "latest": "Sürüm güncel.",
+    "updated": "Güncelleme bir sonraki açılışta uygulanacak.",
+    "updateFailed": "Güncelleme başarısız. Bağlantıyı kontrol edip tekrar deneyin.",
+    "app20": "Zar bardağı",
+    "app21": "İçecek bardağı",
+    "sortBy": "Sıralama",
+    "category": "Kategori",
+    "modified": "Son güncelleme",
+    "created": "Oluşturulma tarihi",
+    "byName": "Ad",
+    "recent": "Son kullanılanlar",
+    "favorites": "Önce favoriler",
+    "oldFirst": "Önce en eski",
+    "newFirst": "Önce en yeni",
+    "timeTools": "Saat ve zamanlayıcılar",
+    "mathTools": "Hesaplama ve öğrenme",
+    "typingTools": "Yazma alıştırmaları",
+    "writingTools": "Yazı ve iletişim",
+    "lights": "Aydınlatma",
+    "measures": "Ölçüm ve yön bulma",
+    "music": "Müzik",
+    "fun": "Eğlence",
+    "other": "Diğer",
+    "star": "Favori",
+    "sortingHelp": "Kategori görünümünü veya sıralamayı seçin. Ok, tarih sırasını tersine çevirir. Favoriler, son kullanım ve sıralama yalnızca bu tarayıcıda saklanır.",
+    "app22": "Sayaç",
+    "smallerText": "Yazıyı küçült",
+    "defaultText": "Varsayılan yazı boyutuna dön",
+    "largerText": "Yazıyı büyüt"
+  },
+  "ar": {
+    "androidDevices": "هواتف Android وأجهزته اللوحية",
+    "directory": "دليل التطبيقات",
+    "search": "ابحث عن تطبيق",
+    "inspect": "تحقّق من الإصدارات",
+    "empty": "لا توجد نتائج",
+    "oldVersion": "تتحقق الأداة من التحديثات تلقائيًا عند فتح علامة التبويب أو إعادة تحميلها. في الأداة المثبّتة، اضغط على «؟» ثم «التحقق من التحديثات وتثبيتها». نزّل ملف HTML من جديد لتحديث النسخة المتاحة بلا إنترنت.",
+    "usage": "اضغط على الاسم لفتح التطبيق. يقرأ التحقق الملفات العامة فقط. يشير # إلى معرّف المحتوى. تتطلب الروابط والتحقق اتصالاً بالإنترنت.",
+    "app0": "الساعة",
+    "app1": "المؤقت",
+    "app2": "الحاسبة",
+    "app3": "دفتر الملاحظات",
+    "app4": "نص متحرك",
+    "app5": "ضوء ليلي",
+    "app6": "إضاءة مساعدة",
+    "app7": "لوحة إضاءة",
+    "app8": "بوصلة اللقاء",
+    "app9": "ميزان الماء",
+    "app10": "مقياس الصوت",
+    "app11": "بندول الإيقاع",
+    "app12": "ضبط الآلات",
+    "app13": "لوحة نص كبير",
+    "app14": "تدريب الكتابة",
+    "app15": "الكتابة بالصينية",
+    "app16": "الكتابة بالإنجليزية",
+    "app17": "ساعة إيقاف مع لفات",
+    "app18": "ساعة إيقاف بسيطة",
+    "app19": "الحساب الذهني",
+    "name": "العربية",
+    "language": "اللغة",
+    "auto": "تلقائي",
+    "help": "المساعدة",
+    "close": "إغلاق",
+    "installApple": "في Safari اختر مشاركة ← إضافة إلى الشاشة الرئيسية ← إضافة.",
+    "installAndroid": "في Chrome، افتح قائمة ⋮ واختر «تثبيت» أو «إضافة إلى الشاشة الرئيسية»، ثم اتبع التعليمات.",
+    "download": "تنزيل ملف HTML للعمل دون اتصال",
+    "updates": "يتحدّث الدليل تلقائيًا في المتصفح والتطبيق المثبّت عند فتحه أو العودة إليه أو استعادة الاتصال. يقتصر التحديث على القائمة ولا يغيّر الأدوات.",
+    "fixedVersion": "لا يتحدّث ملف HTML تلقائيًا حتى عند الاتصال بالإنترنت. نزّله مرة أخرى للحصول على إصدار أحدث.",
+    "author": "يُشبه نطق TaiOne اسم تايوان. إذا أعجبتك هذه الأدوات الصغيرة، فأتمنى أن تحبّ تايوان أكثر قليلًا أيضًا.",
+    "clear": "مسح",
+    "checkUpdate": "التحقق من التحديثات وتثبيتها",
+    "checking": "جارٍ التحقّق…",
+    "latest": "لديك أحدث إصدار.",
+    "updated": "سيُطبَّق التحديث عند فتح التطبيق في المرة القادمة.",
+    "updateFailed": "تعذّر التحديث. تحقّق من الاتصال وحاول مجددًا.",
+    "app20": "كوب النرد",
+    "app21": "كوب مشروبات",
+    "sortBy": "ترتيب حسب",
+    "category": "الفئة",
+    "modified": "آخر تحديث",
+    "created": "تاريخ الإنشاء",
+    "byName": "الاسم",
+    "recent": "المستخدمة مؤخرًا",
+    "favorites": "المفضلة أولًا",
+    "oldFirst": "الأقدم أولًا",
+    "newFirst": "الأحدث أولًا",
+    "timeTools": "الساعات والمؤقتات",
+    "mathTools": "الحساب والتعلم",
+    "typingTools": "تدريب الكتابة",
+    "writingTools": "الكتابة والتواصل",
+    "lights": "الإضاءة",
+    "measures": "القياس والملاحة",
+    "music": "الموسيقى",
+    "fun": "الترفيه",
+    "other": "أخرى",
+    "star": "المفضلة",
+    "sortingHelp": "اختر عرض الفئات أو الترتيب. يعكس السهم ترتيب التواريخ. تُحفظ المفضلة والاستخدامات الأخيرة والترتيب في هذا المتصفح فقط.",
+    "app22": "عدّاد",
+    "smallerText": "تصغير النص",
+    "defaultText": "استعادة حجم النص الافتراضي",
+    "largerText": "تكبير النص"
+  },
+  "hi": {
+    "androidDevices": "Android फ़ोन और टैबलेट",
+    "directory": "ऐप सूची",
+    "search": "ऐप खोजें",
+    "inspect": "संस्करण जाँचें",
+    "empty": "कोई परिणाम नहीं",
+    "oldVersion": "ब्राउज़र टैब खोलने या रीलोड करने पर टूल अपने आप अपडेट की जाँच करता है। इंस्टॉल किए गए टूल में ? → अपडेट देखें और इंस्टॉल करें चुनें। ऑफ़लाइन HTML फ़ाइल दोबारा डाउनलोड करें।",
+    "usage": "खोलने के लिए नाम पर टैप करें। जाँच में केवल सार्वजनिक फ़ाइलें पढ़ी जाती हैं। # सामग्री की पहचान है। लिंक और जाँच के लिए इंटरनेट चाहिए।",
+    "app0": "घड़ी",
+    "app1": "टाइमर",
+    "app2": "कैलकुलेटर",
+    "app3": "नोटपैड",
+    "app4": "चलता पाठ",
+    "app5": "रात की रोशनी",
+    "app6": "सहायक रोशनी",
+    "app7": "लाइटबॉक्स",
+    "app8": "मिलने का कंपास",
+    "app9": "लेवल",
+    "app10": "ध्वनि मीटर",
+    "app11": "मेट्रोनोम",
+    "app12": "ट्यूनर",
+    "app13": "बड़े अक्षर",
+    "app14": "टाइपिंग अभ्यास",
+    "app15": "चीनी टाइपिंग",
+    "app16": "अंग्रेज़ी टाइपिंग",
+    "app17": "लैप स्टॉपवॉच",
+    "app18": "सरल स्टॉपवॉच",
+    "app19": "मानसिक गणित",
+    "name": "हिन्दी",
+    "language": "भाषा",
+    "auto": "स्वचालित",
+    "help": "सहायता",
+    "close": "बंद करें",
+    "installApple": "Safari में शेयर करें → होम स्क्रीन पर जोड़ें → जोड़ें पर टैप करें।",
+    "installAndroid": "Chrome में ⋮ मेन्यू खोलें, इंस्टॉल करें या होम स्क्रीन पर जोड़ें चुनें और निर्देशों का पालन करें।",
+    "download": "ऑफ़लाइन इस्तेमाल के लिए HTML डाउनलोड करें",
+    "updates": "ब्राउज़र और इंस्टॉल किए गए ऐप में डायरेक्टरी खुलने पर, उस पर वापस आने पर या कनेक्शन बहाल होने पर अपने आप अपडेट होती है। सिर्फ़ सूची अपडेट होती है, टूल नहीं।",
+    "fixedVersion": "इंटरनेट से जुड़े होने पर भी HTML फ़ाइल अपने आप अपडेट नहीं होती। नए संस्करण के लिए इसे दोबारा डाउनलोड करें।",
+    "author": "TaiOne सुनने में ताइवान जैसा लगता है। उम्मीद है कि अगर आपको ये छोटे-छोटे टूल पसंद आएँ, तो ताइवान भी थोड़ा और प्यारा लगेगा।",
+    "clear": "रीसेट",
+    "checkUpdate": "अपडेट देखें और इंस्टॉल करें",
+    "checking": "जाँच जारी है…",
+    "latest": "आपके पास नवीनतम संस्करण है।",
+    "updated": "अगली बार ऐप खोलने पर नया संस्करण लागू होगा।",
+    "updateFailed": "अपडेट नहीं हुआ। कनेक्शन जाँचकर फिर प्रयास करें।",
+    "app20": "पासों का कप",
+    "app21": "पेय का गिलास",
+    "sortBy": "क्रम चुनें",
+    "category": "श्रेणी",
+    "modified": "अंतिम अपडेट",
+    "created": "बनाने की तारीख",
+    "byName": "नाम",
+    "recent": "हाल में इस्तेमाल",
+    "favorites": "पहले पसंदीदा",
+    "oldFirst": "पहले पुराने",
+    "newFirst": "पहले नए",
+    "timeTools": "घड़ी और टाइमर",
+    "mathTools": "गणना और सीखना",
+    "typingTools": "टाइपिंग अभ्यास",
+    "writingTools": "लेखन और संचार",
+    "lights": "प्रकाश",
+    "measures": "माप और दिशा",
+    "music": "संगीत",
+    "fun": "मनोरंजन",
+    "other": "अन्य",
+    "star": "पसंदीदा",
+    "sortingHelp": "श्रेणी या क्रम चुनें। तीर से तारीखों का क्रम पलटें। पसंदीदा, हाल का उपयोग और क्रम केवल इसी ब्राउज़र में सहेजे जाते हैं।",
+    "app22": "गिनती काउंटर",
+    "smallerText": "अक्षर छोटे करें",
+    "defaultText": "अक्षरों का डिफ़ॉल्ट आकार बहाल करें",
+    "largerText": "अक्षर बड़े करें"
+  },
+  "bn": {
+    "androidDevices": "Android ফোন ও ট্যাবলেট",
+    "directory": "অ্যাপ তালিকা",
+    "search": "অ্যাপ খুঁজুন",
+    "inspect": "সংস্করণ দেখুন",
+    "empty": "কোনও ফল নেই",
+    "oldVersion": "ব্রাউজারের ট্যাব খুললে বা আবার লোড করলে টুল নিজে থেকেই আপডেট খোঁজে। ইনস্টল করা টুলে ? → আপডেট খুঁজুন ও ইনস্টল করুন বেছে নিন। অফলাইন HTML ফাইলটি আবার ডাউনলোড করুন।",
+    "usage": "খুলতে নাম চাপুন। যাচাইয়ের সময় শুধু প্রকাশ্য ফাইল পড়া হয়। # কনটেন্ট আইডি বোঝায়। লিঙ্ক ও যাচাইয়ের জন্য ইন্টারনেট প্রয়োজন।",
+    "app0": "ঘড়ি",
+    "app1": "টাইমার",
+    "app2": "ক্যালকুলেটর",
+    "app3": "নোটপ্যাড",
+    "app4": "চলমান লেখা",
+    "app5": "রাতের আলো",
+    "app6": "সহায়ক আলো",
+    "app7": "লাইটবক্স",
+    "app8": "মিলনের কম্পাস",
+    "app9": "লেভেল",
+    "app10": "শব্দ মিটার",
+    "app11": "মেট্রোনোম",
+    "app12": "টিউনার",
+    "app13": "বড় লেখা",
+    "app14": "টাইপিং অনুশীলন",
+    "app15": "চীনা টাইপিং",
+    "app16": "ইংরেজি টাইপিং",
+    "app17": "ল্যাপ স্টপওয়াচ",
+    "app18": "সহজ স্টপওয়াচ",
+    "app19": "মনে মনে হিসাব",
+    "name": "বাংলা",
+    "language": "ভাষা",
+    "auto": "স্বয়ংক্রিয়",
+    "help": "সহায়তা",
+    "close": "বন্ধ করুন",
+    "installApple": "Safari-তে শেয়ার → হোম স্ক্রিনে যোগ করুন → যোগ করুন চাপুন।",
+    "installAndroid": "Chrome-এ ⋮ মেনু খুলুন, ইনস্টল করুন বা হোম স্ক্রিনে যোগ করুন বেছে নিন এবং নির্দেশনা অনুসরণ করুন।",
+    "download": "অফলাইনে ব্যবহারের জন্য HTML ডাউনলোড করুন",
+    "updates": "ব্রাউজার ও ইনস্টল করা অ্যাপ উভয় ক্ষেত্রেই ডিরেক্টরি খুললে, তাতে ফিরে এলে বা সংযোগ ফিরে পেলে তালিকা নিজে থেকেই আপডেট হয়। এতে টুলগুলো আপডেট হয় না।",
+    "fixedVersion": "ইন্টারনেট সংযোগ থাকলেও HTML ফাইল নিজে থেকে আপডেট হয় না। নতুন সংস্করণের জন্য আবার ডাউনলোড করুন।",
+    "author": "TaiOne নামটি শুনতে তাইওয়ানের মতো। আশা করি এই ছোট ছোট টুলগুলো আপনার ভালো লাগলে তাইওয়ানকেও আরেকটু বেশি ভালো লাগবে।",
+    "clear": "মুছুন",
+    "checkUpdate": "আপডেট খুঁজুন ও ইনস্টল করুন",
+    "checking": "যাচাই চলছে…",
+    "latest": "আপনার কাছে সর্বশেষ সংস্করণ আছে।",
+    "updated": "পরের বার অ্যাপ খুললে নতুন সংস্করণ চালু হবে।",
+    "updateFailed": "আপডেট হয়নি। সংযোগ দেখে আবার চেষ্টা করুন।",
+    "app20": "পাশার কাপ",
+    "app21": "পানীয়ের গ্লাস",
+    "sortBy": "সাজানোর ধরন",
+    "category": "বিভাগ",
+    "modified": "শেষ আপডেট",
+    "created": "তৈরির তারিখ",
+    "byName": "নাম",
+    "recent": "সম্প্রতি ব্যবহৃত",
+    "favorites": "পছন্দেরগুলো আগে",
+    "oldFirst": "পুরোনো আগে",
+    "newFirst": "নতুন আগে",
+    "timeTools": "ঘড়ি ও টাইমার",
+    "mathTools": "হিসাব ও শিক্ষা",
+    "typingTools": "টাইপিং অনুশীলন",
+    "writingTools": "লেখা ও যোগাযোগ",
+    "lights": "আলো",
+    "measures": "পরিমাপ ও দিকনির্ণয়",
+    "music": "সংগীত",
+    "fun": "বিনোদন",
+    "other": "অন্যান্য",
+    "star": "পছন্দের",
+    "sortingHelp": "বিভাগ বা সাজানোর ধরন বাছুন। তীর দিয়ে তারিখের ক্রম উল্টান। পছন্দ, সাম্প্রতিক ব্যবহার ও ক্রম শুধু এই ব্রাউজারে থাকে।",
+    "app22": "গণনাযন্ত্র",
+    "smallerText": "লেখা ছোট করুন",
+    "defaultText": "লেখার ডিফল্ট আকার ফিরিয়ে আনুন",
+    "largerText": "লেখা বড় করুন"
+  },
+  "id": {
+    "androidDevices": "Ponsel dan tablet Android",
+    "directory": "Daftar aplikasi",
+    "search": "Cari aplikasi",
+    "inspect": "Periksa versi",
+    "empty": "Tidak ada hasil",
+    "oldVersion": "Alat otomatis memeriksa pembaruan saat tab browser dibuka atau dimuat ulang. Di alat yang terinstal, pilih ? → Periksa dan instal pembaruan. Unduh ulang file HTML untuk memperbarui salinan offline.",
+    "usage": "Ketuk nama untuk membuka aplikasi. Pemeriksaan hanya membaca berkas publik. # menandai ID konten. Tautan dan pemeriksaan memerlukan internet.",
+    "app0": "Jam",
+    "app1": "Pewaktu",
+    "app2": "Kalkulator",
+    "app3": "Catatan",
+    "app4": "Teks berjalan",
+    "app5": "Lampu malam",
+    "app6": "Lampu tambahan",
+    "app7": "Kotak cahaya",
+    "app8": "Kompas pertemuan",
+    "app9": "Waterpas",
+    "app10": "Pengukur suara",
+    "app11": "Metronom",
+    "app12": "Penyetem",
+    "app13": "Teks besar",
+    "app14": "Latihan mengetik",
+    "app15": "Tes ketik Mandarin",
+    "app16": "Tes ketik Inggris",
+    "app17": "Stopwatch putaran",
+    "app18": "Stopwatch sederhana",
+    "app19": "Berhitung mental",
+    "name": "Bahasa Indonesia",
+    "language": "Bahasa",
+    "auto": "Otomatis",
+    "help": "Bantuan",
+    "close": "Tutup",
+    "installApple": "Di Safari, ketuk Bagikan → Tambah ke Layar Utama → Tambah.",
+    "installAndroid": "Di Chrome, buka menu ⋮, pilih Instal atau Tambahkan ke layar utama, lalu ikuti petunjuknya.",
+    "download": "Unduh HTML untuk penggunaan offline",
+    "updates": "Di browser maupun aplikasi yang terinstal, direktori diperbarui otomatis saat dibuka, ditampilkan kembali, atau terhubung kembali ke internet. Hanya daftar yang diperbarui, tanpa mengubah alat.",
+    "fixedVersion": "File HTML tidak diperbarui otomatis meskipun terhubung ke internet. Unduh lagi untuk mendapatkan versi yang lebih baru.",
+    "author": "TaiOne terdengar seperti Taiwan. Jika Anda menyukai alat-alat kecil ini, semoga Anda juga makin menyukai Taiwan.",
+    "clear": "Hapus",
+    "checkUpdate": "Periksa dan instal pembaruan",
+    "checking": "Memeriksa…",
+    "latest": "Versi sudah terbaru.",
+    "updated": "Pembaruan akan diterapkan saat aplikasi dibuka kembali.",
+    "updateFailed": "Pembaruan gagal. Periksa koneksi dan coba lagi.",
+    "app20": "Gelas dadu",
+    "app21": "Gelas minum",
+    "sortBy": "Urutkan menurut",
+    "category": "Kategori",
+    "modified": "Terakhir diperbarui",
+    "created": "Tanggal dibuat",
+    "byName": "Nama",
+    "recent": "Terakhir digunakan",
+    "favorites": "Favorit dahulu",
+    "oldFirst": "Terlama dahulu",
+    "newFirst": "Terbaru dahulu",
+    "timeTools": "Jam dan pengatur waktu",
+    "mathTools": "Hitung dan belajar",
+    "typingTools": "Latihan mengetik",
+    "writingTools": "Menulis dan komunikasi",
+    "lights": "Pencahayaan",
+    "measures": "Pengukuran dan navigasi",
+    "music": "Musik",
+    "fun": "Hiburan",
+    "other": "Lainnya",
+    "star": "Favorit",
+    "sortingHelp": "Pilih kategori atau urutan daftar. Panah membalik urutan tanggal. Favorit, penggunaan terakhir, dan urutan hanya disimpan di peramban ini.",
+    "app22": "Penghitung",
+    "smallerText": "Perkecil teks",
+    "defaultText": "Pulihkan ukuran teks bawaan",
+    "largerText": "Perbesar teks"
+  },
+  "vi": {
+    "androidDevices": "Điện thoại và máy tính bảng Android",
+    "directory": "Danh sách ứng dụng",
+    "search": "Tìm ứng dụng",
+    "inspect": "Kiểm tra phiên bản",
+    "empty": "Không có kết quả",
+    "oldVersion": "Công cụ tự kiểm tra bản cập nhật khi bạn mở hoặc tải lại thẻ trình duyệt. Trong công cụ đã cài đặt, chọn ? → Kiểm tra và cài đặt bản cập nhật. Hãy tải lại tệp HTML để cập nhật bản ngoại tuyến.",
+    "usage": "Chạm vào tên để mở. Việc kiểm tra chỉ đọc tệp công khai. # là mã nội dung. Cần Internet để mở liên kết và kiểm tra.",
+    "app0": "Đồng hồ",
+    "app1": "Hẹn giờ",
+    "app2": "Máy tính",
+    "app3": "Sổ tay",
+    "app4": "Chữ chạy",
+    "app5": "Đèn ngủ",
+    "app6": "Đèn bổ trợ",
+    "app7": "Bàn sáng",
+    "app8": "La bàn hẹn gặp",
+    "app9": "Thước thủy",
+    "app10": "Đo âm lượng",
+    "app11": "Máy đếm nhịp",
+    "app12": "Chỉnh dây",
+    "app13": "Chữ lớn",
+    "app14": "Luyện gõ",
+    "app15": "Gõ tiếng Trung",
+    "app16": "Gõ tiếng Anh",
+    "app17": "Đồng hồ bấm giờ từng vòng",
+    "app18": "Đồng hồ bấm giờ đơn giản",
+    "app19": "Tính nhẩm",
+    "name": "Tiếng Việt",
+    "language": "Ngôn ngữ",
+    "auto": "Tự động",
+    "help": "Hướng dẫn",
+    "close": "Đóng",
+    "installApple": "Trong Safari, chạm Chia sẻ → Thêm vào MH chính → Thêm.",
+    "installAndroid": "Trong Chrome, mở trình đơn ⋮, chọn Cài đặt hoặc Thêm vào màn hình chính rồi làm theo hướng dẫn.",
+    "download": "Tải tệp HTML dùng ngoại tuyến",
+    "updates": "Cả trên trình duyệt và trong ứng dụng đã cài đặt, danh mục tự cập nhật khi bạn mở, quay lại hoặc kết nối lại mạng. Chỉ danh sách được cập nhật, các công cụ vẫn giữ nguyên.",
+    "fixedVersion": "Tệp HTML không tự cập nhật ngay cả khi có mạng. Hãy tải lại để dùng phiên bản mới hơn.",
+    "author": "TaiOne nghe gần giống Taiwan, tên tiếng Anh của Đài Loan. Nếu bạn thích những công cụ nhỏ này, hy vọng bạn cũng sẽ yêu Đài Loan thêm một chút.",
+    "clear": "Xóa",
+    "checkUpdate": "Kiểm tra và cài đặt bản cập nhật",
+    "checking": "Đang kiểm tra…",
+    "latest": "Bạn đang dùng phiên bản mới nhất.",
+    "updated": "Bản cập nhật sẽ có hiệu lực khi mở ứng dụng lần tới.",
+    "updateFailed": "Không thể cập nhật. Hãy kiểm tra kết nối và thử lại.",
+    "app20": "Cốc lắc xúc xắc",
+    "app21": "Ly nước",
+    "sortBy": "Sắp xếp theo",
+    "category": "Danh mục",
+    "modified": "Cập nhật gần nhất",
+    "created": "Ngày tạo",
+    "byName": "Tên",
+    "recent": "Dùng gần đây",
+    "favorites": "Ưu tiên yêu thích",
+    "oldFirst": "Cũ nhất trước",
+    "newFirst": "Mới nhất trước",
+    "timeTools": "Đồng hồ và hẹn giờ",
+    "mathTools": "Tính toán và học tập",
+    "typingTools": "Luyện gõ",
+    "writingTools": "Viết và giao tiếp",
+    "lights": "Chiếu sáng",
+    "measures": "Đo lường và định vị",
+    "music": "Âm nhạc",
+    "fun": "Giải trí",
+    "other": "Khác",
+    "star": "Yêu thích",
+    "sortingHelp": "Chọn chế độ phân loại hoặc sắp xếp. Nhấn mũi tên để đảo thứ tự ngày. Mục yêu thích, lần dùng gần đây và cách sắp xếp chỉ lưu trong trình duyệt này.",
+    "app22": "Bộ đếm",
+    "smallerText": "Giảm cỡ chữ",
+    "defaultText": "Khôi phục cỡ chữ mặc định",
+    "largerText": "Tăng cỡ chữ"
+  },
+  "th": {
+    "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
+    "directory": "รายการแอป",
+    "search": "ค้นหาแอป",
+    "inspect": "ตรวจสอบเวอร์ชัน",
+    "empty": "ไม่พบแอป",
+    "oldVersion": "เครื่องมือจะตรวจหาการอัปเดตอัตโนมัติเมื่อเปิดหรือโหลดแท็บเบราว์เซอร์ซ้ำ หากติดตั้งเครื่องมือแล้ว ให้เลือก ? → ตรวจสอบและติดตั้งการอัปเดตในเครื่องมือนั้น หากใช้แบบออฟไลน์ ให้ดาวน์โหลดไฟล์ HTML ใหม่",
+    "usage": "แตะชื่อเพื่อเปิดแอป การตรวจสอบจะอ่านเฉพาะไฟล์สาธารณะ # หมายถึงรหัสเนื้อหา ต้องใช้อินเทอร์เน็ตเพื่อเปิดลิงก์และตรวจสอบ",
+    "app0": "นาฬิกา",
+    "app1": "จับเวลา",
+    "app2": "เครื่องคิดเลข",
+    "app3": "สมุดบันทึก",
+    "app4": "ข้อความวิ่ง",
+    "app5": "ไฟกลางคืน",
+    "app6": "ไฟเสริม",
+    "app7": "กล่องไฟ",
+    "app8": "เข็มทิศนัดพบ",
+    "app9": "ระดับน้ำ",
+    "app10": "เครื่องวัดเสียง",
+    "app11": "เครื่องกำกับจังหวะ",
+    "app12": "เครื่องตั้งสาย",
+    "app13": "ตัวอักษรใหญ่",
+    "app14": "ฝึกพิมพ์",
+    "app15": "ทดสอบพิมพ์ภาษาจีน",
+    "app16": "ทดสอบพิมพ์ภาษาอังกฤษ",
+    "app17": "นาฬิกาจับเวลาแบบรอบ",
+    "app18": "นาฬิกาจับเวลาแบบง่าย",
+    "app19": "ฝึกคิดเลขในใจ",
+    "name": "ไทย",
+    "language": "ภาษา",
+    "auto": "อัตโนมัติ",
+    "help": "วิธีใช้",
+    "close": "ปิด",
+    "installApple": "ใน Safari แตะแชร์ → เพิ่มไปยังหน้าจอโฮม → เพิ่ม",
+    "installAndroid": "ใน Chrome ให้เปิดเมนู ⋮ เลือกติดตั้งหรือเพิ่มลงในหน้าจอหลัก แล้วทำตามคำแนะนำ",
+    "download": "ดาวน์โหลด HTML สำหรับใช้ออฟไลน์",
+    "updates": "ทั้งในเบราว์เซอร์และแอปที่ติดตั้ง ไดเรกทอรีจะอัปเดตอัตโนมัติเมื่อเปิด กลับมาที่หน้ารายการ หรือเชื่อมต่ออีกครั้ง การอัปเดตนี้มีผลเฉพาะรายการ เครื่องมือจะไม่เปลี่ยนแปลง",
+    "fixedVersion": "ไฟล์ HTML จะไม่อัปเดตอัตโนมัติแม้จะเชื่อมต่ออินเทอร์เน็ต หากต้องการเวอร์ชันใหม่ ให้ดาวน์โหลดอีกครั้ง",
+    "author": "TaiOne ออกเสียงคล้ายกับคำว่าไต้หวัน ถ้าคุณชอบเครื่องมือเล็ก ๆ เหล่านี้ ก็หวังว่าคุณจะชอบไต้หวันมากขึ้นอีกนิดด้วย",
+    "clear": "ล้าง",
+    "checkUpdate": "ตรวจสอบและติดตั้งการอัปเดต",
+    "checking": "กำลังตรวจสอบ…",
+    "latest": "คุณใช้เวอร์ชันล่าสุดแล้ว",
+    "updated": "เวอร์ชันใหม่จะมีผลเมื่อเปิดแอปครั้งถัดไป",
+    "updateFailed": "อัปเดตไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+    "app20": "ถ้วยเขย่าลูกเต๋า",
+    "app21": "แก้วเครื่องดื่ม",
+    "sortBy": "เรียงตาม",
+    "category": "หมวดหมู่",
+    "modified": "อัปเดตล่าสุด",
+    "created": "วันที่สร้าง",
+    "byName": "ชื่อ",
+    "recent": "ใช้ล่าสุด",
+    "favorites": "รายการโปรดก่อน",
+    "oldFirst": "เก่าก่อน",
+    "newFirst": "ใหม่ก่อน",
+    "timeTools": "นาฬิกาและตัวจับเวลา",
+    "mathTools": "การคำนวณและการเรียนรู้",
+    "typingTools": "ฝึกพิมพ์",
+    "writingTools": "การเขียนและการสื่อสาร",
+    "lights": "แสงสว่าง",
+    "measures": "การวัดและนำทาง",
+    "music": "ดนตรี",
+    "fun": "ความบันเทิง",
+    "other": "อื่น ๆ",
+    "star": "รายการโปรด",
+    "sortingHelp": "เลือกหมวดหมู่หรือวิธีเรียงรายการ กดลูกศรเพื่อกลับลำดับวันที่ รายการโปรด ประวัติการใช้ล่าสุด และวิธีเรียงจะเก็บไว้ในเบราว์เซอร์นี้เท่านั้น",
+    "app22": "เครื่องนับ",
+    "smallerText": "ลดขนาดตัวอักษร",
+    "defaultText": "คืนค่าขนาดตัวอักษรเริ่มต้น",
+    "largerText": "เพิ่มขนาดตัวอักษร"
+  }
+};
+
+function matchLanguage(tag) {
+  if (!tag) return;
+  const [base, ...parts] = tag.toLowerCase().replaceAll('_', '-').split('-');
+  if (base === 'zh') {
+    if (parts.includes('hant')) return 'zh-TW';
+    if (parts.includes('hans')) return 'zh-CN';
+    return parts.some(part => ['tw', 'hk', 'mo'].includes(part)) ? 'zh-TW' : 'zh-CN';
+  }
+  if (Object.hasOwn(messages, base)) return base;
+}
+
+function detectLanguage(preferences, language) {
+  const primary = preferences?.[0] || language;
+  return matchLanguage(primary) || 'en';
+}
+
+if (typeof module !== 'undefined') module.exports = { messages, matchLanguage, detectLanguage };
+
+// Version history in Help.
+for (const [code, labels] of Object.entries({
+  "en": {
+    "pastTitle": "Version history",
+    "pastCurrent": "Current version",
+    "pastHint": "Open a fixed version in a new tab with separate settings, or download its HTML file. Your current app stays unchanged.",
+    "openPast": "Open",
+    "savePast": "Download",
+    "pastAll": "Show all versions",
+    "pastLoading": "Loading…",
+    "pastEmpty": "No earlier versions available.",
+    "pastUnavailable": "Connect to the internet and reopen version history to retry."
+  },
+  "zh-TW": {
+    "pastTitle": "歷史版本",
+    "pastCurrent": "目前版本",
+    "pastHint": "開啟舊版會另開分頁，版本固定、設定分開保存，不影響目前版本。也可下載單檔 HTML。",
+    "openPast": "開啟",
+    "savePast": "下載",
+    "pastAll": "顯示全部版本",
+    "pastLoading": "載入中…",
+    "pastEmpty": "目前沒有可用的舊版。",
+    "pastUnavailable": "無法載入。請確認網路連線後重新展開歷史版本。"
+  },
+  "zh-CN": {
+    "pastTitle": "历史版本",
+    "pastCurrent": "当前版本",
+    "pastHint": "旧版会在新标签页中打开，版本固定，设置单独保存，不影响当前版本。也可下载单个 HTML 文件。",
+    "openPast": "打开",
+    "savePast": "下载",
+    "pastAll": "显示全部版本",
+    "pastLoading": "正在加载…",
+    "pastEmpty": "暂无可用的旧版。",
+    "pastUnavailable": "加载失败。请联网后重新展开历史版本。"
+  },
+  "ja": {
+    "pastTitle": "バージョン履歴",
+    "pastCurrent": "現在のバージョン",
+    "pastHint": "旧版は別のタブで開きます。自動更新はなく、設定は別に保存されます。現在の版には影響しません。HTML ファイルもダウンロードできます。",
+    "openPast": "開く",
+    "savePast": "ダウンロード",
+    "pastAll": "すべてのバージョンを表示",
+    "pastLoading": "読み込み中…",
+    "pastEmpty": "利用できる旧版はありません。",
+    "pastUnavailable": "接続を確認して履歴を開き直してください。"
+  },
+  "ko": {
+    "pastTitle": "버전 기록",
+    "pastCurrent": "현재 버전",
+    "pastHint": "이전 버전은 새 탭에서 열리며 자동으로 업데이트되지 않습니다. 설정은 별도로 저장되며 현재 버전에는 영향을 주지 않습니다. HTML 파일도 받을 수 있습니다.",
+    "openPast": "열기",
+    "savePast": "다운로드",
+    "pastAll": "모든 버전 표시",
+    "pastLoading": "불러오는 중…",
+    "pastEmpty": "사용 가능한 이전 버전이 없습니다.",
+    "pastUnavailable": "인터넷 연결을 확인하고 버전 기록을 다시 여세요."
+  },
+  "es": {
+    "pastTitle": "Historial de versiones",
+    "pastCurrent": "Versión actual",
+    "pastHint": "Abre una versión fija en otra pestaña con ajustes independientes o descarga el archivo HTML. La versión actual no cambia.",
+    "openPast": "Abrir",
+    "savePast": "Descargar",
+    "pastAll": "Ver todas las versiones",
+    "pastLoading": "Cargando…",
+    "pastEmpty": "No hay versiones anteriores disponibles.",
+    "pastUnavailable": "Comprueba la conexión y vuelve a abrir el historial."
+  },
+  "pt": {
+    "pastTitle": "Histórico de versões",
+    "pastCurrent": "Versão atual",
+    "pastHint": "Abra uma versão fixa em outra aba com configurações separadas ou baixe o arquivo HTML. A versão atual não muda.",
+    "openPast": "Abrir",
+    "savePast": "Baixar",
+    "pastAll": "Ver todas as versões",
+    "pastLoading": "Carregando…",
+    "pastEmpty": "Não há versões anteriores disponíveis.",
+    "pastUnavailable": "Confira a conexão e abra o histórico novamente."
+  },
+  "fr": {
+    "pastTitle": "Historique des versions",
+    "pastCurrent": "Version actuelle",
+    "pastHint": "Ouvrez une version fixe dans un nouvel onglet avec ses propres réglages ou téléchargez le fichier HTML. La version actuelle reste inchangée.",
+    "openPast": "Ouvrir",
+    "savePast": "Télécharger",
+    "pastAll": "Voir toutes les versions",
+    "pastLoading": "Chargement…",
+    "pastEmpty": "Aucune version antérieure disponible.",
+    "pastUnavailable": "Vérifiez votre connexion et rouvrez l’historique."
+  },
+  "de": {
+    "pastTitle": "Versionsverlauf",
+    "pastCurrent": "Aktuelle Version",
+    "pastHint": "Öffne eine feste Version mit eigenen Einstellungen in einem neuen Tab oder lade die HTML-Datei herunter. Die aktuelle Version bleibt unverändert.",
+    "openPast": "Öffnen",
+    "savePast": "Herunterladen",
+    "pastAll": "Alle Versionen anzeigen",
+    "pastLoading": "Wird geladen…",
+    "pastEmpty": "Keine älteren Versionen verfügbar.",
+    "pastUnavailable": "Prüfe die Internetverbindung und öffne den Versionsverlauf erneut."
+  },
+  "it": {
+    "pastTitle": "Cronologia versioni",
+    "pastCurrent": "Versione attuale",
+    "pastHint": "Apri una versione fissa in una nuova scheda con impostazioni separate o scarica il file HTML. La versione attuale non cambia.",
+    "openPast": "Apri",
+    "savePast": "Scarica",
+    "pastAll": "Mostra tutte le versioni",
+    "pastLoading": "Caricamento…",
+    "pastEmpty": "Nessuna versione precedente disponibile.",
+    "pastUnavailable": "Controlla la connessione e riapri la cronologia."
+  },
+  "ru": {
+    "pastTitle": "История версий",
+    "pastCurrent": "Текущая версия",
+    "pastHint": "Откройте версию без автообновлений в новой вкладке с отдельными настройками или скачайте HTML-файл. Текущая версия не изменится.",
+    "openPast": "Открыть",
+    "savePast": "Скачать",
+    "pastAll": "Все версии",
+    "pastLoading": "Загрузка…",
+    "pastEmpty": "Нет доступных предыдущих версий.",
+    "pastUnavailable": "Проверьте подключение и снова откройте историю версий."
+  },
+  "tr": {
+    "pastTitle": "Sürüm geçmişi",
+    "pastCurrent": "Geçerli sürüm",
+    "pastHint": "Ayarları ayrı tutulan sabit bir sürümü yeni sekmede açın veya HTML dosyasını indirin. Geçerli sürüm değişmez.",
+    "openPast": "Aç",
+    "savePast": "İndir",
+    "pastAll": "Tüm sürümleri göster",
+    "pastLoading": "Yükleniyor…",
+    "pastEmpty": "Önceki sürüm yok.",
+    "pastUnavailable": "Bağlantıyı kontrol edip sürüm geçmişini yeniden açın."
+  },
+  "ar": {
+    "pastTitle": "سجل الإصدارات",
+    "pastCurrent": "الإصدار الحالي",
+    "pastHint": "افتح إصدارًا ثابتًا بإعدادات مستقلة في علامة تبويب جديدة أو نزّل ملف HTML. لن يتغير الإصدار الحالي.",
+    "openPast": "فتح",
+    "savePast": "تنزيل",
+    "pastAll": "عرض كل الإصدارات",
+    "pastLoading": "جارٍ التحميل…",
+    "pastEmpty": "لا توجد إصدارات سابقة متاحة.",
+    "pastUnavailable": "تحقق من الاتصال بالإنترنت وافتح سجل الإصدارات مجددًا."
+  },
+  "hi": {
+    "pastTitle": "संस्करण इतिहास",
+    "pastCurrent": "मौजूदा संस्करण",
+    "pastHint": "अलग सेटिंग वाला पुराना संस्करण नए टैब में खोलें या HTML फ़ाइल डाउनलोड करें। यह अपने आप अपडेट नहीं होगा और मौजूदा संस्करण नहीं बदलेगा।",
+    "openPast": "खोलें",
+    "savePast": "डाउनलोड करें",
+    "pastAll": "सभी संस्करण दिखाएँ",
+    "pastLoading": "लोड हो रहा है…",
+    "pastEmpty": "कोई पुराना संस्करण उपलब्ध नहीं है।",
+    "pastUnavailable": "इंटरनेट कनेक्शन जाँचें और इतिहास फिर से खोलें।"
+  },
+  "bn": {
+    "pastTitle": "সংস্করণের ইতিহাস",
+    "pastCurrent": "বর্তমান সংস্করণ",
+    "pastHint": "আলাদা সেটিংসসহ পুরোনো সংস্করণ নতুন ট্যাবে খুলুন বা HTML ফাইল ডাউনলোড করুন। এটি নিজে থেকে আপডেট হবে না এবং বর্তমান সংস্করণ বদলাবে না।",
+    "openPast": "খুলুন",
+    "savePast": "ডাউনলোড",
+    "pastAll": "সব সংস্করণ দেখুন",
+    "pastLoading": "লোড হচ্ছে…",
+    "pastEmpty": "কোনো পুরোনো সংস্করণ নেই।",
+    "pastUnavailable": "ইন্টারনেট সংযোগ দেখে আবার ইতিহাস খুলুন।"
+  },
+  "id": {
+    "pastTitle": "Riwayat versi",
+    "pastCurrent": "Versi saat ini",
+    "pastHint": "Buka versi tetap di tab baru dengan pengaturan terpisah atau unduh file HTML. Versi saat ini tidak berubah.",
+    "openPast": "Buka",
+    "savePast": "Unduh",
+    "pastAll": "Tampilkan semua versi",
+    "pastLoading": "Memuat…",
+    "pastEmpty": "Belum ada versi sebelumnya.",
+    "pastUnavailable": "Periksa koneksi internet dan buka kembali riwayat versi."
+  },
+  "vi": {
+    "pastTitle": "Lịch sử phiên bản",
+    "pastCurrent": "Phiên bản hiện tại",
+    "pastHint": "Mở phiên bản cố định trong thẻ mới với cài đặt riêng hoặc tải tệp HTML. Phiên bản hiện tại không thay đổi.",
+    "openPast": "Mở",
+    "savePast": "Tải xuống",
+    "pastAll": "Hiện tất cả phiên bản",
+    "pastLoading": "Đang tải…",
+    "pastEmpty": "Chưa có phiên bản cũ.",
+    "pastUnavailable": "Kiểm tra kết nối rồi mở lại lịch sử phiên bản."
+  },
+  "th": {
+    "pastTitle": "ประวัติเวอร์ชัน",
+    "pastCurrent": "เวอร์ชันปัจจุบัน",
+    "pastHint": "เปิดเวอร์ชันเก่าที่ไม่อัปเดตอัตโนมัติในแท็บใหม่โดยแยกการตั้งค่า หรือดาวน์โหลดไฟล์ HTML เวอร์ชันปัจจุบันจะไม่เปลี่ยนแปลง",
+    "openPast": "เปิด",
+    "savePast": "ดาวน์โหลด",
+    "pastAll": "แสดงทุกเวอร์ชัน",
+    "pastLoading": "กำลังโหลด…",
+    "pastEmpty": "ไม่มีเวอร์ชันเก่าให้ใช้",
+    "pastUnavailable": "ตรวจสอบการเชื่อมต่อแล้วเปิดประวัติเวอร์ชันอีกครั้ง"
+  }
+})) Object.assign(messages[code],labels);
+</script>
+<script>
+// Generated by tools/home.mjs from tools/directory-names.json.
+const homeNames = {
+  "en": "App directory",
+  "zh-TW": "應用程式清單",
+  "zh-CN": "应用程序列表",
+  "ja": "アプリ一覧",
+  "ko": "앱 목록",
+  "es": "Directorio de apps",
+  "pt": "Lista de apps",
+  "fr": "Répertoire d’apps",
+  "de": "App-Verzeichnis",
+  "it": "Elenco app",
+  "ru": "Каталог приложений",
+  "tr": "Uygulama listesi",
+  "ar": "دليل التطبيقات",
+  "hi": "ऐप सूची",
+  "bn": "অ্যাপ তালিকা",
+  "id": "Daftar aplikasi",
+  "vi": "Danh sách ứng dụng",
+  "th": "รายการแอป"
+};
+
+function updateInstallName(code) {
+  const name = homeNames[code];
+  document.title = name;
+  for (const meta of document.querySelectorAll('meta[name="apple-mobile-web-app-title"],meta[name="application-name"]')) {
+    meta.content = name;
+  }
+  const link = document.getElementById('installManifest');
+  if (!link || location.protocol === 'file:') return;
+  const url = code === 'en' ? './manifest.webmanifest' : './manifest-' + code + '.webmanifest';
+  if (link.getAttribute('href') !== url) link.setAttribute('href', url);
+}
+</script>
+<script>
+'use strict';
+
+// Use screen dimensions so rotating or splitting a tablet window keeps its default.
+function directoryTextSize(read, save) {
+  const buttons = ['smallerText','defaultText','largerText'].map(id=>document.getElementById(id));
+  const sizes = [
+    // App name, secondary text, controls and instructions (CSS px).
+    [16,12,14], [18,14,16], [20,16,18], [23,18,20], [26,20,22]
+  ];
+  const tablet = matchMedia('(any-pointer: coarse)').matches &&
+    Math.min(screen.width,screen.height) >= 600;
+  const preferred = tablet ? 2 : 1;
+  const stored = read('textSize');
+  let level = /^[0-4]$/.test(stored) ? Number(stored) : preferred;
+  function apply() {
+    const root = document.documentElement;
+    root.dataset.textSize = level;
+    const [name, detail, control] = sizes[level];
+    root.style.setProperty('--name-size',name+'px');
+    root.style.setProperty('--detail-size',detail+'px');
+    root.style.setProperty('--control-size',control+'px');
+    buttons[0].disabled = level === 0;
+    buttons[2].disabled = level === sizes.length-1;
+  }
+  buttons.forEach((button,i)=>{
+    button.onclick = () => {
+      level = i===1 ? preferred : level+i-1;
+      save('textSize',i===1 ? 'auto' : String(level));
+      apply();
+    };
+  });
+  apply();
+  return labels => {
+    for (const button of buttons) {
+      button.title = labels[button.id];
+      button.setAttribute('aria-label',button.title);
+    }
+  };
+}
+
+// Standalone copy for each directory. No data or network dependency between sites.
+function directoryView(container, prefix, defaultMode) {
+  const sort = document.getElementById('sort');
+  const direction = document.getElementById('direction');
+  const modes = ['category','modified','created','byName','recent','favorites'];
+  const groups = {
+    timeTools: ['webClock','webTimer','webStopwatch','webSimpleStopwatch'],
+    mathTools: ['webCalculator','webMentalMath','webCounter'],
+    typingTools: ['typing-studio','typing-test-zh','typingTestEng'],
+    writingTools: ['webNotePaper','webScrollingText','big-text-board'],
+    lights: ['webNightLight','webFillLight','webLightbox'],
+    measures: ['webFindMe','webClinometer','webSoundMeter'],
+    music: ['webTempo','webTuner'],
+    fun: ['webDice','webDrinks'],
+    other: []
+  };
+  const order = Object.keys(groups);
+  const read = key => {
+    try { return localStorage.getItem('archive:webApps:v038:' + prefix + key); } catch { return null; }
+  };
+  const save = (key,value) => {
+    try { localStorage.setItem('archive:webApps:v038:' + prefix + key, value); } catch { /* in-memory fallback */ }
+  };
+  const labelSizes = directoryTextSize(read,save);
+  const saved = read('mode');
+  let mode = modes.includes(saved) ? saved : defaultMode;
+  let ascending = read('ascending') === 'true';
+  let items = [], labels, lang, visible;
+  const favorites = new Set();
+  const visits = new Map();
+  const headings = new Map();
+  for (const key of modes) sort.add(new Option('',key));
+
+  function decorate(item) {
+    const {id,row,star} = item;
+    item.category = order.find(key=>groups[key].includes(id)) || 'other';
+    if (read('star.'+id) === '1') favorites.add(id);
+    const date = Number(read('visit.'+id));
+    if (Number.isFinite(date) && date>0 && date<=Date.now()) visits.set(id,date);
+    star.textContent = favorites.has(id) ? '★' : '☆';
+    star.setAttribute('aria-pressed',String(favorites.has(id)));
+    star.onclick = () => {
+      if (favorites.has(id)) favorites.delete(id);
+      else favorites.add(id);
+      const on = favorites.has(id);
+      save('star.'+id,on?'1':'0');
+      star.textContent = on ? '★' : '☆';
+      star.setAttribute('aria-pressed',String(on));
+      if (mode === 'favorites') {
+        render();
+        star.focus({preventScroll:true});
+      }
+    };
+    function visit(event) {
+      if (!event.target.closest('a') || event.button > 1) return;
+      const now = Date.now();
+      visits.set(id, now);
+      save('visit.'+id, String(now));
+    }
+    row.addEventListener('click',visit);
+    row.addEventListener('auxclick',visit);
+  }
+
+  function filter() {
+    const counts = new Map();
+    let total = 0;
+    for (const item of items) {
+      item.row.hidden = !visible(item,labels[item.category]);
+      if (!item.row.hidden) {
+        total++;
+        counts.set(item.category,(counts.get(item.category)||0)+1);
+      }
+    }
+    for (const [key,h] of headings) {
+      h.hidden = !counts.has(key);
+      h.lastChild.textContent = counts.get(key) || 0;
+    }
+    return total;
+  }
+
+  function render() {
+    sort.value = mode;
+    const dated = mode === 'created' || mode === 'modified';
+    direction.hidden = !dated;
+    direction.textContent = ascending ? '↑' : '↓';
+    direction.title = labels[ascending?'oldFirst':'newFirst'];
+    direction.setAttribute('aria-label',direction.title);
+    const collator = new Intl.Collator(lang,{numeric:true,sensitivity:'base'});
+    const format = new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric',
+      hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    function compare(a,b) {
+      if (mode === 'category') return order.indexOf(a.category)-order.indexOf(b.category);
+      if (mode === 'byName') return collator.compare(a.name(),b.name());
+      if (mode === 'favorites') return Number(favorites.has(b.id))-Number(favorites.has(a.id));
+      if (mode === 'recent') return (visits.get(b.id)||0)-(visits.get(a.id)||0);
+      if (!a[mode] || !b[mode]) return Number(!!b[mode])-Number(!!a[mode]);
+      return (a[mode]-b[mode])*(ascending?1:-1);
+    }
+    const fragment = document.createDocumentFragment();
+    headings.clear();
+    for (const item of [...items].sort(compare)) {
+      const key = item.category;
+      if (mode === 'category' && !headings.has(key)) {
+        const h = document.createElement('h2');
+        h.className = 'group';
+        h.append(labels[key],document.createElement('span'));
+        headings.set(key,h);
+        fragment.append(h);
+      }
+      item.star.setAttribute('aria-label',labels.star+' · '+item.name());
+      const stamp = dated ? item[mode] : mode==='recent' ? visits.get(item.id) : 0;
+      item.date.hidden = !stamp;
+      item.date.textContent = stamp ? format.format(stamp) : '';
+      fragment.append(item.row);
+    }
+    container.replaceChildren(fragment);
+    filter();
+  }
+
+  sort.onchange = () => {
+    mode = sort.value;
+    save('mode',mode);
+    render();
+  };
+  direction.onclick = () => {
+    ascending = !ascending;
+    save('ascending',String(ascending));
+    render();
+  };
+  window.addEventListener('pageshow',event=>{
+    if (event.persisted && mode==='recent') render();
+  });
+  return {
+    setItems(list, matches) {
+      items = list;
+      visible = matches;
+      items.forEach(decorate);
+      if (labels) render();
+    },
+    translate(code,t) {
+      labels = t;
+      labelSizes(t);
+      lang = code;
+      sort.setAttribute('aria-label',t.sortBy);
+      for (const option of sort.options) option.textContent = t[option.value];
+      render();
+    },
+    filter
+  };
+}
+</script>
+<script>
+'use strict';
+
+const el = id => document.getElementById(id);
+const storageKey = 'webApps.language';
+const language = el('language');
+const dialog = document.querySelector('dialog');
+let choice = matchLanguage(new URLSearchParams(location.search).get('lang'));
+try { choice ||= matchLanguage(localStorage.getItem('archive:webApps:v038:' + storageKey)); } catch {}
+el('version').textContent = RELEASE;
+language.add(new Option('', 'auto'));
+for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
+
+const query = el('query');
+const entries = [...document.querySelectorAll('.entry')];
+
+const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
+view.setItems(entries.map((entry,i) => {
+  const row = document.createElement('div');
+  row.className = 'listing';
+  const star = document.createElement('button');
+  star.className = 'star';
+  star.type = 'button';
+  const date = entry.querySelector('time');
+  const name = () => entry.querySelector('strong').textContent;
+  const id = new URL(entry.href).pathname.split('/')[1];
+  // Keep names in the document for the initial translation, before grouping.
+  entry.before(row);
+  row.append(star,entry);
+  return {row,star,id,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
+}), (item,group) => {
+  const text = [item.name(),messages.en['app'+item.i],item.entry.href,group,item.entry.querySelector('code').textContent];
+  return text.join(' ').toLowerCase().includes(query.value.trim().toLowerCase());
+});
+
+function filter() {
+  const total = view.filter();
+  el('total').textContent = total;
+  el('empty').hidden = !!total;
+  el('reset').hidden = !query.value;
+}
+query.oninput = filter;
+el('reset').onclick = () => { query.value=''; filter(); query.focus(); };
+window.addEventListener('pageshow',filter);
+
+function translate() {
+  const code = choice || detectLanguage(navigator.languages, navigator.language);
+  const t = messages[code];
+  document.documentElement.lang = code;
+  updateInstallName(code);
+  document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
+  query.placeholder = t.search;
+  query.setAttribute('aria-label',t.search);
+  language.options[0].textContent = t.auto;
+  language.value = choice || 'auto';
+  for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
+  for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
+  for (const entry of entries) {
+    const link = new URL(entry.href);
+    link.searchParams.set('lang',code);
+    entry.setAttribute('href',link.href);
+  }
+  view.translate(code,t);
+  filter();
+}
+language.onchange = () => {
+  choice = matchLanguage(language.value);
+  try {
+    if (choice) localStorage.setItem('archive:webApps:v038:' + storageKey, choice);
+    else localStorage.removeItem('archive:webApps:v038:' + storageKey);
+  } catch {}
+  if (location.protocol !== 'file:') {
+    const url = new URL(location.href);
+    url.searchParams.delete('lang');
+    history.replaceState(null,'',url);
+  }
+  translate();
+};
+window.addEventListener('languagechange',()=>{ if (!choice) translate(); });
+el('help').onclick = () => dialog.showModal();
+translate();
+</script>
+<script>
+(function enableDownload() {
+  if (!/^https?:$/.test(location.protocol)) return;
+  const link = document.createElement('a');
+  link.href = location.pathname;
+  link.download = 'webApps-' + RELEASE + '.html';
+  link.dataset.text = 'download';
+  link.textContent = messages[document.documentElement.lang].download;
+  document.querySelector('dialog footer')?.prepend(link);
+  document.addEventListener('keydown',event=>{
+    if (event.defaultPrevented || !event.cancelable || event.altKey || event.shiftKey ||
+        event.ctrlKey===event.metaKey || event.key.toLowerCase()!=='s') return;
+    event.preventDefault();
+    if (!event.repeat) link.click();
+  });
+})();
+</script>
+</body>
+</html>
