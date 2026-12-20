@@ -23,30 +23,30 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 
 | Open app | Source on GitHub |
 | --- | --- |
-| [Clock](https://peterkuo.github.io/webClock/) | [webClock](https://github.com/peterkuo/webClock) |
-| [Timer](https://peterkuo.github.io/webTimer/) | [webTimer](https://github.com/peterkuo/webTimer) |
-| [Calculator](https://peterkuo.github.io/webCalculator/) | [webCalculator](https://github.com/peterkuo/webCalculator) |
-| [Notepad](https://peterkuo.github.io/webNotePaper/) | [webNotePaper](https://github.com/peterkuo/webNotePaper) |
-| [Scrolling text](https://peterkuo.github.io/webScrollingText/) | [webScrollingText](https://github.com/peterkuo/webScrollingText) |
-| [Night light](https://peterkuo.github.io/webNightLight/) | [webNightLight](https://github.com/peterkuo/webNightLight) |
-| [Fill light](https://peterkuo.github.io/webFillLight/) | [webFillLight](https://github.com/peterkuo/webFillLight) |
-| [Lightbox](https://peterkuo.github.io/webLightbox/) | [webLightbox](https://github.com/peterkuo/webLightbox) |
-| [Meetup compass](https://peterkuo.github.io/webFindMe/) | [webFindMe](https://github.com/peterkuo/webFindMe) |
-| [Bubble level](https://peterkuo.github.io/webClinometer/) | [webClinometer](https://github.com/peterkuo/webClinometer) |
-| [Sound meter](https://peterkuo.github.io/webSoundMeter/) | [webSoundMeter](https://github.com/peterkuo/webSoundMeter) |
-| [Metronome](https://peterkuo.github.io/webTempo/) | [webTempo](https://github.com/peterkuo/webTempo) |
-| [Tuner](https://peterkuo.github.io/webTuner/) | [webTuner](https://github.com/peterkuo/webTuner) |
+| [Clock](https://peterkuo.github.io/clock/) | [clock](https://github.com/peterkuo/clock) |
+| [Timer](https://peterkuo.github.io/timer/) | [timer](https://github.com/peterkuo/timer) |
+| [Calculator](https://peterkuo.github.io/calculator/) | [calculator](https://github.com/peterkuo/calculator) |
+| [Notepad](https://peterkuo.github.io/note-paper/) | [note-paper](https://github.com/peterkuo/note-paper) |
+| [Scrolling text](https://peterkuo.github.io/scrolling-text/) | [scrolling-text](https://github.com/peterkuo/scrolling-text) |
+| [Night light](https://peterkuo.github.io/night-light/) | [night-light](https://github.com/peterkuo/night-light) |
+| [Fill light](https://peterkuo.github.io/fill-light/) | [fill-light](https://github.com/peterkuo/fill-light) |
+| [Lightbox](https://peterkuo.github.io/lightbox/) | [lightbox](https://github.com/peterkuo/lightbox) |
+| [Meetup compass](https://peterkuo.github.io/find-me/) | [find-me](https://github.com/peterkuo/find-me) |
+| [Bubble level](https://peterkuo.github.io/clinometer/) | [clinometer](https://github.com/peterkuo/clinometer) |
+| [Sound meter](https://peterkuo.github.io/sound-meter/) | [sound-meter](https://github.com/peterkuo/sound-meter) |
+| [Metronome](https://peterkuo.github.io/tempo/) | [tempo](https://github.com/peterkuo/tempo) |
+| [Tuner](https://peterkuo.github.io/tuner/) | [tuner](https://github.com/peterkuo/tuner) |
 | [Big text board](https://peterkuo.github.io/big-text-board/) | [big-text-board](https://github.com/peterkuo/big-text-board) |
 | [Typing studio](https://peterkuo.github.io/typing-studio/) | [typing-studio](https://github.com/peterkuo/typing-studio) |
 | [Chinese typing test](https://peterkuo.github.io/typing-test-zh/) | [typing-test-zh](https://github.com/peterkuo/typing-test-zh) |
 | [English typing test](https://peterkuo.github.io/typingTestEng/) | [typingTestEng](https://github.com/peterkuo/typingTestEng) |
-| [Lap stopwatch](https://peterkuo.github.io/webStopwatch/) | [webStopwatch](https://github.com/peterkuo/webStopwatch) |
-| [Simple stopwatch](https://peterkuo.github.io/webSimpleStopwatch/) | [webSimpleStopwatch](https://github.com/peterkuo/webSimpleStopwatch) |
-| [Mental math](https://peterkuo.github.io/webMentalMath/) | [webMentalMath](https://github.com/peterkuo/webMentalMath) |
-| [Dice Cup](https://peterkuo.github.io/webDice/) | [webDice](https://github.com/peterkuo/webDice) |
-| [Drinking Glass](https://peterkuo.github.io/webDrinks/) | [webDrinks](https://github.com/peterkuo/webDrinks) |
-| [Tally counter](https://peterkuo.github.io/webCounter/) | [webCounter](https://github.com/peterkuo/webCounter) |
-| [Lucky Spinning Top](https://peterkuo.github.io/LuckyTop/) | [LuckyTop](https://github.com/peterkuo/LuckyTop) |
+| [Lap stopwatch](https://peterkuo.github.io/stopwatch/) | [stopwatch](https://github.com/peterkuo/stopwatch) |
+| [Simple stopwatch](https://peterkuo.github.io/simple-stopwatch/) | [simple-stopwatch](https://github.com/peterkuo/simple-stopwatch) |
+| [Mental math](https://peterkuo.github.io/mental-math/) | [mental-math](https://github.com/peterkuo/mental-math) |
+| [Dice Cup](https://peterkuo.github.io/dice/) | [dice](https://github.com/peterkuo/dice) |
+| [Drinking Glass](https://peterkuo.github.io/drinks/) | [drinks](https://github.com/peterkuo/drinks) |
+| [Tally counter](https://peterkuo.github.io/counter/) | [counter](https://github.com/peterkuo/counter) |
+| [Lucky Spinning Top](https://peterkuo.github.io/lucky-top/) | [lucky-top](https://github.com/peterkuo/lucky-top) |
 | [Countdown](https://peterkuo.github.io/countdown/) | [countdown](https://github.com/peterkuo/countdown) |
 
 ## Development
