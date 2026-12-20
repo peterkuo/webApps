@@ -174,6 +174,25 @@ dialog :is(small,pre){font-size:var(--detail-size)}
  header b{font-size:16px}
  #language{max-width:38vw}
 }
+
+/* Keep the release chooser inside Help. Allow long labels and large text. */
+#versions, #versions * { box-sizing:border-box }
+#versions { margin-block:1rem; border-block:1px solid color-mix(in srgb, currentColor 22%, transparent); overflow-wrap:anywhere }
+#versions summary { display:list-item; margin:0; padding-block:12px; min-height:46px; font-weight:600; cursor:pointer }
+#versions[open] { padding-bottom:10px }
+#versions p { margin:6px 0 12px; font-size:.94rem; line-height:1.5 }
+.current-version { font-weight:600 }
+#pastVersions { list-style:none; padding:0; margin:0 }
+#pastVersions li { display:flex; align-items:center; gap:6px; padding:8px 0; border-top:1px solid color-mix(in srgb, currentColor 22%, transparent); flex-wrap:wrap }
+#pastVersions div { flex:1 0 6rem; font-weight:600; font-variant-numeric:tabular-nums }
+#pastVersions time { display:block; font-weight:400; font-size:.85rem; color:inherit }
+#pastVersions a,#allVersions { position:static; height:auto; border:0; margin:0; display:flex; align-items:center; justify-content:center; font:inherit; color:inherit; background:color-mix(in srgb, currentColor 13%, transparent); text-decoration:none; padding:8px 12px; border-radius:12px; min-width:48px; min-height:44px; text-align:center; touch-action:manipulation }
+#pastVersions span { display:flex; flex-wrap:wrap; gap:6px; flex:2 0 max-content; max-width:100% }
+#pastVersions a { flex:1 0 auto; min-width:4rem; max-width:100%; overflow-wrap:break-word }
+#allVersions { width:100%; margin-top:4px; cursor:pointer }
+#versions [hidden] { display:none }
+#versions :focus-visible { outline:2px solid currentColor; outline-offset:-2px }
+#pastVersions a:active { opacity:.72 }
 </style>
 </head>
 <body>
@@ -215,155 +234,155 @@ dialog :is(small,pre){font-size:var(--detail-size)}
       <a class="entry rust" href="https://peterkuo.github.io/webTimer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
         <span class="name"><strong data-text="app1">Timer</strong><small dir="ltr">peterkuo.github.io/webTimer/</small></span>
-        <time hidden data-created="2026-12-17T15:10:17.000Z" datetime="2026-12-19T18:42:35.000Z"></time>
-        <code dir="ltr">v010</code>
+        <time hidden data-created="2026-12-17T15:10:17.000Z" datetime="2026-12-20T06:53:24.000Z"></time>
+        <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webCalculator/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
         <span class="name"><strong data-text="app2">Calculator</strong><small dir="ltr">peterkuo.github.io/webCalculator/</small></span>
-        <time hidden data-created="2026-12-18T05:21:20.000Z" datetime="2026-12-19T18:00:27.000Z"></time>
-        <code dir="ltr">v006</code>
+        <time hidden data-created="2026-12-18T05:21:20.000Z" datetime="2026-12-20T06:53:08.000Z"></time>
+        <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webNotePaper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
         <span class="name"><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/webNotePaper/</small></span>
-        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-19T18:41:01.000Z"></time>
-        <code dir="ltr">v010</code>
+        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-20T06:53:09.000Z"></time>
+        <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webScrollingText/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
         <span class="name"><strong data-text="app4">Scrolling text</strong><small dir="ltr">peterkuo.github.io/webScrollingText/</small></span>
-        <time hidden data-created="2026-12-18T06:56:39.000Z" datetime="2026-12-19T18:41:03.000Z"></time>
-        <code dir="ltr">v006</code>
+        <time hidden data-created="2026-12-18T06:56:39.000Z" datetime="2026-12-20T06:53:09.000Z"></time>
+        <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/webNightLight/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a8 8 0 0 1-9-11 8.6 8.6 0 1 0 9 11z M17 3v6m-3-3h6 M20 11v2m-1-1h2"/></svg>
         <span class="name"><strong data-text="app5">Night light</strong><small dir="ltr">peterkuo.github.io/webNightLight/</small></span>
-        <time hidden data-created="2026-12-18T09:31:44.000Z" datetime="2026-12-19T18:41:06.000Z"></time>
-        <code dir="ltr">v007</code>
+        <time hidden data-created="2026-12-18T09:31:44.000Z" datetime="2026-12-20T06:53:18.000Z"></time>
+        <code dir="ltr">v008</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webFillLight/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
         <span class="name"><strong data-text="app6">Fill light</strong><small dir="ltr">peterkuo.github.io/webFillLight/</small></span>
-        <time hidden data-created="2026-12-18T06:55:17.000Z" datetime="2026-12-19T18:41:08.000Z"></time>
-        <code dir="ltr">v009</code>
+        <time hidden data-created="2026-12-18T06:55:17.000Z" datetime="2026-12-20T06:53:16.000Z"></time>
+        <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webLightbox/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 10V9h2m8 0h2v1M6 14v1h2m8 0h2v-1"/></svg>
         <span class="name"><strong data-text="app7">Lightbox</strong><small dir="ltr">peterkuo.github.io/webLightbox/</small></span>
-        <time hidden data-created="2026-12-18T09:25:25.000Z" datetime="2026-12-19T18:41:09.000Z"></time>
-        <code dir="ltr">v006</code>
+        <time hidden data-created="2026-12-18T09:25:25.000Z" datetime="2026-12-20T06:53:16.000Z"></time>
+        <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/webFindMe/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0 M16.5 7.5l-2.7 6.3-6.3 2.7 2.7-6.3z"/></svg>
         <span class="name"><strong data-text="app8">Meetup compass</strong><small dir="ltr">peterkuo.github.io/webFindMe/</small></span>
-        <time hidden data-created="2026-12-18T10:04:14.000Z" datetime="2026-12-19T18:41:12.000Z"></time>
-        <code dir="ltr">v006</code>
+        <time hidden data-created="2026-12-18T10:04:14.000Z" datetime="2026-12-20T06:53:25.000Z"></time>
+        <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/webClinometer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M3 15 20 4v11H3 M14 15a6 6 0 0 0-1-3.5"/></svg>
         <span class="name"><strong data-text="app9">Bubble level</strong><small dir="ltr">peterkuo.github.io/webClinometer/</small></span>
-        <time hidden data-created="2026-12-18T09:20:53.000Z" datetime="2026-12-19T18:41:15.000Z"></time>
-        <code dir="ltr">v005</code>
+        <time hidden data-created="2026-12-18T09:20:53.000Z" datetime="2026-12-20T06:53:24.000Z"></time>
+        <code dir="ltr">v006</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/webSoundMeter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12M11 3v18m4-13v8m4-11v14m3-9v4"/></svg>
         <span class="name"><strong data-text="app10">Sound meter</strong><small dir="ltr">peterkuo.github.io/webSoundMeter/</small></span>
-        <time hidden data-created="2026-12-18T09:23:09.000Z" datetime="2026-12-19T18:41:16.000Z"></time>
-        <code dir="ltr">v006</code>
+        <time hidden data-created="2026-12-18T09:23:09.000Z" datetime="2026-12-20T06:53:28.000Z"></time>
+        <code dir="ltr">v007</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/webTempo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 10 3h4l6 18H4 M12 17l8-12 M7 17h10 M17 7l3 2"/></svg>
         <span class="name"><strong data-text="app11">Metronome</strong><small dir="ltr">peterkuo.github.io/webTempo/</small></span>
-        <time hidden data-created="2026-12-18T05:43:52.000Z" datetime="2026-12-19T18:00:43.000Z"></time>
-        <code dir="ltr">v007</code>
+        <time hidden data-created="2026-12-18T05:43:52.000Z" datetime="2026-12-20T06:53:31.000Z"></time>
+        <code dir="ltr">v008</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webTuner/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8a6 6 0 0 0 12 0V3 M12 17v5 M4.5 3h3m9 0h3 M10 22h4"/></svg>
         <span class="name"><strong data-text="app12">Tuner</strong><small dir="ltr">peterkuo.github.io/webTuner/</small></span>
-        <time hidden data-created="2026-12-18T08:22:42.000Z" datetime="2026-12-19T18:41:18.000Z"></time>
-        <code dir="ltr">v007</code>
+        <time hidden data-created="2026-12-18T08:22:42.000Z" datetime="2026-12-20T06:53:32.000Z"></time>
+        <code dir="ltr">v008</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
         <span class="name"><strong data-text="app13">Big text board</strong><small dir="ltr">peterkuo.github.io/big-text-board/</small></span>
-        <time hidden data-created="2026-12-13T09:45:20.000Z" datetime="2026-12-19T18:41:16.000Z"></time>
-        <code dir="ltr">v025</code>
+        <time hidden data-created="2026-12-13T09:45:20.000Z" datetime="2026-12-20T07:00:04.000Z"></time>
+        <code dir="ltr">v026</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/typing-studio/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></svg>
         <span class="name"><strong data-text="app14">Typing studio</strong><small dir="ltr">peterkuo.github.io/typing-studio/</small></span>
-        <time hidden data-created="2026-12-07T16:06:41.000Z" datetime="2026-12-19T18:41:19.000Z"></time>
-        <code dir="ltr">v004</code>
+        <time hidden data-created="2026-12-07T16:06:41.000Z" datetime="2026-12-20T07:00:05.000Z"></time>
+        <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
         <span class="name"><strong data-text="app15">Chinese typing test</strong><small dir="ltr">peterkuo.github.io/typing-test-zh/</small></span>
-        <time hidden data-created="2026-12-15T15:48:19.000Z" datetime="2026-12-19T18:41:21.000Z"></time>
-        <code dir="ltr">v004</code>
+        <time hidden data-created="2026-12-15T15:48:19.000Z" datetime="2026-12-20T07:00:05.000Z"></time>
+        <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/typingTestEng/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
         <span class="name"><strong data-text="app16">English typing test</strong><small dir="ltr">peterkuo.github.io/typingTestEng/</small></span>
-        <time hidden data-created="2026-12-16T05:39:05.000Z" datetime="2026-12-19T18:41:22.000Z"></time>
-        <code dir="ltr">v004</code>
+        <time hidden data-created="2026-12-16T05:39:05.000Z" datetime="2026-12-20T07:00:12.000Z"></time>
+        <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webStopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M17 7l2-2 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M12 10v4l3 2"/></svg>
         <span class="name"><strong data-text="app17">Lap stopwatch</strong><small dir="ltr">peterkuo.github.io/webStopwatch/</small></span>
-        <time hidden data-created="2026-12-18T17:01:43.000Z" datetime="2026-12-19T18:00:52.000Z"></time>
-        <code dir="ltr">v005</code>
+        <time hidden data-created="2026-12-18T17:01:43.000Z" datetime="2026-12-20T06:53:35.000Z"></time>
+        <code dir="ltr">v006</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/webSimpleStopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M10 11v6l5-3z"/></svg>
         <span class="name"><strong data-text="app18">Simple stopwatch</strong><small dir="ltr">peterkuo.github.io/webSimpleStopwatch/</small></span>
-        <time hidden data-created="2026-12-18T17:18:53.000Z" datetime="2026-12-19T18:00:53.000Z"></time>
-        <code dir="ltr">v005</code>
+        <time hidden data-created="2026-12-18T17:18:53.000Z" datetime="2026-12-20T06:53:38.000Z"></time>
+        <code dir="ltr">v006</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/webMentalMath/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6 M6 3v6 M15 6h6 M4 16l5 5 M4 21l5-5 M15 18h6 M18 15h.01 M18 21h.01"/></svg>
         <span class="name"><strong data-text="app19">Mental math</strong><small dir="ltr">peterkuo.github.io/webMentalMath/</small></span>
-        <time hidden data-created="2026-12-18T20:00:21.000Z" datetime="2026-12-19T18:41:27.000Z"></time>
-        <code dir="ltr">v008</code>
+        <time hidden data-created="2026-12-18T20:00:21.000Z" datetime="2026-12-20T06:53:39.000Z"></time>
+        <code dir="ltr">v009</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webDice/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
         <span class="name"><strong data-text="app20">Dice Cup</strong><small dir="ltr">peterkuo.github.io/webDice/</small></span>
-        <time hidden data-created="2026-12-19T07:40:16.000Z" datetime="2026-12-19T18:42:02.000Z"></time>
-        <code dir="ltr">v008</code>
+        <time hidden data-created="2026-12-19T07:40:16.000Z" datetime="2026-12-20T06:53:42.000Z"></time>
+        <code dir="ltr">v009</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webDrinks/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
         <span class="name"><strong data-text="app21">Drinking Glass</strong><small dir="ltr">peterkuo.github.io/webDrinks/</small></span>
-        <time hidden data-created="2026-12-19T12:31:30.000Z" datetime="2026-12-19T18:43:54.000Z"></time>
-        <code dir="ltr">v007</code>
+        <time hidden data-created="2026-12-19T12:31:30.000Z" datetime="2026-12-20T06:53:45.000Z"></time>
+        <code dir="ltr">v008</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/webCounter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
         <span class="name"><strong data-text="app22">Tally counter</strong><small dir="ltr">peterkuo.github.io/webCounter/</small></span>
-        <time hidden data-created="2026-12-19T16:30:58.000Z" datetime="2026-12-19T18:40:26.000Z"></time>
-        <code dir="ltr">v004</code>
+        <time hidden data-created="2026-12-19T16:30:58.000Z" datetime="2026-12-20T06:53:46.000Z"></time>
+        <code dir="ltr">v005</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
     </nav>
@@ -1727,6 +1746,208 @@ function detectLanguage(preferences, language) {
 }
 
 if (typeof module !== 'undefined') module.exports = { messages, matchLanguage, detectLanguage };
+
+// Version history in Help.
+for (const [code, labels] of Object.entries({
+  "en": {
+    "pastTitle": "Version history",
+    "pastCurrent": "Current version",
+    "pastHint": "Open a fixed version in a new tab with separate settings, or download its HTML file. Your current app stays unchanged.",
+    "openPast": "Open",
+    "savePast": "Download",
+    "pastAll": "Show all versions",
+    "pastLoading": "Loading…",
+    "pastEmpty": "No earlier versions available.",
+    "pastUnavailable": "Connect to the internet and reopen version history to retry."
+  },
+  "zh-TW": {
+    "pastTitle": "歷史版本",
+    "pastCurrent": "目前版本",
+    "pastHint": "開啟舊版會另開分頁，版本固定、設定分開保存，不影響目前版本。也可下載單檔 HTML。",
+    "openPast": "開啟",
+    "savePast": "下載",
+    "pastAll": "顯示全部版本",
+    "pastLoading": "載入中…",
+    "pastEmpty": "目前沒有可用的舊版。",
+    "pastUnavailable": "無法載入。請確認網路連線後重新展開歷史版本。"
+  },
+  "zh-CN": {
+    "pastTitle": "历史版本",
+    "pastCurrent": "当前版本",
+    "pastHint": "旧版会在新标签页中打开，版本固定，设置单独保存，不影响当前版本。也可下载单个 HTML 文件。",
+    "openPast": "打开",
+    "savePast": "下载",
+    "pastAll": "显示全部版本",
+    "pastLoading": "正在加载…",
+    "pastEmpty": "暂无可用的旧版。",
+    "pastUnavailable": "加载失败。请联网后重新展开历史版本。"
+  },
+  "ja": {
+    "pastTitle": "バージョン履歴",
+    "pastCurrent": "現在のバージョン",
+    "pastHint": "旧版は別のタブで開きます。自動更新はなく、設定は別に保存されます。現在の版には影響しません。HTML ファイルもダウンロードできます。",
+    "openPast": "開く",
+    "savePast": "ダウンロード",
+    "pastAll": "すべてのバージョンを表示",
+    "pastLoading": "読み込み中…",
+    "pastEmpty": "利用できる旧版はありません。",
+    "pastUnavailable": "接続を確認して履歴を開き直してください。"
+  },
+  "ko": {
+    "pastTitle": "버전 기록",
+    "pastCurrent": "현재 버전",
+    "pastHint": "이전 버전은 새 탭에서 열리며 자동으로 업데이트되지 않습니다. 설정은 별도로 저장되며 현재 버전에는 영향을 주지 않습니다. HTML 파일도 받을 수 있습니다.",
+    "openPast": "열기",
+    "savePast": "다운로드",
+    "pastAll": "모든 버전 표시",
+    "pastLoading": "불러오는 중…",
+    "pastEmpty": "사용 가능한 이전 버전이 없습니다.",
+    "pastUnavailable": "인터넷 연결을 확인하고 버전 기록을 다시 여세요."
+  },
+  "es": {
+    "pastTitle": "Historial de versiones",
+    "pastCurrent": "Versión actual",
+    "pastHint": "Abre una versión fija en otra pestaña con ajustes independientes o descarga el archivo HTML. La versión actual no cambia.",
+    "openPast": "Abrir",
+    "savePast": "Descargar",
+    "pastAll": "Ver todas las versiones",
+    "pastLoading": "Cargando…",
+    "pastEmpty": "No hay versiones anteriores disponibles.",
+    "pastUnavailable": "Comprueba la conexión y vuelve a abrir el historial."
+  },
+  "pt": {
+    "pastTitle": "Histórico de versões",
+    "pastCurrent": "Versão atual",
+    "pastHint": "Abra uma versão fixa em outra aba com configurações separadas ou baixe o arquivo HTML. A versão atual não muda.",
+    "openPast": "Abrir",
+    "savePast": "Baixar",
+    "pastAll": "Ver todas as versões",
+    "pastLoading": "Carregando…",
+    "pastEmpty": "Não há versões anteriores disponíveis.",
+    "pastUnavailable": "Confira a conexão e abra o histórico novamente."
+  },
+  "fr": {
+    "pastTitle": "Historique des versions",
+    "pastCurrent": "Version actuelle",
+    "pastHint": "Ouvrez une version fixe dans un nouvel onglet avec ses propres réglages ou téléchargez le fichier HTML. La version actuelle reste inchangée.",
+    "openPast": "Ouvrir",
+    "savePast": "Télécharger",
+    "pastAll": "Voir toutes les versions",
+    "pastLoading": "Chargement…",
+    "pastEmpty": "Aucune version antérieure disponible.",
+    "pastUnavailable": "Vérifiez votre connexion et rouvrez l’historique."
+  },
+  "de": {
+    "pastTitle": "Versionsverlauf",
+    "pastCurrent": "Aktuelle Version",
+    "pastHint": "Öffne eine feste Version mit eigenen Einstellungen in einem neuen Tab oder lade die HTML-Datei herunter. Die aktuelle Version bleibt unverändert.",
+    "openPast": "Öffnen",
+    "savePast": "Herunterladen",
+    "pastAll": "Alle Versionen anzeigen",
+    "pastLoading": "Wird geladen…",
+    "pastEmpty": "Keine älteren Versionen verfügbar.",
+    "pastUnavailable": "Prüfe die Internetverbindung und öffne den Versionsverlauf erneut."
+  },
+  "it": {
+    "pastTitle": "Cronologia versioni",
+    "pastCurrent": "Versione attuale",
+    "pastHint": "Apri una versione fissa in una nuova scheda con impostazioni separate o scarica il file HTML. La versione attuale non cambia.",
+    "openPast": "Apri",
+    "savePast": "Scarica",
+    "pastAll": "Mostra tutte le versioni",
+    "pastLoading": "Caricamento…",
+    "pastEmpty": "Nessuna versione precedente disponibile.",
+    "pastUnavailable": "Controlla la connessione e riapri la cronologia."
+  },
+  "ru": {
+    "pastTitle": "История версий",
+    "pastCurrent": "Текущая версия",
+    "pastHint": "Откройте версию без автообновлений в новой вкладке с отдельными настройками или скачайте HTML-файл. Текущая версия не изменится.",
+    "openPast": "Открыть",
+    "savePast": "Скачать",
+    "pastAll": "Все версии",
+    "pastLoading": "Загрузка…",
+    "pastEmpty": "Нет доступных предыдущих версий.",
+    "pastUnavailable": "Проверьте подключение и снова откройте историю версий."
+  },
+  "tr": {
+    "pastTitle": "Sürüm geçmişi",
+    "pastCurrent": "Geçerli sürüm",
+    "pastHint": "Ayarları ayrı tutulan sabit bir sürümü yeni sekmede açın veya HTML dosyasını indirin. Geçerli sürüm değişmez.",
+    "openPast": "Aç",
+    "savePast": "İndir",
+    "pastAll": "Tüm sürümleri göster",
+    "pastLoading": "Yükleniyor…",
+    "pastEmpty": "Önceki sürüm yok.",
+    "pastUnavailable": "Bağlantıyı kontrol edip sürüm geçmişini yeniden açın."
+  },
+  "ar": {
+    "pastTitle": "سجل الإصدارات",
+    "pastCurrent": "الإصدار الحالي",
+    "pastHint": "افتح إصدارًا ثابتًا بإعدادات مستقلة في علامة تبويب جديدة أو نزّل ملف HTML. لن يتغير الإصدار الحالي.",
+    "openPast": "فتح",
+    "savePast": "تنزيل",
+    "pastAll": "عرض كل الإصدارات",
+    "pastLoading": "جارٍ التحميل…",
+    "pastEmpty": "لا توجد إصدارات سابقة متاحة.",
+    "pastUnavailable": "تحقق من الاتصال بالإنترنت وافتح سجل الإصدارات مجددًا."
+  },
+  "hi": {
+    "pastTitle": "संस्करण इतिहास",
+    "pastCurrent": "मौजूदा संस्करण",
+    "pastHint": "अलग सेटिंग वाला पुराना संस्करण नए टैब में खोलें या HTML फ़ाइल डाउनलोड करें। यह अपने आप अपडेट नहीं होगा और मौजूदा संस्करण नहीं बदलेगा।",
+    "openPast": "खोलें",
+    "savePast": "डाउनलोड करें",
+    "pastAll": "सभी संस्करण दिखाएँ",
+    "pastLoading": "लोड हो रहा है…",
+    "pastEmpty": "कोई पुराना संस्करण उपलब्ध नहीं है।",
+    "pastUnavailable": "इंटरनेट कनेक्शन जाँचें और इतिहास फिर से खोलें।"
+  },
+  "bn": {
+    "pastTitle": "সংস্করণের ইতিহাস",
+    "pastCurrent": "বর্তমান সংস্করণ",
+    "pastHint": "আলাদা সেটিংসসহ পুরোনো সংস্করণ নতুন ট্যাবে খুলুন বা HTML ফাইল ডাউনলোড করুন। এটি নিজে থেকে আপডেট হবে না এবং বর্তমান সংস্করণ বদলাবে না।",
+    "openPast": "খুলুন",
+    "savePast": "ডাউনলোড",
+    "pastAll": "সব সংস্করণ দেখুন",
+    "pastLoading": "লোড হচ্ছে…",
+    "pastEmpty": "কোনো পুরোনো সংস্করণ নেই।",
+    "pastUnavailable": "ইন্টারনেট সংযোগ দেখে আবার ইতিহাস খুলুন।"
+  },
+  "id": {
+    "pastTitle": "Riwayat versi",
+    "pastCurrent": "Versi saat ini",
+    "pastHint": "Buka versi tetap di tab baru dengan pengaturan terpisah atau unduh file HTML. Versi saat ini tidak berubah.",
+    "openPast": "Buka",
+    "savePast": "Unduh",
+    "pastAll": "Tampilkan semua versi",
+    "pastLoading": "Memuat…",
+    "pastEmpty": "Belum ada versi sebelumnya.",
+    "pastUnavailable": "Periksa koneksi internet dan buka kembali riwayat versi."
+  },
+  "vi": {
+    "pastTitle": "Lịch sử phiên bản",
+    "pastCurrent": "Phiên bản hiện tại",
+    "pastHint": "Mở phiên bản cố định trong thẻ mới với cài đặt riêng hoặc tải tệp HTML. Phiên bản hiện tại không thay đổi.",
+    "openPast": "Mở",
+    "savePast": "Tải xuống",
+    "pastAll": "Hiện tất cả phiên bản",
+    "pastLoading": "Đang tải…",
+    "pastEmpty": "Chưa có phiên bản cũ.",
+    "pastUnavailable": "Kiểm tra kết nối rồi mở lại lịch sử phiên bản."
+  },
+  "th": {
+    "pastTitle": "ประวัติเวอร์ชัน",
+    "pastCurrent": "เวอร์ชันปัจจุบัน",
+    "pastHint": "เปิดเวอร์ชันเก่าที่ไม่อัปเดตอัตโนมัติในแท็บใหม่โดยแยกการตั้งค่า หรือดาวน์โหลดไฟล์ HTML เวอร์ชันปัจจุบันจะไม่เปลี่ยนแปลง",
+    "openPast": "เปิด",
+    "savePast": "ดาวน์โหลด",
+    "pastAll": "แสดงทุกเวอร์ชัน",
+    "pastLoading": "กำลังโหลด…",
+    "pastEmpty": "ไม่มีเวอร์ชันเก่าให้ใช้",
+    "pastUnavailable": "ตรวจสอบการเชื่อมต่อแล้วเปิดประวัติเวอร์ชันอีกครั้ง"
+  }
+})) Object.assign(messages[code],labels);
 </script>
 <script>
 // Generated by tools/home.mjs from tools/directory-names.json.
