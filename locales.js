@@ -73,7 +73,8 @@ const messages = {
     "smallerText": "Decrease text size",
     "defaultText": "Restore default text size",
     "largerText": "Increase text size",
-    "app23": "Lucky Spinning Top"
+    "app23": "Lucky Spinning Top",
+    "app24": "Countdown"
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -147,7 +148,8 @@ const messages = {
     "smallerText": "縮小字級",
     "defaultText": "恢復預設字級",
     "largerText": "放大字級",
-    "app23": "幸運陀螺"
+    "app23": "幸運陀螺",
+    "app24": "倒數日"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -221,7 +223,8 @@ const messages = {
     "smallerText": "缩小字号",
     "defaultText": "恢复默认字号",
     "largerText": "放大字号",
-    "app23": "幸运陀螺"
+    "app23": "幸运陀螺",
+    "app24": "倒数日"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -295,7 +298,8 @@ const messages = {
     "smallerText": "文字を小さくする",
     "defaultText": "標準の文字サイズに戻す",
     "largerText": "文字を大きくする",
-    "app23": "幸運のこま"
+    "app23": "幸運のこま",
+    "app24": "カウントダウン"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -369,7 +373,8 @@ const messages = {
     "smallerText": "글자 크기 줄이기",
     "defaultText": "기본 글자 크기로 복원",
     "largerText": "글자 크기 키우기",
-    "app23": "행운의 팽이"
+    "app23": "행운의 팽이",
+    "app24": "디데이"
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -443,7 +448,8 @@ const messages = {
     "smallerText": "Reducir el tamaño del texto",
     "defaultText": "Restablecer el tamaño del texto",
     "largerText": "Aumentar el tamaño del texto",
-    "app23": "Peonza de la suerte"
+    "app23": "Peonza de la suerte",
+    "app24": "Cuenta atrás"
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -517,7 +523,8 @@ const messages = {
     "smallerText": "Diminuir o texto",
     "defaultText": "Restaurar o tamanho padrão do texto",
     "largerText": "Aumentar o texto",
-    "app23": "Pião da sorte"
+    "app23": "Pião da sorte",
+    "app24": "Contagem regressiva"
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -591,7 +598,8 @@ const messages = {
     "smallerText": "Réduire la taille du texte",
     "defaultText": "Rétablir la taille du texte par défaut",
     "largerText": "Agrandir le texte",
-    "app23": "Toupie porte-bonheur"
+    "app23": "Toupie porte-bonheur",
+    "app24": "Compte à rebours"
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -665,7 +673,8 @@ const messages = {
     "smallerText": "Schrift verkleinern",
     "defaultText": "Schriftgröße zurücksetzen",
     "largerText": "Schrift vergrößern",
-    "app23": "Glückskreisel"
+    "app23": "Glückskreisel",
+    "app24": "Tage zählen"
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -739,7 +748,8 @@ const messages = {
     "smallerText": "Riduci il testo",
     "defaultText": "Ripristina le dimensioni predefinite del testo",
     "largerText": "Ingrandisci il testo",
-    "app23": "Trottola portafortuna"
+    "app23": "Trottola portafortuna",
+    "app24": "Conto alla rovescia"
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -813,7 +823,8 @@ const messages = {
     "smallerText": "Уменьшить шрифт",
     "defaultText": "Вернуть исходный размер шрифта",
     "largerText": "Увеличить шрифт",
-    "app23": "Волчок удачи"
+    "app23": "Волчок удачи",
+    "app24": "Отсчёт дней"
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -887,7 +898,8 @@ const messages = {
     "smallerText": "Yazıyı küçült",
     "defaultText": "Varsayılan yazı boyutuna dön",
     "largerText": "Yazıyı büyüt",
-    "app23": "Şans topacı"
+    "app23": "Şans topacı",
+    "app24": "Geri sayım"
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -961,7 +973,8 @@ const messages = {
     "smallerText": "تصغير النص",
     "defaultText": "استعادة حجم النص الافتراضي",
     "largerText": "تكبير النص",
-    "app23": "بلبل الحظ"
+    "app23": "بلبل الحظ",
+    "app24": "العد التنازلي"
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1035,7 +1048,8 @@ const messages = {
     "smallerText": "अक्षर छोटे करें",
     "defaultText": "अक्षरों का डिफ़ॉल्ट आकार बहाल करें",
     "largerText": "अक्षर बड़े करें",
-    "app23": "भाग्य का लट्टू"
+    "app23": "भाग्य का लट्टू",
+    "app24": "उलटी गिनती"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1109,7 +1123,8 @@ const messages = {
     "smallerText": "লেখা ছোট করুন",
     "defaultText": "লেখার ডিফল্ট আকার ফিরিয়ে আনুন",
     "largerText": "লেখা বড় করুন",
-    "app23": "ভাগ্যের লাটিম"
+    "app23": "ভাগ্যের লাটিম",
+    "app24": "দিন গণনা"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -1183,7 +1198,8 @@ const messages = {
     "smallerText": "Perkecil teks",
     "defaultText": "Pulihkan ukuran teks bawaan",
     "largerText": "Perbesar teks",
-    "app23": "Gasing keberuntungan"
+    "app23": "Gasing keberuntungan",
+    "app24": "Hitung mundur"
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -1257,7 +1273,8 @@ const messages = {
     "smallerText": "Giảm cỡ chữ",
     "defaultText": "Khôi phục cỡ chữ mặc định",
     "largerText": "Tăng cỡ chữ",
-    "app23": "Con quay may mắn"
+    "app23": "Con quay may mắn",
+    "app24": "Đếm ngược"
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -1331,7 +1348,8 @@ const messages = {
     "smallerText": "ลดขนาดตัวอักษร",
     "defaultText": "คืนค่าขนาดตัวอักษรเริ่มต้น",
     "largerText": "เพิ่มขนาดตัวอักษร",
-    "app23": "ลูกข่างนำโชค"
+    "app23": "ลูกข่างนำโชค",
+    "app24": "นับถอยหลัง"
   }
 };
 

@@ -44,7 +44,7 @@ function directoryView(container, prefix, defaultMode) {
   const direction = document.getElementById('direction');
   const modes = ['category','modified','created','byName','recent','favorites'];
   const groups = {
-    timeTools: ['webClock','webTimer','webStopwatch','webSimpleStopwatch'],
+    timeTools: ['webClock','countdown','webTimer','webStopwatch','webSimpleStopwatch'],
     mathTools: ['webCalculator','webMentalMath','webCounter'],
     typingTools: ['typing-studio','typing-test-zh','typingTestEng'],
     writingTools: ['webNotePaper','webScrollingText','big-text-board'],
