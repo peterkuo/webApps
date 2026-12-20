@@ -1,5 +1,43 @@
 'use strict';
 
+// Use screen dimensions so rotating or splitting a tablet window keeps its default.
+function directoryTextSize(read, save) {
+  const buttons = ['smallerText','defaultText','largerText'].map(id=>document.getElementById(id));
+  const sizes = [
+    // App name, secondary text, controls and instructions (CSS px).
+    [16,12,14], [18,14,16], [20,16,18], [23,18,20], [26,20,22]
+  ];
+  const tablet = matchMedia('(any-pointer: coarse)').matches &&
+    Math.min(screen.width,screen.height) >= 600;
+  const preferred = tablet ? 2 : 1;
+  const stored = read('textSize');
+  let level = /^[0-4]$/.test(stored) ? Number(stored) : preferred;
+  function apply() {
+    const root = document.documentElement;
+    root.dataset.textSize = level;
+    const [name, detail, control] = sizes[level];
+    root.style.setProperty('--name-size',name+'px');
+    root.style.setProperty('--detail-size',detail+'px');
+    root.style.setProperty('--control-size',control+'px');
+    buttons[0].disabled = level === 0;
+    buttons[2].disabled = level === sizes.length-1;
+  }
+  buttons.forEach((button,i)=>{
+    button.onclick = () => {
+      level = i===1 ? preferred : level+i-1;
+      save('textSize',i===1 ? 'auto' : String(level));
+      apply();
+    };
+  });
+  apply();
+  return labels => {
+    for (const button of buttons) {
+      button.title = labels[button.id];
+      button.setAttribute('aria-label',button.title);
+    }
+  };
+}
+
 // Standalone copy for each directory. No data or network dependency between sites.
 function directoryView(container, prefix, defaultMode) {
   const sort = document.getElementById('sort');
@@ -23,6 +61,7 @@ function directoryView(container, prefix, defaultMode) {
   const save = (key,value) => {
     try { localStorage.setItem(prefix + key, value); } catch { /* in-memory fallback */ }
   };
+  const labelSizes = directoryTextSize(read,save);
   const saved = read('mode');
   let mode = modes.includes(saved) ? saved : defaultMode;
   let ascending = read('ascending') === 'true';
@@ -140,6 +179,7 @@ function directoryView(container, prefix, defaultMode) {
     },
     translate(code,t) {
       labels = t;
+      labelSizes(t);
       lang = code;
       sort.setAttribute('aria-label',t.sortBy);
       for (const option of sort.options) option.textContent = t[option.value];

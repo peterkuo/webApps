@@ -7,7 +7,7 @@ const messages = {
     "search": "Search apps",
     "inspect": "Check versions",
     "empty": "No matching apps",
-    "oldVersion": "Seeing an old version? Open the tool and use ? → Check for updates and install.",
+    "oldVersion": "Tools check for updates automatically when you open or reload a browser tab. In an installed tool, use ? → Check for updates and install. For offline HTML, download a new copy.",
     "usage": "Open a tool by tapping its name. Checking versions only reads published files. # means a content ID. Links and version checks need internet access.",
     "app0": "Clock",
     "app1": "Timer",
@@ -37,7 +37,7 @@ const messages = {
     "installApple": "In Safari, tap Share → Add to Home Screen → Add.",
     "installAndroid": "In Chrome, open the ⋮ menu and choose Install or Add to Home screen. Follow the prompts.",
     "download": "Download offline HTML",
-    "updates": "The online directory updates automatically when opened, resumed or reconnected. Each tool updates separately. Download the HTML to keep this copy.",
+    "updates": "The directory updates automatically in the browser and as an installed app when you open it, return to it or reconnect. It only updates its own list.",
     "fixedVersion": "The HTML file never updates itself, even online. Download it again for a newer version.",
     "author": "TaiOne sounds like Taiwan. If these little tools make your day a bit easier, I hope they’ll bring Taiwan a little closer to your heart.",
     "clear": "Clear",
@@ -68,7 +68,10 @@ const messages = {
     "other": "Other",
     "star": "Favorite",
     "sortingHelp": "Choose a category view or sort the list. Reverse dates with the arrow. Stars, recent use and sorting stay in this browser.",
-    "app22": "Tally counter"
+    "app22": "Tally counter",
+    "smallerText": "Decrease text size",
+    "defaultText": "Restore default text size",
+    "largerText": "Increase text size"
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -76,7 +79,7 @@ const messages = {
     "search": "搜尋名稱或網址",
     "inspect": "核對版號",
     "empty": "找不到符合的 App",
-    "oldVersion": "工具仍顯示舊版？請在該工具內按「？」→「檢查更新並安裝」。",
+    "oldVersion": "工具仍是舊版？連網開啟或重載分頁會自動檢查更新。安裝版請在工具內按「？」→「檢查更新並安裝」。離線 HTML 請重新下載。",
     "usage": "點選名稱即可開啟。核對版號只會讀取各站的公開檔案，# 代表內容識別碼。開啟網站與核對版號需要網路。",
     "app0": "時鐘",
     "app1": "計時器",
@@ -106,7 +109,7 @@ const messages = {
     "installApple": "在 Safari 點「分享」→「加入主畫面」→「加入」。",
     "installAndroid": "在 Chrome 點「⋮」，選擇「安裝」或「加到主畫面」，再依畫面提示操作。",
     "download": "下載離線版 HTML",
-    "updates": "開啟目錄、回到前景或恢復連線時，目錄會自動更新。各工具仍須手動更新。下載 HTML 可保留這份清單。",
+    "updates": "無論用瀏覽器或安裝版，開啟、回到前景或恢復連線時，目錄會自動更新。目錄只更新清單，不會替工具安裝新版。",
     "fixedVersion": "離線 HTML 即使連網也不會自動更新。想用新版時，請重新下載。",
     "author": "TaiOne，諧音「臺灣」。希望你喜歡這些小工具，也因此多喜歡臺灣一點。",
     "clear": "清除",
@@ -137,7 +140,10 @@ const messages = {
     "other": "其他",
     "star": "我的最愛",
     "sortingHelp": "選擇功能分類或其他排序，按箭頭可反轉日期順序。點星號加入最愛。排序、最愛與最近使用紀錄只存在這個瀏覽器。",
-    "app22": "計數器"
+    "app22": "計數器",
+    "smallerText": "縮小字級",
+    "defaultText": "恢復預設字級",
+    "largerText": "放大字級"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -145,7 +151,7 @@ const messages = {
     "search": "搜索名称或网址",
     "inspect": "核对版本",
     "empty": "未找到匹配的应用",
-    "oldVersion": "工具仍是旧版？请在工具内点「？」→「检查更新并安装」。",
+    "oldVersion": "工具仍是旧版？联网打开或刷新标签页会自动检查更新。已安装的工具请点“？”→“检查更新并安装”。离线 HTML 请重新下载。",
     "usage": "点击名称即可打开。核对版本只读取各站的公开文件，# 表示内容标识。打开网站和核对版本需要联网。",
     "app0": "时钟",
     "app1": "计时器",
@@ -175,7 +181,7 @@ const messages = {
     "installApple": "在 Safari 中点“分享”→“添加到主屏幕”→“添加”。",
     "installAndroid": "在 Chrome 中点按“⋮”，选择“安装”或“添加到主屏幕”，再按提示操作。",
     "download": "下载离线版 HTML",
-    "updates": "打开目录、回到前台或恢复连接时，目录会自动更新。各工具仍需手动更新。下载 HTML 可保留这份列表。",
+    "updates": "无论使用浏览器还是安装版，打开目录、返回前台或恢复联网时，目录都会自动更新。目录只更新列表，不会替工具安装新版。",
     "fixedVersion": "离线 HTML 即使联网也不会自动更新。想用新版时，请重新下载。",
     "author": "TaiOne，谐音“台湾”。希望你喜欢这些小工具，也因此多喜欢台湾一点。",
     "clear": "清除",
@@ -206,7 +212,10 @@ const messages = {
     "other": "其他",
     "star": "收藏",
     "sortingHelp": "选择功能分类或其他排序，按箭头可反转日期顺序。点击星号收藏。排序、收藏和最近使用记录仅保存在此浏览器中。",
-    "app22": "计数器"
+    "app22": "计数器",
+    "smallerText": "缩小字号",
+    "defaultText": "恢复默认字号",
+    "largerText": "放大字号"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -214,7 +223,7 @@ const messages = {
     "search": "アプリを検索",
     "inspect": "バージョン確認",
     "empty": "該当するアプリなし",
-    "oldVersion": "古い場合はツールの「？」から更新を確認し、インストールしてください。",
+    "oldVersion": "ブラウザでタブを開くか再読み込みすると、ツールの更新を自動で確認します。インストール版はツール内の「？」→「更新を確認してインストール」を選びます。オフライン HTML は再度ダウンロードしてください。",
     "usage": "名前をタップして開きます。バージョン確認では公開ファイルの読み取りのみを行います。# はコンテンツ ID です。リンクと確認には接続が必要です。",
     "app0": "時計",
     "app1": "タイマー",
@@ -244,7 +253,7 @@ const messages = {
     "installApple": "Safari で「共有」→「ホーム画面に追加」→「追加」。",
     "installAndroid": "Chrome で「⋮」をタップし、「インストール」または「ホーム画面に追加」を選んで画面の指示に従います。",
     "download": "オフライン版 HTML を保存",
-    "updates": "一覧は開いた時、画面に戻った時、再接続時に自動更新されます。各ツールは手動で更新します。HTML を保存するとこの一覧を残せます。",
+    "updates": "ブラウザ版でもインストール版でも、一覧を開いたとき、画面に戻ったとき、再接続したときに一覧だけが自動更新されます。各ツールは更新されません。",
     "fixedVersion": "HTML ファイルはオンラインでも自動更新されません。新版を使うには再度ダウンロードしてください。",
     "author": "TaiOne は「台湾」と響きが似ています。この小さなツールを気に入って、台湾のことも少し好きになってくれたらうれしいです。",
     "clear": "クリア",
@@ -275,7 +284,10 @@ const messages = {
     "other": "その他",
     "star": "お気に入り",
     "sortingHelp": "カテゴリー表示や並べ替えを選び、矢印で日付順を逆にできます。星印のお気に入り、使用履歴、並び順はこのブラウザーにのみ保存されます。",
-    "app22": "カウンター"
+    "app22": "カウンター",
+    "smallerText": "文字を小さくする",
+    "defaultText": "標準の文字サイズに戻す",
+    "largerText": "文字を大きくする"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -283,7 +295,7 @@ const messages = {
     "search": "앱 검색",
     "inspect": "버전 확인",
     "empty": "일치하는 앱 없음",
-    "oldVersion": "이전 버전이면 해당 도구의 ? 메뉴에서 업데이트를 확인하고 설치하세요.",
+    "oldVersion": "브라우저 탭을 열거나 새로고침하면 도구가 자동으로 업데이트를 확인합니다. 설치한 도구에서는 ‘?’ → ‘업데이트 확인 및 설치’를 누르세요. 오프라인 HTML은 다시 다운로드하세요.",
     "usage": "이름을 눌러 앱을 여세요. 버전 확인은 공개 파일만 읽습니다. #은 콘텐츠 ID입니다. 링크 열기와 버전 확인에는 인터넷이 필요합니다.",
     "app0": "시계",
     "app1": "타이머",
@@ -313,7 +325,7 @@ const messages = {
     "installApple": "Safari에서 공유 → 홈 화면에 추가 → 추가를 탭하세요.",
     "installAndroid": "Chrome에서 ⋮ 메뉴를 열고 설치 또는 홈 화면에 추가를 선택한 다음 화면 안내를 따르세요.",
     "download": "오프라인 HTML 다운로드",
-    "updates": "목록은 열거나 화면으로 돌아오거나 다시 연결할 때 자동 업데이트됩니다. 각 도구는 수동으로 업데이트하세요. HTML을 내려받으면 이 목록을 보관할 수 있습니다.",
+    "updates": "브라우저와 설치 버전 모두 목록을 열거나 다시 표시하거나 인터넷에 재연결할 때 목록만 자동으로 업데이트합니다. 개별 도구는 업데이트하지 않습니다.",
     "fixedVersion": "HTML 파일은 인터넷에 연결해도 자동으로 업데이트되지 않습니다. 새 버전은 다시 다운로드하세요.",
     "author": "TaiOne은 대만의 영어 이름인 Taiwan과 발음이 비슷해요. 이 작은 도구들이 마음에 드셨다면 대만도 조금 더 좋아해 주시면 좋겠어요.",
     "clear": "초기화",
@@ -344,7 +356,10 @@ const messages = {
     "other": "기타",
     "star": "즐겨찾기",
     "sortingHelp": "분류나 정렬 방식을 선택하고 화살표로 날짜 순서를 바꿀 수 있습니다. 별표로 표시한 즐겨찾기와 최근 사용 기록, 정렬 방식은 이 브라우저에만 저장됩니다.",
-    "app22": "계수기"
+    "app22": "계수기",
+    "smallerText": "글자 크기 줄이기",
+    "defaultText": "기본 글자 크기로 복원",
+    "largerText": "글자 크기 키우기"
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -352,7 +367,7 @@ const messages = {
     "search": "Buscar apps",
     "inspect": "Ver versiones",
     "empty": "Sin resultados",
-    "oldVersion": "¿Ves una versión anterior? Busca e instala las actualizaciones desde ? en la herramienta.",
+    "oldVersion": "Las herramientas buscan actualizaciones al abrir o recargar la pestaña. En una herramienta instalada, pulsa ? → Buscar e instalar actualizaciones. Para usar la última versión sin conexión, vuelve a descargar el HTML.",
     "usage": "Toca el nombre para abrir la app. La consulta solo lee archivos públicos. # indica un ID de contenido. Los enlaces y la consulta requieren internet.",
     "app0": "Reloj",
     "app1": "Temporizador",
@@ -382,7 +397,7 @@ const messages = {
     "installApple": "En Safari, toca Compartir → Añadir a pantalla de inicio → Añadir.",
     "installAndroid": "En Chrome, abre el menú ⋮, elige Instalar o Añadir a la pantalla de inicio y sigue las instrucciones.",
     "download": "Descargar HTML sin conexión",
-    "updates": "El directorio se actualiza al abrirlo, volver a él o recuperar la conexión. Las herramientas se actualizan manualmente. Descarga el HTML para guardar esta lista.",
+    "updates": "Tanto en el navegador como en la aplicación instalada, el directorio se actualiza automáticamente al abrirlo, volver a él o recuperar la conexión. Solo se actualiza la lista, sin modificar las herramientas.",
     "fixedVersion": "El archivo HTML no se actualiza automáticamente, ni siquiera con conexión. Vuelve a descargarlo para obtener una versión nueva.",
     "author": "TaiOne suena a Taiwán. Si te gustan estas pequeñas herramientas, espero que también le tomes un poco más de cariño a Taiwán.",
     "clear": "Borrar",
@@ -413,7 +428,10 @@ const messages = {
     "other": "Otros",
     "star": "Favorito",
     "sortingHelp": "Elige una categoría de vista o un orden. La flecha invierte las fechas. Las estrellas, el uso reciente y el orden se guardan solo en este navegador.",
-    "app22": "Contador"
+    "app22": "Contador",
+    "smallerText": "Reducir el tamaño del texto",
+    "defaultText": "Restablecer el tamaño del texto",
+    "largerText": "Aumentar el tamaño del texto"
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -421,7 +439,7 @@ const messages = {
     "search": "Buscar apps",
     "inspect": "Ver versões",
     "empty": "Nenhum resultado",
-    "oldVersion": "Versão antiga? No menu ? da ferramenta, verifique e instale as atualizações.",
+    "oldVersion": "As ferramentas verificam se há atualizações ao abrir ou recarregar a aba. Na ferramenta instalada, toque em ? → Verificar e instalar atualizações. Baixe o HTML novamente para atualizar a cópia offline.",
     "usage": "Toque no nome para abrir o app. A consulta só lê arquivos públicos. # indica o ID do conteúdo. Os links e a consulta exigem internet.",
     "app0": "Relógio",
     "app1": "Temporizador",
@@ -451,7 +469,7 @@ const messages = {
     "installApple": "No Safari, toque em Compartilhar → Adicionar à Tela de Início → Adicionar.",
     "installAndroid": "No Chrome, abra o menu ⋮, escolha Instalar ou Adicionar à tela inicial e siga as instruções.",
     "download": "Baixar HTML para uso offline",
-    "updates": "O diretório é atualizado ao abrir, voltar ou reconectar. As ferramentas são atualizadas manualmente. Baixe o HTML para guardar esta lista.",
+    "updates": "No navegador e no aplicativo instalado, o diretório se atualiza automaticamente ao abrir, voltar ao primeiro plano ou recuperar a conexão. Só a lista é atualizada, sem alterar as ferramentas.",
     "fixedVersion": "O arquivo HTML não se atualiza sozinho, mesmo com internet. Baixe-o novamente para obter uma versão mais recente.",
     "author": "TaiOne soa como Taiwan. Se você gostar destas pequenas ferramentas, espero que goste um pouquinho mais de Taiwan também.",
     "clear": "Limpar",
@@ -482,7 +500,10 @@ const messages = {
     "other": "Outros",
     "star": "Favorito",
     "sortingHelp": "Escolha a visualização por categoria ou a ordem da lista. A seta inverte a ordem das datas. Favoritos, uso recente e ordem ficam só neste navegador.",
-    "app22": "Contador"
+    "app22": "Contador",
+    "smallerText": "Diminuir o texto",
+    "defaultText": "Restaurar o tamanho padrão do texto",
+    "largerText": "Aumentar o texto"
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -490,7 +511,7 @@ const messages = {
     "search": "Rechercher une app",
     "inspect": "Vérifier les versions",
     "empty": "Aucun résultat",
-    "oldVersion": "Ancienne version ? Dans le menu ? de l’outil, recherchez et installez les mises à jour.",
+    "oldVersion": "Chaque outil recherche les mises à jour à l’ouverture ou au rechargement de l’onglet. Dans un outil installé, choisissez ? → Rechercher et installer les mises à jour. Pour la version hors ligne, téléchargez à nouveau le fichier HTML.",
     "usage": "Touchez le nom pour ouvrir une app. La vérification lit seulement les fichiers publics. # indique un identifiant de contenu. Les liens et la vérification nécessitent Internet.",
     "app0": "Horloge",
     "app1": "Minuteur",
@@ -520,7 +541,7 @@ const messages = {
     "installApple": "Dans Safari, touchez Partager → Sur l’écran d’accueil → Ajouter.",
     "installAndroid": "Dans Chrome, ouvrez le menu ⋮, choisissez Installer ou Ajouter à l’écran d’accueil, puis suivez les instructions.",
     "download": "Télécharger le fichier HTML hors ligne",
-    "updates": "Le répertoire se met à jour à l’ouverture, au retour ou à la reconnexion. Les outils se mettent à jour manuellement. Téléchargez le HTML pour garder cette liste.",
+    "updates": "Dans le navigateur et dans l’application installée, le répertoire se met à jour automatiquement à l’ouverture, au retour au premier plan ou à la reconnexion. Seule la liste est mise à jour, sans modifier les outils.",
     "fixedVersion": "Le fichier HTML ne se met jamais à jour automatiquement, même en ligne. Téléchargez-le à nouveau pour obtenir une version plus récente.",
     "author": "TaiOne se prononce presque comme Taïwan. Si ces petits outils vous plaisent, j’espère qu’ils vous feront aimer Taïwan un peu plus.",
     "clear": "Effacer",
@@ -551,7 +572,10 @@ const messages = {
     "other": "Autres",
     "star": "Favori",
     "sortingHelp": "Choisissez le classement par catégorie ou un autre tri. La flèche inverse les dates. Les favoris, les utilisations récentes et le tri restent dans ce navigateur.",
-    "app22": "Compteur"
+    "app22": "Compteur",
+    "smallerText": "Réduire la taille du texte",
+    "defaultText": "Rétablir la taille du texte par défaut",
+    "largerText": "Agrandir le texte"
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -559,7 +583,7 @@ const messages = {
     "search": "Apps suchen",
     "inspect": "Versionen prüfen",
     "empty": "Keine Treffer",
-    "oldVersion": "Alte Version? Im Menü ? des Werkzeugs nach Updates suchen und diese installieren.",
+    "oldVersion": "Beim Öffnen oder Neuladen eines Tabs sucht das Tool automatisch nach Updates. Im installierten Tool wähle ? → Updates suchen und installieren. Lade die HTML-Datei für die Offlineversion erneut herunter.",
     "usage": "Zum Öffnen auf einen Namen tippen. Die Prüfung liest nur öffentliche Dateien. # steht für eine Inhalts-ID. Links und Prüfung benötigen Internetzugang.",
     "app0": "Uhr",
     "app1": "Timer",
@@ -589,7 +613,7 @@ const messages = {
     "installApple": "In Safari auf Teilen → Zum Home-Bildschirm → Hinzufügen tippen.",
     "installAndroid": "Öffne in Chrome das Menü ⋮, wähle „Installieren“ oder „Zum Startbildschirm hinzufügen“ und folge den Anweisungen.",
     "download": "HTML für die Offline-Nutzung laden",
-    "updates": "Die Liste aktualisiert sich beim Öffnen, Zurückkehren oder erneuten Verbinden. Die Werkzeuge werden manuell aktualisiert. Zum Aufbewahren die HTML-Datei herunterladen.",
+    "updates": "Im Browser und als installierte App aktualisiert sich das Verzeichnis automatisch beim Öffnen, bei der Rückkehr in den Vordergrund und bei erneuter Verbindung. Nur die Liste wird aktualisiert, die Tools bleiben unverändert.",
     "fixedVersion": "Die HTML-Datei wird auch mit Internetverbindung nicht automatisch aktualisiert. Lade sie für eine neuere Version erneut herunter.",
     "author": "TaiOne klingt wie Taiwan. Wenn dir diese kleinen Helfer gefallen, hoffe ich, dass dir auch Taiwan ein wenig mehr ans Herz wächst.",
     "clear": "Löschen",
@@ -620,7 +644,10 @@ const messages = {
     "other": "Sonstiges",
     "star": "Favorit",
     "sortingHelp": "Wähle Kategorien oder eine Sortierung. Der Pfeil kehrt die Datumsfolge um. Favoriten, letzte Nutzung und Sortierung bleiben in diesem Browser.",
-    "app22": "Handzähler"
+    "app22": "Handzähler",
+    "smallerText": "Schrift verkleinern",
+    "defaultText": "Schriftgröße zurücksetzen",
+    "largerText": "Schrift vergrößern"
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -628,7 +655,7 @@ const messages = {
     "search": "Cerca app",
     "inspect": "Verifica versioni",
     "empty": "Nessun risultato",
-    "oldVersion": "Versione precedente? Cerca e installa gli aggiornamenti dal menu ? dello strumento.",
+    "oldVersion": "Gli strumenti cercano aggiornamenti all’apertura o al ricaricamento della scheda. Nello strumento installato scegli ? → Cerca e installa aggiornamenti. Scarica di nuovo il file HTML per aggiornare la copia offline.",
     "usage": "Tocca il nome per aprire l’app. La verifica legge solo file pubblici. # indica un ID del contenuto. I link e la verifica richiedono Internet.",
     "app0": "Orologio",
     "app1": "Timer",
@@ -658,7 +685,7 @@ const messages = {
     "installApple": "In Safari tocca Condividi → Aggiungi alla schermata Home → Aggiungi.",
     "installAndroid": "In Chrome, apri il menu ⋮, scegli Installa o Aggiungi a schermata Home e segui le istruzioni.",
     "download": "Scarica HTML per l’uso offline",
-    "updates": "La lista si aggiorna quando la apri, ci torni o ti riconnetti. Aggiorna gli strumenti manualmente. Scarica il file HTML per conservare la lista.",
+    "updates": "Nel browser e nell’app installata, l’elenco si aggiorna automaticamente all’apertura, al ritorno in primo piano e alla riconnessione. Gli strumenti restano invariati.",
     "fixedVersion": "Il file HTML non si aggiorna da solo, nemmeno online. Scaricalo di nuovo per ottenere una versione più recente.",
     "author": "TaiOne suona come Taiwan. Se questi piccoli strumenti ti piacciono, spero che ti facciano amare un po’ di più anche Taiwan.",
     "clear": "Azzera",
@@ -689,7 +716,10 @@ const messages = {
     "other": "Altro",
     "star": "Preferito",
     "sortingHelp": "Scegli le categorie o un altro ordine. La freccia inverte le date. Preferiti, uso recente e ordinamento restano in questo browser.",
-    "app22": "Contatore"
+    "app22": "Contatore",
+    "smallerText": "Riduci il testo",
+    "defaultText": "Ripristina le dimensioni predefinite del testo",
+    "largerText": "Ingrandisci il testo"
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -697,7 +727,7 @@ const messages = {
     "search": "Поиск приложений",
     "inspect": "Проверить версии",
     "empty": "Нет результатов",
-    "oldVersion": "Старая версия? В меню ? инструмента проверьте и установите обновления.",
+    "oldVersion": "При открытии или перезагрузке вкладки инструмент автоматически проверяет наличие обновлений. В установленном инструменте выберите «?» → «Проверить и установить обновления». Для обновления автономной копии снова скачайте HTML-файл.",
     "usage": "Нажмите на название приложения. Проверка только читает открытые файлы. # обозначает код содержимого. Для перехода и проверки нужен интернет.",
     "app0": "Часы",
     "app1": "Таймер",
@@ -727,7 +757,7 @@ const messages = {
     "installApple": "В Safari нажмите «Поделиться» → «На экран Домой» → «Добавить».",
     "installAndroid": "В Chrome откройте меню ⋮, выберите «Установить» или «Добавить на главный экран» и следуйте инструкциям.",
     "download": "Скачать HTML для работы офлайн",
-    "updates": "Каталог обновляется при открытии, возврате и восстановлении связи. Инструменты обновляются вручную. Скачайте HTML, чтобы сохранить список.",
+    "updates": "В браузере и в установленном приложении каталог автоматически обновляется при открытии, возврате на экран и восстановлении связи. Обновляется только список, сами инструменты не меняются.",
     "fixedVersion": "HTML-файл не обновляется автоматически даже при подключении к интернету. Чтобы получить новую версию, скачайте файл ещё раз.",
     "author": "TaiOne созвучно слову «Тайвань». Надеюсь, если вам понравятся эти маленькие инструменты, Тайвань тоже станет вам чуточку ближе.",
     "clear": "Сброс",
@@ -758,7 +788,10 @@ const messages = {
     "other": "Прочее",
     "star": "Избранное",
     "sortingHelp": "Выберите категории или сортировку. Стрелка меняет порядок дат. Избранное, недавние открытия и сортировка сохраняются только в этом браузере.",
-    "app22": "Счётчик"
+    "app22": "Счётчик",
+    "smallerText": "Уменьшить шрифт",
+    "defaultText": "Вернуть исходный размер шрифта",
+    "largerText": "Увеличить шрифт"
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -766,7 +799,7 @@ const messages = {
     "search": "Uygulama ara",
     "inspect": "Sürümleri denetle",
     "empty": "Sonuç yok",
-    "oldVersion": "Eski sürüm mü? Aracın ? menüsünden güncellemeleri denetleyip yükleyin.",
+    "oldVersion": "Tarayıcı sekmesini açtığınızda veya yenilediğinizde araç güncellemeleri otomatik olarak denetler. Yüklü araçta ? → Güncellemeleri denetle ve yükle seçeneğini kullanın. Çevrimdışı HTML dosyasını yeniden indirin.",
     "usage": "Açmak için ada dokunun. Denetim yalnızca herkese açık dosyaları okur. # içerik kimliğidir. Bağlantılar ve denetim için internet gerekir.",
     "app0": "Saat",
     "app1": "Zamanlayıcı",
@@ -796,7 +829,7 @@ const messages = {
     "installApple": "Safari’de Paylaş → Ana Ekrana Ekle → Ekle seçeneklerine dokunun.",
     "installAndroid": "Chrome’da ⋮ menüsünü açın, Yükle veya Ana ekrana ekle seçeneğine dokunun ve talimatları izleyin.",
     "download": "Çevrimdışı HTML dosyasını indir",
-    "updates": "Dizin açıldığında, geri döndüğünüzde veya yeniden bağlandığınızda otomatik güncellenir. Araçları elle güncelleyin. Listeyi saklamak için HTML dosyasını indirin.",
+    "updates": "Dizin hem tarayıcıda hem de yüklü uygulamada açıldığında, ön plana geldiğinde veya bağlantı yeniden kurulduğunda otomatik olarak güncellenir. Yalnızca liste güncellenir, araçlar değişmez.",
     "fixedVersion": "HTML dosyası internete bağlıyken bile otomatik olarak güncellenmez. Yeni sürüm için dosyayı yeniden indirin.",
     "author": "TaiOne, Tayvan gibi okunuyor. Umarım bu küçük araçları beğenir ve Tayvan’ı da biraz daha seversiniz.",
     "clear": "Sıfırla",
@@ -827,7 +860,10 @@ const messages = {
     "other": "Diğer",
     "star": "Favori",
     "sortingHelp": "Kategori görünümünü veya sıralamayı seçin. Ok, tarih sırasını tersine çevirir. Favoriler, son kullanım ve sıralama yalnızca bu tarayıcıda saklanır.",
-    "app22": "Sayaç"
+    "app22": "Sayaç",
+    "smallerText": "Yazıyı küçült",
+    "defaultText": "Varsayılan yazı boyutuna dön",
+    "largerText": "Yazıyı büyüt"
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -835,7 +871,7 @@ const messages = {
     "search": "ابحث عن تطبيق",
     "inspect": "تحقّق من الإصدارات",
     "empty": "لا توجد نتائج",
-    "oldVersion": "هل يظهر إصدار قديم؟ افتح قائمة ؟ في الأداة وتحقق من التحديثات وثبّتها.",
+    "oldVersion": "تتحقق الأداة من التحديثات تلقائيًا عند فتح علامة التبويب أو إعادة تحميلها. في الأداة المثبّتة، اضغط على «؟» ثم «التحقق من التحديثات وتثبيتها». نزّل ملف HTML من جديد لتحديث النسخة المتاحة بلا إنترنت.",
     "usage": "اضغط على الاسم لفتح التطبيق. يقرأ التحقق الملفات العامة فقط. يشير # إلى معرّف المحتوى. تتطلب الروابط والتحقق اتصالاً بالإنترنت.",
     "app0": "الساعة",
     "app1": "المؤقت",
@@ -865,7 +901,7 @@ const messages = {
     "installApple": "في Safari اختر مشاركة ← إضافة إلى الشاشة الرئيسية ← إضافة.",
     "installAndroid": "في Chrome، افتح قائمة ⋮ واختر «تثبيت» أو «إضافة إلى الشاشة الرئيسية»، ثم اتبع التعليمات.",
     "download": "تنزيل ملف HTML للعمل دون اتصال",
-    "updates": "يتحدث الدليل تلقائيًا عند فتحه أو العودة إليه أو استعادة الاتصال. حدّث الأدوات يدويًا. نزّل ملف HTML للاحتفاظ بالقائمة.",
+    "updates": "يتحدّث الدليل تلقائيًا في المتصفح والتطبيق المثبّت عند فتحه أو العودة إليه أو استعادة الاتصال. يقتصر التحديث على القائمة ولا يغيّر الأدوات.",
     "fixedVersion": "لا يتحدّث ملف HTML تلقائيًا حتى عند الاتصال بالإنترنت. نزّله مرة أخرى للحصول على إصدار أحدث.",
     "author": "يُشبه نطق TaiOne اسم تايوان. إذا أعجبتك هذه الأدوات الصغيرة، فأتمنى أن تحبّ تايوان أكثر قليلًا أيضًا.",
     "clear": "مسح",
@@ -896,7 +932,10 @@ const messages = {
     "other": "أخرى",
     "star": "المفضلة",
     "sortingHelp": "اختر عرض الفئات أو الترتيب. يعكس السهم ترتيب التواريخ. تُحفظ المفضلة والاستخدامات الأخيرة والترتيب في هذا المتصفح فقط.",
-    "app22": "عدّاد"
+    "app22": "عدّاد",
+    "smallerText": "تصغير النص",
+    "defaultText": "استعادة حجم النص الافتراضي",
+    "largerText": "تكبير النص"
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -904,7 +943,7 @@ const messages = {
     "search": "ऐप खोजें",
     "inspect": "संस्करण जाँचें",
     "empty": "कोई परिणाम नहीं",
-    "oldVersion": "पुराना संस्करण दिख रहा है? टूल के ? मेनू से अपडेट जाँचें और इंस्टॉल करें।",
+    "oldVersion": "ब्राउज़र टैब खोलने या रीलोड करने पर टूल अपने आप अपडेट की जाँच करता है। इंस्टॉल किए गए टूल में ? → अपडेट देखें और इंस्टॉल करें चुनें। ऑफ़लाइन HTML फ़ाइल दोबारा डाउनलोड करें।",
     "usage": "खोलने के लिए नाम पर टैप करें। जाँच में केवल सार्वजनिक फ़ाइलें पढ़ी जाती हैं। # सामग्री की पहचान है। लिंक और जाँच के लिए इंटरनेट चाहिए।",
     "app0": "घड़ी",
     "app1": "टाइमर",
@@ -934,7 +973,7 @@ const messages = {
     "installApple": "Safari में शेयर करें → होम स्क्रीन पर जोड़ें → जोड़ें पर टैप करें।",
     "installAndroid": "Chrome में ⋮ मेन्यू खोलें, इंस्टॉल करें या होम स्क्रीन पर जोड़ें चुनें और निर्देशों का पालन करें।",
     "download": "ऑफ़लाइन इस्तेमाल के लिए HTML डाउनलोड करें",
-    "updates": "सूची खोलने, उस पर लौटने या फिर से ऑनलाइन होने पर यह अपने आप अपडेट होती है। हर टूल को अलग से अपडेट करें। सूची रखने के लिए HTML डाउनलोड करें।",
+    "updates": "ब्राउज़र और इंस्टॉल किए गए ऐप में डायरेक्टरी खुलने पर, उस पर वापस आने पर या कनेक्शन बहाल होने पर अपने आप अपडेट होती है। सिर्फ़ सूची अपडेट होती है, टूल नहीं।",
     "fixedVersion": "इंटरनेट से जुड़े होने पर भी HTML फ़ाइल अपने आप अपडेट नहीं होती। नए संस्करण के लिए इसे दोबारा डाउनलोड करें।",
     "author": "TaiOne सुनने में ताइवान जैसा लगता है। उम्मीद है कि अगर आपको ये छोटे-छोटे टूल पसंद आएँ, तो ताइवान भी थोड़ा और प्यारा लगेगा।",
     "clear": "रीसेट",
@@ -965,7 +1004,10 @@ const messages = {
     "other": "अन्य",
     "star": "पसंदीदा",
     "sortingHelp": "श्रेणी या क्रम चुनें। तीर से तारीखों का क्रम पलटें। पसंदीदा, हाल का उपयोग और क्रम केवल इसी ब्राउज़र में सहेजे जाते हैं।",
-    "app22": "गिनती काउंटर"
+    "app22": "गिनती काउंटर",
+    "smallerText": "अक्षर छोटे करें",
+    "defaultText": "अक्षरों का डिफ़ॉल्ट आकार बहाल करें",
+    "largerText": "अक्षर बड़े करें"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -973,7 +1015,7 @@ const messages = {
     "search": "অ্যাপ খুঁজুন",
     "inspect": "সংস্করণ দেখুন",
     "empty": "কোনও ফল নেই",
-    "oldVersion": "পুরোনো সংস্করণ দেখছেন? টুলের ? মেনুতে আপডেট খুঁজে ইনস্টল করুন।",
+    "oldVersion": "ব্রাউজারের ট্যাব খুললে বা আবার লোড করলে টুল নিজে থেকেই আপডেট খোঁজে। ইনস্টল করা টুলে ? → আপডেট খুঁজুন ও ইনস্টল করুন বেছে নিন। অফলাইন HTML ফাইলটি আবার ডাউনলোড করুন।",
     "usage": "খুলতে নাম চাপুন। যাচাইয়ের সময় শুধু প্রকাশ্য ফাইল পড়া হয়। # কনটেন্ট আইডি বোঝায়। লিঙ্ক ও যাচাইয়ের জন্য ইন্টারনেট প্রয়োজন।",
     "app0": "ঘড়ি",
     "app1": "টাইমার",
@@ -1003,7 +1045,7 @@ const messages = {
     "installApple": "Safari-তে শেয়ার → হোম স্ক্রিনে যোগ করুন → যোগ করুন চাপুন।",
     "installAndroid": "Chrome-এ ⋮ মেনু খুলুন, ইনস্টল করুন বা হোম স্ক্রিনে যোগ করুন বেছে নিন এবং নির্দেশনা অনুসরণ করুন।",
     "download": "অফলাইনে ব্যবহারের জন্য HTML ডাউনলোড করুন",
-    "updates": "তালিকা খুললে, ফিরে এলে বা আবার অনলাইনে এলে এটি নিজে থেকেই আপডেট হয়। প্রতিটি টুল নিজে আপডেট করুন। তালিকাটি রাখতে HTML ডাউনলোড করুন।",
+    "updates": "ব্রাউজার ও ইনস্টল করা অ্যাপ উভয় ক্ষেত্রেই ডিরেক্টরি খুললে, তাতে ফিরে এলে বা সংযোগ ফিরে পেলে তালিকা নিজে থেকেই আপডেট হয়। এতে টুলগুলো আপডেট হয় না।",
     "fixedVersion": "ইন্টারনেট সংযোগ থাকলেও HTML ফাইল নিজে থেকে আপডেট হয় না। নতুন সংস্করণের জন্য আবার ডাউনলোড করুন।",
     "author": "TaiOne নামটি শুনতে তাইওয়ানের মতো। আশা করি এই ছোট ছোট টুলগুলো আপনার ভালো লাগলে তাইওয়ানকেও আরেকটু বেশি ভালো লাগবে।",
     "clear": "মুছুন",
@@ -1034,7 +1076,10 @@ const messages = {
     "other": "অন্যান্য",
     "star": "পছন্দের",
     "sortingHelp": "বিভাগ বা সাজানোর ধরন বাছুন। তীর দিয়ে তারিখের ক্রম উল্টান। পছন্দ, সাম্প্রতিক ব্যবহার ও ক্রম শুধু এই ব্রাউজারে থাকে।",
-    "app22": "গণনাযন্ত্র"
+    "app22": "গণনাযন্ত্র",
+    "smallerText": "লেখা ছোট করুন",
+    "defaultText": "লেখার ডিফল্ট আকার ফিরিয়ে আনুন",
+    "largerText": "লেখা বড় করুন"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -1042,7 +1087,7 @@ const messages = {
     "search": "Cari aplikasi",
     "inspect": "Periksa versi",
     "empty": "Tidak ada hasil",
-    "oldVersion": "Versi lama? Periksa dan instal pembaruan dari menu ? di alat tersebut.",
+    "oldVersion": "Alat otomatis memeriksa pembaruan saat tab browser dibuka atau dimuat ulang. Di alat yang terinstal, pilih ? → Periksa dan instal pembaruan. Unduh ulang file HTML untuk memperbarui salinan offline.",
     "usage": "Ketuk nama untuk membuka aplikasi. Pemeriksaan hanya membaca berkas publik. # menandai ID konten. Tautan dan pemeriksaan memerlukan internet.",
     "app0": "Jam",
     "app1": "Pewaktu",
@@ -1072,7 +1117,7 @@ const messages = {
     "installApple": "Di Safari, ketuk Bagikan → Tambah ke Layar Utama → Tambah.",
     "installAndroid": "Di Chrome, buka menu ⋮, pilih Instal atau Tambahkan ke layar utama, lalu ikuti petunjuknya.",
     "download": "Unduh HTML untuk penggunaan offline",
-    "updates": "Daftar diperbarui otomatis saat dibuka, saat Anda kembali, atau saat tersambung lagi. Perbarui tiap alat secara manual. Unduh HTML untuk menyimpan daftar ini.",
+    "updates": "Di browser maupun aplikasi yang terinstal, direktori diperbarui otomatis saat dibuka, ditampilkan kembali, atau terhubung kembali ke internet. Hanya daftar yang diperbarui, tanpa mengubah alat.",
     "fixedVersion": "File HTML tidak diperbarui otomatis meskipun terhubung ke internet. Unduh lagi untuk mendapatkan versi yang lebih baru.",
     "author": "TaiOne terdengar seperti Taiwan. Jika Anda menyukai alat-alat kecil ini, semoga Anda juga makin menyukai Taiwan.",
     "clear": "Hapus",
@@ -1103,7 +1148,10 @@ const messages = {
     "other": "Lainnya",
     "star": "Favorit",
     "sortingHelp": "Pilih kategori atau urutan daftar. Panah membalik urutan tanggal. Favorit, penggunaan terakhir, dan urutan hanya disimpan di peramban ini.",
-    "app22": "Penghitung"
+    "app22": "Penghitung",
+    "smallerText": "Perkecil teks",
+    "defaultText": "Pulihkan ukuran teks bawaan",
+    "largerText": "Perbesar teks"
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -1111,7 +1159,7 @@ const messages = {
     "search": "Tìm ứng dụng",
     "inspect": "Kiểm tra phiên bản",
     "empty": "Không có kết quả",
-    "oldVersion": "Vẫn thấy bản cũ? Vào mục ? của công cụ để kiểm tra và cài bản cập nhật.",
+    "oldVersion": "Công cụ tự kiểm tra bản cập nhật khi bạn mở hoặc tải lại thẻ trình duyệt. Trong công cụ đã cài đặt, chọn ? → Kiểm tra và cài đặt bản cập nhật. Hãy tải lại tệp HTML để cập nhật bản ngoại tuyến.",
     "usage": "Chạm vào tên để mở. Việc kiểm tra chỉ đọc tệp công khai. # là mã nội dung. Cần Internet để mở liên kết và kiểm tra.",
     "app0": "Đồng hồ",
     "app1": "Hẹn giờ",
@@ -1141,7 +1189,7 @@ const messages = {
     "installApple": "Trong Safari, chạm Chia sẻ → Thêm vào MH chính → Thêm.",
     "installAndroid": "Trong Chrome, mở trình đơn ⋮, chọn Cài đặt hoặc Thêm vào màn hình chính rồi làm theo hướng dẫn.",
     "download": "Tải tệp HTML dùng ngoại tuyến",
-    "updates": "Danh sách tự cập nhật khi mở, quay lại hoặc kết nối lại. Bạn tự cập nhật từng công cụ. Tải HTML để giữ bản này.",
+    "updates": "Cả trên trình duyệt và trong ứng dụng đã cài đặt, danh mục tự cập nhật khi bạn mở, quay lại hoặc kết nối lại mạng. Chỉ danh sách được cập nhật, các công cụ vẫn giữ nguyên.",
     "fixedVersion": "Tệp HTML không tự cập nhật ngay cả khi có mạng. Hãy tải lại để dùng phiên bản mới hơn.",
     "author": "TaiOne nghe gần giống Taiwan, tên tiếng Anh của Đài Loan. Nếu bạn thích những công cụ nhỏ này, hy vọng bạn cũng sẽ yêu Đài Loan thêm một chút.",
     "clear": "Xóa",
@@ -1172,7 +1220,10 @@ const messages = {
     "other": "Khác",
     "star": "Yêu thích",
     "sortingHelp": "Chọn chế độ phân loại hoặc sắp xếp. Nhấn mũi tên để đảo thứ tự ngày. Mục yêu thích, lần dùng gần đây và cách sắp xếp chỉ lưu trong trình duyệt này.",
-    "app22": "Bộ đếm"
+    "app22": "Bộ đếm",
+    "smallerText": "Giảm cỡ chữ",
+    "defaultText": "Khôi phục cỡ chữ mặc định",
+    "largerText": "Tăng cỡ chữ"
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -1180,7 +1231,7 @@ const messages = {
     "search": "ค้นหาแอป",
     "inspect": "ตรวจสอบเวอร์ชัน",
     "empty": "ไม่พบแอป",
-    "oldVersion": "ยังเป็นเวอร์ชันเก่าอยู่หรือไม่ ตรวจหาและติดตั้งการอัปเดตจากเมนู ? ในเครื่องมือนั้น",
+    "oldVersion": "เครื่องมือจะตรวจหาการอัปเดตอัตโนมัติเมื่อเปิดหรือโหลดแท็บเบราว์เซอร์ซ้ำ หากติดตั้งเครื่องมือแล้ว ให้เลือก ? → ตรวจสอบและติดตั้งการอัปเดตในเครื่องมือนั้น หากใช้แบบออฟไลน์ ให้ดาวน์โหลดไฟล์ HTML ใหม่",
     "usage": "แตะชื่อเพื่อเปิดแอป การตรวจสอบจะอ่านเฉพาะไฟล์สาธารณะ # หมายถึงรหัสเนื้อหา ต้องใช้อินเทอร์เน็ตเพื่อเปิดลิงก์และตรวจสอบ",
     "app0": "นาฬิกา",
     "app1": "จับเวลา",
@@ -1210,7 +1261,7 @@ const messages = {
     "installApple": "ใน Safari แตะแชร์ → เพิ่มไปยังหน้าจอโฮม → เพิ่ม",
     "installAndroid": "ใน Chrome ให้เปิดเมนู ⋮ เลือกติดตั้งหรือเพิ่มลงในหน้าจอหลัก แล้วทำตามคำแนะนำ",
     "download": "ดาวน์โหลด HTML สำหรับใช้ออฟไลน์",
-    "updates": "รายการจะอัปเดตอัตโนมัติเมื่อเปิด กลับมาที่หน้า หรือเชื่อมต่ออีกครั้ง เครื่องมือแต่ละตัวต้องอัปเดตเอง ดาวน์โหลด HTML เพื่อเก็บรายการนี้",
+    "updates": "ทั้งในเบราว์เซอร์และแอปที่ติดตั้ง ไดเรกทอรีจะอัปเดตอัตโนมัติเมื่อเปิด กลับมาที่หน้ารายการ หรือเชื่อมต่ออีกครั้ง การอัปเดตนี้มีผลเฉพาะรายการ เครื่องมือจะไม่เปลี่ยนแปลง",
     "fixedVersion": "ไฟล์ HTML จะไม่อัปเดตอัตโนมัติแม้จะเชื่อมต่ออินเทอร์เน็ต หากต้องการเวอร์ชันใหม่ ให้ดาวน์โหลดอีกครั้ง",
     "author": "TaiOne ออกเสียงคล้ายกับคำว่าไต้หวัน ถ้าคุณชอบเครื่องมือเล็ก ๆ เหล่านี้ ก็หวังว่าคุณจะชอบไต้หวันมากขึ้นอีกนิดด้วย",
     "clear": "ล้าง",
@@ -1241,7 +1292,10 @@ const messages = {
     "other": "อื่น ๆ",
     "star": "รายการโปรด",
     "sortingHelp": "เลือกหมวดหมู่หรือวิธีเรียงรายการ กดลูกศรเพื่อกลับลำดับวันที่ รายการโปรด ประวัติการใช้ล่าสุด และวิธีเรียงจะเก็บไว้ในเบราว์เซอร์นี้เท่านั้น",
-    "app22": "เครื่องนับ"
+    "app22": "เครื่องนับ",
+    "smallerText": "ลดขนาดตัวอักษร",
+    "defaultText": "คืนค่าขนาดตัวอักษรเริ่มต้น",
+    "largerText": "เพิ่มขนาดตัวอักษร"
   }
 };
 

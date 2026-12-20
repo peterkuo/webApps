@@ -45,6 +45,47 @@ test('23 public destinations are unique and equally accessible offline', () => {
   }
   assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length,19);
 });
+test('directory text size uses the device default, remembers choices and resets', () => {
+  const source = read('directory-view.js');
+  const ids = ['smallerText','defaultText','largerText'];
+  for (const id of ids) {
+    assert.ok(read('index.html').includes('id="'+id+'"'));
+    for (const t of Object.values(messages)) assert.ok(t[id]?.trim());
+  }
+  const init = (width,height,touch,stored) => {
+    const buttons = Object.fromEntries(ids.map(id=>[id,{id}]));
+    const css = {};
+    const root = {dataset:{},style:{setProperty(k,v){css[k]=v;}}};
+    const context = {
+      document:{documentElement:root,getElementById:id=>buttons[id]},
+      matchMedia:()=>({matches:touch}), screen:{width,height},
+      readSize:key=>stored[key], saveSize:(key,value)=>{stored[key]=value;}
+    };
+    runInNewContext(source+'\ndirectoryTextSize(readSize,saveSize);',context);
+    return {css,...buttons};
+  };
+  const stored = {};
+  assert.equal(init(390,844,true,stored).css['--name-size'],'18px');
+  assert.equal(init(1366,768,false,stored).css['--name-size'],'18px');
+  const ui = init(820,1180,true,stored);
+  assert.equal(ui.css['--name-size'],'20px');
+  ui.smallerText.onclick();
+  ui.smallerText.onclick();
+  assert.ok(ui.smallerText.disabled);
+  for (const [name,detail] of [[16,12],[18,14],[20,16],[23,18],[26,20]]) {
+    assert.equal(ui.css['--name-size'],name+'px');
+    assert.equal(ui.css['--detail-size'],detail+'px');
+    if (name<26) ui.largerText.onclick();
+  }
+  assert.ok(ui.largerText.disabled);
+  const restored = init(1180,820,true,stored);
+  assert.equal(restored.css['--name-size'],'26px');
+  restored.defaultText.onclick();
+  assert.equal(restored.css['--name-size'],'20px');
+  assert.equal(init(820,1180,true,stored).css['--name-size'],'20px');
+  assert.equal(init(390,844,true,{textSize:'42'}).css['--name-size'],'18px');
+});
+
 test('keyboard shortcuts trigger the download link', () => {
   let keydown, calls = 0;
   runInNewContext(read('download.js'), {document:{
@@ -79,12 +120,28 @@ test('Help distinguishes automatic directory updates from fixed offline files', 
   assert.doesNotMatch(file, /data-text="updates"|serviceWorker|location\.reload|id="offline"|id="update"|\bfetch\(/);
   for (const t of Object.values(messages)) {
     for (const key of ['checking','latest','updated','updateFailed','checkUpdate']) assert.ok(t[key]?.trim());
-    assert.ok(t.updates.includes('HTML') && t.fixedVersion.includes('HTML'));
+    assert.ok(t.fixedVersion.includes('HTML'));
   }
   assert.match(messages['zh-TW'].updates,/目錄會自動更新/);
   assert.equal(messages['zh-TW'].checkUpdate,'檢查更新並安裝');
   assert.match(page, /<dialog\b(?:(?!<\/dialog>)[\s\S])*id="update"/);
   assert.match(messages['zh-TW'].fixedVersion, /即使連網也不會自動更新/);
+});
+
+test('tool update hints cover tabs, installed apps and offline copies in both directories', () => {
+  for (const [lang, t] of Object.entries(messages)) {
+    assert.ok(t.oldVersion.includes(t.checkUpdate), lang);
+    assert.match(t.oldVersion, /HTML/, lang);
+  }
+  for (const file of ['index.html', 'offline.html']) {
+    const html = read(file);
+    assert.equal(html.match(/data-text="oldVersion"/g)?.length, 2);
+    assert.ok(html.includes('data-text="oldVersion">' + messages.en.oldVersion + '</p>'));
+    assert.match(html, /<dialog\b[^>]*>[\s\S]*?data-text="oldVersion"[\s\S]*?<\/dialog>/);
+  }
+  assert.match(messages['zh-TW'].oldVersion, /重載分頁.*自動.*安裝版.*檢查更新並安裝.*HTML.*重新下載/);
+  assert.match(messages['zh-TW'].updates, /安裝版.*目錄會自動更新.*不會替工具/);
+  assert.match(messages.en.oldVersion, /automatically.*reload.*installed.*offline HTML/);
 });
 
 test('a download keeps the blank HTML for the displayed release', async () => {

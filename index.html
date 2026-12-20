@@ -52,7 +52,12 @@
       <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
     </header>
     <div class="heading">
-      <h1 data-text="directory">App directory</h1><output id="total">23</output>
+      <div class="heading-title"><h1 data-text="directory">App directory</h1><output id="total">23</output></div>
+      <div class="text-size" dir="ltr">
+        <button id="smallerText" type="button">A−</button>
+        <button id="defaultText" type="button">A</button>
+        <button id="largerText" type="button">A+</button>
+      </div>
     </div>
     <div class="tools">
       <label>
@@ -236,7 +241,7 @@
       </a>
     </nav>
     <p id="empty" data-text="empty" hidden>No matching apps</p>
-    <p class="hint" data-text="oldVersion">Seeing an old version? Check for updates in the tool’s Help menu.</p>
+    <p class="hint" data-text="oldVersion">Tools check for updates automatically when you open or reload a browser tab. In an installed tool, use ? → Check for updates and install. For offline HTML, download a new copy.</p>
     <p class="hint" data-text="usage">Open a tool by tapping its name. Checking versions only reads published files. # means a content ID. Links and version checks need internet access.</p>
   </main>
   <dialog aria-labelledby="guide">
