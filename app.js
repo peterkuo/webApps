@@ -74,9 +74,8 @@ function translate() {
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
   for (const entry of entries) {
-    const link = new URL(entry.querySelector('a').href);
-    link.searchParams.set('lang',code);
-    for (const target of entry.querySelectorAll('a')) target.setAttribute('href',link.href);
+    const destination = directoryURL(entry.querySelector('a').href,code);
+    for (const target of entry.querySelectorAll('a')) target.setAttribute('href',destination);
   }
   view.translate(code,t);
   filter();

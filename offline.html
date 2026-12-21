@@ -63,6 +63,7 @@ nav{display:flex;flex-direction:column}
 .entry .iconLink,.entry .arrowLink{display:grid;place-items:center;border-radius:10px}
 .entry .arrowLink{grid-row:1;grid-column:5;padding:12px;margin:-12px}
 .entry :is(strong,small,code,time){cursor:text}
+@media(any-pointer:coarse){.entry,.entry :is(strong,small,code,time){cursor:pointer}}
 .entry .tile{width:42px;height:42px;border-radius:13px;padding:9px;stroke-width:1.65}
 .forest .tile{color:#196951;background:#def1e8}
 .rust .tile{color:#ab4a2c;background:#ffeadf}
@@ -224,7 +225,7 @@ dialog :is(small,pre){font-size:var(--detail-size)}
         <button id="direction" type="button" hidden></button>
       </div>
     </div>
-    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-21</span></div>
+    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-22</span></div>
     <nav>
       <a class="entry forest" href="https://peterkuo.github.io/clock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2 M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0"/></svg>
@@ -250,8 +251,8 @@ dialog :is(small,pre){font-size:var(--detail-size)}
       <a class="entry gold" href="https://peterkuo.github.io/note-paper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
         <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/note-paper/</small></span>
-        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-21T15:59:44.000Z"></time>
-        <code dir="ltr">v020</code>
+        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-21T16:16:48.000Z"></time>
+        <code dir="ltr">v021</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/scrolling-text/">
@@ -441,7 +442,7 @@ SOFTWARE.</pre></details>
     </footer>
   </dialog>
 <script>
-const RELEASE = 'v071';
+const RELEASE = 'v072';
 </script>
 <script>
 'use strict';
@@ -2113,11 +2114,42 @@ function directoryCategory(id) {
   return Object.keys(directoryGroups).find(key=>directoryGroups[key].includes(id)) || 'other';
 }
 
-// Keep text outside anchors. Touch still has the whole card as a tap target.
+// Only opt in tools whose worker and first-load code support this entry.
+function directoryURL(href,language) {
+  const url=new URL(href);
+  url.searchParams.set('lang',language);
+  if (url.origin==='https://peterkuo.github.io' && url.pathname==='/note-paper/') {
+    url.searchParams.set('from','webApps');
+    url.searchParams.set('__launch','browser'); // v020 worker chooses its cache before site.js runs.
+  }
+  return url.href;
+}
+
+// A tap can end in a MouseEvent on iOS. Classify the gesture, not click.pointerType.
 function tapToOpen(box,link) {
+  let start, canceled=false;
+  box.addEventListener('pointerdown',event=>{
+    start=event;
+    canceled=event.isPrimary===false || event.button!==0;
+  });
+  function track(event) {
+    if (!start) return;
+    if (event.pointerId!==start.pointerId ||
+        Math.hypot(event.clientX-start.clientX,event.clientY-start.clientY)>8) canceled=true;
+    if (event.type==='pointerup') {
+      if (event.timeStamp-start.timeStamp>=500) canceled=true;
+      start=null;
+    }
+  }
+  box.addEventListener('pointermove',track);
+  box.addEventListener('pointerup',track);
+  for (const type of ['pointercancel','contextmenu','dragstart']) {
+    box.addEventListener(type,()=>{ canceled=true; start=null; });
+  }
   box.addEventListener('click',event=>{
-    if (event.pointerType==='touch' && !event.defaultPrevented &&
-        !event.target.closest('a,button') && window.getSelection()?.isCollapsed) link.click();
+    if (event.defaultPrevented || event.target.closest('a,button')) return;
+    if (canceled || window.getSelection()?.isCollapsed===false) return;
+    link.click();
   });
 }
 
@@ -2392,9 +2424,8 @@ function translate() {
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
   for (const entry of entries) {
-    const link = new URL(entry.querySelector('a').href);
-    link.searchParams.set('lang',code);
-    for (const target of entry.querySelectorAll('a')) target.setAttribute('href',link.href);
+    const destination = directoryURL(entry.querySelector('a').href,code);
+    for (const target of entry.querySelectorAll('a')) target.setAttribute('href',destination);
   }
   view.translate(code,t);
   filter();

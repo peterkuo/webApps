@@ -50,6 +50,7 @@ nav{display:flex;flex-direction:column}
 .entry .iconLink,.entry .arrowLink{display:grid;place-items:center;border-radius:10px}
 .entry .arrowLink{grid-row:1;grid-column:5;padding:12px;margin:-12px}
 .entry :is(strong,small,code,time){cursor:text}
+@media(any-pointer:coarse){.entry,.entry :is(strong,small,code,time){cursor:pointer}}
 .entry .tile{width:42px;height:42px;border-radius:13px;padding:9px;stroke-width:1.65}
 .forest .tile{color:#196951;background:#def1e8}
 .rust .tile{color:#ab4a2c;background:#ffeadf}

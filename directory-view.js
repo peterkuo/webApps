@@ -56,11 +56,42 @@ function directoryCategory(id) {
   return Object.keys(directoryGroups).find(key=>directoryGroups[key].includes(id)) || 'other';
 }
 
-// Keep text outside anchors. Touch still has the whole card as a tap target.
+// Only opt in tools whose worker and first-load code support this entry.
+function directoryURL(href,language) {
+  const url=new URL(href);
+  url.searchParams.set('lang',language);
+  if (url.origin==='https://peterkuo.github.io' && url.pathname==='/note-paper/') {
+    url.searchParams.set('from','webApps');
+    url.searchParams.set('__launch','browser'); // v020 worker chooses its cache before site.js runs.
+  }
+  return url.href;
+}
+
+// A tap can end in a MouseEvent on iOS. Classify the gesture, not click.pointerType.
 function tapToOpen(box,link) {
+  let start, canceled=false;
+  box.addEventListener('pointerdown',event=>{
+    start=event;
+    canceled=event.isPrimary===false || event.button!==0;
+  });
+  function track(event) {
+    if (!start) return;
+    if (event.pointerId!==start.pointerId ||
+        Math.hypot(event.clientX-start.clientX,event.clientY-start.clientY)>8) canceled=true;
+    if (event.type==='pointerup') {
+      if (event.timeStamp-start.timeStamp>=500) canceled=true;
+      start=null;
+    }
+  }
+  box.addEventListener('pointermove',track);
+  box.addEventListener('pointerup',track);
+  for (const type of ['pointercancel','contextmenu','dragstart']) {
+    box.addEventListener(type,()=>{ canceled=true; start=null; });
+  }
   box.addEventListener('click',event=>{
-    if (event.pointerType==='touch' && !event.defaultPrevented &&
-        !event.target.closest('a,button') && window.getSelection()?.isCollapsed) link.click();
+    if (event.defaultPrevented || event.target.closest('a,button')) return;
+    if (canceled || window.getSelection()?.isCollapsed===false) return;
+    link.click();
   });
 }
 

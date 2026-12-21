@@ -105,6 +105,53 @@ test('directory and app names use localized labels without project prefixes', ()
   });
 });
 
+test('tap text once even if Safari reports a mouse or no pointer type; skip other gestures',()=>{
+  const handlers={};
+  let opened=0, selected=false;
+  const box={addEventListener:(key,callback)=>handlers[key]=callback};
+  const link={click:()=>opened++};
+  const window={getSelection:()=>({isCollapsed:!selected})};
+  runInNewContext(read('directory-view.js')+'\ntapToOpen(box,link)',{box,link,window});
+  const down={pointerType:'touch',pointerId:7,clientX:15,clientY:40,timeStamp:100,button:0};
+  const up={...down,type:'pointerup',timeStamp:210};
+  const click={target:{closest:()=>null}};
+  for (const pointerType of ['touch','mouse',undefined]) {
+    handlers.pointerdown(down);
+    handlers.pointerup(up);
+    handlers.click({...click,pointerType});
+  }
+  assert.equal(opened,3);
+  for (const type of ['contextmenu','pointercancel','dragstart','pointermove']) {
+    handlers.pointerdown(down);
+    handlers[type]({...down,clientX:36});
+    handlers.pointerup(up);
+    handlers.click(click);
+  }
+  handlers.pointerdown(down);
+  handlers.pointerup({...up,timeStamp:800});
+  handlers.click(click);
+  handlers.pointerdown(down);
+  handlers.pointerup(up);
+  handlers.click({...click,defaultPrevented:true});
+  handlers.click({target:{closest:()=>link}});
+  selected=true;
+  handlers.click(click);
+  assert.equal(opened,3);
+});
+
+test('only the note-paper launch opts into browser updates, preserving the chosen language',()=>{
+  const context={URL};
+  runInNewContext(read('directory-view.js'),context);
+  const entries=[...read('index.html').matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)];
+  const base='https://peterkuo.github.io/note-paper/';
+  assert.equal(entries.filter(([,url])=>url===base).length,1);
+  for(const [,url] of entries){
+    const first=context.directoryURL(url,'en');
+    const next=context.directoryURL(first,'zh-TW');
+    assert.equal(next,url+'?lang=zh-TW'+(url===base?'&from=webApps&__launch=browser':''));
+  }
+});
+
 test('mouse drags from the gutter or icon select from the name and never open the link',()=>{
   const handlers={}, events={}, text={}, end={};
   const box={addEventListener:(type,fn)=>handlers[type]=fn};
