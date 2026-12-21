@@ -12,6 +12,7 @@ main{max-width:1130px;margin:auto}
 h1,h2,p{margin:0}
 button,input,select,a{touch-action:manipulation;color:inherit;font:inherit}
 button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a[href]{-webkit-user-select:text;user-select:text;-webkit-user-drag:none}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid #138970;outline-offset:2px}
 header,.heading,.tools,button,label,form,.info,#offline{display:flex;align-items:center;gap:10px}

@@ -12,6 +12,7 @@ for (const [code, text] of Object.entries(messages)) language.add(new Option(tex
 
 const query = el('query');
 const entries = [...document.querySelectorAll('.entry')];
+for (const link of document.links) selectableLink(link);
 
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
 view.setItems(entries.map((entry,i) => {

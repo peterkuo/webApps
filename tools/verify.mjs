@@ -105,6 +105,27 @@ test('directory and app names use localized labels without project prefixes', ()
   });
 });
 
+test('selecting link text prevents navigation, normal clicks and Enter still work', () => {
+  let click, selection;
+  const link = {addEventListener(type,fn){ if (type==='click') click=fn; }};
+  runInNewContext(read('directory-view.js')+'\nselectableLink(link)',{
+    link,window:{getSelection:()=>selection}
+  });
+  assert.equal(link.draggable,false);
+  function prevented(detail) {
+    let canceled = false;
+    click({detail,preventDefault(){canceled=true;}});
+    return canceled;
+  }
+  selection = {isCollapsed:false,containsNode:(node,partial)=>node===link && partial};
+  assert.equal(prevented(1),true);
+  assert.equal(prevented(0),false);
+  selection.isCollapsed = true;
+  assert.equal(prevented(1),false);
+  selection = {isCollapsed:false,containsNode:()=>false};
+  assert.equal(prevented(1),false);
+});
+
 test('directory text size uses the device default, remembers choices and resets', () => {
   const source = read('directory-view.js');
   const ids = ['smallerText','defaultText','largerText'];

@@ -56,6 +56,18 @@ function directoryCategory(id) {
   return Object.keys(directoryGroups).find(key=>directoryGroups[key].includes(id)) || 'other';
 }
 
+// Keep native link menus, but let a drag select text instead of moving the URL.
+function selectableLink(link) {
+  link.draggable = false;
+  link.addEventListener('click',event=>{
+    if (!event.detail) return; // Keyboard and programmatic activation.
+    const selection = window.getSelection();
+    if (selection && !selection.isCollapsed && selection.containsNode(link,true)) {
+      event.preventDefault();
+    }
+  });
+}
+
 function directoryView(container, prefix, defaultMode) {
   const sort = document.getElementById('sort');
   const direction = document.getElementById('direction');
@@ -98,7 +110,7 @@ function directoryView(container, prefix, defaultMode) {
       }
     };
     function visit(event) {
-      if (!event.target.closest('a') || event.button > 1) return;
+      if (event.defaultPrevented || !event.target.closest('a') || event.button > 1) return;
       const now = Date.now();
       visits.set(id, now);
       save('visit.'+id, String(now));

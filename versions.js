@@ -38,7 +38,10 @@
       const download = make('a',words.savePast);
       download.href = path;
       download.download = 'webApps-'+version+'.html';
-      for (const link of [open,download]) link.setAttribute('aria-label',link.textContent+' '+version);
+      for (const link of [open,download]) {
+        selectableLink(link);
+        link.setAttribute('aria-label',link.textContent+' '+version);
+      }
       const actions = document.createElement('span');
       actions.append(open,download);
       row.append(meta,actions);
