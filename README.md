@@ -39,7 +39,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Big text board](https://peterkuo.github.io/big-text-board/) | [big-text-board](https://github.com/peterkuo/big-text-board) |
 | [Typing studio](https://peterkuo.github.io/typing-studio/) | [typing-studio](https://github.com/peterkuo/typing-studio) |
 | [Chinese typing test](https://peterkuo.github.io/typing-test-zh/) | [typing-test-zh](https://github.com/peterkuo/typing-test-zh) |
-| [English typing test](https://peterkuo.github.io/typingTestEng/) | [typingTestEng](https://github.com/peterkuo/typingTestEng) |
+| [English Typing Test](https://peterkuo.github.io/typing-test-en/) | [typing-test-en](https://github.com/peterkuo/typing-test-en) |
 | [Lap stopwatch](https://peterkuo.github.io/stopwatch/) | [stopwatch](https://github.com/peterkuo/stopwatch) |
 | [Simple stopwatch](https://peterkuo.github.io/simple-stopwatch/) | [simple-stopwatch](https://github.com/peterkuo/simple-stopwatch) |
 | [Mental math](https://peterkuo.github.io/mental-math/) | [mental-math](https://github.com/peterkuo/mental-math) |

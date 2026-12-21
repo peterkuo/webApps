@@ -46,7 +46,7 @@ function directoryView(container, prefix, defaultMode) {
   const groups = {
     timeTools: ['webClock','countdown','webTimer','webStopwatch','webSimpleStopwatch'],
     mathTools: ['webCalculator','webMentalMath','webCounter'],
-    typingTools: ['typing-studio','typing-test-zh','typingTestEng'],
+    typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
     writingTools: ['webNotePaper','webScrollingText','big-text-board'],
     lights: ['webNightLight','webFillLight','webLightbox'],
     measures: ['webFindMe','webClinometer','webSoundMeter'],

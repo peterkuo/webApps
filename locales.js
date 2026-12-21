@@ -25,7 +25,7 @@ const messages = {
     "app13": "Big text board",
     "app14": "Typing studio",
     "app15": "Chinese typing test",
-    "app16": "English typing test",
+    "app16": "English Typing Test",
     "app17": "Lap stopwatch",
     "app18": "Simple stopwatch",
     "app19": "Mental math",
