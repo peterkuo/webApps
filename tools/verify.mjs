@@ -61,11 +61,11 @@ test('one portable file with same version and full license', () => {
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
-test('25 public destinations are unique and equally accessible offline', () => {
+test('26 public destinations are unique and equally accessible offline', () => {
   const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)].map(m=>m[1]);
   const links=paths('index.html');
-  assert.equal(links.length,25);
-  assert.equal(new Set(links).size,25);
+  assert.equal(links.length,26);
+  assert.equal(new Set(links).size,26);
   for (const link of links) assert.ok(read('README.md').includes('('+link+')'), link);
   for (const url of links) assert.match(url,/^https:\/\/peterkuo\.github\.io\/[\w-]+\/$/);
   assert.deepEqual(paths('offline.html'),links);
@@ -94,7 +94,7 @@ test('directory and app names use localized labels without project prefixes', ()
   assert.doesNotMatch(html.match(/<header>[\s\S]*?<\/header>/)[0],/webApps/i);
   assert.ok(html.includes('<title>'+messages.en.directory+'</title>'));
   const labels = [...html.matchAll(/<strong data-text="(app\d+)">([^<]+)<\/strong>/g)];
-  assert.equal(labels.length,25);
+  assert.equal(labels.length,html.match(/<a class="entry /g).length);
   labels.forEach(([,key,initial],i)=>{
     assert.equal(key,'app'+i);
     assert.equal(initial,messages.en[key]);
@@ -139,16 +139,17 @@ test('tap text once even if Safari reports a mouse or no pointer type; skip othe
   assert.equal(opened,3);
 });
 
-test('only the note-paper launch opts into browser updates, preserving the chosen language',()=>{
+test('only note-paper and focus-clock opt into browser updates, preserving the chosen language',()=>{
   const context={URL};
   runInNewContext(read('directory-view.js'),context);
   const entries=[...read('index.html').matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)];
-  const base='https://peterkuo.github.io/note-paper/';
-  assert.equal(entries.filter(([,url])=>url===base).length,1);
+  const optedIn=['https://peterkuo.github.io/note-paper/','https://peterkuo.github.io/focus-clock/'];
+  assert.equal(context.directoryCategory('focus-clock'),'timeTools');
+  for(const base of optedIn) assert.equal(entries.filter(([,url])=>url===base).length,1);
   for(const [,url] of entries){
     const first=context.directoryURL(url,'en');
     const next=context.directoryURL(first,'zh-TW');
-    assert.equal(next,url+'?lang=zh-TW'+(url===base?'&from=webApps&__launch=browser':''));
+    assert.equal(next,url+'?lang=zh-TW'+(optedIn.includes(url)?'&from=webApps&__launch=browser':''));
   }
 });
 

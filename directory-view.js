@@ -41,7 +41,7 @@ function directoryTextSize(read, save) {
 // Standalone copy for each directory. No data or network dependency between sites.
 // Keys in each group are the current public URL paths, independent of language.
 const directoryGroups = {
-  timeTools: ['clock','countdown','timer','stopwatch','simple-stopwatch'],
+  timeTools: ['clock','countdown','timer','focus-clock','stopwatch','simple-stopwatch'],
   mathTools: ['calculator','mental-math','counter'],
   typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
   writingTools: ['note-paper','scrolling-text','big-text-board'],
@@ -60,9 +60,9 @@ function directoryCategory(id) {
 function directoryURL(href,language) {
   const url=new URL(href);
   url.searchParams.set('lang',language);
-  if (url.origin==='https://peterkuo.github.io' && url.pathname==='/note-paper/') {
+  if (url.origin==='https://peterkuo.github.io' && ['/note-paper/','/focus-clock/'].includes(url.pathname)) {
     url.searchParams.set('from','webApps');
-    url.searchParams.set('__launch','browser'); // v020 worker chooses its cache before site.js runs.
+    url.searchParams.set('__launch','browser'); // The worker chooses its cache before site.js runs.
   }
   return url.href;
 }
