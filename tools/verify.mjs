@@ -575,6 +575,9 @@ test('task search matches common queries and keeps URL search', () => {
   const t=messages['zh-TW'];
   const find=q=>ids.filter((id,i)=>ctx.matchesSearch([t['app'+i],t['summary'+i],ctx.terms[id],'https://peterkuo.github.io/'+id+'/'],q));
   for (const q of ['自拍','化妝','夜拍','自拍 色溫','SELFIE','fill-light/']) assert.deepEqual(find(q),['fill-light']);
+  for (const q of ['計算機 照片','按鍵 透明度','錄音 音效','計算 折扣','calculator recording','calculator background']) {
+    assert.ok(find(q).includes('calculator'), q);
+  }
   assert.deepEqual(find('接機'),['scrolling-text','big-text-board']);
   assert.deepEqual(find('注音'),['typing-studio']);
   assert.deepEqual(find('分貝'),['sound-meter']);

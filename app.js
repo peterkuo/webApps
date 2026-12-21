@@ -13,7 +13,7 @@ for (const [code, text] of Object.entries(messages)) language.add(new Option(tex
 const searchTerms = {
   "clock": "桌上型 鐘錶 鐘表 辉光管 輝光管 桌面 時間 时间 desk time watch",
   "timer": "鬧鐘 倒計時 計時 煮飯 闹钟 烹饪 alarm cooking countdown",
-  "calculator": "計算器 百分比 折扣 計算 计算器 百分数 discount percentage",
+  "calculator": "計算器 百分比 折扣 計算 计算器 百分数 四則運算 計算紀錄 背景 底圖 照片 相片 透明度 自訂 按鍵音 音效 錄音 声音 录音 壁纸 透明 键盘 discount percentage history photo background wallpaper transparency record recording audio sound effects 録音 効果音 녹음 grabar gravar enregistrer Aufnahme registrare запись kayıt تسجيل रिकॉर्ड রেকর্ড rekam ghi âm บันทึกเสียง",
   "note-paper": "筆記 手寫 隨手寫 便签 笔记 手写 草稿 白板 memo handwriting sketch",
   "scrolling-text": "接機 機場 迎接 演唱會 應援 舉牌 字幕 拼接 接机 演唱会 应援 LED banner marquee airport pickup concert aeropuerto 空港 迎え 공항",
   "night-light": "床頭 睡眠 助眠 床头 nightlight sleep",
