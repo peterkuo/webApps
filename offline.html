@@ -98,7 +98,6 @@ pre{white-space:pre-wrap;font-size:12px}
  .entry .iconLink,.entry>.tile{grid-row:1/3}
  .name strong{min-width:0}
  .name small,.entry time{grid-column:2/-1;grid-row:2}
- .entry:has(time:not([hidden])) small{display:none}
  .entry code{grid-column:3}
  .entry .arrowLink,.entry>.arrow{grid-column:4}
 }
@@ -110,7 +109,6 @@ pre{white-space:pre-wrap;font-size:12px}
  .tools label{grid-column:1/-1;grid-row:1;height:46px;padding:0 10px;gap:6px}
  .ordering{margin:0;grid-column:1;grid-row:2}
  #sort{flex:1}
- #inspect{grid-column:2;grid-row:2;max-width:42vw;min-height:46px;padding:6px 10px;overflow-wrap:anywhere}
  #inspect svg{display:none}
  #reset{display:none}
  input::-webkit-search-cancel-button{display:block}
@@ -162,8 +160,6 @@ dialog :is(small,pre){font-size:var(--detail-size)}
  .heading-title #total{padding:3px 6px;min-width:38px}
  .info{flex-wrap:wrap;gap:2px 8px}
  .info #stamp{margin-inline-start:auto}
- :is([data-text-size="2"],[data-text-size="3"],[data-text-size="4"]) #inspect{grid-area:3/1/4/-1;max-width:none}
- :is([data-text-size="2"],[data-text-size="3"],[data-text-size="4"]) .ordering{grid-column:1/-1}
  header{gap:6px}
  #language{flex:0 1 auto}
 }
@@ -196,6 +192,57 @@ dialog :is(small,pre){font-size:var(--detail-size)}
 #versions [hidden] { display:none }
 #versions :focus-visible { outline:2px solid currentColor; outline-offset:-2px }
 #pastVersions a:active { opacity:.72 }
+
+/* Let each name and its purpose stay together at any width or sort order. */
+body{padding-block-start:var(--clear-top)}
+main{max-width:1080px}
+.heading{margin-block:18px 16px}
+.tools{margin-bottom:18px}
+.tools label{border-color:#b2cfc2}
+nav{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 14px}
+.group{grid-column:1/-1;padding-block:16px 2px}
+.listing{margin:0;padding-inline-end:5px;min-width:0}
+.entry{grid-template-columns:auto minmax(0,1fr) auto auto;gap:3px 10px;padding:14px 4px;min-width:0}
+.entry .iconLink,.entry>.tile{grid-row:1/-1;grid-column:1;align-self:center}
+.entry{grid-template-rows:auto auto}
+.name strong{grid-area:1/2;min-width:0}
+.entry .name small{grid-area:2/2/3/-1;line-height:1.5;color:#475f56}
+.entry time{grid-area:3/2/4/-1;overflow-wrap:anywhere}
+.entry code{grid-area:1/3;color:#62746f;font-size:.78rem;align-self:center}
+.entry.failed code{color:#9e4218}
+.entry .arrowLink,.entry>.arrow{grid-area:1/4;align-self:center;margin:0;padding:0;width:24px;min-height:24px}
+.copy{min-width:44px;min-height:46px;border:0;background:transparent;color:var(--green);padding:0}
+.copy svg,#inspect svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.copy:active,.copy:hover{background:#e6f4ed}
+#copyStatus:not(:empty){position:fixed;inset-inline:12px;bottom:calc(24px + env(safe-area-inset-bottom));margin:auto;width:fit-content;max-width:90vw;padding:10px 18px;z-index:2;pointer-events:none;background:#164e40;color:white;border-radius:12px;overflow-wrap:anywhere}
+dialog #inspect{max-width:100%;width:100%;color:var(--green);background:#eef6f2;min-height:46px;line-height:1.35}
+dialog .info{margin-bottom:8px}
+@media(min-width:900px){
+  nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:960px){
+  .tools{grid-template-columns:minmax(0,1fr) auto}
+  .tools label{grid-column:1}
+  .tools .ordering{grid-row:1;grid-column:2;max-width:40vw}
+}
+@media(max-width:680px){
+  .entry{gap:2px 7px;padding-inline:0}
+  .entry .arrowLink,.entry>.arrow{display:none}
+  .entry,:is([data-text-size="3"],[data-text-size="4"]) .entry{grid-template-columns:auto minmax(0,1fr) auto}
+  .entry .name small,.entry time{grid-column:2/-1}
+  .listing{padding-inline-end:0}
+  .tools label,.tools .ordering{grid-column:1/-1;max-width:none}
+  .tools .ordering{grid-row:2}
+  .tools{margin-bottom:12px}
+  .group{padding-block-start:10px}
+  .heading{margin-block:12px}
+}
+@media(max-width:440px){
+  .entry .name small,.entry time{grid-column:1/-1;padding-inline-start:2px}
+  .entry .iconLink,.entry>.tile{grid-row:1}
+  .entry .tile{width:32px;height:32px;padding:6px}
+  .entry{padding-block:10px;row-gap:5px}
+}
 </style>
 </head>
 <body>
@@ -217,7 +264,7 @@ dialog :is(small,pre){font-size:var(--detail-size)}
     <div class="tools">
       <label>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-        <input id="query" type="search" aria-label="Search apps" placeholder="Search apps" autocomplete="off">
+        <input id="query" type="search" aria-label="Search apps" placeholder="Search by name or task" autocomplete="off">
       </label>
       <button id="reset" type="button" data-text="clear" hidden>Clear</button>
       <div class="ordering">
@@ -225,186 +272,186 @@ dialog :is(small,pre){font-size:var(--detail-size)}
         <button id="direction" type="button" hidden></button>
       </div>
     </div>
-    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-21</span></div>
+    <div id="copyStatus" role="status" aria-live="polite"></div>
     <nav>
       <a class="entry forest" href="https://peterkuo.github.io/clock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2 M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0"/></svg>
-        <span class="name" data-version-file><strong data-text="app0">Clock</strong><small dir="ltr">peterkuo.github.io/clock/</small></span>
+        <span class="name" data-version-file><strong data-text="app0">Clock</strong><small data-text="summary0">Choose a face for your desk clock.</small></span>
         <time hidden data-created="2026-12-18T10:02:28.000Z" datetime="2026-12-20T18:49:44.000Z"></time>
         <code dir="ltr">v018</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/timer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
-        <span class="name" data-version-file><strong data-text="app1">Timer</strong><small dir="ltr">peterkuo.github.io/timer/</small></span>
+        <span class="name" data-version-file><strong data-text="app1">Timer</strong><small data-text="summary1">Count down minutes and seconds to an alarm.</small></span>
         <time hidden data-created="2026-12-17T15:10:17.000Z" datetime="2026-12-20T18:49:48.000Z"></time>
         <code dir="ltr">v016</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/calculator/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
-        <span class="name" data-version-file><strong data-text="app2">Calculator</strong><small dir="ltr">peterkuo.github.io/calculator/</small></span>
+        <span class="name" data-version-file><strong data-text="app2">Calculator</strong><small data-text="summary2">Calculate discounts and review past sums.</small></span>
         <time hidden data-created="2026-12-18T05:21:20.000Z" datetime="2026-12-20T18:49:44.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/note-paper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
-        <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/note-paper/</small></span>
+        <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small data-text="summary3">Jot down a number or sketch with a finger.</small></span>
         <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-21T16:59:05.000Z"></time>
         <code dir="ltr">v023</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/scrolling-text/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
-        <span class="name" data-version-file><strong data-text="app4">Scrolling text</strong><small dir="ltr">peterkuo.github.io/scrolling-text/</small></span>
+        <span class="name" data-version-file><strong data-text="app4">Scrolling text</strong><small data-text="summary4">Scroll a message for airport pickups or concerts.</small></span>
         <time hidden data-created="2026-12-18T06:56:39.000Z" datetime="2026-12-20T18:49:46.000Z"></time>
         <code dir="ltr">v013</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/night-light/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a8 8 0 0 1-9-11 8.6 8.6 0 1 0 9 11z M17 3v6m-3-3h6 M20 11v2m-1-1h2"/></svg>
-        <span class="name" data-version-file><strong data-text="app5">Night light</strong><small dir="ltr">peterkuo.github.io/night-light/</small></span>
+        <span class="name" data-version-file><strong data-text="app5">Night light</strong><small data-text="summary5">Pick a bedside light and set a sleep timer.</small></span>
         <time hidden data-created="2026-12-18T09:31:44.000Z" datetime="2026-12-20T18:50:18.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/fill-light/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
-        <span class="name" data-version-file><strong data-text="app6">Fill light</strong><small dir="ltr">peterkuo.github.io/fill-light/</small></span>
+        <span class="name" data-version-file><strong data-text="app6">Fill light</strong><small data-text="summary6">Adjust screen warmth and brightness for selfies.</small></span>
         <time hidden data-created="2026-12-18T06:55:17.000Z" datetime="2026-12-20T18:50:14.000Z"></time>
         <code dir="ltr">v015</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/lightbox/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 10V9h2m8 0h2v1M6 14v1h2m8 0h2v-1"/></svg>
-        <span class="name" data-version-file><strong data-text="app7">Lightbox</strong><small dir="ltr">peterkuo.github.io/lightbox/</small></span>
+        <span class="name" data-version-file><strong data-text="app7">Lightbox</strong><small data-text="summary7">Lock a picture in place and trace it on paper.</small></span>
         <time hidden data-created="2026-12-18T09:25:25.000Z" datetime="2026-12-20T18:50:15.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/find-me/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0 M16.5 7.5l-2.7 6.3-6.3 2.7 2.7-6.3z"/></svg>
-        <span class="name" data-version-file><strong data-text="app8">Meetup compass</strong><small dir="ltr">peterkuo.github.io/find-me/</small></span>
+        <span class="name" data-version-file><strong data-text="app8">Meetup compass</strong><small data-text="summary8">Share a meeting point and follow the arrow.</small></span>
         <time hidden data-created="2026-12-18T10:04:14.000Z" datetime="2026-12-20T19:10:27.000Z"></time>
         <code dir="ltr">v014</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/clinometer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M3 15 20 4v11H3 M14 15a6 6 0 0 0-1-3.5"/></svg>
-        <span class="name" data-version-file><strong data-text="app9">Bubble level</strong><small dir="ltr">peterkuo.github.io/clinometer/</small></span>
+        <span class="name" data-version-file><strong data-text="app9">Bubble level</strong><small data-text="summary9">Set your phone on a table to check its tilt.</small></span>
         <time hidden data-created="2026-12-18T09:20:53.000Z" datetime="2026-12-20T18:50:18.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/sound-meter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12M11 3v18m4-13v8m4-11v14m3-9v4"/></svg>
-        <span class="name" data-version-file><strong data-text="app10">Sound meter</strong><small dir="ltr">peterkuo.github.io/sound-meter/</small></span>
+        <span class="name" data-version-file><strong data-text="app10">Sound meter</strong><small data-text="summary10">Compare sound levels with the microphone.</small></span>
         <time hidden data-created="2026-12-18T09:23:09.000Z" datetime="2026-12-20T18:50:18.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/tempo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 10 3h4l6 18H4 M12 17l8-12 M7 17h10 M17 7l3 2"/></svg>
-        <span class="name" data-version-file><strong data-text="app11">Metronome</strong><small dir="ltr">peterkuo.github.io/tempo/</small></span>
+        <span class="name" data-version-file><strong data-text="app11">Metronome</strong><small data-text="summary11">Keep time with clicks or flashes.</small></span>
         <time hidden data-created="2026-12-18T05:43:52.000Z" datetime="2026-12-20T18:50:19.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/tuner/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8a6 6 0 0 0 12 0V3 M12 17v5 M4.5 3h3m9 0h3 M10 22h4"/></svg>
-        <span class="name" data-version-file><strong data-text="app12">Tuner</strong><small dir="ltr">peterkuo.github.io/tuner/</small></span>
+        <span class="name" data-version-file><strong data-text="app12">Tuner</strong><small data-text="summary12">Play a note to see if it’s sharp or flat.</small></span>
         <time hidden data-created="2026-12-18T08:22:42.000Z" datetime="2026-12-20T18:50:19.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
-        <span class="name"><strong data-text="app13">Big text board</strong><small dir="ltr">peterkuo.github.io/big-text-board/</small></span>
+        <span class="name"><strong data-text="app13">Big text board</strong><small data-text="summary13">Type a message and show it in large letters.</small></span>
         <time hidden data-created="2026-12-13T09:45:20.000Z" datetime="2026-12-20T13:14:15.000Z"></time>
         <code dir="ltr">v029</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/typing-studio/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></svg>
-        <span class="name"><strong data-text="app14">Typing studio</strong><small dir="ltr">peterkuo.github.io/typing-studio/</small></span>
+        <span class="name"><strong data-text="app14">Typing studio</strong><small data-text="summary14">Follow finger guides for different keyboards.</small></span>
         <time hidden data-created="2026-12-07T16:06:41.000Z" datetime="2026-12-21T13:08:53.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
-        <span class="name"><strong data-text="app15">Chinese typing test</strong><small dir="ltr">peterkuo.github.io/typing-test-zh/</small></span>
+        <span class="name"><strong data-text="app15">Chinese typing test</strong><small data-text="summary15">Measure Chinese characters per minute and spot errors.</small></span>
         <time hidden data-created="2026-12-15T15:48:19.000Z" datetime="2026-12-21T13:28:42.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/typing-test-en/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
-        <span class="name"><strong data-text="app16">English Typing Test</strong><small dir="ltr">peterkuo.github.io/typing-test-en/</small></span>
+        <span class="name"><strong data-text="app16">English Typing Test</strong><small data-text="summary16">Check English typing speed and find tricky keys.</small></span>
         <time hidden data-created="2026-12-16T05:39:05.000Z" datetime="2026-12-21T06:29:12.000Z"></time>
         <code dir="ltr">v009</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/stopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M17 7l2-2 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M12 10v4l3 2"/></svg>
-        <span class="name" data-version-file><strong data-text="app17">Lap stopwatch</strong><small dir="ltr">peterkuo.github.io/stopwatch/</small></span>
+        <span class="name" data-version-file><strong data-text="app17">Lap stopwatch</strong><small data-text="summary17">Record and compare lap times.</small></span>
         <time hidden data-created="2026-12-18T17:01:43.000Z" datetime="2026-12-20T18:50:19.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/simple-stopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M10 11v6l5-3z"/></svg>
-        <span class="name" data-version-file><strong data-text="app18">Simple stopwatch</strong><small dir="ltr">peterkuo.github.io/simple-stopwatch/</small></span>
+        <span class="name" data-version-file><strong data-text="app18">Simple stopwatch</strong><small data-text="summary18">Time an activity with two big buttons.</small></span>
         <time hidden data-created="2026-12-18T17:18:53.000Z" datetime="2026-12-20T18:50:20.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/mental-math/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6 M6 3v6 M15 6h6 M4 16l5 5 M4 21l5-5 M15 18h6 M18 15h.01 M18 21h.01"/></svg>
-        <span class="name" data-version-file><strong data-text="app19">Mental math</strong><small dir="ltr">peterkuo.github.io/mental-math/</small></span>
+        <span class="name" data-version-file><strong data-text="app19">Mental math</strong><small data-text="summary19">See how many sums you can solve on the clock.</small></span>
         <time hidden data-created="2026-12-18T20:00:21.000Z" datetime="2026-12-20T18:50:22.000Z"></time>
         <code dir="ltr">v015</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/dice/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app20">Dice Cup</strong><small dir="ltr">peterkuo.github.io/dice/</small></span>
+        <span class="name" data-version-file><strong data-text="app20">Dice Cup</strong><small data-text="summary20">Shake to roll one to six dice.</small></span>
         <time hidden data-created="2026-12-19T07:40:16.000Z" datetime="2026-12-20T18:50:23.000Z"></time>
         <code dir="ltr">v013</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/drinks/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app21">Drinking Glass</strong><small dir="ltr">peterkuo.github.io/drinks/</small></span>
+        <span class="name" data-version-file><strong data-text="app21">Drinking Glass</strong><small data-text="summary21">Tilt your phone to sip a virtual drink.</small></span>
         <time hidden data-created="2026-12-19T12:31:30.000Z" datetime="2026-12-20T18:50:22.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/counter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app22">Tally counter</strong><small dir="ltr">peterkuo.github.io/counter/</small></span>
+        <span class="name" data-version-file><strong data-text="app22">Tally counter</strong><small data-text="summary22">Tap once per person or repetition.</small></span>
         <time hidden data-created="2026-12-19T16:30:58.000Z" datetime="2026-12-20T18:50:22.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/lucky-top/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app23">Lucky Spinning Top</strong><small dir="ltr">peterkuo.github.io/lucky-top/</small></span>
+        <span class="name" data-version-file><strong data-text="app23">Lucky Spinning Top</strong><small data-text="summary23">Spin the top to reveal a wish for today.</small></span>
         <time hidden data-created="2026-12-20T16:14:22.000Z" datetime="2026-12-20T18:50:25.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/countdown/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4m8-4v4M3 10h18M8 15h3"/></svg>
-        <span class="name" data-version-file><strong data-text="app24">Days</strong><small dir="ltr">peterkuo.github.io/countdown/</small></span>
+        <span class="name" data-version-file><strong data-text="app24">Days</strong><small data-text="summary24">See days left until an event or days since.</small></span>
         <time hidden data-created="2026-12-20T17:53:41.000Z" datetime="2026-12-21T18:26:24.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/focus-clock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity=".35"/><path stroke-width="3.2" d="M12 2.5a9.5 9.5 0 0 1 4.75 17.73"/><path d="M12 8v4l3 2"/></svg>
-        <span class="name" data-version-file><strong data-text="app25">Focus Clock</strong><small dir="ltr">peterkuo.github.io/focus-clock/</small></span>
+        <span class="name" data-version-file><strong data-text="app25">Focus Clock</strong><small data-text="summary25">Alternate focus and breaks and track today’s total.</small></span>
         <time hidden data-created="2026-12-21T17:50:49.000Z" datetime="2026-12-21T17:50:49.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -419,7 +466,9 @@ dialog :is(small,pre){font-size:var(--detail-size)}
       <h2 id="guide" data-text="help">Help</h2>
       <button id="close" aria-label="Close">×</button>
     </form>
+    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-21</span></div>
     <p data-text="usage"></p>
+    <p data-text="copyHelp"></p>
     <p data-text="oldVersion"></p>
     <p data-text="sortingHelp"></p>
     <p data-text="fixedVersion"></p>
@@ -449,7 +498,7 @@ SOFTWARE.</pre></details>
     </footer>
   </dialog>
 <script>
-const RELEASE = 'v076';
+const RELEASE = 'v077';
 </script>
 <script>
 'use strict';
@@ -458,7 +507,7 @@ const messages = {
   "en": {
     "androidDevices": "Android phones and tablets",
     "directory": "App directory",
-    "search": "Search apps",
+    "search": "Search by name or task",
     "inspect": "Check versions",
     "empty": "No matching apps",
     "oldVersion": "Tools check for updates automatically when you open or reload a browser tab. In an installed tool, use ? → Check for updates and install. For offline HTML, download a new copy.",
@@ -529,12 +578,41 @@ const messages = {
     "largerText": "Increase text size",
     "app23": "Lucky Spinning Top",
     "app24": "Days",
-    "app25": "Focus Clock"
+    "app25": "Focus Clock",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "summary0": "Choose a face for your desk clock.",
+    "summary1": "Count down minutes and seconds to an alarm.",
+    "summary2": "Calculate discounts and review past sums.",
+    "summary3": "Jot down a number or sketch with a finger.",
+    "summary4": "Scroll a message for airport pickups or concerts.",
+    "summary5": "Pick a bedside light and set a sleep timer.",
+    "summary6": "Adjust screen warmth and brightness for selfies.",
+    "summary7": "Lock a picture in place and trace it on paper.",
+    "summary8": "Share a meeting point and follow the arrow.",
+    "summary9": "Set your phone on a table to check its tilt.",
+    "summary10": "Compare sound levels with the microphone.",
+    "summary11": "Keep time with clicks or flashes.",
+    "summary12": "Play a note to see if it’s sharp or flat.",
+    "summary13": "Type a message and show it in large letters.",
+    "summary14": "Follow finger guides for different keyboards.",
+    "summary15": "Measure Chinese characters per minute and spot errors.",
+    "summary16": "Check English typing speed and find tricky keys.",
+    "summary17": "Record and compare lap times.",
+    "summary18": "Time an activity with two big buttons.",
+    "summary19": "See how many sums you can solve on the clock.",
+    "summary20": "Shake to roll one to six dice.",
+    "summary21": "Tilt your phone to sip a virtual drink.",
+    "summary22": "Tap once per person or repetition.",
+    "summary23": "Spin the top to reveal a wish for today.",
+    "summary24": "See days left until an event or days since.",
+    "summary25": "Alternate focus and breaks and track today’s total.",
+    "copyHelp": "Use the copy icon beside a tool to share its link in this language."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
     "directory": "應用程式清單",
-    "search": "搜尋名稱或網址",
+    "search": "搜尋工具或用途",
     "inspect": "核對版號",
     "empty": "找不到符合的 App",
     "oldVersion": "工具仍是舊版？連網開啟或重載分頁會自動檢查更新。安裝版請在工具內按「？」→「檢查更新並安裝」。離線 HTML 請重新下載。",
@@ -605,12 +683,41 @@ const messages = {
     "largerText": "放大字級",
     "app23": "幸運陀螺",
     "app24": "日子",
-    "app25": "專注鐘"
+    "app25": "專注鐘",
+    "copyLink": "複製連結",
+    "copied": "已複製連結",
+    "summary0": "挑個喜歡的鐘面，把螢幕變桌鐘。",
+    "summary1": "輸入分秒開始倒數，時間到就響鈴。",
+    "summary2": "算折扣、做四則運算，還能查紀錄。",
+    "summary3": "用手指記電話、寫尺寸或畫草圖。",
+    "summary4": "讓大字捲動，接機、應援都醒目。",
+    "summary5": "挑盞柔和的床頭燈，設定熄燈時間。",
+    "summary6": "調整螢幕亮度和色溫，為自拍補光。",
+    "summary7": "匯入圖片，鎖定畫面後覆紙描圖。",
+    "summary8": "分享集合點，跟著箭頭找方向。",
+    "summary9": "把手機放上桌面，看看哪邊高。",
+    "summary10": "用麥克風比較周遭聲音的大小。",
+    "summary11": "跟著聲音或閃燈，練習穩定拍子。",
+    "summary12": "彈一個音，看看音準偏高或偏低。",
+    "summary13": "打幾個字，放大給對面的人看。",
+    "summary14": "跟著指法提示，練習注音和多語盲打。",
+    "summary15": "測每分鐘打幾個中文字，找出錯字。",
+    "summary16": "測英文打字速度，找出容易按錯的鍵。",
+    "summary17": "記下每圈用時，比較各圈快慢。",
+    "summary18": "用兩個大按鍵計時，分秒一目了然。",
+    "summary19": "限時挑戰，看看能算對幾題。",
+    "summary20": "搖一搖，一次擲出一到六顆骰子。",
+    "summary21": "選杯喜歡的飲料，傾斜手機假裝喝。",
+    "summary22": "按一下加一，點人數、數次數。",
+    "summary23": "轉動陀螺，看看今天抽到哪句祝福。",
+    "summary24": "看重要日子還有幾天，或已過幾天。",
+    "summary25": "輪流專心和休息，累計今天的專注時間。",
+    "copyHelp": "按工具旁的複製圖示，就能分享目前語言的連結。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
     "directory": "应用程序列表",
-    "search": "搜索名称或网址",
+    "search": "搜索工具或用途",
     "inspect": "核对版本",
     "empty": "未找到匹配的应用",
     "oldVersion": "工具仍是旧版？联网打开或刷新标签页会自动检查更新。已安装的工具请点“？”→“检查更新并安装”。离线 HTML 请重新下载。",
@@ -681,12 +788,41 @@ const messages = {
     "largerText": "放大字号",
     "app23": "幸运陀螺",
     "app24": "日子",
-    "app25": "专注钟"
+    "app25": "专注钟",
+    "copyLink": "复制链接",
+    "copied": "链接已复制",
+    "summary0": "挑个喜欢的表盘，把屏幕变成座钟。",
+    "summary1": "输入分秒开始倒计时，到点响铃。",
+    "summary2": "算折扣、做四则运算，随时查记录。",
+    "summary3": "用手指记电话、写尺寸或画草图。",
+    "summary4": "滚动显示大字，接机、应援更醒目。",
+    "summary5": "选一盏床头灯，设置定时熄灯。",
+    "summary6": "调节屏幕亮度和色温，给自拍补光。",
+    "summary7": "导入图片并锁定，盖上纸就能描图。",
+    "summary8": "分享集合地点，跟着箭头找方向。",
+    "summary9": "把手机放在桌上，看看哪边高。",
+    "summary10": "用麦克风比较周围声音的大小。",
+    "summary11": "跟着声音或闪灯练节奏。",
+    "summary12": "弹一个音，看看音调偏高还是偏低。",
+    "summary13": "输入文字，放大给对面的人看。",
+    "summary14": "跟着指法提示，练习多语种盲打。",
+    "summary15": "测每分钟能打多少汉字，找出错字。",
+    "summary16": "测英文打字速度，找出易错按键。",
+    "summary17": "记录每圈用时，比较各圈快慢。",
+    "summary18": "用两个大按钮计时，分秒一目了然。",
+    "summary19": "限时挑战，看看能算对几题。",
+    "summary20": "摇一摇，一次掷出一到六颗骰子。",
+    "summary21": "选杯饮料，倾斜手机模拟喝饮料。",
+    "summary22": "点一下加一，清点人数或次数。",
+    "summary23": "转动陀螺，看看今天抽到哪句祝福。",
+    "summary24": "查看距离重要日子还有或已过几天。",
+    "summary25": "交替专注和休息，累计今天的专注时间。",
+    "copyHelp": "点工具旁的复制图标，分享当前语言的链接。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
     "directory": "アプリ一覧",
-    "search": "アプリを検索",
+    "search": "名前や用途で検索",
     "inspect": "バージョン確認",
     "empty": "該当するアプリなし",
     "oldVersion": "ブラウザでタブを開くか再読み込みすると、ツールの更新を自動で確認します。インストール版はツール内の「？」→「更新を確認してインストール」を選びます。オフライン HTML は再度ダウンロードしてください。",
@@ -757,12 +893,41 @@ const messages = {
     "largerText": "文字を大きくする",
     "app23": "幸運のこま",
     "app24": "カウントダウン",
-    "app25": "集中タイマー"
+    "app25": "集中タイマー",
+    "copyLink": "リンクをコピー",
+    "copied": "コピーしました",
+    "summary0": "好きな文字盤を選んで置き時計に。",
+    "summary1": "分と秒を入れてアラームまでカウントダウン。",
+    "summary2": "割引を計算して履歴も確認。",
+    "summary3": "指で電話番号や下絵をメモ。",
+    "summary4": "出迎えや応援のメッセージを流そう。",
+    "summary5": "枕元の灯りを選んで消灯時刻を設定。",
+    "summary6": "画面の明るさと色温度を変えて自撮りに。",
+    "summary7": "画像を固定し、紙を重ねてなぞろう。",
+    "summary8": "待ち合わせ場所を共有し、矢印を頼りに移動。",
+    "summary9": "スマホを机に置いて傾きを確認。",
+    "summary10": "マイクで周囲の音の大きさを比較。",
+    "summary11": "音や光に合わせてリズム練習。",
+    "summary12": "楽器の音が高いか低いかを確認。",
+    "summary13": "伝えたい言葉を大きく表示。",
+    "summary14": "指のガイドを見ながら多言語で入力練習。",
+    "summary15": "中国語の入力速度と打ち間違いを確認。",
+    "summary16": "英語の入力速度と苦手なキーを確認。",
+    "summary17": "周回ごとのタイムを記録して比較。",
+    "summary18": "大きなボタン2つで時間を計測。",
+    "summary19": "制限時間内に暗算で何問解けるかな？",
+    "summary20": "振ってサイコロを1〜6個転がそう。",
+    "summary21": "スマホを傾けて飲むまねをしよう。",
+    "summary22": "人数や回数をタップでカウント。",
+    "summary23": "こまを回して今日のひと言を引こう。",
+    "summary24": "大切な日までの残り日数や経過日数を表示。",
+    "summary25": "集中と休憩を繰り返し、今日の集中時間を記録。",
+    "copyHelp": "ツール横のコピーアイコンで現在の言語のリンクを共有できます。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
     "directory": "앱 목록",
-    "search": "앱 검색",
+    "search": "이름이나 용도로 검색",
     "inspect": "버전 확인",
     "empty": "일치하는 앱 없음",
     "oldVersion": "브라우저 탭을 열거나 새로고침하면 도구가 자동으로 업데이트를 확인합니다. 설치한 도구에서는 ‘?’ → ‘업데이트 확인 및 설치’를 누르세요. 오프라인 HTML은 다시 다운로드하세요.",
@@ -833,12 +998,41 @@ const messages = {
     "largerText": "글자 크기 키우기",
     "app23": "행운의 팽이",
     "app24": "디데이",
-    "app25": "집중 시계"
+    "app25": "집중 시계",
+    "copyLink": "링크 복사",
+    "copied": "링크를 복사했어요",
+    "summary0": "마음에 드는 디자인으로 탁상시계를 꾸며 보세요.",
+    "summary1": "분과 초를 입력하면 시간이 다 됐을 때 울려요.",
+    "summary2": "할인 금액을 계산하고 기록을 확인하세요.",
+    "summary3": "손가락으로 전화번호를 적거나 그림을 그려요.",
+    "summary4": "마중이나 응원 문구를 큰 글씨로 흘려보내요.",
+    "summary5": "침실 조명을 고르고 꺼질 시간을 정해요.",
+    "summary6": "화면 밝기와 색온도를 조절해 셀카를 찍어요.",
+    "summary7": "사진을 고정하고 종이를 대고 따라 그려요.",
+    "summary8": "약속 장소를 공유하고 화살표를 따라가세요.",
+    "summary9": "휴대폰을 탁자에 올려 기울기를 확인해요.",
+    "summary10": "마이크로 주변 소리 크기를 비교해요.",
+    "summary11": "소리나 불빛에 맞춰 박자를 연습해요.",
+    "summary12": "한 음을 연주해 음이 높은지 낮은지 확인해요.",
+    "summary13": "할 말을 크게 띄워 상대에게 보여 주세요.",
+    "summary14": "손가락 안내를 따라 여러 언어로 타자를 연습해요.",
+    "summary15": "분당 중국어 입력 글자 수와 오타를 확인해요.",
+    "summary16": "영문 타자 속도와 자주 틀리는 키를 확인해요.",
+    "summary17": "한 바퀴씩 기록하고 시간을 비교해요.",
+    "summary18": "큰 버튼 두 개로 시간을 재요.",
+    "summary19": "시간 안에 암산으로 몇 문제를 맞힐까요?",
+    "summary20": "흔들어서 주사위 1~6개를 굴려요.",
+    "summary21": "휴대폰을 기울여 음료를 마시는 흉내를 내요.",
+    "summary22": "한 번 눌러 한 명씩, 한 번씩 세어 보세요.",
+    "summary23": "팽이를 돌려 오늘의 덕담을 만나 보세요.",
+    "summary24": "기념일까지 남은 날과 지난 날을 확인해요.",
+    "summary25": "집중과 휴식을 번갈아 하며 오늘의 집중 시간을 기록해요.",
+    "copyHelp": "도구 옆 복사 아이콘을 누르면 현재 언어의 링크를 공유할 수 있어요."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
     "directory": "Directorio de apps",
-    "search": "Buscar apps",
+    "search": "Buscar por nombre o uso",
     "inspect": "Ver versiones",
     "empty": "Sin resultados",
     "oldVersion": "Las herramientas buscan actualizaciones al abrir o recargar la pestaña. En una herramienta instalada, pulsa ? → Buscar e instalar actualizaciones. Para usar la última versión sin conexión, vuelve a descargar el HTML.",
@@ -909,12 +1103,41 @@ const messages = {
     "largerText": "Aumentar el tamaño del texto",
     "app23": "Peonza de la suerte",
     "app24": "Cuenta atrás",
-    "app25": "Reloj de enfoque"
+    "app25": "Reloj de enfoque",
+    "copyLink": "Copiar enlace",
+    "copied": "Enlace copiado",
+    "summary0": "Elige una esfera para tu reloj de mesa.",
+    "summary1": "Cuenta atrás con alarma en minutos y segundos.",
+    "summary2": "Calcula descuentos y revisa tus operaciones.",
+    "summary3": "Anota un teléfono o dibuja con el dedo.",
+    "summary4": "Desplaza un mensaje para recibir a alguien o animar.",
+    "summary5": "Elige una luz de noche y programa el apagado.",
+    "summary6": "Ajusta brillo y temperatura para tus selfis.",
+    "summary7": "Fija una imagen y cálcala en papel.",
+    "summary8": "Comparte el punto de encuentro y sigue la flecha.",
+    "summary9": "Pon el móvil en la mesa para ver la inclinación.",
+    "summary10": "Compara niveles de sonido con el micrófono.",
+    "summary11": "Sigue el ritmo con sonidos o destellos.",
+    "summary12": "Toca una nota para saber si está alta o baja.",
+    "summary13": "Muestra tu mensaje en letras grandes.",
+    "summary14": "Practica con guías de dedos en varios teclados.",
+    "summary15": "Mide caracteres chinos por minuto y revisa errores.",
+    "summary16": "Mide tu velocidad en inglés y detecta teclas difíciles.",
+    "summary17": "Registra y compara tiempos por vuelta.",
+    "summary18": "Mide el tiempo con dos botones grandes.",
+    "summary19": "¿Cuántas cuentas resuelves a contrarreloj?",
+    "summary20": "Agita para lanzar de uno a seis dados.",
+    "summary21": "Inclina el móvil para simular que bebes.",
+    "summary22": "Cuenta personas o repeticiones con un toque.",
+    "summary23": "Gira la peonza y descubre tu deseo del día.",
+    "summary24": "Consulta cuántos días faltan o han pasado.",
+    "summary25": "Alterna pausas y trabajo y suma el tiempo de concentración.",
+    "copyHelp": "Usa el icono de copia para compartir el enlace en este idioma."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
     "directory": "Lista de apps",
-    "search": "Buscar apps",
+    "search": "Buscar por nome ou uso",
     "inspect": "Ver versões",
     "empty": "Nenhum resultado",
     "oldVersion": "As ferramentas verificam se há atualizações ao abrir ou recarregar a aba. Na ferramenta instalada, toque em ? → Verificar e instalar atualizações. Baixe o HTML novamente para atualizar a cópia offline.",
@@ -985,12 +1208,41 @@ const messages = {
     "largerText": "Aumentar o texto",
     "app23": "Pião da sorte",
     "app24": "Contagem regressiva",
-    "app25": "Relógio de foco"
+    "app25": "Relógio de foco",
+    "copyLink": "Copiar link",
+    "copied": "Link copiado",
+    "summary0": "Escolha o mostrador do seu relógio de mesa.",
+    "summary1": "Conte minutos e segundos até o alarme.",
+    "summary2": "Calcule descontos e consulte o histórico.",
+    "summary3": "Anote um telefone ou desenhe com o dedo.",
+    "summary4": "Exiba uma mensagem em movimento para a torcida.",
+    "summary5": "Escolha uma luz de cabeceira e programe o desligamento.",
+    "summary6": "Ajuste o brilho e a cor da tela para selfies.",
+    "summary7": "Fixe a imagem e copie os traços no papel.",
+    "summary8": "Compartilhe o ponto de encontro e siga a seta.",
+    "summary9": "Apoie o celular na mesa para ver a inclinação.",
+    "summary10": "Compare níveis de som com o microfone.",
+    "summary11": "Siga o ritmo com sons ou luzes.",
+    "summary12": "Toque uma nota e veja se está alta ou baixa.",
+    "summary13": "Mostre uma mensagem em letras grandes.",
+    "summary14": "Treine em vários teclados com dicas de digitação.",
+    "summary15": "Confira caracteres chineses por minuto e erros.",
+    "summary16": "Meça a velocidade em inglês e veja as teclas difíceis.",
+    "summary17": "Registre e compare os tempos de cada volta.",
+    "summary18": "Marque o tempo com dois botões grandes.",
+    "summary19": "Quantas contas você resolve antes do fim?",
+    "summary20": "Agite para lançar de um a seis dados.",
+    "summary21": "Incline o celular para fingir que está bebendo.",
+    "summary22": "Conte pessoas ou repetições com um toque.",
+    "summary23": "Gire o pião e descubra a mensagem do dia.",
+    "summary24": "Veja quantos dias faltam ou já passaram.",
+    "summary25": "Alterne foco e pausas e acompanhe o total diário.",
+    "copyHelp": "Use o ícone de cópia para compartilhar o link neste idioma."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
     "directory": "Répertoire d’apps",
-    "search": "Rechercher une app",
+    "search": "Rechercher par nom ou usage",
     "inspect": "Vérifier les versions",
     "empty": "Aucun résultat",
     "oldVersion": "Chaque outil recherche les mises à jour à l’ouverture ou au rechargement de l’onglet. Dans un outil installé, choisissez ? → Rechercher et installer les mises à jour. Pour la version hors ligne, téléchargez à nouveau le fichier HTML.",
@@ -1061,12 +1313,41 @@ const messages = {
     "largerText": "Agrandir le texte",
     "app23": "Toupie porte-bonheur",
     "app24": "Compte à rebours",
-    "app25": "Minuteur de concentration"
+    "app25": "Minuteur de concentration",
+    "copyLink": "Copier le lien",
+    "copied": "Lien copié",
+    "summary0": "Choisissez un cadran pour votre pendule de bureau.",
+    "summary1": "Réglez les minutes et secondes avant la sonnerie.",
+    "summary2": "Calculez une remise et retrouvez vos calculs.",
+    "summary3": "Notez un numéro ou dessinez du bout du doigt.",
+    "summary4": "Faites défiler un message pour accueillir ou encourager.",
+    "summary5": "Choisissez une veilleuse et programmez son arrêt.",
+    "summary6": "Réglez la luminosité et la teinte pour vos selfies.",
+    "summary7": "Fixez une image et décalquez-la sur papier.",
+    "summary8": "Partagez un lieu de rendez-vous et suivez la flèche.",
+    "summary9": "Posez le téléphone sur la table pour voir la pente.",
+    "summary10": "Comparez les niveaux sonores avec le micro.",
+    "summary11": "Gardez le rythme au son ou à la lumière.",
+    "summary12": "Jouez une note pour voir si elle est trop haute ou basse.",
+    "summary13": "Affichez votre message en gros caractères.",
+    "summary14": "Suivez le guide des doigts sur plusieurs claviers.",
+    "summary15": "Mesurez votre débit en chinois et repérez les fautes.",
+    "summary16": "Testez votre frappe en anglais et repérez les touches difficiles.",
+    "summary17": "Notez et comparez vos temps au tour.",
+    "summary18": "Chronométrez avec deux gros boutons.",
+    "summary19": "Combien de calculs avant la fin du temps imparti ?",
+    "summary20": "Secouez pour lancer un à six dés.",
+    "summary21": "Inclinez le téléphone pour faire semblant de boire.",
+    "summary22": "Comptez les personnes ou les répétitions en touchant l’écran.",
+    "summary23": "Lancez la toupie pour découvrir le vœu du jour.",
+    "summary24": "Consultez les jours restants ou écoulés.",
+    "summary25": "Alternez travail et pauses et suivez votre temps de concentration.",
+    "copyHelp": "Utilisez l’icône de copie pour partager le lien dans cette langue."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
     "directory": "App-Verzeichnis",
-    "search": "Apps suchen",
+    "search": "Nach Name oder Zweck suchen",
     "inspect": "Versionen prüfen",
     "empty": "Keine Treffer",
     "oldVersion": "Beim Öffnen oder Neuladen eines Tabs sucht das Tool automatisch nach Updates. Im installierten Tool wähle ? → Updates suchen und installieren. Lade die HTML-Datei für die Offlineversion erneut herunter.",
@@ -1137,12 +1418,41 @@ const messages = {
     "largerText": "Schrift vergrößern",
     "app23": "Glückskreisel",
     "app24": "Tage zählen",
-    "app25": "Fokusuhr"
+    "app25": "Fokusuhr",
+    "copyLink": "Link kopieren",
+    "copied": "Link kopiert",
+    "summary0": "Wähle ein Zifferblatt für deine Tischuhr.",
+    "summary1": "Stelle Minuten und Sekunden bis zum Signal ein.",
+    "summary2": "Berechne Rabatte und sieh frühere Rechnungen nach.",
+    "summary3": "Notiere eine Nummer oder skizziere mit dem Finger.",
+    "summary4": "Lass einen Gruß in großen Buchstaben durchlaufen.",
+    "summary5": "Wähle ein Nachtlicht mit Abschalttimer.",
+    "summary6": "Passe Helligkeit und Lichtfarbe für Selfies an.",
+    "summary7": "Fixiere ein Bild zum Abpausen auf Papier.",
+    "summary8": "Teile den Treffpunkt und folge dem Pfeil.",
+    "summary9": "Lege das Handy auf den Tisch und prüfe die Neigung.",
+    "summary10": "Vergleiche Lautstärken mit dem Mikrofon.",
+    "summary11": "Halte den Takt mit Klicks oder Lichtsignalen.",
+    "summary12": "Spiele einen Ton und prüfe, ob er zu hoch oder tief ist.",
+    "summary13": "Zeige deine Nachricht in großer Schrift.",
+    "summary14": "Übe mit Fingerhilfen auf verschiedenen Tastaturen.",
+    "summary15": "Prüfe Anschläge und Fehler beim Tippen auf Chinesisch.",
+    "summary16": "Teste dein Englisch-Tipptempo und finde schwierige Tasten.",
+    "summary17": "Erfasse und vergleiche Rundenzeiten.",
+    "summary18": "Stoppe die Zeit mit zwei großen Tasten.",
+    "summary19": "Wie viele Aufgaben löst du auf Zeit im Kopf?",
+    "summary20": "Schüttle einen bis sechs Würfel.",
+    "summary21": "Kippe das Handy für einen virtuellen Schluck.",
+    "summary22": "Zähle Personen oder Wiederholungen per Tipp.",
+    "summary23": "Dreh den Kreisel für deinen Glücksspruch.",
+    "summary24": "Sieh die Tage bis zu einem Datum oder seitdem.",
+    "summary25": "Wechsle Fokus und Pausen ab und verfolge die Tageszeit im Fokus.",
+    "copyHelp": "Mit dem Kopiersymbol teilst du den Link in dieser Sprache."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
     "directory": "Elenco app",
-    "search": "Cerca app",
+    "search": "Cerca per nome o utilizzo",
     "inspect": "Verifica versioni",
     "empty": "Nessun risultato",
     "oldVersion": "Gli strumenti cercano aggiornamenti all’apertura o al ricaricamento della scheda. Nello strumento installato scegli ? → Cerca e installa aggiornamenti. Scarica di nuovo il file HTML per aggiornare la copia offline.",
@@ -1213,12 +1523,41 @@ const messages = {
     "largerText": "Ingrandisci il testo",
     "app23": "Trottola portafortuna",
     "app24": "Conto alla rovescia",
-    "app25": "Timer concentrazione"
+    "app25": "Timer concentrazione",
+    "copyLink": "Copia link",
+    "copied": "Link copiato",
+    "summary0": "Scegli il quadrante del tuo orologio da tavolo.",
+    "summary1": "Imposta minuti e secondi fino alla suoneria.",
+    "summary2": "Calcola sconti e rivedi le operazioni.",
+    "summary3": "Annota un numero o disegna con il dito.",
+    "summary4": "Fai scorrere un saluto o un messaggio per la tua squadra.",
+    "summary5": "Scegli una luce da comodino e programma lo spegnimento.",
+    "summary6": "Regola luminosità e colore per i selfie.",
+    "summary7": "Blocca un’immagine per ricalcarla su carta.",
+    "summary8": "Condividi il punto di ritrovo e segui la freccia.",
+    "summary9": "Appoggia il telefono sul tavolo e controlla la pendenza.",
+    "summary10": "Confronta i livelli sonori con il microfono.",
+    "summary11": "Tieni il tempo con suoni o lampi di luce.",
+    "summary12": "Suona una nota e verifica se è alta o bassa.",
+    "summary13": "Mostra un messaggio a caratteri grandi.",
+    "summary14": "Esercitati su più tastiere con la guida per le dita.",
+    "summary15": "Misura i caratteri cinesi al minuto e trova gli errori.",
+    "summary16": "Misura la velocità in inglese e individua i tasti difficili.",
+    "summary17": "Registra e confronta i tempi sul giro.",
+    "summary18": "Cronometra con due pulsanti grandi.",
+    "summary19": "Quanti calcoli a mente riesci a fare in tempo?",
+    "summary20": "Agita per lanciare da uno a sei dadi.",
+    "summary21": "Inclina il telefono per fingere di bere.",
+    "summary22": "Conta persone o ripetizioni con un tocco.",
+    "summary23": "Gira la trottola e scopri l’augurio del giorno.",
+    "summary24": "Controlla quanti giorni mancano o sono passati.",
+    "summary25": "Alterna pause e concentrazione e segui il totale di oggi.",
+    "copyHelp": "Usa l’icona di copia per condividere il link in questa lingua."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
     "directory": "Каталог приложений",
-    "search": "Поиск приложений",
+    "search": "Поиск по названию или задаче",
     "inspect": "Проверить версии",
     "empty": "Нет результатов",
     "oldVersion": "При открытии или перезагрузке вкладки инструмент автоматически проверяет наличие обновлений. В установленном инструменте выберите «?» → «Проверить и установить обновления». Для обновления автономной копии снова скачайте HTML-файл.",
@@ -1289,12 +1628,41 @@ const messages = {
     "largerText": "Увеличить шрифт",
     "app23": "Волчок удачи",
     "app24": "Отсчёт дней",
-    "app25": "Таймер фокуса"
+    "app25": "Таймер фокуса",
+    "copyLink": "Копировать ссылку",
+    "copied": "Ссылка скопирована",
+    "summary0": "Выберите циферблат для настольных часов.",
+    "summary1": "Задайте минуты и секунды до сигнала.",
+    "summary2": "Считайте скидки и смотрите историю расчётов.",
+    "summary3": "Запишите номер или нарисуйте эскиз пальцем.",
+    "summary4": "Покажите приветствие бегущей строкой.",
+    "summary5": "Выберите ночник и задайте время отключения.",
+    "summary6": "Настройте яркость и оттенок экрана для селфи.",
+    "summary7": "Закрепите картинку и обведите её на бумаге.",
+    "summary8": "Поделитесь местом встречи и идите по стрелке.",
+    "summary9": "Положите телефон на стол и проверьте наклон.",
+    "summary10": "Сравните громкость звуков с помощью микрофона.",
+    "summary11": "Держите ритм по звуку или вспышкам.",
+    "summary12": "Сыграйте ноту и проверьте высоту звука.",
+    "summary13": "Покажите сообщение крупными буквами.",
+    "summary14": "Учитесь печатать на разных раскладках с подсказками для пальцев.",
+    "summary15": "Узнайте скорость печати на китайском и найдите ошибки.",
+    "summary16": "Проверьте скорость печати на английском и найдите трудные клавиши.",
+    "summary17": "Запишите и сравните время каждого круга.",
+    "summary18": "Засекайте время двумя большими кнопками.",
+    "summary19": "Сколько примеров вы решите в уме на время?",
+    "summary20": "Встряхните, чтобы бросить от одной до шести костей.",
+    "summary21": "Наклоните телефон и притворитесь, что пьёте.",
+    "summary22": "Считайте людей или повторы одним касанием.",
+    "summary23": "Запустите волчок и получите пожелание на сегодня.",
+    "summary24": "Узнайте, сколько дней осталось или прошло.",
+    "summary25": "Чередуйте работу и отдых и следите за временем работы за день.",
+    "copyHelp": "Нажмите значок копирования, чтобы поделиться ссылкой на этом языке."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
     "directory": "Uygulama listesi",
-    "search": "Uygulama ara",
+    "search": "Ada veya amaca göre ara",
     "inspect": "Sürümleri denetle",
     "empty": "Sonuç yok",
     "oldVersion": "Tarayıcı sekmesini açtığınızda veya yenilediğinizde araç güncellemeleri otomatik olarak denetler. Yüklü araçta ? → Güncellemeleri denetle ve yükle seçeneğini kullanın. Çevrimdışı HTML dosyasını yeniden indirin.",
@@ -1365,12 +1733,41 @@ const messages = {
     "largerText": "Yazıyı büyüt",
     "app23": "Şans topacı",
     "app24": "Geri sayım",
-    "app25": "Odak saati"
+    "app25": "Odak saati",
+    "copyLink": "Bağlantıyı kopyala",
+    "copied": "Bağlantı kopyalandı",
+    "summary0": "Masa saatin için bir kadran seç.",
+    "summary1": "Alarma kadar dakika ve saniye say.",
+    "summary2": "İndirim hesapla, geçmiş işlemleri gör.",
+    "summary3": "Parmağınla numara yaz veya çizim yap.",
+    "summary4": "Karşılama mesajını kayan yazıyla göster.",
+    "summary5": "Gece lambanı seç, kapanma zamanını ayarla.",
+    "summary6": "Selfie için ekran parlaklığını ve rengini ayarla.",
+    "summary7": "Görseli sabitle, üzerinden kâğıda çiz.",
+    "summary8": "Buluşma noktasını paylaş ve oku takip et.",
+    "summary9": "Telefonu masaya koyup eğimi kontrol et.",
+    "summary10": "Mikrofonla ses düzeylerini karşılaştır.",
+    "summary11": "Ses veya ışıkla ritim tut.",
+    "summary12": "Bir nota çal, tiz mi pes mi kontrol et.",
+    "summary13": "Mesajını büyük harflerle göster.",
+    "summary14": "Parmak ipuçlarıyla farklı klavyelerde çalış.",
+    "summary15": "Çince yazma hızını ve hatalarını gör.",
+    "summary16": "İngilizce yazma hızını ve zorlandığın tuşları gör.",
+    "summary17": "Tur sürelerini kaydet ve karşılaştır.",
+    "summary18": "İki büyük düğmeyle süre tut.",
+    "summary19": "Süre dolmadan kaç işlem yapabilirsin?",
+    "summary20": "Sallayarak bir ila altı zar at.",
+    "summary21": "Telefonu eğip içiyormuş gibi yap.",
+    "summary22": "Her dokunuşta bir kişi veya tekrar say.",
+    "summary23": "Topacı çevir, günün dileğini gör.",
+    "summary24": "Özel günlere kalan veya geçen günleri gör.",
+    "summary25": "Molalar vererek çalış, günlük odak süreni izle.",
+    "copyHelp": "Bağlantıyı bu dilde paylaşmak için kopyalama simgesine dokun."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
     "directory": "دليل التطبيقات",
-    "search": "ابحث عن تطبيق",
+    "search": "ابحث بالاسم أو الاستخدام",
     "inspect": "تحقّق من الإصدارات",
     "empty": "لا توجد نتائج",
     "oldVersion": "تتحقق الأداة من التحديثات تلقائيًا عند فتح علامة التبويب أو إعادة تحميلها. في الأداة المثبّتة، اضغط على «؟» ثم «التحقق من التحديثات وتثبيتها». نزّل ملف HTML من جديد لتحديث النسخة المتاحة بلا إنترنت.",
@@ -1441,12 +1838,41 @@ const messages = {
     "largerText": "تكبير النص",
     "app23": "بلبل الحظ",
     "app24": "العد التنازلي",
-    "app25": "ساعة التركيز"
+    "app25": "ساعة التركيز",
+    "copyLink": "نسخ الرابط",
+    "copied": "تم نسخ الرابط",
+    "summary0": "اختر واجهة لساعة مكتبك.",
+    "summary1": "حدّد الدقائق والثواني حتى يرن المنبّه.",
+    "summary2": "احسب الخصومات وراجع العمليات السابقة.",
+    "summary3": "دوّن رقمًا أو ارسم بإصبعك.",
+    "summary4": "اعرض ترحيبًا أو تشجيعًا بنص متحرك.",
+    "summary5": "اختر ضوءًا ليليًا واضبط وقت إطفائه.",
+    "summary6": "اضبط سطوع الشاشة ولونها لصور السيلفي.",
+    "summary7": "ثبّت الصورة وتتبع خطوطها على الورق.",
+    "summary8": "شارك نقطة اللقاء واتبع السهم.",
+    "summary9": "ضع الهاتف على الطاولة لمعرفة ميلها.",
+    "summary10": "قارن شدة الأصوات بالميكروفون.",
+    "summary11": "اتبع الإيقاع بالصوت أو الوميض.",
+    "summary12": "اعزف نغمة وتحقّق إن كانت أعلى أو أخفض من المطلوب.",
+    "summary13": "اعرض رسالتك بخط كبير لمن أمامك.",
+    "summary14": "تدرّب على لوحات مفاتيح مختلفة بإرشادات للأصابع.",
+    "summary15": "قس سرعة الكتابة بالصينية وراجع الأخطاء.",
+    "summary16": "اختبر سرعتك بالإنجليزية وحدّد المفاتيح الصعبة.",
+    "summary17": "سجّل أزمنة اللفات وقارن بينها.",
+    "summary18": "قس الوقت بزرّين كبيرين.",
+    "summary19": "كم مسألة تحلّ ذهنيًا قبل انتهاء الوقت؟",
+    "summary20": "هزّ الهاتف لرمي حجر نرد واحد أو حتى ستة.",
+    "summary21": "أمل الهاتف وتظاهر بشرب مشروبك.",
+    "summary22": "عدّ الأشخاص أو التكرارات بلمسة.",
+    "summary23": "أدر البلبل واكتشف أمنية اليوم.",
+    "summary24": "اعرف كم يومًا بقي أو مضى على موعد مهم.",
+    "summary25": "بدّل بين التركيز والراحة وتابع مجموع وقت التركيز اليوم.",
+    "copyHelp": "اضغط على رمز النسخ بجانب الأداة لمشاركة رابطها بهذه اللغة."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
     "directory": "ऐप सूची",
-    "search": "ऐप खोजें",
+    "search": "नाम या काम से खोजें",
     "inspect": "संस्करण जाँचें",
     "empty": "कोई परिणाम नहीं",
     "oldVersion": "ब्राउज़र टैब खोलने या रीलोड करने पर टूल अपने आप अपडेट की जाँच करता है। इंस्टॉल किए गए टूल में ? → अपडेट देखें और इंस्टॉल करें चुनें। ऑफ़लाइन HTML फ़ाइल दोबारा डाउनलोड करें।",
@@ -1517,12 +1943,41 @@ const messages = {
     "largerText": "अक्षर बड़े करें",
     "app23": "भाग्य का लट्टू",
     "app24": "उलटी गिनती",
-    "app25": "एकाग्रता घड़ी"
+    "app25": "एकाग्रता घड़ी",
+    "copyLink": "लिंक कॉपी करें",
+    "copied": "लिंक कॉपी हो गया",
+    "summary0": "अपनी मेज़ घड़ी के लिए डायल चुनें।",
+    "summary1": "अलार्म बजने तक मिनट और सेकंड गिनें।",
+    "summary2": "छूट की गणना करें और पुराने हिसाब देखें।",
+    "summary3": "उँगली से नंबर लिखें या रेखाचित्र बनाएँ।",
+    "summary4": "स्वागत या उत्साह बढ़ाने के लिए चलता संदेश दिखाएँ।",
+    "summary5": "रात की रोशनी चुनें और बंद होने का समय तय करें।",
+    "summary6": "सेल्फ़ी के लिए स्क्रीन की चमक और रंग बदलें।",
+    "summary7": "तस्वीर स्थिर करके कागज़ पर उसकी रेखाएँ उतारें।",
+    "summary8": "मिलने की जगह साझा करें और तीर की दिशा में चलें।",
+    "summary9": "फ़ोन मेज़ पर रखकर ढलान जाँचें।",
+    "summary10": "माइक से आवाज़ों की तीव्रता की तुलना करें।",
+    "summary11": "आवाज़ या चमकती रोशनी के साथ ताल मिलाएँ।",
+    "summary12": "एक सुर बजाकर जाँचें कि वह ऊँचा है या नीचा।",
+    "summary13": "अपना संदेश बड़े अक्षरों में दिखाएँ।",
+    "summary14": "उँगलियों के संकेतों से अलग-अलग कीबोर्ड पर अभ्यास करें।",
+    "summary15": "चीनी टाइपिंग की गति और गलतियाँ देखें।",
+    "summary16": "अंग्रेज़ी टाइपिंग की गति और कठिन कुंजियाँ पहचानें।",
+    "summary17": "हर चक्कर का समय दर्ज करें और तुलना करें।",
+    "summary18": "दो बड़े बटनों से समय मापें।",
+    "summary19": "समय खत्म होने से पहले कितने सवाल हल कर सकते हैं?",
+    "summary20": "हिलाकर एक से छह पासे फेंकें।",
+    "summary21": "फ़ोन झुकाकर पीने का अभिनय करें।",
+    "summary22": "हर टैप पर एक व्यक्ति या एक बार गिनें।",
+    "summary23": "लट्टू घुमाकर आज की शुभकामना देखें।",
+    "summary24": "खास तारीख तक बचे या बीते दिन देखें।",
+    "summary25": "बीच में विराम लें और आज का कुल एकाग्र समय देखें।",
+    "copyHelp": "इस भाषा में लिंक साझा करने के लिए कॉपी आइकन दबाएँ।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
     "directory": "অ্যাপ তালিকা",
-    "search": "অ্যাপ খুঁজুন",
+    "search": "নাম বা কাজ দিয়ে খুঁজুন",
     "inspect": "সংস্করণ দেখুন",
     "empty": "কোনও ফল নেই",
     "oldVersion": "ব্রাউজারের ট্যাব খুললে বা আবার লোড করলে টুল নিজে থেকেই আপডেট খোঁজে। ইনস্টল করা টুলে ? → আপডেট খুঁজুন ও ইনস্টল করুন বেছে নিন। অফলাইন HTML ফাইলটি আবার ডাউনলোড করুন।",
@@ -1593,12 +2048,41 @@ const messages = {
     "largerText": "লেখা বড় করুন",
     "app23": "ভাগ্যের লাটিম",
     "app24": "দিন গণনা",
-    "app25": "মনোযোগ ঘড়ি"
+    "app25": "মনোযোগ ঘড়ি",
+    "copyLink": "লিংক কপি করুন",
+    "copied": "লিংক কপি হয়েছে",
+    "summary0": "টেবিল ঘড়ির জন্য ডায়াল বেছে নিন।",
+    "summary1": "অ্যালার্ম বাজার আগে মিনিট ও সেকেন্ড গুনুন।",
+    "summary2": "ছাড় হিসাব করুন আর আগের হিসাব দেখুন।",
+    "summary3": "আঙুল দিয়ে নম্বর লিখুন বা ছবি আঁকুন।",
+    "summary4": "স্বাগত জানাতে চলন্ত লেখা দেখান।",
+    "summary5": "রাতের আলো বেছে নিয়ে নেভার সময় ঠিক করুন।",
+    "summary6": "সেলফির জন্য পর্দার উজ্জ্বলতা ও রং বদলান।",
+    "summary7": "ছবি স্থির করে কাগজে রেখা ফুটিয়ে তুলুন।",
+    "summary8": "দেখা করার জায়গা শেয়ার করে তির অনুসরণ করুন।",
+    "summary9": "টেবিলে ফোন রেখে ঢাল দেখুন।",
+    "summary10": "মাইকে শব্দের তীব্রতা তুলনা করুন।",
+    "summary11": "শব্দ বা আলোর ঝলকে তাল রাখুন।",
+    "summary12": "সুর বাজিয়ে দেখুন তা চড়া না নিচু।",
+    "summary13": "বড় অক্ষরে আপনার বার্তা দেখান।",
+    "summary14": "আঙুলের নির্দেশনা দেখে নানা কিবোর্ডে শিখুন।",
+    "summary15": "চীনা টাইপের গতি ও ভুল দেখুন।",
+    "summary16": "ইংরেজি টাইপের গতি আর কঠিন কিগুলো দেখুন।",
+    "summary17": "প্রতি চক্করের সময় লিখে তুলনা করুন।",
+    "summary18": "দুটি বড় বোতামে সময় মাপুন।",
+    "summary19": "সময় শেষের আগে কটি অঙ্ক করতে পারেন?",
+    "summary20": "ঝাঁকিয়ে এক থেকে ছয়টি পাশা ফেলুন।",
+    "summary21": "ফোন কাত করে পান করার ভান করুন।",
+    "summary22": "ট্যাপ করে লোক বা পুনরাবৃত্তি গুনুন।",
+    "summary23": "লাটিম ঘুরিয়ে আজকের শুভেচ্ছা দেখুন।",
+    "summary24": "বিশেষ দিনের আগে বা পরের দিন গুনুন।",
+    "summary25": "বিরতি নিয়ে কাজ করুন আর আজকের মনোযোগের সময় দেখুন।",
+    "copyHelp": "এই ভাষায় লিংক শেয়ার করতে কপি আইকনে চাপুন।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
     "directory": "Daftar aplikasi",
-    "search": "Cari aplikasi",
+    "search": "Cari nama atau kegunaan",
     "inspect": "Periksa versi",
     "empty": "Tidak ada hasil",
     "oldVersion": "Alat otomatis memeriksa pembaruan saat tab browser dibuka atau dimuat ulang. Di alat yang terinstal, pilih ? → Periksa dan instal pembaruan. Unduh ulang file HTML untuk memperbarui salinan offline.",
@@ -1669,12 +2153,41 @@ const messages = {
     "largerText": "Perbesar teks",
     "app23": "Gasing keberuntungan",
     "app24": "Hitung mundur",
-    "app25": "Jam Fokus"
+    "app25": "Jam Fokus",
+    "copyLink": "Salin tautan",
+    "copied": "Tautan disalin",
+    "summary0": "Pilih tampilan jam meja favoritmu.",
+    "summary1": "Hitung mundur menit dan detik hingga alarm berbunyi.",
+    "summary2": "Hitung diskon dan lihat riwayat hitungan.",
+    "summary3": "Catat nomor atau buat sketsa dengan jari.",
+    "summary4": "Tampilkan salam atau dukungan dengan teks berjalan.",
+    "summary5": "Pilih lampu tidur dan atur waktu mati.",
+    "summary6": "Atur kecerahan dan warna layar untuk swafoto.",
+    "summary7": "Kunci gambar lalu jiplak di kertas.",
+    "summary8": "Bagikan titik temu dan ikuti arah panah.",
+    "summary9": "Letakkan ponsel di meja untuk memeriksa kemiringan.",
+    "summary10": "Bandingkan tingkat suara dengan mikrofon.",
+    "summary11": "Ikuti irama bunyi atau kedipan cahaya.",
+    "summary12": "Mainkan nada dan cek apakah terlalu tinggi atau rendah.",
+    "summary13": "Tampilkan pesan dalam huruf besar.",
+    "summary14": "Berlatih di berbagai papan ketik dengan panduan jari.",
+    "summary15": "Ukur kecepatan mengetik aksara Mandarin dan cek kesalahan.",
+    "summary16": "Uji kecepatan mengetik bahasa Inggris dan temukan tombol sulit.",
+    "summary17": "Catat dan bandingkan waktu tiap putaran.",
+    "summary18": "Ukur waktu dengan dua tombol besar.",
+    "summary19": "Berapa soal yang bisa dijawab sebelum waktu habis?",
+    "summary20": "Kocok untuk melempar satu hingga enam dadu.",
+    "summary21": "Miringkan ponsel dan pura-pura minum.",
+    "summary22": "Ketuk sekali untuk tiap orang atau pengulangan.",
+    "summary23": "Putar gasing untuk melihat harapan hari ini.",
+    "summary24": "Lihat sisa hari atau hari yang telah berlalu.",
+    "summary25": "Selingi fokus dengan istirahat dan lihat total fokus hari ini.",
+    "copyHelp": "Gunakan ikon salin untuk membagikan tautan dalam bahasa ini."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
     "directory": "Danh sách ứng dụng",
-    "search": "Tìm ứng dụng",
+    "search": "Tìm theo tên hoặc công dụng",
     "inspect": "Kiểm tra phiên bản",
     "empty": "Không có kết quả",
     "oldVersion": "Công cụ tự kiểm tra bản cập nhật khi bạn mở hoặc tải lại thẻ trình duyệt. Trong công cụ đã cài đặt, chọn ? → Kiểm tra và cài đặt bản cập nhật. Hãy tải lại tệp HTML để cập nhật bản ngoại tuyến.",
@@ -1745,12 +2258,41 @@ const messages = {
     "largerText": "Tăng cỡ chữ",
     "app23": "Con quay may mắn",
     "app24": "Đếm ngược",
-    "app25": "Đồng hồ tập trung"
+    "app25": "Đồng hồ tập trung",
+    "copyLink": "Sao chép liên kết",
+    "copied": "Đã sao chép liên kết",
+    "summary0": "Chọn mặt đồng hồ để bàn yêu thích.",
+    "summary1": "Đếm ngược phút và giây đến lúc chuông reo.",
+    "summary2": "Tính giảm giá và xem lại phép tính.",
+    "summary3": "Dùng ngón tay ghi số điện thoại hoặc vẽ phác.",
+    "summary4": "Chạy dòng chữ để đón khách hoặc cổ vũ.",
+    "summary5": "Chọn đèn ngủ và hẹn giờ tắt.",
+    "summary6": "Chỉnh độ sáng và màu màn hình để chụp ảnh tự sướng.",
+    "summary7": "Cố định hình rồi đặt giấy lên để đồ lại.",
+    "summary8": "Chia sẻ điểm hẹn và đi theo mũi tên.",
+    "summary9": "Đặt điện thoại lên bàn để kiểm tra độ nghiêng.",
+    "summary10": "Dùng micrô so sánh độ lớn của âm thanh.",
+    "summary11": "Giữ nhịp theo tiếng gõ hoặc đèn nháy.",
+    "summary12": "Chơi một nốt để xem âm cao hay thấp hơn chuẩn.",
+    "summary13": "Hiện lời nhắn bằng chữ lớn cho người đối diện.",
+    "summary14": "Luyện gõ nhiều ngôn ngữ theo hướng dẫn đặt ngón tay.",
+    "summary15": "Đo tốc độ gõ tiếng Trung và tìm lỗi.",
+    "summary16": "Đo tốc độ gõ tiếng Anh và tìm phím hay gõ sai.",
+    "summary17": "Ghi và so sánh thời gian từng vòng.",
+    "summary18": "Bấm giờ bằng hai nút lớn.",
+    "summary19": "Bạn nhẩm đúng bao nhiêu phép tính trước khi hết giờ?",
+    "summary20": "Lắc để gieo từ một đến sáu viên xúc xắc.",
+    "summary21": "Nghiêng điện thoại để giả vờ uống.",
+    "summary22": "Chạm để đếm người hoặc số lần.",
+    "summary23": "Quay con quay để nhận lời chúc hôm nay.",
+    "summary24": "Xem số ngày còn lại hoặc đã qua từ một mốc.",
+    "summary25": "Xen kẽ nghỉ ngơi và theo dõi tổng giờ tập trung hôm nay.",
+    "copyHelp": "Nhấn biểu tượng sao chép để chia sẻ liên kết bằng ngôn ngữ này."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
     "directory": "รายการแอป",
-    "search": "ค้นหาแอป",
+    "search": "ค้นหาตามชื่อหรือการใช้งาน",
     "inspect": "ตรวจสอบเวอร์ชัน",
     "empty": "ไม่พบแอป",
     "oldVersion": "เครื่องมือจะตรวจหาการอัปเดตอัตโนมัติเมื่อเปิดหรือโหลดแท็บเบราว์เซอร์ซ้ำ หากติดตั้งเครื่องมือแล้ว ให้เลือก ? → ตรวจสอบและติดตั้งการอัปเดตในเครื่องมือนั้น หากใช้แบบออฟไลน์ ให้ดาวน์โหลดไฟล์ HTML ใหม่",
@@ -1821,7 +2363,36 @@ const messages = {
     "largerText": "เพิ่มขนาดตัวอักษร",
     "app23": "ลูกข่างนำโชค",
     "app24": "นับถอยหลัง",
-    "app25": "นาฬิกาสมาธิ"
+    "app25": "นาฬิกาสมาธิ",
+    "copyLink": "คัดลอกลิงก์",
+    "copied": "คัดลอกลิงก์แล้ว",
+    "summary0": "เลือกหน้าปัดนาฬิกาตั้งโต๊ะที่ชอบ",
+    "summary1": "นับถอยหลังเป็นนาทีและวินาทีจนเสียงเตือนดัง",
+    "summary2": "คำนวณส่วนลดและดูประวัติการคำนวณ",
+    "summary3": "ใช้นิ้วจดเบอร์โทรหรือวาดภาพร่าง",
+    "summary4": "เลื่อนข้อความเพื่อต้อนรับหรือส่งเสียงเชียร์",
+    "summary5": "เลือกไฟหัวเตียงและตั้งเวลาปิด",
+    "summary6": "ปรับความสว่างและสีจอเพื่อถ่ายเซลฟี",
+    "summary7": "ล็อกภาพแล้ววางกระดาษทาบเพื่อลอกลาย",
+    "summary8": "แชร์จุดนัดพบแล้วเดินตามลูกศร",
+    "summary9": "วางโทรศัพท์บนโต๊ะเพื่อดูความเอียง",
+    "summary10": "ใช้ไมค์เปรียบเทียบระดับเสียง",
+    "summary11": "ฝึกจับจังหวะตามเสียงหรือไฟกะพริบ",
+    "summary12": "เล่นโน้ตแล้วดูว่าเสียงสูงหรือต่ำไป",
+    "summary13": "แสดงข้อความตัวใหญ่ให้คนตรงหน้าอ่าน",
+    "summary14": "ฝึกพิมพ์หลายภาษาตามตำแหน่งนิ้วที่แนะนำ",
+    "summary15": "วัดความเร็วพิมพ์ภาษาจีนและดูคำผิด",
+    "summary16": "วัดความเร็วพิมพ์อังกฤษและหาแป้นที่มักพิมพ์ผิด",
+    "summary17": "บันทึกและเปรียบเทียบเวลาแต่ละรอบ",
+    "summary18": "จับเวลาด้วยปุ่มใหญ่สองปุ่ม",
+    "summary19": "ลองคิดเลขในใจให้ทันเวลา",
+    "summary20": "เขย่าเพื่อทอยลูกเต๋าหนึ่งถึงหกลูก",
+    "summary21": "เอียงโทรศัพท์แล้วทำท่าเหมือนดื่ม",
+    "summary22": "แตะเพื่อนับคนหรือนับจำนวนครั้ง",
+    "summary23": "หมุนลูกข่างเพื่อรับคำอวยพรประจำวัน",
+    "summary24": "ดูจำนวนวันที่เหลือหรือผ่านไปจากวันสำคัญ",
+    "summary25": "สลับช่วงพักกับช่วงโฟกัสและดูเวลารวมวันนี้",
+    "copyHelp": "แตะไอคอนคัดลอกเพื่อแชร์ลิงก์ในภาษานี้"
   }
 };
 
@@ -2385,6 +2956,73 @@ el('version').textContent = RELEASE;
 language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
+const searchTerms = {
+  "clock": "桌上型 鐘錶 鐘表 辉光管 輝光管 桌面 時間 时间 desk time watch",
+  "timer": "鬧鐘 倒計時 計時 煮飯 闹钟 烹饪 alarm cooking countdown",
+  "calculator": "計算器 百分比 折扣 計算 计算器 百分数 discount percentage",
+  "note-paper": "筆記 手寫 隨手寫 便签 笔记 手写 草稿 白板 memo handwriting sketch",
+  "scrolling-text": "接機 機場 迎接 演唱會 應援 舉牌 字幕 拼接 接机 演唱会 应援 LED banner marquee airport pickup concert aeropuerto 空港 迎え 공항",
+  "night-light": "床頭 睡眠 助眠 床头 nightlight sleep",
+  "fill-light": "自拍 化妝 夜拍 視訊 補光 美妝 拍照 化妆 夜景 视频 自拍照 selfie makeup night photography video lighting maquillaje maquillage schminken trucco maquiagem макияж makyaj 自撮り メイク 夜景 셀카 화장 مكياج मेकअप মেকআপ rias trang điểm แต่งหน้า",
+  "lightbox": "臨摹 描紅 畫畫 绘画 临摹 tracing drawing",
+  "find-me": "找人 集合 地點 定位 方向 位置 找车 尋車 寻人 GPS meeting location find friends rendez-vous",
+  "clinometer": "斜度 傾斜 角度 水平尺 倾斜 tilt slope angle",
+  "sound-meter": "分貝 分贝 噪音 噪聲 噪声 音量 聲音 db decibels noise décibels decibelios dezibel decibéis децибел デシベル 데시벨 ديسيبل เดซิเบล",
+  "tempo": "節奏 拍子 練琴 节奏 练琴 BPM rhythm beat",
+  "tuner": "樂器 吉他 音準 音高 调音 音准 guitar pitch tuning",
+  "big-text-board": "接機 舉牌 溝通 聽障 對話 長輩 接机 举牌 沟通 听障 airport pickup sign large text accessibility aeropuerto 空港 공항",
+  "typing-studio": "注音 ㄅㄆㄇ 鍵盤 盲打 指法 打字 键盘 zhuyin bopomofo keyboard touch typing",
+  "typing-test-zh": "中打 中文輸入 中文输入 typing Chinese CPM",
+  "typing-test-en": "英打 英文輸入 英文输入 typing English WPM",
+  "stopwatch": "碼表 秒錶 秒表 碼錶 跑步 分段 计时 码表 laps split stopwatch",
+  "simple-stopwatch": "碼表 秒錶 秒表 碼錶 長輩 简单 码表 stopwatch",
+  "mental-math": "數學 算術 口算 数学 算术 arithmetic math quiz",
+  "dice": "骰子 色子 骰寶 桌遊 桌游 roll dice",
+  "drinks": "喝水 珍奶 奶茶 啤酒 飲料 饮料 bubble tea beer",
+  "counter": "人數 次數 點名 人数 次数 tally count",
+  "lucky-top": "抽籤 運氣 運勢 抽签 运气 祝福 fortune luck",
+  "countdown": "倒數日 紀念日 倒數 生日 倒计时 纪念日 countdown days anniversary birthday",
+  "focus-clock": "讀書 番茄鐘 番茄工作法 白噪音 环境音 番茄钟 專心 pomodoro study focus"
+};
+
+function matchesSearch(fields, query) {
+  const fold = text => text.normalize('NFKC').toLowerCase();
+  const haystack = fold(fields.join(' '));
+  return fold(query).trim().split(/\s+/).every(word => haystack.includes(word));
+}
+
+function shareURL(href) {
+  const url = new URL(href);
+  url.searchParams.delete('from');
+  url.searchParams.delete('__launch');
+  return url.href;
+}
+
+let copyTimer;
+function copyButton(entry) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'copy';
+  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>';
+  button.onclick = async () => {
+    const address = shareURL(entry.querySelector('a').href);
+    const labels = messages[document.documentElement.lang];
+    try {
+      await navigator.clipboard.writeText(address);
+    } catch {
+      // File previews and restricted clipboard contexts still allow manual copy.
+      window.prompt(labels.copyLink, address);
+      return;
+    }
+    const status = el('copyStatus');
+    status.textContent = labels.copied+' · '+entry.querySelector('strong').textContent;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => { status.textContent = ''; }, 2000);
+  };
+  return button;
+}
+
+
 const query = el('query');
 // Keep static links in the source for offline packaging and catalogue updates.
 // Enhance them into ordinary text between two native navigation targets.
@@ -2400,8 +3038,14 @@ const entries = [...document.querySelectorAll('a.entry')].map((link,i)=>{
   entry.append(link,link.querySelector('.name'),link.querySelector('time'),link.querySelector('code'),arrow);
   const name=entry.querySelector('strong');
   name.id='tool-'+i;
+  // The shared publisher may append a new entry before its copy is ready.
+  const detail=entry.querySelector('small');
+  if (!detail.dataset.text) {
+    detail.removeAttribute('dir');
+    detail.dataset.text = directoryCategory(new URL(link.href).pathname.split('/')[1]);
+  }
   for (const target of [link,arrow]) target.setAttribute('aria-labelledby',name.id);
-  selectFromEdges(entry,name,entry.querySelector('code'));
+  selectFromEdges(entry,name,entry.querySelector('code'),detail);
   tapToOpen(entry,link);
   return entry;
 });
@@ -2419,11 +3063,13 @@ view.setItems(entries.map((entry,i) => {
   const id = new URL(entry.querySelector('a').href).pathname.split('/')[1];
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
-  row.append(star,entry);
+  row.append(star,entry,copyButton(entry));
   return {row,star,id,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
-  const text = [item.name(),messages.en['app'+item.i],item.entry.querySelector('a').href,group,item.entry.querySelector('code').textContent];
-  return text.join(' ').toLowerCase().includes(query.value.trim().toLowerCase());
+  const text = [item.name(), messages.en['app'+item.i], item.id, group, searchTerms[item.id],
+    item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
+    item.entry.querySelector('a').href, item.entry.querySelector('code').textContent];
+  return matchesSearch(text,query.value);
 });
 
 function filter() {
@@ -2449,6 +3095,9 @@ function translate() {
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
   for (const entry of entries) {
+    const button=entry.parentNode.querySelector('.copy');
+    button.title=t.copyLink;
+    button.setAttribute('aria-label',t.copyLink+' · '+entry.querySelector('strong').textContent);
     const destination = directoryURL(entry.querySelector('a').href,code);
     for (const target of entry.querySelectorAll('a')) target.setAttribute('href',destination);
   }

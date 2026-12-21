@@ -10,6 +10,73 @@ el('version').textContent = RELEASE;
 language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
+const searchTerms = {
+  "clock": "桌上型 鐘錶 鐘表 辉光管 輝光管 桌面 時間 时间 desk time watch",
+  "timer": "鬧鐘 倒計時 計時 煮飯 闹钟 烹饪 alarm cooking countdown",
+  "calculator": "計算器 百分比 折扣 計算 计算器 百分数 discount percentage",
+  "note-paper": "筆記 手寫 隨手寫 便签 笔记 手写 草稿 白板 memo handwriting sketch",
+  "scrolling-text": "接機 機場 迎接 演唱會 應援 舉牌 字幕 拼接 接机 演唱会 应援 LED banner marquee airport pickup concert aeropuerto 空港 迎え 공항",
+  "night-light": "床頭 睡眠 助眠 床头 nightlight sleep",
+  "fill-light": "自拍 化妝 夜拍 視訊 補光 美妝 拍照 化妆 夜景 视频 自拍照 selfie makeup night photography video lighting maquillaje maquillage schminken trucco maquiagem макияж makyaj 自撮り メイク 夜景 셀카 화장 مكياج मेकअप মেকআপ rias trang điểm แต่งหน้า",
+  "lightbox": "臨摹 描紅 畫畫 绘画 临摹 tracing drawing",
+  "find-me": "找人 集合 地點 定位 方向 位置 找车 尋車 寻人 GPS meeting location find friends rendez-vous",
+  "clinometer": "斜度 傾斜 角度 水平尺 倾斜 tilt slope angle",
+  "sound-meter": "分貝 分贝 噪音 噪聲 噪声 音量 聲音 db decibels noise décibels decibelios dezibel decibéis децибел デシベル 데시벨 ديسيبل เดซิเบล",
+  "tempo": "節奏 拍子 練琴 节奏 练琴 BPM rhythm beat",
+  "tuner": "樂器 吉他 音準 音高 调音 音准 guitar pitch tuning",
+  "big-text-board": "接機 舉牌 溝通 聽障 對話 長輩 接机 举牌 沟通 听障 airport pickup sign large text accessibility aeropuerto 空港 공항",
+  "typing-studio": "注音 ㄅㄆㄇ 鍵盤 盲打 指法 打字 键盘 zhuyin bopomofo keyboard touch typing",
+  "typing-test-zh": "中打 中文輸入 中文输入 typing Chinese CPM",
+  "typing-test-en": "英打 英文輸入 英文输入 typing English WPM",
+  "stopwatch": "碼表 秒錶 秒表 碼錶 跑步 分段 计时 码表 laps split stopwatch",
+  "simple-stopwatch": "碼表 秒錶 秒表 碼錶 長輩 简单 码表 stopwatch",
+  "mental-math": "數學 算術 口算 数学 算术 arithmetic math quiz",
+  "dice": "骰子 色子 骰寶 桌遊 桌游 roll dice",
+  "drinks": "喝水 珍奶 奶茶 啤酒 飲料 饮料 bubble tea beer",
+  "counter": "人數 次數 點名 人数 次数 tally count",
+  "lucky-top": "抽籤 運氣 運勢 抽签 运气 祝福 fortune luck",
+  "countdown": "倒數日 紀念日 倒數 生日 倒计时 纪念日 countdown days anniversary birthday",
+  "focus-clock": "讀書 番茄鐘 番茄工作法 白噪音 环境音 番茄钟 專心 pomodoro study focus"
+};
+
+function matchesSearch(fields, query) {
+  const fold = text => text.normalize('NFKC').toLowerCase();
+  const haystack = fold(fields.join(' '));
+  return fold(query).trim().split(/\s+/).every(word => haystack.includes(word));
+}
+
+function shareURL(href) {
+  const url = new URL(href);
+  url.searchParams.delete('from');
+  url.searchParams.delete('__launch');
+  return url.href;
+}
+
+let copyTimer;
+function copyButton(entry) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'copy';
+  button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>';
+  button.onclick = async () => {
+    const address = shareURL(entry.querySelector('a').href);
+    const labels = messages[document.documentElement.lang];
+    try {
+      await navigator.clipboard.writeText(address);
+    } catch {
+      // File previews and restricted clipboard contexts still allow manual copy.
+      window.prompt(labels.copyLink, address);
+      return;
+    }
+    const status = el('copyStatus');
+    status.textContent = labels.copied+' · '+entry.querySelector('strong').textContent;
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => { status.textContent = ''; }, 2000);
+  };
+  return button;
+}
+
+
 const query = el('query');
 // Keep static links in the source for offline packaging and catalogue updates.
 // Enhance them into ordinary text between two native navigation targets.
@@ -25,8 +92,14 @@ const entries = [...document.querySelectorAll('a.entry')].map((link,i)=>{
   entry.append(link,link.querySelector('.name'),link.querySelector('time'),link.querySelector('code'),arrow);
   const name=entry.querySelector('strong');
   name.id='tool-'+i;
+  // The shared publisher may append a new entry before its copy is ready.
+  const detail=entry.querySelector('small');
+  if (!detail.dataset.text) {
+    detail.removeAttribute('dir');
+    detail.dataset.text = directoryCategory(new URL(link.href).pathname.split('/')[1]);
+  }
   for (const target of [link,arrow]) target.setAttribute('aria-labelledby',name.id);
-  selectFromEdges(entry,name,entry.querySelector('code'));
+  selectFromEdges(entry,name,entry.querySelector('code'),detail);
   tapToOpen(entry,link);
   return entry;
 });
@@ -44,11 +117,13 @@ view.setItems(entries.map((entry,i) => {
   const id = new URL(entry.querySelector('a').href).pathname.split('/')[1];
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
-  row.append(star,entry);
+  row.append(star,entry,copyButton(entry));
   return {row,star,id,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
-  const text = [item.name(),messages.en['app'+item.i],item.entry.querySelector('a').href,group,item.entry.querySelector('code').textContent];
-  return text.join(' ').toLowerCase().includes(query.value.trim().toLowerCase());
+  const text = [item.name(), messages.en['app'+item.i], item.id, group, searchTerms[item.id],
+    item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
+    item.entry.querySelector('a').href, item.entry.querySelector('code').textContent];
+  return matchesSearch(text,query.value);
 });
 
 function filter() {
@@ -74,6 +149,9 @@ function translate() {
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
   for (const entry of entries) {
+    const button=entry.parentNode.querySelector('.copy');
+    button.title=t.copyLink;
+    button.setAttribute('aria-label',t.copyLink+' · '+entry.querySelector('strong').textContent);
     const destination = directoryURL(entry.querySelector('a').href,code);
     for (const target of entry.querySelectorAll('a')) target.setAttribute('href',destination);
   }

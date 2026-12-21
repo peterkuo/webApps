@@ -63,200 +63,194 @@
     <div class="tools">
       <label>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
-        <input id="query" type="search" aria-label="Search apps" placeholder="Search apps" autocomplete="off">
+        <input id="query" type="search" aria-label="Search apps" placeholder="Search by name or task" autocomplete="off">
       </label>
       <button id="reset" type="button" data-text="clear" hidden>Clear</button>
       <div class="ordering">
         <select id="sort" aria-label="Sort by"></select>
         <button id="direction" type="button" hidden></button>
       </div>
-      <!-- web:check -->
-      <button id="inspect" type="button">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></svg>
-        <span data-text="inspect">Check versions</span>
-      </button>
-      <!-- /web:check -->
     </div>
-    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-21</span></div>
+    <div id="copyStatus" role="status" aria-live="polite"></div>
     <nav>
       <a class="entry forest" href="https://peterkuo.github.io/clock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l4 2 M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0"/></svg>
-        <span class="name" data-version-file><strong data-text="app0">Clock</strong><small dir="ltr">peterkuo.github.io/clock/</small></span>
+        <span class="name" data-version-file><strong data-text="app0">Clock</strong><small data-text="summary0">Choose a face for your desk clock.</small></span>
         <time hidden data-created="2026-12-18T10:02:28.000Z" datetime="2026-12-20T18:49:44.000Z"></time>
         <code dir="ltr">v018</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/timer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
-        <span class="name" data-version-file><strong data-text="app1">Timer</strong><small dir="ltr">peterkuo.github.io/timer/</small></span>
+        <span class="name" data-version-file><strong data-text="app1">Timer</strong><small data-text="summary1">Count down minutes and seconds to an alarm.</small></span>
         <time hidden data-created="2026-12-17T15:10:17.000Z" datetime="2026-12-20T18:49:48.000Z"></time>
         <code dir="ltr">v016</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/calculator/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
-        <span class="name" data-version-file><strong data-text="app2">Calculator</strong><small dir="ltr">peterkuo.github.io/calculator/</small></span>
+        <span class="name" data-version-file><strong data-text="app2">Calculator</strong><small data-text="summary2">Calculate discounts and review past sums.</small></span>
         <time hidden data-created="2026-12-18T05:21:20.000Z" datetime="2026-12-20T18:49:44.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/note-paper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
-        <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/note-paper/</small></span>
+        <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small data-text="summary3">Jot down a number or sketch with a finger.</small></span>
         <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-21T16:59:05.000Z"></time>
         <code dir="ltr">v023</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/scrolling-text/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
-        <span class="name" data-version-file><strong data-text="app4">Scrolling text</strong><small dir="ltr">peterkuo.github.io/scrolling-text/</small></span>
+        <span class="name" data-version-file><strong data-text="app4">Scrolling text</strong><small data-text="summary4">Scroll a message for airport pickups or concerts.</small></span>
         <time hidden data-created="2026-12-18T06:56:39.000Z" datetime="2026-12-20T18:49:46.000Z"></time>
         <code dir="ltr">v013</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/night-light/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a8 8 0 0 1-9-11 8.6 8.6 0 1 0 9 11z M17 3v6m-3-3h6 M20 11v2m-1-1h2"/></svg>
-        <span class="name" data-version-file><strong data-text="app5">Night light</strong><small dir="ltr">peterkuo.github.io/night-light/</small></span>
+        <span class="name" data-version-file><strong data-text="app5">Night light</strong><small data-text="summary5">Pick a bedside light and set a sleep timer.</small></span>
         <time hidden data-created="2026-12-18T09:31:44.000Z" datetime="2026-12-20T18:50:18.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/fill-light/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0 M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
-        <span class="name" data-version-file><strong data-text="app6">Fill light</strong><small dir="ltr">peterkuo.github.io/fill-light/</small></span>
+        <span class="name" data-version-file><strong data-text="app6">Fill light</strong><small data-text="summary6">Adjust screen warmth and brightness for selfies.</small></span>
         <time hidden data-created="2026-12-18T06:55:17.000Z" datetime="2026-12-20T18:50:14.000Z"></time>
         <code dir="ltr">v015</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/lightbox/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2z M6 10V9h2m8 0h2v1M6 14v1h2m8 0h2v-1"/></svg>
-        <span class="name" data-version-file><strong data-text="app7">Lightbox</strong><small dir="ltr">peterkuo.github.io/lightbox/</small></span>
+        <span class="name" data-version-file><strong data-text="app7">Lightbox</strong><small data-text="summary7">Lock a picture in place and trace it on paper.</small></span>
         <time hidden data-created="2026-12-18T09:25:25.000Z" datetime="2026-12-20T18:50:15.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/find-me/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 12a9.5 9.5 0 1 1-19 0a9.5 9.5 0 1 1 19 0 M16.5 7.5l-2.7 6.3-6.3 2.7 2.7-6.3z"/></svg>
-        <span class="name" data-version-file><strong data-text="app8">Meetup compass</strong><small dir="ltr">peterkuo.github.io/find-me/</small></span>
+        <span class="name" data-version-file><strong data-text="app8">Meetup compass</strong><small data-text="summary8">Share a meeting point and follow the arrow.</small></span>
         <time hidden data-created="2026-12-18T10:04:14.000Z" datetime="2026-12-20T19:10:27.000Z"></time>
         <code dir="ltr">v014</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/clinometer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18h20M3 15 20 4v11H3 M14 15a6 6 0 0 0-1-3.5"/></svg>
-        <span class="name" data-version-file><strong data-text="app9">Bubble level</strong><small dir="ltr">peterkuo.github.io/clinometer/</small></span>
+        <span class="name" data-version-file><strong data-text="app9">Bubble level</strong><small data-text="summary9">Set your phone on a table to check its tilt.</small></span>
         <time hidden data-created="2026-12-18T09:20:53.000Z" datetime="2026-12-20T18:50:18.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/sound-meter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12M11 3v18m4-13v8m4-11v14m3-9v4"/></svg>
-        <span class="name" data-version-file><strong data-text="app10">Sound meter</strong><small dir="ltr">peterkuo.github.io/sound-meter/</small></span>
+        <span class="name" data-version-file><strong data-text="app10">Sound meter</strong><small data-text="summary10">Compare sound levels with the microphone.</small></span>
         <time hidden data-created="2026-12-18T09:23:09.000Z" datetime="2026-12-20T18:50:18.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry night" href="https://peterkuo.github.io/tempo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21 10 3h4l6 18H4 M12 17l8-12 M7 17h10 M17 7l3 2"/></svg>
-        <span class="name" data-version-file><strong data-text="app11">Metronome</strong><small dir="ltr">peterkuo.github.io/tempo/</small></span>
+        <span class="name" data-version-file><strong data-text="app11">Metronome</strong><small data-text="summary11">Keep time with clicks or flashes.</small></span>
         <time hidden data-created="2026-12-18T05:43:52.000Z" datetime="2026-12-20T18:50:19.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/tuner/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v8a6 6 0 0 0 12 0V3 M12 17v5 M4.5 3h3m9 0h3 M10 22h4"/></svg>
-        <span class="name" data-version-file><strong data-text="app12">Tuner</strong><small dir="ltr">peterkuo.github.io/tuner/</small></span>
+        <span class="name" data-version-file><strong data-text="app12">Tuner</strong><small data-text="summary12">Play a note to see if it’s sharp or flat.</small></span>
         <time hidden data-created="2026-12-18T08:22:42.000Z" datetime="2026-12-20T18:50:19.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
-        <span class="name"><strong data-text="app13">Big text board</strong><small dir="ltr">peterkuo.github.io/big-text-board/</small></span>
+        <span class="name"><strong data-text="app13">Big text board</strong><small data-text="summary13">Type a message and show it in large letters.</small></span>
         <time hidden data-created="2026-12-13T09:45:20.000Z" datetime="2026-12-20T13:14:15.000Z"></time>
         <code dir="ltr">v029</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/typing-studio/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></svg>
-        <span class="name"><strong data-text="app14">Typing studio</strong><small dir="ltr">peterkuo.github.io/typing-studio/</small></span>
+        <span class="name"><strong data-text="app14">Typing studio</strong><small data-text="summary14">Follow finger guides for different keyboards.</small></span>
         <time hidden data-created="2026-12-07T16:06:41.000Z" datetime="2026-12-21T13:08:53.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
-        <span class="name"><strong data-text="app15">Chinese typing test</strong><small dir="ltr">peterkuo.github.io/typing-test-zh/</small></span>
+        <span class="name"><strong data-text="app15">Chinese typing test</strong><small data-text="summary15">Measure Chinese characters per minute and spot errors.</small></span>
         <time hidden data-created="2026-12-15T15:48:19.000Z" datetime="2026-12-21T13:28:42.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/typing-test-en/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
-        <span class="name"><strong data-text="app16">English Typing Test</strong><small dir="ltr">peterkuo.github.io/typing-test-en/</small></span>
+        <span class="name"><strong data-text="app16">English Typing Test</strong><small data-text="summary16">Check English typing speed and find tricky keys.</small></span>
         <time hidden data-created="2026-12-16T05:39:05.000Z" datetime="2026-12-21T06:29:12.000Z"></time>
         <code dir="ltr">v009</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/stopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M17 7l2-2 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M12 10v4l3 2"/></svg>
-        <span class="name" data-version-file><strong data-text="app17">Lap stopwatch</strong><small dir="ltr">peterkuo.github.io/stopwatch/</small></span>
+        <span class="name" data-version-file><strong data-text="app17">Lap stopwatch</strong><small data-text="summary17">Record and compare lap times.</small></span>
         <time hidden data-created="2026-12-18T17:01:43.000Z" datetime="2026-12-20T18:50:19.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/simple-stopwatch/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M12 6a8 8 0 1 1 0 16 8 8 0 0 1 0-16 M10 11v6l5-3z"/></svg>
-        <span class="name" data-version-file><strong data-text="app18">Simple stopwatch</strong><small dir="ltr">peterkuo.github.io/simple-stopwatch/</small></span>
+        <span class="name" data-version-file><strong data-text="app18">Simple stopwatch</strong><small data-text="summary18">Time an activity with two big buttons.</small></span>
         <time hidden data-created="2026-12-18T17:18:53.000Z" datetime="2026-12-20T18:50:20.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/mental-math/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6 M6 3v6 M15 6h6 M4 16l5 5 M4 21l5-5 M15 18h6 M18 15h.01 M18 21h.01"/></svg>
-        <span class="name" data-version-file><strong data-text="app19">Mental math</strong><small dir="ltr">peterkuo.github.io/mental-math/</small></span>
+        <span class="name" data-version-file><strong data-text="app19">Mental math</strong><small data-text="summary19">See how many sums you can solve on the clock.</small></span>
         <time hidden data-created="2026-12-18T20:00:21.000Z" datetime="2026-12-20T18:50:22.000Z"></time>
         <code dir="ltr">v015</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/dice/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app20">Dice Cup</strong><small dir="ltr">peterkuo.github.io/dice/</small></span>
+        <span class="name" data-version-file><strong data-text="app20">Dice Cup</strong><small data-text="summary20">Shake to roll one to six dice.</small></span>
         <time hidden data-created="2026-12-19T07:40:16.000Z" datetime="2026-12-20T18:50:23.000Z"></time>
         <code dir="ltr">v013</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/drinks/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app21">Drinking Glass</strong><small dir="ltr">peterkuo.github.io/drinks/</small></span>
+        <span class="name" data-version-file><strong data-text="app21">Drinking Glass</strong><small data-text="summary21">Tilt your phone to sip a virtual drink.</small></span>
         <time hidden data-created="2026-12-19T12:31:30.000Z" datetime="2026-12-20T18:50:22.000Z"></time>
         <code dir="ltr">v012</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/counter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app22">Tally counter</strong><small dir="ltr">peterkuo.github.io/counter/</small></span>
+        <span class="name" data-version-file><strong data-text="app22">Tally counter</strong><small data-text="summary22">Tap once per person or repetition.</small></span>
         <time hidden data-created="2026-12-19T16:30:58.000Z" datetime="2026-12-20T18:50:22.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/lucky-top/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app23">Lucky Spinning Top</strong><small dir="ltr">peterkuo.github.io/lucky-top/</small></span>
+        <span class="name" data-version-file><strong data-text="app23">Lucky Spinning Top</strong><small data-text="summary23">Spin the top to reveal a wish for today.</small></span>
         <time hidden data-created="2026-12-20T16:14:22.000Z" datetime="2026-12-20T18:50:25.000Z"></time>
         <code dir="ltr">v003</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/countdown/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4m8-4v4M3 10h18M8 15h3"/></svg>
-        <span class="name" data-version-file><strong data-text="app24">Days</strong><small dir="ltr">peterkuo.github.io/countdown/</small></span>
+        <span class="name" data-version-file><strong data-text="app24">Days</strong><small data-text="summary24">See days left until an event or days since.</small></span>
         <time hidden data-created="2026-12-20T17:53:41.000Z" datetime="2026-12-21T18:26:24.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/focus-clock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" opacity=".35"/><path stroke-width="3.2" d="M12 2.5a9.5 9.5 0 0 1 4.75 17.73"/><path d="M12 8v4l3 2"/></svg>
-        <span class="name" data-version-file><strong data-text="app25">Focus Clock</strong><small dir="ltr">peterkuo.github.io/focus-clock/</small></span>
+        <span class="name" data-version-file><strong data-text="app25">Focus Clock</strong><small data-text="summary25">Alternate focus and breaks and track today’s total.</small></span>
         <time hidden data-created="2026-12-21T17:50:49.000Z" datetime="2026-12-21T17:50:49.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -271,7 +265,15 @@
       <h2 id="guide" data-text="help">Help</h2>
       <button id="close" aria-label="Close">×</button>
     </form>
+      <!-- web:check -->
+      <button id="inspect" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 1 0-2 8M20 4v6h-6"/></svg>
+        <span data-text="inspect">Check versions</span>
+      </button>
+      <!-- /web:check -->
+    <div class="info"><span>GitHub Pages</span><span id="stamp" role="status" dir="auto">2026-12-21</span></div>
     <p data-text="usage"></p>
+    <p data-text="copyHelp"></p>
     <p data-text="oldVersion"></p>
     <p data-text="sortingHelp"></p>
     <!-- web:install -->

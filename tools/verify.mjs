@@ -525,3 +525,61 @@ test('one public GoatCounter visit, isolated from private URLs and offline use',
   assert.equal(simulate(entry,false).length,0);
   assert.equal(simulate(entry,true,true).length,0);
 });
+
+test('copy is independent of navigation and offers manual copying when permission is denied',async()=>{
+  const source=read('app.js');
+  const target='https://peterkuo.github.io/focus-clock/?lang=zh-TW';
+  let copied,manual;
+  const button={},status={};
+  const ctx={URL, messages, navigator:{clipboard:{writeText:async text=>{copied=text;}}},
+    document:{createElement:()=>button,documentElement:{lang:'zh-TW'}},el:()=>status,
+    setTimeout(){},clearTimeout(){},window:{prompt:(label,url)=>{manual=[label,url];}}};
+  runInNewContext(source.slice(source.indexOf('function shareURL'),source.indexOf('const query =')),ctx);
+  const entry={querySelector:s=>s==='a'?{href:target+'&from=webApps&__launch=browser'}:{textContent:'專注鐘'}};
+  ctx.copyButton(entry);
+  await button.onclick();
+  assert.equal(copied,target);
+  assert.equal(status.textContent,'已複製連結 · 專注鐘');
+  ctx.navigator.clipboard.writeText=async()=>{throw Error('denied');};
+  await button.onclick();
+  assert.deepEqual(manual,['複製連結',target]);
+});
+
+test('each published description is localized and visible in the offline copy', () => {
+  const page = read('index.html');
+  const single = read('offline.html');
+  for (const [row,i] of [...page.matchAll(/<a class="entry [\s\S]*?<\/a>/g)].map(([s],i)=>[s,i])) {
+    const key = 'summary'+i;
+    // New rows from the sibling publisher have a category fallback until edited.
+    if (i >= 26 && !messages.en[key]) {
+      assert.match(row, /<small dir="ltr">peterkuo\.github\.io\/[\w-]+\/<\/small>/);
+      assert.ok(read('app.js').includes('detail.dataset.text = directoryCategory('));
+      continue;
+    }
+    assert.ok(row.includes('<small data-text="'+key+'">'+messages.en[key]+'</small>'));
+    assert.ok(single.includes(row));
+    for (const [lang,t] of Object.entries(messages)) {
+      assert.ok(t[key]?.trim() && t[key] !== t['app'+i] && !/github\.io/.test(t[key]),lang+' '+key);
+      if (lang !== 'en') assert.notEqual(t[key],messages.en[key]);
+      assert.ok(t.copyLink && t.copied);
+    }
+  }
+});
+
+test('task search matches common queries and keeps URL search', () => {
+  const ctx = {URL};
+  const source = read('app.js');
+  runInNewContext(source.slice(source.indexOf('const searchTerms'),source.indexOf('let copyTimer'))+
+    '\nthis.terms=searchTerms;',ctx);
+  const ids=[...read('index.html').matchAll(/<a class="entry [^"]+" href="https:\/\/peterkuo.github.io\/([\w-]+)\//g)].map(m=>m[1]);
+  const t=messages['zh-TW'];
+  const find=q=>ids.filter((id,i)=>ctx.matchesSearch([t['app'+i],t['summary'+i],ctx.terms[id],'https://peterkuo.github.io/'+id+'/'],q));
+  for (const q of ['自拍','化妝','夜拍','自拍 色溫','SELFIE','fill-light/']) assert.deepEqual(find(q),['fill-light']);
+  assert.deepEqual(find('接機'),['scrolling-text','big-text-board']);
+  assert.deepEqual(find('注音'),['typing-studio']);
+  assert.deepEqual(find('分貝'),['sound-meter']);
+  assert.deepEqual(find('找人'),['find-me']);
+  for(const q of ['碼表','碼錶']) assert.deepEqual(find(q),['stopwatch','simple-stopwatch']);
+  assert.deepEqual(find('不存在的工具'),[]);
+  assert.equal(ctx.shareURL('https://peterkuo.github.io/note-paper/?lang=zh-TW&from=webApps&__launch=browser'),'https://peterkuo.github.io/note-paper/?lang=zh-TW');
+});
