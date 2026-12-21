@@ -39,22 +39,28 @@ function directoryTextSize(read, save) {
 }
 
 // Standalone copy for each directory. No data or network dependency between sites.
+// Keys in each group are the current public URL paths, independent of language.
+const directoryGroups = {
+  timeTools: ['clock','countdown','timer','stopwatch','simple-stopwatch'],
+  mathTools: ['calculator','mental-math','counter'],
+  typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
+  writingTools: ['note-paper','scrolling-text','big-text-board'],
+  lights: ['night-light','fill-light','lightbox'],
+  measures: ['find-me','clinometer','sound-meter'],
+  music: ['tempo','tuner'],
+  fun: ['dice','drinks','lucky-top'],
+  other: []
+};
+
+function directoryCategory(id) {
+  return Object.keys(directoryGroups).find(key=>directoryGroups[key].includes(id)) || 'other';
+}
+
 function directoryView(container, prefix, defaultMode) {
   const sort = document.getElementById('sort');
   const direction = document.getElementById('direction');
   const modes = ['category','modified','created','byName','recent','favorites'];
-  const groups = {
-    timeTools: ['webClock','countdown','webTimer','webStopwatch','webSimpleStopwatch'],
-    mathTools: ['webCalculator','webMentalMath','webCounter'],
-    typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
-    writingTools: ['webNotePaper','webScrollingText','big-text-board'],
-    lights: ['webNightLight','webFillLight','webLightbox'],
-    measures: ['webFindMe','webClinometer','webSoundMeter'],
-    music: ['webTempo','webTuner'],
-    fun: ['webDice','webDrinks','LuckyTop'],
-    other: []
-  };
-  const order = Object.keys(groups);
+  const order = Object.keys(directoryGroups);
   const read = key => {
     try { return localStorage.getItem(prefix + key); } catch { return null; }
   };
@@ -73,7 +79,7 @@ function directoryView(container, prefix, defaultMode) {
 
   function decorate(item) {
     const {id,row,star} = item;
-    item.category = order.find(key=>groups[key].includes(id)) || 'other';
+    item.category = directoryCategory(id);
     if (read('star.'+id) === '1') favorites.add(id);
     const date = Number(read('visit.'+id));
     if (Number.isFinite(date) && date>0 && date<=Date.now()) visits.set(id,date);

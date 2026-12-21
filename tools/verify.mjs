@@ -74,6 +74,37 @@ test('25 public destinations are unique and equally accessible offline', () => {
   }
   assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length,19);
 });
+test('each current public path belongs to exactly one named category', () => {
+  const {directoryGroups, directoryCategory} = runInNewContext(
+    read('directory-view.js')+'\n({directoryGroups,directoryCategory})');
+  const paths = [...read('index.html').matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)]
+    .map(([,url])=>new URL(url).pathname.split('/')[1]);
+  const grouped = Object.values(directoryGroups).flat();
+  assert.deepEqual(grouped.sort(),paths.sort(),'Update categories when adding or renaming a site');
+  for (const id of paths) {
+    const key = directoryCategory(id);
+    assert.notEqual(key,'other',id);
+    for (const t of Object.values(messages)) assert.ok(t[key]?.trim(),key);
+  }
+  assert.equal(directoryCategory('unknown-future-site'),'other');
+});
+
+test('directory and app names use localized labels without project prefixes', () => {
+  const html = read('index.html');
+  assert.doesNotMatch(html.match(/<header>[\s\S]*?<\/header>/)[0],/webApps/i);
+  assert.ok(html.includes('<title>'+messages.en.directory+'</title>'));
+  const labels = [...html.matchAll(/<strong data-text="(app\d+)">([^<]+)<\/strong>/g)];
+  assert.equal(labels.length,25);
+  labels.forEach(([,key,initial],i)=>{
+    assert.equal(key,'app'+i);
+    assert.equal(initial,messages.en[key]);
+    for (const [lang,t] of Object.entries(messages)) {
+      assert.ok(t[key]?.trim(),lang+' '+key);
+      assert.doesNotMatch(t[key].trim(),/^web/i,lang+' '+key);
+    }
+  });
+});
+
 test('directory text size uses the device default, remembers choices and resets', () => {
   const source = read('directory-view.js');
   const ids = ['smallerText','defaultText','largerText'];

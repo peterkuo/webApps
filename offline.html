@@ -6,7 +6,7 @@
   <meta name="author" content="TaiOne">
   <meta name="theme-color" content="#f3f6f3">
   <meta name="description" content="Open a clock, calculator, timer, notepad, metronome and more in your browser. Search 25 web apps for phones, tablets and desktops.">
-  <title>webApps · App directory</title>
+  <title>App directory</title>
   <meta name="apple-mobile-web-app-title" content="App directory">
   <meta name="application-name" content="App directory">
   <meta name="robots" content="noindex">
@@ -28,7 +28,6 @@ button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid #138970;outline-offset:2px}
 header,.heading,.tools,button,label,form,.info,#offline{display:flex;align-items:center;gap:10px}
-header b{font-weight:720;font-size:19px;letter-spacing:-.04em}
 #version{font-size:12px;color:var(--muted);margin-inline-end:auto}
 select,button,label,#offline{min-height:46px;border:1px solid #d3dfd8;border-radius:13px;background:#fff;padding:8px 14px;font-weight:600;font-size:14px;justify-content:center}
 select{width:min(37vw,160px);padding:7px}
@@ -115,7 +114,7 @@ pre{white-space:pre-wrap;font-size:12px}
  .entry .tile{width:36px;height:36px;padding:8px;border-radius:11px}
 }
 @media(max-width:360px){
- header{gap:5px}header b{font-size:16px}header svg{width:20px}
+ header{gap:5px}header svg{width:20px}
  #language{max-width:32vw}
  .entry{gap:4px 6px}
  .entry .tile,.entry .arrow{display:none}
@@ -171,7 +170,6 @@ dialog :is(small,pre){font-size:var(--detail-size)}
 }
 @media(max-width:385px){
  header svg{display:none}
- header b{font-size:16px}
  #language{max-width:38vw}
 }
 
@@ -199,7 +197,7 @@ dialog :is(small,pre){font-size:var(--detail-size)}
   <main>
     <header>
       <svg width="24" height="24" viewBox="0 0 20 20" fill="#136957" aria-hidden="true"><rect width="8" height="8" rx="2"/><rect x="12" y="12" width="8" height="8" rx="2"/><rect y="12" width="8" height="8" rx="2"/><circle cx="16" cy="4" r="4" fill="#dc8b3f"/></svg>
-      <b dir="ltr">webApps</b><small id="version" dir="ltr"></small>
+      <small id="version" dir="ltr"></small>
       <select id="language" aria-label="Language"></select>
       <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
     </header>
@@ -439,7 +437,7 @@ SOFTWARE.</pre></details>
     </footer>
   </dialog>
 <script>
-const RELEASE = 'v059';
+const RELEASE = 'v060';
 </script>
 <script>
 'use strict';
@@ -2094,22 +2092,28 @@ function directoryTextSize(read, save) {
 }
 
 // Standalone copy for each directory. No data or network dependency between sites.
+// Keys in each group are the current public URL paths, independent of language.
+const directoryGroups = {
+  timeTools: ['clock','countdown','timer','stopwatch','simple-stopwatch'],
+  mathTools: ['calculator','mental-math','counter'],
+  typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
+  writingTools: ['note-paper','scrolling-text','big-text-board'],
+  lights: ['night-light','fill-light','lightbox'],
+  measures: ['find-me','clinometer','sound-meter'],
+  music: ['tempo','tuner'],
+  fun: ['dice','drinks','lucky-top'],
+  other: []
+};
+
+function directoryCategory(id) {
+  return Object.keys(directoryGroups).find(key=>directoryGroups[key].includes(id)) || 'other';
+}
+
 function directoryView(container, prefix, defaultMode) {
   const sort = document.getElementById('sort');
   const direction = document.getElementById('direction');
   const modes = ['category','modified','created','byName','recent','favorites'];
-  const groups = {
-    timeTools: ['webClock','countdown','webTimer','webStopwatch','webSimpleStopwatch'],
-    mathTools: ['webCalculator','webMentalMath','webCounter'],
-    typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
-    writingTools: ['webNotePaper','webScrollingText','big-text-board'],
-    lights: ['webNightLight','webFillLight','webLightbox'],
-    measures: ['webFindMe','webClinometer','webSoundMeter'],
-    music: ['webTempo','webTuner'],
-    fun: ['webDice','webDrinks','LuckyTop'],
-    other: []
-  };
-  const order = Object.keys(groups);
+  const order = Object.keys(directoryGroups);
   const read = key => {
     try { return localStorage.getItem(prefix + key); } catch { return null; }
   };
@@ -2128,7 +2132,7 @@ function directoryView(container, prefix, defaultMode) {
 
   function decorate(item) {
     const {id,row,star} = item;
-    item.category = order.find(key=>groups[key].includes(id)) || 'other';
+    item.category = directoryCategory(id);
     if (read('star.'+id) === '1') favorites.add(id);
     const date = Number(read('visit.'+id));
     if (Number.isFinite(date) && date>0 && date<=Date.now()) visits.set(id,date);
