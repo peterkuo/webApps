@@ -56,6 +56,57 @@ function directoryCategory(id) {
   return Object.keys(directoryGroups).find(key=>directoryGroups[key].includes(id)) || 'other';
 }
 
+// Keep text outside anchors. Touch still has the whole card as a tap target.
+function tapToOpen(box,link) {
+  box.addEventListener('click',event=>{
+    if (event.pointerType==='touch' && !event.defaultPrevented &&
+        !event.target.closest('a,button') && window.getSelection()?.isCollapsed) link.click();
+  });
+}
+
+// A mouse drag starting on the icon or in the gutter has no native text caret.
+// Anchor that drag at the nearest text edge. Leave native text and touch alone.
+function selectFromEdges(box,first,last,secondLine) {
+  let dragged=false;
+  box.addEventListener('click',event=>{
+    if (dragged && event.detail && event.pointerType!=='touch') event.preventDefault();
+    dragged=false;
+  },true);
+  box.addEventListener('pointerdown',event=>{
+    dragged=false;
+    if (event.pointerType!=='mouse' || event.button!==0 || event.target.closest('button')) return;
+    const x=event.clientX;
+    const y=event.clientY;
+    const start=secondLine && y>=secondLine.getBoundingClientRect().top ? secondLine : first;
+    const rect=start.getBoundingClientRect();
+    const tail=last?.getBoundingClientRect();
+    const rtl=getComputedStyle(first).direction==='rtl';
+    const reverse=tail && y>=tail.top && y<=tail.bottom && (rtl ? x<tail.left : x>tail.right);
+    if (!reverse && (rtl ? x<=rect.right : x>=rect.left)) return;
+    const anchor=reverse ? last.lastChild : start.firstChild;
+    const offset=reverse ? anchor.length : 0;
+    function move(e) {
+      if (!(e.buttons&1)) return stop();
+      if (!dragged && Math.hypot(e.clientX-event.clientX,e.clientY-event.clientY)<4) return;
+      dragged=true;
+      const caret=document.caretPositionFromPoint?.(e.clientX,e.clientY);
+      const range=caret ? null : document.caretRangeFromPoint?.(e.clientX,e.clientY);
+      const node=caret?.offsetNode ?? range?.startContainer;
+      if (node) window.getSelection().setBaseAndExtent(anchor,offset,node,caret?.offset ?? range.startOffset);
+    }
+    function stop() {
+      window.removeEventListener('pointermove',move);
+      window.removeEventListener('pointerup',stop);
+      window.removeEventListener('pointercancel',stop);
+      window.removeEventListener('blur',stop);
+    }
+    window.addEventListener('pointermove',move);
+    window.addEventListener('pointerup',stop);
+    window.addEventListener('pointercancel',stop);
+    window.addEventListener('blur',stop);
+  });
+}
+
 // Keep native link menus, but let a drag select text instead of moving the URL.
 function selectableLink(link) {
   link.draggable = false;

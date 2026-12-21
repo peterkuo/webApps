@@ -2,12 +2,12 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 25 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap a row to open its public GitHub Pages site. The directory and all destination links work independently of the developer’s computer.
+Search 25 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Use the icon or arrow to open a tool. On touchscreens, tap the row. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
 - Search by name, category or URL. Choose your language in the header or follow a link such as [繁體中文](https://peterkuo.github.io/webApps/?lang=zh-TW). Automatic mode follows the primary browser language and falls back to English.
-- Drag across a name, URL or version to select it, then press **Ctrl+C** or **⌘C** to copy. Click a link or focus it and press Enter to open the app.
+- Drag across a name, URL or version to select it, then press **Ctrl+C** or **⌘C** to copy. Drag from the space before a name or across columns to copy more. Focus the icon and press Enter to open the app.
 - **Check versions** reads published files without installing any app. The initial labels are a dated snapshot. A leading # identifies content on sites without version numbers. An em dash indicates a failed check. A previously cached app on your device may have an older version.
 - The website and Home Screen directory automatically check for new listings on opening, returning to the foreground and reconnecting. An update keeps the current search and language. When offline, you can still browse the last complete copy. Use **? → Check for updates and install** for an immediate check. Links pass the current directory language to tools that support language URLs. Updating the directory never installs updates for the tools it lists.
 - **Updating a tool** depends on how you open it. Online browser tabs check automatically on open or reload. In an installed app, use **? → Check for updates and install** in that tool, then reopen it. A Home Screen shortcut that opens in a regular tab follows the browser rule. Downloaded HTML files stay at their saved version until you download a new copy.

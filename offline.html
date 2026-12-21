@@ -60,6 +60,9 @@ nav{display:flex;flex-direction:column}
 .star{min-width:44px;min-height:48px;font:24px/1 system-ui;padding:0;border:0;background:transparent;color:#65796f;margin-inline-start:4px}
 .star[aria-pressed=true]{color:#a35e09}
 .entry{flex:1;min-width:0;padding-block:12px;padding-inline:0 16px;text-decoration:none;display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr) auto auto;align-items:center;gap:6px 12px;border-radius:12px}
+.entry .iconLink,.entry .arrowLink{display:grid;place-items:center;border-radius:10px}
+.entry .arrowLink{grid-row:1;grid-column:5;padding:12px;margin:-12px}
+.entry :is(strong,small,code,time){cursor:text}
 .entry .tile{width:42px;height:42px;border-radius:13px;padding:9px;stroke-width:1.65}
 .forest .tile{color:#196951;background:#def1e8}
 .rust .tile{color:#ab4a2c;background:#ffeadf}
@@ -71,7 +74,7 @@ nav{display:flex;flex-direction:column}
 .name strong{font-size:17px;line-height:1.3;overflow-wrap:anywhere}
 .name small{font-size:13px;line-height:1.4;color:var(--muted);overflow-wrap:anywhere}
 .entry code{grid-column:4;grid-row:1;font:500 13px/1.5 ui-monospace,Consolas,monospace;color:#3b6457}
-.entry .arrow{grid-column:5;grid-row:1;width:16px;height:18px;color:var(--green)}
+.entry .arrow{width:16px;height:18px;color:var(--green)}
 .entry time{grid-column:2;grid-row:2;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 .entry.failed code{color:#9e4218}
 .entry:active{background:#f2faf6}
@@ -91,12 +94,12 @@ footer{padding-top:16px;margin-top:20px;border-top:1px solid var(--line)}
 pre{white-space:pre-wrap;font-size:12px}
 @media(max-width:1100px){
  .entry{grid-template-columns:auto minmax(0,1fr) auto auto;padding-block:12px;gap:3px 8px}
- .entry .tile{grid-row:1/3}
+ .entry .iconLink,.entry>.tile{grid-row:1/3}
  .name strong{min-width:0}
  .name small,.entry time{grid-column:2/-1;grid-row:2}
  .entry:has(time:not([hidden])) small{display:none}
  .entry code{grid-column:3}
- .entry .arrow{grid-column:4}
+ .entry .arrowLink,.entry>.arrow{grid-column:4}
 }
 @media(max-width:960px){
  body{padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
@@ -118,10 +121,10 @@ pre{white-space:pre-wrap;font-size:12px}
  header{gap:5px}header svg{width:20px}
  #language{max-width:32vw}
  .entry{gap:4px 6px}
- .entry .tile,.entry .arrow{display:none}
- .entry{grid-template-columns:minmax(0,1fr) auto}
- .name small,.entry time{grid-column:1/-1}
- .entry code{grid-column:2}
+ .entry .arrowLink,.entry>.arrow{display:none}
+ .entry{grid-template-columns:auto minmax(0,1fr) auto}
+ .name small,.entry time{grid-column:2/-1}
+ .entry code{grid-column:3}
  #sort{padding-inline:4px}
 }
 
@@ -164,10 +167,10 @@ dialog :is(small,pre){font-size:var(--detail-size)}
  #language{flex:0 1 auto}
 }
 @media(max-width:430px){
- :is([data-text-size="3"],[data-text-size="4"]) .entry{grid-template-columns:minmax(0,1fr) auto}
- :is([data-text-size="3"],[data-text-size="4"]) .entry :is(.tile,.arrow){display:none}
- :is([data-text-size="3"],[data-text-size="4"]) .entry :is(small,time){grid-column:1/-1}
- :is([data-text-size="3"],[data-text-size="4"]) .entry code{grid-column:2;max-width:6ch}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry{grid-template-columns:auto minmax(0,1fr) auto}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry .arrowLink,.entry>.arrow{display:none}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry :is(small,time){grid-column:2/-1}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry code{grid-column:3;max-width:6ch}
 }
 @media(max-width:385px){
  header svg{display:none}
@@ -247,8 +250,8 @@ dialog :is(small,pre){font-size:var(--detail-size)}
       <a class="entry gold" href="https://peterkuo.github.io/note-paper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
         <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small dir="ltr">peterkuo.github.io/note-paper/</small></span>
-        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-21T13:25:13.000Z"></time>
-        <code dir="ltr">v017</code>
+        <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-21T13:56:13.000Z"></time>
+        <code dir="ltr">v018</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/scrolling-text/">
@@ -438,7 +441,7 @@ SOFTWARE.</pre></details>
     </footer>
   </dialog>
 <script>
-const RELEASE = 'v068';
+const RELEASE = 'v069';
 </script>
 <script>
 'use strict';
@@ -530,7 +533,7 @@ const messages = {
     "app0": "時鐘",
     "app1": "計時器",
     "app2": "計算機",
-    "app3": "手寫便箋",
+    "app3": "便條紙",
     "app4": "跑馬燈",
     "app5": "小夜燈",
     "app6": "補光燈",
@@ -2110,6 +2113,57 @@ function directoryCategory(id) {
   return Object.keys(directoryGroups).find(key=>directoryGroups[key].includes(id)) || 'other';
 }
 
+// Keep text outside anchors. Touch still has the whole card as a tap target.
+function tapToOpen(box,link) {
+  box.addEventListener('click',event=>{
+    if (event.pointerType==='touch' && !event.defaultPrevented &&
+        !event.target.closest('a,button') && window.getSelection()?.isCollapsed) link.click();
+  });
+}
+
+// A mouse drag starting on the icon or in the gutter has no native text caret.
+// Anchor that drag at the nearest text edge. Leave native text and touch alone.
+function selectFromEdges(box,first,last,secondLine) {
+  let dragged=false;
+  box.addEventListener('click',event=>{
+    if (dragged && event.detail && event.pointerType!=='touch') event.preventDefault();
+    dragged=false;
+  },true);
+  box.addEventListener('pointerdown',event=>{
+    dragged=false;
+    if (event.pointerType!=='mouse' || event.button!==0 || event.target.closest('button')) return;
+    const x=event.clientX;
+    const y=event.clientY;
+    const start=secondLine && y>=secondLine.getBoundingClientRect().top ? secondLine : first;
+    const rect=start.getBoundingClientRect();
+    const tail=last?.getBoundingClientRect();
+    const rtl=getComputedStyle(first).direction==='rtl';
+    const reverse=tail && y>=tail.top && y<=tail.bottom && (rtl ? x<tail.left : x>tail.right);
+    if (!reverse && (rtl ? x<=rect.right : x>=rect.left)) return;
+    const anchor=reverse ? last.lastChild : start.firstChild;
+    const offset=reverse ? anchor.length : 0;
+    function move(e) {
+      if (!(e.buttons&1)) return stop();
+      if (!dragged && Math.hypot(e.clientX-event.clientX,e.clientY-event.clientY)<4) return;
+      dragged=true;
+      const caret=document.caretPositionFromPoint?.(e.clientX,e.clientY);
+      const range=caret ? null : document.caretRangeFromPoint?.(e.clientX,e.clientY);
+      const node=caret?.offsetNode ?? range?.startContainer;
+      if (node) window.getSelection().setBaseAndExtent(anchor,offset,node,caret?.offset ?? range.startOffset);
+    }
+    function stop() {
+      window.removeEventListener('pointermove',move);
+      window.removeEventListener('pointerup',stop);
+      window.removeEventListener('pointercancel',stop);
+      window.removeEventListener('blur',stop);
+    }
+    window.addEventListener('pointermove',move);
+    window.addEventListener('pointerup',stop);
+    window.addEventListener('pointercancel',stop);
+    window.addEventListener('blur',stop);
+  });
+}
+
 // Keep native link menus, but let a drag select text instead of moving the URL.
 function selectableLink(link) {
   link.draggable = false;
@@ -2275,7 +2329,25 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const query = el('query');
-const entries = [...document.querySelectorAll('.entry')];
+// Keep static links in the source for offline packaging and catalogue updates.
+// Enhance them into ordinary text between two native navigation targets.
+const entries = [...document.querySelectorAll('a.entry')].map((link,i)=>{
+  const entry=document.createElement('div');
+  entry.className=link.className;
+  link.replaceWith(entry);
+  link.className='iconLink';
+  const arrow=link.cloneNode(false);
+  arrow.className='arrowLink';
+  arrow.tabIndex=-1;
+  arrow.append(link.querySelector('.arrow'));
+  entry.append(link,link.querySelector('.name'),link.querySelector('time'),link.querySelector('code'),arrow);
+  const name=entry.querySelector('strong');
+  name.id='tool-'+i;
+  for (const target of [link,arrow]) target.setAttribute('aria-labelledby',name.id);
+  selectFromEdges(entry,name,entry.querySelector('code'));
+  tapToOpen(entry,link);
+  return entry;
+});
 for (const link of document.links) selectableLink(link);
 
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
@@ -2287,13 +2359,13 @@ view.setItems(entries.map((entry,i) => {
   star.type = 'button';
   const date = entry.querySelector('time');
   const name = () => entry.querySelector('strong').textContent;
-  const id = new URL(entry.href).pathname.split('/')[1];
+  const id = new URL(entry.querySelector('a').href).pathname.split('/')[1];
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry);
   return {row,star,id,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
-  const text = [item.name(),messages.en['app'+item.i],item.entry.href,group,item.entry.querySelector('code').textContent];
+  const text = [item.name(),messages.en['app'+item.i],item.entry.querySelector('a').href,group,item.entry.querySelector('code').textContent];
   return text.join(' ').toLowerCase().includes(query.value.trim().toLowerCase());
 });
 
@@ -2320,9 +2392,9 @@ function translate() {
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
   for (const entry of entries) {
-    const link = new URL(entry.href);
+    const link = new URL(entry.querySelector('a').href);
     link.searchParams.set('lang',code);
-    entry.setAttribute('href',link.href);
+    for (const target of entry.querySelectorAll('a')) target.setAttribute('href',link.href);
   }
   view.translate(code,t);
   filter();

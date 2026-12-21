@@ -105,6 +105,38 @@ test('directory and app names use localized labels without project prefixes', ()
   });
 });
 
+test('mouse drags from the gutter or icon select from the name and never open the link',()=>{
+  const handlers={}, events={}, text={}, end={};
+  const box={addEventListener:(type,fn)=>handlers[type]=fn};
+  const last={lastChild:{length:4},getBoundingClientRect:()=>({left:200,right:235,top:0,bottom:20})};
+  const first={firstChild:text,getBoundingClientRect:()=>({left:55,right:180})};
+  let selected,prevented=false;
+  const window={addEventListener:(type,fn)=>events[type]=fn,removeEventListener:type=>delete events[type],
+    getSelection:()=>({setBaseAndExtent:(...args)=>selected=args})};
+  runInNewContext(read('directory-view.js')+'\nselectFromEdges(box,first,last)',{
+    box,first,last,window,getComputedStyle:()=>({direction:'ltr'}),
+    document:{caretPositionFromPoint:()=>({offsetNode:end,offset:7})}
+  });
+  const mouse={target:{closest:()=>null},pointerType:'mouse',button:0,buttons:1,clientY:10};
+  for(const clientX of [20,50]){
+    prevented=false;
+    handlers.pointerdown({...mouse,clientX});
+    events.pointermove({...mouse,clientX:220});
+    events.pointerup();
+    assert.deepEqual(selected,[text,0,end,7]);
+    handlers.click({detail:1,preventDefault:()=>prevented=true});
+    assert.ok(prevented);
+    assert.deepEqual(Object.keys(events),[]);
+  }
+  handlers.pointerdown({...mouse,clientX:245});
+  events.pointermove({...mouse,clientX:60});
+  events.pointerup();
+  assert.deepEqual(selected,[last.lastChild,4,end,7]);
+  handlers.pointerdown({...mouse,clientX:80});
+  handlers.pointerdown({...mouse,clientX:12,pointerType:'touch'});
+  assert.deepEqual(Object.keys(events),[]);
+});
+
 test('selecting link text prevents navigation, normal clicks and Enter still work', () => {
   let click, selection;
   const link = {addEventListener(type,fn){ if (type==='click') click=fn; }};
@@ -355,8 +387,9 @@ test('directory snapshots and live checks show at least three digits for integer
       };
       if(hasFile&&raw.includes('.'))continue;
       assert.equal(await context.publishedVersion({
-        href:'https://peterkuo.github.io/'+id+'/?lang=zh-TW',
+
         querySelector(selector){
+          if (selector==='a') return {href:'https://peterkuo.github.io/'+id+'/?lang=zh-TW'};
           assert.equal(selector,'[data-version-file]');
           return id==='LuckyTop' ? {} : null;
         }

@@ -11,7 +11,25 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const query = el('query');
-const entries = [...document.querySelectorAll('.entry')];
+// Keep static links in the source for offline packaging and catalogue updates.
+// Enhance them into ordinary text between two native navigation targets.
+const entries = [...document.querySelectorAll('a.entry')].map((link,i)=>{
+  const entry=document.createElement('div');
+  entry.className=link.className;
+  link.replaceWith(entry);
+  link.className='iconLink';
+  const arrow=link.cloneNode(false);
+  arrow.className='arrowLink';
+  arrow.tabIndex=-1;
+  arrow.append(link.querySelector('.arrow'));
+  entry.append(link,link.querySelector('.name'),link.querySelector('time'),link.querySelector('code'),arrow);
+  const name=entry.querySelector('strong');
+  name.id='tool-'+i;
+  for (const target of [link,arrow]) target.setAttribute('aria-labelledby',name.id);
+  selectFromEdges(entry,name,entry.querySelector('code'));
+  tapToOpen(entry,link);
+  return entry;
+});
 for (const link of document.links) selectableLink(link);
 
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
@@ -23,13 +41,13 @@ view.setItems(entries.map((entry,i) => {
   star.type = 'button';
   const date = entry.querySelector('time');
   const name = () => entry.querySelector('strong').textContent;
-  const id = new URL(entry.href).pathname.split('/')[1];
+  const id = new URL(entry.querySelector('a').href).pathname.split('/')[1];
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry);
   return {row,star,id,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
-  const text = [item.name(),messages.en['app'+item.i],item.entry.href,group,item.entry.querySelector('code').textContent];
+  const text = [item.name(),messages.en['app'+item.i],item.entry.querySelector('a').href,group,item.entry.querySelector('code').textContent];
   return text.join(' ').toLowerCase().includes(query.value.trim().toLowerCase());
 });
 
@@ -56,9 +74,9 @@ function translate() {
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
   for (const entry of entries) {
-    const link = new URL(entry.href);
+    const link = new URL(entry.querySelector('a').href);
     link.searchParams.set('lang',code);
-    entry.setAttribute('href',link.href);
+    for (const target of entry.querySelectorAll('a')) target.setAttribute('href',link.href);
   }
   view.translate(code,t);
   filter();
