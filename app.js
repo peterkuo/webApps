@@ -29,7 +29,7 @@ const searchTerms = {
   "typing-test-zh": "中打 中文輸入 中文输入 typing Chinese CPM",
   "typing-test-en": "英打 英文輸入 英文输入 typing English WPM",
   "stopwatch": "碼表 秒錶 秒表 碼錶 跑步 分段 计时 码表 laps split stopwatch",
-  "simple-stopwatch": "碼表 秒錶 秒表 碼錶 長輩 简单 码表 stopwatch",
+  "simple-stopwatch": "簡易碼錶 簡易碼表 極簡碼錶 碼表 秒錶 秒表 碼錶 長輩 简单 码表 stopwatch",
   "mental-math": "數學 算術 口算 数学 算术 arithmetic math quiz",
   "dice": "骰子 色子 骰寶 桌遊 桌游 roll dice",
   "drinks": "喝水 珍奶 奶茶 啤酒 飲料 饮料 bubble tea beer",

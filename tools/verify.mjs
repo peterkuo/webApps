@@ -582,6 +582,9 @@ test('task search matches common queries and keeps URL search', () => {
   assert.deepEqual(find('注音'),['typing-studio']);
   assert.deepEqual(find('分貝'),['sound-meter']);
   assert.deepEqual(find('找人'),['find-me']);
+  assert.equal(t.app18,'極簡碼表');
+  assert.equal(t.summary18,'兩個大按鍵，計時就這麼簡單。');
+  for(const q of ['極簡碼表','極簡碼錶','簡易碼錶','簡易碼表','兩個大按鍵']) assert.deepEqual(find(q),['simple-stopwatch']);
   for(const q of ['碼表','碼錶']) assert.deepEqual(find(q),['stopwatch','simple-stopwatch']);
   assert.deepEqual(find('不存在的工具'),[]);
   assert.equal(ctx.shareURL('https://peterkuo.github.io/note-paper/?lang=zh-TW&from=webApps&__launch=browser'),'https://peterkuo.github.io/note-paper/?lang=zh-TW');
