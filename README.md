@@ -48,7 +48,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Drinking Glass](https://peterkuo.github.io/drinks/) | [drinks](https://github.com/peterkuo/drinks) |
 | [Tally counter](https://peterkuo.github.io/counter/) | [counter](https://github.com/peterkuo/counter) |
 | [Lucky Spinning Top](https://peterkuo.github.io/lucky-top/) | [lucky-top](https://github.com/peterkuo/lucky-top) |
-| [Countdown](https://peterkuo.github.io/countdown/) | [countdown](https://github.com/peterkuo/countdown) |
+| [Days](https://peterkuo.github.io/countdown/) | [countdown](https://github.com/peterkuo/countdown) |
 | [Focus Clock](https://peterkuo.github.io/focus-clock/) | [focus-clock](https://github.com/peterkuo/focus-clock) |
 
 ## Development

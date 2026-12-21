@@ -74,7 +74,7 @@ const messages = {
     "defaultText": "Restore default text size",
     "largerText": "Increase text size",
     "app23": "Lucky Spinning Top",
-    "app24": "Countdown",
+    "app24": "Days",
     "app25": "Focus Clock"
   },
   "zh-TW": {
@@ -150,7 +150,7 @@ const messages = {
     "defaultText": "恢復預設字級",
     "largerText": "放大字級",
     "app23": "幸運陀螺",
-    "app24": "倒數日",
+    "app24": "日子",
     "app25": "專注鐘"
   },
   "zh-CN": {
@@ -226,7 +226,7 @@ const messages = {
     "defaultText": "恢复默认字号",
     "largerText": "放大字号",
     "app23": "幸运陀螺",
-    "app24": "倒数日",
+    "app24": "日子",
     "app25": "专注钟"
   },
   "ja": {
