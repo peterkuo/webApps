@@ -38,7 +38,8 @@ const searchTerms = {
   "lucky-top": "抽籤 運氣 運勢 抽签 运气 祝福 fortune luck",
   "countdown": "倒數日 紀念日 倒數 生日 倒计时 纪念日 countdown days anniversary birthday",
   "focus-clock": "讀書 番茄鐘 番茄工作法 白噪音 环境音 番茄钟 專心 pomodoro study focus",
-  "xiangqi": "象棋 中國象棋 中国象棋 殘局 残局 棋譜 棋谱 紅方 黑方 電腦 AI xiangqi chinese chess endgame pgn fen シャンチー 중국장기 cờ tướng หมากรุกจีน"
+  "xiangqi": "象棋 中國象棋 中国象棋 殘局 残局 棋譜 棋谱 紅方 黑方 電腦 AI xiangqi chinese chess endgame pgn fen シャンチー 중국장기 cờ tướng หมากรุกจีน",
+  "xiangqi-master": "象棋大師 象棋大师 特級大師 特级大师 人類天花板 人类天花板 中國象棋 中国象棋 殘局 残局 棋譜 棋谱 GPL WASM NNUE Pikafish xiangqi master grandmaster chinese chess endgame pgn fen シャンチーマスター 중국장기 마스터 cờ tướng đại sư เซียนหมากรุกจีน"
 };
 
 function matchesSearch(fields, query) {

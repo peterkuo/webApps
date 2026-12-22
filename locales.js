@@ -117,7 +117,9 @@ const messages = {
     "pastEmpty": "No earlier versions available.",
     "pastUnavailable": "Connect to the internet and reopen version history to retry.",
     "app27": "Xiangqi",
-    "summary27": "Play Chinese Chess offline against a 6-level AI with move evaluation and endgame setup."
+    "summary27": "Play Chinese Chess offline against a 6-level AI with move evaluation and endgame setup.",
+    "app28": "Xiangqi Master",
+    "summary28": "Grandmaster-strength offline Chinese Chess benchmarked against the human ceiling (WASM + CC0 NNUE, GPL-3.0)."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -235,7 +237,9 @@ const messages = {
     "pastEmpty": "目前沒有可用的舊版。",
     "pastUnavailable": "無法載入。請確認網路連線後重新展開歷史版本。",
     "app27": "象棋",
-    "summary27": "離線與六級電腦下中國象棋，支援勝率評估、擺殘局與分享殘譜。"
+    "summary27": "離線與六級電腦下中國象棋，支援勝率評估、擺殘局與分享殘譜。",
+    "app28": "象棋大師",
+    "summary28": "對標人類天花板的特級大師級離線中國象棋（WASM + CC0 NNUE，GPL-3.0 授權）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -353,7 +357,9 @@ const messages = {
     "pastEmpty": "暂无可用的旧版。",
     "pastUnavailable": "加载失败。请联网后重新展开历史版本。",
     "app27": "象棋",
-    "summary27": "离线与六级电脑下中国象棋，支持胜率评估、摆残局与分享残谱。"
+    "summary27": "离线与六级电脑下中国象棋，支持胜率评估、摆残局与分享残谱。",
+    "app28": "象棋大师",
+    "summary28": "对标人类天花板的特级大师级离线中国象棋（WASM + CC0 NNUE，GPL-3.0 授权）。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -471,7 +477,9 @@ const messages = {
     "pastEmpty": "利用できる旧版はありません。",
     "pastUnavailable": "接続を確認して履歴を開き直してください。",
     "app27": "シャンチー",
-    "summary27": "オフラインで6段階AIとシャンチー対局。評価値表示と終盤配置に対応。"
+    "summary27": "オフラインで6段階AIとシャンチー対局。評価値表示と終盤配置に対応。",
+    "app28": "シャンチーマスター",
+    "summary28": "人類最強クラスに匹敵するオフライン中国将棋（WASM + CC0 NNUE、GPL-3.0）。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -589,7 +597,9 @@ const messages = {
     "pastEmpty": "사용 가능한 이전 버전이 없습니다.",
     "pastUnavailable": "인터넷 연결을 확인하고 버전 기록을 다시 여세요.",
     "app27": "중국장기",
-    "summary27": "오프라인에서 6단계 AI와 중국장기를 두고, 승률 평가와 잔국 배치를 지원합니다."
+    "summary27": "오프라인에서 6단계 AI와 중국장기를 두고, 승률 평가와 잔국 배치를 지원합니다.",
+    "app28": "중국장기 마스터",
+    "summary28": "인간 최고 수준에 필적하는 오프라인 중국장기(WASM + CC0 NNUE, GPL-3.0)."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -707,7 +717,9 @@ const messages = {
     "pastEmpty": "No hay versiones anteriores disponibles.",
     "pastUnavailable": "Comprueba la conexión y vuelve a abrir el historial.",
     "app27": "Ajedrez chino",
-    "summary27": "Juega ajedrez chino sin conexión contra una IA de 6 niveles con evaluación y finales."
+    "summary27": "Juega ajedrez chino sin conexión contra una IA de 6 niveles con evaluación y finales.",
+    "app28": "Maestro de ajedrez chino",
+    "summary28": "Ajedrez chino sin conexión a nivel gran maestro frente al techo humano (WASM + CC0 NNUE, GPL-3.0)."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -825,7 +837,9 @@ const messages = {
     "pastEmpty": "Não há versões anteriores disponíveis.",
     "pastUnavailable": "Confira a conexão e abra o histórico novamente.",
     "app27": "Xadrez chinês",
-    "summary27": "Jogue xadrez chinês offline contra uma IA de 6 níveis com avaliação e finais."
+    "summary27": "Jogue xadrez chinês offline contra uma IA de 6 níveis com avaliação e finais.",
+    "app28": "Mestre de xadrez chinês",
+    "summary28": "Xadrez chinês offline em nível grande mestre comparado ao teto humano (WASM + CC0 NNUE, GPL-3.0)."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -943,7 +957,9 @@ const messages = {
     "pastEmpty": "Aucune version antérieure disponible.",
     "pastUnavailable": "Vérifiez votre connexion et rouvrez l’historique.",
     "app27": "Échecs chinois",
-    "summary27": "Jouez aux échecs chinois hors ligne contre une IA à 6 niveaux avec évaluation et finales."
+    "summary27": "Jouez aux échecs chinois hors ligne contre une IA à 6 niveaux avec évaluation et finales.",
+    "app28": "Maître d’échecs chinois",
+    "summary28": "Échecs chinois hors ligne de niveau grand maître face au sommet humain (WASM + CC0 NNUE, GPL-3.0)."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1061,7 +1077,9 @@ const messages = {
     "pastEmpty": "Keine älteren Versionen verfügbar.",
     "pastUnavailable": "Prüfe die Internetverbindung und öffne den Versionsverlauf erneut.",
     "app27": "Chinesisches Schach",
-    "summary27": "Spiele Chinesisches Schach offline gegen eine 6-stufige KI mit Bewertung und Endspielen."
+    "summary27": "Spiele Chinesisches Schach offline gegen eine 6-stufige KI mit Bewertung und Endspielen.",
+    "app28": "Chinesisches Schach Meister",
+    "summary28": "Offline-Xiangqi auf Großmeisterniveau am menschlichen Limit (WASM + CC0 NNUE, GPL-3.0)."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1179,7 +1197,9 @@ const messages = {
     "pastEmpty": "Nessuna versione precedente disponibile.",
     "pastUnavailable": "Controlla la connessione e riapri la cronologia.",
     "app27": "Scacchi cinesi",
-    "summary27": "Gioca a scacchi cinesi offline contro un’IA a 6 livelli con valutazione e finali."
+    "summary27": "Gioca a scacchi cinesi offline contro un’IA a 6 livelli con valutazione e finali.",
+    "app28": "Maestro di scacchi cinesi",
+    "summary28": "Scacchi cinesi offline a livello grande maestro al vertice umano (WASM + CC0 NNUE, GPL-3.0)."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1297,7 +1317,9 @@ const messages = {
     "pastEmpty": "Нет доступных предыдущих версий.",
     "pastUnavailable": "Проверьте подключение и снова откройте историю версий.",
     "app27": "Сянци",
-    "summary27": "Играйте в сянци офлайн против ИИ с 6 уровнями, оценкой ходов и эндшпилями."
+    "summary27": "Играйте в сянци офлайн против ИИ с 6 уровнями, оценкой ходов и эндшпилями.",
+    "app28": "Мастер сянци",
+    "summary28": "Офлайн-сянци гроссмейстерского уровня на пределе возможностей человека (WASM + CC0 NNUE, GPL-3.0)."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1415,7 +1437,9 @@ const messages = {
     "pastEmpty": "Önceki sürüm yok.",
     "pastUnavailable": "Bağlantıyı kontrol edip sürüm geçmişini yeniden açın.",
     "app27": "Çin satrancı",
-    "summary27": "6 seviyeli YZ ile çevrimdışı Çin satrancı oynayın; hamle analizi ve oyun sonu kurulumu."
+    "summary27": "6 seviyeli YZ ile çevrimdışı Çin satrancı oynayın; hamle analizi ve oyun sonu kurulumu.",
+    "app28": "Çin satrancı ustası",
+    "summary28": "İnsan zirvesiyle kıyaslanan büyükusta seviyesi çevrimdışı Çin satrancı (WASM + CC0 NNUE, GPL-3.0)."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1533,7 +1557,9 @@ const messages = {
     "pastEmpty": "لا توجد إصدارات سابقة متاحة.",
     "pastUnavailable": "تحقق من الاتصال بالإنترنت وافتح سجل الإصدارات مجددًا.",
     "app27": "شيانغتشي",
-    "summary27": "العب الشطرنج الصيني دون اتصال ضد ذكاء اصطناعي من 6 مستويات مع التقييم وإعداد النهايات."
+    "summary27": "العب الشطرنج الصيني دون اتصال ضد ذكاء اصطناعي من 6 مستويات مع التقييم وإعداد النهايات.",
+    "app28": "أستاذ الشطرنج الصيني",
+    "summary28": "شطرنج صيني دون إنترنت بمستوى أستاذ كبير يضاهي قمة البشر (WASM + CC0 NNUE، رخصة GPL-3.0)."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1651,7 +1677,9 @@ const messages = {
     "pastEmpty": "कोई पुराना संस्करण उपलब्ध नहीं है।",
     "pastUnavailable": "इंटरनेट कनेक्शन जाँचें और इतिहास फिर से खोलें।",
     "app27": "शियांगची",
-    "summary27": "6-स्तरीय AI के खिलाफ ऑफ़लाइन चीनी शतरंज खेलें, चाल मूल्यांकन और एंडगेम सेटअप के साथ।"
+    "summary27": "6-स्तरीय AI के खिलाफ ऑफ़लाइन चीनी शतरंज खेलें, चाल मूल्यांकन और एंडगेम सेटअप के साथ।",
+    "app28": "शियांगची मास्टर",
+    "summary28": "मानव शिखर के समकक्ष ग्रैंडमास्टर स्तर का ऑफ़लाइन चीनी शतरंज (WASM + CC0 NNUE, GPL-3.0)।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1769,7 +1797,9 @@ const messages = {
     "pastEmpty": "কোনো পুরোনো সংস্করণ নেই।",
     "pastUnavailable": "ইন্টারনেট সংযোগ দেখে আবার ইতিহাস খুলুন।",
     "app27": "শিয়াংচি",
-    "summary27": "৬-স্তরের AI-এর সাথে অফলাইনে চাইনিজ দাবা খেলুন, চাল মূল্যায়ন ও এন্ডগেম সেটআপসহ।"
+    "summary27": "৬-স্তরের AI-এর সাথে অফলাইনে চাইনিজ দাবা খেলুন, চাল মূল্যায়ন ও এন্ডগেম সেটআপসহ।",
+    "app28": "শিয়াংচি মাস্টার",
+    "summary28": "মানব শীর্ষের সমতুল্য গ্র্যান্ডমাস্টার মানের অফলাইন চীনা দাবা (WASM + CC0 NNUE, GPL-3.0)।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -1887,7 +1917,9 @@ const messages = {
     "pastEmpty": "Belum ada versi sebelumnya.",
     "pastUnavailable": "Periksa koneksi internet dan buka kembali riwayat versi.",
     "app27": "Catur Cina",
-    "summary27": "Main catur Cina offline melawan AI 6 level dengan evaluasi langkah dan mode akhir."
+    "summary27": "Main catur Cina offline melawan AI 6 level dengan evaluasi langkah dan mode akhir.",
+    "app28": "Master catur Cina",
+    "summary28": "Catur Cina offline setingkat grandmaster setara puncak manusia (WASM + CC0 NNUE, GPL-3.0)."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2005,7 +2037,9 @@ const messages = {
     "pastEmpty": "Chưa có phiên bản cũ.",
     "pastUnavailable": "Kiểm tra kết nối rồi mở lại lịch sử phiên bản.",
     "app27": "Cờ tướng",
-    "summary27": "Chơi cờ tướng ngoại tuyến với AI 6 cấp độ, có đánh giá nước đi và xếp cờ thế."
+    "summary27": "Chơi cờ tướng ngoại tuyến với AI 6 cấp độ, có đánh giá nước đi và xếp cờ thế.",
+    "app28": "Cờ tướng đại sư",
+    "summary28": "Cờ tướng ngoại tuyến cấp đại kiện tướng sánh ngang đỉnh cao con người (WASM + CC0 NNUE, GPL-3.0)."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2123,7 +2157,9 @@ const messages = {
     "pastEmpty": "ไม่มีเวอร์ชันเก่าให้ใช้",
     "pastUnavailable": "ตรวจสอบการเชื่อมต่อแล้วเปิดประวัติเวอร์ชันอีกครั้ง",
     "app27": "หมากรุกจีน",
-    "summary27": "เล่นหมากรุกจีนออฟไลน์กับ AI 6 ระดับ พร้อมประเมินตาเดินและจัดหมากกล"
+    "summary27": "เล่นหมากรุกจีนออฟไลน์กับ AI 6 ระดับ พร้อมประเมินตาเดินและจัดหมากกล",
+    "app28": "เซียนหมากรุกจีน",
+    "summary28": "หมากรุกจีนออฟไลน์ระดับแกรนด์มาสเตอร์เทียบชั้นเพดานมนุษย์ (WASM + CC0 NNUE, GPL-3.0)"
   }
 };
 
