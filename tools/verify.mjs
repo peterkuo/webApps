@@ -107,36 +107,55 @@ test('directory and app names use localized labels without project prefixes', ()
 
 test('tap text once even if Safari reports a mouse or no pointer type; skip other gestures',()=>{
   const handlers={};
-  let opened=0, selected=false;
+  let opened=0;
   const box={addEventListener:(key,callback)=>handlers[key]=callback};
-  const link={click:()=>opened++};
-  const window={getSelection:()=>({isCollapsed:!selected})};
-  runInNewContext(read('directory-view.js')+'\ntapToOpen(box,link)',{box,link,window});
+  runInNewContext(read('directory-view.js')+ '\nguardLinkGesture(box)',{box});
+  function activate(props={}) {
+    const event={detail:1,preventDefault(){this.defaultPrevented=true;},...props};
+    handlers.click(event);
+    if (!event.defaultPrevented) opened++;
+  }
   const down={pointerType:'touch',pointerId:7,clientX:15,clientY:40,timeStamp:100,button:0};
   const up={...down,type:'pointerup',timeStamp:210};
-  const click={target:{closest:()=>null}};
   for (const pointerType of ['touch','mouse',undefined]) {
     handlers.pointerdown(down);
     handlers.pointerup(up);
-    handlers.click({...click,pointerType});
+    activate({pointerType});
   }
   assert.equal(opened,3);
   for (const type of ['contextmenu','pointercancel','dragstart','pointermove']) {
     handlers.pointerdown(down);
     handlers[type]({...down,clientX:36});
     handlers.pointerup(up);
-    handlers.click(click);
+    activate();
   }
   handlers.pointerdown(down);
   handlers.pointerup({...up,timeStamp:800});
-  handlers.click(click);
+  activate();
   handlers.pointerdown(down);
   handlers.pointerup(up);
-  handlers.click({...click,defaultPrevented:true});
-  handlers.click({target:{closest:()=>link}});
-  selected=true;
-  handlers.click(click);
+  activate({defaultPrevented:true});
   assert.equal(opened,3);
+  for (const mods of [{ctrlKey:true},{metaKey:true},{shiftKey:true}]) {
+    handlers.pointerdown({...down,...mods,pointerType:'mouse'});
+    handlers.pointerup(up);
+    activate(mods);
+  }
+  handlers.contextmenu();
+  activate({detail:0});
+  assert.equal(opened,7);
+  assert.equal(handlers.auxclick,undefined);
+});
+
+test('text, icon and version keep a single native destination independent of the buttons',()=>{
+  const app=read('app.js');
+  assert.ok(app.includes("document.querySelectorAll('a.entry')"));
+  assert.ok(app.includes('row.append(star,entry,copyButton(entry))'));
+  assert.doesNotMatch(app,/link\.replaceWith|arrowLink|iconLink/);
+  for(const [row] of read('index.html').matchAll(/<a class="entry [\s\S]*?<\/a>/g)){
+    for(const part of ['class="tile"','<strong','<small','<code','class="arrow"']) assert.ok(row.includes(part),part);
+    assert.doesNotMatch(row,/<button/);
+  }
 });
 
 test('only note-paper and focus-clock opt into browser updates, preserving the chosen language',()=>{
@@ -163,7 +182,7 @@ test('mouse drags from the gutter or icon select from the name and never open th
     getSelection:()=>({setBaseAndExtent:(...args)=>selected=args})};
   runInNewContext(read('directory-view.js')+'\nselectFromEdges(box,first,last)',{
     box,first,last,window,getComputedStyle:()=>({direction:'ltr'}),
-    document:{caretPositionFromPoint:()=>({offsetNode:end,offset:7})}
+    document:{caretPositionFromPoint:x=>x===90?{offsetNode:text,offset:2}:{offsetNode:end,offset:7}}
   });
   const mouse={target:{closest:()=>null},pointerType:'mouse',button:0,buttons:1,clientY:10};
   for(const clientX of [20,50]){
@@ -180,6 +199,10 @@ test('mouse drags from the gutter or icon select from the name and never open th
   events.pointermove({...mouse,clientX:60});
   events.pointerup();
   assert.deepEqual(selected,[last.lastChild,4,end,7]);
+  handlers.pointerdown({...mouse,clientX:90,target:{closest:()=>({contains:node=>node===text})}});
+  events.pointermove({...mouse,clientX:155});
+  events.pointerup();
+  assert.deepEqual(selected,[text,2,end,7]);
   handlers.pointerdown({...mouse,clientX:80});
   handlers.pointerdown({...mouse,clientX:12,pointerType:'touch'});
   assert.deepEqual(Object.keys(events),[]);
@@ -436,8 +459,8 @@ test('directory snapshots and live checks show at least three digits for integer
       if(hasFile&&raw.includes('.'))continue;
       assert.equal(await context.publishedVersion({
 
+        href:'https://peterkuo.github.io/'+id+'/?lang=zh-TW',
         querySelector(selector){
-          if (selector==='a') return {href:'https://peterkuo.github.io/'+id+'/?lang=zh-TW'};
           assert.equal(selector,'[data-version-file]');
           return id==='LuckyTop' ? {} : null;
         }
@@ -535,7 +558,7 @@ test('copy is independent of navigation and offers manual copying when permissio
     document:{createElement:()=>button,documentElement:{lang:'zh-TW'}},el:()=>status,
     setTimeout(){},clearTimeout(){},window:{prompt:(label,url)=>{manual=[label,url];}}};
   runInNewContext(source.slice(source.indexOf('function shareURL'),source.indexOf('const query =')),ctx);
-  const entry={querySelector:s=>s==='a'?{href:target+'&from=webApps&__launch=browser'}:{textContent:'專注鐘'}};
+  const entry={href:target+'&from=webApps&__launch=browser',querySelector:()=>({textContent:'專注鐘'})};
   ctx.copyButton(entry);
   await button.onclick();
   assert.equal(copied,target);
@@ -582,10 +605,23 @@ test('task search matches common queries and keeps URL search', () => {
   assert.deepEqual(find('注音'),['typing-studio']);
   assert.deepEqual(find('分貝'),['sound-meter']);
   assert.deepEqual(find('找人'),['find-me']);
+  assert.equal(t.app19,'心算挑戰');
+  for (const query of ['心算挑戰','心算練習','自訂難度']) assert.deepEqual(find(query),['mental-math']);
+  assert.deepEqual(find('防背題'),['typing-test-zh','typing-test-en']);
+  for (const [query,id] of [['六下','timer'],['橡皮擦','note-paper'],['拼接','scrolling-text'],
+    ['重聽長輩','big-text-board'],['大按鍵 +1','counter']]) assert.deepEqual(find(query),[id]);
   assert.equal(t.app18,'極簡碼表');
   assert.equal(t.summary18,'兩個大按鍵，計時就這麼簡單。');
   for(const q of ['極簡碼表','極簡碼錶','簡易碼錶','簡易碼表','兩個大按鍵']) assert.deepEqual(find(q),['simple-stopwatch']);
   for(const q of ['碼表','碼錶']) assert.deepEqual(find(q),['stopwatch','simple-stopwatch']);
   assert.deepEqual(find('不存在的工具'),[]);
   assert.equal(ctx.shareURL('https://peterkuo.github.io/note-paper/?lang=zh-TW&from=webApps&__launch=browser'),'https://peterkuo.github.io/note-paper/?lang=zh-TW');
+});
+
+test('version and credit stay plain text in the header',()=>{
+  for (const file of ['index.html','offline.html']) {
+    const header=read(file).match(/<header>[\s\S]*?<\/header>/)[0];
+    assert.ok(header.includes('<small class="release" dir="ltr"><span id="version"></span> by TaiOne</small>'));
+    assert.doesNotMatch(header,/<a\b/);
+  }
 });

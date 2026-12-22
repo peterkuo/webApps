@@ -68,7 +68,7 @@ function directoryURL(href,language) {
 }
 
 // A tap can end in a MouseEvent on iOS. Classify the gesture, not click.pointerType.
-function tapToOpen(box,link) {
+function guardLinkGesture(box) {
   let start, canceled=false;
   box.addEventListener('pointerdown',event=>{
     start=event;
@@ -89,14 +89,21 @@ function tapToOpen(box,link) {
     box.addEventListener(type,()=>{ canceled=true; start=null; });
   }
   box.addEventListener('click',event=>{
-    if (event.defaultPrevented || event.target.closest('a,button')) return;
-    if (canceled || window.getSelection()?.isCollapsed===false) return;
-    link.click();
+    // Only cancel a pointer click. Let the browser handle all navigation.
+    if (event.detail && canceled) event.preventDefault();
   });
 }
 
 // A mouse drag starting on the icon or in the gutter has no native text caret.
-// Anchor that drag at the nearest text edge. Leave native text and touch alone.
+// Use a character offset inside the link, or the nearest edge outside its text.
+// Touch selection and the link context menu stay native.
+function textCaret(x,y) {
+  const caret=document.caretPositionFromPoint?.(x,y);
+  if (caret) return [caret.offsetNode,caret.offset];
+  const range=document.caretRangeFromPoint?.(x,y);
+  if (range) return [range.startContainer,range.startOffset];
+}
+
 function selectFromEdges(box,first,last,secondLine) {
   let dragged=false;
   box.addEventListener('click',event=>{
@@ -105,7 +112,7 @@ function selectFromEdges(box,first,last,secondLine) {
   },true);
   box.addEventListener('pointerdown',event=>{
     dragged=false;
-    if (event.pointerType!=='mouse' || event.button!==0 || event.target.closest('button')) return;
+    if (event.pointerType!=='mouse' || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const x=event.clientX;
     const y=event.clientY;
     const start=secondLine && y>=secondLine.getBoundingClientRect().top ? secondLine : first;
@@ -113,17 +120,23 @@ function selectFromEdges(box,first,last,secondLine) {
     const tail=last?.getBoundingClientRect();
     const rtl=getComputedStyle(first).direction==='rtl';
     const reverse=tail && y>=tail.top && y<=tail.bottom && (rtl ? x<tail.left : x>tail.right);
-    if (!reverse && (rtl ? x<=rect.right : x>=rect.left)) return;
-    const anchor=reverse ? last.lastChild : start.firstChild;
-    const offset=reverse ? anchor.length : 0;
+    const text=event.target.closest('strong,small,code,time');
+    let anchor,offset;
+    if (text) {
+      const caret=textCaret(x,y);
+      if (!caret || !text.contains(caret[0])) return;
+      [anchor,offset]=caret;
+    } else {
+      if (!reverse && (rtl ? x<=rect.right : x>=rect.left)) return;
+      anchor=reverse ? last.lastChild : start.firstChild;
+      offset=reverse ? anchor.length : 0;
+    }
     function move(e) {
       if (!(e.buttons&1)) return stop();
       if (!dragged && Math.hypot(e.clientX-event.clientX,e.clientY-event.clientY)<4) return;
       dragged=true;
-      const caret=document.caretPositionFromPoint?.(e.clientX,e.clientY);
-      const range=caret ? null : document.caretRangeFromPoint?.(e.clientX,e.clientY);
-      const node=caret?.offsetNode ?? range?.startContainer;
-      if (node) window.getSelection().setBaseAndExtent(anchor,offset,node,caret?.offset ?? range.startOffset);
+      const caret=textCaret(e.clientX,e.clientY);
+      if (caret) window.getSelection().setBaseAndExtent(anchor,offset,...caret);
     }
     function stop() {
       window.removeEventListener('pointermove',move);

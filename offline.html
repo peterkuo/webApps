@@ -29,7 +29,7 @@ a[href]{-webkit-user-select:text;user-select:text;-webkit-user-drag:none}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid #138970;outline-offset:2px}
 header,.heading,.tools,button,label,form,.info,#offline{display:flex;align-items:center;gap:10px}
-#version{font-size:12px;color:var(--muted);margin-inline-end:auto}
+.release{font-size:12px;color:var(--muted);margin-inline-end:auto}
 select,button,label,#offline{min-height:46px;border:1px solid #d3dfd8;border-radius:13px;background:#fff;padding:8px 14px;font-weight:600;font-size:14px;justify-content:center}
 select{width:min(37vw,160px);padding:7px}
 button:disabled{opacity:.8;cursor:wait}
@@ -60,10 +60,6 @@ nav{display:flex;flex-direction:column}
 .star{min-width:44px;min-height:48px;font:24px/1 system-ui;padding:0;border:0;background:transparent;color:#65796f;margin-inline-start:4px}
 .star[aria-pressed=true]{color:#a35e09}
 .entry{flex:1;min-width:0;padding-block:12px;padding-inline:0 16px;text-decoration:none;display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr) auto auto;align-items:center;gap:6px 12px;border-radius:12px}
-.entry .iconLink,.entry .arrowLink{display:grid;place-items:center;border-radius:10px}
-.entry .arrowLink{grid-row:1;grid-column:5;padding:12px;margin:-12px}
-.entry :is(strong,small,code,time){cursor:text}
-@media(any-pointer:coarse){.entry,.entry :is(strong,small,code,time){cursor:pointer}}
 .entry .tile{width:42px;height:42px;border-radius:13px;padding:9px;stroke-width:1.65}
 .forest .tile{color:#196951;background:#def1e8}
 .rust .tile{color:#ab4a2c;background:#ffeadf}
@@ -95,11 +91,11 @@ footer{padding-top:16px;margin-top:20px;border-top:1px solid var(--line)}
 pre{white-space:pre-wrap;font-size:12px}
 @media(max-width:1100px){
  .entry{grid-template-columns:auto minmax(0,1fr) auto auto;padding-block:12px;gap:3px 8px}
- .entry .iconLink,.entry>.tile{grid-row:1/3}
+ .entry>.tile{grid-row:1/3}
  .name strong{min-width:0}
  .name small,.entry time{grid-column:2/-1;grid-row:2}
  .entry code{grid-column:3}
- .entry .arrowLink,.entry>.arrow{grid-column:4}
+ .entry>.arrow{grid-column:4}
 }
 @media(max-width:960px){
  body{padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right))}
@@ -120,7 +116,7 @@ pre{white-space:pre-wrap;font-size:12px}
  header{gap:5px}header svg{width:20px}
  #language{max-width:32vw}
  .entry{gap:4px 6px}
- .entry .arrowLink,.entry>.arrow{display:none}
+ .entry>.arrow{display:none}
  .entry{grid-template-columns:auto minmax(0,1fr) auto}
  .name small,.entry time{grid-column:2/-1}
  .entry code{grid-column:3}
@@ -141,7 +137,7 @@ pre{white-space:pre-wrap;font-size:12px}
 .heading-title h1{overflow-wrap:anywhere}
 .heading-title #total{flex:none;min-width:48px;line-height:26px}
 .heading .text-size{margin-inline-start:auto}
-#version,#total,.info,.group span,.name small,.entry code,.entry time,#updateStatus{font-size:var(--detail-size)}
+.release,#total,.info,.group span,.name small,.entry code,.entry time,#updateStatus{font-size:var(--detail-size)}
 .name strong,.group,dialog h3{font-size:var(--name-size)}
 #sort,#inspect,#reset,#update,#offline,#language,.hint,#empty,dialog p,footer a{font-size:var(--control-size)}
 #query{font-size:max(16px,var(--control-size))}
@@ -165,7 +161,7 @@ dialog :is(small,pre){font-size:var(--detail-size)}
 }
 @media(max-width:430px){
  :is([data-text-size="3"],[data-text-size="4"]) .entry{grid-template-columns:auto minmax(0,1fr) auto}
- :is([data-text-size="3"],[data-text-size="4"]) .entry .arrowLink,.entry>.arrow{display:none}
+ :is([data-text-size="3"],[data-text-size="4"]) .entry>.arrow{display:none}
  :is([data-text-size="3"],[data-text-size="4"]) .entry :is(small,time){grid-column:2/-1}
  :is([data-text-size="3"],[data-text-size="4"]) .entry code{grid-column:3;max-width:6ch}
 }
@@ -203,14 +199,14 @@ nav{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 14px}
 .group{grid-column:1/-1;padding-block:16px 2px}
 .listing{margin:0;padding-inline-end:5px;min-width:0}
 .entry{grid-template-columns:auto minmax(0,1fr) auto auto;gap:3px 10px;padding:14px 4px;min-width:0}
-.entry .iconLink,.entry>.tile{grid-row:1/-1;grid-column:1;align-self:center}
+.entry>.tile{grid-row:1/-1;grid-column:1;align-self:center}
 .entry{grid-template-rows:auto auto}
 .name strong{grid-area:1/2;min-width:0}
 .entry .name small{grid-area:2/2/3/-1;line-height:1.5;color:#475f56}
 .entry time{grid-area:3/2/4/-1;overflow-wrap:anywhere}
 .entry code{grid-area:1/3;color:#62746f;font-size:.78rem;align-self:center}
 .entry.failed code{color:#9e4218}
-.entry .arrowLink,.entry>.arrow{grid-area:1/4;align-self:center;margin:0;padding:0;width:24px;min-height:24px}
+.entry>.arrow{grid-area:1/4;align-self:center;margin:0;padding:0;width:24px;min-height:24px}
 .copy{min-width:44px;min-height:46px;border:0;background:transparent;color:var(--green);padding:0}
 .copy svg,#inspect svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 .copy:active,.copy:hover{background:#e6f4ed}
@@ -227,7 +223,7 @@ dialog .info{margin-bottom:8px}
 }
 @media(max-width:680px){
   .entry{gap:2px 7px;padding-inline:0}
-  .entry .arrowLink,.entry>.arrow{display:none}
+  .entry>.arrow{display:none}
   .entry,:is([data-text-size="3"],[data-text-size="4"]) .entry{grid-template-columns:auto minmax(0,1fr) auto}
   .entry .name small,.entry time{grid-column:2/-1}
   .listing{padding-inline-end:0}
@@ -239,17 +235,20 @@ dialog .info{margin-bottom:8px}
 }
 @media(max-width:440px){
   .entry .name small,.entry time{grid-column:1/-1;padding-inline-start:2px}
-  .entry .iconLink,.entry>.tile{grid-row:1}
+  .entry>.tile{grid-row:1}
   .entry .tile{width:32px;height:32px;padding:6px}
   .entry{padding-block:10px;row-gap:5px}
 }
+
+.release{white-space:nowrap;flex:none}
+#version{color:#294438}
 </style>
 </head>
 <body>
   <main>
     <header>
       <svg width="24" height="24" viewBox="0 0 20 20" fill="#136957" aria-hidden="true"><rect width="8" height="8" rx="2"/><rect x="12" y="12" width="8" height="8" rx="2"/><rect y="12" width="8" height="8" rx="2"/><circle cx="16" cy="4" r="4" fill="#dc8b3f"/></svg>
-      <small id="version" dir="ltr"></small>
+      <small class="release" dir="ltr"><span id="version"></span> by TaiOne</small>
       <select id="language" aria-label="Language"></select>
       <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
     </header>
@@ -283,7 +282,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/timer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2h4 M12 2v3 M19 7l1.6-1.6 M12 13l3.5-4 M20.5 13.5a8.5 8.5 0 1 1-17 0a8.5 8.5 0 1 1 17 0"/></svg>
-        <span class="name" data-version-file><strong data-text="app1">Timer</strong><small data-text="summary1">Count down minutes and seconds to an alarm.</small></span>
+        <span class="name" data-version-file><strong data-text="app1">Timer</strong><small data-text="summary1">Ten number keys. Start a countdown in six taps or fewer.</small></span>
         <time hidden data-created="2026-12-17T15:10:17.000Z" datetime="2026-12-20T18:49:48.000Z"></time>
         <code dir="ltr">v016</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -297,14 +296,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/note-paper/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
-        <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small data-text="summary3">Jot down a number or sketch with a finger.</small></span>
+        <span class="name" data-version-file><strong data-text="app3">Notepad</strong><small data-text="summary3">A simple sketchpad with a hidden eraser. Can you find it?</small></span>
         <time hidden data-created="2026-12-18T09:29:04.000Z" datetime="2026-12-21T16:59:05.000Z"></time>
         <code dir="ltr">v023</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/scrolling-text/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M9 9l-3 3 3 3m5-6-3 3 3 3 M17 9h1m-1 3h1m-1 3h1"/></svg>
-        <span class="name" data-version-file><strong data-text="app4">Scrolling text</strong><small data-text="summary4">Scroll a message for airport pickups or concerts.</small></span>
+        <span class="name" data-version-file><strong data-text="app4">Scrolling text</strong><small data-text="summary4">Line up several phones for one long scrolling message.</small></span>
         <time hidden data-created="2026-12-18T06:56:39.000Z" datetime="2026-12-20T18:49:46.000Z"></time>
         <code dir="ltr">v013</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -367,7 +366,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/big-text-board/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v14h-9l-5 4v-4H3z M8.5 14l3.5-7 3.5 7 M10 12h4"/></svg>
-        <span class="name"><strong data-text="app13">Big text board</strong><small data-text="summary13">Type a message and show it in large letters.</small></span>
+        <span class="name"><strong data-text="app13">Big text board</strong><small data-text="summary13">Text grows to fit the screen, making it easier to talk with older adults with hearing loss.</small></span>
         <time hidden data-created="2026-12-13T09:45:20.000Z" datetime="2026-12-20T13:14:15.000Z"></time>
         <code dir="ltr">v029</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -381,14 +380,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/typing-test-zh/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v11H4z M12 2v20"/></svg>
-        <span class="name"><strong data-text="app15">Chinese typing test</strong><small data-text="summary15">Measure Chinese characters per minute and spot errors.</small></span>
+        <span class="name"><strong data-text="app15">Chinese typing test</strong><small data-text="summary15">Freshly generated passages test Chinese typing speed without relying on memory.</small></span>
         <time hidden data-created="2026-12-15T15:48:19.000Z" datetime="2026-12-21T13:28:42.000Z"></time>
         <code dir="ltr">v011</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/typing-test-en/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 8.5 5l5.5 13M5 14h7 M21 12a3.5 3.5 0 1 0 0 4v-5m0 5v2"/></svg>
-        <span class="name"><strong data-text="app16">English Typing Test</strong><small data-text="summary16">Check English typing speed and find tricky keys.</small></span>
+        <span class="name"><strong data-text="app16">English Typing Test</strong><small data-text="summary16">Random words discourage memorization and reveal weak spots in your typing.</small></span>
         <time hidden data-created="2026-12-16T05:39:05.000Z" datetime="2026-12-21T06:29:12.000Z"></time>
         <code dir="ltr">v009</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -409,7 +408,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/mental-math/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6 M6 3v6 M15 6h6 M4 16l5 5 M4 21l5-5 M15 18h6 M18 15h.01 M18 21h.01"/></svg>
-        <span class="name" data-version-file><strong data-text="app19">Mental math</strong><small data-text="summary19">See how many sums you can solve on the clock.</small></span>
+        <span class="name" data-version-file><strong data-text="app19">Mental math</strong><small data-text="summary19">Set the difficulty and challenge friends to beat your score.</small></span>
         <time hidden data-created="2026-12-18T20:00:21.000Z" datetime="2026-12-21T19:30:48.000Z"></time>
         <code dir="ltr">v016</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -430,7 +429,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/counter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app22">Tally counter</strong><small data-text="summary22">Tap once per person or repetition.</small></span>
+        <span class="name" data-version-file><strong data-text="app22">Tally counter</strong><small data-text="summary22">One big button. Each tap adds 1.</small></span>
         <time hidden data-created="2026-12-19T16:30:58.000Z" datetime="2026-12-20T18:50:22.000Z"></time>
         <code dir="ltr">v010</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -498,7 +497,7 @@ SOFTWARE.</pre></details>
     </footer>
   </dialog>
 <script>
-const RELEASE = 'v081';
+const RELEASE = 'v082';
 </script>
 <script>
 'use strict';
@@ -582,10 +581,10 @@ const messages = {
     "copyLink": "Copy link",
     "copied": "Link copied",
     "summary0": "Choose a face for your desk clock.",
-    "summary1": "Count down minutes and seconds to an alarm.",
+    "summary1": "Ten number keys. Start a countdown in six taps or fewer.",
     "summary2": "Big keys, your own background photo, adjustable key transparency and a sound for each key.",
-    "summary3": "Jot down a number or sketch with a finger.",
-    "summary4": "Scroll a message for airport pickups or concerts.",
+    "summary3": "A simple sketchpad with a hidden eraser. Can you find it?",
+    "summary4": "Line up several phones for one long scrolling message.",
     "summary5": "Pick a bedside light and set a sleep timer.",
     "summary6": "Adjust screen warmth and brightness for selfies.",
     "summary7": "Lock a picture in place and trace it on paper.",
@@ -594,16 +593,16 @@ const messages = {
     "summary10": "Compare sound levels with the microphone.",
     "summary11": "Keep time with clicks or flashes.",
     "summary12": "Play a note to see if it’s sharp or flat.",
-    "summary13": "Type a message and show it in large letters.",
+    "summary13": "Text grows to fit the screen, making it easier to talk with older adults with hearing loss.",
     "summary14": "Follow finger guides for different keyboards.",
-    "summary15": "Measure Chinese characters per minute and spot errors.",
-    "summary16": "Check English typing speed and find tricky keys.",
+    "summary15": "Freshly generated passages test Chinese typing speed without relying on memory.",
+    "summary16": "Random words discourage memorization and reveal weak spots in your typing.",
     "summary17": "Record and compare lap times.",
     "summary18": "Time an activity with two big buttons.",
-    "summary19": "See how many sums you can solve on the clock.",
+    "summary19": "Set the difficulty and challenge friends to beat your score.",
     "summary20": "Shake to roll one to six dice.",
     "summary21": "Tilt your phone to sip a virtual drink.",
-    "summary22": "Tap once per person or repetition.",
+    "summary22": "One big button. Each tap adds 1.",
     "summary23": "Spin the top to reveal a wish for today.",
     "summary24": "See days left until an event or days since.",
     "summary25": "Alternate focus and breaks and track today’s total.",
@@ -636,7 +635,7 @@ const messages = {
     "app16": "英文打字測速",
     "app17": "分圈碼錶",
     "app18": "極簡碼表",
-    "app19": "心算練習",
+    "app19": "心算挑戰",
     "name": "繁體中文",
     "language": "語言",
     "auto": "自動偵測",
@@ -687,10 +686,10 @@ const messages = {
     "copyLink": "複製連結",
     "copied": "已複製連結",
     "summary0": "挑個喜歡的鐘面，把螢幕變桌鐘。",
-    "summary1": "輸入分秒開始倒數，時間到就響鈴。",
+    "summary1": "十個數字鍵，最多按六下就開始倒數。",
     "summary2": "大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。",
-    "summary3": "用手指記電話、寫尺寸或畫草圖。",
-    "summary4": "讓大字捲動，接機、應援都醒目。",
+    "summary3": "極簡手寫，還藏著橡皮擦。密技你來找找看！",
+    "summary4": "多台手機拼接，讓你的訊息更長、更醒目！",
     "summary5": "挑盞柔和的床頭燈，設定熄燈時間。",
     "summary6": "調整螢幕亮度和色溫，為自拍補光。",
     "summary7": "匯入圖片，鎖定畫面後覆紙描圖。",
@@ -699,16 +698,16 @@ const messages = {
     "summary10": "用麥克風比較周遭聲音的大小。",
     "summary11": "跟著聲音或閃燈，練習穩定拍子。",
     "summary12": "彈一個音，看看音準偏高或偏低。",
-    "summary13": "打幾個字，放大給對面的人看。",
+    "summary13": "文字自動放大，和重聽長輩溝通更輕鬆。",
     "summary14": "跟著指法提示，練習注音和多語盲打。",
-    "summary15": "測每分鐘打幾個中文字，找出錯字。",
-    "summary16": "測英文打字速度，找出容易按錯的鍵。",
+    "summary15": "隨機生成文章，防背題，測出真實打字速度。",
+    "summary16": "隨機抽選單字，防背題，找出打字弱點。",
     "summary17": "記下每圈用時，比較各圈快慢。",
     "summary18": "兩個大按鍵，計時就這麼簡單。",
-    "summary19": "限時挑戰，看看能算對幾題。",
+    "summary19": "自訂難度，邀朋友挑戰你的分數。",
     "summary20": "搖一搖，一次擲出一到六顆骰子。",
     "summary21": "選杯喜歡的飲料，傾斜手機假裝喝。",
-    "summary22": "按一下加一，點人數、數次數。",
+    "summary22": "大按鍵，輕輕一按就 +1。",
     "summary23": "轉動陀螺，看看今天抽到哪句祝福。",
     "summary24": "看重要日子還有幾天，或已過幾天。",
     "summary25": "輪流專心和休息，累計今天的專注時間。",
@@ -792,10 +791,10 @@ const messages = {
     "copyLink": "复制链接",
     "copied": "链接已复制",
     "summary0": "挑个喜欢的表盘，把屏幕变成座钟。",
-    "summary1": "输入分秒开始倒计时，到点响铃。",
+    "summary1": "十个数字键，最多按六下就开始倒计时。",
     "summary2": "大按键计算器，自定义照片背景、按键透明度和每个按键的音效。",
-    "summary3": "用手指记电话、写尺寸或画草图。",
-    "summary4": "滚动显示大字，接机、应援更醒目。",
+    "summary3": "极简手写，还藏着橡皮擦。找找看！",
+    "summary4": "多台手机拼接，消息更长、更醒目！",
     "summary5": "选一盏床头灯，设置定时熄灯。",
     "summary6": "调节屏幕亮度和色温，给自拍补光。",
     "summary7": "导入图片并锁定，盖上纸就能描图。",
@@ -804,16 +803,16 @@ const messages = {
     "summary10": "用麦克风比较周围声音的大小。",
     "summary11": "跟着声音或闪灯练节奏。",
     "summary12": "弹一个音，看看音调偏高还是偏低。",
-    "summary13": "输入文字，放大给对面的人看。",
+    "summary13": "文字自动放大，和听力不好的长辈交流更轻松。",
     "summary14": "跟着指法提示，练习多语种盲打。",
-    "summary15": "测每分钟能打多少汉字，找出错字。",
-    "summary16": "测英文打字速度，找出易错按键。",
+    "summary15": "随机生成文章，防止背题，测出真实打字速度。",
+    "summary16": "随机抽取单词，防止背题，找出打字弱点。",
     "summary17": "记录每圈用时，比较各圈快慢。",
     "summary18": "用两个大按钮计时，分秒一目了然。",
-    "summary19": "限时挑战，看看能算对几题。",
+    "summary19": "自定义难度，邀朋友挑战你的分数。",
     "summary20": "摇一摇，一次掷出一到六颗骰子。",
     "summary21": "选杯饮料，倾斜手机模拟喝饮料。",
-    "summary22": "点一下加一，清点人数或次数。",
+    "summary22": "大按键，轻轻一按就 +1。",
     "summary23": "转动陀螺，看看今天抽到哪句祝福。",
     "summary24": "查看距离重要日子还有或已过几天。",
     "summary25": "交替专注和休息，累计今天的专注时间。",
@@ -897,10 +896,10 @@ const messages = {
     "copyLink": "リンクをコピー",
     "copied": "コピーしました",
     "summary0": "好きな文字盤を選んで置き時計に。",
-    "summary1": "分と秒を入れてアラームまでカウントダウン。",
+    "summary1": "10個の数字キーで、最大6回タップすればカウントダウン開始。",
     "summary2": "大きなキーの電卓。背景写真、キーの透明度、キーごとの音を設定。",
-    "summary3": "指で電話番号や下絵をメモ。",
-    "summary4": "出迎えや応援のメッセージを流そう。",
+    "summary3": "シンプルな手書きメモ。隠れた消しゴムを探してみよう！",
+    "summary4": "スマホを何台も並べて、長いメッセージを流そう。",
     "summary5": "枕元の灯りを選んで消灯時刻を設定。",
     "summary6": "画面の明るさと色温度を変えて自撮りに。",
     "summary7": "画像を固定し、紙を重ねてなぞろう。",
@@ -909,16 +908,16 @@ const messages = {
     "summary10": "マイクで周囲の音の大きさを比較。",
     "summary11": "音や光に合わせてリズム練習。",
     "summary12": "楽器の音が高いか低いかを確認。",
-    "summary13": "伝えたい言葉を大きく表示。",
+    "summary13": "文字が自動で大きくなり、耳の遠いご年配の方との会話もスムーズに。",
     "summary14": "指のガイドを見ながら多言語で入力練習。",
-    "summary15": "中国語の入力速度と打ち間違いを確認。",
-    "summary16": "英語の入力速度と苦手なキーを確認。",
+    "summary15": "ランダムに作る文章で、暗記に頼らず中国語の入力速度を測定。",
+    "summary16": "英単語をランダムに出題。暗記に頼らず苦手なキーを発見。",
     "summary17": "周回ごとのタイムを記録して比較。",
     "summary18": "大きなボタン2つで時間を計測。",
-    "summary19": "制限時間内に暗算で何問解けるかな？",
+    "summary19": "難易度を決めて、友達にスコア勝負を挑もう。",
     "summary20": "振ってサイコロを1〜6個転がそう。",
     "summary21": "スマホを傾けて飲むまねをしよう。",
-    "summary22": "人数や回数をタップでカウント。",
+    "summary22": "大きなボタンを軽く押すたびに +1。",
     "summary23": "こまを回して今日のひと言を引こう。",
     "summary24": "大切な日までの残り日数や経過日数を表示。",
     "summary25": "集中と休憩を繰り返し、今日の集中時間を記録。",
@@ -1002,10 +1001,10 @@ const messages = {
     "copyLink": "링크 복사",
     "copied": "링크를 복사했어요",
     "summary0": "마음에 드는 디자인으로 탁상시계를 꾸며 보세요.",
-    "summary1": "분과 초를 입력하면 시간이 다 됐을 때 울려요.",
+    "summary1": "숫자 키 10개로 최대 여섯 번만 눌러 카운트다운을 시작해요.",
     "summary2": "큰 버튼 계산기에서 배경 사진, 버튼 투명도와 각 버튼의 소리를 설정하세요.",
-    "summary3": "손가락으로 전화번호를 적거나 그림을 그려요.",
-    "summary4": "마중이나 응원 문구를 큰 글씨로 흘려보내요.",
+    "summary3": "간편한 손글씨 메모에 숨은 지우개를 찾아보세요!",
+    "summary4": "휴대폰 여러 대를 이어 긴 메시지를 눈에 띄게 보여 주세요.",
     "summary5": "침실 조명을 고르고 꺼질 시간을 정해요.",
     "summary6": "화면 밝기와 색온도를 조절해 셀카를 찍어요.",
     "summary7": "사진을 고정하고 종이를 대고 따라 그려요.",
@@ -1014,16 +1013,16 @@ const messages = {
     "summary10": "마이크로 주변 소리 크기를 비교해요.",
     "summary11": "소리나 불빛에 맞춰 박자를 연습해요.",
     "summary12": "한 음을 연주해 음이 높은지 낮은지 확인해요.",
-    "summary13": "할 말을 크게 띄워 상대에게 보여 주세요.",
+    "summary13": "글자가 자동으로 커져 귀가 어두운 어르신과 대화하기 편해요.",
     "summary14": "손가락 안내를 따라 여러 언어로 타자를 연습해요.",
-    "summary15": "분당 중국어 입력 글자 수와 오타를 확인해요.",
-    "summary16": "영문 타자 속도와 자주 틀리는 키를 확인해요.",
+    "summary15": "무작위로 만든 글로 암기 없이 중국어 타자 속도를 재요.",
+    "summary16": "영단어가 무작위로 나와 외울 필요 없이 약점을 찾을 수 있어요.",
     "summary17": "한 바퀴씩 기록하고 시간을 비교해요.",
     "summary18": "큰 버튼 두 개로 시간을 재요.",
-    "summary19": "시간 안에 암산으로 몇 문제를 맞힐까요?",
+    "summary19": "난이도를 정하고 친구에게 내 점수에 도전해 보라고 해요.",
     "summary20": "흔들어서 주사위 1~6개를 굴려요.",
     "summary21": "휴대폰을 기울여 음료를 마시는 흉내를 내요.",
-    "summary22": "한 번 눌러 한 명씩, 한 번씩 세어 보세요.",
+    "summary22": "큰 버튼을 가볍게 누를 때마다 +1.",
     "summary23": "팽이를 돌려 오늘의 덕담을 만나 보세요.",
     "summary24": "기념일까지 남은 날과 지난 날을 확인해요.",
     "summary25": "집중과 휴식을 번갈아 하며 오늘의 집중 시간을 기록해요.",
@@ -1107,10 +1106,10 @@ const messages = {
     "copyLink": "Copiar enlace",
     "copied": "Enlace copiado",
     "summary0": "Elige una esfera para tu reloj de mesa.",
-    "summary1": "Cuenta atrás con alarma en minutos y segundos.",
+    "summary1": "Diez teclas numéricas y hasta seis toques para iniciar la cuenta atrás.",
     "summary2": "Calculadora con teclas grandes. Elige una foto de fondo, la transparencia y el sonido de cada tecla.",
-    "summary3": "Anota un teléfono o dibuja con el dedo.",
-    "summary4": "Desplaza un mensaje para recibir a alguien o animar.",
+    "summary3": "Un bloc para escribir a mano. ¿Encuentras la goma oculta?",
+    "summary4": "Une varios móviles para mostrar un mensaje largo en movimiento.",
     "summary5": "Elige una luz de noche y programa el apagado.",
     "summary6": "Ajusta brillo y temperatura para tus selfis.",
     "summary7": "Fija una imagen y cálcala en papel.",
@@ -1119,16 +1118,16 @@ const messages = {
     "summary10": "Compara niveles de sonido con el micrófono.",
     "summary11": "Sigue el ritmo con sonidos o destellos.",
     "summary12": "Toca una nota para saber si está alta o baja.",
-    "summary13": "Muestra tu mensaje en letras grandes.",
+    "summary13": "El texto se amplía solo para conversar con mayores con pérdida auditiva.",
     "summary14": "Practica con guías de dedos en varios teclados.",
-    "summary15": "Mide caracteres chinos por minuto y revisa errores.",
-    "summary16": "Mide tu velocidad en inglés y detecta teclas difíciles.",
+    "summary15": "Textos aleatorios para medir tu velocidad en chino sin memorizar.",
+    "summary16": "Palabras al azar para detectar errores al teclear en inglés sin memorizar.",
     "summary17": "Registra y compara tiempos por vuelta.",
     "summary18": "Mide el tiempo con dos botones grandes.",
-    "summary19": "¿Cuántas cuentas resuelves a contrarreloj?",
+    "summary19": "Elige la dificultad y reta a tus amigos a superar tu puntuación.",
     "summary20": "Agita para lanzar de uno a seis dados.",
     "summary21": "Inclina el móvil para simular que bebes.",
-    "summary22": "Cuenta personas o repeticiones con un toque.",
+    "summary22": "Un botón grande. Cada toque suma 1.",
     "summary23": "Gira la peonza y descubre tu deseo del día.",
     "summary24": "Consulta cuántos días faltan o han pasado.",
     "summary25": "Alterna pausas y trabajo y suma el tiempo de concentración.",
@@ -1212,10 +1211,10 @@ const messages = {
     "copyLink": "Copiar link",
     "copied": "Link copiado",
     "summary0": "Escolha o mostrador do seu relógio de mesa.",
-    "summary1": "Conte minutos e segundos até o alarme.",
+    "summary1": "Dez teclas numéricas e até seis toques para iniciar a contagem regressiva.",
     "summary2": "Calculadora com teclas grandes. Ajuste a foto de fundo, a transparência e o som de cada tecla.",
-    "summary3": "Anote um telefone ou desenhe com o dedo.",
-    "summary4": "Exiba uma mensagem em movimento para a torcida.",
+    "summary3": "Um bloco simples para escrever à mão. Cadê a borracha escondida?",
+    "summary4": "Junte vários celulares para exibir uma mensagem longa em movimento.",
     "summary5": "Escolha uma luz de cabeceira e programe o desligamento.",
     "summary6": "Ajuste o brilho e a cor da tela para selfies.",
     "summary7": "Fixe a imagem e copie os traços no papel.",
@@ -1224,16 +1223,16 @@ const messages = {
     "summary10": "Compare níveis de som com o microfone.",
     "summary11": "Siga o ritmo com sons ou luzes.",
     "summary12": "Toque uma nota e veja se está alta ou baixa.",
-    "summary13": "Mostre uma mensagem em letras grandes.",
+    "summary13": "O texto aumenta sozinho para facilitar a conversa com idosos com perda auditiva.",
     "summary14": "Treine em vários teclados com dicas de digitação.",
-    "summary15": "Confira caracteres chineses por minuto e erros.",
-    "summary16": "Meça a velocidade em inglês e veja as teclas difíceis.",
+    "summary15": "Textos aleatórios medem sua velocidade em chinês sem depender da memória.",
+    "summary16": "Palavras aleatórias em inglês evitam a decoreba e revelam suas dificuldades.",
     "summary17": "Registre e compare os tempos de cada volta.",
     "summary18": "Marque o tempo com dois botões grandes.",
-    "summary19": "Quantas contas você resolve antes do fim?",
+    "summary19": "Ajuste a dificuldade e desafie amigos a superar sua pontuação.",
     "summary20": "Agite para lançar de um a seis dados.",
     "summary21": "Incline o celular para fingir que está bebendo.",
-    "summary22": "Conte pessoas ou repetições com um toque.",
+    "summary22": "Um botão grande. Cada toque soma 1.",
     "summary23": "Gire o pião e descubra a mensagem do dia.",
     "summary24": "Veja quantos dias faltam ou já passaram.",
     "summary25": "Alterne foco e pausas e acompanhe o total diário.",
@@ -1317,10 +1316,10 @@ const messages = {
     "copyLink": "Copier le lien",
     "copied": "Lien copié",
     "summary0": "Choisissez un cadran pour votre pendule de bureau.",
-    "summary1": "Réglez les minutes et secondes avant la sonnerie.",
+    "summary1": "Dix touches numériques et six pressions au plus pour lancer le compte à rebours.",
     "summary2": "Calculatrice à grandes touches. Choisissez la photo de fond, la transparence et le son de chaque touche.",
-    "summary3": "Notez un numéro ou dessinez du bout du doigt.",
-    "summary4": "Faites défiler un message pour accueillir ou encourager.",
+    "summary3": "Un bloc pour écrire à la main. Trouverez-vous la gomme cachée ?",
+    "summary4": "Alignez plusieurs téléphones pour faire défiler un long message.",
     "summary5": "Choisissez une veilleuse et programmez son arrêt.",
     "summary6": "Réglez la luminosité et la teinte pour vos selfies.",
     "summary7": "Fixez une image et décalquez-la sur papier.",
@@ -1329,16 +1328,16 @@ const messages = {
     "summary10": "Comparez les niveaux sonores avec le micro.",
     "summary11": "Gardez le rythme au son ou à la lumière.",
     "summary12": "Jouez une note pour voir si elle est trop haute ou basse.",
-    "summary13": "Affichez votre message en gros caractères.",
+    "summary13": "Le texte s’agrandit tout seul pour dialoguer avec les seniors malentendants.",
     "summary14": "Suivez le guide des doigts sur plusieurs claviers.",
-    "summary15": "Mesurez votre débit en chinois et repérez les fautes.",
-    "summary16": "Testez votre frappe en anglais et repérez les touches difficiles.",
+    "summary15": "Des textes aléatoires mesurent votre vitesse de frappe en chinois sans récitation.",
+    "summary16": "Des mots anglais tirés au hasard évitent le par cœur et révèlent vos points faibles.",
     "summary17": "Notez et comparez vos temps au tour.",
     "summary18": "Chronométrez avec deux gros boutons.",
-    "summary19": "Combien de calculs avant la fin du temps imparti ?",
+    "summary19": "Réglez la difficulté et invitez vos amis à battre votre score.",
     "summary20": "Secouez pour lancer un à six dés.",
     "summary21": "Inclinez le téléphone pour faire semblant de boire.",
-    "summary22": "Comptez les personnes ou les répétitions en touchant l’écran.",
+    "summary22": "Un gros bouton. Chaque pression ajoute 1.",
     "summary23": "Lancez la toupie pour découvrir le vœu du jour.",
     "summary24": "Consultez les jours restants ou écoulés.",
     "summary25": "Alternez travail et pauses et suivez votre temps de concentration.",
@@ -1422,10 +1421,10 @@ const messages = {
     "copyLink": "Link kopieren",
     "copied": "Link kopiert",
     "summary0": "Wähle ein Zifferblatt für deine Tischuhr.",
-    "summary1": "Stelle Minuten und Sekunden bis zum Signal ein.",
+    "summary1": "Zehn Zifferntasten, höchstens sechsmal tippen und der Countdown läuft.",
     "summary2": "Große Tasten mit eigenem Hintergrundfoto, einstellbarer Transparenz und einem Ton pro Taste.",
-    "summary3": "Notiere eine Nummer oder skizziere mit dem Finger.",
-    "summary4": "Lass einen Gruß in großen Buchstaben durchlaufen.",
+    "summary3": "Ein schlichter Notizblock. Findest du den versteckten Radierer?",
+    "summary4": "Lege mehrere Handys nebeneinander für eine lange Laufschrift.",
     "summary5": "Wähle ein Nachtlicht mit Abschalttimer.",
     "summary6": "Passe Helligkeit und Lichtfarbe für Selfies an.",
     "summary7": "Fixiere ein Bild zum Abpausen auf Papier.",
@@ -1434,16 +1433,16 @@ const messages = {
     "summary10": "Vergleiche Lautstärken mit dem Mikrofon.",
     "summary11": "Halte den Takt mit Klicks oder Lichtsignalen.",
     "summary12": "Spiele einen Ton und prüfe, ob er zu hoch oder tief ist.",
-    "summary13": "Zeige deine Nachricht in großer Schrift.",
+    "summary13": "Automatisch vergrößerter Text erleichtert Gespräche mit älteren Schwerhörigen.",
     "summary14": "Übe mit Fingerhilfen auf verschiedenen Tastaturen.",
-    "summary15": "Prüfe Anschläge und Fehler beim Tippen auf Chinesisch.",
-    "summary16": "Teste dein Englisch-Tipptempo und finde schwierige Tasten.",
+    "summary15": "Zufallstexte messen dein Tipptempo auf Chinesisch ohne Auswendiglernen.",
+    "summary16": "Zufällige englische Wörter verhindern Auswendiglernen und zeigen Schwächen beim Tippen.",
     "summary17": "Erfasse und vergleiche Rundenzeiten.",
     "summary18": "Stoppe die Zeit mit zwei großen Tasten.",
-    "summary19": "Wie viele Aufgaben löst du auf Zeit im Kopf?",
+    "summary19": "Wähle den Schwierigkeitsgrad und fordere Freunde auf, deinen Rekord zu schlagen.",
     "summary20": "Schüttle einen bis sechs Würfel.",
     "summary21": "Kippe das Handy für einen virtuellen Schluck.",
-    "summary22": "Zähle Personen oder Wiederholungen per Tipp.",
+    "summary22": "Eine große Taste. Jeder Tipp zählt +1.",
     "summary23": "Dreh den Kreisel für deinen Glücksspruch.",
     "summary24": "Sieh die Tage bis zu einem Datum oder seitdem.",
     "summary25": "Wechsle Fokus und Pausen ab und verfolge die Tageszeit im Fokus.",
@@ -1527,10 +1526,10 @@ const messages = {
     "copyLink": "Copia link",
     "copied": "Link copiato",
     "summary0": "Scegli il quadrante del tuo orologio da tavolo.",
-    "summary1": "Imposta minuti e secondi fino alla suoneria.",
+    "summary1": "Dieci tasti numerici e al massimo sei tocchi per avviare il conto alla rovescia.",
     "summary2": "Calcolatrice con tasti grandi. Scegli foto di sfondo, trasparenza e suono di ogni tasto.",
-    "summary3": "Annota un numero o disegna con il dito.",
-    "summary4": "Fai scorrere un saluto o un messaggio per la tua squadra.",
+    "summary3": "Un taccuino per scrivere a mano. Trovi la gomma nascosta?",
+    "summary4": "Affianca più telefoni per far scorrere un lungo messaggio.",
     "summary5": "Scegli una luce da comodino e programma lo spegnimento.",
     "summary6": "Regola luminosità e colore per i selfie.",
     "summary7": "Blocca un’immagine per ricalcarla su carta.",
@@ -1539,16 +1538,16 @@ const messages = {
     "summary10": "Confronta i livelli sonori con il microfono.",
     "summary11": "Tieni il tempo con suoni o lampi di luce.",
     "summary12": "Suona una nota e verifica se è alta o bassa.",
-    "summary13": "Mostra un messaggio a caratteri grandi.",
+    "summary13": "Il testo si ingrandisce da solo per parlare con le persone anziane che sentono poco.",
     "summary14": "Esercitati su più tastiere con la guida per le dita.",
-    "summary15": "Misura i caratteri cinesi al minuto e trova gli errori.",
-    "summary16": "Misura la velocità in inglese e individua i tasti difficili.",
+    "summary15": "Testi casuali per misurare la velocità in cinese senza impararli a memoria.",
+    "summary16": "Parole inglesi a caso per scoprire i punti deboli senza memorizzare il testo.",
     "summary17": "Registra e confronta i tempi sul giro.",
     "summary18": "Cronometra con due pulsanti grandi.",
-    "summary19": "Quanti calcoli a mente riesci a fare in tempo?",
+    "summary19": "Scegli la difficoltà e sfida gli amici a battere il tuo punteggio.",
     "summary20": "Agita per lanciare da uno a sei dadi.",
     "summary21": "Inclina il telefono per fingere di bere.",
-    "summary22": "Conta persone o ripetizioni con un tocco.",
+    "summary22": "Un pulsante grande. Ogni tocco aggiunge 1.",
     "summary23": "Gira la trottola e scopri l’augurio del giorno.",
     "summary24": "Controlla quanti giorni mancano o sono passati.",
     "summary25": "Alterna pause e concentrazione e segui il totale di oggi.",
@@ -1632,10 +1631,10 @@ const messages = {
     "copyLink": "Копировать ссылку",
     "copied": "Ссылка скопирована",
     "summary0": "Выберите циферблат для настольных часов.",
-    "summary1": "Задайте минуты и секунды до сигнала.",
+    "summary1": "Десять цифровых клавиш и не больше шести нажатий до старта отсчёта.",
     "summary2": "Калькулятор с крупными клавишами. Выберите фоновое фото, прозрачность и звук каждой клавиши.",
-    "summary3": "Запишите номер или нарисуйте эскиз пальцем.",
-    "summary4": "Покажите приветствие бегущей строкой.",
+    "summary3": "Простой блокнот для рукописных заметок. Найдёте спрятанный ластик?",
+    "summary4": "Положите несколько телефонов рядом для одной длинной бегущей строки.",
     "summary5": "Выберите ночник и задайте время отключения.",
     "summary6": "Настройте яркость и оттенок экрана для селфи.",
     "summary7": "Закрепите картинку и обведите её на бумаге.",
@@ -1644,16 +1643,16 @@ const messages = {
     "summary10": "Сравните громкость звуков с помощью микрофона.",
     "summary11": "Держите ритм по звуку или вспышкам.",
     "summary12": "Сыграйте ноту и проверьте высоту звука.",
-    "summary13": "Покажите сообщение крупными буквами.",
+    "summary13": "Текст увеличивается сам, облегчая общение с пожилыми людьми со сниженным слухом.",
     "summary14": "Учитесь печатать на разных раскладках с подсказками для пальцев.",
-    "summary15": "Узнайте скорость печати на китайском и найдите ошибки.",
-    "summary16": "Проверьте скорость печати на английском и найдите трудные клавиши.",
+    "summary15": "Случайные тексты для проверки скорости печати на китайском без заучивания.",
+    "summary16": "Случайные английские слова не дают заучить текст и помогают найти слабые места.",
     "summary17": "Запишите и сравните время каждого круга.",
     "summary18": "Засекайте время двумя большими кнопками.",
-    "summary19": "Сколько примеров вы решите в уме на время?",
+    "summary19": "Задайте сложность и предложите друзьям побить ваш результат.",
     "summary20": "Встряхните, чтобы бросить от одной до шести костей.",
     "summary21": "Наклоните телефон и притворитесь, что пьёте.",
-    "summary22": "Считайте людей или повторы одним касанием.",
+    "summary22": "Большая кнопка. Каждое нажатие прибавляет 1.",
     "summary23": "Запустите волчок и получите пожелание на сегодня.",
     "summary24": "Узнайте, сколько дней осталось или прошло.",
     "summary25": "Чередуйте работу и отдых и следите за временем работы за день.",
@@ -1737,10 +1736,10 @@ const messages = {
     "copyLink": "Bağlantıyı kopyala",
     "copied": "Bağlantı kopyalandı",
     "summary0": "Masa saatin için bir kadran seç.",
-    "summary1": "Alarma kadar dakika ve saniye say.",
+    "summary1": "On rakam tuşuyla en fazla altı dokunuşta geri sayımı başlat.",
     "summary2": "Büyük tuşlu hesap makinesinde arka plan fotoğrafını, tuş saydamlığını ve her tuşun sesini seçin.",
-    "summary3": "Parmağınla numara yaz veya çizim yap.",
-    "summary4": "Karşılama mesajını kayan yazıyla göster.",
+    "summary3": "Sade bir el yazısı defteri. Gizli silgiyi bulabilir misin?",
+    "summary4": "Uzun bir kayar mesaj için birkaç telefonu yan yana diz.",
     "summary5": "Gece lambanı seç, kapanma zamanını ayarla.",
     "summary6": "Selfie için ekran parlaklığını ve rengini ayarla.",
     "summary7": "Görseli sabitle, üzerinden kâğıda çiz.",
@@ -1749,16 +1748,16 @@ const messages = {
     "summary10": "Mikrofonla ses düzeylerini karşılaştır.",
     "summary11": "Ses veya ışıkla ritim tut.",
     "summary12": "Bir nota çal, tiz mi pes mi kontrol et.",
-    "summary13": "Mesajını büyük harflerle göster.",
+    "summary13": "Otomatik büyüyen yazıyla işitme güçlüğü çeken büyüklerinle daha rahat konuş.",
     "summary14": "Parmak ipuçlarıyla farklı klavyelerde çalış.",
-    "summary15": "Çince yazma hızını ve hatalarını gör.",
-    "summary16": "İngilizce yazma hızını ve zorlandığın tuşları gör.",
+    "summary15": "Rastgele oluşturulan metinlerle ezberlemeden Çince yazma hızını ölç.",
+    "summary16": "Rastgele İngilizce kelimelerle ezbere kaçmadan zorlandığın tuşları bul.",
     "summary17": "Tur sürelerini kaydet ve karşılaştır.",
     "summary18": "İki büyük düğmeyle süre tut.",
-    "summary19": "Süre dolmadan kaç işlem yapabilirsin?",
+    "summary19": "Zorluğu ayarla ve arkadaşlarını puanını geçmeye davet et.",
     "summary20": "Sallayarak bir ila altı zar at.",
     "summary21": "Telefonu eğip içiyormuş gibi yap.",
-    "summary22": "Her dokunuşta bir kişi veya tekrar say.",
+    "summary22": "Büyük düğmeye her dokunuşta +1.",
     "summary23": "Topacı çevir, günün dileğini gör.",
     "summary24": "Özel günlere kalan veya geçen günleri gör.",
     "summary25": "Molalar vererek çalış, günlük odak süreni izle.",
@@ -1842,10 +1841,10 @@ const messages = {
     "copyLink": "نسخ الرابط",
     "copied": "تم نسخ الرابط",
     "summary0": "اختر واجهة لساعة مكتبك.",
-    "summary1": "حدّد الدقائق والثواني حتى يرن المنبّه.",
+    "summary1": "عشرة أزرار للأرقام وست لمسات على الأكثر لبدء العد التنازلي.",
     "summary2": "حاسبة بأزرار كبيرة. اختر صورة الخلفية وشفافية الأزرار وصوت كل زر.",
-    "summary3": "دوّن رقمًا أو ارسم بإصبعك.",
-    "summary4": "اعرض ترحيبًا أو تشجيعًا بنص متحرك.",
+    "summary3": "دفتر بسيط للكتابة باليد. هل تجد الممحاة المخفية؟",
+    "summary4": "ضع عدة هواتف جنبًا إلى جنب لعرض رسالة متحركة طويلة.",
     "summary5": "اختر ضوءًا ليليًا واضبط وقت إطفائه.",
     "summary6": "اضبط سطوع الشاشة ولونها لصور السيلفي.",
     "summary7": "ثبّت الصورة وتتبع خطوطها على الورق.",
@@ -1854,16 +1853,16 @@ const messages = {
     "summary10": "قارن شدة الأصوات بالميكروفون.",
     "summary11": "اتبع الإيقاع بالصوت أو الوميض.",
     "summary12": "اعزف نغمة وتحقّق إن كانت أعلى أو أخفض من المطلوب.",
-    "summary13": "اعرض رسالتك بخط كبير لمن أمامك.",
+    "summary13": "يكبر النص تلقائيًا لتسهيل التواصل مع كبار السن ضعاف السمع.",
     "summary14": "تدرّب على لوحات مفاتيح مختلفة بإرشادات للأصابع.",
-    "summary15": "قس سرعة الكتابة بالصينية وراجع الأخطاء.",
-    "summary16": "اختبر سرعتك بالإنجليزية وحدّد المفاتيح الصعبة.",
+    "summary15": "نصوص عشوائية لقياس سرعة الكتابة بالصينية دون حفظ مسبق.",
+    "summary16": "كلمات إنجليزية عشوائية تكشف نقاط ضعفك في الكتابة دون الاعتماد على الحفظ.",
     "summary17": "سجّل أزمنة اللفات وقارن بينها.",
     "summary18": "قس الوقت بزرّين كبيرين.",
-    "summary19": "كم مسألة تحلّ ذهنيًا قبل انتهاء الوقت؟",
+    "summary19": "حدّد الصعوبة وتحدّ أصدقاءك لتجاوز نتيجتك.",
     "summary20": "هزّ الهاتف لرمي حجر نرد واحد أو حتى ستة.",
     "summary21": "أمل الهاتف وتظاهر بشرب مشروبك.",
-    "summary22": "عدّ الأشخاص أو التكرارات بلمسة.",
+    "summary22": "زر كبير يضيف واحدًا مع كل لمسة.",
     "summary23": "أدر البلبل واكتشف أمنية اليوم.",
     "summary24": "اعرف كم يومًا بقي أو مضى على موعد مهم.",
     "summary25": "بدّل بين التركيز والراحة وتابع مجموع وقت التركيز اليوم.",
@@ -1947,10 +1946,10 @@ const messages = {
     "copyLink": "लिंक कॉपी करें",
     "copied": "लिंक कॉपी हो गया",
     "summary0": "अपनी मेज़ घड़ी के लिए डायल चुनें।",
-    "summary1": "अलार्म बजने तक मिनट और सेकंड गिनें।",
+    "summary1": "दस अंक बटन, ज़्यादा से ज़्यादा छह टैप में उलटी गिनती शुरू।",
     "summary2": "बड़े बटन वाला कैलकुलेटर। अपनी फ़ोटो को बैकग्राउंड बनाएँ, बटन की पारदर्शिता और हर बटन की ध्वनि चुनें।",
-    "summary3": "उँगली से नंबर लिखें या रेखाचित्र बनाएँ।",
-    "summary4": "स्वागत या उत्साह बढ़ाने के लिए चलता संदेश दिखाएँ।",
+    "summary3": "हाथ से लिखने की सादी नोटबुक। छिपा हुआ रबर ढूँढ सकते हैं?",
+    "summary4": "कई फ़ोन साथ रखकर लंबा संदेश एक से दूसरे पर चलाएँ।",
     "summary5": "रात की रोशनी चुनें और बंद होने का समय तय करें।",
     "summary6": "सेल्फ़ी के लिए स्क्रीन की चमक और रंग बदलें।",
     "summary7": "तस्वीर स्थिर करके कागज़ पर उसकी रेखाएँ उतारें।",
@@ -1959,16 +1958,16 @@ const messages = {
     "summary10": "माइक से आवाज़ों की तीव्रता की तुलना करें।",
     "summary11": "आवाज़ या चमकती रोशनी के साथ ताल मिलाएँ।",
     "summary12": "एक सुर बजाकर जाँचें कि वह ऊँचा है या नीचा।",
-    "summary13": "अपना संदेश बड़े अक्षरों में दिखाएँ।",
+    "summary13": "अक्षर अपने आप बड़े होते हैं, ताकि कम सुनने वाले बुज़ुर्गों से बात करना आसान हो।",
     "summary14": "उँगलियों के संकेतों से अलग-अलग कीबोर्ड पर अभ्यास करें।",
-    "summary15": "चीनी टाइपिंग की गति और गलतियाँ देखें।",
-    "summary16": "अंग्रेज़ी टाइपिंग की गति और कठिन कुंजियाँ पहचानें।",
+    "summary15": "हर बार नया पाठ पाकर बिना रटे चीनी टाइपिंग की गति जाँचें।",
+    "summary16": "बेतरतीब चुने अंग्रेज़ी शब्दों से बिना रटे टाइपिंग की कमियाँ पहचानें।",
     "summary17": "हर चक्कर का समय दर्ज करें और तुलना करें।",
     "summary18": "दो बड़े बटनों से समय मापें।",
-    "summary19": "समय खत्म होने से पहले कितने सवाल हल कर सकते हैं?",
+    "summary19": "कठिनाई चुनें और दोस्तों को अपना स्कोर पार करने की चुनौती दें।",
     "summary20": "हिलाकर एक से छह पासे फेंकें।",
     "summary21": "फ़ोन झुकाकर पीने का अभिनय करें।",
-    "summary22": "हर टैप पर एक व्यक्ति या एक बार गिनें।",
+    "summary22": "बड़े बटन पर हर टैप से गिनती एक बढ़ती है।",
     "summary23": "लट्टू घुमाकर आज की शुभकामना देखें।",
     "summary24": "खास तारीख तक बचे या बीते दिन देखें।",
     "summary25": "बीच में विराम लें और आज का कुल एकाग्र समय देखें।",
@@ -2052,10 +2051,10 @@ const messages = {
     "copyLink": "লিংক কপি করুন",
     "copied": "লিংক কপি হয়েছে",
     "summary0": "টেবিল ঘড়ির জন্য ডায়াল বেছে নিন।",
-    "summary1": "অ্যালার্ম বাজার আগে মিনিট ও সেকেন্ড গুনুন।",
+    "summary1": "দশটি সংখ্যার বোতাম। সর্বোচ্চ ছয়বার চাপলেই উল্টো গণনা শুরু।",
     "summary2": "বড় বোতামের ক্যালকুলেটর। পটভূমির ছবি, বোতামের স্বচ্ছতা ও প্রতিটি বোতামের শব্দ বেছে নিন।",
-    "summary3": "আঙুল দিয়ে নম্বর লিখুন বা ছবি আঁকুন।",
-    "summary4": "স্বাগত জানাতে চলন্ত লেখা দেখান।",
+    "summary3": "হাতে লেখার সাদামাটা খাতা। লুকানো রবারটি খুঁজে পাবেন?",
+    "summary4": "একাধিক ফোন পাশাপাশি রেখে লম্বা বার্তা চালান।",
     "summary5": "রাতের আলো বেছে নিয়ে নেভার সময় ঠিক করুন।",
     "summary6": "সেলফির জন্য পর্দার উজ্জ্বলতা ও রং বদলান।",
     "summary7": "ছবি স্থির করে কাগজে রেখা ফুটিয়ে তুলুন।",
@@ -2064,16 +2063,16 @@ const messages = {
     "summary10": "মাইকে শব্দের তীব্রতা তুলনা করুন।",
     "summary11": "শব্দ বা আলোর ঝলকে তাল রাখুন।",
     "summary12": "সুর বাজিয়ে দেখুন তা চড়া না নিচু।",
-    "summary13": "বড় অক্ষরে আপনার বার্তা দেখান।",
+    "summary13": "লেখা নিজে থেকেই বড় হয়, তাই কানে কম শোনেন এমন প্রবীণদের সঙ্গে কথা বলা সহজ।",
     "summary14": "আঙুলের নির্দেশনা দেখে নানা কিবোর্ডে শিখুন।",
-    "summary15": "চীনা টাইপের গতি ও ভুল দেখুন।",
-    "summary16": "ইংরেজি টাইপের গতি আর কঠিন কিগুলো দেখুন।",
+    "summary15": "এলোমেলোভাবে তৈরি লেখা দিয়ে মুখস্থ না করেই চীনা টাইপের গতি মাপুন।",
+    "summary16": "এলোমেলো ইংরেজি শব্দ দিয়ে মুখস্থ না করেই টাইপের দুর্বলতা ধরুন।",
     "summary17": "প্রতি চক্করের সময় লিখে তুলনা করুন।",
     "summary18": "দুটি বড় বোতামে সময় মাপুন।",
-    "summary19": "সময় শেষের আগে কটি অঙ্ক করতে পারেন?",
+    "summary19": "কঠিনতার মাত্রা বেছে বন্ধুদের আপনার স্কোর ছাড়ানোর চ্যালেঞ্জ দিন।",
     "summary20": "ঝাঁকিয়ে এক থেকে ছয়টি পাশা ফেলুন।",
     "summary21": "ফোন কাত করে পান করার ভান করুন।",
-    "summary22": "ট্যাপ করে লোক বা পুনরাবৃত্তি গুনুন।",
+    "summary22": "বড় বোতামে একবার চাপলেই এক যোগ হয়।",
     "summary23": "লাটিম ঘুরিয়ে আজকের শুভেচ্ছা দেখুন।",
     "summary24": "বিশেষ দিনের আগে বা পরের দিন গুনুন।",
     "summary25": "বিরতি নিয়ে কাজ করুন আর আজকের মনোযোগের সময় দেখুন।",
@@ -2157,10 +2156,10 @@ const messages = {
     "copyLink": "Salin tautan",
     "copied": "Tautan disalin",
     "summary0": "Pilih tampilan jam meja favoritmu.",
-    "summary1": "Hitung mundur menit dan detik hingga alarm berbunyi.",
+    "summary1": "Sepuluh tombol angka, maksimal enam ketukan untuk mulai menghitung mundur.",
     "summary2": "Kalkulator bertombol besar. Pilih foto latar, transparansi tombol, dan suara tiap tombol.",
-    "summary3": "Catat nomor atau buat sketsa dengan jari.",
-    "summary4": "Tampilkan salam atau dukungan dengan teks berjalan.",
+    "summary3": "Catatan tulisan tangan sederhana. Bisa temukan penghapus tersembunyi?",
+    "summary4": "Jajarkan beberapa ponsel untuk satu pesan berjalan yang panjang.",
     "summary5": "Pilih lampu tidur dan atur waktu mati.",
     "summary6": "Atur kecerahan dan warna layar untuk swafoto.",
     "summary7": "Kunci gambar lalu jiplak di kertas.",
@@ -2169,16 +2168,16 @@ const messages = {
     "summary10": "Bandingkan tingkat suara dengan mikrofon.",
     "summary11": "Ikuti irama bunyi atau kedipan cahaya.",
     "summary12": "Mainkan nada dan cek apakah terlalu tinggi atau rendah.",
-    "summary13": "Tampilkan pesan dalam huruf besar.",
+    "summary13": "Teks membesar otomatis agar mudah berkomunikasi dengan lansia yang kurang mendengar.",
     "summary14": "Berlatih di berbagai papan ketik dengan panduan jari.",
-    "summary15": "Ukur kecepatan mengetik aksara Mandarin dan cek kesalahan.",
-    "summary16": "Uji kecepatan mengetik bahasa Inggris dan temukan tombol sulit.",
+    "summary15": "Teks acak menguji kecepatan mengetik bahasa Mandarin tanpa hafalan.",
+    "summary16": "Kata bahasa Inggris dipilih acak agar kesulitan mengetik terlihat tanpa menghafal.",
     "summary17": "Catat dan bandingkan waktu tiap putaran.",
     "summary18": "Ukur waktu dengan dua tombol besar.",
-    "summary19": "Berapa soal yang bisa dijawab sebelum waktu habis?",
+    "summary19": "Atur kesulitan dan tantang teman mengalahkan skormu.",
     "summary20": "Kocok untuk melempar satu hingga enam dadu.",
     "summary21": "Miringkan ponsel dan pura-pura minum.",
-    "summary22": "Ketuk sekali untuk tiap orang atau pengulangan.",
+    "summary22": "Tombol besar, sekali ketuk tambah 1.",
     "summary23": "Putar gasing untuk melihat harapan hari ini.",
     "summary24": "Lihat sisa hari atau hari yang telah berlalu.",
     "summary25": "Selingi fokus dengan istirahat dan lihat total fokus hari ini.",
@@ -2262,10 +2261,10 @@ const messages = {
     "copyLink": "Sao chép liên kết",
     "copied": "Đã sao chép liên kết",
     "summary0": "Chọn mặt đồng hồ để bàn yêu thích.",
-    "summary1": "Đếm ngược phút và giây đến lúc chuông reo.",
+    "summary1": "Mười phím số, chạm tối đa sáu lần để bắt đầu đếm ngược.",
     "summary2": "Máy tính phím lớn. Tùy chỉnh ảnh nền, độ trong suốt của phím và âm thanh từng phím.",
-    "summary3": "Dùng ngón tay ghi số điện thoại hoặc vẽ phác.",
-    "summary4": "Chạy dòng chữ để đón khách hoặc cổ vũ.",
+    "summary3": "Ghi chú viết tay tối giản. Bạn tìm được cục tẩy ẩn không?",
+    "summary4": "Ghép nhiều điện thoại để chạy một dòng chữ dài nổi bật.",
     "summary5": "Chọn đèn ngủ và hẹn giờ tắt.",
     "summary6": "Chỉnh độ sáng và màu màn hình để chụp ảnh tự sướng.",
     "summary7": "Cố định hình rồi đặt giấy lên để đồ lại.",
@@ -2274,16 +2273,16 @@ const messages = {
     "summary10": "Dùng micrô so sánh độ lớn của âm thanh.",
     "summary11": "Giữ nhịp theo tiếng gõ hoặc đèn nháy.",
     "summary12": "Chơi một nốt để xem âm cao hay thấp hơn chuẩn.",
-    "summary13": "Hiện lời nhắn bằng chữ lớn cho người đối diện.",
+    "summary13": "Chữ tự phóng to giúp bạn trò chuyện với người lớn tuổi nghe kém.",
     "summary14": "Luyện gõ nhiều ngôn ngữ theo hướng dẫn đặt ngón tay.",
-    "summary15": "Đo tốc độ gõ tiếng Trung và tìm lỗi.",
-    "summary16": "Đo tốc độ gõ tiếng Anh và tìm phím hay gõ sai.",
+    "summary15": "Đo tốc độ gõ tiếng Trung bằng bài ngẫu nhiên để tránh học thuộc.",
+    "summary16": "Từ tiếng Anh ngẫu nhiên giúp tránh học thuộc và tìm ra điểm yếu khi gõ.",
     "summary17": "Ghi và so sánh thời gian từng vòng.",
     "summary18": "Bấm giờ bằng hai nút lớn.",
-    "summary19": "Bạn nhẩm đúng bao nhiêu phép tính trước khi hết giờ?",
+    "summary19": "Tự chọn độ khó và thách bạn bè vượt điểm của bạn.",
     "summary20": "Lắc để gieo từ một đến sáu viên xúc xắc.",
     "summary21": "Nghiêng điện thoại để giả vờ uống.",
-    "summary22": "Chạm để đếm người hoặc số lần.",
+    "summary22": "Nút lớn, mỗi lần chạm cộng 1.",
     "summary23": "Quay con quay để nhận lời chúc hôm nay.",
     "summary24": "Xem số ngày còn lại hoặc đã qua từ một mốc.",
     "summary25": "Xen kẽ nghỉ ngơi và theo dõi tổng giờ tập trung hôm nay.",
@@ -2367,10 +2366,10 @@ const messages = {
     "copyLink": "คัดลอกลิงก์",
     "copied": "คัดลอกลิงก์แล้ว",
     "summary0": "เลือกหน้าปัดนาฬิกาตั้งโต๊ะที่ชอบ",
-    "summary1": "นับถอยหลังเป็นนาทีและวินาทีจนเสียงเตือนดัง",
+    "summary1": "ปุ่มตัวเลขสิบปุ่ม แตะไม่เกินหกครั้งก็เริ่มนับถอยหลัง",
     "summary2": "เครื่องคิดเลขปุ่มใหญ่ เลือกรูปพื้นหลัง ปรับความโปร่งใสและตั้งเสียงแยกแต่ละปุ่ม",
-    "summary3": "ใช้นิ้วจดเบอร์โทรหรือวาดภาพร่าง",
-    "summary4": "เลื่อนข้อความเพื่อต้อนรับหรือส่งเสียงเชียร์",
+    "summary3": "จดด้วยลายมือง่าย ๆ ลองหายางลบที่ซ่อนอยู่ดูสิ!",
+    "summary4": "วางมือถือหลายเครื่องต่อกันให้ข้อความยาวเลื่อนข้ามจอ",
     "summary5": "เลือกไฟหัวเตียงและตั้งเวลาปิด",
     "summary6": "ปรับความสว่างและสีจอเพื่อถ่ายเซลฟี",
     "summary7": "ล็อกภาพแล้ววางกระดาษทาบเพื่อลอกลาย",
@@ -2379,16 +2378,16 @@ const messages = {
     "summary10": "ใช้ไมค์เปรียบเทียบระดับเสียง",
     "summary11": "ฝึกจับจังหวะตามเสียงหรือไฟกะพริบ",
     "summary12": "เล่นโน้ตแล้วดูว่าเสียงสูงหรือต่ำไป",
-    "summary13": "แสดงข้อความตัวใหญ่ให้คนตรงหน้าอ่าน",
+    "summary13": "ตัวอักษรขยายอัตโนมัติ ช่วยให้คุยกับผู้สูงวัยที่ได้ยินไม่ชัดง่ายขึ้น",
     "summary14": "ฝึกพิมพ์หลายภาษาตามตำแหน่งนิ้วที่แนะนำ",
-    "summary15": "วัดความเร็วพิมพ์ภาษาจีนและดูคำผิด",
-    "summary16": "วัดความเร็วพิมพ์อังกฤษและหาแป้นที่มักพิมพ์ผิด",
+    "summary15": "สุ่มสร้างบทความเพื่อวัดความเร็วพิมพ์ภาษาจีนโดยไม่ต้องท่องจำ",
+    "summary16": "สุ่มคำอังกฤษเพื่อป้องกันการจำโจทย์และหาจุดอ่อนในการพิมพ์",
     "summary17": "บันทึกและเปรียบเทียบเวลาแต่ละรอบ",
     "summary18": "จับเวลาด้วยปุ่มใหญ่สองปุ่ม",
-    "summary19": "ลองคิดเลขในใจให้ทันเวลา",
+    "summary19": "ตั้งความยากเองแล้วท้าเพื่อนให้ทำคะแนนแซงคุณ",
     "summary20": "เขย่าเพื่อทอยลูกเต๋าหนึ่งถึงหกลูก",
     "summary21": "เอียงโทรศัพท์แล้วทำท่าเหมือนดื่ม",
-    "summary22": "แตะเพื่อนับคนหรือนับจำนวนครั้ง",
+    "summary22": "ปุ่มใหญ่ แตะเบา ๆ แต่ละครั้งเพิ่ม 1",
     "summary23": "หมุนลูกข่างเพื่อรับคำอวยพรประจำวัน",
     "summary24": "ดูจำนวนวันที่เหลือหรือผ่านไปจากวันสำคัญ",
     "summary25": "สลับช่วงพักกับช่วงโฟกัสและดูเวลารวมวันนี้",
@@ -2406,6 +2405,9 @@ function matchLanguage(tag) {
   }
   if (Object.hasOwn(messages, base)) return base;
 }
+
+// A version sync may still supply the previous Traditional Chinese title.
+if (messages['zh-TW'].app19 === '心算練習') messages['zh-TW'].app19 = '心算挑戰';
 
 function detectLanguage(preferences, language) {
   const primary = preferences?.[0] || language;
@@ -2722,7 +2724,7 @@ function directoryURL(href,language) {
 }
 
 // A tap can end in a MouseEvent on iOS. Classify the gesture, not click.pointerType.
-function tapToOpen(box,link) {
+function guardLinkGesture(box) {
   let start, canceled=false;
   box.addEventListener('pointerdown',event=>{
     start=event;
@@ -2743,14 +2745,21 @@ function tapToOpen(box,link) {
     box.addEventListener(type,()=>{ canceled=true; start=null; });
   }
   box.addEventListener('click',event=>{
-    if (event.defaultPrevented || event.target.closest('a,button')) return;
-    if (canceled || window.getSelection()?.isCollapsed===false) return;
-    link.click();
+    // Only cancel a pointer click. Let the browser handle all navigation.
+    if (event.detail && canceled) event.preventDefault();
   });
 }
 
 // A mouse drag starting on the icon or in the gutter has no native text caret.
-// Anchor that drag at the nearest text edge. Leave native text and touch alone.
+// Use a character offset inside the link, or the nearest edge outside its text.
+// Touch selection and the link context menu stay native.
+function textCaret(x,y) {
+  const caret=document.caretPositionFromPoint?.(x,y);
+  if (caret) return [caret.offsetNode,caret.offset];
+  const range=document.caretRangeFromPoint?.(x,y);
+  if (range) return [range.startContainer,range.startOffset];
+}
+
 function selectFromEdges(box,first,last,secondLine) {
   let dragged=false;
   box.addEventListener('click',event=>{
@@ -2759,7 +2768,7 @@ function selectFromEdges(box,first,last,secondLine) {
   },true);
   box.addEventListener('pointerdown',event=>{
     dragged=false;
-    if (event.pointerType!=='mouse' || event.button!==0 || event.target.closest('button')) return;
+    if (event.pointerType!=='mouse' || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const x=event.clientX;
     const y=event.clientY;
     const start=secondLine && y>=secondLine.getBoundingClientRect().top ? secondLine : first;
@@ -2767,17 +2776,23 @@ function selectFromEdges(box,first,last,secondLine) {
     const tail=last?.getBoundingClientRect();
     const rtl=getComputedStyle(first).direction==='rtl';
     const reverse=tail && y>=tail.top && y<=tail.bottom && (rtl ? x<tail.left : x>tail.right);
-    if (!reverse && (rtl ? x<=rect.right : x>=rect.left)) return;
-    const anchor=reverse ? last.lastChild : start.firstChild;
-    const offset=reverse ? anchor.length : 0;
+    const text=event.target.closest('strong,small,code,time');
+    let anchor,offset;
+    if (text) {
+      const caret=textCaret(x,y);
+      if (!caret || !text.contains(caret[0])) return;
+      [anchor,offset]=caret;
+    } else {
+      if (!reverse && (rtl ? x<=rect.right : x>=rect.left)) return;
+      anchor=reverse ? last.lastChild : start.firstChild;
+      offset=reverse ? anchor.length : 0;
+    }
     function move(e) {
       if (!(e.buttons&1)) return stop();
       if (!dragged && Math.hypot(e.clientX-event.clientX,e.clientY-event.clientY)<4) return;
       dragged=true;
-      const caret=document.caretPositionFromPoint?.(e.clientX,e.clientY);
-      const range=caret ? null : document.caretRangeFromPoint?.(e.clientX,e.clientY);
-      const node=caret?.offsetNode ?? range?.startContainer;
-      if (node) window.getSelection().setBaseAndExtent(anchor,offset,node,caret?.offset ?? range.startOffset);
+      const caret=textCaret(e.clientX,e.clientY);
+      if (caret) window.getSelection().setBaseAndExtent(anchor,offset,...caret);
     }
     function stop() {
       window.removeEventListener('pointermove',move);
@@ -2958,10 +2973,10 @@ for (const [code, text] of Object.entries(messages)) language.add(new Option(tex
 
 const searchTerms = {
   "clock": "桌上型 鐘錶 鐘表 辉光管 輝光管 桌面 時間 时间 desk time watch",
-  "timer": "鬧鐘 倒計時 計時 煮飯 闹钟 烹饪 alarm cooking countdown",
+  "timer": "十鍵 六下 倒數計時 鬧鐘 倒計時 計時 煮飯 闹钟 烹饪 alarm cooking countdown",
   "calculator": "計算器 百分比 折扣 計算 计算器 百分数 四則運算 計算紀錄 背景 底圖 照片 相片 透明度 自訂 按鍵音 音效 錄音 声音 录音 壁纸 透明 键盘 discount percentage history photo background wallpaper transparency record recording audio sound effects 録音 効果音 녹음 grabar gravar enregistrer Aufnahme registrare запись kayıt تسجيل रिकॉर्ड রেকর্ড rekam ghi âm บันทึกเสียง",
-  "note-paper": "筆記 手寫 隨手寫 便签 笔记 手写 草稿 白板 memo handwriting sketch",
-  "scrolling-text": "接機 機場 迎接 演唱會 應援 舉牌 字幕 拼接 接机 演唱会 应援 LED banner marquee airport pickup concert aeropuerto 空港 迎え 공항",
+  "note-paper": "橡皮擦 密技 筆記 手寫 隨手寫 便签 笔记 手写 草稿 白板 memo handwriting sketch",
+  "scrolling-text": "多機拼接 接機 機場 迎接 演唱會 應援 舉牌 字幕 拼接 接机 演唱会 应援 LED banner marquee airport pickup concert aeropuerto 空港 迎え 공항",
   "night-light": "床頭 睡眠 助眠 床头 nightlight sleep",
   "fill-light": "自拍 化妝 夜拍 視訊 補光 美妝 拍照 化妆 夜景 视频 自拍照 selfie makeup night photography video lighting maquillaje maquillage schminken trucco maquiagem макияж makyaj 自撮り メイク 夜景 셀카 화장 مكياج मेकअप মেকআপ rias trang điểm แต่งหน้า",
   "lightbox": "臨摹 描紅 畫畫 绘画 临摹 tracing drawing",
@@ -2970,16 +2985,16 @@ const searchTerms = {
   "sound-meter": "分貝 分贝 噪音 噪聲 噪声 音量 聲音 db decibels noise décibels decibelios dezibel decibéis децибел デシベル 데시벨 ديسيبل เดซิเบล",
   "tempo": "節奏 拍子 練琴 节奏 练琴 BPM rhythm beat",
   "tuner": "樂器 吉他 音準 音高 调音 音准 guitar pitch tuning",
-  "big-text-board": "接機 舉牌 溝通 聽障 對話 長輩 接机 举牌 沟通 听障 airport pickup sign large text accessibility aeropuerto 空港 공항",
+  "big-text-board": "重聽長輩 放大 接機 舉牌 溝通 聽障 對話 長輩 接机 举牌 沟通 听障 airport pickup sign large text accessibility aeropuerto 空港 공항",
   "typing-studio": "注音 ㄅㄆㄇ 鍵盤 盲打 指法 打字 键盘 zhuyin bopomofo keyboard touch typing",
-  "typing-test-zh": "中打 中文輸入 中文输入 typing Chinese CPM",
-  "typing-test-en": "英打 英文輸入 英文输入 typing English WPM",
+  "typing-test-zh": "防背題 中打 中文輸入 中文输入 typing Chinese CPM",
+  "typing-test-en": "防背題 英打 英文輸入 英文输入 typing English WPM",
   "stopwatch": "碼表 秒錶 秒表 碼錶 跑步 分段 计时 码表 laps split stopwatch",
   "simple-stopwatch": "簡易碼錶 簡易碼表 極簡碼錶 碼表 秒錶 秒表 碼錶 長輩 简单 码表 stopwatch",
-  "mental-math": "數學 算術 口算 数学 算术 arithmetic math quiz",
+  "mental-math": "心算練習 自定難度 數學 算術 口算 数学 算术 arithmetic math quiz",
   "dice": "骰子 色子 骰寶 桌遊 桌游 roll dice",
   "drinks": "喝水 珍奶 奶茶 啤酒 飲料 饮料 bubble tea beer",
-  "counter": "人數 次數 點名 人数 次数 tally count",
+  "counter": "大按鍵 加一 +1 人數 次數 點名 人数 次数 tally count",
   "lucky-top": "抽籤 運氣 運勢 抽签 运气 祝福 fortune luck",
   "countdown": "倒數日 紀念日 倒數 生日 倒计时 纪念日 countdown days anniversary birthday",
   "focus-clock": "讀書 番茄鐘 番茄工作法 白噪音 环境音 番茄钟 專心 pomodoro study focus"
@@ -3005,7 +3020,7 @@ function copyButton(entry) {
   button.className = 'copy';
   button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></svg>';
   button.onclick = async () => {
-    const address = shareURL(entry.querySelector('a').href);
+    const address = shareURL(entry.href);
     const labels = messages[document.documentElement.lang];
     try {
       await navigator.clipboard.writeText(address);
@@ -3024,30 +3039,22 @@ function copyButton(entry) {
 
 
 const query = el('query');
-// Keep static links in the source for offline packaging and catalogue updates.
-// Enhance them into ordinary text between two native navigation targets.
-const entries = [...document.querySelectorAll('a.entry')].map((link,i)=>{
-  const entry=document.createElement('div');
-  entry.className=link.className;
-  link.replaceWith(entry);
-  link.className='iconLink';
-  const arrow=link.cloneNode(false);
-  arrow.className='arrowLink';
-  arrow.tabIndex=-1;
-  arrow.append(link.querySelector('.arrow'));
-  entry.append(link,link.querySelector('.name'),link.querySelector('time'),link.querySelector('code'),arrow);
+// Keep the whole native link for keyboard, context menu and new-tab actions.
+const entries = [...document.querySelectorAll('a.entry')];
+entries.forEach((entry,i)=>{
   const name=entry.querySelector('strong');
   name.id='tool-'+i;
   // The shared publisher may append a new entry before its copy is ready.
   const detail=entry.querySelector('small');
   if (!detail.dataset.text) {
     detail.removeAttribute('dir');
-    detail.dataset.text = directoryCategory(new URL(link.href).pathname.split('/')[1]);
+    detail.dataset.text = directoryCategory(new URL(entry.href).pathname.split('/')[1]);
   }
-  for (const target of [link,arrow]) target.setAttribute('aria-labelledby',name.id);
+  detail.id='description-'+i;
+  entry.setAttribute('aria-labelledby',name.id);
+  entry.setAttribute('aria-describedby',detail.id);
   selectFromEdges(entry,name,entry.querySelector('code'),detail);
-  tapToOpen(entry,link);
-  return entry;
+  guardLinkGesture(entry);
 });
 for (const link of document.links) selectableLink(link);
 
@@ -3060,7 +3067,7 @@ view.setItems(entries.map((entry,i) => {
   star.type = 'button';
   const date = entry.querySelector('time');
   const name = () => entry.querySelector('strong').textContent;
-  const id = new URL(entry.querySelector('a').href).pathname.split('/')[1];
+  const id = new URL(entry.href).pathname.split('/')[1];
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry,copyButton(entry));
@@ -3068,7 +3075,7 @@ view.setItems(entries.map((entry,i) => {
 }), (item,group) => {
   const text = [item.name(), messages.en['app'+item.i], item.id, group, searchTerms[item.id],
     item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
-    item.entry.querySelector('a').href, item.entry.querySelector('code').textContent];
+    item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
 });
 
@@ -3098,8 +3105,8 @@ function translate() {
     const button=entry.parentNode.querySelector('.copy');
     button.title=t.copyLink;
     button.setAttribute('aria-label',t.copyLink+' · '+entry.querySelector('strong').textContent);
-    const destination = directoryURL(entry.querySelector('a').href,code);
-    for (const target of entry.querySelectorAll('a')) target.setAttribute('href',destination);
+    const destination = directoryURL(entry.href,code);
+    entry.setAttribute('href',destination);
   }
   view.translate(code,t);
   filter();
