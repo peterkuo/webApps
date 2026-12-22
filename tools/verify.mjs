@@ -62,11 +62,11 @@ test('one portable file with same version and full license', () => {
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
-test('27 public destinations are unique and equally accessible offline', () => {
+test('28 public destinations are unique and equally accessible offline', () => {
   const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)].map(m=>m[1]);
   const links=paths('index.html');
-  assert.equal(links.length,27);
-  assert.equal(new Set(links).size,27);
+  assert.equal(links.length,28);
+  assert.equal(new Set(links).size,28);
   for (const link of links) assert.ok(read('README.md').includes('('+link+')'), link);
   for (const url of links) assert.match(url,/^https:\/\/peterkuo\.github\.io\/[\w-]+\/$/);
   assert.deepEqual(paths('offline.html'),links);

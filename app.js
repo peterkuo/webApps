@@ -37,7 +37,8 @@ const searchTerms = {
   "counter": "大按鍵 加一 +1 人數 次數 點名 人数 次数 tally count",
   "lucky-top": "抽籤 運氣 運勢 抽签 运气 祝福 fortune luck",
   "countdown": "倒數日 紀念日 倒數 生日 倒计时 纪念日 countdown days anniversary birthday",
-  "focus-clock": "讀書 番茄鐘 番茄工作法 白噪音 环境音 番茄钟 專心 pomodoro study focus"
+  "focus-clock": "讀書 番茄鐘 番茄工作法 白噪音 环境音 番茄钟 專心 pomodoro study focus",
+  "xiangqi": "象棋 中國象棋 中国象棋 殘局 残局 棋譜 棋谱 紅方 黑方 電腦 AI xiangqi chinese chess endgame pgn fen シャンチー 중국장기 cờ tướng หมากรุกจีน"
 };
 
 function matchesSearch(fields, query) {
