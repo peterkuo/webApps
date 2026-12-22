@@ -61,11 +61,11 @@ test('one portable file with same version and full license', () => {
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
-test('26 public destinations are unique and equally accessible offline', () => {
+test('27 public destinations are unique and equally accessible offline', () => {
   const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)].map(m=>m[1]);
   const links=paths('index.html');
-  assert.equal(links.length,26);
-  assert.equal(new Set(links).size,26);
+  assert.equal(links.length,27);
+  assert.equal(new Set(links).size,27);
   for (const link of links) assert.ok(read('README.md').includes('('+link+')'), link);
   for (const url of links) assert.match(url,/^https:\/\/peterkuo\.github\.io\/[\w-]+\/$/);
   assert.deepEqual(paths('offline.html'),links);
@@ -158,11 +158,11 @@ test('text, icon and version keep a single native destination independent of the
   }
 });
 
-test('only note-paper and focus-clock opt into browser updates, preserving the chosen language',()=>{
+test('only note-paper, focus-clock and same-frame opt into browser updates, preserving the chosen language',()=>{
   const context={URL};
   runInNewContext(read('directory-view.js'),context);
   const entries=[...read('index.html').matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)];
-  const optedIn=['https://peterkuo.github.io/note-paper/','https://peterkuo.github.io/focus-clock/'];
+  const optedIn=['https://peterkuo.github.io/note-paper/','https://peterkuo.github.io/focus-clock/','https://peterkuo.github.io/same-frame/'];
   assert.equal(context.directoryCategory('focus-clock'),'timeTools');
   for(const base of optedIn) assert.equal(entries.filter(([,url])=>url===base).length,1);
   for(const [,url] of entries){
@@ -574,7 +574,7 @@ test('each published description is localized and visible in the offline copy', 
   for (const [row,i] of [...page.matchAll(/<a class="entry [\s\S]*?<\/a>/g)].map(([s],i)=>[s,i])) {
     const key = 'summary'+i;
     // New rows from the sibling publisher have a category fallback until edited.
-    if (i >= 26 && !messages.en[key]) {
+    if (i >= 27 && !messages.en[key]) {
       assert.match(row, /<small dir="ltr">peterkuo\.github\.io\/[\w-]+\/<\/small>/);
       assert.ok(read('app.js').includes('detail.dataset.text = directoryCategory('));
       continue;
@@ -603,6 +603,7 @@ test('task search matches common queries and keeps URL search', () => {
   }
   assert.deepEqual(find('接機'),['scrolling-text','big-text-board']);
   assert.deepEqual(find('注音'),['typing-studio']);
+  assert.deepEqual(find('交換 構圖'),['same-frame']);
   assert.deepEqual(find('分貝'),['sound-meter']);
   assert.deepEqual(find('找人'),['find-me']);
   assert.equal(t.app19,'心算挑戰');

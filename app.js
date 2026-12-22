@@ -11,6 +11,7 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const searchTerms = {
+  "same-frame": "相機 拍照 構圖 疊圖 交換 旅遊 取景 合照 相机 拍照 构图 叠图 camera photo framing overlay match background",
   "clock": "桌上型 鐘錶 鐘表 辉光管 輝光管 桌面 時間 时间 desk time watch",
   "timer": "十鍵 六下 倒數計時 鬧鐘 倒計時 計時 煮飯 闹钟 烹饪 alarm cooking countdown",
   "calculator": "計算器 百分比 折扣 計算 计算器 百分数 四則運算 計算紀錄 背景 底圖 照片 相片 透明度 自訂 按鍵音 音效 錄音 声音 录音 壁纸 透明 键盘 discount percentage history photo background wallpaper transparency record recording audio sound effects 録音 効果音 녹음 grabar gravar enregistrer Aufnahme registrare запись kayıt تسجيل रिकॉर्ड রেকর্ড rekam ghi âm บันทึกเสียง",

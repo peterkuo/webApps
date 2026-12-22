@@ -104,7 +104,9 @@ const messages = {
     "summary23": "Spin the top to reveal a wish for today.",
     "summary24": "See days left until an event or days since.",
     "summary25": "Alternate focus and breaks and track today’s total.",
-    "copyHelp": "Use the copy icon beside a tool to share its link in this language."
+    "copyHelp": "Use the copy icon beside a tool to share its link in this language.",
+    "app26": "Same Frame",
+    "summary26": "Take turns taking photos with the same framing."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -209,7 +211,9 @@ const messages = {
     "summary23": "轉動陀螺，看看今天抽到哪句祝福。",
     "summary24": "看重要日子還有幾天，或已過幾天。",
     "summary25": "輪流專心和休息，累計今天的專注時間。",
-    "copyHelp": "按工具旁的複製圖示，就能分享目前語言的連結。"
+    "copyHelp": "按工具旁的複製圖示，就能分享目前語言的連結。",
+    "app26": "換你拍",
+    "summary26": "交換拍照，對準上一張的背景，拍出相同構圖。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -314,7 +318,9 @@ const messages = {
     "summary23": "转动陀螺，看看今天抽到哪句祝福。",
     "summary24": "查看距离重要日子还有或已过几天。",
     "summary25": "交替专注和休息，累计今天的专注时间。",
-    "copyHelp": "点工具旁的复制图标，分享当前语言的链接。"
+    "copyHelp": "点工具旁的复制图标，分享当前语言的链接。",
+    "app26": "换你拍",
+    "summary26": "轮流拍照，对准上一张的背景，拍出相同构图。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -419,7 +425,9 @@ const messages = {
     "summary23": "こまを回して今日のひと言を引こう。",
     "summary24": "大切な日までの残り日数や経過日数を表示。",
     "summary25": "集中と休憩を繰り返し、今日の集中時間を記録。",
-    "copyHelp": "ツール横のコピーアイコンで現在の言語のリンクを共有できます。"
+    "copyHelp": "ツール横のコピーアイコンで現在の言語のリンクを共有できます。",
+    "app26": "交代カメラ",
+    "summary26": "前の写真の背景に合わせて、同じ構図で交代して撮影。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -524,7 +532,9 @@ const messages = {
     "summary23": "팽이를 돌려 오늘의 덕담을 만나 보세요.",
     "summary24": "기념일까지 남은 날과 지난 날을 확인해요.",
     "summary25": "집중과 휴식을 번갈아 하며 오늘의 집중 시간을 기록해요.",
-    "copyHelp": "도구 옆 복사 아이콘을 누르면 현재 언어의 링크를 공유할 수 있어요."
+    "copyHelp": "도구 옆 복사 아이콘을 누르면 현재 언어의 링크를 공유할 수 있어요.",
+    "app26": "교대 카메라",
+    "summary26": "앞 사진의 배경에 맞춰 같은 구도로 번갈아 찍어 보세요."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -629,7 +639,9 @@ const messages = {
     "summary23": "Gira la peonza y descubre tu deseo del día.",
     "summary24": "Consulta cuántos días faltan o han pasado.",
     "summary25": "Alterna pausas y trabajo y suma el tiempo de concentración.",
-    "copyHelp": "Usa el icono de copia para compartir el enlace en este idioma."
+    "copyHelp": "Usa el icono de copia para compartir el enlace en este idioma.",
+    "app26": "Mismo encuadre",
+    "summary26": "Túrnense para tomar fotos con el mismo encuadre."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -734,7 +746,9 @@ const messages = {
     "summary23": "Gire o pião e descubra a mensagem do dia.",
     "summary24": "Veja quantos dias faltam ou já passaram.",
     "summary25": "Alterne foco e pausas e acompanhe o total diário.",
-    "copyHelp": "Use o ícone de cópia para compartilhar o link neste idioma."
+    "copyHelp": "Use o ícone de cópia para compartilhar o link neste idioma.",
+    "app26": "Mesmo quadro",
+    "summary26": "Revezem-se para tirar fotos com o mesmo enquadramento."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -839,7 +853,9 @@ const messages = {
     "summary23": "Lancez la toupie pour découvrir le vœu du jour.",
     "summary24": "Consultez les jours restants ou écoulés.",
     "summary25": "Alternez travail et pauses et suivez votre temps de concentration.",
-    "copyHelp": "Utilisez l’icône de copie pour partager le lien dans cette langue."
+    "copyHelp": "Utilisez l’icône de copie pour partager le lien dans cette langue.",
+    "app26": "Même cadrage",
+    "summary26": "Photographiez-vous à tour de rôle avec le même cadrage."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -944,7 +960,9 @@ const messages = {
     "summary23": "Dreh den Kreisel für deinen Glücksspruch.",
     "summary24": "Sieh die Tage bis zu einem Datum oder seitdem.",
     "summary25": "Wechsle Fokus und Pausen ab und verfolge die Tageszeit im Fokus.",
-    "copyHelp": "Mit dem Kopiersymbol teilst du den Link in dieser Sprache."
+    "copyHelp": "Mit dem Kopiersymbol teilst du den Link in dieser Sprache.",
+    "app26": "Gleicher Bildausschnitt",
+    "summary26": "Fotografiert euch abwechselnd mit demselben Bildausschnitt."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1049,7 +1067,9 @@ const messages = {
     "summary23": "Gira la trottola e scopri l’augurio del giorno.",
     "summary24": "Controlla quanti giorni mancano o sono passati.",
     "summary25": "Alterna pause e concentrazione e segui il totale di oggi.",
-    "copyHelp": "Usa l’icona di copia per condividere il link in questa lingua."
+    "copyHelp": "Usa l’icona di copia per condividere il link in questa lingua.",
+    "app26": "Stessa inquadratura",
+    "summary26": "Scattate a turno con la stessa inquadratura."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1154,7 +1174,9 @@ const messages = {
     "summary23": "Запустите волчок и получите пожелание на сегодня.",
     "summary24": "Узнайте, сколько дней осталось или прошло.",
     "summary25": "Чередуйте работу и отдых и следите за временем работы за день.",
-    "copyHelp": "Нажмите значок копирования, чтобы поделиться ссылкой на этом языке."
+    "copyHelp": "Нажмите значок копирования, чтобы поделиться ссылкой на этом языке.",
+    "app26": "Тот же кадр",
+    "summary26": "Снимайте друг друга по очереди с одной и той же композицией."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1259,7 +1281,9 @@ const messages = {
     "summary23": "Topacı çevir, günün dileğini gör.",
     "summary24": "Özel günlere kalan veya geçen günleri gör.",
     "summary25": "Molalar vererek çalış, günlük odak süreni izle.",
-    "copyHelp": "Bağlantıyı bu dilde paylaşmak için kopyalama simgesine dokun."
+    "copyHelp": "Bağlantıyı bu dilde paylaşmak için kopyalama simgesine dokun.",
+    "app26": "Aynı Kare",
+    "summary26": "Aynı kadrajla sırayla birbirinizin fotoğrafını çekin."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1364,7 +1388,9 @@ const messages = {
     "summary23": "أدر البلبل واكتشف أمنية اليوم.",
     "summary24": "اعرف كم يومًا بقي أو مضى على موعد مهم.",
     "summary25": "بدّل بين التركيز والراحة وتابع مجموع وقت التركيز اليوم.",
-    "copyHelp": "اضغط على رمز النسخ بجانب الأداة لمشاركة رابطها بهذه اللغة."
+    "copyHelp": "اضغط على رمز النسخ بجانب الأداة لمشاركة رابطها بهذه اللغة.",
+    "app26": "نفس الإطار",
+    "summary26": "تبادلوا التصوير وطابقوا خلفية الصورة الأولى."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1469,7 +1495,9 @@ const messages = {
     "summary23": "लट्टू घुमाकर आज की शुभकामना देखें।",
     "summary24": "खास तारीख तक बचे या बीते दिन देखें।",
     "summary25": "बीच में विराम लें और आज का कुल एकाग्र समय देखें।",
-    "copyHelp": "इस भाषा में लिंक साझा करने के लिए कॉपी आइकन दबाएँ।"
+    "copyHelp": "इस भाषा में लिंक साझा करने के लिए कॉपी आइकन दबाएँ।",
+    "app26": "वही फ़्रेम",
+    "summary26": "पहली फ़ोटो की पृष्ठभूमि मिलाकर बारी-बारी से फ़ोटो लें।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1574,7 +1602,9 @@ const messages = {
     "summary23": "লাটিম ঘুরিয়ে আজকের শুভেচ্ছা দেখুন।",
     "summary24": "বিশেষ দিনের আগে বা পরের দিন গুনুন।",
     "summary25": "বিরতি নিয়ে কাজ করুন আর আজকের মনোযোগের সময় দেখুন।",
-    "copyHelp": "এই ভাষায় লিংক শেয়ার করতে কপি আইকনে চাপুন।"
+    "copyHelp": "এই ভাষায় লিংক শেয়ার করতে কপি আইকনে চাপুন।",
+    "app26": "একই ফ্রেম",
+    "summary26": "প্রথম ছবির পটভূমি মিলিয়ে পালা করে ছবি তুলুন।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -1679,7 +1709,9 @@ const messages = {
     "summary23": "Putar gasing untuk melihat harapan hari ini.",
     "summary24": "Lihat sisa hari atau hari yang telah berlalu.",
     "summary25": "Selingi fokus dengan istirahat dan lihat total fokus hari ini.",
-    "copyHelp": "Gunakan ikon salin untuk membagikan tautan dalam bahasa ini."
+    "copyHelp": "Gunakan ikon salin untuk membagikan tautan dalam bahasa ini.",
+    "app26": "Bingkai Sama",
+    "summary26": "Bergantian memotret dengan komposisi yang sama."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -1784,7 +1816,9 @@ const messages = {
     "summary23": "Quay con quay để nhận lời chúc hôm nay.",
     "summary24": "Xem số ngày còn lại hoặc đã qua từ một mốc.",
     "summary25": "Xen kẽ nghỉ ngơi và theo dõi tổng giờ tập trung hôm nay.",
-    "copyHelp": "Nhấn biểu tượng sao chép để chia sẻ liên kết bằng ngôn ngữ này."
+    "copyHelp": "Nhấn biểu tượng sao chép để chia sẻ liên kết bằng ngôn ngữ này.",
+    "app26": "Cùng khung hình",
+    "summary26": "Thay phiên nhau chụp ảnh với cùng bố cục."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -1889,7 +1923,9 @@ const messages = {
     "summary23": "หมุนลูกข่างเพื่อรับคำอวยพรประจำวัน",
     "summary24": "ดูจำนวนวันที่เหลือหรือผ่านไปจากวันสำคัญ",
     "summary25": "สลับช่วงพักกับช่วงโฟกัสและดูเวลารวมวันนี้",
-    "copyHelp": "แตะไอคอนคัดลอกเพื่อแชร์ลิงก์ในภาษานี้"
+    "copyHelp": "แตะไอคอนคัดลอกเพื่อแชร์ลิงก์ในภาษานี้",
+    "app26": "เฟรมเดิม",
+    "summary26": "ผลัดกันถ่ายภาพโดยจัดฉากหลังให้ตรงกับภาพแรก"
   }
 };
 

@@ -48,7 +48,7 @@ const directoryGroups = {
   lights: ['night-light','fill-light','lightbox'],
   measures: ['find-me','clinometer','sound-meter'],
   music: ['tempo','tuner'],
-  fun: ['dice','drinks','lucky-top'],
+  fun: ['dice','drinks','lucky-top','same-frame'],
   other: []
 };
 
@@ -60,7 +60,7 @@ function directoryCategory(id) {
 function directoryURL(href,language) {
   const url=new URL(href);
   url.searchParams.set('lang',language);
-  if (url.origin==='https://peterkuo.github.io' && ['/note-paper/','/focus-clock/'].includes(url.pathname)) {
+  if (url.origin==='https://peterkuo.github.io' && ['/note-paper/','/focus-clock/','/same-frame/'].includes(url.pathname)) {
     url.searchParams.set('from','webApps');
     url.searchParams.set('__launch','browser'); // The worker chooses its cache before site.js runs.
   }
