@@ -16,6 +16,25 @@ function git(...args) {
   return execFileSync('git', args, { encoding: 'utf8', stdio: ['inherit', 'pipe', 'inherit'] }).trim();
 }
 
+// Only the production directory can request an index refresh. In particular,
+// R023 runs this publisher in a temporary clone against a local bare remote.
+const official = /^(?:https:\/\/github\.com\/|git@github\.com:|ssh:\/\/git@github\.com\/)peterkuo\/webApps(?:\.git)?$/;
+
+export function afterPublish(sha, before, readGit = git, run = execFileSync) {
+  if (!official.test(readGit('remote','get-url','--all','origin')) ||
+      !official.test(readGit('remote','get-url','--push','--all','origin'))) return;
+  const args = ['../webapp-kit/tools/sitemap-sync.mjs','--after-directory',sha];
+  // A retry has no new base. Let the coordinator recover its pending range.
+  if (before && before !== sha) args.push(before);
+  try {
+    // Inherit the current directory, writer lock and the coordinator's JSON output.
+    run(process.execPath,args,{stdio:'inherit'});
+  } catch (cause) {
+    throw new Error('Directory already pushed at '+sha+
+      '. Sitemap verification pending. Retry node tools/publish.mjs on the same clean main.',{cause});
+  }
+}
+
 function publish() {
   if (git('branch', '--show-current') !== 'main' || git('status', '--porcelain')) {
     throw Error('Commit the intended changes on main before publishing.');
@@ -27,6 +46,7 @@ function publish() {
   const remote = hasMain ? git('rev-parse', 'FETCH_HEAD') : null;
   if (remote === git('rev-parse', 'HEAD')) {
     console.log('Already published at', remote);
+    afterPublish(remote,remote);
     return;
   }
   if (remote) git('merge-base', '--is-ancestor', remote, 'HEAD');
@@ -55,6 +75,7 @@ function publish() {
     throw Error('The remote HEAD could not be verified.');
   }
   console.log(release, sha);
+  afterPublish(sha,remote);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) publish();

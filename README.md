@@ -76,3 +76,5 @@ I write under the pen name TaiOne, which sounds like Taiwan. If these little too
 ## Version history
 
 Open Help (?) and expand **Version history** while online to open a previous release in a new tab or download its standalone HTML. The three latest older releases appear first. Saved settings stay separate. Older builds are fixed and do not get updates. The historical directory links to the live tools. For a confirmed release, run `node tools/publish.mjs` on a clean main branch after verifying the previous deployment. The publisher archives that release before incrementing the version. See [handoff](docs/HANDOFF.md).
+
+After a verified production push, the publisher passes the previous and current commits to the sibling webapp-kit Sitemap coordinator. Only newly listed public tools or pending checks can require a root index refresh. Local builds skip this step. If the push succeeded but the Sitemap check failed, rerun `node tools/publish.mjs` on the same clean main branch to resume without another release.
