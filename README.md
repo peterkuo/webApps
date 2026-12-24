@@ -55,7 +55,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Xiangqi Master](https://peterkuo.github.io/xiangqi-master/) | [xiangqi-master](https://github.com/peterkuo/xiangqi-master) |
 | [Chess](https://peterkuo.github.io/chess/) | [chess](https://github.com/peterkuo/chess) |
 | [Chess Master](https://peterkuo.github.io/chess-master/) | [chess-master](https://github.com/peterkuo/chess-master) |
-| [Rock Paper Scissors](https://peterkuo.github.io/rock-paper-scissors/) | [rock-paper-scissors](https://github.com/peterkuo/rock-paper-scissors) |
+| [Anti-Cheat Rock Paper Scissors](https://peterkuo.github.io/rock-paper-scissors/) | [rock-paper-scissors](https://github.com/peterkuo/rock-paper-scissors) |
 
 ## Development
 
