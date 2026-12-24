@@ -125,7 +125,9 @@ const messages = {
     "app31": "Anti-Cheat Rock Paper Scissors",
     "summary29": "Play Chess offline against a 6-level AI with move evaluation, 100 classic studies, and P2P multiplayer.",
     "summary30": "Grandmaster-strength offline Chess powered by Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Fair SHA-256 commit-reveal Rock Paper Scissors with QR P2P rooms, agreements, handicaps, and live spectators."
+    "summary31": "Fair SHA-256 commit-reveal Rock Paper Scissors with QR P2P rooms, agreements, handicaps, and live spectators.",
+    "heroTagline": "Little tools. Better everyday life.",
+    "heroMeta": "No install · Ad-free · Offline-ready · Open source"
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -251,7 +253,9 @@ const messages = {
     "app31": "防作弊猜拳",
     "summary29": "離線也能玩的六級西洋棋，附走法勝率評估、百局名局打譜、擺殘局與雙人對戰。",
     "summary30": "對標人類天花板的特級大師西洋棋，內建 Stockfish 19 Lite NNUE WASM（3400+ ELO，GPL-3.0）。",
-    "summary31": "防慢出防作弊的線上對戰猜拳（SHA-256 加密鎖拳），支援 QR 開房、約定留證、讓分與即時觀戰。"
+    "summary31": "防慢出防作弊的線上對戰猜拳（SHA-256 加密鎖拳），支援 QR 開房、約定留證、讓分與即時觀戰。",
+    "heroTagline": "讓生活更方便的免費小工具。",
+    "heroMeta": "免下載安裝 · 無廣告 · 離線可用 · 開源"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -377,7 +381,9 @@ const messages = {
     "app31": "防作弊猜拳",
     "summary29": "离线也能玩的六级国际象棋，附走法胜率评估、百局名局打谱、摆残局与双人对战。",
     "summary30": "对标人类天花板的特级大师国际象棋，内置 Stockfish 19 Lite NNUE WASM（3400+ ELO，GPL-3.0）。",
-    "summary31": "防慢出防作弊的在线对战猜拳（SHA-256 加密锁拳），支持二维码开房、约定留证、让分与实时观战。"
+    "summary31": "防慢出防作弊的在线对战猜拳（SHA-256 加密锁拳），支持二维码开房、约定留证、让分与实时观战。",
+    "heroTagline": "让生活更方便的免费小工具。",
+    "heroMeta": "免下载安装 · 无广告 · 离线可用 · 开源"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -503,7 +509,9 @@ const messages = {
     "app31": "後出し防止じゃんけん",
     "summary29": "6段階AI・評価値・名局100選・P2P対戦を備えたオフライン対応チェス。",
     "summary30": "Stockfish 19 Lite NNUE WASM 搭載のグランドマスター級オフラインチェス（3400+ ELO、GPL-3.0）。",
-    "summary31": "SHA-256コミット公開で後出し防止。QR対戦・約束カード・ハンデ・観戦対応のじゃんけん。"
+    "summary31": "SHA-256コミット公開で後出し防止。QR対戦・約束カード・ハンデ・観戦対応のじゃんけん。",
+    "heroTagline": "毎日の暮らしをちょっと便利にする無料ツール。",
+    "heroMeta": "インストール不要 · 広告なし · オフライン対応 · オープンソース"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -629,7 +637,9 @@ const messages = {
     "app31": "부정방지 가위바위보",
     "summary29": "6단계 AI, 수 평가, 명국 100선 및 P2P 대전을 지원하는 오프라인 체스.",
     "summary30": "Stockfish 19 Lite NNUE WASM 기반 그랜드마스터급 오프라인 체스 (3400+ ELO, GPL-3.0).",
-    "summary31": "SHA-256 커밋-공개로 늦내기 방지. QR 대전, 약속 증명, 핸디캡 및 실시간 관전 지원."
+    "summary31": "SHA-256 커밋-공개로 늦내기 방지. QR 대전, 약속 증명, 핸디캡 및 실시간 관전 지원.",
+    "heroTagline": "일상을 더 편하게 만드는 무료 미니 도구.",
+    "heroMeta": "설치 불필요 · 광고 없음 · 오프라인 지원 · 오픈 소스"
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -755,7 +765,9 @@ const messages = {
     "app31": "Piedra, papel o tijera sin trampas",
     "summary29": "Ajedrez sin conexión contra IA de 6 niveles, evaluación de jugadas, 100 partidas clásicas y duelo P2P.",
     "summary30": "Ajedrez de Gran Maestro sin conexión con Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Piedra, papel o tijera justo con SHA-256, salas QR P2P, acuerdos, hándicaps y espectadores en vivo."
+    "summary31": "Piedra, papel o tijera justo con SHA-256, salas QR P2P, acuerdos, hándicaps y espectadores en vivo.",
+    "heroTagline": "Pequeñas herramientas para una vida cotidiana mejor.",
+    "heroMeta": "Sin instalación · Sin anuncios · Funciona sin conexión · Código abierto"
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -881,7 +893,9 @@ const messages = {
     "app31": "Pedra, Papel e Tesoura sem Trapaça",
     "summary29": "Xadrez offline contra IA de 6 níveis, avaliação de lances, 100 partidas clássicas e duelo P2P.",
     "summary30": "Xadrez nível Grande Mestre offline com Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Pedra, papel e tesoura justo com SHA-256, salas QR P2P, acordos, handicaps e espectadores ao vivo."
+    "summary31": "Pedra, papel e tesoura justo com SHA-256, salas QR P2P, acordos, handicaps e espectadores ao vivo.",
+    "heroTagline": "Pequenas ferramentas para facilitar o seu dia a dia.",
+    "heroMeta": "Sem instalação · Sem anúncios · Funciona offline · Código aberto"
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1007,7 +1021,9 @@ const messages = {
     "app31": "Pierre-Feuille-Ciseaux anti-triche",
     "summary29": "Échecs hors ligne contre une IA à 6 niveaux, évaluation des coups, 100 parties classiques et duel P2P.",
     "summary30": "Échecs niveau Grand Maître hors ligne propulsés par Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Pierre-Feuille-Ciseaux équitable SHA-256 avec salles QR P2P, accords, handicaps et spectateurs en direct."
+    "summary31": "Pierre-Feuille-Ciseaux équitable SHA-256 avec salles QR P2P, accords, handicaps et spectateurs en direct.",
+    "heroTagline": "Petits outils gratuits pour simplifier le quotidien.",
+    "heroMeta": "Sans installation · Sans publicité · Hors ligne · Open source"
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1133,7 +1149,9 @@ const messages = {
     "app31": "Schere-Stein-Papier (Anti-Cheat)",
     "summary29": "Offline-Schach gegen 6-Stufen-KI mit Zugbewertung, 100 Klassikern und P2P-Duell.",
     "summary30": "Offline-Schach auf Großmeister-Niveau mit Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Faires SHA-256 Schere-Stein-Papier mit QR-P2P-Räumen, Vereinbarungen, Handicaps und Live-Zuschauern."
+    "summary31": "Faires SHA-256 Schere-Stein-Papier mit QR-P2P-Räumen, Vereinbarungen, Handicaps und Live-Zuschauern.",
+    "heroTagline": "Kleine kostenlose Tools für einen leichteren Alltag.",
+    "heroMeta": "Ohne Installation · Werbefrei · Offline nutzbar · Open Source"
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1259,7 +1277,9 @@ const messages = {
     "app31": "Sasso Carta Forbice anti-trucco",
     "summary29": "Scacchi offline contro IA a 6 livelli, valutazione mosse, 100 partite classiche e sfida P2P.",
     "summary30": "Scacchi offline di livello Grande Maestro con Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Sasso Carta Forbice equo con SHA-256, stanze QR P2P, accordi, handicap e spettatori dal vivo."
+    "summary31": "Sasso Carta Forbice equo con SHA-256, stanze QR P2P, accordi, handicap e spettatori dal vivo.",
+    "heroTagline": "Piccoli strumenti gratuiti per migliorare la vita di tutti i giorni.",
+    "heroMeta": "Senza installazione · Senza pubblicità · Offline · Open source"
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1385,7 +1405,9 @@ const messages = {
     "app31": "Честные камень-ножницы-бумага",
     "summary29": "Офлайн-шахматы с ИИ 6 уровней, оценкой ходов, 100 классическими партиями и P2P-игрой.",
     "summary30": "Офлайн-шахматы уровня гроссмейстера на базе Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Честная игра «Камень-ножницы-бумага» на SHA-256 с QR P2P-комнатами, условиями, форой и зрителями."
+    "summary31": "Честная игра «Камень-ножницы-бумага» на SHA-256 с QR P2P-комнатами, условиями, форой и зрителями.",
+    "heroTagline": "Небольшие бесплатные инструменты для удобной повседневной жизни.",
+    "heroMeta": "Без установки · Без рекламы · Работает офлайн · Открытый код"
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1511,7 +1533,9 @@ const messages = {
     "app31": "Hilesiz Taş Kağıt Makas",
     "summary29": "6 seviyeli yapay zeka, hamle değerlendirmesi, 100 klasik oyun ve P2P eşleşmeli çevrimdışı satranç.",
     "summary30": "Stockfish 19 Lite NNUE WASM destekli Büyükusta seviyesi çevrimdışı satranç (3400+ ELO, GPL-3.0).",
-    "summary31": "SHA-256 ile adil Taş Kağıt Makas: QR P2P odalar, anlaşma kartı, handikap ve canlı izleyiciler."
+    "summary31": "SHA-256 ile adil Taş Kağıt Makas: QR P2P odalar, anlaşma kartı, handikap ve canlı izleyiciler.",
+    "heroTagline": "Günlük hayatı kolaylaştıran ücretsiz küçük araçlar.",
+    "heroMeta": "Kurulum yok · Reklamsız · Çevrimdışı çalışır · Açık kaynak"
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1637,7 +1661,9 @@ const messages = {
     "app31": "حجر ورقة مقص بلا غش",
     "summary29": "شطرنج دون إنترنت ضد ذكاء اصطناعي من 6 مستويات مع تقييم النقلات و100 مباراة كلاسيكية ولعب ثنائي.",
     "summary30": "شطرنج بمستوى أستاذ كبير دون إنترنت بمحرك Stockfish 19 Lite NNUE WASM ‏(3400+ ELO، ‏GPL-3.0).",
-    "summary31": "لعبة حجر ورقة مقص عادلة بتشفير SHA-256 مع غرف QR P2P، اتفاقيات، تكافؤ ومشاهدة مباشرة."
+    "summary31": "لعبة حجر ورقة مقص عادلة بتشفير SHA-256 مع غرف QR P2P، اتفاقيات، تكافؤ ومشاهدة مباشرة.",
+    "heroTagline": "أدوات صغيرة مجانية لحياة يومية أسهل.",
+    "heroMeta": "دون تثبيت · بلا إعلانات · يعمل دون إنترنت · مفتوح المصدر"
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1763,7 +1789,9 @@ const messages = {
     "app31": "निष्पक्ष पत्थर कागज कैंची",
     "summary29": "6-स्तरीय AI, चाल मूल्यांकन, 100 क्लासिक खेलों और P2P मुकाबले के साथ ऑफ़लाइन शतरंज।",
     "summary30": "Stockfish 19 Lite NNUE WASM द्वारा संचालित ग्रैंडमास्टर-स्तरीय ऑफ़लाइन शतरंज (3400+ ELO, GPL-3.0)।",
-    "summary31": "SHA-256 के साथ निष्पक्ष पत्थर कागज कैंची: QR P2P रूम, समझौते, हैंडीकैप और लाइव दर्शक।"
+    "summary31": "SHA-256 के साथ निष्पक्ष पत्थर कागज कैंची: QR P2P रूम, समझौते, हैंडीकैप और लाइव दर्शक।",
+    "heroTagline": "रोज़मर्रा की ज़िंदगी आसान बनाने वाले मुफ़्त छोटे टूल।",
+    "heroMeta": "बिना इंस्टॉल · विज्ञापन-मुक्त · ऑफ़लाइन उपलब्ध · ओपन सोर्स"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1889,7 +1917,9 @@ const messages = {
     "app31": "প্রতারণামুক্ত পাথর কাগজ কাঁচি",
     "summary29": "৬-স্তরের AI, চাল মূল্যায়ন, ১০০টি ক্লাসিক খেলা এবং P2P ম্যাচসহ অফলাইন দাবা।",
     "summary30": "Stockfish 19 Lite NNUE WASM চালিত গ্র্যান্ডমাস্টার-মানের অফলাইন দাবা (3400+ ELO, GPL-3.0)।",
-    "summary31": "SHA-256 সমৃদ্ধ ন্যায্য পাথর কাগজ কাঁচি: QR P2P রুম, চুক্তি, হ্যান্ডিক্যাপ ও লাইভ দর্শক।"
+    "summary31": "SHA-256 সমৃদ্ধ ন্যায্য পাথর কাগজ কাঁচি: QR P2P রুম, চুক্তি, হ্যান্ডিক্যাপ ও লাইভ দর্শক।",
+    "heroTagline": "দৈনন্দিন জীবন সহজ করার বিনামূল্যের ছোট টুল।",
+    "heroMeta": "ইনস্টল ছাড়াই · বিজ্ঞাপনমুক্ত · অফলাইনে চলে · ওপেন সোর্স"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2015,7 +2045,9 @@ const messages = {
     "app31": "Suit Anti-Curang",
     "summary29": "Catur offline melawan AI 6 level dengan evaluasi langkah, 100 partai klasik, dan duel P2P.",
     "summary30": "Catur offline kelas Grandmaster bertenaga Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Batu Gunting Kertas adil dengan SHA-256, ruang QR P2P, perjanjian, handicap, dan penonton langsung."
+    "summary31": "Batu Gunting Kertas adil dengan SHA-256, ruang QR P2P, perjanjian, handicap, dan penonton langsung.",
+    "heroTagline": "Alat kecil gratis untuk keseharian yang lebih mudah.",
+    "heroMeta": "Tanpa instal · Bebas iklan · Bisa offline · Sumber terbuka"
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2141,7 +2173,9 @@ const messages = {
     "app31": "Oẳn Tù Tì chống gian lận",
     "summary29": "Cờ vua ngoại tuyến với AI 6 cấp độ, đánh giá nước đi, 100 ván kinh điển và đấu P2P.",
     "summary30": "Cờ vua ngoại tuyến cấp Đại kiện tướng dùng Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
-    "summary31": "Oẳn Tù Tì công bằng bằng SHA-256 với phòng QR P2P, thỏa thuận, chấp điểm và xem trực tiếp."
+    "summary31": "Oẳn Tù Tì công bằng bằng SHA-256 với phòng QR P2P, thỏa thuận, chấp điểm và xem trực tiếp.",
+    "heroTagline": "Công cụ nhỏ miễn phí giúp cuộc sống hằng ngày tiện hơn.",
+    "heroMeta": "Không cần cài đặt · Không quảng cáo · Dùng ngoại tuyến · Mã nguồn mở"
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2267,7 +2301,9 @@ const messages = {
     "app31": "เป่ายิ้งฉุบกันโกง",
     "summary29": "หมากรุกสากลออฟไลน์พร้อม AI 6 ระดับ ประเมินตาเดิน 100 เกมคลาสสิก และเล่น 2 คนผ่าน P2P",
     "summary30": "หมากรุกสากลระดับแกรนด์มาสเตอร์แบบออฟไลน์ ขับเคลื่อนด้วย Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0)",
-    "summary31": "เป่ายิ้งฉุบยุติธรรมด้วย SHA-256 รองรับห้อง QR P2P ข้อตกลง แต้มต่อ และผู้ชมสด"
+    "summary31": "เป่ายิ้งฉุบยุติธรรมด้วย SHA-256 รองรับห้อง QR P2P ข้อตกลง แต้มต่อ และผู้ชมสด",
+    "heroTagline": "เครื่องมือเล็กๆ ฟรี ที่ช่วยให้ชีวิตประจำวันสะดวกขึ้น",
+    "heroMeta": "ไม่ต้องติดตั้ง · ไม่มีโฆษณา · ใช้แบบออฟไลน์ได้ · โอเพนซอร์ส"
   }
 };
 
