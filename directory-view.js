@@ -48,7 +48,7 @@ const directoryGroups = {
   lights: ['night-light','fill-light','lightbox'],
   measures: ['find-me','clinometer','sound-meter'],
   music: ['tempo','tuner'],
-  fun: ['dice','drinks','lucky-top','same-frame','xiangqi','xiangqi-master'],
+  fun: ['dice','drinks','lucky-top','same-frame','xiangqi','xiangqi-master','chess','chess-master'],
   other: []
 };
 
