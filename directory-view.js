@@ -48,7 +48,7 @@ const directoryGroups = {
   lights: ['night-light','fill-light','lightbox'],
   measures: ['find-me','clinometer','sound-meter'],
   music: ['tempo','tuner'],
-  twoPlayer: ['xiangqi','xiangqi-master','chess','chess-master','rock-paper-scissors'],
+  twoPlayer: ['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','rock-paper-scissors'],
   fun: ['dice','drinks','lucky-top','same-frame'],
   other: []
 };

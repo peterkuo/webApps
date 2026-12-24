@@ -39,7 +39,16 @@ const searchTerms = {
   "countdown": "倒數日 紀念日 倒數 生日 倒计时 纪念日 countdown days anniversary birthday",
   "focus-clock": "讀書 番茄鐘 番茄工作法 白噪音 环境音 番茄钟 專心 pomodoro study focus",
   "xiangqi": "象棋 中國象棋 中国象棋 殘局 残局 棋譜 棋谱 紅方 黑方 電腦 AI xiangqi chinese chess endgame pgn fen シャンチー 중국장기 cờ tướng หมากรุกจีน",
-  "xiangqi-master": "象棋大師 象棋大师 特級大師 特级大师 人類天花板 人类天花板 中國象棋 中国象棋 殘局 残局 棋譜 棋谱 GPL WASM NNUE Pikafish xiangqi master grandmaster chinese chess endgame pgn fen シャンチーマスター 중국장기 마스터 cờ tướng đại sư เซียนหมากรุกจีน"
+  "xiangqi-master": "象棋大師 象棋大师 特級大師 特级大师 人類天花板 人类天花板 中國象棋 中国象棋 殘局 残局 棋譜 棋谱 GPL WASM NNUE Pikafish xiangqi master grandmaster chinese chess endgame pgn fen シャンチーマスター 중국장기 마스터 cờ tướng đại sư เซียนหมากรุกจีน",
+  "chess": "西洋棋 國際象棋 国际象棋 殘局 残局 棋譜 棋谱 名局 電腦 AI P2P chess endgame pgn fen study チェス 체스 cờ vua หมากรุกสากล",
+  "chess-master": "西洋棋大師 國際象棋大師 国际象棋大师 特級大師 特级大师 Stockfish NNUE WASM GPL chess master grandmaster 3400 ELO チェスマスター 체스 마스터",
+  "rock-paper-scissors": "猜拳 剪刀石頭布 剪刀石头布 防作弊 防慢出 SHA-256 QR P2P 觀戰 观战 rps rock paper scissors janken じゃんけん 가위바위보",
+  "othello": "黑白棋 奧賽羅棋 奥赛罗棋 翻轉棋 翻转棋 蘋果棋 苹果棋 殘局 残局 名局 棋譜 棋谱 位元棋盤 bitboard othello reversi リバーシ オセロ 오델로 cờ lật โอเทลโล่",
+  "othello-master": "黑白棋大師 黑白棋大师 奧賽羅大師 奥赛罗大师 世界冠軍 世界冠军 Egaroucid WASM GPL othello master reversi オセロマスター 오델로 마스터",
+  "gomoku": "五子棋 連珠 连珠 禁手 無禁手 无禁手 VCF 算殺 算杀 殘局 残局 名局 gomoku renju five in a row 五目並べ 오목 cờ caro โกโมกุ",
+  "gomoku-master": "五子棋大師 五子棋大师 連珠大師 连珠大师 世界冠軍 世界冠军 Rapfi Mix9svq NNUE WASM GPL gomoku master renju 五目並べマスター 오목 마스터",
+  "connect-four": "四子棋 四子連珠 四子连珠 49-bit bitboard 殘局 残局 名局 connect four connect 4 四目並べ 사목 puissance 4 vier gewinnt",
+  "battleship": "海戰棋 海战棋 戰艦 战舰 防作弊 SHA-256 貝氏 贝氏 Bayesian 悔棋 練習題 练习题 P2P battleship naval battle バトルシップ 해전게임"
 };
 
 function matchesSearch(fields, query) {

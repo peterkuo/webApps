@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 32 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 38 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -56,6 +56,12 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Chess](https://peterkuo.github.io/chess/) | [chess](https://github.com/peterkuo/chess) |
 | [Chess Master](https://peterkuo.github.io/chess-master/) | [chess-master](https://github.com/peterkuo/chess-master) |
 | [Anti-Cheat Rock Paper Scissors](https://peterkuo.github.io/rock-paper-scissors/) | [rock-paper-scissors](https://github.com/peterkuo/rock-paper-scissors) |
+| [Othello](https://peterkuo.github.io/othello/) | [othello](https://github.com/peterkuo/othello) |
+| [Othello Master](https://peterkuo.github.io/othello-master/) | [othello-master](https://github.com/peterkuo/othello-master) |
+| [Gomoku](https://peterkuo.github.io/gomoku/) | [gomoku](https://github.com/peterkuo/gomoku) |
+| [Gomoku Master](https://peterkuo.github.io/gomoku-master/) | [gomoku-master](https://github.com/peterkuo/gomoku-master) |
+| [Connect Four](https://peterkuo.github.io/connect-four/) | [connect-four](https://github.com/peterkuo/connect-four) |
+| [Anti-Cheat Battleship](https://peterkuo.github.io/battleship/) | [battleship](https://github.com/peterkuo/battleship) |
 
 ## Development
 
