@@ -47,16 +47,20 @@
 <body>
   <main>
     <header>
-      <svg width="24" height="24" viewBox="0 0 20 20" fill="#136957" aria-hidden="true"><rect width="8" height="8" rx="2"/><rect x="12" y="12" width="8" height="8" rx="2"/><rect y="12" width="8" height="8" rx="2"/><circle cx="16" cy="4" r="4" fill="#dc8b3f"/></svg>
-      <small class="release" dir="ltr"><span id="version"></span> by TaiOne</small>
-      <select id="language" aria-label="Language"></select>
-      <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
+      <div class="brand-hero">
+        <div class="hero-top">
+          <svg class="brand-mark" width="26" height="26" viewBox="0 0 20 20" fill="#136957" aria-hidden="true"><rect width="8" height="8" rx="2"/><rect x="12" y="12" width="8" height="8" rx="2"/><rect y="12" width="8" height="8" rx="2"/><circle cx="16" cy="4" r="4" fill="#dc8b3f"/></svg>
+          <p class="hero-tagline" data-text="heroTagline">Little tools. Better everyday life.</p>
+          <small class="release" dir="ltr"><span id="version"></span> by TaiOne</small>
+        </div>
+        <p class="hero-spirit" data-text="heroSpirit">Crafted with <span class="ttt">T</span>hought + <span class="ttt">T</span>ime + <span class="ttt">T</span>oken.</p>
+        <p class="hero-meta" data-text="heroMeta">No install · Ad-free · Offline-ready · Open source</p>
+      </div>
+      <div class="header-actions">
+        <select id="language" aria-label="Language"></select>
+        <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
+      </div>
     </header>
-    <div class="hero">
-      <p class="hero-tagline" data-text="heroTagline">Little tools. Better everyday life.</p>
-      <p class="hero-spirit" data-text="heroSpirit">Crafted with <span class="ttt">T</span>hought + <span class="ttt">T</span>ime + <span class="ttt">T</span>oken.</p>
-      <p class="hero-meta" data-text="heroMeta">No install · Ad-free · Offline-ready · Open source</p>
-    </div>
     <div class="heading">
       <div class="heading-title"><h1 data-text="directory">App directory</h1><output id="total">32</output></div>
       <div class="text-size" dir="ltr">
