@@ -121,7 +121,11 @@ const messages = {
     "app28": "Xiangqi Master",
     "summary28": "Grandmaster-strength offline Chinese Chess benchmarked against the human ceiling (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Chess",
-    "app30": "Chess Master"
+    "app30": "Chess Master",
+    "app31": "Rock Paper Scissors",
+    "summary29": "Play Chess offline against a 6-level AI with move evaluation, 100 classic studies, and P2P multiplayer.",
+    "summary30": "Grandmaster-strength offline Chess powered by Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Fair SHA-256 commit-reveal Rock Paper Scissors with QR P2P rooms, agreements, handicaps, and live spectators."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -243,7 +247,11 @@ const messages = {
     "app28": "象棋大師",
     "summary28": "對標人類天花板的特級大師級離線中國象棋（WASM + CC0 NNUE，GPL-3.0 授權）。",
     "app29": "西洋棋",
-    "app30": "西洋棋大師"
+    "app30": "西洋棋大師",
+    "app31": "對戰猜拳",
+    "summary29": "離線也能玩的六級西洋棋，附走法勝率評估、百局名局打譜、擺殘局與雙人對戰。",
+    "summary30": "對標人類天花板的特級大師西洋棋，內建 Stockfish 19 Lite NNUE WASM（3400+ ELO，GPL-3.0）。",
+    "summary31": "防慢出防作弊的線上對戰猜拳（SHA-256 加密鎖拳），支援 QR 開房、約定留證、讓分與即時觀戰。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -365,7 +373,11 @@ const messages = {
     "app28": "象棋大师",
     "summary28": "对标人类天花板的特级大师级离线中国象棋（WASM + CC0 NNUE，GPL-3.0 授权）。",
     "app29": "国际象棋",
-    "app30": "国际象棋大师"
+    "app30": "国际象棋大师",
+    "app31": "对战猜拳",
+    "summary29": "离线也能玩的六级国际象棋，附走法胜率评估、百局名局打谱、摆残局与双人对战。",
+    "summary30": "对标人类天花板的特级大师国际象棋，内置 Stockfish 19 Lite NNUE WASM（3400+ ELO，GPL-3.0）。",
+    "summary31": "防慢出防作弊的在线对战猜拳（SHA-256 加密锁拳），支持二维码开房、约定留证、让分与实时观战。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -487,7 +499,11 @@ const messages = {
     "app28": "シャンチーマスター",
     "summary28": "人類最強クラスに匹敵するオフライン中国将棋（WASM + CC0 NNUE、GPL-3.0）。",
     "app29": "チェス",
-    "app30": "チェスマスター"
+    "app30": "チェスマスター",
+    "app31": "じゃんけん対戦",
+    "summary29": "6段階AI・評価値・名局100選・P2P対戦を備えたオフライン対応チェス。",
+    "summary30": "Stockfish 19 Lite NNUE WASM 搭載のグランドマスター級オフラインチェス（3400+ ELO、GPL-3.0）。",
+    "summary31": "SHA-256コミット公開で後出し防止。QR対戦・約束カード・ハンデ・観戦対応のじゃんけん。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -609,7 +625,11 @@ const messages = {
     "app28": "중국장기 마스터",
     "summary28": "인간 최고 수준에 필적하는 오프라인 중국장기(WASM + CC0 NNUE, GPL-3.0).",
     "app29": "체스",
-    "app30": "체스 마스터"
+    "app30": "체스 마스터",
+    "app31": "가위바위보 대전",
+    "summary29": "6단계 AI, 수 평가, 명국 100선 및 P2P 대전을 지원하는 오프라인 체스.",
+    "summary30": "Stockfish 19 Lite NNUE WASM 기반 그랜드마스터급 오프라인 체스 (3400+ ELO, GPL-3.0).",
+    "summary31": "SHA-256 커밋-공개로 늦내기 방지. QR 대전, 약속 증명, 핸디캡 및 실시간 관전 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -731,7 +751,11 @@ const messages = {
     "app28": "Maestro de ajedrez chino",
     "summary28": "Ajedrez chino sin conexión a nivel gran maestro frente al techo humano (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Ajedrez",
-    "app30": "Maestro de ajedrez"
+    "app30": "Maestro de ajedrez",
+    "app31": "Piedra, papel o tijera",
+    "summary29": "Ajedrez sin conexión contra IA de 6 niveles, evaluación de jugadas, 100 partidas clásicas y duelo P2P.",
+    "summary30": "Ajedrez de Gran Maestro sin conexión con Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Piedra, papel o tijera justo con SHA-256, salas QR P2P, acuerdos, hándicaps y espectadores en vivo."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -853,7 +877,11 @@ const messages = {
     "app28": "Mestre de xadrez chinês",
     "summary28": "Xadrez chinês offline em nível grande mestre comparado ao teto humano (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Xadrez",
-    "app30": "Mestre de xadrez"
+    "app30": "Mestre de xadrez",
+    "app31": "Pedra, Papel e Tesoura",
+    "summary29": "Xadrez offline contra IA de 6 níveis, avaliação de lances, 100 partidas clássicas e duelo P2P.",
+    "summary30": "Xadrez nível Grande Mestre offline com Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Pedra, papel e tesoura justo com SHA-256, salas QR P2P, acordos, handicaps e espectadores ao vivo."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -975,7 +1003,11 @@ const messages = {
     "app28": "Maître d’échecs chinois",
     "summary28": "Échecs chinois hors ligne de niveau grand maître face au sommet humain (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Échecs",
-    "app30": "Maître d’échecs"
+    "app30": "Maître d’échecs",
+    "app31": "Pierre-Feuille-Ciseaux",
+    "summary29": "Échecs hors ligne contre une IA à 6 niveaux, évaluation des coups, 100 parties classiques et duel P2P.",
+    "summary30": "Échecs niveau Grand Maître hors ligne propulsés par Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Pierre-Feuille-Ciseaux équitable SHA-256 avec salles QR P2P, accords, handicaps et spectateurs en direct."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1097,7 +1129,11 @@ const messages = {
     "app28": "Chinesisches Schach Meister",
     "summary28": "Offline-Xiangqi auf Großmeisterniveau am menschlichen Limit (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Schach",
-    "app30": "Schachmeister"
+    "app30": "Schachmeister",
+    "app31": "Schere, Stein, Papier",
+    "summary29": "Offline-Schach gegen 6-Stufen-KI mit Zugbewertung, 100 Klassikern und P2P-Duell.",
+    "summary30": "Offline-Schach auf Großmeister-Niveau mit Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Faires SHA-256 Schere-Stein-Papier mit QR-P2P-Räumen, Vereinbarungen, Handicaps und Live-Zuschauern."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1219,7 +1255,11 @@ const messages = {
     "app28": "Maestro di scacchi cinesi",
     "summary28": "Scacchi cinesi offline a livello grande maestro al vertice umano (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Scacchi",
-    "app30": "Maestro di scacchi"
+    "app30": "Maestro di scacchi",
+    "app31": "Sasso Carta Forbice",
+    "summary29": "Scacchi offline contro IA a 6 livelli, valutazione mosse, 100 partite classiche e sfida P2P.",
+    "summary30": "Scacchi offline di livello Grande Maestro con Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Sasso Carta Forbice equo con SHA-256, stanze QR P2P, accordi, handicap e spettatori dal vivo."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1341,7 +1381,11 @@ const messages = {
     "app28": "Мастер сянци",
     "summary28": "Офлайн-сянци гроссмейстерского уровня на пределе возможностей человека (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Шахматы",
-    "app30": "Мастер шахмат"
+    "app30": "Мастер шахмат",
+    "app31": "Камень-ножницы-бумага",
+    "summary29": "Офлайн-шахматы с ИИ 6 уровней, оценкой ходов, 100 классическими партиями и P2P-игрой.",
+    "summary30": "Офлайн-шахматы уровня гроссмейстера на базе Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Честная игра «Камень-ножницы-бумага» на SHA-256 с QR P2P-комнатами, условиями, форой и зрителями."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1463,7 +1507,11 @@ const messages = {
     "app28": "Çin satrancı ustası",
     "summary28": "İnsan zirvesiyle kıyaslanan büyükusta seviyesi çevrimdışı Çin satrancı (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Satranç",
-    "app30": "Satranç ustası"
+    "app30": "Satranç ustası",
+    "app31": "Taş Kağıt Makas",
+    "summary29": "6 seviyeli yapay zeka, hamle değerlendirmesi, 100 klasik oyun ve P2P eşleşmeli çevrimdışı satranç.",
+    "summary30": "Stockfish 19 Lite NNUE WASM destekli Büyükusta seviyesi çevrimdışı satranç (3400+ ELO, GPL-3.0).",
+    "summary31": "SHA-256 ile adil Taş Kağıt Makas: QR P2P odalar, anlaşma kartı, handikap ve canlı izleyiciler."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1585,7 +1633,11 @@ const messages = {
     "app28": "أستاذ الشطرنج الصيني",
     "summary28": "شطرنج صيني دون إنترنت بمستوى أستاذ كبير يضاهي قمة البشر (WASM + CC0 NNUE، رخصة GPL-3.0).",
     "app29": "الشطرنج",
-    "app30": "أستاذ الشطرنج"
+    "app30": "أستاذ الشطرنج",
+    "app31": "حجر ورقة مقص",
+    "summary29": "شطرنج دون إنترنت ضد ذكاء اصطناعي من 6 مستويات مع تقييم النقلات و100 مباراة كلاسيكية ولعب ثنائي.",
+    "summary30": "شطرنج بمستوى أستاذ كبير دون إنترنت بمحرك Stockfish 19 Lite NNUE WASM ‏(3400+ ELO، ‏GPL-3.0).",
+    "summary31": "لعبة حجر ورقة مقص عادلة بتشفير SHA-256 مع غرف QR P2P، اتفاقيات، تكافؤ ومشاهدة مباشرة."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1707,7 +1759,11 @@ const messages = {
     "app28": "शियांगची मास्टर",
     "summary28": "मानव शिखर के समकक्ष ग्रैंडमास्टर स्तर का ऑफ़लाइन चीनी शतरंज (WASM + CC0 NNUE, GPL-3.0)।",
     "app29": "शतरंज",
-    "app30": "शतरंज मास्टर"
+    "app30": "शतरंज मास्टर",
+    "app31": "पत्थर कागज कैंची",
+    "summary29": "6-स्तरीय AI, चाल मूल्यांकन, 100 क्लासिक खेलों और P2P मुकाबले के साथ ऑफ़लाइन शतरंज।",
+    "summary30": "Stockfish 19 Lite NNUE WASM द्वारा संचालित ग्रैंडमास्टर-स्तरीय ऑफ़लाइन शतरंज (3400+ ELO, GPL-3.0)।",
+    "summary31": "SHA-256 के साथ निष्पक्ष पत्थर कागज कैंची: QR P2P रूम, समझौते, हैंडीकैप और लाइव दर्शक।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1829,7 +1885,11 @@ const messages = {
     "app28": "শিয়াংচি মাস্টার",
     "summary28": "মানব শীর্ষের সমতুল্য গ্র্যান্ডমাস্টার মানের অফলাইন চীনা দাবা (WASM + CC0 NNUE, GPL-3.0)।",
     "app29": "দাবা",
-    "app30": "দাবা মাস্টার"
+    "app30": "দাবা মাস্টার",
+    "app31": "পাথর কাগজ কাঁচি",
+    "summary29": "৬-স্তরের AI, চাল মূল্যায়ন, ১০০টি ক্লাসিক খেলা এবং P2P ম্যাচসহ অফলাইন দাবা।",
+    "summary30": "Stockfish 19 Lite NNUE WASM চালিত গ্র্যান্ডমাস্টার-মানের অফলাইন দাবা (3400+ ELO, GPL-3.0)।",
+    "summary31": "SHA-256 সমৃদ্ধ ন্যায্য পাথর কাগজ কাঁচি: QR P2P রুম, চুক্তি, হ্যান্ডিক্যাপ ও লাইভ দর্শক।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -1951,7 +2011,11 @@ const messages = {
     "app28": "Master catur Cina",
     "summary28": "Catur Cina offline setingkat grandmaster setara puncak manusia (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Catur",
-    "app30": "Master catur"
+    "app30": "Master catur",
+    "app31": "Batu Gunting Kertas",
+    "summary29": "Catur offline melawan AI 6 level dengan evaluasi langkah, 100 partai klasik, dan duel P2P.",
+    "summary30": "Catur offline kelas Grandmaster bertenaga Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Batu Gunting Kertas adil dengan SHA-256, ruang QR P2P, perjanjian, handicap, dan penonton langsung."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2073,7 +2137,11 @@ const messages = {
     "app28": "Cờ tướng đại sư",
     "summary28": "Cờ tướng ngoại tuyến cấp đại kiện tướng sánh ngang đỉnh cao con người (WASM + CC0 NNUE, GPL-3.0).",
     "app29": "Cờ vua",
-    "app30": "Đại kiện tướng cờ vua"
+    "app30": "Đại kiện tướng cờ vua",
+    "app31": "Oẳn Tù Tì",
+    "summary29": "Cờ vua ngoại tuyến với AI 6 cấp độ, đánh giá nước đi, 100 ván kinh điển và đấu P2P.",
+    "summary30": "Cờ vua ngoại tuyến cấp Đại kiện tướng dùng Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0).",
+    "summary31": "Oẳn Tù Tì công bằng bằng SHA-256 với phòng QR P2P, thỏa thuận, chấp điểm và xem trực tiếp."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2195,7 +2263,11 @@ const messages = {
     "app28": "เซียนหมากรุกจีน",
     "summary28": "หมากรุกจีนออฟไลน์ระดับแกรนด์มาสเตอร์เทียบชั้นเพดานมนุษย์ (WASM + CC0 NNUE, GPL-3.0)",
     "app29": "หมากรุกสากล",
-    "app30": "เซียนหมากรุกสากล"
+    "app30": "เซียนหมากรุกสากล",
+    "app31": "เป่ายิ้งฉุบ",
+    "summary29": "หมากรุกสากลออฟไลน์พร้อม AI 6 ระดับ ประเมินตาเดิน 100 เกมคลาสสิก และเล่น 2 คนผ่าน P2P",
+    "summary30": "หมากรุกสากลระดับแกรนด์มาสเตอร์แบบออฟไลน์ ขับเคลื่อนด้วย Stockfish 19 Lite NNUE WASM (3400+ ELO, GPL-3.0)",
+    "summary31": "เป่ายิ้งฉุบยุติธรรมด้วย SHA-256 รองรับห้อง QR P2P ข้อตกลง แต้มต่อ และผู้ชมสด"
   }
 };
 
