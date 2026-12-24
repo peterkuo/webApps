@@ -21,13 +21,13 @@ select,button,label,#offline{min-height:46px;border:1px solid #d3dfd8;border-rad
 select{width:min(37vw,160px);padding:7px}
 button:disabled{opacity:.8;cursor:wait}
 #help,#close{font-size:20px;min-width:44px;padding:0;border-radius:50%;height:44px;min-height:44px}
-.heading{margin:24px 0 18px;gap:14px}
-.hero{margin:-10px 0 16px;display:grid;gap:3px}
-.hero-tagline{font-size:clamp(15px,2vw,17px);font-weight:600;color:#1f4539;line-height:1.4}
-.hero-spirit{font-size:13.5px;font-weight:600;color:var(--green);letter-spacing:.01em;line-height:1.4}
-.hero-spirit .ttt{color:#c96d18;font-weight:800;font-size:1.14em}
-.hero-meta{font-size:13px;color:var(--muted);line-height:1.4}
-h1{font-size:clamp(27px,4vw,37px);letter-spacing:-.035em;line-height:1.24}
+.hero{margin:20px 0 6px;display:grid;gap:5px;text-align:start}
+.hero-tagline{font-size:clamp(22px,3.4vw,30px);font-weight:750;letter-spacing:-.025em;color:#14362c;line-height:1.25}
+.hero-spirit{font-size:clamp(15px,2vw,17px);font-weight:600;color:var(--green);letter-spacing:.01em;line-height:1.4}
+.hero-spirit .ttt{color:#c96d18;font-weight:800;font-size:1.16em}
+.hero-meta{font-size:13.5px;color:var(--muted);line-height:1.4}
+.heading{margin:16px 0 14px;gap:14px}
+h1{font-size:clamp(18px,2.4vw,22px);letter-spacing:-.02em;line-height:1.25;color:#27443b}
 #total{border-radius:18px;font-size:14px;min-width:37px;text-align:center;font-weight:700;color:var(--green);background:#dceee4;padding:4px 10px;font-variant-numeric:tabular-nums}
 .tools{position:relative}
 label{flex:1;min-width:0;padding:0 14px;height:50px;color:var(--muted)}

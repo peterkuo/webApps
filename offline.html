@@ -34,13 +34,13 @@ select,button,label,#offline{min-height:46px;border:1px solid #d3dfd8;border-rad
 select{width:min(37vw,160px);padding:7px}
 button:disabled{opacity:.8;cursor:wait}
 #help,#close{font-size:20px;min-width:44px;padding:0;border-radius:50%;height:44px;min-height:44px}
-.heading{margin:24px 0 18px;gap:14px}
-.hero{margin:-10px 0 16px;display:grid;gap:3px}
-.hero-tagline{font-size:clamp(15px,2vw,17px);font-weight:600;color:#1f4539;line-height:1.4}
-.hero-spirit{font-size:13.5px;font-weight:600;color:var(--green);letter-spacing:.01em;line-height:1.4}
-.hero-spirit .ttt{color:#c96d18;font-weight:800;font-size:1.14em}
-.hero-meta{font-size:13px;color:var(--muted);line-height:1.4}
-h1{font-size:clamp(27px,4vw,37px);letter-spacing:-.035em;line-height:1.24}
+.hero{margin:20px 0 6px;display:grid;gap:5px;text-align:start}
+.hero-tagline{font-size:clamp(22px,3.4vw,30px);font-weight:750;letter-spacing:-.025em;color:#14362c;line-height:1.25}
+.hero-spirit{font-size:clamp(15px,2vw,17px);font-weight:600;color:var(--green);letter-spacing:.01em;line-height:1.4}
+.hero-spirit .ttt{color:#c96d18;font-weight:800;font-size:1.16em}
+.hero-meta{font-size:13.5px;color:var(--muted);line-height:1.4}
+.heading{margin:16px 0 14px;gap:14px}
+h1{font-size:clamp(18px,2.4vw,22px);letter-spacing:-.02em;line-height:1.25;color:#27443b}
 #total{border-radius:18px;font-size:14px;min-width:37px;text-align:center;font-weight:700;color:var(--green);background:#dceee4;padding:4px 10px;font-variant-numeric:tabular-nums}
 .tools{position:relative}
 label{flex:1;min-width:0;padding:0 14px;height:50px;color:var(--muted)}
@@ -257,6 +257,11 @@ dialog .info{margin-bottom:8px}
       <select id="language" aria-label="Language"></select>
       <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
     </header>
+    <div class="hero">
+      <p class="hero-tagline" data-text="heroTagline">Little tools. Better everyday life.</p>
+      <p class="hero-spirit" data-text="heroSpirit">Crafted with <span class="ttt">T</span>hought + <span class="ttt">T</span>ime + <span class="ttt">T</span>oken.</p>
+      <p class="hero-meta" data-text="heroMeta">No install · Ad-free · Offline-ready · Open source</p>
+    </div>
     <div class="heading">
       <div class="heading-title"><h1 data-text="directory">App directory</h1><output id="total">32</output></div>
       <div class="text-size" dir="ltr">
@@ -264,11 +269,6 @@ dialog .info{margin-bottom:8px}
         <button id="defaultText" type="button">A</button>
         <button id="largerText" type="button">A+</button>
       </div>
-    </div>
-    <div class="hero">
-      <p class="hero-tagline" data-text="heroTagline">Little tools. Better everyday life.</p>
-      <p class="hero-spirit" data-text="heroSpirit">Crafted with <span class="ttt">T</span>oken + <span class="ttt">T</span>ime + <span class="ttt">T</span>hought.</p>
-      <p class="hero-meta" data-text="heroMeta">No install · Ad-free · Offline-ready · Open source</p>
     </div>
     <div class="tools">
       <label>
@@ -683,7 +683,7 @@ const messages = {
     "heroTagline": "Little tools. Better everyday life.",
     "heroMeta": "No install · Ad-free · Offline-ready · Open source",
     "twoPlayer": "Two-player games",
-    "heroSpirit": "Crafted with Token + Time + Thought."
+    "heroSpirit": "Crafted with Thought + Time + Token."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -810,10 +810,10 @@ const messages = {
     "summary29": "離線也能玩的六級西洋棋，附走法勝率評估、百局名局打譜、擺殘局與雙人對戰。",
     "summary30": "對標人類天花板的特級大師西洋棋，內建 Stockfish 19 Lite NNUE WASM（3400+ ELO，GPL-3.0）。",
     "summary31": "防慢出防作弊的線上對戰猜拳（SHA-256 加密鎖拳），支援 QR 開房、約定留證、讓分與即時觀戰。",
-    "heroTagline": "讓生活更方便的免費小工具。",
+    "heroTagline": "讓生活更方便的免費小工具",
     "heroMeta": "免下載安裝 · 無廣告 · 離線可用 · 開源",
     "twoPlayer": "兩人對戰",
-    "heroSpirit": "以 Token + Time + Thought 打造。"
+    "heroSpirit": "以 Thought + Time + Token 打造"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -940,10 +940,10 @@ const messages = {
     "summary29": "离线也能玩的六级国际象棋，附走法胜率评估、百局名局打谱、摆残局与双人对战。",
     "summary30": "对标人类天花板的特级大师国际象棋，内置 Stockfish 19 Lite NNUE WASM（3400+ ELO，GPL-3.0）。",
     "summary31": "防慢出防作弊的在线对战猜拳（SHA-256 加密锁拳），支持二维码开房、约定留证、让分与实时观战。",
-    "heroTagline": "让生活更方便的免费小工具。",
+    "heroTagline": "让生活更方便的免费小工具",
     "heroMeta": "免下载安装 · 无广告 · 离线可用 · 开源",
     "twoPlayer": "双人对战",
-    "heroSpirit": "以 Token + Time + Thought 打造。"
+    "heroSpirit": "以 Thought + Time + Token 打造"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -1073,7 +1073,7 @@ const messages = {
     "heroTagline": "毎日の暮らしをちょっと便利にする無料ツール。",
     "heroMeta": "インストール不要 · 広告なし · オフライン対応 · オープンソース",
     "twoPlayer": "2人対戦",
-    "heroSpirit": "Token + Time + Thought で丁寧に作られています。"
+    "heroSpirit": "Thought + Time + Token で丁寧に作られています。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1203,7 +1203,7 @@ const messages = {
     "heroTagline": "일상을 더 편하게 만드는 무료 미니 도구.",
     "heroMeta": "설치 불필요 · 광고 없음 · 오프라인 지원 · 오픈 소스",
     "twoPlayer": "2인 대전",
-    "heroSpirit": "Token + Time + Thought로 정성껏 만듭니다."
+    "heroSpirit": "Thought + Time + Token으로 정성껏 만듭니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1333,7 +1333,7 @@ const messages = {
     "heroTagline": "Pequeñas herramientas para una vida cotidiana mejor.",
     "heroMeta": "Sin instalación · Sin anuncios · Funciona sin conexión · Código abierto",
     "twoPlayer": "Juegos para 2 jugadores",
-    "heroSpirit": "Hecho con Token + Time + Thought."
+    "heroSpirit": "Hecho con Thought + Time + Token."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1463,7 +1463,7 @@ const messages = {
     "heroTagline": "Pequenas ferramentas para facilitar o seu dia a dia.",
     "heroMeta": "Sem instalação · Sem anúncios · Funciona offline · Código aberto",
     "twoPlayer": "Jogos para 2 jogadores",
-    "heroSpirit": "Feito com Token + Time + Thought."
+    "heroSpirit": "Feito com Thought + Time + Token."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1593,7 +1593,7 @@ const messages = {
     "heroTagline": "Petits outils gratuits pour simplifier le quotidien.",
     "heroMeta": "Sans installation · Sans publicité · Hors ligne · Open source",
     "twoPlayer": "Jeux à 2 joueurs",
-    "heroSpirit": "Façonné avec Token + Time + Thought."
+    "heroSpirit": "Façonné avec Thought + Time + Token."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1723,7 +1723,7 @@ const messages = {
     "heroTagline": "Kleine kostenlose Tools für einen leichteren Alltag.",
     "heroMeta": "Ohne Installation · Werbefrei · Offline nutzbar · Open Source",
     "twoPlayer": "Spiele für 2 Personen",
-    "heroSpirit": "Entwickelt mit Token + Time + Thought."
+    "heroSpirit": "Entwickelt mit Thought + Time + Token."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1853,7 +1853,7 @@ const messages = {
     "heroTagline": "Piccoli strumenti gratuiti per migliorare la vita di tutti i giorni.",
     "heroMeta": "Senza installazione · Senza pubblicità · Offline · Open source",
     "twoPlayer": "Giochi per 2 giocatori",
-    "heroSpirit": "Creato con Token + Time + Thought."
+    "heroSpirit": "Creato con Thought + Time + Token."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1983,7 +1983,7 @@ const messages = {
     "heroTagline": "Небольшие бесплатные инструменты для удобной повседневной жизни.",
     "heroMeta": "Без установки · Без рекламы · Работает офлайн · Открытый код",
     "twoPlayer": "Игры для двоих",
-    "heroSpirit": "Создано с Token + Time + Thought."
+    "heroSpirit": "Создано с Thought + Time + Token."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2113,7 +2113,7 @@ const messages = {
     "heroTagline": "Günlük hayatı kolaylaştıran ücretsiz küçük araçlar.",
     "heroMeta": "Kurulum yok · Reklamsız · Çevrimdışı çalışır · Açık kaynak",
     "twoPlayer": "2 kişilik oyunlar",
-    "heroSpirit": "Token + Time + Thought ile özenle yapıldı."
+    "heroSpirit": "Thought + Time + Token ile özenle yapıldı."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2243,7 +2243,7 @@ const messages = {
     "heroTagline": "أدوات صغيرة مجانية لحياة يومية أسهل.",
     "heroMeta": "دون تثبيت · بلا إعلانات · يعمل دون إنترنت · مفتوح المصدر",
     "twoPlayer": "ألعاب للاعبين",
-    "heroSpirit": "صُنع بعناية عبر Token + Time + Thought."
+    "heroSpirit": "صُنع بعناية عبر Thought + Time + Token."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2373,7 +2373,7 @@ const messages = {
     "heroTagline": "रोज़मर्रा की ज़िंदगी आसान बनाने वाले मुफ़्त छोटे टूल।",
     "heroMeta": "बिना इंस्टॉल · विज्ञापन-मुक्त · ऑफ़लाइन उपलब्ध · ओपन सोर्स",
     "twoPlayer": "दो खिलाड़ियों के खेल",
-    "heroSpirit": "Token + Time + Thought के साथ तैयार।"
+    "heroSpirit": "Thought + Time + Token के साथ तैयार।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2503,7 +2503,7 @@ const messages = {
     "heroTagline": "দৈনন্দিন জীবন সহজ করার বিনামূল্যের ছোট টুল।",
     "heroMeta": "ইনস্টল ছাড়াই · বিজ্ঞাপনমুক্ত · অফলাইনে চলে · ওপেন সোর্স",
     "twoPlayer": "দুই খেলোয়াড়ের খেলা",
-    "heroSpirit": "Token + Time + Thought দিয়ে তৈরি।"
+    "heroSpirit": "Thought + Time + Token দিয়ে তৈরি।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2633,7 +2633,7 @@ const messages = {
     "heroTagline": "Alat kecil gratis untuk keseharian yang lebih mudah.",
     "heroMeta": "Tanpa instal · Bebas iklan · Bisa offline · Sumber terbuka",
     "twoPlayer": "Permainan 2 pemain",
-    "heroSpirit": "Dibuat dengan Token + Time + Thought."
+    "heroSpirit": "Dibuat dengan Thought + Time + Token."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2763,7 +2763,7 @@ const messages = {
     "heroTagline": "Công cụ nhỏ miễn phí giúp cuộc sống hằng ngày tiện hơn.",
     "heroMeta": "Không cần cài đặt · Không quảng cáo · Dùng ngoại tuyến · Mã nguồn mở",
     "twoPlayer": "Trò chơi 2 người",
-    "heroSpirit": "Được tạo nên từ Token + Time + Thought."
+    "heroSpirit": "Được tạo nên từ Thought + Time + Token."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2893,7 +2893,7 @@ const messages = {
     "heroTagline": "เครื่องมือเล็กๆ ฟรี ที่ช่วยให้ชีวิตประจำวันสะดวกขึ้น",
     "heroMeta": "ไม่ต้องติดตั้ง · ไม่มีโฆษณา · ใช้แบบออฟไลน์ได้ · โอเพนซอร์ส",
     "twoPlayer": "เกมเล่น 2 คน",
-    "heroSpirit": "สร้างสรรค์ด้วย Token + Time + Thought"
+    "heroSpirit": "สร้างสรรค์ด้วย Thought + Time + Token"
   }
 };
 
