@@ -143,6 +143,21 @@ function translate() {
   language.value = choice || 'auto';
   for (const id of ['language','help','close']) el(id).setAttribute('aria-label',t[id]);
   for (const node of document.querySelectorAll('[data-text]')) node.textContent = t[node.dataset.text];
+  const spirit = document.querySelector('.hero-spirit');
+  if (spirit && spirit.textContent) {
+    const raw = spirit.textContent;
+    spirit.textContent = '';
+    for (const part of raw.split(/\b(Token|Time|Thought)\b/)) {
+      if (part === 'Token' || part === 'Time' || part === 'Thought') {
+        const mark = document.createElement('span');
+        mark.className = 'ttt';
+        mark.textContent = 'T';
+        spirit.append(mark, part.slice(1));
+      } else if (part) {
+        spirit.append(part);
+      }
+    }
+  }
   for (const entry of entries) {
     const button=entry.parentNode.querySelector('.copy');
     button.title=t.copyLink;
