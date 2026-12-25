@@ -219,7 +219,9 @@ const messages = {
     "app81": "PulseRead",
     "summary81": "100% local PWM 7-segment digit repair (0.2s) and machine fault LED pulse oscilloscope (4s) — export ~50KB PNG cards without video.",
     "app82": "MeterPair",
-    "summary82": "Zero-OCR, 100% local dual-period utility meter comparison card generator with previous strip overlay and 0.1 red-digit mask."
+    "summary82": "Zero-OCR, 100% local dual-period utility meter comparison card generator with previous strip overlay and 0.1 red-digit mask.",
+    "app83": "Pill Relay",
+    "summary83": "Macro pill & syringe photo SOP cards, .ics alarms, and low-density QR check-off relay — 100% local."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -439,7 +441,9 @@ const messages = {
     "app81": "機台脈搏與破字修復鏡",
     "summary81": "100% 本機光學儀器：0.2 秒疊幀修補冰櫃／電子錶 PWM 破字，4 秒免錄影鎖定故障燈畫亮滅方波，秒出 50KB 診斷卡傳 LINE。",
     "app82": "抄錶雙影帳",
-    "summary82": "刻意不做易錯反光 OCR，疊加上期數字條與台灣電／水／瓦斯錶紅字 0.1 遮罩，一拍輸出零爭議 LINE 雙期對帳圖卡（Beta）。"
+    "summary82": "刻意不做易錯反光 OCR，疊加上期數字條與台灣電／水／瓦斯錶紅字 0.1 遮罩，一拍輸出零爭議 LINE 雙期對帳圖卡（Beta）。",
+    "app83": "藥格接力卡",
+    "summary83": "微距拍藥丸針筒，一鍵出雙語防呆圖卡、.ics 鬧鐘與低密度 QR 接力打卡（100% 本機零上傳）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -659,7 +663,9 @@ const messages = {
     "app81": "机台脉搏与破字修复镜",
     "summary81": "100% 本地光学仪器：0.2 秒叠帧修补 PWM 闪烁破字，4 秒免录视频锁定故障灯画亮灭方波，导出 50KB 诊断卡。",
     "app82": "抄表双影账",
-    "summary82": "刻意不做易错反光 OCR，叠加上期数字条与红字 0.1 遮罩，一拍输出零争议双期对账图卡（Beta）。"
+    "summary82": "刻意不做易错反光 OCR，叠加上期数字条与红字 0.1 遮罩，一拍输出零争议双期对账图卡（Beta）。",
+    "app83": "药格接力卡",
+    "summary83": "微距拍药丸针筒，一键生成双语防呆图卡、.ics 闹钟与低密度 QR 接力打卡（100% 本地）。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -879,7 +885,9 @@ const messages = {
     "app81": "点滅・欠字診断レンズ",
     "summary81": "完全ローカルの光学診断ツール。0.2秒でPWM欠字を復元し、4秒で故障LEDの点滅波形を約50KBのPNGカードに出力。",
     "app82": "検針ペア帳",
-    "summary82": "OCR不要・完全ローカルで前回検針帯と0.1赤枠を重ね、2期比較PNGカードを即生成（Beta）。"
+    "summary82": "OCR不要・完全ローカルで前回検針帯と0.1赤枠を重ね、2期比較PNGカードを即生成（Beta）。",
+    "app83": "おくすりリレーカード",
+    "summary83": "錠剤やシリンジの接写で二言語SOPカード・.icsアラーム・低密度QR服薬リレーを完全ローカル生成。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1099,7 +1107,9 @@ const messages = {
     "app81": "LED 점멸·깨짐 진단기",
     "summary81": "100% 로컬 광학 진단기. 0.2초 다중 프레임으로 깨진 숫자를 복원하고 4초 LED 점멸 파형을 약 50KB PNG 카드로 저장합니다.",
     "app82": "계량기 비교장",
-    "summary82": "OCR 없이 지난번 숫자 띠와 0.1 빨간 소수 마스크를 겹쳐 2기 비교 카드를 즉시 생성합니다(Beta)."
+    "summary82": "OCR 없이 지난번 숫자 띠와 0.1 빨간 소수 마스크를 겹쳐 2기 비교 카드를 즉시 생성합니다(Beta).",
+    "app83": "약통 릴레이 카드",
+    "summary83": "알약·주사기 접사 사진으로 이중언어 SOP 카드, .ics 알람, 저밀도 QR 복용 릴레이를 로컬 생성."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1319,7 +1329,9 @@ const messages = {
     "app81": "PulseRead Diagnóstico LED",
     "summary81": "Reparación PWM de dígitos (0,2 s) y osciloscopio de LED (4 s) 100 % local en PNG (~50 KB).",
     "app82": "MeterPair · Lecturas",
-    "summary82": "Comparador local de medidores sin OCR: superpone la tira anterior y la máscara 0.1 para crear tarjetas PNG (Beta)."
+    "summary82": "Comparador local de medidores sin OCR: superpone la tira anterior y la máscara 0.1 para crear tarjetas PNG (Beta).",
+    "app83": "Tarjeta de Medicación",
+    "summary83": "Tarjetas SOP bilingües con fotos de pastillas y jeringas, alarmas .ics y relevo QR 100% local."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1539,7 +1551,9 @@ const messages = {
     "app81": "PulseRead Diagnóstico LED",
     "summary81": "Reparo PWM de dígitos (0,2 s) e osciloscópio de LED (4 s) 100% local em PNG (~50 KB).",
     "app82": "MeterPair · Medidores",
-    "summary82": "Comparador local de medidores sem OCR: sobrepõe a leitura anterior e máscara 0.1 para gerar cartão PNG (Beta)."
+    "summary82": "Comparador local de medidores sem OCR: sobrepõe a leitura anterior e máscara 0.1 para gerar cartão PNG (Beta).",
+    "app83": "Cartão de Remédios",
+    "summary83": "Cartões SOP bilíngues com fotos de comprimidos e seringas, alarmes .ics e revezamento QR local."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1759,7 +1773,9 @@ const messages = {
     "app81": "PulseRead Diagnostic LED",
     "summary81": "Réparation PWM de chiffres (0,2 s) et oscilloscope LED (4 s) 100 % local en PNG (~50 KB).",
     "app82": "MeterPair · Relevés",
-    "summary82": "Comparateur local de compteurs sans OCR : superpose la bande précédente et le masque 0.1 en carte PNG (Beta)."
+    "summary82": "Comparateur local de compteurs sans OCR : superpose la bande précédente et le masque 0.1 en carte PNG (Beta).",
+    "app83": "Carte Relais Pilulier",
+    "summary83": "Fiches SOP bilingues avec photos de pilules et seringues, alarmes .ics et relais QR 100% local."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1979,7 +1995,9 @@ const messages = {
     "app81": "PulseRead LED-Diagnose",
     "summary81": "100 % lokale PWM-Ziffernreparatur (0,2 s) und LED-Pulsmesser (4 s) als ~50-KB-PNG.",
     "app82": "MeterPair · Zähler",
-    "summary82": "Lokaler Zählervergleich ohne OCR: blendet den Vorstreifen und 0.1-Maske ein und erstellt PNG-Nachweise (Beta)."
+    "summary82": "Lokaler Zählervergleich ohne OCR: blendet den Vorstreifen und 0.1-Maske ein und erstellt PNG-Nachweise (Beta).",
+    "app83": "Medikamenten-Übergabekarte",
+    "summary83": "Zweisprachige SOP-Karten mit Makrofotos, .ics-Alarme und QR-Übergabe komplett lokal."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2199,7 +2217,9 @@ const messages = {
     "app81": "PulseRead Diagnosi LED",
     "summary81": "Riparazione PWM di cifre (0,2 s) e oscilloscopio LED (4 s) 100% locale in PNG (~50 KB).",
     "app82": "MeterPair · Letture",
-    "summary82": "Confronto locale contatori senza OCR: sovrappone la striscia precedente e la maschera 0.1 in card PNG (Beta)."
+    "summary82": "Confronto locale contatori senza OCR: sovrappone la striscia precedente e la maschera 0.1 in card PNG (Beta).",
+    "app83": "Scheda Farmaci",
+    "summary83": "Schede SOP bilingui con foto macro di pillole e siringhe, allarmi .ics e passaggio QR locale."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2419,7 +2439,9 @@ const messages = {
     "app81": "PulseRead LED-диагностика",
     "summary81": "Локальное восстановление цифр PWM (0,2 с) и осциллограф мигания LED (4 с) в PNG (~50 КБ).",
     "app82": "Учёт счётчиков",
-    "summary82": "Локальное сравнение счётчиков без OCR: наложение прошлой полосы и маски 0.1 с карточкой PNG (Beta)."
+    "summary82": "Локальное сравнение счётчиков без OCR: наложение прошлой полосы и маски 0.1 с карточкой PNG (Beta).",
+    "app83": "Карточка приёма лекарств",
+    "summary83": "Двуязычные карточки SOP с макрофото лекарств, напоминания .ics и QR-передача локально."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2639,7 +2661,9 @@ const messages = {
     "app81": "PulseRead LED Tanı",
     "summary81": "%100 yerel PWM rakam onarımı (0,2 sn) ve LED darbe osiloskopu (4 sn), ~50 KB PNG.",
     "app82": "Sayaç Çifti",
-    "summary82": "OCR olmadan yerel sayaç karşılaştırma: önceki şerit ve 0.1 maske ile PNG kanıt kartı üretir (Beta)."
+    "summary82": "OCR olmadan yerel sayaç karşılaştırma: önceki şerit ve 0.1 maske ile PNG kanıt kartı üretir (Beta).",
+    "app83": "İlaç Takip Kartı",
+    "summary83": "Hap ve şırınga fotoğraflı çift dilli SOP kartları, .ics alarmlar ve yerel QR devir takibi."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2859,7 +2883,9 @@ const messages = {
     "app81": "عدسة نبض وتشخيص الشاشات",
     "summary81": "أداة بصرية محلية لإصلاح الأرقام المتقطعة (0.2 ث) ورسم موجات وميض LED (4 ث) كصورة PNG خفيفة.",
     "app82": "مقارنة العدادات",
-    "summary82": "مقارنة محلية للعدادات دون OCR مع تراكب الشريط السابق وقناع 0.1 وتصدير بطاقة PNG (Beta)."
+    "summary82": "مقارنة محلية للعدادات دون OCR مع تراكب الشريط السابق وقناع 0.1 وتصدير بطاقة PNG (Beta).",
+    "app83": "بطاقة تناوب الدواء",
+    "summary83": "بطاقات إرشادية ثنائية اللغة بصور الأدوية ومنبهات .ics ومزامنة QR محلية بالكامل."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -3079,7 +3105,9 @@ const messages = {
     "app81": "पल्सरीड एलईडी जांच",
     "summary81": "100% लोकल PWM अंक मरम्मत (0.2 सेकंड) और LED पल्स ऑसिलोस्कोप (4 सेकंड), ~50KB PNG।",
     "app82": "मीटर जोड़ी",
-    "summary82": "बिना OCR के स्थानीय मीटर तुलना: पिछली पट्टी व 0.1 मास्क के साथ दो-अवधि PNG कार्ड बनाएँ (Beta)."
+    "summary82": "बिना OCR के स्थानीय मीटर तुलना: पिछली पट्टी व 0.1 मास्क के साथ दो-अवधि PNG कार्ड बनाएँ (Beta).",
+    "app83": "दवा रिले कार्ड",
+    "summary83": "दवा व सिरिंज फ़ोटो से द्विभाषी SOP कार्ड, .ics अलार्म और ऑफ़लाइन QR रिले — 100% स्थानीय।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3299,7 +3327,9 @@ const messages = {
     "app81": "পালসরিড এলইডি নির্ণয়",
     "summary81": "১০০% লোকাল PWM সংখ্যা মেরামত (০.২ সে.) ও LED পালস অসিলোস্কোপ (৪ সে.), ~৫০KB PNG।",
     "app82": "মিটার জোড়া",
-    "summary82": "OCR ছাড়াই স্থানীয় মিটার তুলনা: আগের স্ট্রিপ ও 0.1 মাস্কসহ PNG প্রমাণ কার্ড তৈরি করুন (Beta)."
+    "summary82": "OCR ছাড়াই স্থানীয় মিটার তুলনা: আগের স্ট্রিপ ও 0.1 মাস্কসহ PNG প্রমাণ কার্ড তৈরি করুন (Beta).",
+    "app83": "ওষুধ রিলে কার্ড",
+    "summary83": "ওষুধ ও সিরিঞ্জের ছবিতে দ্বিভাষিক SOP কার্ড, .ics অ্যালার্ম ও অফলাইন QR রিলে।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3519,7 +3549,9 @@ const messages = {
     "app81": "PulseRead Diagnostik LED",
     "summary81": "Perbaikan angka PWM (0,2 dtk) & osiloskop LED (4 dtk) 100% lokal dalam PNG ~50 KB.",
     "app82": "Catat Meteran",
-    "summary82": "Pembanding meteran lokal tanpa OCR dengan hamparan strip lama dan masker 0.1 menjadi kartu PNG (Beta)."
+    "summary82": "Pembanding meteran lokal tanpa OCR dengan hamparan strip lama dan masker 0.1 menjadi kartu PNG (Beta).",
+    "app83": "Kartu Estafet Obat",
+    "summary83": "Kartu SOP dwibahasa dari foto obat & spuit, alarm .ics, dan estafet QR 100% lokal."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3739,7 +3771,9 @@ const messages = {
     "app81": "PulseRead Chẩn đoán LED",
     "summary81": "Sửa số PWM (0,2s) & đo xung LED báo lỗi (4s) 100% cục bộ, xuất PNG ~50KB.",
     "app82": "So sánh đồng hồ",
-    "summary82": "So sánh đồng hồ cục bộ không OCR: chồng dải số cũ và mặt nạ 0.1 để xuất thẻ PNG (Beta)."
+    "summary82": "So sánh đồng hồ cục bộ không OCR: chồng dải số cũ và mặt nạ 0.1 để xuất thẻ PNG (Beta).",
+    "app83": "Thẻ Giao Ca Thuốc",
+    "summary83": "Thẻ SOP song ngữ từ ảnh thuốc & ống tiêm, báo thức .ics và giao ca QR cục bộ 100%."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3959,7 +3993,9 @@ const messages = {
     "app81": "เครื่องอ่านชีพจรและซ่อมเลข LED",
     "summary81": "ซ่อมเลข PWM (0.2 วิ) และจับจังหวะไฟกระพริบ LED (4 วิ) แบบโลคัล 100% เป็น PNG ~50KB",
     "app82": "เทียบมิเตอร์",
-    "summary82": "เทียบมิเตอร์แบบออฟไลน์ไม่ใช้ OCR ซ้อนแถบครั้งก่อนและหน้ากาก 0.1 ส่งออกการ์ด PNG (Beta)."
+    "summary82": "เทียบมิเตอร์แบบออฟไลน์ไม่ใช้ OCR ซ้อนแถบครั้งก่อนและหน้ากาก 0.1 ส่งออกการ์ด PNG (Beta).",
+    "app83": "การ์ดส่งต่อยา",
+    "summary83": "การ์ด SOP สองภาษาจากรูปยาและไซริงค์ นาฬิกาปลุก .ics และ QR ส่งต่อแบบออฟไลน์ 100%."
   }
 };
 
