@@ -1,5 +1,14 @@
 # webApps 接手紀錄
 
+## R2 升級後已上架 App 版號與更新日期同步（2026-12-25，基準 v139 ccdf751）
+
+- 掃描目前 78 個已上架工具對應的本機 `origin/main`（讀取 `version.js`，無 `version.js` 者讀取 `index.html` 內嵌 `APP_VERSION`），更新日期取自 `origin/main` 最新提交時間。
+- 共更新 **65 款**版號有提升的 App（64 款 `version.js` ＋ `typing-studio` 內嵌 `v012 → v016`），保留所有 `data-created` 不變。`typing-studio`（`origin/main` `8c55d4e`）與 `typing-test-zh`（`919aa14`）本機工作區雖有未提交／未追蹤檔案，本次僅讀取已推送之 `origin/main`，未觸碰其本機檔案。
+- **13 款**版號未變者維持原狀不改日期：`chinese-poker`（完全一致 `v001`）與 12 款 `v001`（`personal-color`、`id-photo-crop`、`watermark-shield`、`resume-craft`、`word-guess-daily`、`pick-red`、`hiit-tabata`、`fire-planner`、`texas-holdem`、`cycle-private`、`sudoku-zen`、`mortgage-lab`；其中 `pick-red`、`texas-holdem` 之單次提交時間早於上架紀錄時間，依規則不回寫）。
+- 未處理 25 個尚未上架之同層專案目錄，亦未改動 `meta name="description"` 舊字數（`Search 57 web apps`）與 `about/` 說明頁。
+- 已執行 `node tools/offline.mjs` 重建 `offline.html`、`node --test tools/verify.mjs` 36/36 全數通過。
+- 發布前查核本機 `gh api` 與 `git ls-remote` 正常，惟 `peterkuo.github.io` 連線逾時（DNS 解析至 `202.39.62.156` / `2001:b000:1a0:3505:202:39:62:15d`）；若 `publish.mjs` 推送成功後 `sitemap-sync` 仍為 `pending`（沿用既有 `v139` 待補範圍），待網路恢復後在同一乾淨 `main` 重跑 `node tools/publish.mjs` 續辦。
+
 ## R044 首次收錄與主站 Sitemap（2026-12-22，沿用 v084）
 
 - 核對共用規範 b06c8aa574cd 及 R044 第 2 版。只改發布工具、測試與文件，網站內容和離線版不變。正式來源與推送位置都須為 peterkuo/webApps。推送並核對遠端後，將本次及推送前的完整提交交給相鄰共用庫的 tools/sitemap-sync.mjs。R023 暫存庫與本機遠端不觸發。
