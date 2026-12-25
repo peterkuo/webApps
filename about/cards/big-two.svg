@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#2c4e41"/>
-  <circle cx="960" cy="315" r="320" fill="#365e4f" fill-opacity="0.55"/>
-  <g transform="translate(800,150) rotate(-10)">
-    <rect x="0" y="0" width="170" height="245" rx="18" fill="#e8e2d4" stroke="#c9c0ae" stroke-width="4"/>
-    <rect x="14" y="14" width="142" height="217" rx="10" fill="none" stroke="#b83227" stroke-width="2.5" stroke-opacity="0.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5efe0"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#eadfc5" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#f5efe0" stroke="#eadfc5" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#a8741a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="11" height="15" rx="2"/><rect x="10" y="5" width="11" height="15" rx="2"/><path d="M15.5 9.5l2.2 3.2-2.2 2.8-2.2-2.8z"/></g>
+  <text x="248" y="156" fill="#a8741a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · 4-player Big Two with Lv.1–6 AI, real-time evaluation, rule variants, 8 puzzles, and zero-trust Mental Poker P2P.</text>
+  <text x="248" y="216" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Big Two</text>
+  <text x="96" y="308" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">大老二</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">4-player Big Two with Lv.1–6 AI, real-time evaluation, rule variants, 8 </text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="#f5efe0"/>
+    <text x="28" y="45" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
   </g>
-  <g transform="translate(875,180) rotate(8)">
-    <rect x="0" y="0" width="178" height="254" rx="18" fill="#fbf9f4" stroke="#c9c0ae" stroke-width="4"/>
-    <text x="34" y="58" font-family="system-ui,sans-serif" font-weight="800" font-size="48" fill="#b83227" text-anchor="middle">2</text>
-    <path d="M89 88 C89 88 134 124 134 148 C134 164 122 173 108 173 C99 173 93 168 91 162 C91 174 97 184 107 192 L71 192 C81 184 87 174 87 162 C85 168 79 173 70 173 C56 173 44 164 44 148 C44 124 89 88 89 88 Z" fill="#22201d"/>
-  </g>
-  <text x="90" y="210" font-family="system-ui,sans-serif" font-weight="700" font-size="26" fill="#b9d6c6" letter-spacing="2">TAIONE · WEBAPPS · MIT</text>
-  <text x="90" y="305" font-family="system-ui,sans-serif" font-weight="800" font-size="82" fill="#fbf9f4">Big Two</text>
-  <text x="90" y="370" font-family="system-ui,sans-serif" font-weight="600" font-size="30" fill="#dfe9e3">4-Player Climbing Card Game · 大老二</text>
-  <text x="90" y="435" font-family="system-ui,sans-serif" font-weight="500" font-size="24" fill="#c3d4cb">Lv.1–6 AI · Zero-Trust Mental Poker P2P · 18 Languages · Offline HTML</text>
 </svg>

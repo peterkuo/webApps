@@ -48,7 +48,7 @@ const directoryGroups = {
   lights: ['night-light','fill-light','lightbox'],
   measures: ['find-me','clinometer','sound-meter'],
   music: ['tempo','tuner','ear-wordle','sound-nest'],
-  twoPlayer: ['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','rock-paper-scissors','amazons'],
+  twoPlayer: ['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','rock-paper-scissors','amazons','checkers','dark-chess','go-19x19','go-19x19-master','liars-dice','mancala','quoridor','shogi'],
   fun: ['dice','drinks','lucky-top','same-frame','stage-draw','chroma-daily','sync-check','undercover-pass','finger-roulette','big-two'],
   other: []
 };

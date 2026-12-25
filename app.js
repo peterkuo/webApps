@@ -67,7 +67,15 @@ const searchTerms = {
   "film-carousel": "EXIF 膠片 相框 胶片 徠卡 徕卡 富士 拍立得 暗房 輪播 轮播 無縫 无缝 切片 IG Instagram 4:5 1080x1350 film frame carousel slicer leica polaroid darkroom fujifilm ricoh フィルム 枠 カルーセル 필름 프레임",
   "sound-nest": "白噪音 混音台 環境音 雨聲 棕色噪音 粉紅噪音 森林 微風 頌缽 助眠 睡眠定時 漸弱 讀書 專注 台北雨夜 深夜寫程式 辦公室隔音 離線 零音檔 白噪音混音台 环境音 雨声 专注 助眠 睡眠定时 white noise ambient mixer soundscape brown noise pink noise rain wind warm hum drone singing bowl sleep timer focus study coding webaudio dsp offline ホワイトノイズ 環境音 雨音 백색소음 환경음 빗소리",
   "print-sheet": "影印台紙 影印 證件 身分證 健保卡 存摺 收據 發票 報帳 A4 1:1 實尺寸 浮水印 防盜 黑白影印 大頭照 4x6 2吋 超商 ibon FamiPort 零上傳 離線 复印台纸 证件 身份证 收据 发票 水印 证件照 print sheet id card receipt passbook passport photo a4 4x6 watermark photocopy pdf offline 印刷レイアウト 身分証 領収書 証明写真 인쇄 배치지 신분증 영수증 증명사진",
-  "big-two": "大老二 老二 撲克 撲克牌 台灣 鋤大地 锄大地 香港 殘局 牌譜 P2P 加密 AI 離線 四人 big two big2 pusoy dos capsa banting poker cards climbing mental poker sra offline ビッグ2 빅 투"
+  "big-two": "大老二 老二 撲克 撲克牌 台灣 鋤大地 锄大地 香港 殘局 牌譜 P2P 加密 AI 離線 四人 big two big2 pusoy dos capsa banting poker cards climbing mental poker sra offline ビッグ2 빅 투",
+  "checkers": "西洋跳棋 國際跳棋 国际跳棋 吃子 連跳 连跳 王棋 checkers draughts 8x8 AI P2P チェッカー 체커 cờ đam หมากฮอส",
+  "dark-chess": "台灣暗棋 台湾暗棋 暗棋 翻棋 半盤象棋 半盘象棋 炮翻山 連吃 连吃 盲棋 dark chess banqi taiwanese chess 暗駒 장기",
+  "go-19x19": "圍棋 围棋 19路 19x19 手談 手谈 打譜 打谱 死活 劫 貼目 贴目 數子 数子 go baduk weiqi 囲碁 바둑 cờ vây หมากล้อม",
+  "go-19x19-master": "圍棋大師 围棋大师 19路 19x19 特級大師 特级大师 KataGo WASM NNUE AI 勝率 胜率 目差 死活 棋譜 go master baduk weiqi 囲碁マスター 바둑 마스터",
+  "liars-dice": "吹牛骰 吹牛 骰盅 防作弊 SHA-256 派對 派对 聚會 聚会 喝酒 桌遊 桌游 P2P QR liars dice perudo bluff dice commit reveal ブラフ ライアーズダイス",
+  "mancala": "播棋 寶石棋 宝石棋 非洲棋 卡拉棋 6級AI 殘局 残局 名局 P2P mancala kalah oware sowing board game マンカラ 만칼라 ô ăn quan หมากหลุม",
+  "quoridor": "步步為營 步步为营 圍牆棋 围墙棋 迷宮棋 迷宫棋 桌遊 桌游 6級AI P2P quoridor wall maze abstract strategy コリドール 쿼리도",
+  "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
 
 function matchesSearch(fields, query) {
