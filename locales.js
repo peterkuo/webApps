@@ -159,7 +159,9 @@ const messages = {
     "app51": "Local PDF Forge",
     "summary51": "Zero-upload local PDF workbench to merge, reorder, rotate, extract, number, and watermark PDFs offline.",
     "app52": "FilmCarousel",
-    "summary52": "Browser-local EXIF archival film frame studio and seamless 2-/3-slide IG 4:5 carousel slicer with live swipe preview."
+    "summary52": "Browser-local EXIF archival film frame studio and seamless 2-/3-slide IG 4:5 carousel slicer with live swipe preview.",
+    "app53": "MaskStudy",
+    "summary53": "Snap a study sheet offline and drill red-ink keywords with pastel masking tapes or a Japanese-style red memory filter sheet."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -319,7 +321,9 @@ const messages = {
     "app51": "本機 PDF 工作台",
     "summary51": "零上傳本機 PDF 工作台：純前端無損合併、拖曳重排、旋轉、抽頁拆分、加頁碼與斜向浮水印（Beta）。",
     "app52": "FilmCarousel 膠片相框",
-    "summary52": "免上傳本機 EXIF 膠片展覽相框與 IG 4:5 無縫跨頁輪播切片，支援自動讀參數與滑動預覽。"
+    "summary52": "免上傳本機 EXIF 膠片展覽相框與 IG 4:5 無縫跨頁輪播切片，支援自動讀參數與滑動預覽。",
+    "app53": "紅膜挖空",
+    "summary53": "講義拍照挖空與日本暗記紅膜測驗神器：支援馬卡龍膠帶翻開評分、只蓋「再考一次」與本地照片免上傳離線背誦（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -479,7 +483,9 @@ const messages = {
     "app51": "本地 PDF 工作台",
     "summary51": "零上传本地 PDF 工作台：纯前端无损合并、拖动重排、旋转、提取页面、加页码与斜向水印（Beta）。",
     "app52": "FilmCarousel 胶片相框",
-    "summary52": "免上传本地 EXIF 胶片展览相框与 IG 4:5 无缝跨页轮播切片，支持自动读参数与滑动预览。"
+    "summary52": "免上传本地 EXIF 胶片展览相框与 IG 4:5 无缝跨页轮播切片，支持自动读参数与滑动预览。",
+    "app53": "红膜挖空",
+    "summary53": "讲义拍照挖空与暗记红膜测验工具：支持马卡龙胶带翻开评分、仅重考错题与本地照片免上传离线背诵。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -639,7 +645,9 @@ const messages = {
     "app51": "ローカルPDF工房",
     "summary51": "アップロード不要のローカルPDF工房。結合・並べ替え・回転・抽出・ページ番号・透かしをオフラインで完結。",
     "app52": "FilmCarousel フィルム枠",
-    "summary52": "ブラウザ完結の EXIF フィルム額縁＆IG 4:5 シームレスカルーセル分割。自動読取とスワイプ確認に対応。"
+    "summary52": "ブラウザ完結の EXIF フィルム額縁＆IG 4:5 シームレスカルーセル分割。自動読取とスワイプ確認に対応。",
+    "app53": "暗記赤シート",
+    "summary53": "ノート写真をオフラインで読み込み、パステルテープや赤シート（乗算フィルター）で赤字の重要語句を暗記テストできます。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -799,7 +807,9 @@ const messages = {
     "app51": "로컬 PDF 작업대",
     "summary51": "업로드 없는 로컬 PDF 작업대. 병합, 순서 변경, 회전, 페이지 추출, 쪽 번호, 워터마크를 오프라인으로 처리.",
     "app52": "FilmCarousel 필름 프레임",
-    "summary52": "브라우저 로컬 EXIF 필름 프레임과 IG 4:5 무봉제 슬라이드 분할기. 자동 EXIF 읽기와 스와이프 미리보기 지원."
+    "summary52": "브라우저 로컬 EXIF 필름 프레임과 IG 4:5 무봉제 슬라이드 분할기. 자동 EXIF 읽기와 스와이프 미리보기 지원.",
+    "app53": "암기 가림막",
+    "summary53": "노트 사진을 오프라인으로 불러와 파스텔 가림 테이프나 빨간 셀로판 필터로 핵심 빨간 글씨를 암기 테스트합니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -959,7 +969,9 @@ const messages = {
     "app51": "Taller PDF Local",
     "summary51": "Taller PDF local sin subidas: une, reordena, rota, extrae páginas y añade números o marcas de agua sin conexión.",
     "app52": "FilmCarousel Marcos EXIF",
-    "summary52": "Marcos de película EXIF locales y divisor fluido de carruseles IG 4:5 de 2 o 3 páginas con vista previa deslizable."
+    "summary52": "Marcos de película EXIF locales y divisor fluido de carruseles IG 4:5 de 2 o 3 páginas con vista previa deslizable.",
+    "app53": "Cinta de estudio",
+    "summary53": "Fotografía tus apuntes sin conexión y repasa palabras clave en rojo con cintas pastel o un filtro rojo tipo akashito."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1119,7 +1131,9 @@ const messages = {
     "app51": "Oficina PDF Local",
     "summary51": "Oficina PDF local sem envio: junte, reordene, gire, extraia páginas e adicione numeração ou marca-d’água offline.",
     "app52": "FilmCarousel Molduras EXIF",
-    "summary52": "Molduras de filme EXIF locais e fatiador de carrossel IG 4:5 sem emendas com leitura automática e prévia deslizante."
+    "summary52": "Molduras de filme EXIF locais e fatiador de carrossel IG 4:5 sem emendas com leitura automática e prévia deslizante.",
+    "app53": "Estudo com fita",
+    "summary53": "Use fotos dos seus resumos offline e memorize palavras em vermelho com fitas pastel ou um filtro vermelho translúcido."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1279,7 +1293,9 @@ const messages = {
     "app51": "Atelier PDF Local",
     "summary51": "Atelier PDF local sans envoi : fusionnez, réorganisez, pivotez, extrayez et filigranez vos PDF hors ligne.",
     "app52": "FilmCarousel Cadres EXIF",
-    "summary52": "Cadres photo EXIF locaux et découpeur de carrousel IG 4:5 sans couture avec lecture auto et aperçu balayable."
+    "summary52": "Cadres photo EXIF locaux et découpeur de carrousel IG 4:5 sans couture avec lecture auto et aperçu balayable.",
+    "app53": "Masque d'étude",
+    "summary53": "Chargez vos fiches hors ligne et révisez les mots en rouge avec des rubans pastel ou un filtre rouge façon akashito."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1439,7 +1455,9 @@ const messages = {
     "app51": "Lokale PDF-Werkstatt",
     "summary51": "Lokale PDF-Werkstatt ohne Upload: PDFs offline zusammenfügen, sortieren, drehen, extrahieren und mit Wasserzeichen versehen.",
     "app52": "FilmCarousel Filmrahmen",
-    "summary52": "Lokale EXIF-Filmrahmen und nahtloser IG-4:5-Karussell-Slicer mit automatischem EXIF-Auslesen und Wischvorschau."
+    "summary52": "Lokale EXIF-Filmrahmen und nahtloser IG-4:5-Karussell-Slicer mit automatischem EXIF-Auslesen und Wischvorschau.",
+    "app53": "Abdeck-Lernen",
+    "summary53": "Lernzettel offline öffnen und rote Schlüsselbegriffe mit Pastell-Klebeband oder roter Abdeckfolie abfragen."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1599,7 +1617,9 @@ const messages = {
     "app51": "Officina PDF Locale",
     "summary51": "Officina PDF locale senza caricamenti: unisci, riordina, ruota, estrai pagine e aggiungi numeri o filigrane offline.",
     "app52": "FilmCarousel Cornici EXIF",
-    "summary52": "Cornici pellicola EXIF locali e divisore carosello IG 4:5 senza giunzioni con lettura automatica e anteprima swipe."
+    "summary52": "Cornici pellicola EXIF locali e divisore carosello IG 4:5 senza giunzioni con lettura automatica e anteprima swipe.",
+    "app53": "Studio a maschera",
+    "summary53": "Carica gli appunti offline e ripassa le parole in rosso con nastri pastello o un filtro rosso stile akashito."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1759,7 +1779,9 @@ const messages = {
     "app51": "Локальная PDF-мастерская",
     "summary51": "Локальная PDF-мастерская без загрузки в облако: объединение, сортировка, поворот, извлечение страниц и водяные знаки офлайн.",
     "app52": "FilmCarousel Плёночные рамки",
-    "summary52": "Локальные плёночные рамки EXIF и бесшовная нарезка карусели IG 4:5 с авточтением метаданных и предпросмотром."
+    "summary52": "Локальные плёночные рамки EXIF и бесшовная нарезка карусели IG 4:5 с авточтением метаданных и предпросмотром.",
+    "app53": "Маски для учёбы",
+    "summary53": "Загружайте конспекты офлайн и учите красные термины с пастельным скотчем или красным фильтром для запоминания."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1919,7 +1941,9 @@ const messages = {
     "app51": "Yerel PDF Atölyesi",
     "summary51": "Yükleme gerektirmeyen yerel PDF atölyesi: çevrimdışı birleştirme, sıralama, döndürme, sayfa çıkarma ve filigran.",
     "app52": "FilmCarousel Film Çerçevesi",
-    "summary52": "Yerel EXIF film çerçeveleri ve canlı kaydırma önizlemeli kesintisiz IG 4:5 karusel dilimleyici."
+    "summary52": "Yerel EXIF film çerçeveleri ve canlı kaydırma önizlemeli kesintisiz IG 4:5 karusel dilimleyici.",
+    "app53": "Maske Çalışma",
+    "summary53": "Ders notu fotoğraflarını çevrimdışı açıp pastel bantlar veya kırmızı bellek filtresiyle anahtar kelimeleri çalışın."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2079,7 +2103,9 @@ const messages = {
     "app51": "ورشة PDF المحلية",
     "summary51": "ورشة PDF محلية دون رفع ملفات: دمج وترتيب وتدوير واستخراج الصفحات وإضافة أرقام وعلامات مائية دون اتصال.",
     "app52": "FilmCarousel إطارات الأفلام",
-    "summary52": "إطارات أفلام EXIF محلية ومقسّم شرائح IG 4:5 سلس مع قراءة تلقائية للبيانات ومعاينة السحب."
+    "summary52": "إطارات أفلام EXIF محلية ومقسّم شرائح IG 4:5 سلس مع قراءة تلقائية للبيانات ومعاينة السحب.",
+    "app53": "شريط المذاكرة",
+    "summary53": "افتح صور الملاحظات دون اتصال وراجع الكلمات الحمراء بأشرطة باستيل أو غشاء أحمر للحفظ السريع."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2239,7 +2265,9 @@ const messages = {
     "app51": "लोकल PDF कार्यशाला",
     "summary51": "बिना अपलोड लोकल PDF कार्यशाला: ऑफ़लाइन मर्ज, पुनर्व्यवस्था, रोटेट, पेज एक्सट्रैक्ट और वॉटरमार्क।",
     "app52": "FilmCarousel फ़िल्म फ़्रेम",
-    "summary52": "ब्राउज़र में स्थानीय EXIF फ़िल्म फ़्रेम और लाइव स्वाइप प्रीव्यू के साथ सहज IG 4:5 कैरोसेल स्लाइसर।"
+    "summary52": "ब्राउज़र में स्थानीय EXIF फ़िल्म फ़्रेम और लाइव स्वाइप प्रीव्यू के साथ सहज IG 4:5 कैरोसेल स्लाइसर।",
+    "app53": "मास्क अध्ययन",
+    "summary53": "नोट्स की फोटो ऑफ़लाइन खोलें और पेस्टल टेप या लाल फ़िल्टर शीट से लाल अक्षरों वाले मुख्य शब्द दोहराएँ।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2399,7 +2427,9 @@ const messages = {
     "app51": "লোকাল PDF কর্মশালা",
     "summary51": "আপলোড ছাড়াই লোকাল PDF কর্মশালা: অফলাইনে মার্জ, সাজানো, ঘোরানো, পেজ আলাদা ও ওয়াটারমার্ক।",
     "app52": "FilmCarousel ফিল্ম ফ্রেম",
-    "summary52": "ব্রাউজারে স্থানীয় EXIF ফিল্ম ফ্রেম এবং লাইভ সোয়াইপ প্রিভিউসহ নিরবচ্ছিন্ন IG 4:5 ক্যারোসেল স্লাইসার।"
+    "summary52": "ব্রাউজারে স্থানীয় EXIF ফিল্ম ফ্রেম এবং লাইভ সোয়াইপ প্রিভিউসহ নিরবচ্ছিন্ন IG 4:5 ক্যারোসেল স্লাইসার।",
+    "app53": "মাস্ক পড়া",
+    "summary53": "নোটের ছবি অফলাইনে খুলে প্যাস্টেল টেপ বা লাল ফিল্টার শিট দিয়ে লাল কালির মূল শব্দগুলো অনুশীলন করুন।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2559,7 +2589,9 @@ const messages = {
     "app51": "Bengkel PDF Lokal",
     "summary51": "Bengkel PDF lokal tanpa unggah: gabung, urutkan, putar, ekstrak halaman, beri nomor, dan watermark offline.",
     "app52": "FilmCarousel Bingkai Film",
-    "summary52": "Bingkai film EXIF lokal dan pemotong karusel IG 4:5 mulus dengan baca otomatis dan pratinjau geser."
+    "summary52": "Bingkai film EXIF lokal dan pemotong karusel IG 4:5 mulus dengan baca otomatis dan pratinjau geser.",
+    "app53": "Tutup Hafalan",
+    "summary53": "Buka foto catatan secara offline dan hafalkan kata kunci bertinta merah dengan selotip pastel atau filter merah."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2719,7 +2751,9 @@ const messages = {
     "app51": "Xưởng PDF Cục Bộ",
     "summary51": "Xưởng PDF cục bộ không tải lên: ghép, sắp xếp, xoay, tách trang, đánh số và đóng dấu chìm ngoại tuyến.",
     "app52": "FilmCarousel Khung phim EXIF",
-    "summary52": "Khung phim EXIF cục bộ và công cụ cắt carousel IG 4:5 liền mạch với tự đọc thông số và xem trước vuốt."
+    "summary52": "Khung phim EXIF cục bộ và công cụ cắt carousel IG 4:5 liền mạch với tự đọc thông số và xem trước vuốt.",
+    "app53": "Che chữ học bài",
+    "summary53": "Mở ảnh ghi chú ngoại tuyến và ôn từ khóa mực đỏ bằng băng dán pastel hoặc tấm lọc đỏ kiểu Nhật."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2879,7 +2913,9 @@ const messages = {
     "app51": "เวิร์กชอป PDF ในเครื่อง",
     "summary51": "เวิร์กชอป PDF ในเครื่องไม่อัปโหลด: รวม จัดเรียง หมุน แยกหน้า ใส่เลขหน้า และลายน้ำแบบออฟไลน์",
     "app52": "FilmCarousel กรอบฟิล์ม EXIF",
-    "summary52": "กรอบฟิล์ม EXIF บนเบราว์เซอร์และตัวตัดสไลด์ IG 4:5 แบบไร้รอยต่อ พร้อมอ่านค่าอัตโนมัติและพรีวิวปัดซ้ายขวา"
+    "summary52": "กรอบฟิล์ม EXIF บนเบราว์เซอร์และตัวตัดสไลด์ IG 4:5 แบบไร้รอยต่อ พร้อมอ่านค่าอัตโนมัติและพรีวิวปัดซ้ายขวา",
+    "app53": "แผ่นแดงช่วยจำ",
+    "summary53": "เปิดรูปเลกเชอร์แบบออฟไลน์ แล้วทบทวนคำสำคัญหมึกแดงด้วยเทปสีพาสเทลหรือแผ่นฟิลเตอร์สีแดงช่วยจำ"
   }
 };
 
