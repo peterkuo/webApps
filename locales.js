@@ -165,7 +165,9 @@ const messages = {
     "app54": "SoundNest",
     "summary54": "Zero-file procedural WebAudio white noise and study-room ambient mixer with 6 live tracks, presets, and a sleep fade timer.",
     "app55": "Print Sheet",
-    "summary55": "Zero-upload 1:1 A4 and 4×6 layout sheet for ID cards, receipts, and passport photos with watermark and PDF export."
+    "summary55": "Zero-upload 1:1 A4 and 4×6 layout sheet for ID cards, receipts, and passport photos with watermark and PDF export.",
+    "app56": "Big Two",
+    "summary56": "4-player Big Two with Lv.1–6 AI, real-time evaluation, rule variants, 8 puzzles, and zero-trust Mental Poker P2P."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -331,7 +333,9 @@ const messages = {
     "app54": "白噪音混音台",
     "summary54": "零音檔純瀏覽器即時合成白噪音混音台：6 軌環境音、一鍵專注配方、睡眠漸弱定時與分享連結，離線可用（Beta）。",
     "app55": "影印台紙",
-    "summary55": "本機零上傳！證件與收據 1:1 排進 A4／4×6，一鍵加浮水印出超商可印 PDF"
+    "summary55": "本機零上傳！證件與收據 1:1 排進 A4／4×6，一鍵加浮水印出超商可印 PDF",
+    "app56": "大老二",
+    "summary56": "4 人大老二：Lv.1–6 AI、即時評估、變體規則、8 道殘局、零信任加密 P2P 連線與離線單檔。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -497,7 +501,9 @@ const messages = {
     "app54": "白噪音混音台",
     "summary54": "零音频纯浏览器实时合成白噪音混音台：6 轨环境音、一键专注配方、睡眠渐弱定时与分享链接，离线可用。",
     "app55": "复印台纸",
-    "summary55": "本地零上传！证件与票据 1:1 排进 A4／4×6，一键加水印导出可打印 PDF"
+    "summary55": "本地零上传！证件与票据 1:1 排进 A4／4×6，一键加水印导出可打印 PDF",
+    "app56": "锄大地",
+    "summary56": "4 人锄大地：Lv.1–6 AI、实时评估、变体规则、8 道残局、零信任加密 P2P 联机与离线单文件。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -663,7 +669,9 @@ const messages = {
     "app54": "環境音ミキサー",
     "summary54": "音声ファイル不要・完全オフラインのWebAudio環境音ミキサー。6トラックのリアルタイム合成、集中プリセット、スリープタイマーを搭載。",
     "app55": "印刷レイアウト紙",
-    "summary55": "アップロード不要！身分証や領収書を A4・4×6 に原寸配置、透かし入り印刷用 PDF を出力。"
+    "summary55": "アップロード不要！身分証や領収書を A4・4×6 に原寸配置、透かし入り印刷用 PDF を出力。",
+    "app56": "ビッグ2",
+    "summary56": "4人対戦ビッグ2。Lv.1–6 AI、リアルタイム評価、ルール変更、詰み課題8問、暗号化P2P対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -829,7 +837,9 @@ const messages = {
     "app54": "백색소음 믹서",
     "summary54": "오디오 파일 없이 브라우저에서 실시간 합성하는 6트랙 백색소음 믹서. 집중 프리셋, 수면 페이드 타이머, 오프라인 사용을 지원합니다.",
     "app55": "인쇄 배치지",
-    "summary55": "업로드 없는 로컬 처리! 신분증·영수증을 A4·4×6 실물 크기로 배치하고 워터마크 PDF로 저장."
+    "summary55": "업로드 없는 로컬 처리! 신분증·영수증을 A4·4×6 실물 크기로 배치하고 워터마크 PDF로 저장.",
+    "app56": "빅 투",
+    "summary56": "4인 빅 투: Lv.1–6 AI, 실시간 평가, 규칙 변형, 퍼즐 8개, 암호화 P2P 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -995,7 +1005,9 @@ const messages = {
     "app54": "Mezclador de ruido blanco",
     "summary54": "Mezclador de ruido blanco WebAudio sin archivos con 6 pistas en vivo, ajustes rápidos, temporizador de apagado gradual y modo sin conexión.",
     "app55": "Hoja de Impresión",
-    "summary55": "Sin subir archivos: maqueta documentos y recibos a escala 1:1 en A4 y 4×6 con marca de agua en PDF."
+    "summary55": "Sin subir archivos: maqueta documentos y recibos a escala 1:1 en A4 y 4×6 con marca de agua en PDF.",
+    "app56": "Big Two (Dos Grandes)",
+    "summary56": "Big Two de 4 jugadores con IA Lv.1–6, evaluación, variantes, 8 desafíos y P2P cifrado."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1161,7 +1173,9 @@ const messages = {
     "app54": "Mixer de ruído branco",
     "summary54": "Mixer de ruído branco WebAudio sem arquivos com 6 faixas ao vivo, predefinições, timer de sono com redução suave e uso offline.",
     "app55": "Folha de Impressão",
-    "summary55": "Sem upload: alinhe documentos e recibos em escala 1:1 no A4 e 4×6 com marca d’água em PDF."
+    "summary55": "Sem upload: alinhe documentos e recibos em escala 1:1 no A4 e 4×6 com marca d’água em PDF.",
+    "app56": "Big Two (Dois Grande)",
+    "summary56": "Big Two de 4 jogadores com IA Lv.1–6, avaliação, variantes, 8 desafios e P2P criptografado."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1327,7 +1341,9 @@ const messages = {
     "app54": "Mixeur de bruit blanc",
     "summary54": "Mixeur de bruit blanc WebAudio sans fichier audio : 6 pistes synthétisées en direct, préréglages, minuterie de sommeil progressive et mode hors ligne.",
     "app55": "Feuille d'impression",
-    "summary55": "Sans envoi : mettez en page pièces d’identité et reçus en A4 et 4×6 à l’échelle 1:1 avec filigrane PDF."
+    "summary55": "Sans envoi : mettez en page pièces d’identité et reçus en A4 et 4×6 à l’échelle 1:1 avec filigrane PDF.",
+    "app56": "Big Two (Grand Deux)",
+    "summary56": "Big Two à 4 joueurs avec IA Niv.1–6, évaluation, variantes, 8 puzzles et P2P chiffré."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1493,7 +1509,9 @@ const messages = {
     "app54": "Weißes-Rauschen-Mixer",
     "summary54": "Dateifreier WebAudio-Mixer für weißes Rauschen mit 6 Live-Spuren, Fokus-Presets, sanftem Einschlaf-Timer und vollständiger Offline-Nutzung.",
     "app55": "Druckbogen",
-    "summary55": "Ohne Upload: Ausweise & Belege im Maßstab 1:1 auf A4 und 4×6 mit Wasserzeichen als Druck-PDF."
+    "summary55": "Ohne Upload: Ausweise & Belege im Maßstab 1:1 auf A4 und 4×6 mit Wasserzeichen als Druck-PDF.",
+    "app56": "Big Two (Große Zwei)",
+    "summary56": "4-Spieler-Big Two mit KI Lv.1–6, Analyse, Regelvarianten, 8 Rätseln und verschlüsseltem P2P."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1659,7 +1677,9 @@ const messages = {
     "app54": "Mixer di rumore bianco",
     "summary54": "Mixer di rumore bianco WebAudio senza file audio con 6 tracce dal vivo, preset di concentrazione, timer di spegnimento graduale e uso offline.",
     "app55": "Foglio di Stampa",
-    "summary55": "Nessun caricamento: impagina documenti e ricevute 1:1 su A4 e 4×6 con filigrana in PDF."
+    "summary55": "Nessun caricamento: impagina documenti e ricevute 1:1 su A4 e 4×6 con filigrana in PDF.",
+    "app56": "Big Two (Grande Due)",
+    "summary56": "Big Two a 4 giocatori con IA Lv.1–6, valutazione, varianti, 8 sfide e P2P crittografato."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1825,7 +1845,9 @@ const messages = {
     "app54": "Микшер белого шума",
     "summary54": "Офлайн-микшер белого шума на WebAudio без аудиофайлов: 6 живых дорожек, пресеты для фокуса, плавный таймер сна и ссылки на миксы.",
     "app55": "Лист для печати",
-    "summary55": "Без загрузки на сервер: макет документов и чеков 1:1 на A4 и 4×6 с водяным знаком в PDF."
+    "summary55": "Без загрузки на сервер: макет документов и чеков 1:1 на A4 и 4×6 с водяным знаком в PDF.",
+    "app56": "Большая двойка",
+    "summary56": "Большая двойка на 4 игроков: ИИ Lv.1–6, оценка, варианты правил, 8 задач и шифр-P2P."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1991,7 +2013,9 @@ const messages = {
     "app54": "Beyaz gürültü mikseri",
     "summary54": "Ses dosyası gerektirmeyen çevrimdışı WebAudio beyaz gürültü mikseri: 6 canlı kanal, odak ön ayarları ve yumuşak uyku zamanlayıcısı.",
     "app55": "Baskı Sayfası",
-    "summary55": "Yükleme olmadan: kimlik ve fişleri 1:1 A4 ve 4×6 düzenine yerleştirip filigranlı PDF alın."
+    "summary55": "Yükleme olmadan: kimlik ve fişleri 1:1 A4 ve 4×6 düzenine yerleştirip filigranlı PDF alın.",
+    "app56": "Büyük İki",
+    "summary56": "4 oyunculu Büyük İki: Lv.1–6 YZ, analiz, kural varyantları, 8 bulmaca ve şifreli P2P."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2157,7 +2181,9 @@ const messages = {
     "app54": "مازج الضوضاء البيضاء",
     "summary54": "مازج ضوضاء بيضاء يعمل بتقنية WebAudio دون ملفات صوتية مع 6 مسارات حية وإعدادات تركيز ومؤقت نوم متدرج ودعم كامل دون اتصال.",
     "app55": "ورقة الطباعة",
-    "summary55": "دون رفع ملفات: رتب الهويات والفواتير بمقياس 1:1 على A4 و4×6 مع علامة مائية وتصدير PDF."
+    "summary55": "دون رفع ملفات: رتب الهويات والفواتير بمقياس 1:1 على A4 و4×6 مع علامة مائية وتصدير PDF.",
+    "app56": "الاثنان الكبير",
+    "summary56": "الاثنان الكبير لـ 4 لاعبين مع ذكاء اصطناعي Lv.1–6 وتقييم فوري و8 ألغاز ولعب P2P مشفر."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2323,7 +2349,9 @@ const messages = {
     "app54": "सफ़ेद शोर मिक्सर",
     "summary54": "बिना ऑडियो फ़ाइल के लाइव WebAudio व्हाइट नॉइज़ मिक्सर: 6 ट्रैक, फ़ोकस प्रीसेट, स्लीप फ़ेड टाइमर और ऑफ़लाइन समर्थन।",
     "app55": "प्रिंट शीट",
-    "summary55": "बिना अपलोड के: आईडी व रसीदों को 1:1 A4 और 4×6 पर वॉटरमार्क के साथ प्रिंट-रेडी PDF बनाएं।"
+    "summary55": "बिना अपलोड के: आईडी व रसीदों को 1:1 A4 और 4×6 पर वॉटरमार्क के साथ प्रिंट-रेडी PDF बनाएं।",
+    "app56": "बिग टू",
+    "summary56": "4-खिलाड़ी बिग टू: Lv.1–6 AI, मूल्यांकन, नियम विकल्प, 8 पहेलियाँ और एन्क्रिप्टेड P2P।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2489,7 +2517,9 @@ const messages = {
     "app54": "হোয়াইট নয়েজ মিক্সার",
     "summary54": "অডিও ফাইল ছাড়াই লাইভ WebAudio হোয়াইট নয়েজ মিক্সার: ৬টি ট্র্যাক, ফোকাস প্রিসেট, স্লিপ ফেড टाइমার ও সম্পূর্ণ অফলাইন ব্যবহার।",
     "app55": "প্রিন্ট শিট",
-    "summary55": "আপলোড ছাড়াই: আইডি ও রসিদ 1:1 A4 ও 4×6 শিটে সাজিয়ে ওয়াটারমার্কসহ প্রিন্ট PDF তৈরি করুন।"
+    "summary55": "আপলোড ছাড়াই: আইডি ও রসিদ 1:1 A4 ও 4×6 শিটে সাজিয়ে ওয়াটারমার্কসহ প্রিন্ট PDF তৈরি করুন।",
+    "app56": "বিগ টু",
+    "summary56": "৪-খেলোয়াড় বিগ টু: Lv.1–6 AI, মূল্যায়ন, নিয়ম বৈচিত্র্য, ৮টি ধাঁধা ও এনক্রিপ্টেড P2P।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2655,7 +2685,9 @@ const messages = {
     "app54": "Mixer derau putih",
     "summary54": "Mixer derau putih WebAudio tanpa file audio dengan 6 trek langsung, preset fokus, timer tidur redup bertahap, dan dukungan offline.",
     "app55": "Lembar Cetak",
-    "summary55": "Tanpa unggah: susun KTP & struk skala 1:1 di A4 dan 4×6 dengan watermark lalu ekspor PDF."
+    "summary55": "Tanpa unggah: susun KTP & struk skala 1:1 di A4 dan 4×6 dengan watermark lalu ekspor PDF.",
+    "app56": "Big Two (Capsa Banting)",
+    "summary56": "Big Two 4 pemain dengan AI Lv.1–6, evaluasi, variasi aturan, 8 teka-teki, dan P2P terenkripsi."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2821,7 +2853,9 @@ const messages = {
     "app54": "Bộ trộn tiếng ồn trắng",
     "summary54": "Bộ trộn tiếng ồn trắng WebAudio không cần tệp âm thanh với 6 rãnh trực tiếp, cấu hình tập trung, hẹn giờ ngủ mờ dần và dùng ngoại tuyến.",
     "app55": "Trang In",
-    "summary55": "Không tải lên: xếp giấy tờ và hóa đơn đúng tỷ lệ 1:1 trên A4 & 4×6 kèm dấu mờ và xuất PDF."
+    "summary55": "Không tải lên: xếp giấy tờ và hóa đơn đúng tỷ lệ 1:1 trên A4 & 4×6 kèm dấu mờ và xuất PDF.",
+    "app56": "Big Two (Tiến Lên Đôi)",
+    "summary56": "Big Two 4 người với AI Lv.1–6, đánh giá trực tiếp, biến thể luật, 8 thế bài và P2P mã hóa."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2987,7 +3021,9 @@ const messages = {
     "app54": "มิกเซอร์ไวท์นอยส์",
     "summary54": "มิกเซอร์ไวท์นอยส์ WebAudio ไม่ใช้ไฟล์เสียง 6 แทร็กสังเคราะห์สด พร้อมพรีเซ็ตโฟกัสและตัวตั้งเวลานอนแบบค่อย ๆ หรี่เสียง ใช้ออฟไลน์ได้",
     "app55": "กระดาษจัดพิมพ์",
-    "summary55": "ไม่อัปโหลด: จัดวางบัตรและใบเสร็จขนาดจริง 1:1 บน A4 และ 4×6 พร้อมลายน้ำและส่งออก PDF"
+    "summary55": "ไม่อัปโหลด: จัดวางบัตรและใบเสร็จขนาดจริง 1:1 บน A4 และ 4×6 พร้อมลายน้ำและส่งออก PDF",
+    "app56": "บิ๊กทู",
+    "summary56": "บิ๊กทู 4 ผู้เล่น พร้อม AI Lv.1–6 วิเคราะห์ทันที กฎหลายแบบ ปริศนา 8 ข้อ และ P2P เข้ารหัส"
   }
 };
 

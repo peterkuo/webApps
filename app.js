@@ -66,7 +66,8 @@ const searchTerms = {
   "pdf-forge": "PDF 合併 合并 拆分 抽頁 抽页 旋轉 旋转 頁碼 页码 浮水印 水印 零上傳 零上传 本機 本地 圖片轉PDF 图片转PDF merge split reorder rotate extract watermark page number offline local zero upload pdf-lib 結合 並べ替え 병합 분할",
   "film-carousel": "EXIF 膠片 相框 胶片 徠卡 徕卡 富士 拍立得 暗房 輪播 轮播 無縫 无缝 切片 IG Instagram 4:5 1080x1350 film frame carousel slicer leica polaroid darkroom fujifilm ricoh フィルム 枠 カルーセル 필름 프레임",
   "sound-nest": "白噪音 混音台 環境音 雨聲 棕色噪音 粉紅噪音 森林 微風 頌缽 助眠 睡眠定時 漸弱 讀書 專注 台北雨夜 深夜寫程式 辦公室隔音 離線 零音檔 白噪音混音台 环境音 雨声 专注 助眠 睡眠定时 white noise ambient mixer soundscape brown noise pink noise rain wind warm hum drone singing bowl sleep timer focus study coding webaudio dsp offline ホワイトノイズ 環境音 雨音 백색소음 환경음 빗소리",
-  "print-sheet": "影印台紙 影印 證件 身分證 健保卡 存摺 收據 發票 報帳 A4 1:1 實尺寸 浮水印 防盜 黑白影印 大頭照 4x6 2吋 超商 ibon FamiPort 零上傳 離線 复印台纸 证件 身份证 收据 发票 水印 证件照 print sheet id card receipt passbook passport photo a4 4x6 watermark photocopy pdf offline 印刷レイアウト 身分証 領収書 証明写真 인쇄 배치지 신분증 영수증 증명사진"
+  "print-sheet": "影印台紙 影印 證件 身分證 健保卡 存摺 收據 發票 報帳 A4 1:1 實尺寸 浮水印 防盜 黑白影印 大頭照 4x6 2吋 超商 ibon FamiPort 零上傳 離線 复印台纸 证件 身份证 收据 发票 水印 证件照 print sheet id card receipt passbook passport photo a4 4x6 watermark photocopy pdf offline 印刷レイアウト 身分証 領収書 証明写真 인쇄 배치지 신분증 영수증 증명사진",
+  "big-two": "大老二 老二 撲克 撲克牌 台灣 鋤大地 锄大地 香港 殘局 牌譜 P2P 加密 AI 離線 四人 big two big2 pusoy dos capsa banting poker cards climbing mental poker sra offline ビッグ2 빅 투"
 };
 
 function matchesSearch(fields, query) {
