@@ -41,7 +41,7 @@ function directoryTextSize(read, save) {
 // Standalone copy for each directory. No data or network dependency between sites.
 // Keys in each group are the current public URL paths, independent of language.
 const directoryGroups = {
-  timeTools: ['clock','countdown','timer','focus-clock','stopwatch','simple-stopwatch','hiit-tabata'],
+  timeTools: ['clock','countdown','timer','focus-clock','stopwatch','simple-stopwatch','hiit-tabata','cycle-private'],
   mathTools: ['calculator','mental-math','counter','trip-tax','rent-power','fire-planner'],
   typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
   writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish','sign-local','batch-pix','flash-deck','pdf-forge','film-carousel','mask-study','print-sheet','id-photo-crop','watermark-shield','resume-craft'],
