@@ -157,7 +157,9 @@ const messages = {
     "app50": "Finger Roulette",
     "summary50": "Multi-touch neon party picker: 2–5 fingers hold 3 seconds to decide who pays, drinks, or joins which team, 100% offline.",
     "app51": "Local PDF Forge",
-    "summary51": "Zero-upload local PDF workbench to merge, reorder, rotate, extract, number, and watermark PDFs offline."
+    "summary51": "Zero-upload local PDF workbench to merge, reorder, rotate, extract, number, and watermark PDFs offline.",
+    "app52": "FilmCarousel",
+    "summary52": "Browser-local EXIF archival film frame studio and seamless 2-/3-slide IG 4:5 carousel slicer with live swipe preview."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -315,7 +317,9 @@ const messages = {
     "app50": "指尖命運輪盤",
     "summary50": "2～5 人同時壓上螢幕的霓虹多指抽籤輪盤，3 秒心跳音效鎖定誰買單、誰喝酒或自動分 2 隊，離線免安裝（Beta）。",
     "app51": "本機 PDF 工作台",
-    "summary51": "零上傳本機 PDF 工作台：純前端無損合併、拖曳重排、旋轉、抽頁拆分、加頁碼與斜向浮水印（Beta）。"
+    "summary51": "零上傳本機 PDF 工作台：純前端無損合併、拖曳重排、旋轉、抽頁拆分、加頁碼與斜向浮水印（Beta）。",
+    "app52": "FilmCarousel 膠片相框",
+    "summary52": "免上傳本機 EXIF 膠片展覽相框與 IG 4:5 無縫跨頁輪播切片，支援自動讀參數與滑動預覽。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -473,7 +477,9 @@ const messages = {
     "app50": "指尖命运轮盘",
     "summary50": "2～5 人同时按住屏幕的霓虹多指抽签轮盘，3 秒心跳音效锁定谁买单、谁喝酒或自动分 2 队，离线免安装（Beta）。",
     "app51": "本地 PDF 工作台",
-    "summary51": "零上传本地 PDF 工作台：纯前端无损合并、拖动重排、旋转、提取页面、加页码与斜向水印（Beta）。"
+    "summary51": "零上传本地 PDF 工作台：纯前端无损合并、拖动重排、旋转、提取页面、加页码与斜向水印（Beta）。",
+    "app52": "FilmCarousel 胶片相框",
+    "summary52": "免上传本地 EXIF 胶片展览相框与 IG 4:5 无缝跨页轮播切片，支持自动读参数与滑动预览。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -631,7 +637,9 @@ const messages = {
     "app50": "指先ルーレット",
     "summary50": "2〜5人で画面を押して3秒で会計・飲み役・2チーム分けを決めるネオン指先ルーレット（オフライン対応）。",
     "app51": "ローカルPDF工房",
-    "summary51": "アップロード不要のローカルPDF工房。結合・並べ替え・回転・抽出・ページ番号・透かしをオフラインで完結。"
+    "summary51": "アップロード不要のローカルPDF工房。結合・並べ替え・回転・抽出・ページ番号・透かしをオフラインで完結。",
+    "app52": "FilmCarousel フィルム枠",
+    "summary52": "ブラウザ完結の EXIF フィルム額縁＆IG 4:5 シームレスカルーセル分割。自動読取とスワイプ確認に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -789,7 +797,9 @@ const messages = {
     "app50": "손가락 룰렛",
     "summary50": "2~5명이 화면에 손가락을 올리고 3초 만에 계산·벌칙·2팀 나누기를 정하는 네온 룰렛(오프라인 지원).",
     "app51": "로컬 PDF 작업대",
-    "summary51": "업로드 없는 로컬 PDF 작업대. 병합, 순서 변경, 회전, 페이지 추출, 쪽 번호, 워터마크를 오프라인으로 처리."
+    "summary51": "업로드 없는 로컬 PDF 작업대. 병합, 순서 변경, 회전, 페이지 추출, 쪽 번호, 워터마크를 오프라인으로 처리.",
+    "app52": "FilmCarousel 필름 프레임",
+    "summary52": "브라우저 로컬 EXIF 필름 프레임과 IG 4:5 무봉제 슬라이드 분할기. 자동 EXIF 읽기와 스와이프 미리보기 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -947,7 +957,9 @@ const messages = {
     "app50": "Ruleta de Dedos",
     "summary50": "Ruleta multitáctil de neón: 2–5 dedos durante 3 segundos para decidir quién paga, bebe o forma 2 equipos sin conexión.",
     "app51": "Taller PDF Local",
-    "summary51": "Taller PDF local sin subidas: une, reordena, rota, extrae páginas y añade números o marcas de agua sin conexión."
+    "summary51": "Taller PDF local sin subidas: une, reordena, rota, extrae páginas y añade números o marcas de agua sin conexión.",
+    "app52": "FilmCarousel Marcos EXIF",
+    "summary52": "Marcos de película EXIF locales y divisor fluido de carruseles IG 4:5 de 2 o 3 páginas con vista previa deslizable."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1105,7 +1117,9 @@ const messages = {
     "app50": "Roleta de Dedos",
     "summary50": "Roleta multitoque neon: 2–5 dedos por 3 segundos para sortear quem paga, bebe ou forma 2 times offline.",
     "app51": "Oficina PDF Local",
-    "summary51": "Oficina PDF local sem envio: junte, reordene, gire, extraia páginas e adicione numeração ou marca-d’água offline."
+    "summary51": "Oficina PDF local sem envio: junte, reordene, gire, extraia páginas e adicione numeração ou marca-d’água offline.",
+    "app52": "FilmCarousel Molduras EXIF",
+    "summary52": "Molduras de filme EXIF locais e fatiador de carrossel IG 4:5 sem emendas com leitura automática e prévia deslizante."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1263,7 +1277,9 @@ const messages = {
     "app50": "Roulette tactile",
     "summary50": "Roulette tactile néon : 2 à 5 doigts pendant 3 secondes pour tirer au sort qui paie, boit ou forme 2 équipes hors ligne.",
     "app51": "Atelier PDF Local",
-    "summary51": "Atelier PDF local sans envoi : fusionnez, réorganisez, pivotez, extrayez et filigranez vos PDF hors ligne."
+    "summary51": "Atelier PDF local sans envoi : fusionnez, réorganisez, pivotez, extrayez et filigranez vos PDF hors ligne.",
+    "app52": "FilmCarousel Cadres EXIF",
+    "summary52": "Cadres photo EXIF locaux et découpeur de carrousel IG 4:5 sans couture avec lecture auto et aperçu balayable."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1421,7 +1437,9 @@ const messages = {
     "app50": "Fingerroulette",
     "summary50": "Neon-Multitouch-Roulette: 2–5 Finger 3 Sekunden halten, um offline zu entscheiden, wer zahlt, trinkt oder in welches Team kommt.",
     "app51": "Lokale PDF-Werkstatt",
-    "summary51": "Lokale PDF-Werkstatt ohne Upload: PDFs offline zusammenfügen, sortieren, drehen, extrahieren und mit Wasserzeichen versehen."
+    "summary51": "Lokale PDF-Werkstatt ohne Upload: PDFs offline zusammenfügen, sortieren, drehen, extrahieren und mit Wasserzeichen versehen.",
+    "app52": "FilmCarousel Filmrahmen",
+    "summary52": "Lokale EXIF-Filmrahmen und nahtloser IG-4:5-Karussell-Slicer mit automatischem EXIF-Auslesen und Wischvorschau."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1579,7 +1597,9 @@ const messages = {
     "app50": "Roulette delle Dita",
     "summary50": "Roulette multitouch al neon: 2–5 dita per 3 secondi per sorteggiare chi paga, beve o forma 2 squadre offline.",
     "app51": "Officina PDF Locale",
-    "summary51": "Officina PDF locale senza caricamenti: unisci, riordina, ruota, estrai pagine e aggiungi numeri o filigrane offline."
+    "summary51": "Officina PDF locale senza caricamenti: unisci, riordina, ruota, estrai pagine e aggiungi numeri o filigrane offline.",
+    "app52": "FilmCarousel Cornici EXIF",
+    "summary52": "Cornici pellicola EXIF locali e divisore carosello IG 4:5 senza giunzioni con lettura automatica e anteprima swipe."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1737,7 +1757,9 @@ const messages = {
     "app50": "Рулетка пальцев",
     "summary50": "Неоновая мультитач-рулетка: 2–5 пальцев на 3 секунды, чтобы выбрать, кто платит, пьёт или делит команды офлайн.",
     "app51": "Локальная PDF-мастерская",
-    "summary51": "Локальная PDF-мастерская без загрузки в облако: объединение, сортировка, поворот, извлечение страниц и водяные знаки офлайн."
+    "summary51": "Локальная PDF-мастерская без загрузки в облако: объединение, сортировка, поворот, извлечение страниц и водяные знаки офлайн.",
+    "app52": "FilmCarousel Плёночные рамки",
+    "summary52": "Локальные плёночные рамки EXIF и бесшовная нарезка карусели IG 4:5 с авточтением метаданных и предпросмотром."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1895,7 +1917,9 @@ const messages = {
     "app50": "Parmak Ruleti",
     "summary50": "Neon çoklu dokunma ruleti: 2–5 parmakla 3 saniyede kimin ödeyeceğini, içeceğini veya 2 takımı çevrimdışı seçin.",
     "app51": "Yerel PDF Atölyesi",
-    "summary51": "Yükleme gerektirmeyen yerel PDF atölyesi: çevrimdışı birleştirme, sıralama, döndürme, sayfa çıkarma ve filigran."
+    "summary51": "Yükleme gerektirmeyen yerel PDF atölyesi: çevrimdışı birleştirme, sıralama, döndürme, sayfa çıkarma ve filigran.",
+    "app52": "FilmCarousel Film Çerçevesi",
+    "summary52": "Yerel EXIF film çerçeveleri ve canlı kaydırma önizlemeli kesintisiz IG 4:5 karusel dilimleyici."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2053,7 +2077,9 @@ const messages = {
     "app50": "روليت الأصابع",
     "summary50": "روليت نيون باللمس المتعدد: ثبّت 2–5 أصابع لثلاث ثوانٍ لاختيار من يدفع أو يشرب أو تقسيم فريقين دون اتصال.",
     "app51": "ورشة PDF المحلية",
-    "summary51": "ورشة PDF محلية دون رفع ملفات: دمج وترتيب وتدوير واستخراج الصفحات وإضافة أرقام وعلامات مائية دون اتصال."
+    "summary51": "ورشة PDF محلية دون رفع ملفات: دمج وترتيب وتدوير واستخراج الصفحات وإضافة أرقام وعلامات مائية دون اتصال.",
+    "app52": "FilmCarousel إطارات الأفلام",
+    "summary52": "إطارات أفلام EXIF محلية ومقسّم شرائح IG 4:5 سلس مع قراءة تلقائية للبيانات ومعاينة السحب."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2211,7 +2237,9 @@ const messages = {
     "app50": "फ़िंगर रूलेट",
     "summary50": "निऑन मल्टी-टच रूलेट: 2–5 उँगलियाँ 3 सेकंड रखें और ऑफ़लाइन तय करें कौन भुगतान करेगा या कौन सी टीम बनेगी।",
     "app51": "लोकल PDF कार्यशाला",
-    "summary51": "बिना अपलोड लोकल PDF कार्यशाला: ऑफ़लाइन मर्ज, पुनर्व्यवस्था, रोटेट, पेज एक्सट्रैक्ट और वॉटरमार्क।"
+    "summary51": "बिना अपलोड लोकल PDF कार्यशाला: ऑफ़लाइन मर्ज, पुनर्व्यवस्था, रोटेट, पेज एक्सट्रैक्ट और वॉटरमार्क।",
+    "app52": "FilmCarousel फ़िल्म फ़्रेम",
+    "summary52": "ब्राउज़र में स्थानीय EXIF फ़िल्म फ़्रेम और लाइव स्वाइप प्रीव्यू के साथ सहज IG 4:5 कैरोसेल स्लाइसर।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2369,7 +2397,9 @@ const messages = {
     "app50": "ফিঙ্গার রুলেট",
     "summary50": "নিয়ন মাল্টি-টাচ রুলেট: ২–৫ আঙুল ৩ সেকেন্ড ধরে রেখে অফলাইনে ঠিক করুন কে বিল দেবে বা ২ দল কেমন হবে।",
     "app51": "লোকাল PDF কর্মশালা",
-    "summary51": "আপলোড ছাড়াই লোকাল PDF কর্মশালা: অফলাইনে মার্জ, সাজানো, ঘোরানো, পেজ আলাদা ও ওয়াটারমার্ক।"
+    "summary51": "আপলোড ছাড়াই লোকাল PDF কর্মশালা: অফলাইনে মার্জ, সাজানো, ঘোরানো, পেজ আলাদা ও ওয়াটারমার্ক।",
+    "app52": "FilmCarousel ফিল্ম ফ্রেম",
+    "summary52": "ব্রাউজারে স্থানীয় EXIF ফিল্ম ফ্রেম এবং লাইভ সোয়াইপ প্রিভিউসহ নিরবচ্ছিন্ন IG 4:5 ক্যারোসেল স্লাইসার।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2527,7 +2557,9 @@ const messages = {
     "app50": "Rolet Jari",
     "summary50": "Rolet multi-sentuh neon: tahan 2–5 jari selama 3 detik untuk memilih siapa bayar, minum, atau bagi 2 tim secara offline.",
     "app51": "Bengkel PDF Lokal",
-    "summary51": "Bengkel PDF lokal tanpa unggah: gabung, urutkan, putar, ekstrak halaman, beri nomor, dan watermark offline."
+    "summary51": "Bengkel PDF lokal tanpa unggah: gabung, urutkan, putar, ekstrak halaman, beri nomor, dan watermark offline.",
+    "app52": "FilmCarousel Bingkai Film",
+    "summary52": "Bingkai film EXIF lokal dan pemotong karusel IG 4:5 mulus dengan baca otomatis dan pratinjau geser."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2685,7 +2717,9 @@ const messages = {
     "app50": "Vòng quay ngón tay",
     "summary50": "Vòng quay đa chạm neon: giữ 2–5 ngón tay 3 giây để chọn ai trả tiền, uống hoặc chia 2 đội ngoại tuyến.",
     "app51": "Xưởng PDF Cục Bộ",
-    "summary51": "Xưởng PDF cục bộ không tải lên: ghép, sắp xếp, xoay, tách trang, đánh số và đóng dấu chìm ngoại tuyến."
+    "summary51": "Xưởng PDF cục bộ không tải lên: ghép, sắp xếp, xoay, tách trang, đánh số và đóng dấu chìm ngoại tuyến.",
+    "app52": "FilmCarousel Khung phim EXIF",
+    "summary52": "Khung phim EXIF cục bộ và công cụ cắt carousel IG 4:5 liền mạch với tự đọc thông số và xem trước vuốt."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2843,7 +2877,9 @@ const messages = {
     "app50": "รูเล็ตนิ้วมือ",
     "summary50": "รูเล็ตมัลติทัชนีออน: วาง 2–5 นิ้วค้าง 3 วินาทีเพื่อสุ่มคนจ่าย ดื่ม หรือแบ่ง 2 ทีมแบบออฟไลน์",
     "app51": "เวิร์กชอป PDF ในเครื่อง",
-    "summary51": "เวิร์กชอป PDF ในเครื่องไม่อัปโหลด: รวม จัดเรียง หมุน แยกหน้า ใส่เลขหน้า และลายน้ำแบบออฟไลน์"
+    "summary51": "เวิร์กชอป PDF ในเครื่องไม่อัปโหลด: รวม จัดเรียง หมุน แยกหน้า ใส่เลขหน้า และลายน้ำแบบออฟไลน์",
+    "app52": "FilmCarousel กรอบฟิล์ม EXIF",
+    "summary52": "กรอบฟิล์ม EXIF บนเบราว์เซอร์และตัวตัดสไลด์ IG 4:5 แบบไร้รอยต่อ พร้อมอ่านค่าอัตโนมัติและพรีวิวปัดซ้ายขวา"
   }
 };
 

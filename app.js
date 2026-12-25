@@ -62,7 +62,8 @@ const searchTerms = {
   "ear-wordle": "聽音 猜旋律 音感 絕對音感 相對音感 鋼琴 電鋼琴 每日挑戰 聽力 視唱 練耳 听音 猜旋律 音感 钢琴 电钢琴 练耳 earwordle ear wordle melody pitch piano solfege do re mi c4 wordle ear training music quiz 音当て 耳コピ 멜로디 청음",
   "flash-deck": "閃卡 記憶卡 單字卡 單詞卡 背單字 間隔重複 SM-2 翻卡 四選一 配對 消消樂 朗讀 離線 免費 闪卡 单词卡 背单词 翻卡 flashcard flashcards deck quizlet anki spaced repetition sm2 match quiz tts 単語カード フラッシュカード 暗記 플래시카드 단어장",
   "finger-roulette": "指尖命運輪盤 指尖轮盘 多指 觸控 抽籤 誰買單 買單 喝酒 真心話 大冒險 外送 分隊 派對 酒吧 桌遊 破冰 離線 finger roulette multi touch party picker who pays drinks teams neon",
-  "pdf-forge": "PDF 合併 合并 拆分 抽頁 抽页 旋轉 旋转 頁碼 页码 浮水印 水印 零上傳 零上传 本機 本地 圖片轉PDF 图片转PDF merge split reorder rotate extract watermark page number offline local zero upload pdf-lib 結合 並べ替え 병합 분할"
+  "pdf-forge": "PDF 合併 合并 拆分 抽頁 抽页 旋轉 旋转 頁碼 页码 浮水印 水印 零上傳 零上传 本機 本地 圖片轉PDF 图片转PDF merge split reorder rotate extract watermark page number offline local zero upload pdf-lib 結合 並べ替え 병합 분할",
+  "film-carousel": "EXIF 膠片 相框 胶片 徠卡 徕卡 富士 拍立得 暗房 輪播 轮播 無縫 无缝 切片 IG Instagram 4:5 1080x1350 film frame carousel slicer leica polaroid darkroom fujifilm ricoh フィルム 枠 カルーセル 필름 프레임"
 };
 
 function matchesSearch(fields, query) {

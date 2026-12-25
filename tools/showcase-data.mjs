@@ -1538,6 +1538,38 @@ export const SHOWCASE = {
       keywords: '本機 PDF 合併, 離線 PDF 整理, 零上傳 PDF, PDF 拆分抽頁, PDF 浮水印, PDF 加頁碼, 圖片轉 PDF, TaiOne',
       faq: ['匯入的 PDF 或圖片會上傳到伺服器嗎？', '完全不會！所有解析、縮圖渲染、重排、旋轉、浮水印與匯出皆在瀏覽器本機記憶體完成。']
     }
+  },
+  'film-carousel': {
+    en: {
+      headline: '100% browser-local EXIF archival film frame studio and seamless IG 4:5 carousel slicer (Beta).',
+      problem: [
+        ['Instagram crops wide-angle shots and manual EXIF white frames take too long to design one by one', 'Four curated darkroom frames and 2-/3-slide seamless IG 4:5 canvases render instantly right in the browser'],
+        ['Web framing apps require logins, compress originals, or upload raw photos to third-party servers', 'Auto-reads JPEG APP1 EXIF locally, omits GPS from frames, strips metadata on Canvas export, and outputs lossless PNGs']
+      ],
+      highlights: [
+        'Preloaded with 3 procedural wide-angle film sample scenes so you can explore every style in 0 seconds',
+        'Auto-parses JPEG camera model, focal length, aperture, shutter, and ISO locally with live editing',
+        'Direct canvas horizontal drag panning plus a realistic scroll-snap IG phone swipe simulator before export'
+      ],
+      scenarios: ['Framing Fujifilm, Leica, or Ricoh travel photos with clean archival typography', 'Slicing wide landscapes into seamless 1080×1350 Instagram carousel posts', 'Previewing cut boundaries so faces never land on slide seams'],
+      keywords: 'EXIF frame generator, film frame photo border, Leica white frame, Instagram seamless carousel slicer, 4:5 panorama splitter, offline photo framing, TaiOne',
+      faq: ['Are my uploaded photos sent to a server?', 'Never. Decoding, EXIF parsing, framing, slicing, and PNG export run 100% locally in your browser. GPS coordinates are never printed onto frames.']
+    },
+    'zh-TW': {
+      headline: '100% 瀏覽器本地運算的 EXIF 膠片展覽相框與 IG 4:5 無縫跨頁輪播切片工作台（Beta）。',
+      problem: [
+        ['橫幅大片發上 IG 容易被裁切壓縮，逐張手做 EXIF 白框又太耗時間', '內建 4 款高質感展覽相框與 2 頁／3 頁無縫 4:5 切片畫布，一鍵即時排版預覽'],
+        ['修圖 App 常需登入訂閱、壓縮畫質，或把原圖上傳到外部伺服器', '純前端自動讀取 JPEG EXIF（絕不印出 GPS），Canvas 重繪剝離原中繼資料並匯出無損 PNG']
+      ],
+      highlights: [
+        '開箱預載 3 張程序生成日系寬幅範例圖，0 秒點開即可試玩所有相框與滑動效果',
+        '支援點擊上傳、拖曳與貼上（Ctrl+V / ⌘V）照片，本機自動帶入相機、焦段、光圈、快門與 ISO',
+        '畫布直接左右拖曳避開人物壓線，內建模擬 IG 手機左右滑動預覽與單張／批次 PNG 匯出'
+      ],
+      scenarios: ['為富士、徠卡、理光等街拍旅遊照加上極簡展覽白框與 EXIF', '將寬幅風景照切成 2 頁或 3 頁 1080×1350 無縫輪播貼文', '匯出前直接在手機模擬框驗收跨頁銜接手感'],
+      keywords: 'EXIF 相框, 膠片相框, 徠卡白框, IG 無縫輪播切片, 4:5 跨頁切圖, 攝影排版工具, 免費免上傳, TaiOne',
+      faq: ['上傳的照片會被送到伺服器嗎？', '完全不會。照片解碼、EXIF 讀取、套框切片與 PNG 匯出全程在你的瀏覽器本地完成，預設也不會印出 GPS 座標。']
+    }
   }
 };
 
