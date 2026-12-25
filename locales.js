@@ -197,7 +197,9 @@ const messages = {
     "app70": "Pick Red",
     "summary70": "2–4 player Pick Red with live 52-card tracker, Bayesian Lv.1–6 AI, evaluation, rule variants, 10 puzzles, and Mental Poker P2P.",
     "app71": "Chinese Poker",
-    "summary71": "4-player 3-5-5 arrangement with foul guard, special detection, Lv.1–6 CRN AI, EV eval, 10 puzzles, and Commit-Reveal P2P."
+    "summary71": "4-player 3-5-5 arrangement with foul guard, special detection, Lv.1–6 CRN AI, EV eval, 10 puzzles, and Commit-Reveal P2P.",
+    "app72": "HIIT Tabata Timer",
+    "summary72": "Fullscreen Tabata, HIIT, EMOM, 7-min bodyweight and custom timer with 3-2-1-GO WebAudio cues, Wake Lock, and URL sharing."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -395,7 +397,9 @@ const messages = {
     "app70": "撿紅點",
     "summary70": "2–4 人撿紅點：52 張記牌矩陣、貝氏 Lv.1–6 AI、即時評估、變體規則、10 道殘局、逐張解密加密 P2P 連線與離線單檔。",
     "app71": "十三支",
-    "summary71": "4 人十三支：即時倒水防呆、特殊牌型偵測、Lv.1–6 CRN AI 與「◎ 評估」、10 題經典題庫、SRA 同步鎖定 P2P 與離線單檔。"
+    "summary71": "4 人十三支：即時倒水防呆、特殊牌型偵測、Lv.1–6 CRN AI 與「◎ 評估」、10 題經典題庫、SRA 同步鎖定 P2P 與離線單檔。",
+    "app72": "HIIT 間歇計時",
+    "summary72": "免訂閱零廣告全螢幕間歇計時：Tabata、HIIT、EMOM、7 分鐘徒手與自訂課表，黃紅綠大色塊、3-2-1-GO 提示音、防休眠與 URL 分享。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -593,7 +597,9 @@ const messages = {
     "app70": "捡红点",
     "summary70": "2–4 人捡红点：52 张记牌矩阵、贝叶斯 Lv.1–6 AI、实时评估、变体规则、10 道残局、逐张解密加密 P2P 联机与离线单文件。",
     "app71": "十三水",
-    "summary71": "4 人十三水：实时倒水防呆、特殊牌型检测、Lv.1–6 CRN AI 与「◎ 评估」、10 题经典题库、SRA 同步锁定 P2P 与离线单文件。"
+    "summary71": "4 人十三水：实时倒水防呆、特殊牌型检测、Lv.1–6 CRN AI 与「◎ 评估」、10 题经典题库、SRA 同步锁定 P2P 与离线单文件。",
+    "app72": "HIIT 间歇计时",
+    "summary72": "免订阅零广告全屏间歇计时：Tabata、HIIT、EMOM、7 分钟徒手与自定义课表，黄红绿大色块、3-2-1-GO 提示音、防休眠与 URL 分享。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -791,7 +797,9 @@ const messages = {
     "app70": "赤点拾い",
     "summary70": "2〜4人用赤点拾い：52枚記牌マトリクス、Lv.1–6 AI、リアルタイム評価、10問の詰み問題、Mental Poker P2P 対応。",
     "app71": "チャイニーズポーカー",
-    "summary71": "4人用13枚ポーカー。ファウル防止、特殊役検出、Lv.1–6 AI、EV評価、10問の問題集、暗号化P2P対戦。"
+    "summary71": "4人用13枚ポーカー。ファウル防止、特殊役検出、Lv.1–6 AI、EV評価、10問の問題集、暗号化P2P対戦。",
+    "app72": "HIIT・タバタタイマー",
+    "summary72": "広告なしの全画面インターバルタイマー。Tabata・HIIT・EMOM・7分間ワークアウト・カスタム対応、3-2-1-GO音・スリープ防止・URL共有。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -989,7 +997,9 @@ const messages = {
     "app70": "픽 레드",
     "summary70": "2~4인 픽 레드: 52장 카드 추적, 베이지안 Lv.1–6 AI, 실시간 평가, 10개 퍼즐 및 Mental Poker P2P 지원.",
     "app71": "차이니즈 포커",
-    "summary71": "4인 차이니즈 포커: 파울 방지, 특수 족보 감지, Lv.1–6 AI, EV 평가, 10개 퍼즐, 암호화 P2P."
+    "summary71": "4인 차이니즈 포커: 파울 방지, 특수 족보 감지, Lv.1–6 AI, EV 평가, 10개 퍼즐, 암호화 P2P.",
+    "app72": "HIIT 타바타 타이머",
+    "summary72": "광고 없는 전체 화면 인터벌 타이머. Tabata·HIIT·EMOM·7분 운동·사용자 지정 루틴, 3-2-1-GO 알림음, 화면 켜짐 유지, URL 공유 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1187,7 +1197,9 @@ const messages = {
     "app70": "Recoger Rojos",
     "summary70": "Recoger Rojos para 2–4 jugadores con matriz de 52 cartas, IA Lv.1–6, evaluación, 10 puzles y P2P cifrado Mental Poker.",
     "app71": "Póker Chino (13 Cartas)",
-    "summary71": "Póker chino de 4 jugadores con control de falta, manos especiales, IA Lv.1–6, eval EV, 10 puzles y P2P cifrado."
+    "summary71": "Póker chino de 4 jugadores con control de falta, manos especiales, IA Lv.1–6, eval EV, 10 puzles y P2P cifrado.",
+    "app72": "Temporizador HIIT y Tabata",
+    "summary72": "Temporizador de intervalos a pantalla completa sin anuncios: Tabata, HIIT, EMOM, 7 min y personalizado, con alertas 3-2-1-GO, pantalla activa y enlace para compartir."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1385,7 +1397,9 @@ const messages = {
     "app70": "Pegar Vermelhos",
     "summary70": "Pegar Vermelhos para 2–4 jogadores com rastreio de 52 cartas, IA Lv.1–6, avaliação, 10 desafios e P2P Mental Poker.",
     "app71": "Pôquer Chinês (13 Cartas)",
-    "summary71": "Pôquer chinês para 4 jogadores com proteção contra falta, mãos especiais, IA Lv.1–6, aval. EV, 10 desafios e P2P."
+    "summary71": "Pôquer chinês para 4 jogadores com proteção contra falta, mãos especiais, IA Lv.1–6, aval. EV, 10 desafios e P2P.",
+    "app72": "Timer HIIT e Tabata",
+    "summary72": "Timer intervalado em tela cheia sem anúncios: Tabata, HIIT, EMOM, 7 min e personalizado, com alertas 3-2-1-GO, tela ativa e compartilhamento por URL."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1583,7 +1597,9 @@ const messages = {
     "app70": "Pick Red (Cartes Rouges)",
     "summary70": "Pick Red (2–4 joueurs) avec suivi des 52 cartes, IA Lv.1–6, évaluation, 10 défis et P2P chiffré Mental Poker.",
     "app71": "Poker Chinois",
-    "summary71": "Poker chinois à 4 joueurs avec garde anti-faute, mains spéciales, IA Lv.1–6, éval EV, 10 puzzles et P2P chiffré."
+    "summary71": "Poker chinois à 4 joueurs avec garde anti-faute, mains spéciales, IA Lv.1–6, éval EV, 10 puzzles et P2P chiffré.",
+    "app72": "Minuteur HIIT et Tabata",
+    "summary72": "Minuteur fractionné plein écran sans pub : Tabata, HIIT, EMOM, 7 min et personnalisé, avec bips 3-2-1-GO, écran actif et partage par URL."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1781,7 +1797,9 @@ const messages = {
     "app70": "Rot Sammeln",
     "summary70": "Rot Sammeln für 2–4 Spieler mit 52-Karten-Matrix, KI Lv.1–6, Bewertung, 10 Rätseln und Mental-Poker-P2P.",
     "app71": "Chinesisches Poker",
-    "summary71": "Chinesisches Poker für 4 Spieler mit Foul-Schutz, Sonderhänden, KI Lv.1–6, EV-Bewertung, 10 Rätseln und P2P."
+    "summary71": "Chinesisches Poker für 4 Spieler mit Foul-Schutz, Sonderhänden, KI Lv.1–6, EV-Bewertung, 10 Rätseln und P2P.",
+    "app72": "HIIT-Tabata-Timer",
+    "summary72": "Werbefreier Vollbild-Intervalltimer für Tabata, HIIT, EMOM, 7-Min-Workout und eigene Pläne mit 3-2-1-GO-Tönen, Wachhalten und URL-Teilen."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1979,7 +1997,9 @@ const messages = {
     "app70": "Raccogli Rossi",
     "summary70": "Raccogli Rossi per 2–4 giocatori con matrice 52 carte, IA Lv.1–6, valutazione, 10 puzzle e P2P Mental Poker.",
     "app71": "Poker Cinese",
-    "summary71": "Poker cinese a 4 giocatori con controllo fallo, mani speciali, IA Lv.1–6, eval EV, 10 puzzle e P2P cifrato."
+    "summary71": "Poker cinese a 4 giocatori con controllo fallo, mani speciali, IA Lv.1–6, eval EV, 10 puzzle e P2P cifrato.",
+    "app72": "Timer HIIT e Tabata",
+    "summary72": "Timer a intervalli a schermo intero senza pubblicità: Tabata, HIIT, EMOM, 7 min e personalizzato, con segnali 3-2-1-GO, schermo attivo e condivisione URL."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2177,7 +2197,9 @@ const messages = {
     "app70": "Сбор красных",
     "summary70": "Сбор красных (2–4 игрока): учёт 52 карт, ИИ Lv.1–6, оценка, 10 задач и шифрованный P2P Mental Poker.",
     "app71": "Китайский покер",
-    "summary71": "Китайский покер на 4 игрока: защита от фола, спецруки, ИИ Lv.1–6, оценка EV, 10 задач и шифрованный P2P."
+    "summary71": "Китайский покер на 4 игрока: защита от фола, спецруки, ИИ Lv.1–6, оценка EV, 10 задач и шифрованный P2P.",
+    "app72": "Таймер HIIT и Табата",
+    "summary72": "Полноэкранный интервальный таймер без рекламы: Табата, HIIT, EMOM, 7 минут и свои планы, сигналы 3-2-1-GO, без сна экрана и обмен ссылкой."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2375,7 +2397,9 @@ const messages = {
     "app70": "Kırmızı Topla",
     "summary70": "2–4 kişilik Kırmızı Topla: 52 kart takibi, Lv.1–6 YZ, analiz, 10 bulmaca ve Mental Poker P2P.",
     "app71": "Çin Pokeri",
-    "summary71": "4 oyunculu Çin pokeri: faul önleme, özel eller, YZ Lv.1–6, EV analizi, 10 bulmaca ve şifreli P2P."
+    "summary71": "4 oyunculu Çin pokeri: faul önleme, özel eller, YZ Lv.1–6, EV analizi, 10 bulmaca ve şifreli P2P.",
+    "app72": "HIIT ve Tabata Zamanlayıcı",
+    "summary72": "Reklamsız tam ekran aralıklı zamanlayıcı: Tabata, HIIT, EMOM, 7 dk ve özel planlar; 3-2-1-GO sesleri, ekran uyanık tutma ve URL paylaşımı."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2573,7 +2597,9 @@ const messages = {
     "app70": "التقاط الأحمر",
     "summary70": "التقاط الأحمر (2–4 لاعبين) مع تتبع 52 بطاقة، ذكاء Lv.1–6، تقييم مباشر، 10 ألغاز، ولعب P2P مشفّر.",
     "app71": "بوكر صيني",
-    "summary71": "بوكر صيني لأربعة لاعبين مع منع الأخطاء، أيدٍ خاصة، ذكاء Lv.1–6، تقييم EV، 10 ألغاز وP2P مشفر."
+    "summary71": "بوكر صيني لأربعة لاعبين مع منع الأخطاء، أيدٍ خاصة، ذكاء Lv.1–6، تقييم EV، 10 ألغاز وP2P مشفر.",
+    "app72": "مؤقت HIIT وتاباتا",
+    "summary72": "مؤقت تمارين متقطعة بملء الشاشة بدون إعلانات: تاباتا وHIIT وEMOM و7 دقائق ومخصص، مع تنبيهات 3-2-1-GO ومنع إطفاء الشاشة ومشاركة الرابط."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2771,7 +2797,9 @@ const messages = {
     "app70": "पिक रेड",
     "summary70": "2–4 खिलाड़ियों का पिक रेड: 52-पत्ते ट्रैकर, Lv.1–6 AI, मूल्यांकन, 10 पहेलियाँ और Mental Poker P2P।",
     "app71": "चाइनीज़ पोकर",
-    "summary71": "4-खिलाड़ी चाइनीज़ पोकर: फ़ाउल गार्ड, विशेष हैंड, Lv.1–6 AI, EV मूल्यांकन, 10 पहेलियाँ और एन्क्रिप्टेड P2P।"
+    "summary71": "4-खिलाड़ी चाइनीज़ पोकर: फ़ाउल गार्ड, विशेष हैंड, Lv.1–6 AI, EV मूल्यांकन, 10 पहेलियाँ और एन्क्रिप्टेड P2P।",
+    "app72": "HIIT और टैबाटा टाइमर",
+    "summary72": "बिना विज्ञापन फुलस्क्रीन इंटरवल टाइमर: टैबाटा, HIIT, EMOM, 7 मिनट और कस्टम प्लान, 3-2-1-GO बीप, स्क्रीन चालू रखने और URL शेयर के साथ।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2969,7 +2997,9 @@ const messages = {
     "app70": "পিক রেড",
     "summary70": "২–৪ জনের পিক রেড: ৫২-কার্ড ট্র্যাকার, Lv.1–6 AI, মূল্যায়ন, ১০টি ধাঁধা ও Mental Poker P2P।",
     "app71": "চাইনিজ পোকার",
-    "summary71": "৪-খেলোয়াড়ের চাইনিজ পোকার: ফাউল গার্ড, বিশেষ হ্যান্ড, Lv.1–6 AI, EV মূল্যায়ন, ১০টি ধাঁধা ও এনক্রিপ্টেড P2P।"
+    "summary71": "৪-খেলোয়াড়ের চাইনিজ পোকার: ফাউল গার্ড, বিশেষ হ্যান্ড, Lv.1–6 AI, EV মূল্যায়ন, ১০টি ধাঁধা ও এনক্রিপ্টেড P2P।",
+    "app72": "HIIT ও তাবাতা টাইমার",
+    "summary72": "বিজ্ঞাপনমুক্ত ফুলস্ক্রিন ইন্টারভ্যাল টাইমার: তাবাতা, HIIT, EMOM, ৭ মিনিট ও কাস্টম রুটিন; 3-2-1-GO সাউন্ড, স্ক্রিন সজাগ রাখা ও URL শেয়ারসহ।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3167,7 +3197,9 @@ const messages = {
     "app70": "Pick Red (Ambil Merah)",
     "summary70": "Pick Red 2–4 pemain dengan pelacak 52 kartu, AI Lv.1–6, evaluasi, 10 teka-teki, dan P2P Mental Poker.",
     "app71": "Capsa Susun",
-    "summary71": "Capsa Susun 4 pemain dengan cegah salah susun, kombinasi spesial, AI Lv.1–6, eval EV, 10 teka-teki & P2P."
+    "summary71": "Capsa Susun 4 pemain dengan cegah salah susun, kombinasi spesial, AI Lv.1–6, eval EV, 10 teka-teki & P2P.",
+    "app72": "Timer HIIT Tabata",
+    "summary72": "Timer interval layar penuh tanpa iklan: Tabata, HIIT, EMOM, 7 menit dan kustom, dengan suara 3-2-1-GO, layar tetap menyala, dan berbagi URL."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3365,7 +3397,9 @@ const messages = {
     "app70": "Nhặt Điểm Đỏ",
     "summary70": "Nhặt Điểm Đỏ 2–4 người: bảng nhớ 52 lá, AI Lv.1–6, đánh giá, 10 thế bài và P2P mã hóa Mental Poker.",
     "app71": "Mậu Binh (Xập Xám)",
-    "summary71": "Mậu Binh 4 người: chống binh lủng, báo mậu binh, AI Lv.1–6, đánh giá EV, 10 bài tập và P2P mã hóa."
+    "summary71": "Mậu Binh 4 người: chống binh lủng, báo mậu binh, AI Lv.1–6, đánh giá EV, 10 bài tập và P2P mã hóa.",
+    "app72": "Hẹn giờ HIIT Tabata",
+    "summary72": "Hẹn giờ tập ngắt quãng toàn màn hình không quảng cáo: Tabata, HIIT, EMOM, 7 phút và tùy chỉnh, âm báo 3-2-1-GO, giữ sáng màn hình và chia sẻ URL."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3563,7 +3597,9 @@ const messages = {
     "app70": "เก็บแต้มแดง",
     "summary70": "เก็บแต้มแดง 2–4 คน พร้อมตารางจำไพ่ 52 ใบ AI Lv.1–6 วิเคราะห์เรียลไทม์ 10 ปริศนา และ P2P เข้ารหัส",
     "app71": "ไพ่สิบสามใบ",
-    "summary71": "ไพ่สิบสามใบ 4 ผู้เล่น กันไพ่ฟาวล์ ตรวจไพ่พิเศษ AI Lv.1–6 ประเมิน EV 10 ปริศนา และ P2P เข้ารหัส"
+    "summary71": "ไพ่สิบสามใบ 4 ผู้เล่น กันไพ่ฟาวล์ ตรวจไพ่พิเศษ AI Lv.1–6 ประเมิน EV 10 ปริศนา และ P2P เข้ารหัส",
+    "app72": "ตัวจับเวลา HIIT และ Tabata",
+    "summary72": "ตัวจับเวลาแบบช่วงเต็มจอไร้โฆษณา รองรับ Tabata, HIIT, EMOM, 7 นาที และกำหนดเอง พร้อมเสียง 3-2-1-GO กันหน้าจอดับ และแชร์ลิงก์ URL"
   }
 };
 

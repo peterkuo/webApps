@@ -80,6 +80,7 @@ const searchTerms = {
   "resume-craft": "履歷 履歷工坊 履歷產生器 履歷表 求職 自傳 工作經歷 ATS A4 PDF 無浮水印 免費 離線 JSON 匯出 備份 简历 简历工坊 简历生成器 求职 无水印 离线 resume craft cv builder maker ats a4 pdf export json backup free no watermark offline 履歴書 職務経歴書 이력서 생성기 cv erstellen",
   "watermark-shield": "浮水印 證件浮水印 防盜 身分證 護照 合約 租屋 簽約 信用卡 入職 批次 ZIP 離線 斷網 零上傳 EXIF 清除 水印 证件水印 防盗 身份证 护照 合同 watermark shield id passport contract anti-theft batch offline exif 透かし 워터마크",
   "word-guess-daily": "每日五字猜詞 五字猜詞 猜詞 猜單字 英文猜詞 無限練習 每日挑戰 色盲 連勝 戰績 離線 無廣告 每日五字猜词 猜词 猜单词 wordle word guess daily 5 letter puzzle practice streak colorblind emoji share offline free",
+  "hiit-tabata": "間歇計時 Tabata HIIT EMOM 7分鐘徒手 健身計時 運動計時 倒數 衝刺 休息 防休眠 3-2-1-GO 提示音 離線 零廣告 免訂閱 URL分享 间歇计时 健身计时 运动计时 workout interval timer bodyweight wake lock web audio custom shareable offline ad-free タバタ 타바타 temporizador",
   "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
 
