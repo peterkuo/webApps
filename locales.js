@@ -213,7 +213,9 @@ const messages = {
     "app78": "BoothCaliper",
     "summary78": "Measure small samples beside a 90×54 mm business card locally with DLT Homography and export spec card PNG, vCard (.vcf), and delivery .ics.",
     "app79": "TaxRadar",
-    "summary79": "Zero-OCR, zero-upload Taiwan e-Invoice dual-QR scanner. Catch missing/wrong Tax IDs, duplicates, and wrong periods locally; export UTF-8 BOM CSV and red-box rejection cards."
+    "summary79": "Zero-OCR, zero-upload Taiwan e-Invoice dual-QR scanner. Catch missing/wrong Tax IDs, duplicates, and wrong periods locally; export UTF-8 BOM CSV and red-box rejection cards.",
+    "app80": "ParcelBoard",
+    "summary80": "100% local parcel desk check-in with irreversible label mosaic, 30-day auto-purge, encrypted shift handoff, and zero-PII pickup reminder cards."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -427,7 +429,9 @@ const messages = {
     "app78": "名片即卡尺",
     "summary78": "把 90×54 mm 名片平放小樣品旁一拍，純本機 Homography 校正量測毫米尺寸、建立 vCard 名片檔、交期 .ics 與工廠估價規格卡 PNG（Beta）。",
     "app79": "統編雷達",
-    "summary79": "零 OCR 零上傳連掃台灣電子發票雙 QR，0.3 秒音震攔截漏統編／打錯統編／重複請款／跨期，一鍵匯出 Excel 不亂碼 CSV 與紅框退件圖卡。"
+    "summary79": "零 OCR 零上傳連掃台灣電子發票雙 QR，0.3 秒音震攔截漏統編／打錯統編／重複請款／跨期，一鍵匯出 Excel 不亂碼 CSV 與紅框退件圖卡。",
+    "app80": "管室速遞哨",
+    "summary80": "免買系統的社區管理室救星：掃條碼拍外觀＋一鍵不可逆馬賽克姓名電話、30 天自動焚毀、加密換班交接，秒出零住戶個資 LINE 催領燈號看板。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -641,7 +645,9 @@ const messages = {
     "app78": "名片即卡尺",
     "summary78": "把 90×54 mm 名片平放小样品旁一拍，纯本地 Homography 校正量测毫米尺寸、建立 vCard 名片档、交期 .ics 与工厂报价规格卡 PNG（Beta）。",
     "app79": "统编雷达",
-    "summary79": "零 OCR 零上传连扫台湾电子发票双 QR，即时拦截漏统编、错统编、重复请款与跨期，一键导出 UTF-8 BOM CSV 与红框退件图卡。"
+    "summary79": "零 OCR 零上传连扫台湾电子发票双 QR，即时拦截漏统编、错统编、重复请款与跨期，一键导出 UTF-8 BOM CSV 与红框退件图卡。",
+    "app80": "管室速递哨",
+    "summary80": "免买系统的社区物业前台助手：扫码拍外观＋一键不可逆马赛克姓名电话、30 天自动销毁、加密换班交接，秒出零隐私催领灯号看板。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -855,7 +861,9 @@ const messages = {
     "app78": "名刺ノギス",
     "summary78": "90×54 mmの名刺をサンプル横に置いて撮影し、端末内のホモグラフィ補正でmm計測、vCard、納期.ics、仕様カードPNGを作成（Beta）。",
     "app79": "統編レーダー",
-    "summary79": "OCR不要・アップロード不要で台湾電子レシートの2つのQRを連続スキャン。番号漏れ・誤り・重複・期間外を即検出し、CSVと差戻し画像を出力。"
+    "summary79": "OCR不要・アップロード不要で台湾電子レシートの2つのQRを連続スキャン。番号漏れ・誤り・重複・期間外を即検出し、CSVと差戻し画像を出力。",
+    "app80": "宅配ボード",
+    "summary80": "端末内完結の宅配管理ツール。バーコード読取＋不可逆モザイク、30日自動消去、暗号化引継ぎ、個人情報ゼロの受取通知カード出力に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1069,7 +1077,9 @@ const messages = {
     "app78": "명함 캘리퍼스",
     "summary78": "90×54 mm 명함을 샘플 옆에 놓고 기기 내 호모그래피 보정으로 mm 측정, vCard, 납기 .ics, 견적 사양 카드 PNG를 생성합니다(Beta).",
     "app79": "통변 레이더",
-    "summary79": "OCR·업로드 없이 대만 전자영수증 이중 QR을 연속 스캔합니다. 사업자번호 누락·오류·중복·기간 초과를 감지하고 CSV와 반려 카드를 내보냅니다."
+    "summary79": "OCR·업로드 없이 대만 전자영수증 이중 QR을 연속 스캔합니다. 사업자번호 누락·오류·중복·기간 초과를 감지하고 CSV와 반려 카드를 내보냅니다.",
+    "app80": "택배 알림판",
+    "summary80": "100% 로컬 택배 접수판. 바코드 스캔·영구 모자이크, 30일 자동 파기, 암호화 인수인계, 개인정보 없는 수령 알림 카드 생성."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1283,7 +1293,9 @@ const messages = {
     "app78": "Calibre Tarjeta",
     "summary78": "Mide muestras pequeñas junto a una tarjeta de 90×54 mm localmente con homografía y exporta ficha PNG, vCard (.vcf) e .ics (Beta).",
     "app79": "Radar fiscal",
-    "summary79": "Escáner local sin OCR ni subidas para facturas electrónicas de Taiwán con doble QR. Detecta ID fiscal faltante o erróneo, duplicados y períodos incorrectos; exporta CSV y tarjeta de rechazo."
+    "summary79": "Escáner local sin OCR ni subidas para facturas electrónicas de Taiwán con doble QR. Detecta ID fiscal faltante o erróneo, duplicados y períodos incorrectos; exporta CSV y tarjeta de rechazo.",
+    "app80": "Panel de Paquetes",
+    "summary80": "Registro local de paquetes sin subidas: mosaico irreversible en etiquetas, borrado automático en 30 días, traspaso cifrado y tarjetas sin datos personales."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1497,7 +1509,9 @@ const messages = {
     "app78": "Paquímetro Cartão",
     "summary78": "Meça pequenas amostras ao lado de um cartão 90×54 mm localmente com homografia e exporte ficha PNG, vCard (.vcf) e .ics (Beta).",
     "app79": "Radar fiscal",
-    "summary79": "Leitor local sem OCR nem envios para notas fiscais eletrônicas de Taiwan com QR duplo. Detecta ID fiscal ausente ou errado, duplicatas e período incorreto; exporta CSV e cartão de recusa."
+    "summary79": "Leitor local sem OCR nem envios para notas fiscais eletrônicas de Taiwan com QR duplo. Detecta ID fiscal ausente ou errado, duplicatas e período incorreto; exporta CSV e cartão de recusa.",
+    "app80": "Painel de Encomendas",
+    "summary80": "Controle local de encomendas sem envios à nuvem: mosaico irreversível na etiqueta, limpeza em 30 dias, troca de turno criptografada e cartões sem dados pessoais."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1711,7 +1725,9 @@ const messages = {
     "app78": "Pied à carte",
     "summary78": "Mesurez de petits échantillons près d’une carte 90×54 mm en local (homographie) et exportez fiche PNG, vCard (.vcf) et .ics (Beta).",
     "app79": "Radar fiscal",
-    "summary79": "Scanner local sans OCR ni envoi pour factures électroniques taïwanaises à double QR. Détecte identifiant fiscal manquant/erroné, doublons et mauvaise période; export CSV et carte de rejet."
+    "summary79": "Scanner local sans OCR ni envoi pour factures électroniques taïwanaises à double QR. Détecte identifiant fiscal manquant/erroné, doublons et mauvaise période; export CSV et carte de rejet.",
+    "app80": "Tableau Colis",
+    "summary80": "Suivi local des colis sans envoi cloud : mosaïque irréversible, purge auto à 30 jours, passation chiffrée et fiches de retrait sans données personnelles."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1925,7 +1941,9 @@ const messages = {
     "app78": "Visitenkarten-Messschieber",
     "summary78": "Kleine Muster neben einer 90×54-mm-Visitenkarte lokal per Homografie messen und Datenblatt-PNG, vCard (.vcf) und .ics exportieren (Beta).",
     "app79": "Steuer-Radar",
-    "summary79": "Lokaler Scanner ohne OCR oder Upload für taiwanische E-Rechnungen mit Doppel-QR. Erkennt fehlende/falsche Steuer-ID, Duplikate und falschen Zeitraum; exportiert CSV und Ablehnungskarte."
+    "summary79": "Lokaler Scanner ohne OCR oder Upload für taiwanische E-Rechnungen mit Doppel-QR. Erkennt fehlende/falsche Steuer-ID, Duplikate und falschen Zeitraum; exportiert CSV und Ablehnungskarte.",
+    "app80": "Paketbrett",
+    "summary80": "Lokale Paketannahme ohne Upload: irreversibles Etiketten-Mosaik, 30-Tage-Löschung, verschlüsselte Schichtübergabe und Abholkarten ohne Personendaten."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2139,7 +2157,9 @@ const messages = {
     "app78": "Calibro Biglietto",
     "summary78": "Misura piccoli campioni accanto a un biglietto 90×54 mm in locale con omografia ed esporta scheda PNG, vCard (.vcf) e .ics (Beta).",
     "app79": "Radar fiscale",
-    "summary79": "Scanner locale senza OCR né caricamenti per fatture elettroniche di Taiwan a doppio QR. Rileva codice fiscale mancante/errato, duplicati e periodo errato; esporta CSV e scheda di rifiuto."
+    "summary79": "Scanner locale senza OCR né caricamenti per fatture elettroniche di Taiwan a doppio QR. Rileva codice fiscale mancante/errato, duplicati e periodo errato; esporta CSV e scheda di rifiuto.",
+    "app80": "Bacheca Pacchi",
+    "summary80": "Registro locale pacchi senza upload: mosaico irreversibile sull’etichetta, rimozione dopo 30 giorni, passaggio turno cifrato e schede di ritiro senza dati personali."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2353,7 +2373,9 @@ const messages = {
     "app78": "Визитка-штангенциркуль",
     "summary78": "Локально измеряйте мелкие образцы рядом с визиткой 90×54 мм (гомография) и экспортируйте карточку PNG, vCard (.vcf) и .ics (Beta).",
     "app79": "Налоговый радар",
-    "summary79": "Локальный сканер без OCR и загрузки для двойных QR-кодов электронных чеков Тайваня. Выявляет отсутствие/ошибку ИНН, дубли и неверный период; экспорт CSV и карточки отказа."
+    "summary79": "Локальный сканер без OCR и загрузки для двойных QR-кодов электронных чеков Тайваня. Выявляет отсутствие/ошибку ИНН, дубли и неверный период; экспорт CSV и карточки отказа.",
+    "app80": "Табло посылок",
+    "summary80": "Локальный учёт посылок без загрузок: необратимая мозаика, автоудаление через 30 дней, зашифрованная передача смены и карточки без личных данных."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2567,7 +2589,9 @@ const messages = {
     "app78": "Kartvizit Kumpas",
     "summary78": "90×54 mm kartvizit yanındaki küçük numuneleri cihazda homografiyle ölçün; teknik kart PNG, vCard (.vcf) ve .ics dışa aktarın (Beta).",
     "app79": "Vergi Radarı",
-    "summary79": "OCR ve yükleme olmadan Tayvan e-fatura çift QR tarayıcısı. Eksik/hatalı vergi numarasını, mükerrer ve dönem dışı faturaları yerelde yakalar; CSV ve ret kartı dışa aktarır."
+    "summary79": "OCR ve yükleme olmadan Tayvan e-fatura çift QR tarayıcısı. Eksik/hatalı vergi numarasını, mükerrer ve dönem dışı faturaları yerelde yakalar; CSV ve ret kartı dışa aktarır.",
+    "app80": "Kargo Panosu",
+    "summary80": "Yüklemesiz yerel kargo takibi: kalıcı etiket mozaikleme, 30 günde otomatik silme, şifreli vardiya devri ve kişisel verisiz teslim hatırlatma kartı."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2781,7 +2805,9 @@ const messages = {
     "app78": "فرجار البطاقة",
     "summary78": "قس العينات الصغيرة بجانب بطاقة عمل 90×54 مم محليًا بتصحيح المنظور وصدّر بطاقة مواصفات PNG وملف vCard (.vcf) وتذكير .ics (Beta).",
     "app79": "رادار الضريبة",
-    "summary79": "ماسح محلي دون OCR أو رفع لرمزي QR لفواتير تايوان الإلكترونية. يكتشف الرقم الضريبي المفقود أو الخاطئ والتكرار والفترة غير الصحيحة ويصدر CSV وبطاقة رفض."
+    "summary79": "ماسح محلي دون OCR أو رفع لرمزي QR لفواتير تايوان الإلكترونية. يكتشف الرقم الضريبي المفقود أو الخاطئ والتكرار والفترة غير الصحيحة ويصدر CSV وبطاقة رفض.",
+    "app80": "لوحة الطرود",
+    "summary80": "لوحة محلية لإدارة الطرود دون رفع: تمويه دائم للبيانات، حذف تلقائي بعد 30 يوماً، تسليم مناوبة مشفّر وبطاقات تذكير بلا بيانات شخصية."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2995,7 +3021,9 @@ const messages = {
     "app78": "कार्ड कैलिपर",
     "summary78": "90×54 मिमी कार्ड के साथ छोटे सैंपल को लोकल होमोग्राफ़ी से मापें और स्पेक कार्ड PNG, vCard (.vcf) व .ics एक्सपोर्ट करें (Beta)।",
     "app79": "टैक्स रडार",
-    "summary79": "बिना OCR या अपलोड के ताइवान ई-इनवॉइस डुअल QR स्कैनर। छूटे या गलत टैक्स आईडी, डुप्लिकेट और गलत अवधि को स्थानीय रूप से पकड़ें; CSV और रिजेक्शन कार्ड निर्यात करें।"
+    "summary79": "बिना OCR या अपलोड के ताइवान ई-इनवॉइस डुअल QR स्कैनर। छूटे या गलत टैक्स आईडी, डुप्लिकेट और गलत अवधि को स्थानीय रूप से पकड़ें; CSV और रिजेक्शन कार्ड निर्यात करें।",
+    "app80": "पार्सल बोर्ड",
+    "summary80": "100% लोकल पार्सल डेस्क: स्थायी लेबल मोज़ेक, 30-दिन ऑटो-पर्ज, एन्क्रिप्टेड शिफ्ट हैंडऑफ़ और बिना निजी डेटा के पिकअप रिमाइंडर कार्ड।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3209,7 +3237,9 @@ const messages = {
     "app78": "কার্ড ক্যালিপার",
     "summary78": "৯০×৫৪ মিমি কার্ডের পাশে ছোট নমুনা লোকাল হোমোগ্রাফি দিয়ে মেপে স্পেক কার্ড PNG, vCard (.vcf) ও .ics এক্সপোর্ট করুন (Beta)।",
     "app79": "ট্যাক্স রাডার",
-    "summary79": "OCR বা আপলোড ছাড়াই তাইওয়ান ই-ইনভয়েস ডুয়াল QR স্ক্যানার। অনুপস্থিত/ভুল ট্যাক্স আইডি, ডুপ্লিকেট ও ভুল মেয়াদ স্থানীয়ভাবে ধরে; CSV ও রিজেকশন কার্ড রপ্তানি করে।"
+    "summary79": "OCR বা আপলোড ছাড়াই তাইওয়ান ই-ইনভয়েস ডুয়াল QR স্ক্যানার। অনুপস্থিত/ভুল ট্যাক্স আইডি, ডুপ্লিকেট ও ভুল মেয়াদ স্থানীয়ভাবে ধরে; CSV ও রিজেকশন কার্ড রপ্তানি করে।",
+    "app80": "পার্সেল বোর্ড",
+    "summary80": "১০০% লোকাল পার্সেল ডেস্ক: স্থায়ী লেবেল মোজাইক, ৩০ দিনে স্বয়ংক্রিয় মুছে ফেলা, এনক্রিপ্টেড শিফট হ্যান্ডঅফ ও ব্যক্তিগত তথ্যবিহীন পিকআপ কার্ড।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3423,7 +3453,9 @@ const messages = {
     "app78": "Kaliper Kartu Nama",
     "summary78": "Ukur sampel kecil di samping kartu nama 90×54 mm secara lokal dengan homografi dan ekspor kartu spesifikasi PNG, vCard (.vcf), serta .ics (Beta).",
     "app79": "Radar Pajak",
-    "summary79": "Pemindai lokal tanpa OCR atau unggahan untuk QR ganda e-faktur Taiwan. Deteksi NPWP kosong/salah, duplikat, dan periode salah; ekspor CSV serta kartu penolakan."
+    "summary79": "Pemindai lokal tanpa OCR atau unggahan untuk QR ganda e-faktur Taiwan. Deteksi NPWP kosong/salah, duplikat, dan periode salah; ekspor CSV serta kartu penolakan.",
+    "app80": "Papan Paket",
+    "summary80": "Papan paket 100% lokal tanpa unggah: mozaik label permanen, hapus otomatis 30 hari, serah terima terenkripsi, dan kartu pengingat tanpa data pribadi."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3637,7 +3669,9 @@ const messages = {
     "app78": "Thước kẹp danh thiếp",
     "summary78": "Đo mẫu nhỏ cạnh danh thiếp 90×54 mm cục bộ bằng phép biến đổi Homography và xuất thẻ thông số PNG, vCard (.vcf), lịch .ics (Beta).",
     "app79": "Radar hóa đơn",
-    "summary79": "Quét QR kép hóa đơn điện tử Đài Loan cục bộ, không OCR hay tải lên. Bắt lỗi thiếu/sai mã số thuế, trùng lặp, sai kỳ; xuất CSV và thẻ từ chối."
+    "summary79": "Quét QR kép hóa đơn điện tử Đài Loan cục bộ, không OCR hay tải lên. Bắt lỗi thiếu/sai mã số thuế, trùng lặp, sai kỳ; xuất CSV và thẻ từ chối.",
+    "app80": "Bảng Bưu Kiện",
+    "summary80": "Quản lý bưu kiện cục bộ 100%: làm mờ nhãn vĩnh viễn, tự xóa sau 30 ngày, bàn giao ca mã hóa và thẻ nhắc lấy hàng không lộ thông tin cá nhân."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3851,7 +3885,9 @@ const messages = {
     "app78": "คาลิปเปอร์นามบัตร",
     "summary78": "วัดชิ้นงานเล็กข้างนามบัตร 90×54 มม. บนเครื่องด้วยโฮโมกราฟี และส่งออกการ์ดสเปก PNG, vCard (.vcf) และ .ics (Beta)",
     "app79": "เรดาร์ใบกำกับ",
-    "summary79": "สแกน QR คู่ใบกำกับอิเล็กทรอนิกส์ไต้หวันแบบออฟไลน์ ไร้ OCR ไม่อัปโหลด จับผิดเลขผู้เสียภาษีขาด/ผิด ซ้ำ หรือข้ามงวด ส่งออก CSV และการ์ดตีกลับ"
+    "summary79": "สแกน QR คู่ใบกำกับอิเล็กทรอนิกส์ไต้หวันแบบออฟไลน์ ไร้ OCR ไม่อัปโหลด จับผิดเลขผู้เสียภาษีขาด/ผิด ซ้ำ หรือข้ามงวด ส่งออก CSV และการ์ดตีกลับ",
+    "app80": "บอร์ดพัสดุ",
+    "summary80": "บอร์ดรับพัสดุในเครื่อง 100% ไม่อัปโหลด: โมเสกป้ายชื่อถาวร ลบอัตโนมัติใน 30 วัน ส่งต่องานแบบเข้ารหัส และการ์ดแจ้งรับพัสดุไร้ข้อมูลส่วนตัว"
   }
 };
 

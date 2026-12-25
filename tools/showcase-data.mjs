@@ -3,6 +3,38 @@
 // Any newly added app not listed here automatically falls back to locales.js + category defaults.
 
 export const SHOWCASE = {
+  'parcel-board': {
+    en: {
+      headline: 'Zero-upload parcel desk check-in with irreversible label mosaic and zero-PII LINE pickup boards.',
+      problem: [
+        ['Older buildings manage parcels with paper logs or risky phone photos full of resident names and numbers', 'Scan barcode, irreversibly mosaic names & phones on-device, and purge photos on pickup or after 30 days'],
+        ['Posting parcel lists in group chats risks leaking personal data', 'Generates a clean PNG card showing only floor/unit, shelf zone, count, and signal lamps']
+      ],
+      highlights: [
+        'Irreversible Canvas pixel mosaic overwrites recipient names and phones before saving',
+        'Zero-PII board projection structurally strips names, phones, tracking codes, notes, and photos',
+        'PBKDF2 + AES-GCM-256 encrypted JSON shift handoff and 30-day automatic photo purge'
+      ],
+      scenarios: ['Community building front-desk parcel management without subscription software', 'Daily LINE group pickup reminder cards with zero resident PII', 'Night-to-day shift handoff using encrypted local JSON backups'],
+      keywords: 'parcel board, mailroom tracker, building front desk, zero PII pickup board, label mosaic, offline web app, TaiOne',
+      faq: ['Does ParcelBoard upload parcel photos or resident information?', 'Never. All thumbnails and records stay 100% inside local IndexedDB, and the exported reminder card contains only units, shelves, counts, and status lamps.']
+    },
+    'zh-TW': {
+      headline: '老舊社區管理室免買系統救星：掃條碼拍外觀一鍵馬賽克，秒吐零個資 LINE 催領燈號看板。',
+      problem: [
+        ['紙本登記翻找慢、用手機拍面單又怕住戶姓名電話留在相簿或外流', '本機掃條碼拍外觀縮圖＋一鍵不可逆像素馬賽克姓名電話，領取當下立即焚毀影像'],
+        ['在社區 LINE 群組貼催領名單最怕露出住戶個資與完整單號', '圖卡結構上只取樓層戶別、貨架區、件數與紅黃綠燈號，徹底零個資']
+      ],
+      highlights: [
+        'Canvas 實體像素覆寫馬賽克，入庫僅存扁平縮圖、絕不保留原圖',
+        '內建 30 天自動焚毀舊影像引擎與手機號碼誤填攔截警語',
+        '支援 AES-GCM 256 加密換班交接包 JSON 與免相機示範模式'
+      ],
+      scenarios: ['免訂閱費的中小型社區管理室包裹入庫與領取', '每日一鍵吐出 LINE 群組零個資催領燈號看板圖卡', '早晚班人員以加密 JSON 交接包安全移交待領清單'],
+      keywords: '管室速遞哨, 社區管理室, 包裹管理, 催領看板, 零個資, 馬賽克, 加密交接, 離線工具, 免費無廣告, TaiOne',
+      faq: ['包裹照片和住戶個資真的不會上傳嗎？', '完全不會。所有打碼縮圖與紀錄皆 100% 留在本機 IndexedDB，領取即焚毀影像且滿 30 天自動清理，催領圖卡也結構性排除姓名、電話、單號與照片。']
+    }
+  },
   'clock': {
     en: {
       headline: 'Turn any spare screen into a calm, distraction-free desk clock.',

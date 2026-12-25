@@ -11,6 +11,7 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const searchTerms = {
+  "parcel-board": "包裹 管理室 社區 宅配 速遞 催領 看板 馬賽克 零個資 交接 換班 條碼 冷藏 物业 前台 快递 催领 马赛克 零隐私 条码 parcel board mailroom building desk pickup reminder mosaic zero pii line handoff encrypted barcode shelf 宅配 マンション 택배 경비실",
   "same-frame": "相機 拍照 構圖 疊圖 交換 旅遊 取景 合照 相机 拍照 构图 叠图 camera photo framing overlay match background",
   "clock": "桌上型 鐘錶 鐘表 辉光管 輝光管 桌面 時間 时间 desk time watch",
   "timer": "十鍵 六下 倒數計時 鬧鐘 倒計時 計時 煮飯 闹钟 烹饪 alarm cooking countdown",

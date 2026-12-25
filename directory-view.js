@@ -44,7 +44,7 @@ const directoryGroups = {
   timeTools: ['clock','countdown','timer','focus-clock','stopwatch','simple-stopwatch','hiit-tabata','cycle-private'],
   mathTools: ['calculator','mental-math','counter','trip-tax','rent-power','fire-planner','mortgage-lab','tax-radar'],
   typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
-  writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish','sign-local','batch-pix','flash-deck','pdf-forge','film-carousel','mask-study','print-sheet','id-photo-crop','watermark-shield','resume-craft'],
+  writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish','sign-local','batch-pix','flash-deck','pdf-forge','film-carousel','mask-study','print-sheet','id-photo-crop','watermark-shield','resume-craft','parcel-board'],
   lights: ['night-light','fill-light','lightbox'],
   measures: ['find-me','clinometer','sound-meter','booth-caliper'],
   music: ['tempo','tuner','ear-wordle','sound-nest'],
