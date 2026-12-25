@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 86 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 212 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -111,6 +111,133 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Pill Relay](https://peterkuo.github.io/pill-relay/) | [pill-relay](https://github.com/peterkuo/pill-relay) |
 | [SnapUrgency](https://peterkuo.github.io/snap-urgency/) | [snap-urgency](https://github.com/peterkuo/snap-urgency) |
 | [PinGuide](https://peterkuo.github.io/pin-guide/) | [pin-guide](https://github.com/peterkuo/pin-guide) |
+
+| [Spot Report](https://peterkuo.github.io/spot-report/) | [spot-report](https://github.com/peterkuo/spot-report) |
+| [ShelfPick](https://peterkuo.github.io/shelf-pick/) | [shelf-pick](https://github.com/peterkuo/shelf-pick) |
+| [Align Dial](https://peterkuo.github.io/align-dial/) | [align-dial](https://github.com/peterkuo/align-dial) |
+| [Desk Stand](https://peterkuo.github.io/desk-stand/) | [desk-stand](https://github.com/peterkuo/desk-stand) |
+| [Dot Year](https://peterkuo.github.io/dot-year/) | [dot-year](https://github.com/peterkuo/dot-year) |
+| [Brain Pulse](https://peterkuo.github.io/brain-pulse/) | [brain-pulse](https://github.com/peterkuo/brain-pulse) |
+| [Can I Dry It?](https://peterkuo.github.io/wash-label/) | [wash-label](https://github.com/peterkuo/wash-label) |
+| [Tilt Charades](https://peterkuo.github.io/tilt-charades/) | [tilt-charades](https://github.com/peterkuo/tilt-charades) |
+| [Grandma's Remote Guide](https://peterkuo.github.io/remote-guide/) | [remote-guide](https://github.com/peterkuo/remote-guide) |
+| [Sight Read](https://peterkuo.github.io/sight-read/) | [sight-read](https://github.com/peterkuo/sight-read) |
+| [Life Dial](https://peterkuo.github.io/life-dial/) | [life-dial](https://github.com/peterkuo/life-dial) |
+| [Make 10 Grid](https://peterkuo.github.io/make-ten/) | [make-ten](https://github.com/peterkuo/make-ten) |
+| [Block Zen](https://peterkuo.github.io/block-zen/) | [block-zen](https://github.com/peterkuo/block-zen) |
+| [One-Stroke Path](https://peterkuo.github.io/one-stroke/) | [one-stroke](https://github.com/peterkuo/one-stroke) |
+| [Ray Mirror](https://peterkuo.github.io/ray-mirror/) | [ray-mirror](https://github.com/peterkuo/ray-mirror) |
+| [High-Low Stage](https://peterkuo.github.io/high-low-stage/) | [high-low-stage](https://github.com/peterkuo/high-low-stage) |
+| [Table Mines](https://peterkuo.github.io/table-mines/) | [table-mines](https://github.com/peterkuo/table-mines) |
+| [Sand Sort](https://peterkuo.github.io/sand-sort/) | [sand-sort](https://github.com/peterkuo/sand-sort) |
+| [Slide Wood](https://peterkuo.github.io/slide-wood/) | [slide-wood](https://github.com/peterkuo/slide-wood) |
+| [Blackbox Bomb](https://peterkuo.github.io/blackbox-bomb/) | [blackbox-bomb](https://github.com/peterkuo/blackbox-bomb) |
+| [Schulte Chain](https://peterkuo.github.io/schulte-chain/) | [schulte-chain](https://github.com/peterkuo/schulte-chain) |
+| [Blind Tempo](https://peterkuo.github.io/blind-tempo/) | [blind-tempo](https://github.com/peterkuo/blind-tempo) |
+| [Labor Receipt](https://peterkuo.github.io/labor-receipt/) | [labor-receipt](https://github.com/peterkuo/labor-receipt) |
+| [Secret Scale](https://peterkuo.github.io/secret-scale/) | [secret-scale](https://github.com/peterkuo/secret-scale) |
+| [Chat Blur Stitch](https://peterkuo.github.io/chat-blur/) | [chat-blur](https://github.com/peterkuo/chat-blur) |
+| [Blind Arrow](https://peterkuo.github.io/blind-arrow/) | [blind-arrow](https://github.com/peterkuo/blind-arrow) |
+| [Stand Up Crowd](https://peterkuo.github.io/stand-up-crowd/) | [stand-up-crowd](https://github.com/peterkuo/stand-up-crowd) |
+| [Still Here?](https://peterkuo.github.io/still-here/) | [still-here](https://github.com/peterkuo/still-here) |
+| [Stage Buzzer](https://peterkuo.github.io/stage-buzzer/) | [stage-buzzer](https://github.com/peterkuo/stage-buzzer) |
+| [List Match](https://peterkuo.github.io/list-match/) | [list-match](https://github.com/peterkuo/list-match) |
+| [Cart Split](https://peterkuo.github.io/cart-split/) | [cart-split](https://github.com/peterkuo/cart-split) |
+| [World Words](https://peterkuo.github.io/world-words/) | [world-words](https://github.com/peterkuo/world-words) |
+| [Net Fold Workshop](https://peterkuo.github.io/net-fold/) | [net-fold](https://github.com/peterkuo/net-fold) |
+| [Pocket Radio](https://peterkuo.github.io/pocket-radio/) | [pocket-radio](https://github.com/peterkuo/pocket-radio) |
+| [Dictation Box](https://peterkuo.github.io/dictation-box/) | [dictation-box](https://github.com/peterkuo/dictation-box) |
+| [Screen Ruler](https://peterkuo.github.io/screen-ruler/) | [screen-ruler](https://github.com/peterkuo/screen-ruler) |
+| [Pixel Peel](https://peterkuo.github.io/pixel-peel/) | [pixel-peel](https://github.com/peterkuo/pixel-peel) |
+| [Letter Shards](https://peterkuo.github.io/letter-shards/) | [letter-shards](https://github.com/peterkuo/letter-shards) |
+| [Column Math Pad](https://peterkuo.github.io/column-math/) | [column-math](https://github.com/peterkuo/column-math) |
+| [Flip Score](https://peterkuo.github.io/flip-score/) | [flip-score](https://github.com/peterkuo/flip-score) |
+| [Atelier Notes](https://peterkuo.github.io/atelier-notes/) | [atelier-notes](https://github.com/peterkuo/atelier-notes) |
+| [Times Grid](https://peterkuo.github.io/times-grid/) | [times-grid](https://github.com/peterkuo/times-grid) |
+| [Time Dial](https://peterkuo.github.io/time-dial/) | [time-dial](https://github.com/peterkuo/time-dial) |
+| [Soprano Recorder Chart](https://peterkuo.github.io/recorder-board/) | [recorder-board](https://github.com/peterkuo/recorder-board) |
+| [Angle Bench](https://peterkuo.github.io/angle-bench/) | [angle-bench](https://github.com/peterkuo/angle-bench) |
+| [Warm Cup](https://peterkuo.github.io/warm-cup/) | [warm-cup](https://github.com/peterkuo/warm-cup) |
+| [Fraction Slice](https://peterkuo.github.io/frac-slice/) | [frac-slice](https://github.com/peterkuo/frac-slice) |
+| [Offline Answering](https://peterkuo.github.io/offline-answering/) | [offline-answering](https://github.com/peterkuo/offline-answering) |
+| [Prism Letter](https://peterkuo.github.io/prism-letter/) | [prism-letter](https://github.com/peterkuo/prism-letter) |
+| [Nature Heuristics](https://peterkuo.github.io/nature-heuristics/) | [nature-heuristics](https://github.com/peterkuo/nature-heuristics) |
+| [Sky Swatch](https://peterkuo.github.io/sky-swatch/) | [sky-swatch](https://github.com/peterkuo/sky-swatch) |
+| [Brass Balance](https://peterkuo.github.io/balance-beam/) | [balance-beam](https://github.com/peterkuo/balance-beam) |
+| [Daily Cut](https://peterkuo.github.io/daily-cut/) | [daily-cut](https://github.com/peterkuo/daily-cut) |
+| [Off-Duty Slip](https://peterkuo.github.io/off-duty-slip/) | [off-duty-slip](https://github.com/peterkuo/off-duty-slip) |
+| [Chess Clock](https://peterkuo.github.io/chess-clock/) | [chess-clock](https://github.com/peterkuo/chess-clock) |
+| [Chinese Converter](https://peterkuo.github.io/zh-convert/) | [zh-convert](https://github.com/peterkuo/zh-convert) |
+| [Delay Mirror](https://peterkuo.github.io/delay-mirror/) | [delay-mirror](https://github.com/peterkuo/delay-mirror) |
+| [Emboss Label](https://peterkuo.github.io/emboss-label/) | [emboss-label](https://github.com/peterkuo/emboss-label) |
+| [Voxel View](https://peterkuo.github.io/voxel-view/) | [voxel-view](https://github.com/peterkuo/voxel-view) |
+| [Tone Wheel](https://peterkuo.github.io/tone-wheel/) | [tone-wheel](https://github.com/peterkuo/tone-wheel) |
+| [Teleprompter](https://peterkuo.github.io/teleprompter/) | [teleprompter](https://github.com/peterkuo/teleprompter) |
+| [Pan Scale](https://peterkuo.github.io/pan-scale/) | [pan-scale](https://github.com/peterkuo/pan-scale) |
+| [Volvelle](https://peterkuo.github.io/volvelle/) | [volvelle](https://github.com/peterkuo/volvelle) |
+| [Serendipity Log](https://peterkuo.github.io/serendipity-log/) | [serendipity-log](https://github.com/peterkuo/serendipity-log) |
+| [Incense Timer](https://peterkuo.github.io/incense-timer/) | [incense-timer](https://github.com/peterkuo/incense-timer) |
+| [Pocket Tape](https://peterkuo.github.io/pocket-tape/) | [pocket-tape](https://github.com/peterkuo/pocket-tape) |
+| [Swatch Fan](https://peterkuo.github.io/swatch-fan/) | [swatch-fan](https://github.com/peterkuo/swatch-fan) |
+| [Screen Check](https://peterkuo.github.io/screen-check/) | [screen-check](https://github.com/peterkuo/screen-check) |
+| [Japan Withholding + Invoice Calc](https://peterkuo.github.io/jp-invoice-calc/) | [jp-invoice-calc](https://github.com/peterkuo/jp-invoice-calc) |
+| [I Ching Coins](https://peterkuo.github.io/iching-coins/) | [iching-coins](https://github.com/peterkuo/iching-coins) |
+| [Hourglass](https://peterkuo.github.io/sand-glass/) | [sand-glass](https://github.com/peterkuo/sand-glass) |
+| [US Health Plan Showdown](https://peterkuo.github.io/us-plan-showdown/) | [us-plan-showdown](https://github.com/peterkuo/us-plan-showdown) |
+| [Stage Cue](https://peterkuo.github.io/stage-cue/) | [stage-cue](https://github.com/peterkuo/stage-cue) |
+| [Breath Halo](https://peterkuo.github.io/breath-halo/) | [breath-halo](https://github.com/peterkuo/breath-halo) |
+| [Bingo Cage](https://peterkuo.github.io/bingo-cage/) | [bingo-cage](https://github.com/peterkuo/bingo-cage) |
+| [Mental Bullets](https://peterkuo.github.io/mental-bullets/) | [mental-bullets](https://github.com/peterkuo/mental-bullets) |
+| [Quiz Buzzer](https://peterkuo.github.io/quiz-buzzer/) | [quiz-buzzer](https://github.com/peterkuo/quiz-buzzer) |
+| [Pocket Kalimba](https://peterkuo.github.io/pocket-kalimba/) | [pocket-kalimba](https://github.com/peterkuo/pocket-kalimba) |
+| [Sand Frame](https://peterkuo.github.io/sand-frame/) | [sand-frame](https://github.com/peterkuo/sand-frame) |
+| [Sun Compass](https://peterkuo.github.io/sun-compass/) | [sun-compass](https://github.com/peterkuo/sun-compass) |
+| [Finish Together](https://peterkuo.github.io/finish-together/) | [finish-together](https://github.com/peterkuo/finish-together) |
+| [Face to Face](https://peterkuo.github.io/face-to-face/) | [face-to-face](https://github.com/peterkuo/face-to-face) |
+| [Screw Mat](https://peterkuo.github.io/screw-mat/) | [screw-mat](https://github.com/peterkuo/screw-mat) |
+| [Change Tray](https://peterkuo.github.io/change-tray/) | [change-tray](https://github.com/peterkuo/change-tray) |
+| [Auto Echo](https://peterkuo.github.io/auto-echo/) | [auto-echo](https://github.com/peterkuo/auto-echo) |
+| [One Verse](https://peterkuo.github.io/one-verse/) | [one-verse](https://github.com/peterkuo/one-verse) |
+| [Lock Check](https://peterkuo.github.io/lock-check/) | [lock-check](https://github.com/peterkuo/lock-check) |
+| [Equal Tape](https://peterkuo.github.io/equal-tape/) | [equal-tape](https://github.com/peterkuo/equal-tape) |
+| [Freeze Glass](https://peterkuo.github.io/freeze-glass/) | [freeze-glass](https://github.com/peterkuo/freeze-glass) |
+| [Clapperboard](https://peterkuo.github.io/clapperboard/) | [clapperboard](https://github.com/peterkuo/clapperboard) |
+| [Negative Loupe](https://peterkuo.github.io/neg-loupe/) | [neg-loupe](https://github.com/peterkuo/neg-loupe) |
+| [Chip Tray](https://peterkuo.github.io/chip-tray/) | [chip-tray](https://github.com/peterkuo/chip-tray) |
+| [Recipe Scale](https://peterkuo.github.io/recipe-scale/) | [recipe-scale](https://github.com/peterkuo/recipe-scale) |
+| [Camera Lucida](https://peterkuo.github.io/camera-lucida/) | [camera-lucida](https://github.com/peterkuo/camera-lucida) |
+| [Filter Tag](https://peterkuo.github.io/filter-tag/) | [filter-tag](https://github.com/peterkuo/filter-tag) |
+| [Reframe Ask](https://peterkuo.github.io/reframe-ask/) | [reframe-ask](https://github.com/peterkuo/reframe-ask) |
+| [QR Maker](https://peterkuo.github.io/qr-maker/) | [qr-maker](https://github.com/peterkuo/qr-maker) |
+| [Backgammon](https://peterkuo.github.io/backgammon/) | [backgammon](https://github.com/peterkuo/backgammon) |
+| [Backgammon Master](https://peterkuo.github.io/backgammon-master/) | [backgammon-master](https://github.com/peterkuo/backgammon-master) |
+| [Beat Echo](https://peterkuo.github.io/beat-echo/) | [beat-echo](https://github.com/peterkuo/beat-echo) |
+| [Belote + Coinche Classic](https://peterkuo.github.io/belote/) | [belote](https://github.com/peterkuo/belote) |
+| [Blind Ten](https://peterkuo.github.io/blind-ten/) | [blind-ten](https://github.com/peterkuo/blind-ten) |
+| [BP Logbook](https://peterkuo.github.io/bp-logbook/) | [bp-logbook](https://github.com/peterkuo/bp-logbook) |
+| [Canasta Classic](https://peterkuo.github.io/canasta/) | [canasta](https://github.com/peterkuo/canasta) |
+| [Cheat Bluff Poker](https://peterkuo.github.io/cheat/) | [cheat](https://github.com/peterkuo/cheat) |
+| [Daifugo President](https://peterkuo.github.io/daifugo/) | [daifugo](https://github.com/peterkuo/daifugo) |
+| [Day Clock](https://peterkuo.github.io/day-clock/) | [day-clock](https://github.com/peterkuo/day-clock) |
+| [Dodge 99](https://peterkuo.github.io/dodge-99/) | [dodge-99](https://github.com/peterkuo/dodge-99) |
+| [Dots and Boxes](https://peterkuo.github.io/dots-and-boxes/) | [dots-and-boxes](https://github.com/peterkuo/dots-and-boxes) |
+| [Durak Card Game](https://peterkuo.github.io/durak/) | [durak](https://github.com/peterkuo/durak) |
+| [Five-Card Draw Poker](https://peterkuo.github.io/five-card-draw/) | [five-card-draw](https://github.com/peterkuo/five-card-draw) |
+| [Five-Card Stud Poker](https://peterkuo.github.io/five-card-stud/) | [five-card-stud](https://github.com/peterkuo/five-card-stud) |
+| [9×9 Go](https://peterkuo.github.io/go-9x9/) | [go-9x9](https://github.com/peterkuo/go-9x9) |
+| [9×9 Go Master](https://peterkuo.github.io/go-9x9-master/) | [go-9x9-master](https://github.com/peterkuo/go-9x9-master) |
+| [HandsfreeLog](https://peterkuo.github.io/handsfree-log/) | [handsfree-log](https://github.com/peterkuo/handsfree-log) |
+| [Hive](https://peterkuo.github.io/hive/) | [hive](https://github.com/peterkuo/hive) |
+| [Hong Kong Mahjong](https://peterkuo.github.io/hongkong-mahjong/) | [hongkong-mahjong](https://github.com/peterkuo/hongkong-mahjong) |
+| [Japan Rent Audit](https://peterkuo.github.io/jp-rent-audit/) | [jp-rent-audit](https://github.com/peterkuo/jp-rent-audit) |
+| [JIS Resume (Japan)](https://peterkuo.github.io/jp-rirekisho/) | [jp-rirekisho](https://github.com/peterkuo/jp-rirekisho) |
+| [Japan Move-Out Check](https://peterkuo.github.io/jp-taikyo-check/) | [jp-taikyo-check](https://github.com/peterkuo/jp-taikyo-check) |
+| [Nine Men's Morris](https://peterkuo.github.io/nine-mens-morris/) | [nine-mens-morris](https://github.com/peterkuo/nine-mens-morris) |
+| [Oh Hell Classic](https://peterkuo.github.io/oh-hell/) | [oh-hell](https://github.com/peterkuo/oh-hell) |
+| [Old Maid Classic](https://peterkuo.github.io/old-maid/) | [old-maid](https://github.com/peterkuo/old-maid) |
+| [Pitch Snipe](https://peterkuo.github.io/pitch-snipe/) | [pitch-snipe](https://github.com/peterkuo/pitch-snipe) |
+| [PocketOMR](https://peterkuo.github.io/pocket-omr/) | [pocket-omr](https://github.com/peterkuo/pocket-omr) |
+| [Pyramid Solitaire Classic](https://peterkuo.github.io/pyramid-solitaire/) | [pyramid-solitaire](https://github.com/peterkuo/pyramid-solitaire) |
 
 ## Development
 

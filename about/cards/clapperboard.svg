@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#e5eef6"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#d2e2f0" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#e5eef6" stroke="#d2e2f0" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#2563a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></g>
+  <text x="248" y="156" fill="#2563a6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Minimalist digital film clapperboard with crisp audio clap, 1-frame sync flash, frame-accurate timecode, OK/NG take logging, CSV/TXT export, and Wake Lock.</text>
+  <text x="248" y="216" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Clapperboard</text>
+  <text x="96" y="308" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">電影場記板</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Minimalist digital film clapperboard with crisp audio clap, 1-frame sync</text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="#e5eef6"/>
+    <text x="28" y="45" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+  </g>
+</svg>
