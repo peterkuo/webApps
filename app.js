@@ -220,7 +220,60 @@ const searchTerms = {
   "old-maid": "old maid Old Maid Classic 抽鬼牌 ババ抜き 도둑잡기",
   "pitch-snipe": "pitch snipe Pitch Snipe 吉他弦盲調音對決 吉他弦盲调音对决 弦音スナイプ 기타 줄 블라인드 조율",
   "pocket-omr": "pocket omr PocketOMR 口袋閱卷雷達 口袋阅卷雷达 ポケット採点OMR 포켓 채점 OMR",
-  "pyramid-solitaire": "pyramid solitaire Pyramid Solitaire Classic 金字塔接龍 金字塔接龙 ピラミッドソリティア 피라미드 솔리테어"
+  "pyramid-solitaire": "pyramid solitaire Pyramid Solitaire Classic 金字塔接龍 金字塔接龙 ピラミッドソリティア 피라미드 솔리테어",
+  "beam-daily": "beam daily Beam Daily 折光每日 ビームデイリー 빔 데일리 Rayon du Jour Licht Rätsel Rayo Diario beta 試作 Beam Daily — Place mirrors and beam-splitting prisms to mix RGB light into target gems. Daily puzzle and custom URL builder.",
+  "blackjack": "blackjack Blackjack 二十一點 二十一点 ブラックジャック 블랙잭 Blackjack (21) Blackjack (17+4) Blackjack (Veintiuna) Blackjack — free casual 1–4 seat table game vs dealer with exact basic strategy and finite-deck EV engine, Hi-Lo card counter, 1–8 deck shoe",
+  "bridge": "bridge Contract Bridge 合約橋牌 合约桥牌 コントラクトブリッジ 컨트랙트 브리지 Bridge Contrat Kontrakt-Bridge Bridge de Contrato Contract Bridge — 4-player 2v2 partnership trick-taking classic with SAYC bidding, opening lead and dummy reveal, Duplicate/Mini-Bridge/Rubb",
+  "brim-drop": "brim drop BRIM — Water Tension Game 極限張力 BRIM 极限张力 BRIM 극한 장력 BRIM BRIM — Tension de l’Eau BRIM — Wasserspannung BRIM — Tensión del Agua beta 試作 BRIM — Hold to drop water, cancel waves in the trough, push surface tension to 99.8%, and pass the brim cup URL to friends.",
+  "code-defuse": "code defuse Code Defuse 零連線拆彈 零连线拆弹 オフライン爆弾解除 오프라인 폭탄 해체 Code Désamorçage Code-Entschärfung Código de Desactivación Code Defuse — Zero-server 2-phone cooperative bomb defusal synced purely by a 4-character deterministic seed.",
+  "color-wild": "color wild Color Wild Cards 狂野色牌 カラーワイルド 컬러 와일드 Couleur Sauvage Farbenwild Color Salvaje Color Wild — original 108-card color-and-action shedding card game with colorblind geometric shapes, stacking, 7-0 swap/rotate, Jump-In, Las",
+  "crazy-eights": "crazy eights Crazy Eights Classic 瘋狂八點 疯狂八点 クレイジーエイト 크레이지 에잇 Le Huit Américain Verrückte Acht Ochos Locos Crazy Eights Classic — 2–4 player shedding card game with Classic and Action variants (2/J/Q/♠Q), suit-void tracker, Lv.1–6 CRN AI, real-tim",
+  "cribbage": "cribbage Cribbage Classic 克里比奇 クリベッジ 크리비지 Cribbage Classique Cribbage Klassisch Cribbage Clásico Cribbage Classic — 2-player 121-hole pegging card game with pure SVG cribbage board, exact 46-card discard AI (Lv.1–6), Muggins and 5-card v",
+  "doc-cam": "doc cam Doc Camera 文件相機 文档相机 書類カメラ 문서 카메라 Caméra document Dokumentkamera Cámara de documentos Doc Camera — a calm, minimalist document camera for phones and tablets. Capture, flatten, enhance, and save JPGs straight to your photos.",
+  "doodle-relay": "doodle relay Doodle Relay — 10-Stroke Drawing Game 限筆畫縮時你畫我猜 限笔画延时你画我猜 10ストロークお絵描きリレー 10획 타임랩스 그림 릴레이 Doodle Relay — Dessin en 10 traits Doodle Relay — 10-Strich-Malspiel Doodle Relay — Dibuja en 10 trazos beta 試作 Doodle Relay — Draw any prompt in at most 10 strokes; pack the animated 2x replay into a tiny URL hash for friends to guess and counter-draw",
+  "door-note": "door note Door Note 門縫時光信 门缝时光信 ドアメモ 문틈 편지 Mot sous la porte Türnotiz Nota de puerta beta 試作 Door Note — leave a quiet 1–3 sentence note under someone",
+  "dou-dizhu": "dou dizhu Dou Dizhu Classic 鬥地主 斗地主 闘地主 투지주 Dou Dizhu Classique Dou Dizhu Klassisch Dou Dizhu Clásico Dou Dizhu Classic — 3-player 54-card 1v2 climbing card game with Classic Bidding and Grab-Landlord modes, doubling, Spring/Anti-Spring, Lv.1",
+  "echo-ring": "echo ring ECHO RING 迴響之環 回响之环 エコーリング 에코 링 ECHO RING — Anneau d'Écho ECHO RING — Echoring ECHO RING — Anillo de Eco ECHO RING — Spin concentric neon rings to bounce the melody ball, shatter gold arcs, and play music with every ricochet.",
+  "euchre": "euchre Euchre Classic 尤克牌 ユーカー 유커 Euchre Classique Euchre Klassisch Euchre Clásico Euchre Classic — 4-player 2v2 partnership 24-card trump trick-taking game with Right/Left Bowers, Going Alone, Stick the Dealer, Canadian Lo",
+  "fold-clap": "fold clap FOLD CLAP — Paper Fold Puzzle FOLD 摺紙 — 對摺拍殺益智 FOLD 折纸 — 对折拍杀益智 FOLD CLAP — 折り紙パズル FOLD CLAP — 종이접기 퍼즐 FOLD CLAP — Puzzle de pliage FOLD CLAP — Faltpuzzle FOLD CLAP — Rompecabezas de papel FOLD CLAP — Fold the 6×6 paper grid to smash colliding ink dots in a minimalist offline puzzle.",
+  "freecell": "freecell FreeCell Solitaire 新接龍 空当接龙 フリーセル 프리셀 FreeCell Solitär Carta Blanca FreeCell — classic single-player card game with bit-exact Microsoft deals (#1–#32000), Supermove drag and smart click, daily challenge QR ra",
+  "gin-rummy": "gin rummy Gin Rummy Classic 金拉米 ジン・ラミー 진 러미 Gin Rami Classique Gin Rommé Klassik Gin Rummy Clásico Gin Rummy Classic — iconic 2-player card game with exact optimal meld solver, chained layoff engine, Lv.1–6 AI, live card tracker, real-time",
+  "hearts": "hearts Hearts Classic 拱豬・傷心小棧 拱猪・红心大战 ハーツ 하츠 Dame de Pique Herz-Dame Corazones Hearts and Gong Zhu — classic 4-player trick-taking card game with Classic Hearts, Omnibus, Taiwan Gong Zhu variants, Lv.1–6 AI, real-time e",
+  "hex": "hex Hex 六貫棋 六贯棋 ヘックス 헥스 Jeu de Hex Hex-Spiel Juego Hex Hex — a calm, minimal offline strategy board game with 7x7, 9x9, and 11x11 boards, Pie Rule swap, 6-level MCTS+RAVE AI, study mode, endgame ",
+  "hex-master": "hex master Hex Master 六貫棋大師 六贯棋大师 ヘックスマスター 헥스 마스터 Maître de Hex Hex-Meister Maestro Hex Hex Master — the GPL-3.0 Grandmaster edition of Hex featuring calibrated L1–L5 MCTS+RAVE AI, Lv.6 HexHex 18-layer AlphaZero CNN, study mode,",
+  "hot-word": "hot word Hot Word 傳話炸彈 传话炸弹 ホットワード爆弾 폭탄 말하기 Bombe à Mots Wortbombe Bomba Verbal Hot Word — zero-setup pass-the-phone party bomb game with a hidden accelerating heartbeat timer and 120 bilingual prompts.",
+  "ink-stone": "ink stone Ink Stone 端溪研墨 端渓磨墨 단계 벼루 Pierre à encre Tuschestein Tintero de piedra beta 試作 Ink Stone — a quiet, wordless Duanxi inkstone for tactile water dripping and ink grinding, offline and private.",
+  "last-sliver": "last sliver Last Sliver 斷崖一刀 断崖一刀 ラスト・スライバー 라스트 슬라이버 LAST SLIVER — Slice your floating island; the heavier half plunges. Time near-exploding bombs to inflate your island back.",
+  "mcr-mahjong": "mcr mahjong Guobiao Mahjong (MCR 81-Fan) 國標麻將（81番競技） 国标麻将（81番竞技） 国標麻雀（81役競技） 국표 마작 (81역 경기) Mahjong Guobiao (MCR 81) Guobiao-Mahjong (81 Fächer) Guobiao Mahjong (MCR 81-Fan Competition Rules) — 144-tile mahjong with full 81-fan exact scoring, 8-point minimum win, Lv.1–6 AI, shanten an",
+  "music-strip": "music strip Music Strip 手搖紙帶音樂盒 手摇纸带音乐盒 手回しオルゴール 종이 오르골 Boîte à musique Spieluhr Caja musical beta 試作 Music Strip — a quiet hand-cranked punched paper music box with Web Audio brass comb chimes and shareable URL links.",
+  "ninety-nine": "ninety nine Ninety-Nine Card Game 九九撲克 九九扑克 ナインティナイン 나인티나인 카드 Jeu du 99 Neunundneunzig Noventa y Nueve Ninety-Nine — classic 2–6 player party survival card game with Taiwan and Western rules, smart Lv.1–6 AI, key-card tracker, real-time evalua",
+  "omaha": "omaha Omaha Poker 奧馬哈撲克 奥马哈扑克 オマハポーカー 오마하 포커 Poker Omaha Póker Omaha Omaha Poker — free casual 2–6 player Pot-Limit Omaha (PLO), PLO Hi-Lo 8-or-Better, No-Limit, Limit and 5-Card PLO with strict 2+3 evaluator ",
+  "orbit-golf": "orbit golf Orbit Golf 微軌道引力高爾夫 微轨道引力高尔夫 オービット・ゴルフ 오빗 골프 Golf Orbital Gravitationsgolf Orbit Golf — One-thumb gravitational slingshot golf around planets with daily 3-hole seeds and URL ghost trajectory challenges.",
+  "owe-you-one": "owe you one Owe You One 欠你一次 貸し一枚 한 번 신세 Je te dois une Ich schuld dir was Te debo una beta 試作 Owe You One — a playful vintage IOU slip. Pick a gentle preset, stamp your personal seal, share via URL hash, and let them tear off the clai",
+  "quarto": "quarto Quarto · 4×4 Strategy Quarto 四屬性棋 Quarto 四属性棋 クアルト (Quarto) 콰르토 (Quarto) Quarto · 4×4 Quarto — offline-ready 4×4 four-attribute strategy board game with exact-endgame Bitboard AI, optional 2×2 variant, study puzzles, endgame s",
+  "quick-quote": "quick quote Quick Quote 報價請款單 报价请款单 かんたん見積書 간편 견적서 Devis Rapide Schnell-Angebot Presupuesto Rápido Quick Quote — a clean, offline-first quote and invoice pad for phones, tablets, and desktops.",
+  "riichi-mahjong": "riichi mahjong Japanese Riichi Mahjong 日本立直麻將 日本立直麻将 立直麻雀（リーチ麻雀） 일본 리치 마작 Mahjong Riichi Japonais Japanisches Riichi-Mahjong Mahjong Riichi Japonés Japanese Riichi Mahjong — 136-tile authentic riichi mahjong with pure SVG tiles, aka dora, strict furiten, exact yaku/fu high-point scoring,",
+  "rummy-500": "rummy 500 Rummy 500 Classic 拉米 500 ラミー 500 러미 500 Rami 500 Classique Rummy 500 Klassik Rummy 500 Clásico Rummy 500 Classic — 2–4 player family card game featuring the iconic fan-spread deep discard pickup, layoff scoring attribution, optional 54",
+  "secret-ballot": "secret ballot Secret Ballot 匿名投票 無記名投票 비밀투표 Vote Secret Geheime Wahl Voto Secreto Secret Ballot — pass-and-vote anonymous voting on one device. No server, no sign-in, blind tally until reveal, works offline.",
+  "sevens": "sevens Sevens Classic 排七 七並べ 세븐스 (7놓기) Dominos (7) Siebener-Spiel Sietes (Fan Tan) Sevens Classic (Fan Tan / 排七) — 3–4 player blocking and cover strategy card game with 4 suit lanes centered on 7, Lv.1–6 AI, 4×13 card track",
+  "shogi-master": "shogi master Shogi Master 將棋大師 将棋大师 将棋マスター 쇼기 마스터 Maître de Shogi Shogi Meister Maestro de Shogi Shogi Master — offline Japanese Chess powered by Grandmaster-strength YaneuraOu NNUE WebAssembly with MultiPV evaluation, classic study, Tsu",
+  "sichuan-mahjong": "sichuan mahjong Sichuan Bloody Battle Mahjong 四川血戰到底麻將 四川血战到底麻将 四川血戦到底麻雀 사천 혈전도저 마작 Mahjong du Sichuan Blutiges Sichuan-Mahjong Mahjong de Sichuan Sichuan Bloody Battle Mahjong — 108-tile pure suited mahjong with Swap-Three, Dingque void suit, Wind and Rain kong payouts, Multi-Ron, Lv.1",
+  "skat": "skat Skat Classic 斯卡特 スカート 스카트 Skat Classique Skat Klassisch Skat Clásico Skat Classic — Germany’s classic 3-player 32-card 1v2 trick-taking game with official ISPA Reizen bidding, Suit/Grand/Null games, Spitzen mu",
+  "solitaire": "solitaire Klondike Solitaire 經典接龍 经典接龙 クロンダイク 솔리테어 Solitaire Klondike Klondike Solitär Solitario Klondike Klondike Solitaire — classic single-player card game with smooth click and drag controls, guaranteed winnable deals, daily challenge sharing",
+  "sos-card": "sos card Emergency & Home Card 急診鎖屏與回家地標卡 急诊锁屏与回家地标卡 緊急医療・帰宅カード 응급 의료·귀가 카드 Carte urgence et retour Notfall- & Heimwegkarte Tarjeta médica y hogar beta 試作 Emergency and Home Card — 100% offline senior medical ID, 9:19.5 lock screen generator, 300dpi foldable wallet card, and large-print taxi dr",
+  "spades": "spades Spades Classic 黑桃王 スペード 스페이드 Atout Pique Pik-Stich Picas Spades Classic — 4-player 2v2 partnership trick-taking card game with Nil, Blind Nil, Sandbags, optional Joker-Joker-Deuce-Deuce (JJDD), Lv.",
+  "spider-solitaire": "spider solitaire Spider Solitaire Classic 連環新接龍 蜘蛛纸牌 スパイダーソリティア 스파이더 솔리테어 Spider Solitaire Classique Spider Solitär Solitario Spider Spider Solitaire Classic — full 104-card double deck, 1/2/4 suits, smart tap and same-suit run drag, unlimited undo/forward, fair Lv.1–6 hin",
+  "split-clash": "split clash Split Clash 雙人桌角搶按 双人桌角抢按 スプリットクラッシュ 스플릿 클래시 Split Clash : Duel Éclair Split Clash: Duell Split Clash: Duelo Rápido Split Clash — Two-player face-to-face split-screen reaction duel on one phone with 5 rapid micro-games and a who-buys-drinks poster.",
+  "stratego": "stratego Stratego · Tactical Board Game 陸軍棋 Stratego 陆军棋 Stratego ストラテゴ 스트라테고 Stratego · Jeu de Stratégie Stratego · Strategiespiel Stratego · Juego de Estrategia Stratego — anti-cheat two-player tactical board game with Bayesian AI, SHA-256 commit-reveal P2P, study library, and endgame setup.",
+  "taiwan-mahjong": "taiwan mahjong Taiwan 16-Tile Mahjong 台灣 16 張麻將 台湾 16 张麻将 台湾16枚麻雀 대만 16장 마작 Mahjong de Taïwan (16 tuiles) Taiwan-Mahjong (16 Steine) Mahjong de Taiwán (16 fichas) Taiwan 16-Tile Mahjong — classic 4-player mahjong with pure SVG tiles, Lv.1–6 AI, exact shanten and defense evaluation, 144-tile Mental Poke",
+  "teen-patti": "teen patti Teen Patti Classic 印度三張牌・炸金花 印度三张牌・炸金花 ティーンパッティ三枚ポーカー 틴파티 3장 포커 Teen Patti Classique Teen Patti Klassik Teen Patti Clásico Teen Patti Classic and Zha Jin Hua — free casual 2–6 player 3-card poker featuring Blind vs Seen betting, Indian Teen Patti and Chinese Zha ",
+  "ten-and-half": "ten and half Ten and a Half Classic 十點半 十点半 十点半 (テン・アンド・ハーフ) 텐 앤 하프 (십점반) Dix et Demi Classique Zehneinhalb Klassik Diez y Medio Clásico Ten and a Half Classic (十點半) — free casual 1–4 seat Taiwan New Year card game vs banker (fixed or rotating!) with exact finite-shoe DP EV en",
+  "text-diff": "text diff Text Diff 字句抓漏 字句比对 文章比較 텍스트 비교 Comparer des textes Textvergleich Comparar textos 字句抓漏（text-diff）— 專為非工程師設計的純本機、零上傳中文合約與文件差異比對工具，紅綠螢光標出字句增刪，自動抽出金額、日期與百分比異動。",
+  "tractor": "tractor Tractor 80-Points 升級拖拉機 升级拖拉机 トラクター80分 트랙터 80점 Tracteur 80 Points Traktor 80 Punkte Tractor 80 Puntos Tractor 80-Points (Shengji / Tuolaji) — Classic 4-player double-deck 108-card 2v2 partnership trick-taking game with trump bidding, burying ",
+  "tripeaks-solitaire": "tripeaks solitaire TriPeaks Solitaire Classic 三峰接龍 三峰接龙 トライピークス 트라이픽스 솔리테어 TriPeaks Solitaire TriPeaks-Solitär Solitario TriPeaks TriPeaks Solitaire Classic — clear all three peaks by chaining cards ±1 rank (with A↔K wrap). Guaranteed winning deals, daily QR race, Open ",
+  "twenty-four": "twenty four 24 Point Card Game 二十四點 二十四点 24ゲーム（トランプ計算） 24점 카드 게임 Jeu des 24 Points 24-Punkte-Kartenspiel Juego del 24 24 Point Card Game — combine 4 playing cards with + − × ÷ to make 24 using exact rational fraction math. Lv.1–6 grading and VS AI timed race",
+  "ultimate-ttt": "ultimate ttt Ultimate Tic-Tac-Toe 終極井字棋 终极井字棋 スーパー○×ゲーム 얼티밋 틱택토 Morpion ultime Ultimatives Tic-Tac-Toe Tres en raya definitivo Ultimate Tic-Tac-Toe — a calm, offline 9×9 nested Tic-Tac-Toe game with 6-level Bitboard PVS AI, move evaluation, classic study, endgame set",
+  "wind-chime": "wind chime Iron Wind Chime 鐵風鈴短冊 铁风铃短册 鉄風鈴と短冊 철 풍경 Carillon de fer Eisen-Windspiel Campana de viento beta 試作 Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings."
 };
 
 function matchesSearch(fields, query) {
@@ -261,6 +314,7 @@ function copyButton(entry) {
 }
 
 
+const BETA_SLUGS = new Set(["align-dial","angle-bench","atelier-notes","balance-beam","beam-daily","bingo-cage","blackbox-bomb","blind-arrow","blind-tempo","blind-ten","block-zen","brain-pulse","breath-halo","brim-drop","camera-lucida","cart-split","change-tray","chess-clock","daifugo","daily-cut","delay-mirror","desk-stand","dictation-box","doodle-relay","door-note","dot-year","emboss-label","face-to-face","film-carousel","finish-together","flash-deck","flip-score","freeze-glass","handsfree-log","high-low-stage","iching-coins","ink-stone","jp-rent-audit","jp-rirekisho","jp-taikyo-check","labor-receipt","letter-shards","life-dial","list-match","lock-check","make-ten","mask-study","mental-bullets","music-strip","nature-heuristics","net-fold","off-duty-slip","offline-answering","one-stroke","one-verse","owe-you-one","pan-scale","pdf-forge","personal-color","pitch-snipe","pixel-peel","pocket-kalimba","pocket-omr","pocket-radio","pocket-tape","prism-letter","pulse-read","ray-mirror","reframe-ask","rent-power","resume-craft","sand-frame","sand-glass","sand-sort","schulte-chain","screen-check","screen-ruler","screw-mat","secret-scale","serendipity-log","snap-urgency","sos-card","spot-report","stage-buzzer","stand-up-crowd","still-here","swatch-fan","table-mines","teleprompter","tilt-charades","time-dial","tone-wheel","trip-tax","volvelle","voxel-view","warm-cup","wash-label","wind-chime","word-guess-daily","world-words","zh-convert"]);
 const REGIONS = ['JP','US','DE','GB','KR','TW','FR','CA'];
 const REGION_FLAGS = {JP:'🇯🇵',US:'🇺🇸',DE:'🇩🇪',GB:'🇬🇧',KR:'🇰🇷',TW:'🇹🇼',FR:'🇫🇷',CA:'🇨🇦'};
 const REGION_NAMES = {
@@ -381,7 +435,7 @@ view.setItems(entries.map((entry,i) => {
   return {row,star,id,region,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
   if (activeRegion && item.region !== activeRegion) return false;
-  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, group, searchTerms[item.id],
+  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, BETA_SLUGS.has(item.id) ? 'beta' : '', group, searchTerms[item.id],
     item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
     item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
@@ -446,6 +500,18 @@ function translate() {
         strong.append(badge);
       }
       badge.textContent = region;
+    }
+    const slug = new URL(entry.href).pathname.split('/')[1];
+    if (BETA_SLUGS.has(slug)) {
+      const strong = entry.querySelector('strong');
+      let beta = strong.querySelector('.beta-badge');
+      if (!beta) {
+        beta = document.createElement('span');
+        beta.className = 'beta-badge';
+        beta.setAttribute('dir', 'ltr');
+        strong.append(beta);
+      }
+      beta.textContent = 'Beta';
     }
   }
   syncRegionUI();

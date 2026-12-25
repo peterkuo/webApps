@@ -248,3 +248,5 @@ dialog .info{margin-bottom:8px}
 .region-pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
 .region-pill small{opacity:.78;font-size:.86em;font-variant-numeric:tabular-nums}
 .listing.region-deprioritized{order:2;opacity:.88}
+
+.beta-badge{display:inline-block;margin-inline-start:6px;padding:1px 6px;border-radius:999px;font-size:.68em;font-weight:600;letter-spacing:.03em;vertical-align:middle;background:#f4efe6;color:#7a5a26;border:1px solid #e1d4be}

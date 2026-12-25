@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4eae3"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#ebd8cb" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#f4eae3" stroke="#ebd8cb" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#b44d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v14H5z M9 9h.1 M15 9h.1 M12 12h.1 M9 15h.1 M15 15h.1"/></g>
+  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Teen Patti Classic and Zha Jin Hua — free casual 2–6 player 3-card poker featuring Blind vs Seen betting, Indian Teen Patti and Chinese Zha Jin Hua dual schools, 2-3-5 beats Trail, Muflis lowball, AK47 wildcards, 22,100-hand odds matrix, Lv.1–6 AI, 10...</text>
+  <text x="248" y="216" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Teen Patti Classic</text>
+  <text x="96" y="308" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">印度三張牌・炸金花</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Teen Patti Classic and Zha Jin Hua — free casual 2–6 player 3-card poker</text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="#f4eae3"/>
+    <text x="28" y="45" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+  </g>
+</svg>

@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 212 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 265 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -238,6 +238,59 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Pitch Snipe](https://peterkuo.github.io/pitch-snipe/) | [pitch-snipe](https://github.com/peterkuo/pitch-snipe) |
 | [PocketOMR](https://peterkuo.github.io/pocket-omr/) | [pocket-omr](https://github.com/peterkuo/pocket-omr) |
 | [Pyramid Solitaire Classic](https://peterkuo.github.io/pyramid-solitaire/) | [pyramid-solitaire](https://github.com/peterkuo/pyramid-solitaire) |
+| [Beam Daily](https://peterkuo.github.io/beam-daily/) | [beam-daily](https://github.com/peterkuo/beam-daily) |
+| [Blackjack](https://peterkuo.github.io/blackjack/) | [blackjack](https://github.com/peterkuo/blackjack) |
+| [Contract Bridge](https://peterkuo.github.io/bridge/) | [bridge](https://github.com/peterkuo/bridge) |
+| [BRIM — Water Tension Game](https://peterkuo.github.io/brim-drop/) | [brim-drop](https://github.com/peterkuo/brim-drop) |
+| [Code Defuse](https://peterkuo.github.io/code-defuse/) | [code-defuse](https://github.com/peterkuo/code-defuse) |
+| [Color Wild Cards](https://peterkuo.github.io/color-wild/) | [color-wild](https://github.com/peterkuo/color-wild) |
+| [Crazy Eights Classic](https://peterkuo.github.io/crazy-eights/) | [crazy-eights](https://github.com/peterkuo/crazy-eights) |
+| [Cribbage Classic](https://peterkuo.github.io/cribbage/) | [cribbage](https://github.com/peterkuo/cribbage) |
+| [Doc Camera](https://peterkuo.github.io/doc-cam/) | [doc-cam](https://github.com/peterkuo/doc-cam) |
+| [Doodle Relay — 10-Stroke Drawing Game](https://peterkuo.github.io/doodle-relay/) | [doodle-relay](https://github.com/peterkuo/doodle-relay) |
+| [Door Note](https://peterkuo.github.io/door-note/) | [door-note](https://github.com/peterkuo/door-note) |
+| [Dou Dizhu Classic](https://peterkuo.github.io/dou-dizhu/) | [dou-dizhu](https://github.com/peterkuo/dou-dizhu) |
+| [ECHO RING](https://peterkuo.github.io/echo-ring/) | [echo-ring](https://github.com/peterkuo/echo-ring) |
+| [Euchre Classic](https://peterkuo.github.io/euchre/) | [euchre](https://github.com/peterkuo/euchre) |
+| [FOLD CLAP — Paper Fold Puzzle](https://peterkuo.github.io/fold-clap/) | [fold-clap](https://github.com/peterkuo/fold-clap) |
+| [FreeCell Solitaire](https://peterkuo.github.io/freecell/) | [freecell](https://github.com/peterkuo/freecell) |
+| [Gin Rummy Classic](https://peterkuo.github.io/gin-rummy/) | [gin-rummy](https://github.com/peterkuo/gin-rummy) |
+| [Hearts Classic](https://peterkuo.github.io/hearts/) | [hearts](https://github.com/peterkuo/hearts) |
+| [Hex](https://peterkuo.github.io/hex/) | [hex](https://github.com/peterkuo/hex) |
+| [Hex Master](https://peterkuo.github.io/hex-master/) | [hex-master](https://github.com/peterkuo/hex-master) |
+| [Hot Word](https://peterkuo.github.io/hot-word/) | [hot-word](https://github.com/peterkuo/hot-word) |
+| [Ink Stone](https://peterkuo.github.io/ink-stone/) | [ink-stone](https://github.com/peterkuo/ink-stone) |
+| [Last Sliver](https://peterkuo.github.io/last-sliver/) | [last-sliver](https://github.com/peterkuo/last-sliver) |
+| [Guobiao Mahjong (MCR 81-Fan)](https://peterkuo.github.io/mcr-mahjong/) | [mcr-mahjong](https://github.com/peterkuo/mcr-mahjong) |
+| [Music Strip](https://peterkuo.github.io/music-strip/) | [music-strip](https://github.com/peterkuo/music-strip) |
+| [Ninety-Nine Card Game](https://peterkuo.github.io/ninety-nine/) | [ninety-nine](https://github.com/peterkuo/ninety-nine) |
+| [Omaha Poker](https://peterkuo.github.io/omaha/) | [omaha](https://github.com/peterkuo/omaha) |
+| [Orbit Golf](https://peterkuo.github.io/orbit-golf/) | [orbit-golf](https://github.com/peterkuo/orbit-golf) |
+| [Owe You One](https://peterkuo.github.io/owe-you-one/) | [owe-you-one](https://github.com/peterkuo/owe-you-one) |
+| [Quarto · 4×4 Strategy](https://peterkuo.github.io/quarto/) | [quarto](https://github.com/peterkuo/quarto) |
+| [Quick Quote](https://peterkuo.github.io/quick-quote/) | [quick-quote](https://github.com/peterkuo/quick-quote) |
+| [Japanese Riichi Mahjong](https://peterkuo.github.io/riichi-mahjong/) | [riichi-mahjong](https://github.com/peterkuo/riichi-mahjong) |
+| [Rummy 500 Classic](https://peterkuo.github.io/rummy-500/) | [rummy-500](https://github.com/peterkuo/rummy-500) |
+| [Secret Ballot](https://peterkuo.github.io/secret-ballot/) | [secret-ballot](https://github.com/peterkuo/secret-ballot) |
+| [Sevens Classic](https://peterkuo.github.io/sevens/) | [sevens](https://github.com/peterkuo/sevens) |
+| [Shogi Master](https://peterkuo.github.io/shogi-master/) | [shogi-master](https://github.com/peterkuo/shogi-master) |
+| [Sichuan Bloody Battle Mahjong](https://peterkuo.github.io/sichuan-mahjong/) | [sichuan-mahjong](https://github.com/peterkuo/sichuan-mahjong) |
+| [Skat Classic](https://peterkuo.github.io/skat/) | [skat](https://github.com/peterkuo/skat) |
+| [Klondike Solitaire](https://peterkuo.github.io/solitaire/) | [solitaire](https://github.com/peterkuo/solitaire) |
+| [Emergency and Home Card](https://peterkuo.github.io/sos-card/) | [sos-card](https://github.com/peterkuo/sos-card) |
+| [Spades Classic](https://peterkuo.github.io/spades/) | [spades](https://github.com/peterkuo/spades) |
+| [Spider Solitaire Classic](https://peterkuo.github.io/spider-solitaire/) | [spider-solitaire](https://github.com/peterkuo/spider-solitaire) |
+| [Split Clash](https://peterkuo.github.io/split-clash/) | [split-clash](https://github.com/peterkuo/split-clash) |
+| [Stratego · Tactical Board Game](https://peterkuo.github.io/stratego/) | [stratego](https://github.com/peterkuo/stratego) |
+| [Taiwan 16-Tile Mahjong](https://peterkuo.github.io/taiwan-mahjong/) | [taiwan-mahjong](https://github.com/peterkuo/taiwan-mahjong) |
+| [Teen Patti Classic](https://peterkuo.github.io/teen-patti/) | [teen-patti](https://github.com/peterkuo/teen-patti) |
+| [Ten and a Half Classic](https://peterkuo.github.io/ten-and-half/) | [ten-and-half](https://github.com/peterkuo/ten-and-half) |
+| [Text Diff](https://peterkuo.github.io/text-diff/) | [text-diff](https://github.com/peterkuo/text-diff) |
+| [Tractor 80-Points](https://peterkuo.github.io/tractor/) | [tractor](https://github.com/peterkuo/tractor) |
+| [TriPeaks Solitaire Classic](https://peterkuo.github.io/tripeaks-solitaire/) | [tripeaks-solitaire](https://github.com/peterkuo/tripeaks-solitaire) |
+| [24 Point Card Game](https://peterkuo.github.io/twenty-four/) | [twenty-four](https://github.com/peterkuo/twenty-four) |
+| [Ultimate Tic-Tac-Toe](https://peterkuo.github.io/ultimate-ttt/) | [ultimate-ttt](https://github.com/peterkuo/ultimate-ttt) |
+| [Iron Wind Chime](https://peterkuo.github.io/wind-chime/) | [wind-chime](https://github.com/peterkuo/wind-chime) |
 
 ## Development
 
