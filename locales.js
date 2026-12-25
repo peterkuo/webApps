@@ -129,7 +129,9 @@ const messages = {
     "heroTagline": "Little tools. Better everyday life.",
     "heroMeta": "No install · Ad-free · Open source · Free · Downloadable for offline use",
     "twoPlayer": "Two-player games",
-    "heroSpirit": "Crafted with Thought + Time + Token."
+    "heroSpirit": "Crafted with Thought + Time + Token.",
+    "app38": "Stage Draw",
+    "summary38": "Paste a list and draw winners offline on a big screen with no repeats and absentee redraw."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -259,7 +261,9 @@ const messages = {
     "heroTagline": "讓生活更方便的免費小工具",
     "heroMeta": "免安裝 無廣告 開源 免費 可自行下載離線使用",
     "twoPlayer": "兩人對戰",
-    "heroSpirit": "以 Thought + Time + Token 打造"
+    "heroSpirit": "以 Thought + Time + Token 打造",
+    "app38": "舞台抽獎",
+    "summary38": "貼上名單即抽，大螢幕離線不重複，支援缺席補抽。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -389,7 +393,9 @@ const messages = {
     "heroTagline": "让生活更方便的免费小工具",
     "heroMeta": "免安装 无广告 开源 免费 可自行下载离线使用",
     "twoPlayer": "双人对战",
-    "heroSpirit": "以 Thought + Time + Token 打造"
+    "heroSpirit": "以 Thought + Time + Token 打造",
+    "app38": "舞台抽奖",
+    "summary38": "粘贴名单即抽，大屏离线不重复，支持缺席补抽。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -519,7 +525,9 @@ const messages = {
     "heroTagline": "毎日の暮らしをちょっと便利にする無料ツール。",
     "heroMeta": "インストール不要・広告なし・オープンソース・無料・ダウンロードしてオフライン利用可",
     "twoPlayer": "2人対戦",
-    "heroSpirit": "Thought + Time + Token で丁寧に作られています。"
+    "heroSpirit": "Thought + Time + Token で丁寧に作られています。",
+    "app38": "ステージ抽選",
+    "summary38": "名簿を貼るだけで大画面・オフライン抽選。重複なし・欠席時の再抽選に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -649,7 +657,9 @@ const messages = {
     "heroTagline": "일상을 더 편하게 만드는 무료 미니 도구.",
     "heroMeta": "설치 불필요 · 광고 없음 · 오픈 소스 · 무료 · 다운로드하여 오프라인 사용 가능",
     "twoPlayer": "2인 대전",
-    "heroSpirit": "Thought + Time + Token으로 정성껏 만듭니다."
+    "heroSpirit": "Thought + Time + Token으로 정성껏 만듭니다.",
+    "app38": "무대 추첨기",
+    "summary38": "명단을 붙여넣고 오프라인 큰 화면에서 중복 없이 추첨하며 결석 시 재추첨을 지원합니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -779,7 +789,9 @@ const messages = {
     "heroTagline": "Pequeñas herramientas para una vida cotidiana mejor.",
     "heroMeta": "Sin instalación · Sin anuncios · Código abierto · Gratis · Descargable para usar sin conexión",
     "twoPlayer": "Juegos para 2 jugadores",
-    "heroSpirit": "Hecho con Thought + Time + Token."
+    "heroSpirit": "Hecho con Thought + Time + Token.",
+    "app38": "Sorteo de escenario",
+    "summary38": "Pega una lista y sortea sin conexión en pantalla grande, sin repeticiones y con re-sorteo por ausencia."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -909,7 +921,9 @@ const messages = {
     "heroTagline": "Pequenas ferramentas para facilitar o seu dia a dia.",
     "heroMeta": "Sem instalação · Sem anúncios · Código aberto · Grátis · Baixável para uso offline",
     "twoPlayer": "Jogos para 2 jogadores",
-    "heroSpirit": "Feito com Thought + Time + Token."
+    "heroSpirit": "Feito com Thought + Time + Token.",
+    "app38": "Sorteio de palco",
+    "summary38": "Cole uma lista e sorteie offline em tela grande, sem repetições e com novo sorteio por ausência."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1039,7 +1053,9 @@ const messages = {
     "heroTagline": "Petits outils gratuits pour simplifier le quotidien.",
     "heroMeta": "Sans installation · Sans publicité · Open source · Gratuit · Téléchargeable hors ligne",
     "twoPlayer": "Jeux à 2 joueurs",
-    "heroSpirit": "Façonné avec Thought + Time + Token."
+    "heroSpirit": "Façonné avec Thought + Time + Token.",
+    "app38": "Tirage sur scène",
+    "summary38": "Collez une liste et tirez au sort hors ligne sur grand écran, sans doublon et avec tirage de remplacement."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1169,7 +1185,9 @@ const messages = {
     "heroTagline": "Kleine kostenlose Tools für einen leichteren Alltag.",
     "heroMeta": "Ohne Installation · Werbefrei · Open Source · Kostenlos · Für Offline-Nutzung herunterladbar",
     "twoPlayer": "Spiele für 2 Personen",
-    "heroSpirit": "Entwickelt mit Thought + Time + Token."
+    "heroSpirit": "Entwickelt mit Thought + Time + Token.",
+    "app38": "Bühnenauslosung",
+    "summary38": "Liste einfügen und offline auf großer Leinwand ohne Wiederholungen und mit Nachziehung auslosen."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1299,7 +1317,9 @@ const messages = {
     "heroTagline": "Piccoli strumenti gratuiti per migliorare la vita di tutti i giorni.",
     "heroMeta": "Senza installazione · Senza pubblicità · Open source · Gratis · Scaricabile per l’uso offline",
     "twoPlayer": "Giochi per 2 giocatori",
-    "heroSpirit": "Creato con Thought + Time + Token."
+    "heroSpirit": "Creato con Thought + Time + Token.",
+    "app38": "Estrazione da palco",
+    "summary38": "Incolla una lista ed estrai offline su grande schermo, senza ripetizioni e con riestrazione in caso di assenza."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1429,7 +1449,9 @@ const messages = {
     "heroTagline": "Небольшие бесплатные инструменты для удобной повседневной жизни.",
     "heroMeta": "Без установки · Без рекламы · Открытый код · Бесплатно · Можно скачать для работы офлайн",
     "twoPlayer": "Игры для двоих",
-    "heroSpirit": "Создано с Thought + Time + Token."
+    "heroSpirit": "Создано с Thought + Time + Token.",
+    "app38": "Розыгрыш на сцене",
+    "summary38": "Вставьте список и проводите розыгрыш офлайн на большом экране без повторов и с перевыбором при неявке."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1559,7 +1581,9 @@ const messages = {
     "heroTagline": "Günlük hayatı kolaylaştıran ücretsiz küçük araçlar.",
     "heroMeta": "Kurulum yok · Reklamsız · Açık kaynak · Ücretsiz · Çevrimdışı kullanım için indirilebilir",
     "twoPlayer": "2 kişilik oyunlar",
-    "heroSpirit": "Thought + Time + Token ile özenle yapıldı."
+    "heroSpirit": "Thought + Time + Token ile özenle yapıldı.",
+    "app38": "Sahne Çekilişi",
+    "summary38": "Listeyi yapıştırın, büyük ekranda çevrimdışı, tekrarsız ve gelmeyen için yeniden çekilişle kurayı çekin."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1689,7 +1713,9 @@ const messages = {
     "heroTagline": "أدوات صغيرة مجانية لحياة يومية أسهل.",
     "heroMeta": "دون تثبيت · بلا إعلانات · مفتوح المصدر · مجاني · قابل للتنزيل للاستخدام دون إنترنت",
     "twoPlayer": "ألعاب للاعبين",
-    "heroSpirit": "صُنع بعناية عبر Thought + Time + Token."
+    "heroSpirit": "صُنع بعناية عبر Thought + Time + Token.",
+    "app38": "سحب على المسرح",
+    "summary38": "الصق القائمة واسحب الأسماء دون إنترنت على شاشة كبيرة دون تكرار مع إعادة السحب عند الغياب."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1819,7 +1845,9 @@ const messages = {
     "heroTagline": "रोज़मर्रा की ज़िंदगी आसान बनाने वाले मुफ़्त छोटे टूल।",
     "heroMeta": "बिना इंस्टॉल · विज्ञापन-मुक्त · ओपन सोर्स · निःशुल्क · ऑफ़लाइन उपयोग के लिए डाउनलोड करें",
     "twoPlayer": "दो खिलाड़ियों के खेल",
-    "heroSpirit": "Thought + Time + Token के साथ तैयार।"
+    "heroSpirit": "Thought + Time + Token के साथ तैयार।",
+    "app38": "मंच लकी ड्रॉ",
+    "summary38": "सूची चिपकाएँ और बड़ी स्क्रीन पर ऑफ़लाइन, बिना दोहराव व अनुपस्थिति पर पुनः ड्रॉ के साथ विजेता चुनें।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1949,7 +1977,9 @@ const messages = {
     "heroTagline": "দৈনন্দিন জীবন সহজ করার বিনামূল্যের ছোট টুল।",
     "heroMeta": "ইনস্টল ছাড়াই · বিজ্ঞাপনমুক্ত · ওপেন সোর্স · বিনামূল্যে · অফলাইনে ব্যবহারের জন্য ডাউনলোডযোগ্য",
     "twoPlayer": "দুই খেলোয়াড়ের খেলা",
-    "heroSpirit": "Thought + Time + Token দিয়ে তৈরি।"
+    "heroSpirit": "Thought + Time + Token দিয়ে তৈরি।",
+    "app38": "মঞ্চ লটারি ড্র",
+    "summary38": "তালিকা পেস্ট করে বড় পর্দায় অফলাইনে পুনরাবৃত্তি ছাড়া ও অনুপস্থিতিতে পুনরায় ড্র-সহ বিজয়ী নির্বাচন করুন।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2079,7 +2109,9 @@ const messages = {
     "heroTagline": "Alat kecil gratis untuk keseharian yang lebih mudah.",
     "heroMeta": "Tanpa instal · Bebas iklan · Sumber terbuka · Gratis · Bisa diunduh untuk penggunaan offline",
     "twoPlayer": "Permainan 2 pemain",
-    "heroSpirit": "Dibuat dengan Thought + Time + Token."
+    "heroSpirit": "Dibuat dengan Thought + Time + Token.",
+    "app38": "Undian Panggung",
+    "summary38": "Tempel daftar lalu undi offline di layar besar tanpa duplikat dan dengan undian ulang jika tidak hadir."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2209,7 +2241,9 @@ const messages = {
     "heroTagline": "Công cụ nhỏ miễn phí giúp cuộc sống hằng ngày tiện hơn.",
     "heroMeta": "Không cần cài đặt · Không quảng cáo · Mã nguồn mở · Miễn phí · Tải về dùng ngoại tuyến",
     "twoPlayer": "Trò chơi 2 người",
-    "heroSpirit": "Được tạo nên từ Thought + Time + Token."
+    "heroSpirit": "Được tạo nên từ Thought + Time + Token.",
+    "app38": "Bốc thăm sân khấu",
+    "summary38": "Dán danh sách và bốc thăm ngoại tuyến trên màn hình lớn, không trùng lặp và bốc lại khi vắng mặt."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2339,7 +2373,9 @@ const messages = {
     "heroTagline": "เครื่องมือเล็กๆ ฟรี ที่ช่วยให้ชีวิตประจำวันสะดวกขึ้น",
     "heroMeta": "ไม่ต้องติดตั้ง · ไม่มีโฆษณา · โอเพนซอร์ส · ฟรี · ดาวน์โหลดใช้แบบออฟไลน์ได้",
     "twoPlayer": "เกมเล่น 2 คน",
-    "heroSpirit": "สร้างสรรค์ด้วย Thought + Time + Token"
+    "heroSpirit": "สร้างสรรค์ด้วย Thought + Time + Token",
+    "app38": "จับฉลากบนเวที",
+    "summary38": "วางรายชื่อแล้วจับฉลากออฟไลน์บนจอใหญ่ ไม่ซ้ำชื่อ และจับใหม่ได้เมื่อผู้โชคดีไม่อยู่"
   }
 };
 

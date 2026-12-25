@@ -1218,6 +1218,38 @@ export const SHOWCASE = {
       keywords: '免費海戰棋, 離線擊沉戰艦, Battleship 網頁版, 雙人海戰棋, TaiOne',
       faq: ['沒有網路可以玩海戰棋嗎？', '可以！加到主畫面或下載離線 HTML 檔，隨時都能離線挑戰 6 級 AI 艦隊。']
     }
+  },
+  'stage-draw': {
+    en: {
+      headline: 'Zero-ad, fully offline big-screen raffle drawer — paste a list and draw immediately (Beta).',
+      problem: [
+        ['Party or classroom raffle sites are cluttered with ads, popups, and account walls', 'Paste your list and run a clean projector-ready draw with zero ads or login'],
+        ['Privacy worries about uploading participant names to random web servers', 'Everything stays 100% in your local browser storage with downloadable offline HTML']
+      ],
+      highlights: [
+        'Acrylic raffle box metaphor: drawn names are removed automatically with no repeats',
+        'One-tap absentee redraw keeps a strikethrough record for full transparency',
+        'Batch draw (1/2/3/5), optional prize label, Dark Stage mode, and Ctrl+S offline single file'
+      ],
+      scenarios: ['Year-end parties, team dinners, and gift exchanges', 'Classroom, workshop, and meetup prize draws', 'Offline venue projection with zero internet dependency'],
+      keywords: 'free stage raffle draw, lucky draw web app, offline name picker, projector raffle, TaiOne',
+      faq: ['Are participant names uploaded anywhere?', 'Never. Participant lists and draw history stay strictly in your browser’s local storage.']
+    },
+    'zh-TW': {
+      headline: '零廣告、純離線的大螢幕投影抽獎器——貼上名單立即開抽，絕不重複（Beta）。',
+      problem: [
+        ['尾牙、班會或活動現場開抽獎網頁，卻滿屏廣告、彈窗或要求註冊登入', '貼上名單秒變乾淨投影舞台，零廣告、免帳號、不抖動版面'],
+        ['擔心參與者姓名個資被上傳到不明伺服器', '名單與紀錄 100% 留在本機瀏覽器，支援下載單一離線 HTML 檔斷網照抽']
+      ],
+      highlights: [
+        '壓克力摸彩箱概念：已抽出名單自動移出，即時顯示剩餘人數與進度',
+        '缺席補抽保留原劃線紀錄且不放回籤箱，現場公信力一目了然',
+        '支援單抽／連抽（1/2/3/5 位）、選填獎項、深色舞台模式與空白鍵抽獎'
+      ],
+      scenarios: ['公司尾牙、春酒、交換禮物大螢幕現場抽獎', '學校班會、講座、社團活動點名與抽獎', '沒有 Wi-Fi 或不方便連網的場地離線投影'],
+      keywords: '大螢幕抽獎, 尾牙抽獎器, 免費無廣告抽獎, 離線隨機抽籤, 補抽, TaiOne',
+      faq: ['參與者名單會被上傳到網路嗎？', '完全不會！所有名單與中獎紀錄都只存在你目前瀏覽器的本機儲存空間，不會上傳任何資料。']
+    }
   }
 };
 
