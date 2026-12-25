@@ -6,7 +6,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { runInNewContext } from 'node:vm';
-import { CATEGORY_LABELS, SHOWCASE } from './showcase-data.mjs';
+import { AUTHOR_PICKS, CATEGORY_LABELS, SHOWCASE } from './showcase-data.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
@@ -195,6 +195,24 @@ h2{font-size:clamp(1.28rem,2.6vw,1.65rem);letter-spacing:-.02em;margin:0 0 16px}
 .rel span{display:block;font-size:.88rem;color:var(--muted)}
 .cat-group{margin:26px 0}
 .cat-group h2{font-size:1.2rem;margin-bottom:12px;color:var(--accent)}
+.picks-box{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 24px;margin:22px 0 26px}
+.picks-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.picks-head h2{margin:0;font-size:1.3rem}
+.picks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.pick-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.pick-card strong{display:block;font-size:1.05rem;margin-bottom:4px}
+.pick-card p{margin:0;font-size:.9rem;color:var(--muted)}
+.pick-actions{display:flex;gap:10px;flex-wrap:wrap;font-size:.86rem;font-weight:700}
+.pick-actions a{text-decoration:none;padding:6px 11px;border-radius:10px}
+.pick-open{background:var(--accent);color:#fff}
+@media(prefers-color-scheme:dark){.pick-open{color:#0d1a16}}
+.pick-more{border:1px solid var(--line);background:var(--paper)}
+.pick-more:hover{border-color:var(--accent);color:var(--accent)}
+.board-banner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:20px 0 28px;text-decoration:none}
+.board-banner:hover{border-color:var(--accent)}
+.board-banner h2{margin:0 0 4px;font-size:1.28rem}
+.board-banner p{margin:0;color:var(--muted);font-size:.95rem}
+.badge-master{display:inline-block;font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--accent);margin-inline-start:6px;vertical-align:middle}
 footer{border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:.9rem}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 .foot a{text-decoration:underline;text-underline-offset:4px}
@@ -302,6 +320,7 @@ function buildAppPage(app, lang, allApps) {
       </a>
       <nav class="nav-links" aria-label="${isZh ? '導覽' : 'Navigation'}">
         <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>
+        <a href="${isZh ? `${SITE}about/zh-tw/board-games/` : `${SITE}about/board-games/`}">♟ ${isZh ? '離線棋院' : 'Board & Chess'}</a>
         <a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '所有介紹頁' : 'All guides'}</a>
         <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
       </nav>
@@ -400,6 +419,18 @@ function buildHubPage(lang, allApps, directoryGroups) {
     : `Explore all ${allApps.length} free, ad-free, open-source browser tools by TaiOne. Read what each tool solves, try it instantly, or download offline HTML.`;
 
   const bySlug = new Map(allApps.map(a => [a.slug, a]));
+  const picksHtml = AUTHOR_PICKS.map(p => {
+    const a = bySlug.get(p.slug);
+    if (!a) return '';
+    const hrefGuide = isZh ? `${SITE}about/zh-tw/${a.slug}/` : `${SITE}about/${a.slug}/`;
+    const hrefLive = `${ORIGIN}${a.slug}/?lang=${lang}`;
+    return `<div class="pick-card"><div><strong>${esc(isZh ? a.nameZh : a.nameEn)}</strong><p>${esc(p[lang])}</p></div><div class="pick-actions"><a class="pick-open" href="${hrefLive}">▶ ${isZh ? '立即開啟' : 'Open'}</a><a class="pick-more" href="${hrefGuide}">${isZh ? '看介紹' : 'Guide'}</a></div></div>`;
+  }).filter(Boolean).join('');
+
+  const boardApps = allApps.filter(a => a.cat === 'twoPlayer');
+  const masterCount = boardApps.filter(a => a.slug.endsWith('-master')).length;
+  const boardHref = isZh ? `${SITE}about/zh-tw/board-games/` : `${SITE}about/board-games/`;
+
   const sections = Object.entries(directoryGroups)
     .map(([cat, slugs]) => {
       const list = slugs.map(s => bySlug.get(s)).filter(Boolean);
@@ -447,6 +478,7 @@ function buildHubPage(lang, allApps, directoryGroups) {
       <a class="brand" href="${SITE}?lang=${lang}">TaiOne · webApps</a>
       <nav class="nav-links">
         <a href="${SITE}?lang=${lang}">${isZh ? '快速工具清單' : 'Quick directory'}</a>
+        <a href="${boardHref}">♟ ${isZh ? '離線棋院' : 'Board & Chess'}</a>
         <a href="${ORIGIN}">${isZh ? 'BlinkView 與所有專案' : 'BlinkView & Home'}</a>
         <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
       </nav>
@@ -456,12 +488,122 @@ function buildHubPage(lang, allApps, directoryGroups) {
     <p class="eyebrow">TAIONE · ${allApps.length} ${isZh ? '款免費工具' : 'FREE WEB APPS'}</p>
     <h1>${isZh ? '每一款小工具，都為了一個真實的日常痛點而生' : 'Every little tool built to solve one real everyday problem'}</h1>
     <p class="lead">${isZh ? '免安裝 無廣告 開源 免費 可自行下載離線使用。點選任一款工具查看特色介紹、使用情境與離線單檔下載。' : 'No install · Ad-free · Open source · Free · Downloadable for offline use. Pick any tool to see what it solves and try it instantly.'}</p>
+    <section class="picks-box" aria-labelledby="picks-title">
+      <div class="picks-head">
+        <h2 id="picks-title">★ ${isZh ? '作者精選推薦（TaiOne’s Picks）' : 'TaiOne’s Picks — Start Here'}</h2>
+        <span style="font-size:.88rem;color:var(--muted)">${isZh ? '第一次來？先玩這 7 款最代表性的作品' : 'New here? Try these 7 favorites first'}</span>
+      </div>
+      <div class="picks-grid">${picksHtml}</div>
+    </section>
+    <a class="board-banner" href="${boardHref}">
+      <div>
+        <h2>♟ ${isZh ? `TaiOne 離線棋院（共 ${boardApps.length} 款棋類與對決）` : `TaiOne Offline Board & Chess Hall (${boardApps.length} games)`}</h2>
+        <p>${isZh ? `包含 ${masterCount} 款世界冠軍級 WASM/NNUE 特級大師引擎與多款經典桌遊，支援名局打譜、擺殘局與 QR P2P 對戰。` : `Includes ${masterCount} world-champion WASM/NNUE grandmaster engines plus classic board duels — 100% offline and ad-free.`}</p>
+      </div>
+      <span class="btn btn-primary">${isZh ? '進入離線棋院 →' : 'Explore Board Hall →'}</span>
+    </a>
     ${sections}
   </main>
   <footer>
     <div class="wrap foot">
       <span>© 2026 TaiOne · Taiwan</span>
       <span><a href="${SITE}?lang=${lang}">${isZh ? '返回工具目錄' : 'Back to directory'}</a> · <a href="${ORIGIN}">peterkuo.github.io</a></span>
+    </div>
+  </footer>
+</body>
+</html>
+`;
+}
+
+function buildBoardHallPage(lang, allApps) {
+  const isZh = lang === 'zh-TW';
+  const enUrl = `${SITE}about/board-games/`;
+  const zhUrl = `${SITE}about/zh-tw/board-games/`;
+  const canonical = isZh ? zhUrl : enUrl;
+  const altUrl = isZh ? enUrl : zhUrl;
+  const baseToAbout = isZh ? '../../' : '../';
+  const boardApps = allApps.filter(a => a.cat === 'twoPlayer');
+  const masters = boardApps.filter(a => a.slug.endsWith('-master'));
+  const classics = boardApps.filter(a => !a.slug.endsWith('-master'));
+
+  const title = isZh
+    ? `TaiOne 離線棋院｜${boardApps.length} 款免費無廣告棋類與世界冠軍級 AI 引擎`
+    : `TaiOne Offline Board & Chess Hall — ${boardApps.length} Free Ad-Free Games & Grandmaster AI`;
+  const desc = isZh
+    ? `免費、無廣告、100% 離線的網頁棋院：收錄 ${masters.length} 款 WASM/NNUE 特級大師引擎與 ${classics.length} 款經典棋類對決，支援名局打譜、擺殘局、P2P QR 對戰與單檔下載。`
+    : `Play ${boardApps.length} classic board games and ${masters.length} world-champion WASM/NNUE grandmaster engines 100% offline with zero ads, P2P QR rooms, and standalone HTML downloads.`;
+
+  const renderCard = a => {
+    const guideHref = isZh ? `${SITE}about/zh-tw/${a.slug}/` : `${SITE}about/${a.slug}/`;
+    const liveHref = `${ORIGIN}${a.slug}/?lang=${lang}`;
+    const isMaster = a.slug.endsWith('-master');
+    const badge = isMaster ? `<span class="badge-master">${isZh ? '特級大師引擎' : 'Grandmaster AI'}</span>` : '';
+    return `<div class="pick-card"><div><strong>${esc(isZh ? a.nameZh : a.nameEn)}${badge}</strong><p>${esc(isZh ? a.sumZh : a.sumEn)}</p></div><div class="pick-actions"><a class="pick-open" href="${liveHref}">▶ ${isZh ? '開始下棋' : 'Play now'}</a><a class="pick-more" href="${guideHref}">${isZh ? '查看介紹' : 'Guide'}</a></div></div>`;
+  };
+
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    url: canonical,
+    description: desc,
+    creator: { '@type': 'Person', name: 'TaiOne', url: ORIGIN }
+  };
+
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(desc)}">
+  <meta name="keywords" content="${isZh ? '免費離線象棋, 西洋棋 Stockfish, 五子棋 Rapfi, 黑白棋 Egaroucid, 免費棋類網頁, 無廣告桌遊, TaiOne' : 'free offline chess, Stockfish 19 browser, Pikafish Xiangqi, Egaroucid Othello, Rapfi Gomoku, offline board games, TaiOne'}">
+  <link rel="canonical" href="${canonical}">
+  <link rel="alternate" hreflang="x-default" href="${enUrl}">
+  <link rel="alternate" hreflang="en" href="${enUrl}">
+  <link rel="alternate" hreflang="zh-Hant" href="${zhUrl}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · Offline Board Hall">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(desc)}">
+  <link rel="icon" href="${baseToAbout}../icons/app-192.png">
+  <link rel="stylesheet" href="${baseToAbout}style.css">
+  <script type="application/ld+json">${JSON.stringify(ld)}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">TaiOne · ${isZh ? '離線棋院' : 'Board Hall'}</a>
+      <nav class="nav-links">
+        <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>
+        <a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '所有介紹頁' : 'All guides'}</a>
+        <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" style="padding-top:34px;padding-bottom:44px">
+    <p class="eyebrow">TAIONE BOARD &amp; CHESS HALL · ${boardApps.length} ${isZh ? '款免費棋類' : 'OFFLINE GAMES'}</p>
+    <h1>${isZh ? '把世界冠軍級 AI 棋院，裝進你的瀏覽器與離線檔案' : 'World-champion AI board games — 100% offline in your browser'}</h1>
+    <p class="lead">${isZh ? '統一護眼木紋介面、L1–L6 棋力分級、名局打譜、自由擺殘局、免帳號 QR Code P2P 對戰。免安裝 無廣告 開源 免費 可自行下載離線使用。' : 'Calm wood boards, 6 calibrated AI levels, classic game replay, endgame setup, and account-free QR P2P play. No install · Ad-free · Open source · Free · Downloadable offline HTML.'}</p>
+
+    <section class="cat-group">
+      <h2>🏆 ${isZh ? `特級大師重引擎系列（${masters.length} 款 · WASM / NNUE · GPL-3.0）` : `Grandmaster Engine Series (${masters.length} · WASM / NNUE · GPL-3.0)`}</h2>
+      <p style="color:var(--muted);margin:-6px 0 14px">${isZh ? '對標人類天花板棋力，直接在手機與電腦本地執行神經網路引擎，免伺服器、搭飛機斷網照樣全速覆盤。' : 'Human-ceiling neural engines running locally in WebAssembly — zero server needed, even in airplane mode.'}</p>
+      <div class="picks-grid">${masters.map(renderCard).join('')}</div>
+    </section>
+
+    <section class="cat-group">
+      <h2>♟ ${isZh ? `經典輕量棋類與雙人對決（${classics.length} 款 · MIT 開源）` : `Classic Lightweight Board Games & Duels (${classics.length} · MIT)`}</h2>
+      <p style="color:var(--muted);margin:-6px 0 14px">${isZh ? '檔案極小、一秒開啟，同樣具備 6 級 AI、名局打譜與離線單檔保存。' : 'Ultra-lightweight instant loading with 6 AI tiers, classic studies, and single-file offline export.'}</p>
+      <div class="picks-grid">${classics.map(renderCard).join('')}</div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 TaiOne · Taiwan</span>
+      <span><a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '瀏覽所有工具介紹' : 'All product guides'}</a> · <a href="${SITE}?lang=${lang}">${isZh ? '返回工具目錄' : 'App directory'}</a></span>
     </div>
   </footer>
 </body>
@@ -476,6 +618,8 @@ function buildSitemapXml(allApps) {
     ...langs.map(l => `${SITE}?lang=${l}`),
     `${SITE}about/`,
     `${SITE}about/zh-tw/`,
+    `${SITE}about/board-games/`,
+    `${SITE}about/zh-tw/board-games/`,
     ...allApps.flatMap(a => [`${SITE}about/${a.slug}/`, `${SITE}about/zh-tw/${a.slug}/`]),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`;
@@ -491,6 +635,10 @@ export function buildShowcase() {
   writeFileSync(path.join(aboutDir, 'style.css'), buildStyleCss(), 'utf8');
   writeFileSync(path.join(aboutDir, 'index.html'), buildHubPage('en', apps, directoryGroups), 'utf8');
   writeFileSync(path.join(aboutDir, 'zh-tw', 'index.html'), buildHubPage('zh-TW', apps, directoryGroups), 'utf8');
+  mkdirSync(path.join(aboutDir, 'board-games'), { recursive: true });
+  mkdirSync(path.join(aboutDir, 'zh-tw', 'board-games'), { recursive: true });
+  writeFileSync(path.join(aboutDir, 'board-games', 'index.html'), buildBoardHallPage('en', apps), 'utf8');
+  writeFileSync(path.join(aboutDir, 'zh-tw', 'board-games', 'index.html'), buildBoardHallPage('zh-TW', apps), 'utf8');
 
   for (const app of apps) {
     writeFileSync(path.join(cardsDir, `${app.slug}.svg`), buildCardSvg(app), 'utf8');

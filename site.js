@@ -247,11 +247,14 @@ inspect.onclick = async () => {
     if (!entries.length) return;
     const isZh = () => /^zh-(TW|HK|MO|Hant)/i.test(document.documentElement.lang);
     const guideHref = slug => (isZh() ? './about/zh-tw/' : './about/') + slug + '/';
+    const picksSlugs = ['typing-studio','xiangqi-master','note-paper','mental-math','big-text-board','find-me','dice'];
+    const bySlug = new Map();
     const links = [];
     for (const entry of entries) {
       const m = (entry.getAttribute('href') || '').match(/peterkuo\.github\.io\/([\w-]+)\//);
       if (!m) continue;
       const slug = m[1];
+      bySlug.set(slug, entry);
       const box = entry.closest('.item') || entry.parentElement;
       const actions = box?.querySelector('.actions') || box;
       if (!actions || actions.querySelector('.guide-link')) continue;
@@ -265,12 +268,48 @@ inspect.onclick = async () => {
       actions.append(a);
       links.push([a, slug]);
     }
+
+    // Compact online-only "TaiOne's Picks" + "Board & Chess Hall" bar above search tools.
+    const toolsBar = document.querySelector('.tools');
+    let picksBar, picksLabel, boardBtn, pickPills = [];
+    if (toolsBar && !document.getElementById('authorPicksBar')) {
+      picksBar = document.createElement('section');
+      picksBar.id = 'authorPicksBar';
+      picksBar.style.cssText = 'display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 12px;padding:9px 12px;border-radius:14px;background:rgba(19,105,87,.07);border:1px solid rgba(19,105,87,.18);font-size:13px';
+      picksLabel = document.createElement('strong');
+      picksLabel.style.cssText = 'margin-inline-end:4px;white-space:nowrap';
+      picksBar.append(picksLabel);
+      for (const slug of picksSlugs) {
+        if (!bySlug.has(slug)) continue;
+        const pill = document.createElement('a');
+        pill.style.cssText = 'padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.78);border:1px solid rgba(0,0,0,.12);color:inherit;text-decoration:none;white-space:nowrap;font-weight:600';
+        picksBar.append(pill);
+        pickPills.push([pill, slug]);
+      }
+      boardBtn = document.createElement('a');
+      boardBtn.style.cssText = 'margin-inline-start:auto;padding:4px 11px;border-radius:999px;background:#136957;color:#fff;text-decoration:none;white-space:nowrap;font-weight:700';
+      picksBar.append(boardBtn);
+      toolsBar.before(picksBar);
+    }
+
     function syncLang() {
-      const label = isZh() ? '查看工具介紹頁' : 'Read product guide';
+      const zh = isZh();
+      const lang = document.documentElement.lang || 'en';
+      const label = zh ? '查看工具介紹頁' : 'Read product guide';
       for (const [a, slug] of links) {
         a.href = guideHref(slug);
         a.title = label;
         a.setAttribute('aria-label', label);
+      }
+      if (picksBar) {
+        picksLabel.textContent = zh ? '★ 作者推薦' : '★ TaiOne’s Picks';
+        for (const [pill, slug] of pickPills) {
+          const name = bySlug.get(slug)?.querySelector('strong')?.textContent || slug;
+          pill.textContent = name;
+          pill.href = 'https://peterkuo.github.io/' + slug + '/?lang=' + encodeURIComponent(lang);
+        }
+        boardBtn.textContent = zh ? '♟ 離線棋院 ↗' : '♟ Board Hall ↗';
+        boardBtn.href = zh ? './about/zh-tw/board-games/' : './about/board-games/';
       }
     }
     syncLang();

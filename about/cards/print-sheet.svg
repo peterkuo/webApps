@@ -3,10 +3,10 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#d2e2f0" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#e5eef6" stroke="#d2e2f0" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#2563a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><rect x="7" y="6.5" width="10" height="4.5" rx="1"/><rect x="7" y="13" width="10" height="4.5" rx="1"/></g>
-  <text x="248" y="156" fill="#2563a6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Zero-upload 1:1 A4 &amp;amp; 4×6 layout sheet for ID cards, receipts, and passport photos with watermark and PDF export.</text>
+  <text x="248" y="156" fill="#2563a6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Zero-upload 1:1 A4 and 4×6 layout sheet for ID cards, receipts, and passport photos with watermark and PDF export.</text>
   <text x="248" y="216" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Print Sheet</text>
   <text x="96" y="308" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">影印台紙</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Zero-upload 1:1 A4 &amp; 4×6 layout sheet for ID cards, receipts, and passpo</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Zero-upload 1:1 A4 and 4×6 layout sheet for ID cards, receipts, and pass</text>
   <g transform="translate(96 446)">
     <rect width="1008" height="72" rx="18" fill="#e5eef6"/>
     <text x="28" y="45" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>

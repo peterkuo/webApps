@@ -1605,6 +1605,44 @@ export const SHOWCASE = {
   }
 };
 
+export const AUTHOR_PICKS = [
+  {
+    slug: 'typing-studio',
+    en: '17 world keyboards, floating translucent hands, and 100% offline single-file classroom mode.',
+    'zh-TW': '17 國鍵盤、浮動雙手指法引導與真實詞頻語料，學校電腦教室斷網也能練。'
+  },
+  {
+    slug: 'xiangqi-master',
+    en: '3000+ ELO KuihuaFish NNUE grandmaster engine running offline right inside your browser.',
+    'zh-TW': '內建 3000+ ELO 神經網路特級大師引擎，搭飛機斷網也能跟頂尖棋力對弈與覆盤。'
+  },
+  {
+    slug: 'note-paper',
+    en: 'Opens straight to a calm blank sketchpad — with a clever hidden eraser waiting to be found.',
+    'zh-TW': '一秒展開的純淨手寫便箋，還藏著一個等你親手發現的巧思橡皮擦。'
+  },
+  {
+    slug: 'mental-math',
+    en: 'Dial in your difficulty and challenge friends to beat your exact arithmetic score.',
+    'zh-TW': '自由調整加減乘除難度，零廣告練腦力，還能出題挑戰朋友打破你的紀錄。'
+  },
+  {
+    slug: 'big-text-board',
+    en: 'Auto-fitting giant text built to make conversations with hard-of-hearing seniors effortless.',
+    'zh-TW': '文字自動放大撐滿螢幕，陪聽力退化的長輩聊天、看醫生都能輕鬆溫柔溝通。'
+  },
+  {
+    slug: 'find-me',
+    en: 'Share a spot and follow one unmistakable orange arrow — no account, no map app.',
+    'zh-TW': '免加好友、免開地圖 App，靠一根大橘色箭頭與距離就能在人海中找到彼此。'
+  },
+  {
+    slug: 'dice',
+    en: 'Shake your phone to roll 1 to 6 crisp dice anywhere — zero ads, zero missing dice.',
+    'zh-TW': '手機一搖就擲出 1 到 6 顆骰子，聚會桌遊與露營搭機隨時開局不掃興。'
+  }
+];
+
 export const CATEGORY_LABELS = {
   timeTools:    { en: 'Time & Timers',             'zh-TW': '時間與計時' },
   mathTools:    { en: 'Calculators & Math',        'zh-TW': '計算與數學' },

@@ -53,6 +53,24 @@ h2{font-size:clamp(1.28rem,2.6vw,1.65rem);letter-spacing:-.02em;margin:0 0 16px}
 .rel span{display:block;font-size:.88rem;color:var(--muted)}
 .cat-group{margin:26px 0}
 .cat-group h2{font-size:1.2rem;margin-bottom:12px;color:var(--accent)}
+.picks-box{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 24px;margin:22px 0 26px}
+.picks-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.picks-head h2{margin:0;font-size:1.3rem}
+.picks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.pick-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.pick-card strong{display:block;font-size:1.05rem;margin-bottom:4px}
+.pick-card p{margin:0;font-size:.9rem;color:var(--muted)}
+.pick-actions{display:flex;gap:10px;flex-wrap:wrap;font-size:.86rem;font-weight:700}
+.pick-actions a{text-decoration:none;padding:6px 11px;border-radius:10px}
+.pick-open{background:var(--accent);color:#fff}
+@media(prefers-color-scheme:dark){.pick-open{color:#0d1a16}}
+.pick-more{border:1px solid var(--line);background:var(--paper)}
+.pick-more:hover{border-color:var(--accent);color:var(--accent)}
+.board-banner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:20px 0 28px;text-decoration:none}
+.board-banner:hover{border-color:var(--accent)}
+.board-banner h2{margin:0 0 4px;font-size:1.28rem}
+.board-banner p{margin:0;color:var(--muted);font-size:.95rem}
+.badge-master{display:inline-block;font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--accent);margin-inline-start:6px;vertical-align:middle}
 footer{border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:.9rem}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 .foot a{text-decoration:underline;text-underline-offset:4px}
