@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b101e"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#111a2e" stroke="#243452" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#172544" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#60a5fa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 12v2m4-6v10m4-12v14m4-10v6m4-8v10"/>
+  </g>
+  <text x="248" y="156" fill="#60a5fa" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · BETA · OFFLINE AMBIENT MIXER</text>
+  <text x="248" y="216" fill="#f1f5f9" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">SoundNest</text>
+  <text x="96" y="308" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.92">白噪音混音台</text>
+  <text x="96" y="372" fill="#94a3b8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Zero-file 6-track live WebAudio mixer with presets, sleep fade timer, and share links.</text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="#17233b"/>
+    <text x="28" y="45" fill="#e2e8f0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+  </g>
+</svg>

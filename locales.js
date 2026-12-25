@@ -161,7 +161,9 @@ const messages = {
     "app52": "FilmCarousel",
     "summary52": "Browser-local EXIF archival film frame studio and seamless 2-/3-slide IG 4:5 carousel slicer with live swipe preview.",
     "app53": "MaskStudy",
-    "summary53": "Snap a study sheet offline and drill red-ink keywords with pastel masking tapes or a Japanese-style red memory filter sheet."
+    "summary53": "Snap a study sheet offline and drill red-ink keywords with pastel masking tapes or a Japanese-style red memory filter sheet.",
+    "app54": "SoundNest",
+    "summary54": "Zero-file procedural WebAudio white noise and study-room ambient mixer with 6 live tracks, presets, and a sleep fade timer."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -323,7 +325,9 @@ const messages = {
     "app52": "FilmCarousel 膠片相框",
     "summary52": "免上傳本機 EXIF 膠片展覽相框與 IG 4:5 無縫跨頁輪播切片，支援自動讀參數與滑動預覽。",
     "app53": "紅膜挖空",
-    "summary53": "講義拍照挖空與日本暗記紅膜測驗神器：支援馬卡龍膠帶翻開評分、只蓋「再考一次」與本地照片免上傳離線背誦（Beta）。"
+    "summary53": "講義拍照挖空與日本暗記紅膜測驗神器：支援馬卡龍膠帶翻開評分、只蓋「再考一次」與本地照片免上傳離線背誦（Beta）。",
+    "app54": "白噪音混音台",
+    "summary54": "零音檔純瀏覽器即時合成白噪音混音台：6 軌環境音、一鍵專注配方、睡眠漸弱定時與分享連結，離線可用（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -485,7 +489,9 @@ const messages = {
     "app52": "FilmCarousel 胶片相框",
     "summary52": "免上传本地 EXIF 胶片展览相框与 IG 4:5 无缝跨页轮播切片，支持自动读参数与滑动预览。",
     "app53": "红膜挖空",
-    "summary53": "讲义拍照挖空与暗记红膜测验工具：支持马卡龙胶带翻开评分、仅重考错题与本地照片免上传离线背诵。"
+    "summary53": "讲义拍照挖空与暗记红膜测验工具：支持马卡龙胶带翻开评分、仅重考错题与本地照片免上传离线背诵。",
+    "app54": "白噪音混音台",
+    "summary54": "零音频纯浏览器实时合成白噪音混音台：6 轨环境音、一键专注配方、睡眠渐弱定时与分享链接，离线可用。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -647,7 +653,9 @@ const messages = {
     "app52": "FilmCarousel フィルム枠",
     "summary52": "ブラウザ完結の EXIF フィルム額縁＆IG 4:5 シームレスカルーセル分割。自動読取とスワイプ確認に対応。",
     "app53": "暗記赤シート",
-    "summary53": "ノート写真をオフラインで読み込み、パステルテープや赤シート（乗算フィルター）で赤字の重要語句を暗記テストできます。"
+    "summary53": "ノート写真をオフラインで読み込み、パステルテープや赤シート（乗算フィルター）で赤字の重要語句を暗記テストできます。",
+    "app54": "環境音ミキサー",
+    "summary54": "音声ファイル不要・完全オフラインのWebAudio環境音ミキサー。6トラックのリアルタイム合成、集中プリセット、スリープタイマーを搭載。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -809,7 +817,9 @@ const messages = {
     "app52": "FilmCarousel 필름 프레임",
     "summary52": "브라우저 로컬 EXIF 필름 프레임과 IG 4:5 무봉제 슬라이드 분할기. 자동 EXIF 읽기와 스와이프 미리보기 지원.",
     "app53": "암기 가림막",
-    "summary53": "노트 사진을 오프라인으로 불러와 파스텔 가림 테이프나 빨간 셀로판 필터로 핵심 빨간 글씨를 암기 테스트합니다."
+    "summary53": "노트 사진을 오프라인으로 불러와 파스텔 가림 테이프나 빨간 셀로판 필터로 핵심 빨간 글씨를 암기 테스트합니다.",
+    "app54": "백색소음 믹서",
+    "summary54": "오디오 파일 없이 브라우저에서 실시간 합성하는 6트랙 백색소음 믹서. 집중 프리셋, 수면 페이드 타이머, 오프라인 사용을 지원합니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -971,7 +981,9 @@ const messages = {
     "app52": "FilmCarousel Marcos EXIF",
     "summary52": "Marcos de película EXIF locales y divisor fluido de carruseles IG 4:5 de 2 o 3 páginas con vista previa deslizable.",
     "app53": "Cinta de estudio",
-    "summary53": "Fotografía tus apuntes sin conexión y repasa palabras clave en rojo con cintas pastel o un filtro rojo tipo akashito."
+    "summary53": "Fotografía tus apuntes sin conexión y repasa palabras clave en rojo con cintas pastel o un filtro rojo tipo akashito.",
+    "app54": "Mezclador de ruido blanco",
+    "summary54": "Mezclador de ruido blanco WebAudio sin archivos con 6 pistas en vivo, ajustes rápidos, temporizador de apagado gradual y modo sin conexión."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1133,7 +1145,9 @@ const messages = {
     "app52": "FilmCarousel Molduras EXIF",
     "summary52": "Molduras de filme EXIF locais e fatiador de carrossel IG 4:5 sem emendas com leitura automática e prévia deslizante.",
     "app53": "Estudo com fita",
-    "summary53": "Use fotos dos seus resumos offline e memorize palavras em vermelho com fitas pastel ou um filtro vermelho translúcido."
+    "summary53": "Use fotos dos seus resumos offline e memorize palavras em vermelho com fitas pastel ou um filtro vermelho translúcido.",
+    "app54": "Mixer de ruído branco",
+    "summary54": "Mixer de ruído branco WebAudio sem arquivos com 6 faixas ao vivo, predefinições, timer de sono com redução suave e uso offline."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1295,7 +1309,9 @@ const messages = {
     "app52": "FilmCarousel Cadres EXIF",
     "summary52": "Cadres photo EXIF locaux et découpeur de carrousel IG 4:5 sans couture avec lecture auto et aperçu balayable.",
     "app53": "Masque d'étude",
-    "summary53": "Chargez vos fiches hors ligne et révisez les mots en rouge avec des rubans pastel ou un filtre rouge façon akashito."
+    "summary53": "Chargez vos fiches hors ligne et révisez les mots en rouge avec des rubans pastel ou un filtre rouge façon akashito.",
+    "app54": "Mixeur de bruit blanc",
+    "summary54": "Mixeur de bruit blanc WebAudio sans fichier audio : 6 pistes synthétisées en direct, préréglages, minuterie de sommeil progressive et mode hors ligne."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1457,7 +1473,9 @@ const messages = {
     "app52": "FilmCarousel Filmrahmen",
     "summary52": "Lokale EXIF-Filmrahmen und nahtloser IG-4:5-Karussell-Slicer mit automatischem EXIF-Auslesen und Wischvorschau.",
     "app53": "Abdeck-Lernen",
-    "summary53": "Lernzettel offline öffnen und rote Schlüsselbegriffe mit Pastell-Klebeband oder roter Abdeckfolie abfragen."
+    "summary53": "Lernzettel offline öffnen und rote Schlüsselbegriffe mit Pastell-Klebeband oder roter Abdeckfolie abfragen.",
+    "app54": "Weißes-Rauschen-Mixer",
+    "summary54": "Dateifreier WebAudio-Mixer für weißes Rauschen mit 6 Live-Spuren, Fokus-Presets, sanftem Einschlaf-Timer und vollständiger Offline-Nutzung."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1619,7 +1637,9 @@ const messages = {
     "app52": "FilmCarousel Cornici EXIF",
     "summary52": "Cornici pellicola EXIF locali e divisore carosello IG 4:5 senza giunzioni con lettura automatica e anteprima swipe.",
     "app53": "Studio a maschera",
-    "summary53": "Carica gli appunti offline e ripassa le parole in rosso con nastri pastello o un filtro rosso stile akashito."
+    "summary53": "Carica gli appunti offline e ripassa le parole in rosso con nastri pastello o un filtro rosso stile akashito.",
+    "app54": "Mixer di rumore bianco",
+    "summary54": "Mixer di rumore bianco WebAudio senza file audio con 6 tracce dal vivo, preset di concentrazione, timer di spegnimento graduale e uso offline."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1781,7 +1801,9 @@ const messages = {
     "app52": "FilmCarousel Плёночные рамки",
     "summary52": "Локальные плёночные рамки EXIF и бесшовная нарезка карусели IG 4:5 с авточтением метаданных и предпросмотром.",
     "app53": "Маски для учёбы",
-    "summary53": "Загружайте конспекты офлайн и учите красные термины с пастельным скотчем или красным фильтром для запоминания."
+    "summary53": "Загружайте конспекты офлайн и учите красные термины с пастельным скотчем или красным фильтром для запоминания.",
+    "app54": "Микшер белого шума",
+    "summary54": "Офлайн-микшер белого шума на WebAudio без аудиофайлов: 6 живых дорожек, пресеты для фокуса, плавный таймер сна и ссылки на миксы."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1943,7 +1965,9 @@ const messages = {
     "app52": "FilmCarousel Film Çerçevesi",
     "summary52": "Yerel EXIF film çerçeveleri ve canlı kaydırma önizlemeli kesintisiz IG 4:5 karusel dilimleyici.",
     "app53": "Maske Çalışma",
-    "summary53": "Ders notu fotoğraflarını çevrimdışı açıp pastel bantlar veya kırmızı bellek filtresiyle anahtar kelimeleri çalışın."
+    "summary53": "Ders notu fotoğraflarını çevrimdışı açıp pastel bantlar veya kırmızı bellek filtresiyle anahtar kelimeleri çalışın.",
+    "app54": "Beyaz gürültü mikseri",
+    "summary54": "Ses dosyası gerektirmeyen çevrimdışı WebAudio beyaz gürültü mikseri: 6 canlı kanal, odak ön ayarları ve yumuşak uyku zamanlayıcısı."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2105,7 +2129,9 @@ const messages = {
     "app52": "FilmCarousel إطارات الأفلام",
     "summary52": "إطارات أفلام EXIF محلية ومقسّم شرائح IG 4:5 سلس مع قراءة تلقائية للبيانات ومعاينة السحب.",
     "app53": "شريط المذاكرة",
-    "summary53": "افتح صور الملاحظات دون اتصال وراجع الكلمات الحمراء بأشرطة باستيل أو غشاء أحمر للحفظ السريع."
+    "summary53": "افتح صور الملاحظات دون اتصال وراجع الكلمات الحمراء بأشرطة باستيل أو غشاء أحمر للحفظ السريع.",
+    "app54": "مازج الضوضاء البيضاء",
+    "summary54": "مازج ضوضاء بيضاء يعمل بتقنية WebAudio دون ملفات صوتية مع 6 مسارات حية وإعدادات تركيز ومؤقت نوم متدرج ودعم كامل دون اتصال."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2267,7 +2293,9 @@ const messages = {
     "app52": "FilmCarousel फ़िल्म फ़्रेम",
     "summary52": "ब्राउज़र में स्थानीय EXIF फ़िल्म फ़्रेम और लाइव स्वाइप प्रीव्यू के साथ सहज IG 4:5 कैरोसेल स्लाइसर।",
     "app53": "मास्क अध्ययन",
-    "summary53": "नोट्स की फोटो ऑफ़लाइन खोलें और पेस्टल टेप या लाल फ़िल्टर शीट से लाल अक्षरों वाले मुख्य शब्द दोहराएँ।"
+    "summary53": "नोट्स की फोटो ऑफ़लाइन खोलें और पेस्टल टेप या लाल फ़िल्टर शीट से लाल अक्षरों वाले मुख्य शब्द दोहराएँ।",
+    "app54": "सफ़ेद शोर मिक्सर",
+    "summary54": "बिना ऑडियो फ़ाइल के लाइव WebAudio व्हाइट नॉइज़ मिक्सर: 6 ट्रैक, फ़ोकस प्रीसेट, स्लीप फ़ेड टाइमर और ऑफ़लाइन समर्थन।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2429,7 +2457,9 @@ const messages = {
     "app52": "FilmCarousel ফিল্ম ফ্রেম",
     "summary52": "ব্রাউজারে স্থানীয় EXIF ফিল্ম ফ্রেম এবং লাইভ সোয়াইপ প্রিভিউসহ নিরবচ্ছিন্ন IG 4:5 ক্যারোসেল স্লাইসার।",
     "app53": "মাস্ক পড়া",
-    "summary53": "নোটের ছবি অফলাইনে খুলে প্যাস্টেল টেপ বা লাল ফিল্টার শিট দিয়ে লাল কালির মূল শব্দগুলো অনুশীলন করুন।"
+    "summary53": "নোটের ছবি অফলাইনে খুলে প্যাস্টেল টেপ বা লাল ফিল্টার শিট দিয়ে লাল কালির মূল শব্দগুলো অনুশীলন করুন।",
+    "app54": "হোয়াইট নয়েজ মিক্সার",
+    "summary54": "অডিও ফাইল ছাড়াই লাইভ WebAudio হোয়াইট নয়েজ মিক্সার: ৬টি ট্র্যাক, ফোকাস প্রিসেট, স্লিপ ফেড टाइমার ও সম্পূর্ণ অফলাইন ব্যবহার।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2591,7 +2621,9 @@ const messages = {
     "app52": "FilmCarousel Bingkai Film",
     "summary52": "Bingkai film EXIF lokal dan pemotong karusel IG 4:5 mulus dengan baca otomatis dan pratinjau geser.",
     "app53": "Tutup Hafalan",
-    "summary53": "Buka foto catatan secara offline dan hafalkan kata kunci bertinta merah dengan selotip pastel atau filter merah."
+    "summary53": "Buka foto catatan secara offline dan hafalkan kata kunci bertinta merah dengan selotip pastel atau filter merah.",
+    "app54": "Mixer derau putih",
+    "summary54": "Mixer derau putih WebAudio tanpa file audio dengan 6 trek langsung, preset fokus, timer tidur redup bertahap, dan dukungan offline."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2753,7 +2785,9 @@ const messages = {
     "app52": "FilmCarousel Khung phim EXIF",
     "summary52": "Khung phim EXIF cục bộ và công cụ cắt carousel IG 4:5 liền mạch với tự đọc thông số và xem trước vuốt.",
     "app53": "Che chữ học bài",
-    "summary53": "Mở ảnh ghi chú ngoại tuyến và ôn từ khóa mực đỏ bằng băng dán pastel hoặc tấm lọc đỏ kiểu Nhật."
+    "summary53": "Mở ảnh ghi chú ngoại tuyến và ôn từ khóa mực đỏ bằng băng dán pastel hoặc tấm lọc đỏ kiểu Nhật.",
+    "app54": "Bộ trộn tiếng ồn trắng",
+    "summary54": "Bộ trộn tiếng ồn trắng WebAudio không cần tệp âm thanh với 6 rãnh trực tiếp, cấu hình tập trung, hẹn giờ ngủ mờ dần và dùng ngoại tuyến."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2915,7 +2949,9 @@ const messages = {
     "app52": "FilmCarousel กรอบฟิล์ม EXIF",
     "summary52": "กรอบฟิล์ม EXIF บนเบราว์เซอร์และตัวตัดสไลด์ IG 4:5 แบบไร้รอยต่อ พร้อมอ่านค่าอัตโนมัติและพรีวิวปัดซ้ายขวา",
     "app53": "แผ่นแดงช่วยจำ",
-    "summary53": "เปิดรูปเลกเชอร์แบบออฟไลน์ แล้วทบทวนคำสำคัญหมึกแดงด้วยเทปสีพาสเทลหรือแผ่นฟิลเตอร์สีแดงช่วยจำ"
+    "summary53": "เปิดรูปเลกเชอร์แบบออฟไลน์ แล้วทบทวนคำสำคัญหมึกแดงด้วยเทปสีพาสเทลหรือแผ่นฟิลเตอร์สีแดงช่วยจำ",
+    "app54": "มิกเซอร์ไวท์นอยส์",
+    "summary54": "มิกเซอร์ไวท์นอยส์ WebAudio ไม่ใช้ไฟล์เสียง 6 แทร็กสังเคราะห์สด พร้อมพรีเซ็ตโฟกัสและตัวตั้งเวลานอนแบบค่อย ๆ หรี่เสียง ใช้ออฟไลน์ได้"
   }
 };
 

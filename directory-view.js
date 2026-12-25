@@ -47,7 +47,7 @@ const directoryGroups = {
   writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish','sign-local','batch-pix','flash-deck','pdf-forge','film-carousel','mask-study'],
   lights: ['night-light','fill-light','lightbox'],
   measures: ['find-me','clinometer','sound-meter'],
-  music: ['tempo','tuner','ear-wordle'],
+  music: ['tempo','tuner','ear-wordle','sound-nest'],
   twoPlayer: ['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','rock-paper-scissors','amazons'],
   fun: ['dice','drinks','lucky-top','same-frame','stage-draw','chroma-daily','sync-check','undercover-pass','finger-roulette'],
   other: []
