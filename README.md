@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 71 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 72 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -96,6 +96,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Resume Craft](https://peterkuo.github.io/resume-craft/) | [resume-craft](https://github.com/peterkuo/resume-craft) |
 | [Word Guess Daily](https://peterkuo.github.io/word-guess-daily/) | [word-guess-daily](https://github.com/peterkuo/word-guess-daily) |
 | [Pick Red](https://peterkuo.github.io/pick-red/) | [pick-red](https://github.com/peterkuo/pick-red) |
+| [Chinese Poker](https://peterkuo.github.io/chinese-poker/) | [chinese-poker](https://github.com/peterkuo/chinese-poker) |
 
 ## Development
 

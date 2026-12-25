@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#eef4f0"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#c8d9ce" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#345747" stroke="#c8d9ce" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#f4f1e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="9" height="14" rx="1.8"/><rect x="7.5" y="3.5" width="9" height="15" rx="1.8"/><rect x="13" y="5" width="9" height="14" rx="1.8"/></g>
+  <text x="248" y="156" fill="#38574a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · 4-player Chinese Poker with CRN AI, EV eval, and P2P</text>
+  <text x="248" y="216" fill="#213c32" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Chinese Poker</text>
+  <text x="96" y="308" fill="#213c32" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">十三支</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">4-player 3-5-5 arrangement with foul guard, special detection, Lv.1–6 AI, EV</text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="#eef4f0"/>
+    <text x="28" y="45" fill="#213c32" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+  </g>
+</svg>
