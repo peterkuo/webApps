@@ -49,7 +49,8 @@ const searchTerms = {
   "gomoku-master": "五子棋大師 五子棋大师 連珠大師 连珠大师 世界冠軍 世界冠军 Rapfi Mix9svq NNUE WASM GPL gomoku master renju 五目並べマスター 오목 마스터",
   "connect-four": "四子棋 四子連珠 四子连珠 49-bit bitboard 殘局 残局 名局 connect four connect 4 四目並べ 사목 puissance 4 vier gewinnt",
   "battleship": "海戰棋 海战棋 戰艦 战舰 防作弊 SHA-256 貝氏 贝氏 Bayesian 悔棋 練習題 练习题 P2P battleship naval battle バトルシップ 해전게임",
-  "stage-draw": "抽獎 抽籤 摸彩 尾牙 大螢幕 投影 補抽 交換禮物 抽签 摸彩箱 抽奖 大屏 补抽 raffle lucky draw stage projector giveaway 抽選 くじ引き 추첨 뽑기"
+  "stage-draw": "抽獎 抽籤 摸彩 尾牙 大螢幕 投影 補抽 交換禮物 抽签 摸彩箱 抽奖 大屏 补抽 raffle lucky draw stage projector giveaway 抽選 くじ引き 추첨 뽑기",
+  "chroma-daily": "調色 配色 色彩 色感 色票 色差 記憶 每日挑戰 调色 配色 色彩 色差 记忆 每日挑战 color palette pantone ciede2000 delta e wordle poster memory hue saturation カラー 色当て カラーテスト 색상 색감 색차"
 };
 
 function matchesSearch(fields, query) {

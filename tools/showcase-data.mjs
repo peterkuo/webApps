@@ -1250,6 +1250,38 @@ export const SHOWCASE = {
       keywords: '大螢幕抽獎, 尾牙抽獎器, 免費無廣告抽獎, 離線隨機抽籤, 補抽, TaiOne',
       faq: ['參與者名單會被上傳到網路嗎？', '完全不會！所有名單與中獎紀錄都只存在你目前瀏覽器的本機儲存空間，不會上傳任何資料。']
     }
+  },
+  'chroma-daily': {
+    en: {
+      headline: 'A daily 5-color memory challenge scored with true CIEDE2000 color difference (Beta).',
+      problem: [
+        ['Simple RGB distance does not match how human eyes perceive color shifts', 'Uses true sRGB → CIELAB → CIEDE2000 (ΔE00) math with hue, saturation, and lightness tips'],
+        ['Color games hide behind logins, ads, or server-side screenshot services', 'Instant play, zero ads, offline-ready, with client-side 1080×1350 PNG poster export']
+      ],
+      highlights: [
+        'Daily deterministic 5-swatch seed (Mulberry32) shared worldwide, plus unlimited Practice Mode',
+        '5-second memorize → blind mix on a touch-friendly 2D S/B pad & hue bar → dual-swatch reveal',
+        'Copy spoiler-free Wordle-style results or download a museum-grade 1080×1350 PNG poster locally'
+      ],
+      scenarios: ['Daily 90-second warm-up for designers and artists', 'Testing color memory with friends on Threads, X, or Instagram', 'Offline color-perception practice on phones or tablets'],
+      keywords: 'daily color game, color memory test, CIEDE2000, delta E, pantone game, offline color challenge, TaiOne',
+      faq: ['Do I need an account to save my daily result?', 'No. Completed daily results stay strictly in your browser local storage, and you can replay or switch to Practice Mode anytime.']
+    },
+    'zh-TW': {
+      headline: '全球同日 5 題的極簡色彩記憶挑戰，採真實 CIEDE2000 色差算分與海報匯出（Beta）。',
+      problem: [
+        ['一般調色遊戲只算 RGB 差距，不符合人眼真實感知', '完整實作 sRGB → D65 XYZ → CIELAB → CIEDE2000（ΔE00），並附色相／飽和／明度偏移診斷'],
+        ['許多測驗要登入、看廣告或依賴後端生成分享圖', '打開 3 秒即玩、零廣告、離線單檔可用，前端直接匯出 1080×1350 PNG 海報']
+      ],
+      highlights: [
+        'Mulberry32 日期種子讓全球玩家同日挑戰同一組 5 道經典記憶色，另設無限練習模式',
+        '5 秒記憶 → 盲調（支援觸控拖曳與鍵盤方向鍵微調）→ 雙色票精準對決',
+        '一鍵複製 Wordle 式不劇透戰績文字，或直接下載美術館風格 PNG 色票海報'
+      ],
+      scenarios: ['設計師、插畫師與攝影愛好者每天 90 秒色感暖身', '與朋友在 Threads、IG 限動比拚 ΔE 色差與毒舌評級', '通勤或離線時隨時練習色彩記憶'],
+      keywords: '每日調色遊戲, 色感測試, 色彩記憶挑戰, CIEDE2000, 色差 ΔE, 色票海報, TaiOne',
+      faq: ['完成每日 5 題後重整頁面會不會不見？', '不會！當日戰績只會保存在你自己的瀏覽器本機儲存空間，不上傳任何伺服器，也能隨時重新挑戰或切換練習模式。']
+    }
   }
 };
 

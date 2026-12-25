@@ -131,7 +131,9 @@ const messages = {
     "twoPlayer": "Two-player games",
     "heroSpirit": "Crafted with Thought + Time + Token.",
     "app38": "Stage Draw",
-    "summary38": "Paste a list and draw winners offline on a big screen with no repeats and absentee redraw."
+    "summary38": "Paste a list and draw winners offline on a big screen with no repeats and absentee redraw.",
+    "app39": "Chroma Daily",
+    "summary39": "Daily 5-color memory challenge scored with true CIEDE2000 ΔE, Wordle-style sharing, and PNG posters."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -263,7 +265,9 @@ const messages = {
     "twoPlayer": "兩人對戰",
     "heroSpirit": "以 Thought + Time + Token 打造",
     "app38": "舞台抽獎",
-    "summary38": "貼上名單即抽，大螢幕離線不重複，支援缺席補抽。"
+    "summary38": "貼上名單即抽，大螢幕離線不重複，支援缺席補抽。",
+    "app39": "每日調色狙擊手",
+    "summary39": "每日 5 題色彩記憶盲調挑戰，採真實 CIEDE2000 色差算分，支援 Wordle 戰績複製與 PNG 色票海報匯出（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -395,7 +399,9 @@ const messages = {
     "twoPlayer": "双人对战",
     "heroSpirit": "以 Thought + Time + Token 打造",
     "app38": "舞台抽奖",
-    "summary38": "粘贴名单即抽，大屏离线不重复，支持缺席补抽。"
+    "summary38": "粘贴名单即抽，大屏离线不重复，支持缺席补抽。",
+    "app39": "每日调色狙击手",
+    "summary39": "每日 5 题色彩记忆盲调挑战，采用真实 CIEDE2000 色差评分，支持战绩复制与 PNG 色卡海报导出（Beta）。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -527,7 +533,9 @@ const messages = {
     "twoPlayer": "2人対戦",
     "heroSpirit": "Thought + Time + Token で丁寧に作られています。",
     "app38": "ステージ抽選",
-    "summary38": "名簿を貼るだけで大画面・オフライン抽選。重複なし・欠席時の再抽選に対応。"
+    "summary38": "名簿を貼るだけで大画面・オフライン抽選。重複なし・欠席時の再抽選に対応。",
+    "app39": "毎日カラー記憶チャレンジ",
+    "summary39": "CIEDE2000 ΔE で精密採点する毎日 5 色の記憶調色チャレンジ。結果コピーと PNG ポスター出力に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -659,7 +667,9 @@ const messages = {
     "twoPlayer": "2인 대전",
     "heroSpirit": "Thought + Time + Token으로 정성껏 만듭니다.",
     "app38": "무대 추첨기",
-    "summary38": "명단을 붙여넣고 오프라인 큰 화면에서 중복 없이 추첨하며 결석 시 재추첨을 지원합니다."
+    "summary38": "명단을 붙여넣고 오프라인 큰 화면에서 중복 없이 추첨하며 결석 시 재추첨을 지원합니다.",
+    "app39": "데일리 컬러 맞추기",
+    "summary39": "CIEDE2000 ΔE로 정밀 채점하는 매일 5색 기억 조색 챌린지. 결과 복사 및 PNG 포스터 저장 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -791,7 +801,9 @@ const messages = {
     "twoPlayer": "Juegos para 2 jugadores",
     "heroSpirit": "Hecho con Thought + Time + Token.",
     "app38": "Sorteo de escenario",
-    "summary38": "Pega una lista y sortea sin conexión en pantalla grande, sin repeticiones y con re-sorteo por ausencia."
+    "summary38": "Pega una lista y sortea sin conexión en pantalla grande, sin repeticiones y con re-sorteo por ausencia.",
+    "app39": "Reto Diario del Color",
+    "summary39": "Reto diario de 5 colores con fórmula CIEDE2000 ΔE, resultado estilo Wordle y póster PNG."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -923,7 +935,9 @@ const messages = {
     "twoPlayer": "Jogos para 2 jogadores",
     "heroSpirit": "Feito com Thought + Time + Token.",
     "app38": "Sorteio de palco",
-    "summary38": "Cole uma lista e sorteie offline em tela grande, sem repetições e com novo sorteio por ausência."
+    "summary38": "Cole uma lista e sorteie offline em tela grande, sem repetições e com novo sorteio por ausência.",
+    "app39": "Desafio Diário de Cor",
+    "summary39": "Desafio diário de 5 cores com fórmula CIEDE2000 ΔE, compartilhamento estilo Wordle e pôster PNG."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1055,7 +1069,9 @@ const messages = {
     "twoPlayer": "Jeux à 2 joueurs",
     "heroSpirit": "Façonné avec Thought + Time + Token.",
     "app38": "Tirage sur scène",
-    "summary38": "Collez une liste et tirez au sort hors ligne sur grand écran, sans doublon et avec tirage de remplacement."
+    "summary38": "Collez une liste et tirez au sort hors ligne sur grand écran, sans doublon et avec tirage de remplacement.",
+    "app39": "Défi Couleur du Jour",
+    "summary39": "Défi quotidien de 5 couleurs évalué en CIEDE2000 ΔE, partage style Wordle et affiche PNG."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1187,7 +1203,9 @@ const messages = {
     "twoPlayer": "Spiele für 2 Personen",
     "heroSpirit": "Entwickelt mit Thought + Time + Token.",
     "app38": "Bühnenauslosung",
-    "summary38": "Liste einfügen und offline auf großer Leinwand ohne Wiederholungen und mit Nachziehung auslosen."
+    "summary38": "Liste einfügen und offline auf großer Leinwand ohne Wiederholungen und mit Nachziehung auslosen.",
+    "app39": "Tägliches Farbgedächtnis",
+    "summary39": "Tägliche 5-Farben-Challenge mit echtem CIEDE2000 ΔE, Wordle-Teilen und PNG-Posterexport."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1319,7 +1337,9 @@ const messages = {
     "twoPlayer": "Giochi per 2 giocatori",
     "heroSpirit": "Creato con Thought + Time + Token.",
     "app38": "Estrazione da palco",
-    "summary38": "Incolla una lista ed estrai offline su grande schermo, senza ripetizioni e con riestrazione in caso di assenza."
+    "summary38": "Incolla una lista ed estrai offline su grande schermo, senza ripetizioni e con riestrazione in caso di assenza.",
+    "app39": "Sfida Colore Quotidiana",
+    "summary39": "Sfida quotidiana di 5 colori con formula CIEDE2000 ΔE, condivisione Wordle e poster PNG."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1451,7 +1471,9 @@ const messages = {
     "twoPlayer": "Игры для двоих",
     "heroSpirit": "Создано с Thought + Time + Token.",
     "app38": "Розыгрыш на сцене",
-    "summary38": "Вставьте список и проводите розыгрыш офлайн на большом экране без повторов и с перевыбором при неявке."
+    "summary38": "Вставьте список и проводите розыгрыш офлайн на большом экране без повторов и с перевыбором при неявке.",
+    "app39": "Цвет дня",
+    "summary39": "Ежедневный тест памяти на 5 цветов по CIEDE2000 ΔE с копированием результата и PNG-постером."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1583,7 +1605,9 @@ const messages = {
     "twoPlayer": "2 kişilik oyunlar",
     "heroSpirit": "Thought + Time + Token ile özenle yapıldı.",
     "app38": "Sahne Çekilişi",
-    "summary38": "Listeyi yapıştırın, büyük ekranda çevrimdışı, tekrarsız ve gelmeyen için yeniden çekilişle kurayı çekin."
+    "summary38": "Listeyi yapıştırın, büyük ekranda çevrimdışı, tekrarsız ve gelmeyen için yeniden çekilişle kurayı çekin.",
+    "app39": "Günlük Renk Tahmini",
+    "summary39": "Gerçek CIEDE2000 ΔE puanlı günlük 5 renk hafıza oyunu, sonuç paylaşımı ve PNG poster."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1715,7 +1739,9 @@ const messages = {
     "twoPlayer": "ألعاب للاعبين",
     "heroSpirit": "صُنع بعناية عبر Thought + Time + Token.",
     "app38": "سحب على المسرح",
-    "summary38": "الصق القائمة واسحب الأسماء دون إنترنت على شاشة كبيرة دون تكرار مع إعادة السحب عند الغياب."
+    "summary38": "الصق القائمة واسحب الأسماء دون إنترنت على شاشة كبيرة دون تكرار مع إعادة السحب عند الغياب.",
+    "app39": "تحدي الألوان اليومي",
+    "summary39": "تحدٍ يومي من 5 ألوان بمعادلة CIEDE2000 ΔE مع مشاركة النتائج وتصدير ملصق PNG."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1847,7 +1873,9 @@ const messages = {
     "twoPlayer": "दो खिलाड़ियों के खेल",
     "heroSpirit": "Thought + Time + Token के साथ तैयार।",
     "app38": "मंच लकी ड्रॉ",
-    "summary38": "सूची चिपकाएँ और बड़ी स्क्रीन पर ऑफ़लाइन, बिना दोहराव व अनुपस्थिति पर पुनः ड्रॉ के साथ विजेता चुनें।"
+    "summary38": "सूची चिपकाएँ और बड़ी स्क्रीन पर ऑफ़लाइन, बिना दोहराव व अनुपस्थिति पर पुनः ड्रॉ के साथ विजेता चुनें।",
+    "app39": "दैनिक रंग चुनौती",
+    "summary39": "CIEDE2000 ΔE स्कोरिंग वाली दैनिक 5 रंग स्मृति चुनौती, शेयरिंग और PNG पोस्टर के साथ।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -1979,7 +2007,9 @@ const messages = {
     "twoPlayer": "দুই খেলোয়াড়ের খেলা",
     "heroSpirit": "Thought + Time + Token দিয়ে তৈরি।",
     "app38": "মঞ্চ লটারি ড্র",
-    "summary38": "তালিকা পেস্ট করে বড় পর্দায় অফলাইনে পুনরাবৃত্তি ছাড়া ও অনুপস্থিতিতে পুনরায় ড্র-সহ বিজয়ী নির্বাচন করুন।"
+    "summary38": "তালিকা পেস্ট করে বড় পর্দায় অফলাইনে পুনরাবৃত্তি ছাড়া ও অনুপস্থিতিতে পুনরায় ড্র-সহ বিজয়ী নির্বাচন করুন।",
+    "app39": "দৈনিক রঙের চ্যালেঞ্জ",
+    "summary39": "CIEDE2000 ΔE স্কোরসহ দৈনিক ৫ রঙের স্মৃতি চ্যালেঞ্জ, শেয়ার ও PNG পোস্টার এক্সপোর্ট।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2111,7 +2141,9 @@ const messages = {
     "twoPlayer": "Permainan 2 pemain",
     "heroSpirit": "Dibuat dengan Thought + Time + Token.",
     "app38": "Undian Panggung",
-    "summary38": "Tempel daftar lalu undi offline di layar besar tanpa duplikat dan dengan undian ulang jika tidak hadir."
+    "summary38": "Tempel daftar lalu undi offline di layar besar tanpa duplikat dan dengan undian ulang jika tidak hadir.",
+    "app39": "Tantangan Warna Harian",
+    "summary39": "Tantangan memori 5 warna harian dengan skor CIEDE2000 ΔE, berbagi ala Wordle, dan poster PNG."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2243,7 +2275,9 @@ const messages = {
     "twoPlayer": "Trò chơi 2 người",
     "heroSpirit": "Được tạo nên từ Thought + Time + Token.",
     "app38": "Bốc thăm sân khấu",
-    "summary38": "Dán danh sách và bốc thăm ngoại tuyến trên màn hình lớn, không trùng lặp và bốc lại khi vắng mặt."
+    "summary38": "Dán danh sách và bốc thăm ngoại tuyến trên màn hình lớn, không trùng lặp và bốc lại khi vắng mặt.",
+    "app39": "Thử thách pha màu",
+    "summary39": "Thử thách ghi nhớ 5 màu hằng ngày chấm điểm CIEDE2000 ΔE, chia sẻ kết quả và xuất poster PNG."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2375,7 +2409,9 @@ const messages = {
     "twoPlayer": "เกมเล่น 2 คน",
     "heroSpirit": "สร้างสรรค์ด้วย Thought + Time + Token",
     "app38": "จับฉลากบนเวที",
-    "summary38": "วางรายชื่อแล้วจับฉลากออฟไลน์บนจอใหญ่ ไม่ซ้ำชื่อ และจับใหม่ได้เมื่อผู้โชคดีไม่อยู่"
+    "summary38": "วางรายชื่อแล้วจับฉลากออฟไลน์บนจอใหญ่ ไม่ซ้ำชื่อ และจับใหม่ได้เมื่อผู้โชคดีไม่อยู่",
+    "app39": "ท้าทายผสมสีรายวัน",
+    "summary39": "ท้าทายจำสี 5 สีรายวัน คำนวณด้วย CIEDE2000 ΔE แชร์ผลและบันทึกโปสเตอร์ PNG ได้ทันที"
   }
 };
 
