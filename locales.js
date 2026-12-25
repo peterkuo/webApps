@@ -151,7 +151,9 @@ const messages = {
     "app47": "RentPower",
     "summary47": "Check Taiwan rental electricity rates against Taipower’s 6-tier progressive tariff and export 1080×1350 PNG cards offline.",
     "app48": "EarWordle",
-    "summary48": "Copyright-free daily 5-note melody guessing game with a built-in WebAudio electric piano and spoiler-free sharing."
+    "summary48": "Copyright-free daily 5-note melody guessing game with a built-in WebAudio electric piano and spoiler-free sharing.",
+    "app49": "FlashDeck",
+    "summary49": "Paywall-free, offline flashcard box with 3D flips, SM-2 scheduling, 4-choice quizzes, pair match, speech, and link sharing."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -303,7 +305,9 @@ const messages = {
     "app47": "租屋電費對帳器",
     "summary47": "3 秒拆解台電 6 段累進級距與共用總錶模擬，離線產出 LINE 客氣核對圖卡與社群討拍海報（Beta）。",
     "app48": "EarWordle 聽音猜旋律",
-    "summary48": "無版權每日 5 音符聽音猜旋律，內建 WebAudio 電鋼琴、無限重聽與不劇透 Emoji 戰績分享。"
+    "summary48": "無版權每日 5 音符聽音猜旋律，內建 WebAudio 電鋼琴、無限重聽與不劇透 Emoji 戰績分享。",
+    "app49": "FlashDeck 記憶閃卡盒",
+    "summary49": "免付費牆、離線可用的極簡記憶閃卡盒，支援 3D 翻卡、SM-2 排程、四選一測驗、配對消消樂、朗讀與連結分享。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -455,7 +459,9 @@ const messages = {
     "app47": "租房电费对账器",
     "summary47": "3 秒拆解台电 6 段累进阶梯与共用总表模拟，离线生成核对图卡与文案（Beta）。",
     "app48": "EarWordle 听音猜旋律",
-    "summary48": "无版权每日 5 音符听音猜旋律，内置 WebAudio 电钢琴、无限重听与不剧透 Emoji 战绩分享。"
+    "summary48": "无版权每日 5 音符听音猜旋律，内置 WebAudio 电钢琴、无限重听与不剧透 Emoji 战绩分享。",
+    "app49": "FlashDeck 记忆闪卡盒",
+    "summary49": "免付费墙、离线可用的极简记忆闪卡盒，支持 3D 翻卡、SM-2 排程、四选一测验、配对消消乐、朗读与链接分享。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -607,7 +613,9 @@ const messages = {
     "app47": "賃貸電気代チェッカー",
     "summary47": "台湾電力の6段階累進料金と共有メーターを即試算し、確認用PNGカードを作成（Beta）。",
     "app48": "EarWordle 音当てメロディ",
-    "summary48": "著作権フリーの毎日5音メロディ当てゲーム。内蔵WebAudioエレピ、何度でも聴き直し、ネタバレなしシェア対応。"
+    "summary48": "著作権フリーの毎日5音メロディ当てゲーム。内蔵WebAudioエレピ、何度でも聴き直し、ネタバレなしシェア対応。",
+    "app49": "FlashDeck 単語カード",
+    "summary49": "無料・オフライン対応の単語カード。3Dフリップ、SM-2復習、4択クイズ、マッチゲーム、音声読み上げ、リンク共有に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -759,7 +767,9 @@ const messages = {
     "app47": "임대 전기요금 계산기",
     "summary47": "대만전력 6단계 누진요금과 공용 계량기를 즉시 계산하고 확인용 PNG 카드를 저장(Beta).",
     "app48": "EarWordle 멜로디 퀴즈",
-    "summary48": "저작권 무료 매일 5음 멜로디 맞히기 게임. 내장 WebAudio 전자피아노, 무한 다시 듣기, 스포 없는 결과 공유."
+    "summary48": "저작권 무료 매일 5음 멜로디 맞히기 게임. 내장 WebAudio 전자피아노, 무한 다시 듣기, 스포 없는 결과 공유.",
+    "app49": "FlashDeck 플래시카드",
+    "summary49": "유료 장벽 없는 오프라인 플래시카드. 3D 카드 뒤집기, SM-2 복습, 4지선다 퀴즈, 짝맞추기, 음성 읽기 및 링크 공유 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -911,7 +921,9 @@ const messages = {
     "app47": "Auditor de luz",
     "summary47": "Compara el cobro de luz en Taiwán con las 6 tarifas de Taipower y exporta tarjetas PNG sin conexión (Beta).",
     "app48": "EarWordle Melodía",
-    "summary48": "Juego diario gratuito de adivinar melodías de 5 notas con piano eléctrico WebAudio integrado y resultados sin spoilers."
+    "summary48": "Juego diario gratuito de adivinar melodías de 5 notas con piano eléctrico WebAudio integrado y resultados sin spoilers.",
+    "app49": "FlashDeck Tarjetas",
+    "summary49": "Tarjetas de memoria gratuitas y sin conexión con giro 3D, SM-2, test de 4 opciones, parejas, voz y enlaces compartibles."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1063,7 +1075,9 @@ const messages = {
     "app47": "Auditor de energia",
     "summary47": "Compare a conta de luz em Taiwan com as 6 faixas da Taipower e gere cartões PNG offline (Beta).",
     "app48": "EarWordle Melodia",
-    "summary48": "Jogo diário livre de direitos para adivinhar melodias de 5 notas com piano elétrico WebAudio e compartilhamento sem spoilers."
+    "summary48": "Jogo diário livre de direitos para adivinhar melodias de 5 notas com piano elétrico WebAudio e compartilhamento sem spoilers.",
+    "app49": "FlashDeck Cartões",
+    "summary49": "Cartões de memória gratuitos e offline com giro 3D, SM-2, quiz de 4 opções, pares, leitura em voz alta e compartilhamento por link."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1215,7 +1229,9 @@ const messages = {
     "app47": "Contrôle électricité",
     "summary47": "Vérifiez le tarif électrique locatif à Taïwan selon les 6 paliers Taipower et exportez une carte PNG (Beta).",
     "app48": "EarWordle Mélodie",
-    "summary48": "Jeu quotidien libre de droits pour deviner des mélodies de 5 notes avec piano électrique WebAudio et partage sans spoiler."
+    "summary48": "Jeu quotidien libre de droits pour deviner des mélodies de 5 notes avec piano électrique WebAudio et partage sans spoiler.",
+    "app49": "FlashDeck Fiches",
+    "summary49": "Fiches de révision gratuites hors ligne avec rotation 3D, SM-2, quiz à 4 choix, paires, lecture vocale et partage par lien."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1367,7 +1383,9 @@ const messages = {
     "app47": "Stromkosten-Prüfer",
     "summary47": "Prüfe Strompreise für Mietwohnungen in Taiwan gegen die 6 Taipower-Stufen und exportiere PNG-Karten (Beta).",
     "app48": "EarWordle Melodie",
-    "summary48": "Lizenzfreies tägliches 5-Noten-Melodieratespiel mit integriertem WebAudio-E-Piano und spoilerfreiem Teilen."
+    "summary48": "Lizenzfreies tägliches 5-Noten-Melodieratespiel mit integriertem WebAudio-E-Piano und spoilerfreiem Teilen.",
+    "app49": "FlashDeck Karteikarten",
+    "summary49": "Kostenlose Offline-Karteikarten mit 3D-Wenden, SM-2-Planung, 4er-Quiz, Paare-Spiel, Sprachausgabe und Link-Freigabe."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1519,7 +1537,9 @@ const messages = {
     "app47": "Verifica bolletta luce",
     "summary47": "Controlla la tariffa elettrica in affitto a Taiwan rispetto ai 6 scaglioni Taipower ed esporta schede PNG (Beta).",
     "app48": "EarWordle Melodia",
-    "summary48": "Gioco quotidiano libero da diritti per indovinare melodie di 5 note con piano elettrico WebAudio e condivisione senza spoiler."
+    "summary48": "Gioco quotidiano libero da diritti per indovinare melodie di 5 note con piano elettrico WebAudio e condivisione senza spoiler.",
+    "app49": "FlashDeck Schede",
+    "summary49": "Schede di studio gratuite e offline con rotazione 3D, SM-2, quiz a 4 scelte, gioco di coppie, voce e condivisione tramite link."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1671,7 +1691,9 @@ const messages = {
     "app47": "Проверка счета за свет",
     "summary47": "Сравнивайте тариф на электричество при аренде на Тайване с 6 ступенями Taipower и сохраняйте PNG-карточки (Beta).",
     "app48": "EarWordle Угадай мелодию",
-    "summary48": "Ежедневная игра на угадывание мелодий из 5 нот со встроенным электропианино WebAudio и отправкой без спойлеров."
+    "summary48": "Ежедневная игра на угадывание мелодий из 5 нот со встроенным электропианино WebAudio и отправкой без спойлеров.",
+    "app49": "FlashDeck Карточки",
+    "summary49": "Бесплатные офлайн-карточки с 3D-переворотом, алгоритмом SM-2, тестом из 4 вариантов, поиском пар, озвучкой и обменом ссылками."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1823,7 +1845,9 @@ const messages = {
     "app47": "Kira elektrik hesabı",
     "summary47": "Tayvan kira elektrik ücretini 6 kademeli Taipower tarifesiyle karşılaştırın ve çevrimdışı PNG kartı alın (Beta).",
     "app48": "EarWordle Melodi",
-    "summary48": "Yerleşik WebAudio elektrik piyanolu, telifsiz günlük 5 notalık melodi tahmin oyunu ve spoilersız paylaşım."
+    "summary48": "Yerleşik WebAudio elektrik piyanolu, telifsiz günlük 5 notalık melodi tahmin oyunu ve spoilersız paylaşım.",
+    "app49": "FlashDeck Bilgi Kartı",
+    "summary49": "Ücretsiz ve çevrimdışı bilgi kartı kutusu: 3D çevirme, SM-2 tekrar, 4 şıklı test, eşleştirme, seslendirme ve bağlantı paylaşımı."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1975,7 +1999,9 @@ const messages = {
     "app47": "مدقق فاتورة الكهرباء",
     "summary47": "قارن تعرفة الكهرباء للإيجار في تايوان مع شرائح Taipower الست وصدّر بطاقة تحقق PNG دون اتصال (Beta).",
     "app48": "EarWordle خمن اللحن",
-    "summary48": "لعبة يومية مجانية لتخمين لحن من 5 نغمات ببيانو كهربائي WebAudio مدمج ومشاركة النتائج دون حرق."
+    "summary48": "لعبة يومية مجانية لتخمين لحن من 5 نغمات ببيانو كهربائي WebAudio مدمج ومشاركة النتائج دون حرق.",
+    "app49": "FlashDeck بطاقات تعليمية",
+    "summary49": "بطاقات تعليمية مجانية تعمل دون اتصال مع قلب ثلاثي الأبعاد وجدولة SM-2 واختبار من 4 خيارات ومطابقة الأزواج ونطق ومشاركة روابط."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2127,7 +2153,9 @@ const messages = {
     "app47": "किराया बिजली जांचक",
     "summary47": "ताइवान किराए के बिजली शुल्क की Taipower की 6 स्लैब दरों से तुलना करें और ऑफ़लाइन PNG कार्ड बनाएँ (Beta)।",
     "app48": "EarWordle धुन पहचानो",
-    "summary48": "अंतर्निर्मित WebAudio इलेक्ट्रिक पियानो और स्पॉइलर-रहित शेयरिंग वाला कॉपीराइट-मुक्त दैनिक 5-सुर धुन पहचानने का गेम।"
+    "summary48": "अंतर्निर्मित WebAudio इलेक्ट्रिक पियानो और स्पॉइलर-रहित शेयरिंग वाला कॉपीराइट-मुक्त दैनिक 5-सुर धुन पहचानने का गेम।",
+    "app49": "FlashDeck फ़्लैशकार्ड",
+    "summary49": "बिना पेवॉल वाला ऑफ़लाइन फ़्लैशकार्ड बॉक्स: 3D फ़्लिप, SM-2 रिव्यू, 4-विकल्प क्विज़, जोड़ी मिलान, उच्चारण और लिंक शेयरिंग।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2279,7 +2307,9 @@ const messages = {
     "app47": "ভাড়া বিদ্যুৎ হিসাব",
     "summary47": "তাইওয়ান ভাড়ার বিদ্যুৎ হারকে Taipower-এর ৬টি ধাপের সাথে তুলনা করে অফলাইনে PNG কার্ড তৈরি করুন (Beta)।",
     "app48": "EarWordle সুর চেনা",
-    "summary48": "বিল্ট-ইন WebAudio ইলেকট্রিক পিয়ানো ও স্পয়লার-মুক্ত শেয়ারিংসহ কপিরাইট-মুক্ত দৈনিক ৫-সুরের সুর চেনার গেম।"
+    "summary48": "বিল্ট-ইন WebAudio ইলেকট্রিক পিয়ানো ও স্পয়লার-মুক্ত শেয়ারিংসহ কপিরাইট-মুক্ত দৈনিক ৫-সুরের সুর চেনার গেম।",
+    "app49": "FlashDeck ফ্ল্যাশকার্ড",
+    "summary49": "পেওয়াল-মুক্ত অফলাইন ফ্ল্যাশকার্ড বক্স: 3D ফ্লিপ, SM-2 শিডিউল, ৪-বিকল্প কুইজ, জোড়া মেলানো, উচ্চারণ ও লিংক শেয়ার।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2431,7 +2461,9 @@ const messages = {
     "app47": "Cek Listrik Sewa",
     "summary47": "Bandingkan tarif listrik sewa Taiwan dengan 6 tingkat Taipower dan ekspor kartu PNG offline (Beta).",
     "app48": "EarWordle Tebak Melodi",
-    "summary48": "Gim harian bebas hak cipta tebak melodi 5 nada dengan piano listrik WebAudio bawaan dan berbagi skor tanpa spoiler."
+    "summary48": "Gim harian bebas hak cipta tebak melodi 5 nada dengan piano listrik WebAudio bawaan dan berbagi skor tanpa spoiler.",
+    "app49": "FlashDeck Kartu Hafalan",
+    "summary49": "Kartu hafalan gratis dan offline dengan balik 3D, jadwal SM-2, kuis 4 pilihan, cocokkan pasangan, suara, dan berbagi tautan."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2583,7 +2615,9 @@ const messages = {
     "app47": "Kiểm tra tiền điện trọ",
     "summary47": "So sánh giá điện trọ Đài Loan với 6 bậc lũy tiến Taipower và xuất thẻ PNG ngoại tuyến (Beta).",
     "app48": "EarWordle Đoán Giai Điệu",
-    "summary48": "Trò chơi hằng ngày miễn phí bản quyền đoán giai điệu 5 nốt với đàn điện WebAudio tích hợp và chia sẻ không lộ đáp án."
+    "summary48": "Trò chơi hằng ngày miễn phí bản quyền đoán giai điệu 5 nốt với đàn điện WebAudio tích hợp và chia sẻ không lộ đáp án.",
+    "app49": "FlashDeck Thẻ ghi nhớ",
+    "summary49": "Thẻ ghi nhớ miễn phí, dùng ngoại tuyến với lật 3D, lịch SM-2, trắc nghiệm 4 lựa chọn, ghép cặp, phát âm và chia sẻ liên kết."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2735,7 +2769,9 @@ const messages = {
     "app47": "เช็กค่าไฟห้องเช่า",
     "summary47": "เทียบค่าไฟห้องเช่าไต้หวันกับอัตราขั้นบันได 6 ระดับของ Taipower และสร้างการ์ด PNG ออฟไลน์ (Beta)",
     "app48": "EarWordle ทายทำนอง",
-    "summary48": "เกมทายทำนอง 5 โน้ตรายวันปลอดลิขสิทธิ์ พร้อมเปียโนไฟฟ้า WebAudio ในตัวและแชร์ผลแบบไม่สปอยล์"
+    "summary48": "เกมทายทำนอง 5 โน้ตรายวันปลอดลิขสิทธิ์ พร้อมเปียโนไฟฟ้า WebAudio ในตัวและแชร์ผลแบบไม่สปอยล์",
+    "app49": "FlashDeck บัตรคำศัพท์",
+    "summary49": "บัตรคำศัพท์ฟรีใช้ออฟไลน์ได้ พลิก 3D จัดตาราง SM-2 ควิซ 4 ตัวเลือก จับคู่ อ่านออกเสียง และแชร์ลิงก์ได้ทันที"
   }
 };
 

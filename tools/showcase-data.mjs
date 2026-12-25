@@ -1442,6 +1442,38 @@ export const SHOWCASE = {
       keywords: '亞馬遜棋, Game of the Amazons, 領地策略棋, 首手交換平衡, Pie Rule, 擺殘局, 名局打譜, P2P 對戰, 離線桌遊, TaiOne',
       faq: ['皇后移動後可以把箭射回剛離開的原位嗎？', '可以！皇后離開後原位立刻視為空格，本回合射箭可以穿過或直接封鎖剛離開的原位。']
     }
+  },
+  'flash-deck': {
+    en: {
+      headline: 'A minimalist, paywall-free flashcard box you can open in one second and build in three.',
+      problem: [
+        ['Flashcard apps lock quizzes, match games, and spaced repetition behind monthly subscriptions', '100% free with zero ads, zero paywalls, and no account required'],
+        ['Adding cards one by one through bloated forms feels exhausting', 'Paste any comma, Tab, or colon separated list to build a deck immediately']
+      ],
+      highlights: [
+        'Smooth 3D card flipping with simplified SM-2 scheduling (Again 1m / Good 1d / Easy 4d)',
+        'Unlimited 4-Choice Quiz with combo tracking and timed Pair Match elimination game',
+        'Native Web Speech pronunciation, JSON backup/restore, and zero-backend #deck= link sharing'
+      ],
+      scenarios: ['TOEIC, TOEFL, JLPT, or daily vocabulary drills on a commute', 'Turning class notes into a quiz deck in 3 seconds', 'Sharing study decks with classmates via a single link without servers'],
+      keywords: 'free flashcard app, no paywall quizlet alternative, offline flashcards, SM-2 spaced repetition, 3D flip cards, pair match, TaiOne',
+      faq: ['Do I need an account or subscription to use quizzes and pair match?', 'Never. Every study mode, unlimited card creation, voice pronunciation, JSON backup, and link sharing are 100% free and stay locally in your browser.']
+    },
+    'zh-TW': {
+      headline: '免註冊、無付費牆的極簡記憶閃卡盒——點開 1 秒開刷、貼上文字 3 秒建牌組。',
+      problem: [
+        ['背單字 App 把測驗、配對遊戲與記憶曲線通通鎖在付費訂閱牆後面', '100% 免費、零廣告、無登入牆，三大刷題模式無限制一鍵切換'],
+        ['傳統逐卡填表單建卡太耗時，複雜的間隔重複參數也讓人卻步', '貼上逗號／Tab／冒號分隔的多行文字就能秒建牌組，內建直覺三鍵 SM-2']
+      ],
+      highlights: [
+        '擬真 3D 翻卡與簡化版 SM-2 三鍵排程（忘記 1 分鐘／模糊 1 天／熟練 4 天）',
+        '無限制四選一測驗（即時連擊與正確率）與計時配對消消樂',
+        '瀏覽器原生語音朗讀、一鍵 JSON 備份還原與免後端 #deck= 分享連結'
+      ],
+      scenarios: ['通勤時複習多益／托福高頻單字或日本旅遊短句', '上課筆記直接複製貼上，3 秒變成考前四選一測驗', '透過一條連結直接把整副單字牌組分享給同學'],
+      keywords: '免費記憶閃卡, 無付費牆 Quizlet 替代, 離線單字卡, SM-2 間隔重複, 3D 翻卡, 配對消消樂, 四選一測驗, TaiOne',
+      faq: ['需要註冊帳號或付費才能使用測驗和配對模式嗎？', '完全不用！所有刷題模式、無限建卡、語音朗讀、JSON 備份與連結分享全部免費，且資料只存在你的裝置上。']
+    }
   }
 };
 
