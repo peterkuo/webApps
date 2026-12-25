@@ -1,0 +1,512 @@
+// Generates static bilingual (en / zh-TW) SEO showcase pages for every public app
+// listed in webApps/index.html, plus about/index.html, about/zh-tw/index.html,
+// shared CSS, crisp SVG preview cards, and an updated sitemap.xml.
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { runInNewContext } from 'node:vm';
+import { CATEGORY_LABELS, SHOWCASE } from './showcase-data.mjs';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(HERE, '..');
+const SITE = 'https://peterkuo.github.io/webApps/';
+const ORIGIN = 'https://peterkuo.github.io/';
+const GITHUB = 'https://github.com/peterkuo/';
+
+const PALETTES = {
+  forest: { bg: '#e6f0ea', ink: '#144c3c', accent: '#136957', soft: '#d3e5db' },
+  rust:   { bg: '#f4eae3', ink: '#6e2e19', accent: '#b44d2a', soft: '#ebd8cb' },
+  blue:   { bg: '#e5eef6', ink: '#1d4368', accent: '#2563a6', soft: '#d2e2f0' },
+  gold:   { bg: '#f5efe0', ink: '#664812', accent: '#a8741a', soft: '#eadfc5' },
+  violet: { bg: '#eeeaf6', ink: '#3f2a6d', accent: '#6244a8', soft: '#dfd6f0' },
+  night:  { bg: '#e6ebf0', ink: '#1d2d3d', accent: '#2d4b66', soft: '#d3dde6' },
+};
+
+const esc = s => String(s || '')
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;');
+
+function loadDirectoryData() {
+  const html = readFileSync(path.join(ROOT, 'index.html'), 'utf8').replaceAll('\r\n', '\n');
+  const require = createRequire(import.meta.url);
+  const { messages } = require(path.join(ROOT, 'locales.js'));
+  const dirSrc = readFileSync(path.join(ROOT, 'directory-view.js'), 'utf8');
+  const { directoryGroups, directoryCategory } = runInNewContext(
+    dirSrc + '\n({ directoryGroups, directoryCategory })'
+  );
+
+  const entryRe = /<a class="entry ([a-z]+)" href="https:\/\/peterkuo\.github\.io\/([\w-]+)\/">[\s\S]*?<svg class="tile" viewBox="0 0 24 24"[^>]*>([\s\S]*?)<\/svg>[\s\S]*?<strong data-text="(app\d+)">([^<]+)<\/strong><small data-text="(summary\d+)">([^<]+)<\/small>[\s\S]*?<code dir="ltr">([^<]+)<\/code>/g;
+  const apps = [];
+  for (const m of html.matchAll(entryRe)) {
+    const [, tone, slug, iconInner, appKey, , sumKey, version] = m;
+    const cat = directoryCategory(slug);
+    apps.push({
+      slug,
+      tone: PALETTES[tone] ? tone : 'forest',
+      iconInner: iconInner.trim(),
+      appKey,
+      sumKey,
+      version: version.trim(),
+      cat,
+      nameEn: messages.en[appKey] || slug,
+      nameZh: messages['zh-TW'][appKey] || messages.en[appKey] || slug,
+      sumEn: messages.en[sumKey] || '',
+      sumZh: messages['zh-TW'][sumKey] || messages.en[sumKey] || '',
+    });
+  }
+  if (!apps.length) throw new Error('No public apps parsed from index.html');
+  return { apps, messages, directoryGroups };
+}
+
+function copyFor(app, lang) {
+  const custom = SHOWCASE[app.slug]?.[lang];
+  const isZh = lang === 'zh-TW';
+  const name = isZh ? app.nameZh : app.nameEn;
+  const summary = isZh ? app.sumZh : app.sumEn;
+  const catLabel = (CATEGORY_LABELS[app.cat] || CATEGORY_LABELS.other)[lang];
+  if (custom) {
+    return {
+      name,
+      summary,
+      catLabel,
+      headline: custom.headline,
+      problem: custom.problem,
+      highlights: custom.highlights,
+      scenarios: custom.scenarios,
+      keywords: custom.keywords,
+      faq: custom.faq,
+    };
+  }
+  return isZh ? {
+    name,
+    summary,
+    catLabel,
+    headline: summary || `${name}——免安裝、無廣告、可離線保存的免費瀏覽器工具。`,
+    problem: [
+      ['為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆', '免安裝免註冊，打開瀏覽器一秒開始使用'],
+      ['沒有網路或換台裝置就打不開原本的線上工具', '支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用']
+    ],
+    highlights: [
+      summary || '專注單一核心體驗，介面清爽直覺零干擾',
+      '完全免費、開源透明、零廣告、不蒐集個人資料',
+      '支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML'
+    ],
+    scenarios: ['日常隨手開啟即用的輕量工具', '無網路或飛航模式下的離線使用', '跨 iPhone、Android 與電腦免安裝即刻分享'],
+    keywords: `${name}, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne`,
+    faq: [`${name}真的免費又可以離線用嗎？`, '完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。']
+  } : {
+    name,
+    summary,
+    catLabel,
+    headline: summary || `${name} — free, ad-free, offline-ready browser tool.`,
+    problem: [
+      ['Simple everyday tasks get trapped behind bloated apps, ads, and sign-up walls', 'Opens straight in your browser with zero ads, zero login, and instant speed'],
+      ['Online web tools stop working the moment Wi-Fi drops', 'Install to Home Screen or download a single portable offline HTML file']
+    ],
+    highlights: [
+      summary || 'Focused, calm interface crafted for immediate everyday use',
+      'Free, open source, ad-free, and privacy-respecting by design',
+      '18 languages across phones, tablets, and desktops — works 100% offline'
+    ],
+    scenarios: ['Instant everyday browser utility with zero clutter', 'Reliable offline use during flights, commutes, or in classrooms', 'Sharing a working tool link with friends who do not want to install an app'],
+    keywords: `${name}, free browser tool, offline web app, no ads, open source, TaiOne`,
+    faq: [`Is ${name} really free and able to work offline?`, 'Yes — 100% free, ad-free, and open source. Add it to your Home Screen or download the standalone offline HTML file to use it without internet.']
+  };
+}
+
+function buildCardSvg(app) {
+  const p = PALETTES[app.tone] || PALETTES.forest;
+  const title = esc(app.nameEn);
+  const zh = esc(app.nameZh);
+  const sub = esc((app.sumEn || '').slice(0, 72));
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="${p.bg}"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="${p.soft}" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="${p.bg}" stroke="${p.soft}" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="${p.accent}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${app.iconInner}</g>
+  <text x="248" y="156" fill="${p.accent}" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · ${esc(app.version)}</text>
+  <text x="248" y="216" fill="${p.ink}" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">${title}</text>
+  <text x="96" y="308" fill="${p.ink}" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">${zh}</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">${sub}</text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="${p.bg}"/>
+    <text x="28" y="45" fill="${p.ink}" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+  </g>
+</svg>
+`;
+}
+
+function buildStyleCss() {
+  return `:root{--bg:#f6f5ef;--paper:#fffefb;--ink:#182b24;--muted:#52645d;--line:#dde2d8;--accent:#136957;--accent-hover:#0e5244;--soft:#e5efe9;--pill:#edf2ec}
+@media(prefers-color-scheme:dark){:root{--bg:#121816;--paper:#1a221f;--ink:#edf3ef;--muted:#a2b4ac;--line:#2a3732;--accent:#4ec4a5;--accent-hover:#6bd4b8;--soft:#1f332c;--pill:#222d29}}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--ink);font:16px/1.68 system-ui,-apple-system,"Segoe UI","Noto Sans TC",sans-serif;-webkit-text-size-adjust:100%}
+body{margin:0}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;flex-wrap:wrap;padding:10px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.nav-links{display:flex;align-items:center;gap:14px;font-size:.93rem;color:var(--muted);flex-wrap:wrap}
+.nav-links a{text-decoration:none;padding:6px 10px;border-radius:10px}
+.nav-links a:hover{background:var(--pill);color:var(--ink)}
+.hero{padding:42px 0 30px;display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.2;letter-spacing:-.03em;margin:0 0 14px;text-wrap:balance}
+.lead{font-size:1.08rem;color:var(--muted);margin:0 0 18px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.trust li{font-size:.84rem;font-weight:600;background:var(--soft);color:var(--ink);padding:5px 11px;border-radius:999px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:.98rem;transition:transform .12s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+@media(prefers-color-scheme:dark){.btn-primary{color:#0d1a16}}
+.btn-secondary{background:var(--paper);border:1px solid var(--line);color:var(--ink)}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent)}
+.preview{background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 12px 30px rgba(15,35,28,.06)}
+.preview img{display:block;width:100%;height:auto}
+section{padding:28px 0}
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.28rem,2.6vw,1.65rem);letter-spacing:-.02em;margin:0 0 16px}
+.vs-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.vs-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.vs-old{color:var(--muted);font-size:.92rem;margin:0 0 10px;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.vs-new{margin:0;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.band .card{background:var(--bg)}
+.card h3{font-size:1rem;margin:0 0 6px}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.scenes{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.scenes li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 15px;font-size:.95rem}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin:10px 0 0;color:var(--muted)}
+.related{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.rel{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:border-color .15s}
+.rel:hover{border-color:var(--accent)}
+.rel strong{display:block;font-size:1.02rem;margin-bottom:4px}
+.rel span{display:block;font-size:.88rem;color:var(--muted)}
+.cat-group{margin:26px 0}
+.cat-group h2{font-size:1.2rem;margin-bottom:12px;color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:.9rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.foot a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px}}
+`;
+}
+
+function buildAppPage(app, lang, allApps) {
+  const isZh = lang === 'zh-TW';
+  const c = copyFor(app, lang);
+  const enUrl = `${SITE}about/${app.slug}/`;
+  const zhUrl = `${SITE}about/zh-tw/${app.slug}/`;
+  const canonical = isZh ? zhUrl : enUrl;
+  const altUrl = isZh ? enUrl : zhUrl;
+  const baseToAbout = isZh ? '../../' : '../';
+  const liveUrl = `${ORIGIN}${app.slug}/?lang=${lang}`;
+  const offlineUrl = `${ORIGIN}${app.slug}/offline.html`;
+  const repoUrl = `${GITHUB}${app.slug}`;
+  const ogImg = `${SITE}about/cards/${app.slug}.svg`;
+  const licenseNote = app.slug.endsWith('-master') ? 'GPL-3.0' : 'MIT';
+
+  const title = isZh
+    ? `${c.name}｜免費免安裝、無廣告離線網頁工具 — TaiOne`
+    : `${c.name} — Free, Ad-Free Offline Web App | TaiOne`;
+  const desc = isZh
+    ? `${c.headline} 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。`
+    : `${c.headline} No install, ad-free, open source, free, and downloadable as a standalone offline HTML file.`;
+
+  const faqs = isZh ? [
+    c.faq,
+    ['真的完全免費、沒有廣告也不需要登入嗎？', `是的。${c.name} 完全免費、零廣告、免註冊帳號，原始碼採 ${licenseNote} 授權公開透明。`],
+    ['沒有網路時怎麼離線使用？', '在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。']
+  ] : [
+    c.faq,
+    ['Is it truly free, ad-free, and no sign-up?', `Yes. ${c.name} is 100% free with zero ads, zero login walls, and transparent ${licenseNote} open-source code.`],
+    ['How do I use it completely offline?', 'Add it to your phone’s Home Screen, or click “Download offline HTML” above to keep a single standalone HTML file that runs without internet.']
+  ];
+
+  const appLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: c.name,
+    url: `${ORIGIN}${app.slug}/`,
+    applicationCategory: app.cat === 'twoPlayer' || app.cat === 'fun' ? 'GameApplication' : 'UtilitiesApplication',
+    operatingSystem: 'Any (iOS, Android, Windows, macOS, Linux)',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    author: { '@type': 'Person', name: 'TaiOne', url: ORIGIN },
+    inLanguage: ['en','zh-TW','zh-CN','ja','ko','es','pt','fr','de','it','ru','tr','ar','hi','bn','id','vi','th'],
+    description: desc,
+    image: ogImg
+  };
+  const faqLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a }
+    }))
+  };
+
+  const related = allApps
+    .filter(x => x.slug !== app.slug && x.cat === app.cat)
+    .concat(allApps.filter(x => x.slug !== app.slug && x.cat !== app.cat))
+    .slice(0, 4);
+
+  const trustItems = isZh
+    ? ['免安裝', '無廣告', '開源', '免費', '可自行下載離線使用']
+    : ['No install', 'Ad-free', 'Open source', 'Free', 'Downloadable offline HTML'];
+
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(desc)}">
+  <meta name="keywords" content="${esc(c.keywords)}">
+  <link rel="canonical" href="${canonical}">
+  <link rel="alternate" hreflang="x-default" href="${enUrl}">
+  <link rel="alternate" hreflang="en" href="${enUrl}">
+  <link rel="alternate" hreflang="zh-Hant" href="${zhUrl}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(desc)}">
+  <meta property="og:image" content="${ogImg}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${esc(title)}">
+  <meta name="twitter:description" content="${esc(desc)}">
+  <meta name="twitter:image" content="${ogImg}">
+  <link rel="icon" href="${baseToAbout}../icons/app-192.png">
+  <link rel="stylesheet" href="${baseToAbout}style.css">
+  <script type="application/ld+json">${JSON.stringify(appLd)}</script>
+  <script type="application/ld+json">${JSON.stringify(faqLd)}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">
+        <span>TaiOne · webApps</span>
+      </a>
+      <nav class="nav-links" aria-label="${isZh ? '導覽' : 'Navigation'}">
+        <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>
+        <a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '所有介紹頁' : 'All guides'}</a>
+        <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">${esc(c.catLabel)} · ${esc(app.version)} · ${licenseNote}</p>
+        <h1>${esc(c.name)}</h1>
+        <p class="lead">${esc(c.headline)}</p>
+        <ul class="trust">${trustItems.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="${liveUrl}">▶ ${isZh ? '立即開啟使用' : 'Open tool now'}</a>
+          <a class="btn btn-secondary" href="${offlineUrl}" download="${app.slug}.html">⬇ ${isZh ? '下載離線單檔 HTML' : 'Download offline HTML'}</a>
+        </div>
+      </div>
+      <div class="preview">
+        <img src="${baseToAbout}cards/${app.slug}.svg" width="1200" height="630" alt="${esc(c.name)} — ${esc(c.summary)}">
+      </div>
+    </div>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>${isZh ? '它解決了什麼問題？' : 'What problem does it solve?'}</h2>
+        <div class="vs-grid">
+          ${c.problem.map(([oldWay, newWay]) => `<div class="vs-card"><p class="vs-old">${isZh ? '常見困擾：' : 'Usual hassle: '}${esc(oldWay)}</p><p class="vs-new">${isZh ? 'TaiOne 解法：' : 'With ' + esc(c.name) + ': '}${esc(newWay)}</p></div>`).join('\n          ')}
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>${isZh ? '最大賣點與特色' : 'Why people love it'}</h2>
+        <div class="cards">
+          ${c.highlights.map((h, i) => `<div class="card"><h3>0${i + 1}</h3><p>${esc(h)}</p></div>`).join('\n          ')}
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>${isZh ? '最適合這些使用情境' : 'Best used for'}</h2>
+        <ul class="scenes">
+          ${c.scenarios.map(s => `<li>${esc(s)}</li>`).join('\n          ')}
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>${isZh ? '常見問題' : 'Frequently asked questions'}</h2>
+        <div class="faq">
+          ${faqs.map(([q, a]) => `<details open><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n          ')}
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>${isZh ? '你可能也會喜歡' : 'More free tools by TaiOne'}</h2>
+        <div class="related">
+          ${related.map(r => {
+            const rUrl = isZh ? `${SITE}about/zh-tw/${r.slug}/` : `${SITE}about/${r.slug}/`;
+            return `<a class="rel" href="${rUrl}"><strong>${esc(isZh ? r.nameZh : r.nameEn)}</strong><span>${esc(isZh ? r.sumZh : r.sumEn)}</span></a>`;
+          }).join('\n          ')}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>TaiOne · Taiwan — ${isZh ? '如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。' : 'TaiOne sounds like Taiwan. Hope these little tools make your day easier.'}</span>
+      <span><a href="${repoUrl}">GitHub (${licenseNote}) ↗</a> · <a href="${ORIGIN}">BlinkView &amp; All Projects ↗</a></span>
+    </div>
+  </footer>
+</body>
+</html>
+`;
+}
+
+function buildHubPage(lang, allApps, directoryGroups) {
+  const isZh = lang === 'zh-TW';
+  const enUrl = `${SITE}about/`;
+  const zhUrl = `${SITE}about/zh-tw/`;
+  const canonical = isZh ? zhUrl : enUrl;
+  const altUrl = isZh ? enUrl : zhUrl;
+  const baseToAbout = isZh ? '../' : './';
+  const title = isZh
+    ? `TaiOne ${allApps.length} 款免費網頁工具介紹總覽｜免安裝、無廣告、開源離線`
+    : `All ${allApps.length} Free Offline Web Apps by TaiOne — Product Guides`;
+  const desc = isZh
+    ? `瀏覽 TaiOne 全系列 ${allApps.length} 款免費開源網頁工具的特色、解決的問題與離線單檔下載方式：免安裝、無廣告、18 國語言。`
+    : `Explore all ${allApps.length} free, ad-free, open-source browser tools by TaiOne. Read what each tool solves, try it instantly, or download offline HTML.`;
+
+  const bySlug = new Map(allApps.map(a => [a.slug, a]));
+  const sections = Object.entries(directoryGroups)
+    .map(([cat, slugs]) => {
+      const list = slugs.map(s => bySlug.get(s)).filter(Boolean);
+      if (!list.length) return '';
+      const catTitle = (CATEGORY_LABELS[cat] || CATEGORY_LABELS.other)[lang];
+      return `<section class="cat-group"><h2>${esc(catTitle)} (${list.length})</h2><div class="related">${list.map(a => {
+        const href = isZh ? `${SITE}about/zh-tw/${a.slug}/` : `${SITE}about/${a.slug}/`;
+        return `<a class="rel" href="${href}"><strong>${esc(isZh ? a.nameZh : a.nameEn)}</strong><span>${esc(isZh ? a.sumZh : a.sumEn)}</span></a>`;
+      }).join('')}</div></section>`;
+    }).join('\n');
+
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    url: canonical,
+    description: desc,
+    creator: { '@type': 'Person', name: 'TaiOne', url: ORIGIN }
+  };
+
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(desc)}">
+  <link rel="canonical" href="${canonical}">
+  <link rel="alternate" hreflang="x-default" href="${enUrl}">
+  <link rel="alternate" hreflang="en" href="${enUrl}">
+  <link rel="alternate" hreflang="zh-Hant" href="${zhUrl}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(desc)}">
+  <link rel="icon" href="${baseToAbout}../icons/app-192.png">
+  <link rel="stylesheet" href="${baseToAbout}style.css">
+  <script type="application/ld+json">${JSON.stringify(ld)}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="${SITE}?lang=${lang}">TaiOne · webApps</a>
+      <nav class="nav-links">
+        <a href="${SITE}?lang=${lang}">${isZh ? '快速工具清單' : 'Quick directory'}</a>
+        <a href="${ORIGIN}">${isZh ? 'BlinkView 與所有專案' : 'BlinkView & Home'}</a>
+        <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" style="padding-top:34px;padding-bottom:44px">
+    <p class="eyebrow">TAIONE · ${allApps.length} ${isZh ? '款免費工具' : 'FREE WEB APPS'}</p>
+    <h1>${isZh ? '每一款小工具，都為了一個真實的日常痛點而生' : 'Every little tool built to solve one real everyday problem'}</h1>
+    <p class="lead">${isZh ? '免安裝 無廣告 開源 免費 可自行下載離線使用。點選任一款工具查看特色介紹、使用情境與離線單檔下載。' : 'No install · Ad-free · Open source · Free · Downloadable for offline use. Pick any tool to see what it solves and try it instantly.'}</p>
+    ${sections}
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 TaiOne · Taiwan</span>
+      <span><a href="${SITE}?lang=${lang}">${isZh ? '返回工具目錄' : 'Back to directory'}</a> · <a href="${ORIGIN}">peterkuo.github.io</a></span>
+    </div>
+  </footer>
+</body>
+</html>
+`;
+}
+
+function buildSitemapXml(allApps) {
+  const langs = ['en','zh-TW','zh-CN','ja','ko','es','pt','fr','de','it','ru','tr','ar','hi','bn','id','vi','th'];
+  const urls = [
+    SITE,
+    ...langs.map(l => `${SITE}?lang=${l}`),
+    `${SITE}about/`,
+    `${SITE}about/zh-tw/`,
+    ...allApps.flatMap(a => [`${SITE}about/${a.slug}/`, `${SITE}about/zh-tw/${a.slug}/`]),
+  ];
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`;
+}
+
+export function buildShowcase() {
+  const { apps, directoryGroups } = loadDirectoryData();
+  const aboutDir = path.join(ROOT, 'about');
+  const cardsDir = path.join(aboutDir, 'cards');
+  mkdirSync(cardsDir, { recursive: true });
+  mkdirSync(path.join(aboutDir, 'zh-tw'), { recursive: true });
+
+  writeFileSync(path.join(aboutDir, 'style.css'), buildStyleCss(), 'utf8');
+  writeFileSync(path.join(aboutDir, 'index.html'), buildHubPage('en', apps, directoryGroups), 'utf8');
+  writeFileSync(path.join(aboutDir, 'zh-tw', 'index.html'), buildHubPage('zh-TW', apps, directoryGroups), 'utf8');
+
+  for (const app of apps) {
+    writeFileSync(path.join(cardsDir, `${app.slug}.svg`), buildCardSvg(app), 'utf8');
+    const enDir = path.join(aboutDir, app.slug);
+    const zhDir = path.join(aboutDir, 'zh-tw', app.slug);
+    mkdirSync(enDir, { recursive: true });
+    mkdirSync(zhDir, { recursive: true });
+    writeFileSync(path.join(enDir, 'index.html'), buildAppPage(app, 'en', apps), 'utf8');
+    writeFileSync(path.join(zhDir, 'index.html'), buildAppPage(app, 'zh-TW', apps), 'utf8');
+  }
+
+  writeFileSync(path.join(ROOT, 'sitemap.xml'), buildSitemapXml(apps), 'utf8');
+  console.log(`Built showcase: ${apps.length} apps (${apps.length * 2 + 2} pages + ${apps.length} SVG cards) + sitemap.xml`);
+  return apps.length;
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  buildShowcase();
+}

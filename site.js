@@ -237,3 +237,45 @@ inspect.onclick = async () => {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', notice, {once:true});
   else notice();
 })();
+
+// Online-only product guide links beside each tool (kept out of offline.html).
+(() => {
+  if (typeof window === 'undefined' || location.protocol === 'file:') return;
+  function attachGuides() {
+    if (typeof document.querySelectorAll !== 'function') return;
+    const entries = [...document.querySelectorAll('.entry')];
+    if (!entries.length) return;
+    const isZh = () => /^zh-(TW|HK|MO|Hant)/i.test(document.documentElement.lang);
+    const guideHref = slug => (isZh() ? './about/zh-tw/' : './about/') + slug + '/';
+    const links = [];
+    for (const entry of entries) {
+      const m = (entry.getAttribute('href') || '').match(/peterkuo\.github\.io\/([\w-]+)\//);
+      if (!m) continue;
+      const slug = m[1];
+      const box = entry.closest('.item') || entry.parentElement;
+      const actions = box?.querySelector('.actions') || box;
+      if (!actions || actions.querySelector('.guide-link')) continue;
+      const a = document.createElement('a');
+      a.className = 'guide-link';
+      a.href = guideHref(slug);
+      a.textContent = 'i';
+      a.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:999px;border:1px solid currentColor;opacity:.62;font:700 13px/1 Georgia,serif;text-decoration:none;flex:none';
+      a.addEventListener('mouseenter', () => { a.style.opacity = '1'; });
+      a.addEventListener('mouseleave', () => { a.style.opacity = '.62'; });
+      actions.append(a);
+      links.push([a, slug]);
+    }
+    function syncLang() {
+      const label = isZh() ? '查看工具介紹頁' : 'Read product guide';
+      for (const [a, slug] of links) {
+        a.href = guideHref(slug);
+        a.title = label;
+        a.setAttribute('aria-label', label);
+      }
+    }
+    syncLang();
+    new MutationObserver(syncLang).observe(document.documentElement, {attributes:true, attributeFilter:['lang']});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', attachGuides, {once:true});
+  else attachGuides();
+})();

@@ -1,0 +1,1235 @@
+// Curated bilingual (en / zh-TW) product showcase copy for TaiOne webApps.
+// Keys match the public URL slug under https://peterkuo.github.io/<slug>/.
+// Any newly added app not listed here automatically falls back to locales.js + category defaults.
+
+export const SHOWCASE = {
+  'clock': {
+    en: {
+      headline: 'Turn any spare screen into a calm, distraction-free desk clock.',
+      problem: [
+        ['Phone screens dim or clutter your desk with notifications', 'Full-screen faces designed to stay readable across the room'],
+        ['Clock apps bombard you with ads or subscriptions', 'Zero ads, zero sign-up, and runs 100% offline in one HTML file']
+      ],
+      highlights: [
+        'Multiple clean clock faces tailored for desks, nightstands, and monitors',
+        'High-contrast typography readable from meters away',
+        'Saves as a single portable HTML file for offline kiosks or old tablets'
+      ],
+      scenarios: ['Reviving an old iPad as a desk clock', 'Keeping time visible during exams or meetings', 'Minimalist bedside or studio display'],
+      keywords: 'free online desk clock, fullscreen clock, offline web clock, minimalist clock, TaiOne',
+      faq: ['Can I keep it running on an old tablet without internet?', 'Yes. Open it once online to install to the Home Screen, or press Ctrl+S to save a standalone offline HTML file that works forever without Wi-Fi.']
+    },
+    'zh-TW': {
+      headline: '把任何閒置手機、平板或電腦螢幕，變成最耐看的桌面時鐘。',
+      problem: [
+        ['時鐘 App 充滿廣告、彈窗，或被通知干擾視線', '全螢幕純淨錶面，遠遠看依然清晰不刺眼'],
+        ['想把舊 iPad 當桌上時鐘卻不能裝新 App', '開瀏覽器就能跑，還能存成離線單檔永久使用']
+      ],
+      highlights: [
+        '多款精選簡約錶面，桌機、平板與手機自動適配比例',
+        '高對比大字設計，開會、讀書、教室遠看都一目了然',
+        '支援 Ctrl+S 單檔離線保存，沒網路也能穩穩報時'
+      ],
+      scenarios: ['舊平板／舊手機復活成桌面時鐘', '讀書、考試、會議室計時看板', '極簡床頭與工作桌擺設'],
+      keywords: '線上桌面時鐘, 全螢幕時鐘, 免費無廣告時鐘, 離線時鐘, TaiOne',
+      faq: ['舊平板沒有網路也能當桌面時鐘嗎？', '可以！連網開啟一次並加到主畫面，或直接下載離線單檔 HTML，之後完全斷網也能當成專屬桌面時鐘。']
+    }
+  },
+  'timer': {
+    en: {
+      headline: 'Ten number keys. Start a countdown in six taps or fewer.',
+      problem: [
+        ['Scroll-wheel pickers are slow and fiddly when cooking or studying', 'Direct 0–9 keypad entry just like a microwave — tap and go'],
+        ['Browser timers break when you lose Wi-Fi', 'Runs locally in your browser and saves as an offline HTML file']
+      ],
+      highlights: [
+        'Instant microwave-style keypad: type 3-0-0 and start a 3-minute timer immediately',
+        'Clear audio alert and huge remaining-time display',
+        'Zero ads, zero tracking, works on phones, tablets, and desktops'
+      ],
+      scenarios: ['Cooking and pour-over coffee timing', 'Quick classroom quizzes and group discussions', 'Short workout or stretching intervals'],
+      keywords: 'free online timer, fast countdown timer, microwave keypad timer, offline timer, TaiOne',
+      faq: ['Why a number keypad instead of spinning wheels?', 'Spinning three separate wheels for hours, minutes, and seconds wastes time. With ten number keys you can start any countdown in under two seconds.']
+    },
+    'zh-TW': {
+      headline: '十個數字鍵，六下以內就能開始倒數的極速計時器。',
+      problem: [
+        ['手機內建滾輪選分選秒太慢，煮菜手忙腳亂時很難滑', '像微波爐一樣直接按數字鍵，按完秒開始倒數'],
+        ['網頁計時器廣告一堆、斷網就打不開', '純本地執行、零廣告，還可下載成單一離線檔']
+      ],
+      highlights: [
+        '直覺十鍵輸入：直接輸入時間數字，最多 6 下就能啟動',
+        '超大字體剩餘時間與清晰提醒音，遠看也不漏接',
+        '跨手機、平板、電腦即開即用，不需登入任何帳號'
+      ],
+      scenarios: ['手沖咖啡、泡麵、烘焙廚房計時', '課堂小組討論與限時測驗', '快速午休與拉筋伸展倒數'],
+      keywords: '線上計時器, 快速倒數計時器, 免費無廣告計時器, 離線計時器, TaiOne',
+      faq: ['為什麼不用滾輪而用十個數字鍵？', '滾輪需要滑動對準分與秒，數字鍵像微波爐面板一樣直覺，兩秒內就能啟動倒數。']
+    }
+  },
+  'calculator': {
+    en: {
+      headline: 'Big keys, your own background photo, and a satisfying sound for every tap.',
+      problem: [
+        ['Tiny cramped calculator buttons cause constant mis-taps', 'Generous, high-contrast keys with adjustable transparency'],
+        ['Default calculators feel cold and lifeless', 'Use your own favorite photo as the backdrop without uploading it anywhere']
+      ],
+      highlights: [
+        'Large, easy-to-hit keys for phones, tablets, and touchscreens',
+        'Pick any local photo as your background with adjustable key transparency',
+        'Optional crisp key sound feedback; 100% local and private'
+      ],
+      scenarios: ['Everyday shopping and bill splitting', 'Comfortable large-key calculator for parents and seniors', 'Personalized desk calculator on a tablet'],
+      keywords: 'free online calculator, big button calculator, custom background calculator, offline calculator, TaiOne',
+      faq: ['Is my background photo uploaded to any server?', 'Never. Your photo stays 100% inside your local browser storage and never leaves your device.']
+    },
+    'zh-TW': {
+      headline: '大按鍵、可換自己喜歡的照片當底圖，每按一下都有療癒音效。',
+      problem: [
+        ['手機計算機按鍵太小，算帳常按錯鄰近數字', '放大版清晰按鍵，視覺與手感都更不容易誤觸'],
+        ['市面計算機 App 廣告多又冰冷', '零廣告、可自訂本機背景照片與按鍵透明度，照片絕不上傳']
+      ],
+      highlights: [
+        '寬大好按的數字鍵盤，手機與平板單手也能輕鬆操作',
+        '自由放上家人、寵物或風景照片當背景，並微調按鍵透明度',
+        '支援按鍵音效回饋，完全免費且可離線保存使用'
+      ],
+      scenarios: ['日常記帳、菜市場算帳與聚餐分帳', '給長輩使用的大字大按鍵計算機', '打造專屬風格的平板桌面計算機'],
+      keywords: '線上計算機, 大按鍵計算機, 自訂背景計算機, 免費無廣告計算機, TaiOne',
+      faq: ['我選的背景照片會被上傳到網路嗎？', '完全不會！所有圖片與計算都只在你的裝置本地處理，不會上傳任何資料。']
+    }
+  },
+  'note-paper': {
+    en: {
+      headline: 'A clean digital sketchpad — with a clever hidden eraser waiting to be found.',
+      problem: [
+        ['Note apps force accounts, folders, and sync prompts just to jot down a quick sketch', 'Opens straight to a blank sheet ready for finger, stylus, or mouse'],
+        ['Cluttered toolbars steal half the screen on phones', 'Minimal canvas with a playful hidden eraser for effortless corrections']
+      ],
+      highlights: [
+        'Instant blank canvas for handwriting, diagrams, and quick math scratchwork',
+        'Smooth touch, Apple Pencil, stylus, and mouse drawing support',
+        'Works 100% offline with zero cloud lock-in'
+      ],
+      scenarios: ['Explaining an idea or map sketch to someone across the table', 'Scratch paper for math problems or phone numbers', 'Quick kid-friendly drawing pad offline'],
+      keywords: 'free online sketchpad, handwriting notepad, offline drawing pad, browser whiteboard, TaiOne',
+      faq: ['Does Notepad require an account or cloud sync?', 'No. It opens instantly with zero login and runs entirely offline in your browser.']
+    },
+    'zh-TW': {
+      headline: '打開就能畫、就能寫的手寫便箋——還藏著一個等你發現的橡皮擦。',
+      problem: [
+        ['只是想隨手寫個字或畫草圖，筆記軟體卻要登入、開資料夾', '點開直接是一張乾淨的紙，手指、觸控筆、滑鼠馬上寫'],
+        ['複雜工具列佔滿手機螢幕', '極簡留白介面，加上藏在細節裡的巧思橡皮擦']
+      ],
+      highlights: [
+        '秒開即寫的數位便條紙，畫示意圖、算草稿、寫筆記都順手',
+        '流暢支援手機觸控、平板手寫筆與電腦滑鼠',
+        '100% 本地離線運行，不怕筆記被傳上不明伺服器'
+      ],
+      scenarios: ['跟朋友當面畫路線圖或解釋概念', '學生算數學、記電話號碼的隨手草稿紙', '搭車沒網路時給小朋友當畫板'],
+      keywords: '線上便條紙, 手寫便箋, 免費網頁畫板, 離線塗鴉板, TaiOne',
+      faq: ['手寫便箋需要註冊或連網嗎？', '完全不用！打開瀏覽器即可書寫，也能下載離線單檔永久保存。']
+    }
+  },
+  'scrolling-text': {
+    en: {
+      headline: 'Line up multiple phones side by side to form one giant scrolling LED banner.',
+      problem: [
+        ['Single-phone banner apps look tiny in concerts, airports, or crowds', 'Syncs multiple phones together into one continuous wide scrolling message'],
+        ['LED marquee apps lock fonts and colors behind paywalls', 'Completely free, ad-free, and works offline in any browser']
+      ],
+      highlights: [
+        'Multi-phone sync mode turns 2, 3, or more phones into one seamless banner',
+        'Crisp high-contrast scrolling text readable from across a venue',
+        'Instant browser launch — friends can join without installing any app'
+      ],
+      scenarios: ['Concert cheering and fan banners with friends', 'Airport pickup signs that stand out instantly', 'Shopfront or event booth announcements'],
+      keywords: 'scrolling text banner, multi-phone LED sign, concert banner web app, free marquee text, TaiOne',
+      faq: ['Do my friends need to install an app to link phones together?', 'No! Everyone simply opens the same browser page — no App Store download or account required.']
+    },
+    'zh-TW': {
+      headline: '把好幾支手機排成一列，串成一條超長同步跑馬燈！',
+      problem: [
+        ['一支手機字太小，在演唱會或接機現場根本看不清楚', '支援多支手機並排串聯，讓大字橫跨多台螢幕連續滾動'],
+        ['跑馬燈 App 動不動跳廣告、改個顏色還要付費', '完全免費、無廣告，朋友不用裝 App 開網頁就能一起排']
+      ],
+      highlights: [
+        '獨創多機並排串聯模式，2 支、3 支以上手機合體成巨型應援牆',
+        '高對比清晰大字，遠距離或暗處依然醒目',
+        '免安裝、無廣告，也可單機離線當接機牌或攤位看板'
+      ],
+      scenarios: ['演唱會、球賽跟朋友並排舉超長應援字', '機場、高鐵站醒目接機舉牌', '市集攤位、活動現場即時公告'],
+      keywords: '手機跑馬燈, 多機同步跑馬燈, 演唱會應援燈牌, 免費接機跑馬燈, TaiOne',
+      faq: ['跟朋友串聯多支手機需要下載 App 嗎？', '不需要！大家直接用手機瀏覽器打開網頁就能一起使用，跨 iPhone 與 Android 皆可。']
+    }
+  },
+  'night-light': {
+    en: {
+      headline: 'A gentle bedside night light with warm colors and an automatic sleep timer.',
+      problem: [
+        ['Hotel rooms or unfamiliar bedrooms are pitch dark at night', 'Turns your phone or tablet into a soft, eye-friendly ambient glow'],
+        ['Leaving a screen on all night drains battery', 'Built-in sleep timer gently turns off after you fall asleep']
+      ],
+      highlights: [
+        'Warm, low-glare color presets tuned for nighttime comfort',
+        'Simple sleep timer so you never worry about leaving it on',
+        'Zero ads, zero popups, works completely offline on trips'
+      ],
+      scenarios: ['Travel and hotel stays without a bedside lamp', 'Nighttime parenting, nursing, or checking on kids', 'Calming warm ambient light before sleep'],
+      keywords: 'screen night light, bedside lamp web app, sleep timer night light, free offline night light, TaiOne',
+      faq: ['Will an ad suddenly flash bright white while I am sleeping?', 'Never. TaiOne tools have zero ads and zero popups, so the screen stays calm and predictable.']
+    },
+    'zh-TW': {
+      headline: '柔和不刺眼的螢幕小夜燈，還能設定定時安心入睡。',
+      problem: [
+        ['出差住飯店或半夜起床太暗，開房間大燈又太刺眼', '手機一秒變成溫暖柔和的床頭小夜燈'],
+        ['怕開整晚耗電，或免費 App 突然跳出刺眼白底廣告', '內建睡眠定時關閉，且永遠零廣告、不亂跳視窗']
+      ],
+      highlights: [
+        '多款護眼暖色調與亮度微調，夜晚使用溫和不打擾睡意',
+        '貼心睡眠定時功能，安心入睡後自動熄燈',
+        '支援離線使用，出國搭機、露營、住飯店隨開隨用'
+      ],
+      scenarios: ['出差旅遊飯店床頭照明', '半夜育兒餵奶、巡視孩子不驚醒家人', '睡前放鬆的柔和氛圍燈'],
+      keywords: '螢幕小夜燈, 手機床頭燈, 定時小夜燈, 免費無廣告小夜燈, TaiOne',
+      faq: ['睡到一半會不會跳出白底廣告閃到眼睛？', '絕不會。本工具完全無廣告、無推播，並可離線獨立運作。']
+    }
+  },
+  'fill-light': {
+    en: {
+      headline: 'Studio-style screen fill light for selfies, video calls, and tabletop photos.',
+      problem: [
+        ['Dim cafes and backlit rooms ruin selfies and video calls', 'Adjust screen color temperature and brightness to flatter any skin tone'],
+        ['Carrying a physical LED ring light everywhere is bulky', 'Your phone or tablet screen becomes an instant portable softbox']
+      ],
+      highlights: [
+        'Smooth color temperature (warm to cool) and brightness controls',
+        'Even, diffused screen illumination that acts like a mini softbox',
+        'Works offline with zero ads or camera permissions required'
+      ],
+      scenarios: ['Better lighting on Zoom, Meet, or Teams video calls', 'Selfies and portrait fill in dim restaurants', 'Food, product, and macro photography side-lighting'],
+      keywords: 'screen fill light, selfie light web app, video call lighting, portable softbox screen, TaiOne',
+      faq: ['Does Fill Light require camera access?', 'No. It simply turns your screen into a customizable soft light source with zero permissions needed.']
+    },
+    'zh-TW': {
+      headline: '隨時隨地的口袋補光燈——自拍、視訊會議、拍美食都能調出好氣色。',
+      problem: [
+        ['餐廳昏暗或視訊開會背光，臉色看起來暗沉蠟黃', '自由滑動調整色溫（暖光到冷白光）與亮度，瞬間提亮氣色'],
+        ['不想出門還要多帶一顆實體補光燈', '把手機或平板螢幕變成均勻柔和的隨身柔光箱']
+      ],
+      highlights: [
+        '無段式色溫與亮度調整，暖調、自然光、冷白光一滑到位',
+        '大面積柔和發光，比手機閃光燈更自然不死白',
+        '免權限、零廣告、可離線，備用手機秒變專業副燈'
+      ],
+      scenarios: ['居家視訊會議、線上簡報補臉光', '暗處自拍、朋友聚餐拍人像補光', '拍美食、模型、手作小物側打柔光'],
+      keywords: '螢幕補光燈, 自拍補光, 視訊會議補光, 免費補光燈網頁, TaiOne',
+      faq: ['補光燈需要開啟相機權限嗎？', '不需要！它純粹將螢幕變成可調色溫與亮度的柔光面，零權限、零上傳。']
+    }
+  },
+  'lightbox': {
+    en: {
+      headline: 'Lock any reference image on screen and trace it directly onto paper.',
+      problem: [
+        ['Tracing off a tablet screen fails because your hand keeps zooming or shifting the picture', 'One-tap screen lock freezes the image in place so you can rest paper and draw freely'],
+        ['Physical LED tracing pads cost money and take up desk space', 'Your existing iPad or phone becomes a bright tracing lightbox in seconds']
+      ],
+      highlights: [
+        'Pinch to scale and position your image, then lock touch input completely',
+        'Max-brightness backlit mode shines clearly through drawing or calligraphy paper',
+        '100% local — your reference images never leave your device'
+      ],
+      scenarios: ['Learning drawing, anime line art, and botanical illustration', 'Calligraphy, lettering, and embroidery pattern transfer', 'Kids practicing strokes and shapes on paper'],
+      keywords: 'online tracing lightbox, tablet tracing pad, lock image for tracing, free drawing lightbox, TaiOne',
+      faq: ['How do I unlock the screen after tracing?', 'Follow the clear unlock gesture shown on screen — accidental palm touches while drawing will never shift your artwork.']
+    },
+    'zh-TW': {
+      headline: '把圖片鎖定在螢幕上不亂跑，平板與手機秒變專業描圖燈箱！',
+      problem: [
+        ['墊張紙在平板上描圖，手一碰到螢幕圖片就跑位或縮放', '一鍵鎖定畫面與縮放比例，手掌靠著紙張安心描繪'],
+        ['偶爾想練畫或轉印圖案，不想特地買實體 LED 拷貝台', '現有的 iPad 或手機瞬間變成高亮度描圖燈箱']
+      ],
+      highlights: [
+        '支援圖片縮放、旋轉定位後一鍵防誤觸鎖定',
+        '高亮度背光模式，墊上描圖紙或一般畫紙都清晰透光',
+        '圖片全程本地讀取不上傳，免費無廣告且可離線使用'
+      ],
+      scenarios: ['插畫線稿描繪、漫畫與動漫臨摹練習', '書法字帖、手作刺繡與印章圖案轉印', '親子共畫與兒童筆順描紅'],
+      keywords: '線上描圖燈箱, 平板拷貝台, 臨摹燈箱, 螢幕鎖定描圖, TaiOne',
+      faq: ['我選來描圖的照片會上傳雲端嗎？', '不會！所有圖片都在你的裝置瀏覽器本地載入，完全保護隱私。']
+    }
+  },
+  'find-me': {
+    en: {
+      headline: 'Find friends in a crowd with a simple orange arrow — no account, no map app.',
+      problem: [
+        ['Sharing a spot at festivals, parks, or trips usually requires adding friends on chat/map apps', 'Send one link or QR code; your friend follows a giant orange compass arrow and live distance'],
+        ['Heavy map apps struggle on weak signal and track your location history', 'Works offline once cached, stores zero location history on any server']
+      ],
+      highlights: [
+        'Share current GPS spot or paste any Google/Apple Maps link as a meeting point',
+        'Big, unmistakable orange arrow points straight toward the destination with live distance',
+        'Coordinates stay inside the URL fragment or QR code — zero backend tracking'
+      ],
+      scenarios: ['Reuniting at music festivals, night markets, and huge parks', 'Remembering where you parked your car or scooter', 'Guiding family or travelers to a meeting point without logins'],
+      keywords: 'meetup compass, find friend arrow, offline GPS compass, share location QR no app, TaiOne',
+      faq: ['Does Meetup Compass track my location on a server?', 'No. Shared coordinates live only inside the link fragment or QR code you send, and everything runs locally on your phone.']
+    },
+    'zh-TW': {
+      headline: '不用加好友、不用開地圖 App——靠一根橘色大箭頭在人海中找朋友。',
+      problem: [
+        ['在音樂祭、夜市或出國旅遊跟朋友走散，看地圖東南西北轉半天還是找不到', '傳一個位置連結或掃 QR Code，畫面直接出現大箭頭指著對方方向與直線距離'],
+        ['一般定位 App 要註冊帳號，還會把行蹤留在雲端伺服器', '免帳號、免後端伺服器，座標只存在你分享的連結或離線 QR 裡']
+      ],
+      highlights: [
+        '支援定位目前位置，也能貼上 Google / Apple 地圖網址預先約好集合點',
+        '超大橘色方向箭頭＋即時直線距離，對不擅長看地圖的人超友善',
+        '內建 QR Code 掃描與離線使用能力，斷網也能點對點交換座標'
+      ],
+      scenarios: ['音樂祭、跨年晚會、大公園與夜市找走散的朋友', '記住自己把車停在哪裡（停車位導引）', '帶長輩或團員出遊設定集合點'],
+      keywords: '集合指南針, 定位尋人箭頭, 免裝App找朋友, 離線GPS指南針, TaiOne',
+      faq: ['它會把我的定位上傳到伺服器追蹤嗎？', '完全不會！位置資訊只存在你分享給朋友的網址片段或 QR Code 中，沒有任何伺服器紀錄。']
+    }
+  },
+  'clinometer': {
+    en: {
+      headline: 'Turn your phone into a precision bubble level and tilt meter.',
+      problem: [
+        ['Hanging a picture frame or leveling a desk when you have no physical spirit level', 'Instant bubble level and degree readout right in your mobile browser'],
+        ['App Store level apps are loaded with intrusive full-screen ads', 'Zero ads, instant load, works offline anytime']
+      ],
+      highlights: [
+        'Dual-axis tabletop bubble level plus edge-angle tilt measurement',
+        'Clear numeric angle readout alongside visual level feedback',
+        'Zero installation, zero ads, works offline as a saved HTML file'
+      ],
+      scenarios: ['Hanging picture frames, shelves, and TV mounts straight', 'Leveling tables, tripods, washing machines, and 3D printers', 'Checking ramp slopes or DIY woodworking angles'],
+      keywords: 'online bubble level, phone spirit level, clinometer web app, free tilt meter, TaiOne',
+      faq: ['Does it work on both iPhone and Android?', 'Yes. Allow device motion/orientation access when prompted and lay your phone flat or along an edge.']
+    },
+    'zh-TW': {
+      headline: '手機平放桌面，立刻變身高精度水平儀與坡度傾角計。',
+      problem: [
+        ['掛畫框、調書桌或架腳架時，手邊剛好沒有實體水平尺', '打開手機瀏覽器就能測水平氣泡與精確傾斜角度'],
+        ['下載水平儀 App 打開先看 5 秒全螢幕廣告', '免安裝、零廣告，一秒開啟就能量']
+      ],
+      highlights: [
+        '直覺氣泡水平顯示搭配即時角度數字讀數',
+        '支援平面雙軸校平與側邊傾斜測量',
+        '免費開源、免裝 App，加到主畫面斷網也能用'
+      ],
+      scenarios: ['掛畫框、安裝層板、調整電視壁掛架', '校平書桌、相機腳架、洗衣機與 3D 列印機', 'DIY 木工與居家修繕測角度'],
+      keywords: '手機水平儀, 線上氣泡水平尺, 傾角儀, 免費水平儀網頁, TaiOne',
+      faq: ['iPhone 和 Android 都能用嗎？', '都可以！在手機瀏覽器開啟並允許感測器權限即可即時量測。']
+    }
+  },
+  'sound-meter': {
+    en: {
+      headline: 'Compare ambient noise levels live with your device microphone — 100% locally.',
+      problem: [
+        ['Wondering how loud a cafe, classroom, or neighbor noise really is', 'Real-time relative decibel meter and visual level history in your browser'],
+        ['Worried a sound app might record or upload your audio', 'Microphone audio is processed purely in memory and never recorded or transmitted']
+      ],
+      highlights: [
+        'Live noise gauge with peak and average comparison',
+        '100% local Web Audio processing — zero recording, zero uploads',
+        'Instant browser launch with no ads or account walls'
+      ],
+      scenarios: ['Checking classroom or study room noise levels', 'Comparing appliance, fan, or AC loudness', 'Quick acoustic checks before recording podcasts or meetings'],
+      keywords: 'online sound meter, decibel meter web app, microphone noise checker, free dB meter, TaiOne',
+      faq: ['Does Sound Meter record or upload my voice?', 'Never. Audio stays exclusively inside your browser’s local Web Audio analyzer and is discarded immediately.']
+    },
+    'zh-TW': {
+      headline: '用麥克風即時比較環境音量與分貝變化——絕不錄音、絕不上傳。',
+      problem: [
+        ['想知道教室、咖啡廳、冷氣或環境噪音到底有多大聲', '即時顯示相對音量曲線與高低比較，一目了然'],
+        ['擔心免費分貝計 App 偷偷錄音或蒐集隱私', '所有聲音僅在瀏覽器記憶體即時分析，不錄音、不存檔、不上傳']
+      ],
+      highlights: [
+        '即時音量指針與動態變化呈現，輕鬆比較不同環境噪度',
+        '100% 本地 Web Audio 運算，完整守護麥克風隱私',
+        '免安裝、無廣告，手機與電腦皆可快速使用'
+      ],
+      scenarios: ['教室、自習室與會議室音量管理', '比較電扇、冷氣、空氣清淨機運轉聲大小', '錄製 Podcast 或開會前快速測試環境安靜度'],
+      keywords: '線上音量計, 手機分貝計, 噪音測試網頁, 免費分貝計, TaiOne',
+      faq: ['音量計會錄下我的聲音或上傳網路嗎？', '絕對不會！音訊只在瀏覽器本地即時計算數值，不會錄製也不會傳輸任何聲音檔案。']
+    }
+  },
+  'tempo': {
+    en: {
+      headline: 'Rock-solid web metronome with crisp audio clicks and silent visual flashes.',
+      problem: [
+        ['Many web metronomes drift out of tempo under browser load', 'Precision Web Audio scheduling keeps every beat locked on time'],
+        ['Practicing silently in shared spaces or loud stages', 'Switch seamlessly between audible clicks and visual beat flashes']
+      ],
+      highlights: [
+        'Accurate BPM control and time signatures with accented downbeats',
+        'Visual flash mode for silent practice or noisy rehearsal rooms',
+        'Zero ads, zero latency jitter, and works 100% offline'
+      ],
+      scenarios: ['Daily piano, guitar, drums, and violin practice', 'Group rehearsals and rhythm training', 'Keeping steady cadence for running or rehab exercises'],
+      keywords: 'free online metronome, accurate web metronome, visual flash metronome, offline BPM tempo, TaiOne',
+      faq: ['Can I use the metronome offline in a practice room with no Wi-Fi?', 'Yes! Add it to your Home Screen or save the standalone offline HTML file to use anywhere without signal.']
+    },
+    'zh-TW': {
+      headline: '穩準不飄拍的免費節拍器，支援清脆拍點聲與靜音閃光模式。',
+      problem: [
+        ['很多網頁節拍器打著打著就會飄拍卡頓', '採用高精度 Web Audio 排程，每一拍都穩準到位'],
+        ['在安靜場所或吵雜練團室聽不清滴答聲', '支援視覺閃光提示，靜音也能精準抓拍']
+      ],
+      highlights: [
+        '精準 BPM 調整與拍號重音設定，練琴打拍最順手',
+        '聲音點擊與螢幕閃光雙模式，隨時切換不打擾他人',
+        '免安裝、零廣告，琴房沒網路也能離線穩定使用'
+      ],
+      scenarios: ['鋼琴、吉他、爵士鼓、弦樂日常練拍', '樂團合奏與音樂課節奏訓練', '跑步步頻與復健韻律計拍'],
+      keywords: '線上節拍器, 免費精準節拍器, 練琴節拍器, 離線 BPM 節拍器, TaiOne',
+      faq: ['琴房收不到網路也能用這個節拍器嗎？', '可以！加到手機主畫面或下載離線 HTML 檔，完全斷網也能穩準打拍。']
+    }
+  },
+  'tuner': {
+    en: {
+      headline: 'Play a note and see instantly if you are sharp, flat, or dead in tune.',
+      problem: [
+        ['Clip-on tuners run out of battery right before practice or a gig', 'Instant chromatic browser tuner using your phone or laptop mic'],
+        ['Tuner apps lock basic instruments behind subscriptions', 'Completely free, zero ads, and processes audio 100% locally']
+      ],
+      highlights: [
+        'Fast real-time pitch detection showing exact note and sharp/flat offset',
+        'Works with guitar, ukulele, violin, bass, wind instruments, and vocals',
+        '100% offline-capable and private — audio never leaves your device'
+      ],
+      scenarios: ['Quick guitar and ukulele tuning anywhere', 'Violin, cello, and wind instrument intonation practice', 'Vocal pitch checking for singers and choirs'],
+      keywords: 'free online tuner, chromatic guitar tuner, ukulele tuner web app, offline instrument tuner, TaiOne',
+      faq: ['Does it work for ukulele, violin, and vocals — not just guitar?', 'Yes! It detects pitch chromatically across instruments and human voice, showing whether you are sharp or flat.']
+    },
+    'zh-TW': {
+      headline: '撥一條弦或唱一個音，立刻看懂偏高、偏低還是準在音上。',
+      problem: [
+        ['練團或上台前才發現夾式調音器沒電或忘記帶', '打開手機瀏覽器收音，一秒變身十二平均律調音器'],
+        ['調音 App 充滿廣告，甚至連基本功能都要訂閱解鎖', '永遠免費、無廣告，音訊全程本地運算絕不上傳']
+      ],
+      highlights: [
+        '即時高靈敏音高偵測，清楚標示音名與偏高／偏低幅度',
+        '適用吉他、烏克麗麗、小提琴、貝斯、管樂與人聲練唱',
+        '免安裝、支援離線使用，帶去哪裡都能隨時調音'
+      ],
+      scenarios: ['吉他與烏克麗麗快速調弦', '弦樂與管樂音準練習', '合唱團與聲樂發聲定音檢查'],
+      keywords: '線上調音器, 免費吉他調音器, 烏克麗麗調音, 離線調音器, TaiOne',
+      faq: ['除了吉他以外，烏克麗麗或小提琴也能用嗎？', '都可以！它支援全音階偵測，任何樂器與人聲都能即時顯示音高準度。']
+    }
+  },
+  'big-text-board': {
+    en: {
+      headline: 'Text automatically grows to fill the screen — making conversations with hard-of-hearing loved ones effortless.',
+      problem: [
+        ['Shouting across a noisy room or repeating yourself to older adults with hearing loss is exhausting', 'Type or dictate a sentence and watch it scale up to giant, crystal-clear type automatically'],
+        ['Typing notes in messaging apps leaves tiny text and clutters chat history', 'Built specifically for face-to-face display, with frequent phrases and a one-tap privacy mode']
+      ],
+      highlights: [
+        'Auto-fitting giant typography fills the entire phone or tablet screen',
+        'Save frequent phrases & recent history, or enable “Don’t save conversations” for total privacy',
+        'Works 100% offline in 18 languages — ideal for hospitals, clinics, and noisy venues'
+      ],
+      scenarios: ['Talking warmly with older adults or loved ones with hearing loss', 'Communicating clearly at hospitals, pharmacies, or clinics', 'Showing addresses, orders, or messages in noisy cafes and airports'],
+      keywords: 'big text display app, hearing loss communication tool, large text board for seniors, free offline accessibility app, TaiOne',
+      faq: ['Can I use Big Text Board on a shared device without leaving private conversations behind?', 'Yes! Turn on “Don’t save conversations” in the help menu to hide history and stop recording new messages.']
+    },
+    'zh-TW': {
+      headline: '文字自動撐滿整個螢幕，讓跟聽力退化的長輩對話變得輕鬆又溫柔。',
+      problem: [
+        ['跟聽力不好的阿公阿嬤說話得一直大喊，既費力又怕聽起來像在兇人', '打字或用語音輸入，字體自動放大撐滿整個手機／平板螢幕，長輩一眼看清'],
+        ['用記事本或 LINE 打字給長輩看，字太小又容易留下一堆雜亂紀錄', '專為面對面溝通設計，內建常用短語，還有一鍵「不保存對話」隱私模式']
+      ],
+      highlights: [
+        '智慧滿版大字排版，無論長短句都自動縮放到最舒適易讀的尺寸',
+        '支援常用句星號收藏、快速清除與 6 秒復原，更支援隱私無痕模式',
+        '免費、零廣告、18 國語言，醫院診間沒有網路也能離線開啟'
+      ],
+      scenarios: ['陪高齡長輩、聽障親友日常聊天與看醫生', '在吵雜餐廳、市場、機場面對面溝通', '出國旅遊把翻譯好的大字直接拿給對方看'],
+      keywords: '大字對話板, 長輩溝通大字報, 聽障輔助工具, 免費手機大字看板, TaiOne',
+      faq: ['如果是在診所或共用平板上使用，會留下私人對話紀錄嗎？', '不會！點開「? → 不保存對話」就會隱藏歷史並停止記錄新訊息，保護雙方隱私。']
+    }
+  },
+  'typing-studio': {
+    en: {
+      headline: 'Master touch typing across 17 world keyboards — with floating translucent hands and zero ads.',
+      problem: [
+        ['Most typing sites drown learners in ads, logins, and English-only drills', '17 world keyboards, 18 interface languages, floating finger guides, and zero sign-up'],
+        ['School computer labs often lack reliable internet or block cloud apps', 'Downloads as a single 100% offline HTML file with built-in teacher homework grading']
+      ],
+      highlights: [
+        'Dynamic floating translucent hands align with your exact keyboard layout and custom finger habits',
+        'Real-frequency vocabulary corpora (not random gibberish) plus 17×17 cross-language glosses',
+        'Optional gamification, multiplayer F1 races, and 100% offline single-file HTML for classrooms'
+      ],
+      scenarios: ['Kids and students learning proper 10-finger touch typing at school', 'Language learners practicing Japanese, Korean, Zhuyin, Arabic, Thai, or European keyboards', 'Adults breaking hunt-and-peck habits without ads or subscriptions'],
+      keywords: 'free touch typing tutor, offline typing practice, 17 keyboards, Zhuyin typing, guided hands typing, TaiOne',
+      faq: ['Can teachers use Typing Studio in offline school computer labs?', 'Yes! Press Ctrl+S to save one standalone offline HTML file onto a USB drive — it includes lessons, real-frequency word banks, and serverless homework grading.']
+    },
+    'zh-TW': {
+      headline: '17 國鍵盤十指盲打與跨語詞彙練習——浮動雙手引導、零廣告、學校機房免連網。',
+      problem: [
+        ['一般打字網站廣告滿天飛、還要註冊帳號，而且多半只有英文', '支援台灣注音、英文、日韓、東南亞與歐洲共 17 國鍵盤與 18 種介面語言，免註冊零廣告'],
+        ['國中小電腦教室常斷網，或受限於輸入法選字框干擾練習', '實體鍵位直讀免切換輸入法，還能 Ctrl+S 存成單一離線檔放隨身碟帶著走']
+      ],
+      highlights: [
+        '動態半透明浮動雙手精準對齊 10 指休息鍵位，並支援小手／個人指法自訂',
+        '採用國教院 TBCL、108 課綱等真實詞頻語料，搭配 17×17 雙向詞彙釋義與實境短句',
+        '內建老師免後端出作業與 10 秒批次批改、可選遊戲化模式與多人即時賽車'
+      ],
+      scenarios: ['台灣國中小學生學注音與英文十指盲打', '學外語時同步練日文、韓文、泰文、法德西文鍵盤', '上班族戒掉二指神功、提升打字流暢度'],
+      keywords: '多語盲打, 免費注音打字練習, 十指盲打教學, 離線打字練習, 學校電腦課打字, TaiOne',
+      faq: ['練習中文注音時，Windows 輸入法選字框會跳出來干擾嗎？', '不會！它採用實體鍵位直讀（IME 免疫），不用反覆切換系統輸入法就能流暢練習。']
+    }
+  },
+  'typing-test-zh': {
+    en: {
+      headline: 'Freshly generated Chinese passages that test real typing speed — not memorization.',
+      problem: [
+        ['Fixed typing passages let people memorize sentences instead of measuring real speed', 'Generates fresh Chinese passages every round for an honest WPM/CPM score'],
+        ['Chinese typing test sites are cluttered with banners and slow logins', 'Opens straight to the test, ad-free and offline-ready']
+      ],
+      highlights: [
+        'Freshly composed Chinese text every session to prevent rote memorization',
+        'Clear speed and accuracy breakdown right after finishing',
+        'Zero ads, zero login, works offline in any modern browser'
+      ],
+      scenarios: ['Self-testing real Chinese typing speed before exams or jobs', 'Classroom timed Chinese typing assessments', 'Daily 1-minute Chinese input warm-up'],
+      keywords: 'Chinese typing test, free CPM speed test, Traditional Chinese typing, offline typing test, TaiOne',
+      faq: ['Does it work with my favorite Chinese input method (Zhuyin, Cangjie, Pinyin)?', 'Yes! You type naturally with your system’s Chinese input method to measure your real-world speed.']
+    },
+    'zh-TW': {
+      headline: '每次都是全新生成的中文文章，測出你最真實的中文打字速度。',
+      problem: [
+        ['固定文章練久了都在背內容，測不出真正的中打實力', '每次測驗重新生成自然中文段落，徹底排除背題誤差'],
+        ['傳統中打測速網站版面雜亂、廣告多', '極簡專注介面、零廣告免登入，打開就能開測']
+      ],
+      highlights: [
+        '動態生成全新中文測驗文本，怎麼測都不靠記憶灌水',
+        '即時計算每分鐘字數（CPM）與正確率，弱點一目了然',
+        '免費開源、支援離線保存，適合學校與個人長期追蹤進步'
+      ],
+      scenarios: ['公職／證照考試與求職前中打速度自測', '學校資訊課限時中文輸入測驗', '每日 1 分鐘中打提速暖身'],
+      keywords: '中文打字測速, 免費中打測試, 注音打字速度, 倉頡測速, TaiOne',
+      faq: ['可以用自己的注音、倉頡、嘸蝦米或拼音輸入法來測嗎？', '完全可以！直接使用你電腦原本的中文輸入法打字，測出最貼近日常工作的真實速度。']
+    }
+  },
+  'typing-test-en': {
+    en: {
+      headline: 'Random English word streams that prevent memorization and pinpoint your weak keys.',
+      problem: [
+        ['Repeating the same paragraphs hides weak finger combinations', 'Unpredictable word sequences expose real accuracy bottlenecks'],
+        ['Ad-heavy typing tests distract your eyes mid-sprint', 'Calm, distraction-free layout with instant restart and offline support']
+      ],
+      highlights: [
+        'Randomized English vocabulary challenges real muscle memory',
+        'Clean WPM, accuracy, and weak-spot feedback',
+        'Ad-free, sign-up free, and runs offline in a single HTML file'
+      ],
+      scenarios: ['Measuring true English WPM for work or study', 'Pinpointing awkward keys and letter pairs to practice', 'Quick 60-second typing warm-ups'],
+      keywords: 'English typing test, free WPM speed test, offline typing test, no ads typing test, TaiOne',
+      faq: ['Do I need to create an account to take unlimited tests?', 'No. Take as many tests as you want with zero accounts, ads, or paywalls.']
+    },
+    'zh-TW': {
+      headline: '隨機英文單字流測速——不靠背文章，精準揪出你的打字弱點鍵。',
+      problem: [
+        ['反覆打同一篇文章會掩蓋手指不順的盲區', '隨機單字組合考驗真實肌肉記憶，直接點出容易按錯的鍵位'],
+        ['測速網頁廣告閃爍，害人分心打錯字', '純淨無干擾畫面，測完一鍵重來，還能離線使用']
+      ],
+      highlights: [
+        '隨機高頻英文單字流，杜絕死背、測出真實 WPM',
+        '清楚回報打字速度、正確率與卡頓弱點',
+        '免登入、零廣告、可單檔離線保存'
+      ],
+      scenarios: ['求職、寫程式、英文檢定前自我測速', '找出打英文字最常按錯的鍵位加強', '每天 1 分鐘英打手感熱身'],
+      keywords: '英文打字測速, 免費 WPM 測試, 英打速度檢定, 無廣告英打測速, TaiOne',
+      faq: ['需要註冊帳號才能無限次測速嗎？', '完全不需要，打開就能無限次免費測驗，也不會收集你的輸入資料。']
+    }
+  },
+  'stopwatch': {
+    en: {
+      headline: 'Record, compare, and review split lap times with zero clutter.',
+      problem: [
+        ['Tiny lap lists on phone stopwatches make comparing splits painful', 'Clean, readable split table built for instant comparison'],
+        ['Web stopwatches pause or break when offline at tracks or gyms', 'Runs 100% locally in your browser even without signal']
+      ],
+      highlights: [
+        'Fast Start, Lap, and Reset controls with crisp millisecond precision',
+        'Easy-to-scan lap history to compare pacing across rounds',
+        'Ad-free, offline-ready, works on phones, tablets, and laptops'
+      ],
+      scenarios: ['Track running, swimming, and cycling lap splits', 'Timing speeches, presentations, and lab experiments', 'Speedcubing and multi-round game timing'],
+      keywords: 'lap stopwatch online, split timer web app, free offline stopwatch, track lap timer, TaiOne',
+      faq: ['Does Lap Stopwatch work offline at an outdoor track?', 'Yes. Add it to your Home Screen or save the offline HTML file and it runs with zero internet.']
+    },
+    'zh-TW': {
+      headline: '精準記錄並比較每一圈的分圈時間，操場、實驗室與簡報計時都好用。',
+      problem: [
+        ['一般碼錶分圈清單擠成一團，很難一眼比較哪一圈快、哪一圈慢', '清晰俐落的分圈紀錄表，每圈配速差異一目了然'],
+        ['在操場或地下室沒訊號，線上碼錶就開不起來', '支援加到主畫面與離線單檔，完全斷網照常精準計時']
+      ],
+      highlights: [
+        '毫秒級精準計時，開始、計圈、重設按鍵好按不誤觸',
+        '清楚列出每圈分段與累計時間，方便事後檢討配速',
+        '零廣告、免安裝，手機與電腦大螢幕都清晰好讀'
+      ],
+      scenarios: ['操場跑步、游泳、自行車分圈配速', '物理／化學實驗多階段計時與簡報分段控時', '魔術方塊與多回合競賽計時'],
+      keywords: '分圈碼錶, 線上碼表, 免費計圈計時器, 離線碼錶, TaiOne',
+      faq: ['去戶外操場沒網路也能用嗎？', '可以！加到手機主畫面或下載離線 HTML 檔，斷網也能穩定運作。']
+    }
+  },
+  'simple-stopwatch': {
+    en: {
+      headline: 'Two big buttons. Nothing else in your way.',
+      problem: [
+        ['When you just need to time something fast, extra lap menus get in the way', 'Stripped back to two unmistakable buttons and huge digits'],
+        ['Hard to tap accurately while exercising or holding equipment', 'Oversized touch targets you can hit without even looking closely']
+      ],
+      highlights: [
+        'Ultra-minimal two-button interface: Start/Stop and Reset',
+        'Giant legible numbers readable across a gym or classroom',
+        'Zero ads, instant load, 100% offline capable'
+      ],
+      scenarios: ['Planks, workouts, and quick fitness timing', 'Board games, speeches, and classroom activities', 'Anyone who wants the simplest possible stopwatch'],
+      keywords: 'simple stopwatch, big button stopwatch, minimalist online timer, free offline stopwatch, TaiOne',
+      faq: ['How is Simple Stopwatch different from Lap Stopwatch?', 'Simple Stopwatch removes lap tables completely so you get the biggest possible digits and just two effortless buttons.']
+    },
+    'zh-TW': {
+      headline: '只有兩個超大按鈕的極簡碼錶——專心計時，零多餘干擾。',
+      problem: [
+        ['只是想單純計時，太多分圈與進階設定反而礙手礙腳', '把畫面精簡到極致：超大數字＋兩個絕對不會按錯的大按鈕'],
+        ['運動或拿著東西時很難瞄準小小按鈕', '超大觸控區，餘光一掃就能準確按下開始或停止']
+      ],
+      highlights: [
+        '極致簡潔雙按鈕設計（開始／暫停與重設），完全免學習',
+        '超清晰大字體，從健身墊或教室後方也能一眼看清',
+        '免安裝、無廣告、支援離線單檔永久使用'
+      ],
+      scenarios: ['棒式撐體、跳繩與居家健身計時', '桌遊、演講、課堂小遊戲單純計時', '喜歡極簡、不想被複雜功能打擾的使用者'],
+      keywords: '極簡碼錶, 大按鈕碼錶, 免費線上碼表, 離線簡易碼錶, TaiOne',
+      faq: ['簡易碼錶和分圈碼錶差在哪裡？', '簡易碼錶刻意拿掉分圈列表，把全部空間留給超大數字與兩個大按鈕，適合追求極致純粹的計時需求。']
+    }
+  },
+  'mental-math': {
+    en: {
+      headline: 'Sharpen your mental math and challenge friends to beat your exact score.',
+      problem: [
+        ['Math drill apps are packed with ads, paywalls, and childish clutter', 'Clean, fast arithmetic practice with customizable difficulty for kids and adults alike'],
+        ['Practicing alone gets boring quickly', 'Share a challenge link so friends can race against your score']
+      ],
+      highlights: [
+        'Flexible difficulty levels covering addition, subtraction, multiplication, and division',
+        'Challenge friends to beat your score with instant replayability',
+        '100% free, ad-free, and runs offline for schools and travel'
+      ],
+      scenarios: ['Elementary students building fast mental calculation fluency', 'Adults keeping their brain sharp during coffee breaks', 'Friendly family or classroom math score challenges'],
+      keywords: 'mental math practice, free arithmetic game, math challenge web app, offline math drill, TaiOne',
+      faq: ['Is Mental Math suitable for both kids and adults?', 'Yes! You can dial the difficulty from gentle elementary drills all the way up to fast multi-digit brain teasers.']
+    },
+    'zh-TW': {
+      headline: '自由調整難度的心算練習，還能出題挑戰朋友打破你的紀錄！',
+      problem: [
+        ['心算 App 廣告多、關卡鎖付費，小朋友很容易誤點廣告', '完全免費零廣告，介面清爽專注，大人小孩都放心使用'],
+        ['自己默默刷題很快失去動力', '內建分數挑戰機制，隨時找朋友或同學一較高下']
+      ],
+      highlights: [
+        '加減乘除與多段難度自由調整，從入門到高速心算通通涵蓋',
+        '即時反饋與分數挑戰，越算越有成就感',
+        '免註冊、可離線，學校平板與長途搭車最佳腦力訓練'
+      ],
+      scenarios: ['國小學生日常加減乘除心算訓練', '上班族與銀髮族每天 3 分鐘活化大腦', '朋友聚會、親子同樂心算搶答挑戰'],
+      keywords: '心算練習, 免費心算遊戲, 國小加減乘除練習, 離線算術遊戲, TaiOne',
+      faq: ['大人和小朋友都適合玩嗎？', '適合！可以自由調整運算種類與數字難度，從小學生入門到大人高速挑戰都能找到最剛好的節奏。']
+    }
+  },
+  'dice': {
+    en: {
+      headline: 'Shake your phone to roll 1 to 6 dice — no loose dice rolling off the table.',
+      problem: [
+        ['Missing dice ruins board game night or travel games', 'Roll 1 to 6 crisp dice instantly by shaking your phone or tapping'],
+        ['Dice apps ask for weird permissions or blast video ads between rolls', 'Zero ads, zero tracking, instant offline rolls']
+      ],
+      highlights: [
+        'Supports 1 to 6 dice with tactile shake-to-roll and tap-to-roll',
+        'Crisp faces and automatic total calculation at a glance',
+        'Works 100% offline — great for flights, camping, and road trips'
+      ],
+      scenarios: ['Board games, tabletop RPGs, and party drinking games', 'Travel and camping when physical dice are left behind', 'Quick classroom probability demonstrations'],
+      keywords: 'online dice cup, shake to roll dice, free virtual dice, offline dice roller, TaiOne',
+      faq: ['Can I roll dice on a computer without shaking?', 'Yes! Just tap or click to roll on desktops, laptops, and tablets.']
+    },
+    'zh-TW': {
+      headline: '搖一搖手機就擲出 1 到 6 顆骰子——再也不怕骰子掉到桌底下！',
+      problem: [
+        ['玩桌遊、聚會玩吹牛時手邊剛好沒骰子，或骰子滾不見', '手機一搖就開擲，支援 1 到 6 顆骰子自由切換'],
+        ['骰子 App 擲幾次就跳出全螢幕影片廣告超掃興', '永遠零廣告、免安裝，斷網露營搭機也能盡情搖']
+      ],
+      highlights: [
+        '支援體感搖手機擲骰與點擊擲骰，手感俐落不卡頓',
+        '1 到 6 顆骰子自由選擇，點數清晰好讀',
+        '免費開源、100% 離線可用，隨時隨地開局'
+      ],
+      scenarios: ['派對聚會、吹牛遊戲與桌遊替代骰子', '露營、搭飛機、旅行輕裝玩遊戲', '數學課機率教學示範'],
+      keywords: '線上骰盅, 搖手機擲骰子, 免費虛擬骰子, 離線骰盅, TaiOne',
+      faq: ['電腦沒有體感搖晃也能用嗎？', '可以！在電腦或平板上直接點擊就能流暢擲骰。']
+    }
+  },
+  'drinks': {
+    en: {
+      headline: 'Tilt your phone to sip a playful virtual drink right from the screen.',
+      problem: [
+        ['Want a quick lighthearted icebreaker or party gag without downloading bloated novelty apps', 'Open one link, pick a drink, and tilt your phone to pour and sip'],
+        ['Novelty apps are notorious for ad spam and tracking', 'Pure, playful browser physics with zero ads and zero data collection']
+      ],
+      highlights: [
+        'Responsive tilt physics lets liquid slosh and pour naturally as you tip your phone',
+        'Fun variety of virtual drinks to switch in a tap',
+        'Instant browser toy that works offline with zero ads'
+      ],
+      scenarios: ['Fun party icebreaker and laughs with friends', 'Entertaining kids safely with zero ad popups', 'Quick lighthearted desk break'],
+      keywords: 'virtual drink web app, tilt phone drink simulator, fun browser toy, free offline novelty app, TaiOne',
+      faq: ['Does it require installing anything from the App Store?', 'No! Open it directly in Safari or Chrome and tilt your phone to sip.']
+    },
+    'zh-TW': {
+      headline: '傾斜手機就能喝一口螢幕裡的虛擬飲料——最療癒的聚會小玩具！',
+      problem: [
+        ['聚會想玩點輕鬆有趣的互動小玩具，卻不想下載滿是廣告的惡搞 App', '打開瀏覽器就能選杯飲料，傾斜手機看著液體傾倒暢飲'],
+        ['給小朋友玩手機最怕誤點廣告連結', '純淨無廣告、不連外部追蹤，斷網也能安全玩']
+      ],
+      highlights: [
+        '靈敏重力感測物理效果，傾斜角度決定液面晃動與飲用速度',
+        '多款趣味飲品一鍵切換，隨時換口味',
+        '免安裝、零廣告、可離線保存的純粹瀏覽器小彩蛋'
+      ],
+      scenarios: ['朋友聚餐、派對破冰搞笑互動', '零廣告安全逗小朋友開心的小玩具', '工作空檔放鬆一笑的趣味小品'],
+      keywords: '手機喝飲料, 虛擬飲料杯, 趣味網頁小玩具, 免費無廣告趣味 App, TaiOne',
+      faq: ['需要從商店下載 App 嗎？', '完全不用！直接用手機瀏覽器打開就能靠感測器傾斜暢飲。']
+    }
+  },
+  'counter': {
+    en: {
+      headline: 'One big button. Every tap adds 1 — fast, tactile, and impossible to miss.',
+      problem: [
+        ['Losing track while counting reps, visitors, knitting stitches, or inventory', 'Giant full-screen tap target lets you count without staring at your screen'],
+        ['Simple counter apps are bloated with ads and popups', 'Instant launch, zero ads, remembers your count locally']
+      ],
+      highlights: [
+        'Oversized primary tap button prevents accidental misses',
+        'Easy undo/subtract and reset controls tucked safely out of the way',
+        'Works 100% offline with zero tracking or ads'
+      ],
+      scenarios: ['Counting event visitors, headcounts, and attendance', 'Tracking workout reps, laps, and meditation chants', 'Knitting rows, inventory checks, and scorekeeping'],
+      keywords: 'online tally counter, click counter web app, free offline counter, big button counter, TaiOne',
+      faq: ['Will my count disappear if I accidentally refresh the page?', 'Your count is saved locally in your browser storage so you will not lose track mid-count.']
+    },
+    'zh-TW': {
+      headline: '一個超大按鈕，每按一下就加 1——盲按也不會漏計的極速計數器。',
+      problem: [
+        ['數人數、算運動次數、織毛線算針數時，一分心就忘記數到第幾個', '超大點擊區不用盯著螢幕看，憑手感就能穩定計數'],
+        ['單純想計個數，App 卻跳出廣告打斷節奏', '零廣告、免安裝，本地自動記住目前數字不怕重整歸零']
+      ],
+      highlights: [
+        '特大加一按鈕，單手盲按超順手、不怕按偏',
+        '減一與歸零鍵安全區隔，避免誤觸毀掉整段紀錄',
+        '完全免費、支援離線單檔，活動現場沒網路照樣穩穩數'
+      ],
+      scenarios: ['活動入場人數、點名與人流統計', '健身組數次數、跳繩與念佛計數', '編織行數、庫存盤點與比賽計分'],
+      keywords: '線上計數器, 手機按壓計數器, 免費免費人數統計, 離線計數器, TaiOne',
+      faq: ['不小心重整網頁，原本數的數字會不見嗎？', '不會！計數器會自動將目前數字保存在本機瀏覽器中，不怕意外中斷。']
+    }
+  },
+  'lucky-top': {
+    en: {
+      headline: 'Give the top a spin and reveal a warm little wish for your day.',
+      problem: [
+        ['Need a tiny moment of delight or a lighthearted daily fortune without spammy horoscope sites', 'Spin a charming digital top for a calm, uplifting daily wish'],
+        ['Fortune apps demand accounts and bombard you with notifications', 'Zero login, zero ads, pure whimsy right in your browser']
+      ],
+      highlights: [
+        'Playful spinning-top motion that lands on a thoughtful daily wish',
+        'Warm, calm design across 18 languages',
+        'Works completely offline with zero ads or tracking'
+      ],
+      scenarios: ['A cheerful 10-second morning ritual', 'Sharing a fun daily wish with friends or coworkers', 'Lighthearted party or holiday fortune draw'],
+      keywords: 'lucky spinning top, daily fortune web app, free digital wish spinner, TaiOne',
+      faq: ['Does Lucky Spinning Top work offline?', 'Yes! Save it to your Home Screen or download the offline HTML file to spin anytime.']
+    },
+    'zh-TW': {
+      headline: '轉一下幸運陀螺，為今天轉出一句溫柔的好運祝福。',
+      problem: [
+        ['每天想抽個小幸運，卻被運勢網站滿滿的彈跳廣告壞了心情', '轉動可愛的數位陀螺，用最純粹的方式收穫今日祝福'],
+        ['不想為了抽張籤就註冊帳號或被推播打擾', '零登入、零廣告、18 國語言，點開就能轉']
+      ],
+      highlights: [
+        '流暢生動的陀螺旋轉動畫，每次停下都是一份驚喜祝福',
+        '溫暖治癒的視覺風格，支援 18 種語言',
+        '免費開源、可離線保存，隨時隨地轉出好心情'
+      ],
+      scenarios: ['每天早上 10 秒開啟好心情的小儀式', '跟朋友、同事互相分享今日幸運祝福', '過年、節慶與聚會的輕鬆抽好運互動'],
+      keywords: '幸運陀螺, 今日運勢抽籤, 免費祝福小工具, 趣味網頁抽籤, TaiOne',
+      faq: ['沒有網路也能轉幸運陀螺嗎？', '可以！加到主畫面或下載離線單檔 HTML，隨時隨地都能轉。']
+    }
+  },
+  'countdown': {
+    en: {
+      headline: 'See days left until what you are looking forward to — or days since a milestone.',
+      problem: [
+        ['Countdown apps charge subscriptions just to track more than two events', 'Track unlimited countdowns and anniversaries completely free'],
+        ['Personal dates should not require uploading your life to a cloud account', 'All events stay 100% local on your own device']
+      ],
+      highlights: [
+        'Supports both upcoming countdowns (days left) and past milestones (days since)',
+        'Clean, calm cards that make important dates effortless to read',
+        'Private local storage, zero ads, works completely offline'
+      ],
+      scenarios: ['Counting down to trips, weddings, exams, and retirements', 'Tracking anniversaries, baby age, or habit streaks', 'Keeping project deadlines visible without bloat'],
+      keywords: 'free days countdown, anniversary tracker web app, offline countdown days, no login countdown, TaiOne',
+      faq: ['Are my personal dates synced to any server?', 'No. All your events are stored exclusively in your local browser storage for total privacy.']
+    },
+    'zh-TW': {
+      headline: '一眼看見距離期待的日子還有幾天，或是重要紀念日已經過了幾天。',
+      problem: [
+        ['倒數日 App 超過兩個事件就要付月費，還把私人日子上傳雲端', '無限事件完全免費，所有日期 100% 保存在你自己的裝置上'],
+        ['界面花俏雜亂，反而看不清楚剩下幾天', '清爽卡片排版，倒數與正數紀念日一目了然']
+      ],
+      highlights: [
+        '同時支援「倒數還有幾天」與「已經過了幾天」兩種計算模式',
+        '零廣告、免註冊，隱私日期絕不離開你的手機或電腦',
+        '支援離線單檔保存與 18 國語言'
+      ],
+      scenarios: ['出國旅行、考試、婚禮、連假倒數', '交往結婚紀念日、寶寶出生天數、戒菸習慣天數追蹤', '專案截止日與目標進度提醒'],
+      keywords: '倒數日網頁, 免費紀念日計算, 天數倒數工具, 離線倒數日, TaiOne',
+      faq: ['我記錄的紀念日和行程會上傳到雲端嗎？', '完全不會！所有資料都只存在你的本機瀏覽器，隱私完全掌握在自己手裡。']
+    }
+  },
+  'focus-clock': {
+    en: {
+      headline: 'Alternate calm focus blocks and breaks while tracking your daily total.',
+      problem: [
+        ['Pomodoro apps nag you with accounts, streak guilt, and paywalled stats', 'Calm focus/break cycles with your daily total right on screen — zero accounts'],
+        ['Losing track of how much deep work you actually finished today', 'Automatically tallies your completed focus time locally']
+      ],
+      highlights: [
+        'Effortless focus and break alternation tuned for deep work and studying',
+        'Tracks today’s total focused minutes privately in your browser',
+        'Distraction-free design, zero ads, and works 100% offline'
+      ],
+      scenarios: ['Pomodoro study sessions for students and exam prep', 'Deep work blocks for coding, writing, and design', 'Keeping healthy break rhythms while working from home'],
+      keywords: 'focus clock, free pomodoro timer, offline study timer, daily focus tracker, TaiOne',
+      faq: ['Does Focus Clock work offline without losing today’s total?', 'Yes! Your preferences and daily focus total are stored locally in your browser and work completely offline.']
+    },
+    'zh-TW': {
+      headline: '專注與休息自然交替，順手記下你今天累積了多少深度專注時間。',
+      problem: [
+        ['番茄鐘 App 動不動要登入、推付費訂閱，反而讓人分心', '免登入、零廣告，打開就能直接進入專注與休息節奏'],
+        ['一整天忙完不知道自己到底專心了多久', '自動在本地累計今日總專注時數，給你最踏實的成就感']
+      ],
+      highlights: [
+        '專注與休息自動交替切換，幫助維持高效節奏不過勞',
+        '自動統計今日累積專注時間，資料只留在自己裝置裡',
+        '極簡耐看、支援 18 語系與完全離線使用'
+      ],
+      scenarios: ['考前衝刺、論文寫作與圖書館讀書番茄鐘', '工程師寫程式、設計師創作的深度工作區塊', '居家辦公提醒定時起身休息'],
+      keywords: '專注時鐘, 免費番茄鐘, 離線讀書計時器, 深度工作計時, TaiOne',
+      faq: ['斷網讀書時，今日累積的專注時間還會記錄嗎？', '會！所有設定與今日專注總時數都保存在本機瀏覽器，完全不需網路。']
+    }
+  },
+  'same-frame': {
+    en: {
+      headline: 'Take turns behind the camera and align the exact same framing with a faint ghost guide.',
+      problem: [
+        ['When two people take turns photographing each other at a scenic spot, the second photo is always crooked or framed differently', 'Overlays a faint 30% ghost of the first shot so the second person aligns the background effortlessly'],
+        ['Photo-overlay apps charge subscriptions or upload your photos to the cloud', '100% local in your browser — photos never leave your phone and save directly as clean JPEGs']
+      ],
+      highlights: [
+        'Adjustable semi-transparent ghost overlay (hold viewfinder to peek cleanly)',
+        'Take unlimited shots per composition, review in-app, and save JPEGs or a ZIP',
+        'Zero uploads, zero ads, works offline on iPhone, Android, and desktop webcams'
+      ],
+      scenarios: ['Couples and friends taking turns shooting matching travel photos', 'Before-and-after transformation, growth, or seasonal time-lapse shots', 'Consistent product or desk setup photos from the exact same angle'],
+      keywords: 'same frame camera, ghost overlay camera web app, before after photo alignment, free offline camera guide, TaiOne',
+      faq: ['Are my photos uploaded anywhere when using Same Frame?', 'Never! All camera frames and saved JPEGs stay strictly inside your device’s local browser storage until you save or share them.']
+    },
+    'zh-TW': {
+      headline: '兩個人輪流幫對方拍，靠半透明殘影對齊背景，輕鬆拍出完美同框與前後對比照！',
+      problem: [
+        ['情侶或朋友出遊輪流幫對方拍，換手後構圖總是歪掉、大小比例全走樣', '畫面自動疊上第一張照片的 30% 半透明參考線，換人掌鏡也能秒速對齊背景'],
+        ['市面疊影拍照 App 要付費訂閱，還擔心私房照被傳上雲端', '100% 在手機瀏覽器本地運算，零上傳、零廣告，直接存成乾淨 JPG 或 ZIP']
+      ],
+      highlights: [
+        '可調透明度半透明參考圖（長按取景框可暫時隱藏檢視原畫面）',
+        '同一組構圖不限張數連拍，拍完可批次挑選儲存 JPG 或打包 ZIP',
+        '免裝 App、免登入、照片絕不上傳，支援離線與桌面鏡頭'
+      ],
+      scenarios: ['情侶、好友出遊輪流互拍「完美對稱同框照」', '減重、植栽、裝潢、四季風景的「同角度 Before / After」紀錄', '手作與商品攝影保持完全一致的拍攝角度'],
+      keywords: '同框拍照, 疊影對齊相機, Before After 拍照對齊, 免費離線拍照輔助, TaiOne',
+      faq: ['用同框拍照拍的照片會上傳到網路嗎？', '完全不會！所有照片都只保存在你手機本機的瀏覽器裡，絕不經過任何伺服器。']
+    }
+  },
+  'xiangqi': {
+    en: {
+      headline: 'Play Chinese Chess (Xiangqi) offline against a 6-level AI with move evaluation and endgame setup.',
+      problem: [
+        ['Most Xiangqi apps are stuffed with ads, popups, and mandatory logins', 'Calm wood board, instant play, zero ads, and works 100% offline'],
+        ['Wanting to study classic games or set up endgames without clunky desktop software', 'Built-in endgame editor, PGN/FEN import/export, and textbook board PNG sharing']
+      ],
+      highlights: [
+        '6 calibrated AI levels from Beginner to Master, completely MIT open source',
+        'Move evaluation arrows, undo/redo, swap sides, and custom endgame setup',
+        'Share clean textbook board PNGs, offline endgame QR codes, and Ctrl+S standalone HTML'
+      ],
+      scenarios: ['Relaxing offline Chinese Chess on flights, trains, or commutes', 'Teaching kids and beginners with calm hints and undo', 'Setting up and sharing classic Xiangqi endgames with friends'],
+      keywords: 'free online Xiangqi, Chinese Chess offline AI, Xiangqi endgame setup, no ads Chinese chess, TaiOne',
+      faq: ['What is the difference between Xiangqi and Xiangqi Master?', 'Xiangqi is ultra-lightweight and MIT-licensed for instant loading; Xiangqi Master embeds the 3000+ ELO KuihuaFish NNUE WASM engine (GPL-3.0) for grandmaster-strength play.']
+    },
+    'zh-TW': {
+      headline: '純淨木紋、零廣告的免費中國象棋——6 級 AI、局勢評估、名局打譜與自由擺殘局。',
+      problem: [
+        ['市面象棋 App 廣告多到瘋掉、每盤都要看影片，還要逼登入', '清爽護眼木紋棋盤，打開直接開下，零廣告、免註冊、完全離線'],
+        ['想研究殘局或跟棋友分享盤面卻沒有好工具', '內建自由擺殘局、PGN/FEN 匯出入、教科書級盤面 PNG 與離線 QR 分享']
+      ],
+      highlights: [
+        'L1–L6 六級校準 AI，搭配著法評估、悔棋、換邊與名局打譜',
+        '支援自由擺殘局、拍照輔助轉 FEN、一鍵輸出乾淨殘局圖片分享',
+        '超輕量 MIT 開源，Ctrl+S 可存成單一離線 HTML 檔永久珍藏'
+      ],
+      scenarios: ['搭飛機、搭高鐵斷網時輕鬆下一盤象棋', '長輩與初學者無壓力學象棋、隨時悔棋與提示', '棋友間擺殘局、匯出盤面圖片互相切磋'],
+      keywords: '免費線上象棋, 離線中國象棋, 象棋殘局擺設, 無廣告象棋 AI, TaiOne',
+      faq: ['「象棋」和「象棋大師」有什麼差別？', '輕量版「象棋」檔案極小、載入最快（MIT 授權）；「象棋大師」則內建 3000+ ELO 的 KuihuaFish NNUE 神經網路引擎（GPL-3.0），適合想挑戰人類天花板棋力的棋友。']
+    }
+  },
+  'xiangqi-master': {
+    en: {
+      headline: 'Grandmaster 3000+ ELO Chinese Chess (KuihuaFish NNUE WASM) packed into one offline HTML file.',
+      problem: [
+        ['World-class Xiangqi engines normally require desktop installs or cloud servers', 'Runs KuihuaFish (Pikafish-derived) + CC0 NNUE natively in your browser via WebAssembly — zero server needed'],
+        ['Hard to analyze deep variations and win probabilities on mobile', 'Native MultiPV evaluation arrows, calibrated WDL win-rate percentages, and single-piece search']
+      ],
+      highlights: [
+        'Full-strength Level 6 Grandmaster (3000+ ELO) alongside familiar L1–L5 tiers',
+        'Native MultiPV top-move arrows, WDL win probability, and single-piece searchmoves analysis',
+        '100% offline — even exports as a ~7.2 MB standalone portable HTML file (GPL-3.0)'
+      ],
+      scenarios: ['Serious Xiangqi players analyzing games and endgames offline', 'Testing your skills against human-ceiling grandmaster AI on phone or tablet', 'Studying classic games with live NNUE win-rate evaluation'],
+      keywords: 'Xiangqi Master, Pikafish WASM online, 3000 ELO Chinese Chess AI, offline NNUE Xiangqi, TaiOne',
+      faq: ['Does Level 6 Grandmaster need an internet connection or server?', 'No! The entire KuihuaFish WebAssembly engine and NNUE neural network run 100% locally in your browser even in airplane mode.']
+    },
+    'zh-TW': {
+      headline: '把 3000+ ELO 特級大師象棋引擎塞進一個離線檔案——搭飛機也能跟人類天花板對弈！',
+      problem: [
+        ['想用頂尖 NNUE 象棋引擎覆盤，通常得在電腦折騰安裝軟體或依賴雲端伺服器', '直接在瀏覽器透過 WebAssembly 本地執行 KuihuaFish（衍生自 Pikafish）＋ NNUE 神經網路，免裝免伺服器'],
+        ['手機上很難看懂多分支變化與真實勝率評估', '原生支援 MultiPV 多路箭頭、校準 WDL 勝率百分比與單子精算分析']
+      ],
+      highlights: [
+        'L1–L5 統一階梯＋L6 全火力特級大師（對標人類天花板 3000+ ELO）',
+        '完整保留名局打譜、自由擺殘局、PGN/FEN 與教科書盤面圖片分享',
+        '100% 離線執行，Ctrl+S 可存成約 7.2 MB 可攜式單檔 HTML（GPL-3.0 開源）'
+      ],
+      scenarios: ['進階棋友離線深度覆盤與殘局攻防分析', '隨時在手機／平板挑戰世界頂尖 AI 棋力', '搭配名局打譜即時觀察每一步的 NNUE 勝率變化'],
+      keywords: '象棋大師, Pikafish 網頁版, 3000 ELO 象棋 AI, 離線 NNUE 象棋引擎, TaiOne',
+      faq: ['第 6 級特級大師需要連網或靠雲端伺服器算棋嗎？', '完全不需要！整個 KuihuaFish WASM 引擎與神經網路都在你的裝置本地背景運算，開飛航模式一樣全速運作。']
+    }
+  },
+  'chess': {
+    en: {
+      headline: 'Calm, ad-free offline Chess with 6 AI levels, 100 verified classic games, and endgame setup.',
+      problem: [
+        ['Major chess sites push subscriptions, popups, and require accounts just to play offline', 'Instant zero-login chess with a serene wood board and 100% offline play'],
+        ['Beginners need friendly guidance without feeling overwhelmed', '6 clear difficulty tiers, interactive classic game replay, and clean move hints']
+      ],
+      highlights: [
+        '6 calibrated AI levels with move evaluation, undo/redo, and side swapping',
+        '100 engine-verified classic games & checkmate studies you can take over at any move',
+        'Lightweight MIT open-source build with PGN/FEN, clean PNG board export, and offline HTML'
+      ],
+      scenarios: ['Casual offline chess on commutes, flights, and breaks', 'Learning famous games and checkmate patterns interactively', 'Setting up chess puzzles and sharing clean board images'],
+      keywords: 'free offline chess, no ads online chess, chess classic games replay, MIT chess web app, TaiOne',
+      faq: ['Should I choose Chess or Chess Master?', 'Pick Chess for ultra-fast lightweight play (MIT license); pick Chess Master when you want the 3400+ ELO Stockfish 19 Lite NNUE engine (GPL-3.0).']
+    },
+    'zh-TW': {
+      headline: '無廣告、免登入的純淨離線西洋棋——6 級 AI、100 局引擎驗證名局與殘局擺設。',
+      problem: [
+        ['主流西洋棋網站不斷推銷付費會員，沒有網路就打不開', '純靜態免登入、零廣告，打開立刻對弈且 100% 離線可用'],
+        ['想透過名局學殺法卻找不到好用的互動打譜介面', '內建 100 局引擎驗證經典名局與殺法，任何一步都能「從此接手」實戰']
+      ],
+      highlights: [
+        'L1–L6 六級校準棋力、局勢評估箭頭、自由擺殘局與 PGN/FEN 匯出入',
+        '100 局名局互動打譜，支援自動應著、隨時接手與回打譜',
+        '超輕量 MIT 開源，一鍵輸出乾淨殘局圖與離線 QR Code'
+      ],
+      scenarios: ['通勤、搭機斷網隨時來一盤西洋棋', '透過 100 局經典名局與殺法自學西洋棋', '自由擺殘局並分享給棋友解題'],
+      keywords: '免費西洋棋, 離線西洋棋, 西洋棋名局打譜, 無廣告西洋棋, TaiOne',
+      faq: ['「西洋棋」和「西洋棋大師」怎麼選？', '日常輕鬆玩選輕量版「西洋棋」（載入極快、MIT 授權）；想用 Stockfish 19 深度覆盤或挑戰 3400+ ELO 選「西洋棋大師」（GPL-3.0）。']
+    }
+  },
+  'chess-master': {
+    en: {
+      headline: 'Stockfish 19 Lite NNUE (3400+ ELO) running 100% offline in your browser — no server required.',
+      problem: [
+        ['Cloud Stockfish analysis eats subscriptions or stops working the moment you go offline', 'Single-threaded Stockfish 19 Lite WASM + NNUE runs directly in a browser Web Worker — zero server, zero COOP/COEP issues'],
+        ['Mobile chess analysis tools are cluttered and slow', 'Clean MultiPV top-3 arrows, calibrated WDL win rates, and single-piece searchmoves']
+      ],
+      highlights: [
+        '3400+ ELO Level 6 Grandmaster engine plus unified L1–L5 training tiers',
+        'Progressive Fast / Deep / Full MultiPV evaluation with WDL win probabilities',
+        'Includes 100 verified classic games, endgame editor, PGN/FEN, and standalone offline HTML (GPL-3.0)'
+      ],
+      scenarios: ['Club and tournament players analyzing PGN games offline', 'Deep opening & endgame prep on a plane or train', 'Studying 100 classic games with live Stockfish 19 NNUE evaluation'],
+      keywords: 'Stockfish 19 online offline, Chess Master 3400 ELO, WASM NNUE chess engine, free offline Stockfish, TaiOne',
+      faq: ['Does Stockfish 19 really run offline on an iPhone or Android phone?', 'Yes! It uses single-threaded WebAssembly without requiring SharedArrayBuffer, so it runs smoothly offline on phones, tablets, and desktops.']
+    },
+    'zh-TW': {
+      headline: '內建 3400+ ELO Stockfish 19 Lite NNUE 引擎——免伺服器、手機斷網也能跑的西洋棋大師！',
+      problem: [
+        ['雲端 Stockfish 分析往往要付費訂閱，一斷網就不能覆盤', '單執行緒 Stockfish 19 Lite WASM + NNUE 直接在瀏覽器背景運算，免伺服器、手機平板皆順暢'],
+        ['想看多分支深度評估與真實勝率卻被複雜介面勸退', '提供快速／深度／全力三檔 MultiPV 漸進評估與 WDL 勝率百分比']
+      ],
+      highlights: [
+        '對標人類天花板（3400+ ELO）L6 特級大師，同時保留 L1–L5 親切階梯',
+        '原生 MultiPV + WDL 評估箭頭與單子 searchmoves 精算',
+        '完整包含 100 局名局打譜、殘局擺設、PGN/FEN 與 Ctrl+S 離線單檔（GPL-3.0）'
+      ],
+      scenarios: ['進階棋友離線覆盤與 PGN 深度分析', '搭飛機或無網路環境用 Stockfish 19 研究開局與殘局', '一邊看 100 局經典名局一邊用頂級引擎驗證著法'],
+      keywords: '西洋棋大師, Stockfish 19 網頁版, 3400 ELO 離線西洋棋, WASM NNUE 西洋棋, TaiOne',
+      faq: ['iPhone 或 Android 手機真的能離線跑 Stockfish 19 嗎？', '真的可以！它採用不需 SharedArrayBuffer 的單執行緒 WASM 技術，在手機、平板與電腦都能 100% 離線順跑。']
+    }
+  },
+  'rock-paper-scissors': {
+    en: {
+      headline: 'No late throws. No changing moves. Cryptographic SHA-256 Rock Paper Scissors.',
+      problem: [
+        ['In real life or over chat, someone always throws a split-second late or changes their mind', 'Both players lock a SHA-256 + 128-bit nonce hash first; neither move reveals until both commitments arrive'],
+        ['People forget what stakes or Best-of-N rules were agreed upon', 'Lock a mutual Match Agreement before round 1 and export a timestamped PNG Proof Card afterward']
+      ],
+      highlights: [
+        'Real SHA-256 Commit-Reveal verification locally in both browsers — zero central game server',
+        '1-tap Quick RPS or Formal Duel with Best-of-N, handicaps, timer, and up to 8 live spectators via QR',
+        'Downloadable PNG Proof Card with locked stakes, round history, and hash verification; plus local 2P & offline AI'
+      ],
+      scenarios: ['Fairly deciding who pays for coffee, picks dinner, or does the dishes', 'Settling friendly bets remotely over chat with cryptographic proof', 'Group decisions with live spectators scanning one QR code'],
+      keywords: 'anti-cheat rock paper scissors, SHA-256 commit reveal RPS, P2P QR rock paper scissors, fair online RPS, TaiOne',
+      faq: ['How does it prevent someone from peeking or changing their move?', 'Each browser hashes your move with a 128-bit random nonce using SHA-256 and exchanges only the hash first. Moves are revealed only after both hashes are locked, then verified locally.']
+    },
+    'zh-TW': {
+      headline: '不怕慢出、不怕反悔——用 SHA-256 密碼學公平決勝負的防作弊猜拳！',
+      problem: [
+        ['平常猜拳或線上猜拳，總有人慢半拍偷看、反悔耍賴', '雙方先以 SHA-256＋128-bit 隨機數加密鎖拳，兩邊都鎖定才同步開牌並本地驗算'],
+        ['贏了之後對方裝傻忘記原本約好的賭注或幾戰幾勝', '開局前雙方確認「賽前協議」，賽後一鍵輸出含時間戳與雜湊驗證的 PNG 存證卡']
+      ],
+      highlights: [
+        '純瀏覽器 P2P＋密碼學 Commit-Reveal，免帳號、免中央伺服器',
+        '支援一鍵快拳、正式對決（讓分／平手規則／讀秒倒數）與最多 8 人掃 QR 即時觀戰',
+        '賽後可存 PNG 存證卡，並內建同機雙人防偷看模式與離線 AI 練習'
+      ],
+      scenarios: ['公平決定誰請喝飲料、今晚吃什麼、誰洗碗', '跟遠端朋友打賭，用密碼學存證杜絕耍賴', '聚會多人掃同一個 QR Code 即時圍觀決鬥'],
+      keywords: '防作弊猜拳, SHA-256 猜拳, 線上公平猜拳, QR Code P2P 猜拳, TaiOne',
+      faq: ['它真的沒辦法偷看對方出什麼嗎？', '沒辦法！雙方出拳後會先加上 128-bit 隨機數做 SHA-256 雜湊交換，必須兩邊都鎖定後才會揭露原拳並由瀏覽器自動驗證雜湊是否相符。']
+    }
+  },
+  'othello': {
+    en: {
+      headline: 'Calm, offline Othello (Reversi) with 6 AI levels, classic studies, and WebRTC P2P play.',
+      problem: [
+        ['Mobile Reversi apps interrupt every game with ads and lack analysis tools', 'Clean eye-friendly board themes, instant offline play, and zero ads'],
+        ['Hard to learn corner control and endgame parity on your own', '14 classic opening & endgame studies, move evaluation, and custom board setup']
+      ],
+      highlights: [
+        '6 calibrated AI levels with move evaluation, undo, and 4 eye-friendly board themes',
+        '14 classic opening/endgame replays, custom endgame setup, and P2P online rooms via QR',
+        'Lightweight MIT open-source build with Ctrl+S standalone offline HTML'
+      ],
+      scenarios: ['Quick tactical Reversi matches offline anytime', 'Learning Othello corner strategy with 14 classic studies', 'Playing head-to-head with a friend via QR code with no sign-up'],
+      keywords: 'free online Othello, offline Reversi AI, P2P Othello QR, MIT Reversi web app, TaiOne',
+      faq: ['What is the difference between Othello and Othello Master?', 'Othello is ultra-lightweight (MIT); Othello Master embeds the world-champion Egaroucid WebAssembly engine (GPL-3.0) with exact endgame solving.']
+    },
+    'zh-TW': {
+      headline: '護眼零廣告的離線黑白棋——6 級 AI、14 局經典打譜、擺殘局與 P2P 線上對戰。',
+      problem: [
+        ['免費黑白棋 App 廣告滿屏，又缺少開局與殘局學習功能', '四款護眼盤面主題、免登入零廣告，完全離線流暢開局'],
+        ['想找朋友遠端對弈卻得下載同一個軟體加好友', '內建 WebRTC P2P 線上房間與 QR Code，掃碼免帳號直接對戰與觀戰']
+      ],
+      highlights: [
+        'L1–L6 六級棋力階梯、著法評估、14 局經典開局與殘局打譜',
+        '支援自由擺殘局、線上 P2P 雙人對弈與乾淨盤面圖片分享',
+        '極致輕量 MIT 開源，Ctrl+S 單檔離線保存永久可用'
+      ],
+      scenarios: ['隨時斷網來一盤爽快的黑白棋逆轉局', '研究搶角與奇偶性必勝殘局', '跟朋友免註冊掃 QR 線上對弈'],
+      keywords: '免費黑白棋, 離線 Othello, 線上雙人黑白棋, 無廣告黑白棋, TaiOne',
+      faq: ['「黑白棋」跟「黑白棋大師」有什麼不同？', '輕量版「黑白棋」載入極快（MIT 授權）；「黑白棋大師」內建世界冠軍級 Egaroucid WASM 引擎（GPL-3.0），殘局還能精確算透確切子差。']
+    }
+  },
+  'othello-master': {
+    en: {
+      headline: 'World-champion Egaroucid WASM Othello engine with exact endgame solving — 100% offline.',
+      problem: [
+        ['Solving exact Othello endgames normally requires native desktop engines', 'Runs Egaroucid for Web (WASM + neural network + opening book) directly in your browser offline'],
+        ['Guessing whether a move wins by +2 or loses by -4 in the final 16 moves', 'Evaluate shows exact predicted disc difference and calibrated win% for every legal move']
+      ],
+      highlights: [
+        'World-champion-class Egaroucid WebAssembly engine with deep exact endgame solver',
+        'Full legal-move evaluation showing exact disc difference (e.g., +4, -2) in endgames',
+        'Includes 14 classic studies, P2P QR rooms, 4 themes, and standalone offline HTML (GPL-3.0)'
+      ],
+      scenarios: ['Competitive Othello players training exact endgame calculation', 'Reviewing games with world-champion disc-difference evaluation', 'Challenging an unbeatable offline Reversi master on flights'],
+      keywords: 'Othello Master, Egaroucid WebAssembly online, exact Reversi endgame solver, offline Othello engine, TaiOne',
+      faq: ['Can Othello Master solve endgames to exact disc count offline?', 'Yes! Egaroucid’s endgame solver runs locally in WebAssembly and displays exact disc-difference scores on every legal move.']
+    },
+    'zh-TW': {
+      headline: '內建世界冠軍級 Egaroucid WASM 引擎與殘局精確解——手機也能離線算透黑白棋！',
+      problem: [
+        ['想算透黑白棋終盤確切勝敗子差，過去得在電腦裝專用軟體', '直接在瀏覽器離線跑 Egaroucid for Web（含開局庫、神經網路與超深殘局精確解）'],
+        ['最後十幾步總是算不清到底會贏 2 子還是輸 4 子', '點一下「◎ 評估」直接標出每一個合法落點的精確子差（如 +4、-2）與勝率']
+      ],
+      highlights: [
+        '世界冠軍級 Egaroucid WASM 引擎（L6 全火力＋殘局精確算透）',
+        '全合法手即時子差評估＋同步備援引擎熱身零卡頓',
+        '保留 14 局經典打譜、擺殘局、WebRTC 線上雙人對戰與離線單檔（GPL-3.0）'
+      ],
+      scenarios: ['進階黑白棋玩家訓練終盤精確計算力', '賽後覆盤檢視每一步的真實子差得失', '在沒有網路的旅途中挑戰世界冠軍級黑白棋 AI'],
+      keywords: '黑白棋大師, Egaroucid 網頁版, 黑白棋殘局精確解, 離線世界冠軍黑白棋, TaiOne',
+      faq: ['殘局真的能在手機瀏覽器離線精確算透嗎？', '可以！Egaroucid WASM 引擎全程在本地 Web Worker 執行，不需伺服器就能算透終盤精確子差。']
+    }
+  },
+  'gomoku': {
+    en: {
+      headline: 'Clean offline 15×15 Gomoku & Renju with 6 AI levels, forbidden-move rules, and P2P rooms.',
+      problem: [
+        ['Casual Gomoku apps ignore Renju forbidden moves (3-3, 4-4, overline) or flood you with ads', 'Supports both Free-style and official Renju rules with zero ads and offline play'],
+        ['Wanting to challenge a friend online without creating an account', 'Built-in WebRTC P2P room with QR code invite and live move log']
+      ],
+      highlights: [
+        'Full 15×15 board supporting both Free-style and Renju forbidden-move enforcement',
+        '6 calibrated AI tiers, interactive move log, undo, and PNG board sharing',
+        'MIT open source, 18 languages, and portable offline HTML download'
+      ],
+      scenarios: ['Classic five-in-a-row battles offline anytime', 'Practicing Renju 3-3 / 4-4 forbidden-move tactics', 'Instant online Gomoku matches with friends via QR code'],
+      keywords: 'free online Gomoku, offline Renju five in a row, P2P Gomoku QR, no ads Gomoku, TaiOne',
+      faq: ['Does it support Renju forbidden moves for Black?', 'Yes! Switch between Free-style and Renju mode with full Overline, 4-4, and 3-3 enforcement.']
+    },
+    'zh-TW': {
+      headline: '純淨離線 15×15 五子棋——支援無禁手與連珠禁手規則、6 級 AI 與 QR 線上對戰。',
+      problem: [
+        ['一般五子棋 App 廣告滿天飛，還常常不支援正式連珠禁手規則', '完整支援自由規則與連珠禁手（長連／四四／三三），零廣告且完全離線'],
+        ['想跟朋友遠端下盤五子棋還得註冊帳號', '內建 WebRTC P2P 房間，掃個 QR Code 立刻開局']
+      ],
+      highlights: [
+        '標準 15×15 棋盤，無禁手與連珠禁手一鍵切換',
+        'L1–L6 六級 AI、可捲動棋譜紀錄、悔棋與乾淨盤面 PNG 分享',
+        'MIT 開源、18 國語言，Ctrl+S 可下載離線單檔永久暢玩'
+      ],
+      scenarios: ['通勤、聚會隨時離線下五子棋', '熟悉正式連珠禁手規則與四三殺法', '跟朋友免登入掃碼線上對弈'],
+      keywords: '免費五子棋, 離線五子棋, 連珠禁手五子棋, 線上雙人五子棋, TaiOne',
+      faq: ['支援黑棋三三、四四、長連禁手嗎？', '支援！可自由切換「無禁手」與正式「連珠禁手」規則。']
+    }
+  },
+  'gomoku-master': {
+    en: {
+      headline: 'World-champion Rapfi Mix9svq NNUE Gomoku & Renju engine — 100% offline in WebAssembly.',
+      problem: [
+        ['Top Gomoku AI (Rapfi) usually requires complex PC setups and GUI frontends', 'Single-threaded SIMD128 Rapfi Mix9svq NNUE runs right in your browser with zero setup'],
+        ['Hard to spot deep VCF / VCT forced-win sequences by eye', 'Multi-PV Evaluate highlights top-3 moves with calibrated win% and forced-win badges']
+      ],
+      highlights: [
+        'Dedicated Mix9svq NNUE neural networks for both Free-style and Renju rules',
+        'Deep VCF/VCT search with Multi-PV top-3 recommendations and forced-win indicators',
+        '100% offline WebAssembly + WebRTC P2P rooms + standalone portable HTML (GPL-3.0)'
+      ],
+      scenarios: ['Serious Gomoku & Renju players studying VCF/VCT forced wins', 'Challenging a world-champion-class NNUE engine offline', 'Analyzing games with top-3 Multi-PV move evaluations'],
+      keywords: 'Gomoku Master, Rapfi NNUE WebAssembly, world champion Renju AI, offline VCF VCT Gomoku, TaiOne',
+      faq: ['Does Gomoku Master include separate NNUE networks for Free-style and Renju?', 'Yes! Both rule sets are backed by dedicated Rapfi Mix9svq NNUE networks running locally in your browser.']
+    },
+    'zh-TW': {
+      headline: '內建世界冠軍級 Rapfi Mix9svq NNUE 引擎——無禁手／連珠雙神經網路離線五子棋大師！',
+      problem: [
+        ['頂尖五子棋引擎 Rapfi 過去只能在電腦自行架設前端與權重檔', '內建單執行緒 SIMD128 Rapfi Mix9svq NNUE WebAssembly，免安裝、免伺服器直接在瀏覽器全速運作'],
+        ['複雜的連續沖四（VCF）與連續活三（VCT）必勝算路很難憑肉眼看穿', '「◎ 評估」原生顯示前三佳著（Multi-PV）、校準勝率與必勝殺棋標記']
+      ],
+      highlights: [
+        '無禁手與連珠禁手各配備專屬 Mix9svq NNUE 神經網路',
+        '深度 VCF / VCT 算殺能力，L1–L6 六級棋力階梯完整覆蓋',
+        '支援線上 WebRTC P2P 對戰、棋譜回顧與 Ctrl+S 離線單檔（GPL-3.0）'
+      ],
+      scenarios: ['進階五子棋與連珠玩家研究 VCF/VCT 必勝算路', '離線挑戰世界冠軍級 NNUE 五子棋 AI', '覆盤分析關鍵手的三佳著勝率差異'],
+      keywords: '五子棋大師, Rapfi NNUE 網頁版, 離線連珠 AI, VCF VCT 五子棋引擎, TaiOne',
+      faq: ['無禁手跟連珠禁手用的是同一個神經網路嗎？', '不是！兩套規則各自搭載對應訓練的 Rapfi Mix9svq NNUE 權重，確保兩邊都具備世界冠軍級判斷。']
+    }
+  },
+  'connect-four': {
+    en: {
+      headline: 'Drop discs offline against a 6-level AI or duel a friend — zero ads, instant play.',
+      problem: [
+        ['Simple strategy games on app stores are buried under banner ads and energy timers', 'Crisp, fast Connect Four with zero ads, zero logins, and instant rematches'],
+        ['Wanting a quick two-player game to share across the table or online', 'Play solo against calibrated AI, pass-and-play locally, or battle online via QR']
+      ],
+      highlights: [
+        'Smooth disc-drop play with 6 calibrated AI levels from casual to razor-sharp',
+        'Supports local 2-player, online P2P rooms, undo, and classic studies',
+        '100% free, MIT open source, and downloadable as a single offline HTML file'
+      ],
+      scenarios: ['Quick 2-minute strategy matches on breaks or commutes', 'Fun family and parent-child tabletop rivalry', 'Sharpening tactical foresight and trap setting'],
+      keywords: 'free online Connect Four, offline Four in a Row AI, 2 player Connect 4 no ads, TaiOne',
+      faq: ['Can two people play on the same device or over the internet?', 'Yes! Play against 6 AI levels, share one screen locally, or scan a QR code for instant P2P play.']
+    },
+    'zh-TW': {
+      headline: '免廣告秒開的離線四子棋——6 級 AI 挑戰、同機雙人與 QR 線上對決。',
+      problem: [
+        ['經典四子棋在手機商店裡常被塞滿廣告與體力限制', '零廣告、免註冊，點開一秒就能連下十盤'],
+        ['跟朋友或小朋友想隨時來一局輕鬆又有深度的策略遊戲', '支援 6 級 AI、同機雙人與掃碼線上 P2P，老少咸宜']
+      ],
+      highlights: [
+        '流暢落子手感，L1–L6 六級 AI 從新手到高手一次滿足',
+        '內建名局研究、悔棋、盤面評估與乾淨截圖分享',
+        'MIT 開源免費，支援 18 國語言與 Ctrl+S 離線單檔保存'
+      ],
+      scenarios: ['午休、通勤 2 分鐘快速動腦對決', '親子同樂、朋友聚會零門檻策略桌遊', '訓練預判陷阱與雙殺佈局能力'],
+      keywords: '免費四子棋, 離線四子棋, Connect Four 網頁版, 雙人四子棋無廣告, TaiOne',
+      faq: ['可以跟朋友同一台手機玩，或是各自用手機連線玩嗎？', '都可以！支援單人挑戰 6 級 AI、同機雙人對戰，也能開房掃 QR 線上對決。']
+    }
+  },
+  'battleship': {
+    en: {
+      headline: 'Classic naval strategy Battleship — solo 6-level AI, local 2P, and P2P QR fleet battles.',
+      problem: [
+        ['Setting up plastic boards or dealing with ad-packed Battleship apps slows the fun', 'Instant fleet placement, crisp radar grid, and zero ads'],
+        ['Wanting a fair remote match with a friend without signing up for a gaming account', 'Create a P2P room via QR code or play offline anytime']
+      ],
+      highlights: [
+        'Classic fleet placement with smart 6-level AI opponent and tactical feedback',
+        'Play offline solo or battle friends online via instant P2P rooms',
+        'Free, MIT open source, 18 languages, and portable single-file offline HTML'
+      ],
+      scenarios: ['Nostalgic naval strategy matches on flights or road trips', 'Quick head-to-head duels with a friend via QR code', 'Teaching coordinate logic and deduction to kids'],
+      keywords: 'free online Battleship, offline naval strategy game, P2P Battleship QR, no ads Battleship, TaiOne',
+      faq: ['Can I play Battleship completely offline?', 'Yes! Open it once online to cache or download the standalone offline HTML file to battle the 6-level AI anywhere.']
+    },
+    'zh-TW': {
+      headline: '經典海戰棋（擊沉戰艦）——零廣告離線 6 級 AI 與免帳號 QR 艦隊對決！',
+      problem: [
+        ['實體海戰棋攜帶麻煩，手機版又充滿廣告與強制註冊', '俐落雷達網格、快速佈艦、零廣告免登入直接開火'],
+        ['想跟朋友遠端猜座標互相轟炸卻不想下載同一個遊戲 App', '開房傳連結或掃 QR Code 就能 P2P 連線對決']
+      ],
+      highlights: [
+        '經典佈艦與猜點推理，搭配 L1–L6 六級聰明 AI 對手',
+        '支援離線單人、線上 P2P 雙人對決與戰局紀錄',
+        'MIT 開源免費、18 國語言，可單檔離線保存帶著走'
+      ],
+      scenarios: ['搭飛機、搭車無網路時的經典海戰推理', '跟朋友免註冊線上互轟艦隊', '陪孩子練習座標概念與邏輯推演'],
+      keywords: '免費海戰棋, 離線擊沉戰艦, Battleship 網頁版, 雙人海戰棋, TaiOne',
+      faq: ['沒有網路可以玩海戰棋嗎？', '可以！加到主畫面或下載離線 HTML 檔，隨時都能離線挑戰 6 級 AI 艦隊。']
+    }
+  }
+};
+
+export const CATEGORY_LABELS = {
+  timeTools:    { en: 'Time & Timers',             'zh-TW': '時間與計時' },
+  mathTools:    { en: 'Calculators & Math',        'zh-TW': '計算與數學' },
+  typingTools:  { en: 'Typing & Speed Tests',      'zh-TW': '打字與測速' },
+  writingTools: { en: 'Writing & Communication',   'zh-TW': '書寫與溝通' },
+  lights:       { en: 'Lighting & Tracing',        'zh-TW': '燈光與描圖' },
+  measures:     { en: 'Measurement & Navigation',  'zh-TW': '測量與導航' },
+  music:        { en: 'Music Tools',               'zh-TW': '音樂工具' },
+  twoPlayer:    { en: 'Board Games & Duels',       'zh-TW': '棋類與對決' },
+  fun:          { en: 'Fun & Creative',            'zh-TW': '趣味與創意' },
+  other:        { en: 'Utilities',                 'zh-TW': '實用工具' }
+};

@@ -73,7 +73,13 @@ test('38 public destinations are unique and equally accessible offline', () => {
   for (const file of ['index.html','offline.html','app.js','site.js']) {
     assert.doesNotMatch(read(file),/localhost|127\.0\.0\.1|192\.168\.|catalog\.local|catalog\.json/i);
   }
-  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length,19);
+  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length, 19 + 2 + links.length * 2);
+  assert.ok(existsSync('about/index.html') && existsSync('about/zh-tw/index.html'));
+  for (const url of links) {
+    const slug = new URL(url).pathname.split('/')[1];
+    assert.ok(existsSync(`about/${slug}/index.html`), `missing en guide: ${slug}`);
+    assert.ok(existsSync(`about/zh-tw/${slug}/index.html`), `missing zh-TW guide: ${slug}`);
+  }
 });
 test('each current public path belongs to exactly one named category', () => {
   const {directoryGroups, directoryCategory} = runInNewContext(
