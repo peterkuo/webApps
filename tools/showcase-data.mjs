@@ -1731,6 +1731,38 @@ export const SHOWCASE = {
       keywords: '無廣告數獨, 離線數獨, 純淨數獨, 數獨邏輯提示, 大字數獨, 護眼數獨, 候選數筆記, TaiOne',
       faq: ['按「提示」會不會直接破梗答案？', '不會！第 1 步只高亮觀察區域與阻擋線索；再按「說明原因」才用白話解釋推理並顯示數字，確定要填入時再按「套用提示」即可（隨時可悔棋）。']
     }
+  },
+  'mortgage-lab': {
+    en: {
+      headline: 'Zero-ad mortgage amortization, grace-period payment shock, and early repayment vs ETF net worth showdown.',
+      problem: [
+        ['Online mortgage calculators clutter the page with realtor lead-gen popups and banner ads', 'Pure 80/20 calculation lab with zero ads, zero sign-up, and 100% local offline execution'],
+        ['Naive calculators compare extra loan payments against ETFs unfairly by ignoring freed-up cash after payoff', 'Apples-to-apples monthly cash budget where freed-up payments compound in the same ETF after early payoff']
+      ],
+      highlights: [
+        'Equal payment and equal principal schedules with grace-period shock bar and +0.5% / +1.0% rate-hike stress test',
+        'Interactive SVG dual curves: Net Worth (with crossover marker), Balance vs ETF portfolio, and Annual P&I bars',
+        'Excel-friendly UTF-8 BOM CSV export, shareable #fragment URLs, and standalone offline HTML download'
+      ],
+      scenarios: ['Checking how sharply monthly payments jump when a 2–5 year grace period ends', 'Comparing extra mortgage prepayments against investing the same spare cash in an ETF', 'Exporting a full yearly or monthly amortization schedule to Excel without ads'],
+      keywords: 'mortgage calculator, amortization schedule, grace period shock, prepay vs ETF, early repayment calculator, CSV export, offline mortgage lab, TaiOne',
+      faq: ['How does Mortgage Lab keep the Prepay vs ETF comparison fair?', 'Both strategies share the exact same total monthly cash outflow. When Prepay finishes the loan early, the freed-up mortgage payment automatically compounds in the same ETF through the end of the original loan term.']
+    },
+    'zh-TW': {
+      headline: '零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。',
+      problem: [
+        ['市面房貸試算網常塞滿房仲廣告與留資彈窗，也少見寬限期前後衝擊對比', '純淨 80/20 精算介面，免註冊、零廣告、100% 本機離線運算'],
+        ['多數比較表忽略「提前還清後釋出的月付金」，導致提前還款與投資 ETF 預算不對等', '嚴格採用同月總現金流出一致模型，還清後省下的月付金自動轉投同檔 ETF 複利滾存']
+      ],
+      highlights: [
+        '支援本息／本金平均攤還、寬限期（0–5 年）前後利息本金堆疊對照與 +0.5%／+1.0% 升息壓力測試',
+        '原生向量 SVG 互動雙曲線圖：淨資產對決（標註黃金交叉）、剩餘本金 vs ETF 市值、逐年本息結構',
+        '內建 UTF-8 BOM 匯出 CSV（Excel 開啟不亂碼）、# 片段隱私分享連結與離線單檔 HTML 下載'
+      ],
+      scenarios: ['買房前評估 2～5 年寬限期滿後的月付金暴增幅度與升息風險', '試算手頭多餘資金與年終單筆投入，提前還貸與定投 ETF 何時出現黃金交叉', '一鍵匯出逐年或逐月攤還明細 CSV 供 Excel 規劃家庭現金流'],
+      keywords: '房貸試算, 房貸精算室, 寬限期試算, 本息平均攤還, 本金平均攤還, 提前還款 vs ETF, 升息壓力測試, CSV 匯出, 免費無廣告, TaiOne',
+      faq: ['提前還款 vs 投入 ETF 如何確保比較公平？', '兩種方案每月的總現金流出完全一致。提前還款（採縮短年期）清償後，原本釋出的房貸月付金與多餘資金會自動轉投同一檔 ETF 複利至原貸款期滿，並通過零套利平價驗證。']
+    }
   }
 };
 

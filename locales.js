@@ -207,7 +207,9 @@ const messages = {
     "app75": "Cycle Private",
     "summary75": "100% local, zero-cloud private period and ovulation calendar with encrypted JSON backup, .ics reminders, and optional PIN lock.",
     "app76": "Sudoku Zen",
-    "summary76": "Ad-free offline Sudoku with large high-contrast digits, pencil marks, unlimited undo, and a step-by-step human logic coach."
+    "summary76": "Ad-free offline Sudoku with large high-contrast digits, pencil marks, unlimited undo, and a step-by-step human logic coach.",
+    "app77": "Mortgage Lab",
+    "summary77": "Zero-ad mortgage amortization, grace-period payment shock, early repayment vs ETF net worth curves, and Excel-ready CSV export."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -415,7 +417,9 @@ const messages = {
     "app75": "私密經期日曆",
     "summary75": "100% 本機零雲端私密經期日曆，推算下次經期、排卵與易孕期，內建加密 JSON 備份、.ics 行事曆提醒與選用 PIN 鎖。",
     "app76": "純淨數獨",
-    "summary76": "零廣告離線純淨數獨，支援護眼大字、雙筆記模式、無限悔棋、唯一解生成與兩段式人類邏輯提示教練。"
+    "summary76": "零廣告離線純淨數獨，支援護眼大字、雙筆記模式、無限悔棋、唯一解生成與兩段式人類邏輯提示教練。",
+    "app77": "房貸精算室",
+    "summary77": "零廣告房貸精算室：本息／本金攤還、寬限期前後月付暴增衝擊、提前還款 vs 定投 ETF 雙曲線對決與匯出 CSV（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -623,7 +627,9 @@ const messages = {
     "app75": "私密经期日历",
     "summary75": "100% 本地零云端私密经期日历，推算下次经期、排卵与易孕期，内置加密 JSON 备份、.ics 日历提醒与可选 PIN 锁。",
     "app76": "纯净数独",
-    "summary76": "零广告离线纯净数独，支持护眼大字、双笔记模式、无限悔棋、唯一解生成与两段式人类逻辑提示教练。"
+    "summary76": "零广告离线纯净数独，支持护眼大字、双笔记模式、无限悔棋、唯一解生成与两段式人类逻辑提示教练。",
+    "app77": "房贷精算室",
+    "summary77": "零广告房贷精算室：等额本息/本金摊还、宽限期后月供冲击、提前还款 vs 定投 ETF 双曲线对决与导出 CSV。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -831,7 +837,9 @@ const messages = {
     "app75": "プライベート生理日カレンダー",
     "summary75": "100%端末内・クラウド不要のプライベート生理日カレンダー。暗号化JSONバックアップ、.ics通知、PINロック対応。",
     "app76": "数独 Zen",
-    "summary76": "広告なしのオフライン数独。大きく見やすい数字、メモ、無制限の取り消し、一意解生成、段階的な論理コーチを搭載。"
+    "summary76": "広告なしのオフライン数独。大きく見やすい数字、メモ、無制限の取り消し、一意解生成、段階的な論理コーチを搭載。",
+    "app77": "住宅ローン試算室",
+    "summary77": "広告ゼロの住宅ローン試算室。元利均等・元金均等、据置期間後の返済増、繰上返済とETF積立の純資産比較、CSV出力に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1039,7 +1047,9 @@ const messages = {
     "app75": "프라이빗 생리 캘린더",
     "summary75": "100% 기기 내 저장·무클라우드 생리 캘린더. 암호화 JSON 백업, .ics 알림, 선택형 PIN 잠금 지원.",
     "app76": "스도쿠 젠",
-    "summary76": "광고 없는 오프라인 스도쿠. 크고 선명한 숫자, 메모, 무제한 실행 취소, 유일해 생성, 단계별 논리 코치를 제공합니다."
+    "summary76": "광고 없는 오프라인 스도쿠. 크고 선명한 숫자, 메모, 무제한 실행 취소, 유일해 생성, 단계별 논리 코치를 제공합니다.",
+    "app77": "주택담보대출 계산실",
+    "summary77": "광고 없는 주택담보대출 계산실. 원리금/원금균등 상환, 거치기간 종료 충격, 중도상환 vs ETF 순자산 비교, CSV 내보내기 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1247,7 +1257,9 @@ const messages = {
     "app75": "Calendario Menstrual Privado",
     "summary75": "Calendario menstrual y de ovulación 100% local y sin nube con copia JSON cifrada, recordatorios .ics y PIN opcional.",
     "app76": "Sudoku Zen",
-    "summary76": "Sudoku sin anuncios y sin conexión con dígitos grandes de alto contraste, notas, deshacer ilimitado y un entrenador de lógica paso a paso."
+    "summary76": "Sudoku sin anuncios y sin conexión con dígitos grandes de alto contraste, notas, deshacer ilimitado y un entrenador de lógica paso a paso.",
+    "app77": "Laboratorio Hipotecario",
+    "summary77": "Calculadora hipotecaria sin anuncios: amortización, impacto tras carencia, comparativa amortizar vs ETF y exportación CSV."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1455,7 +1467,9 @@ const messages = {
     "app75": "Calendário Menstrual Privado",
     "summary75": "Calendário menstrual e de ovulação 100% local e sem nuvem com backup JSON criptografado, lembretes .ics e PIN opcional.",
     "app76": "Sudoku Zen",
-    "summary76": "Sudoku sem anúncios e offline com dígitos grandes de alto contraste, notas, desfazer ilimitado e um treinador de lógica passo a passo."
+    "summary76": "Sudoku sem anúncios e offline com dígitos grandes de alto contraste, notas, desfazer ilimitado e um treinador de lógica passo a passo.",
+    "app77": "Simulador Imobiliário",
+    "summary77": "Simulador imobiliário sem anúncios: amortização, impacto pós-carência, comparação quitar vs ETF e exportação CSV."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1663,7 +1677,9 @@ const messages = {
     "app75": "Calendrier Menstruel Privé",
     "summary75": "Calendrier menstruel et d’ovulation 100 % local sans cloud avec sauvegarde JSON chiffrée, rappels .ics et code PIN optionnel.",
     "app76": "Sudoku Zen",
-    "summary76": "Sudoku sans publicité et hors ligne avec grands chiffres contrastés, notes, annulation illimitée et coach logique étape par étape."
+    "summary76": "Sudoku sans publicité et hors ligne avec grands chiffres contrastés, notes, annulation illimitée et coach logique étape par étape.",
+    "app77": "Simulateur de Prêt",
+    "summary77": "Simulateur de prêt sans pub : amortissement, choc après différé, remboursement anticipé vs ETF et export CSV."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1871,7 +1887,9 @@ const messages = {
     "app75": "Privater Zykluskalender",
     "summary75": "100 % lokaler Perioden- und Eisprungkalender ohne Cloud mit verschlüsseltem JSON-Backup, .ics-Erinnerungen und optionaler PIN.",
     "app76": "Sudoku Zen",
-    "summary76": "Werbefreies Offline-Sudoku mit großen kontrastreichen Ziffern, Notizen, unbegrenztem Rückgängig und schrittweisem Logik-Coach."
+    "summary76": "Werbefreies Offline-Sudoku mit großen kontrastreichen Ziffern, Notizen, unbegrenztem Rückgängig und schrittweisem Logik-Coach.",
+    "app77": "Baufi-Rechner",
+    "summary77": "Werbefreier Baufi-Rechner: Tilgungsplan, Ratensprung nach tilgungsfreier Zeit, Sondertilgung vs. ETF und CSV-Export."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2079,7 +2097,9 @@ const messages = {
     "app75": "Calendario Mestruale Privato",
     "summary75": "Calendario mestruale e dell’ovulazione 100% locale senza cloud con backup JSON cifrato, promemoria .ics e PIN opzionale.",
     "app76": "Sudoku Zen",
-    "summary76": "Sudoku senza pubblicità e offline con cifre grandi ad alto contrasto, note, annullamento illimitato e coach logico passo dopo passo."
+    "summary76": "Sudoku senza pubblicità e offline con cifre grandi ad alto contrasto, note, annullamento illimitato e coach logico passo dopo passo.",
+    "app77": "Calcolo Mutuo",
+    "summary77": "Calcolo mutuo senza pubblicità: ammortamento, salto rata dopo preammortamento, estinzione anticipata vs ETF ed export CSV."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2287,7 +2307,9 @@ const messages = {
     "app75": "Приватный календарь цикла",
     "summary75": "Полностью локальный календарь цикла и овуляции без облака с шифрованным JSON-бэкапом, .ics-напоминаниями и PIN.",
     "app76": "Судоку Дзен",
-    "summary76": "Судоку без рекламы и офлайн: крупные контрастные цифры, заметки, безлимитная отмена и пошаговый логический тренер."
+    "summary76": "Судоку без рекламы и офлайн: крупные контрастные цифры, заметки, безлимитная отмена и пошаговый логический тренер.",
+    "app77": "Ипотечный калькулятор",
+    "summary77": "Ипотечный калькулятор без рекламы: график платежей, скачок после льготного периода, досрочное погашение vs ETF и экспорт CSV."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2495,7 +2517,9 @@ const messages = {
     "app75": "Özel Regl Takvimi",
     "summary75": "Şifreli JSON yedekleme, .ics hatırlatıcılar ve isteğe bağlı PIN kilidi sunan %100 yerel, bulutsuz regl takvimi.",
     "app76": "Sudoku Zen",
-    "summary76": "Reklamsız çevrimdışı Sudoku: büyük yüksek kontrastlı rakamlar, notlar, sınırsız geri alma ve adım adım mantık koçu."
+    "summary76": "Reklamsız çevrimdışı Sudoku: büyük yüksek kontrastlı rakamlar, notlar, sınırsız geri alma ve adım adım mantık koçu.",
+    "app77": "Konut Kredisi Lab",
+    "summary77": "Reklamsız konut kredisi lab: itfa planı, ödemesiz dönem sonrası sıçrama, erken ödeme vs ETF karşılaştırması ve CSV dışa aktarma."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2703,7 +2727,9 @@ const messages = {
     "app75": "تقويم الدورة الخاص",
     "summary75": "تقويم خاص للدورة والإباضة محلي 100% بدون سحابة مع نسخ احتياطي مشفّر JSON وتذكيرات .ics وقفل PIN اختياري.",
     "app76": "سودوكو زن",
-    "summary76": "سودوكو دون إعلانات ودون اتصال مع أرقام كبيرة واضحة وملاحظات وتراجع غير محدود ومدرب منطقي خطوة بخطوة."
+    "summary76": "سودوكو دون إعلانات ودون اتصال مع أرقام كبيرة واضحة وملاحظات وتراجع غير محدود ومدرب منطقي خطوة بخطوة.",
+    "app77": "مختبر الرهن العقاري",
+    "summary77": "مختبر رهن عقاري بلا إعلانات: جدول السداد، صدمة انتهاء فترة السماح، مقارنة السداد المبكر مع ETF وتصدير CSV."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2911,7 +2937,9 @@ const messages = {
     "app75": "निजी पीरियड कैलेंडर",
     "summary75": "एन्क्रिप्टेड JSON बैकअप, .ics रिमाइंडर और वैकल्पिक PIN लॉक के साथ 100% स्थानीय, बिना क्लाउड का निजी पीरियड कैलेंडर।",
     "app76": "सुडोकू ज़ेन",
-    "summary76": "बिना विज्ञापन ऑफ़लाइन सुडोकू: बड़े स्पष्ट अंक, पेंसिल नोट्स, असीमित पूर्ववत और चरण-दर-चरण लॉजिक कोच।"
+    "summary76": "बिना विज्ञापन ऑफ़लाइन सुडोकू: बड़े स्पष्ट अंक, पेंसिल नोट्स, असीमित पूर्ववत और चरण-दर-चरण लॉजिक कोच।",
+    "app77": "होम लोन कैलकुलेटर",
+    "summary77": "बिना विज्ञापन वाला होम लोन कैलकुलेटर: किस्त तालिका, छूट अवधि के बाद उछाल, पूर्व भुगतान बनाम ETF तुलना और CSV निर्यात।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3119,7 +3147,9 @@ const messages = {
     "app75": "ব্যক্তিগত পিরিয়ড ক্যালেন্ডার",
     "summary75": "এনক্রিপ্টেড JSON ব্যাকআপ, .ics রিমাইন্ডার ও ঐচ্ছিক PIN লকসহ ১০০% স্থানীয়, ক্লাউডমুক্ত ব্যক্তিগত পিরিয়ড ক্যালেন্ডার।",
     "app76": "সুডোকু জেন",
-    "summary76": "বিজ্ঞাপনমুক্ত অফলাইন সুডোকু: বড় স্পষ্ট সংখ্যা, নোট, সীমাহীন পূর্বাবস্থা এবং ধাপে ধাপে লজিক কোচ।"
+    "summary76": "বিজ্ঞাপনমুক্ত অফলাইন সুডোকু: বড় স্পষ্ট সংখ্যা, নোট, সীমাহীন পূর্বাবস্থা এবং ধাপে ধাপে লজিক কোচ।",
+    "app77": "হোম লোন ক্যালকুলেটর",
+    "summary77": "বিজ্ঞাপনমুক্ত হোম লোন ক্যালকুলেটর: কিস্তির সূচি, বিরতির পর কিস্তি বৃদ্ধি, আগাম পরিশোধ বনাম ETF তুলনা ও CSV এক্সপোর্ট।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3327,7 +3357,9 @@ const messages = {
     "app75": "Kalender Haid Privat",
     "summary75": "Kalender haid dan ovulasi 100% lokal tanpa cloud dengan cadangan JSON terenkripsi, pengingat .ics, dan kunci PIN opsional.",
     "app76": "Sudoku Zen",
-    "summary76": "Sudoku bebas iklan dan offline dengan angka besar kontras tinggi, catatan, undo tanpa batas, dan pelatih logika bertahap."
+    "summary76": "Sudoku bebas iklan dan offline dengan angka besar kontras tinggi, catatan, undo tanpa batas, dan pelatih logika bertahap.",
+    "app77": "Kalkulator KPR",
+    "summary77": "Kalkulator KPR bebas iklan: jadwal cicilan, lonjakan pasca masa tenggang, pelunasan cepat vs ETF, dan ekspor CSV."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3535,7 +3567,9 @@ const messages = {
     "app75": "Lịch Kinh Nguyệt Riêng Tư",
     "summary75": "Lịch kinh nguyệt và rụng trứng cục bộ 100% không đám mây với sao lưu JSON mã hóa, nhắc .ics và khóa PIN tùy chọn.",
     "app76": "Sudoku Zen",
-    "summary76": "Sudoku ngoại tuyến không quảng cáo với chữ số lớn tương phản cao, ghi chú, hoàn tác không giới hạn và huấn luyện viên logic từng bước."
+    "summary76": "Sudoku ngoại tuyến không quảng cáo với chữ số lớn tương phản cao, ghi chú, hoàn tác không giới hạn và huấn luyện viên logic từng bước.",
+    "app77": "Máy tính vay mua nhà",
+    "summary77": "Máy tính vay mua nhà không quảng cáo: lịch trả nợ, cú sốc sau ân hạn, so sánh trả sớm vs ETF và xuất CSV."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3743,7 +3777,9 @@ const messages = {
     "app75": "ปฏิทินรอบเดือนส่วนตัว",
     "summary75": "ปฏิทินรอบเดือนและวันตกไข่แบบเก็บในเครื่อง 100% ไม่พึ่งคลาวด์ พร้อมสำรองข้อมูล JSON เข้ารหัส แจ้งเตือน .ics และล็อก PIN",
     "app76": "ซูโดกุ เซน",
-    "summary76": "ซูโดกุออฟไลน์ไร้โฆษณา ตัวเลขใหญ่คมชัด จดตัวเลือก ย้อนกลับไม่จำกัด และโค้ชตรรกะสอนทีละขั้น"
+    "summary76": "ซูโดกุออฟไลน์ไร้โฆษณา ตัวเลขใหญ่คมชัด จดตัวเลือก ย้อนกลับไม่จำกัด และโค้ชตรรกะสอนทีละขั้น",
+    "app77": "คำนวณสินเชื่อบ้าน",
+    "summary77": "คำนวณสินเชื่อบ้านไร้โฆษณา: ตารางผ่อนชำระ ผลกระทบหลังปลอดเงินต้น เทียบโปะบ้าน vs ลงทุน ETF และส่งออก CSV"
   }
 };
 

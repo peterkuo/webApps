@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>房貸精算室｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
+  <meta name="description" content="零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="keywords" content="房貸試算, 房貸精算室, 寬限期試算, 本息平均攤還, 本金平均攤還, 提前還款 vs ETF, 升息壓力測試, CSV 匯出, 免費無廣告, TaiOne">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/mortgage-lab/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/mortgage-lab/">
+  <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/mortgage-lab/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://peterkuo.github.io/webApps/about/zh-tw/mortgage-lab/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/mortgage-lab/">
+  <meta property="og:title" content="房貸精算室｜免費免安裝、無廣告離線網頁工具 — TaiOne">
+  <meta property="og:description" content="零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/mortgage-lab.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="房貸精算室｜免費免安裝、無廣告離線網頁工具 — TaiOne">
+  <meta name="twitter:description" content="零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/mortgage-lab.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"房貸精算室","url":"https://peterkuo.github.io/mortgage-lab/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/mortgage-lab.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"提前還款 vs 投入 ETF 如何確保比較公平？","acceptedAnswer":{"@type":"Answer","text":"兩種方案每月的總現金流出完全一致。提前還款（採縮短年期）清償後，原本釋出的房貸月付金與多餘資金會自動轉投同一檔 ETF 複利至原貸款期滿，並通過零套利平價驗證。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。房貸精算室 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
+        <span>TaiOne · webApps</span>
+      </a>
+      <nav class="nav-links" aria-label="導覽">
+        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
+        <a href="https://peterkuo.github.io/webApps/about/mortgage-lab/" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">計算與數學 · Zero-ad mortgage amortization, grace-period payment shock, early repayment vs ETF net worth curves, and Excel-ready CSV export. · MIT</p>
+        <h1>房貸精算室</h1>
+        <p class="lead">零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。</p>
+        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://peterkuo.github.io/mortgage-lab/?lang=zh-TW">▶ 立即開啟使用</a>
+          <a class="btn btn-secondary" href="https://peterkuo.github.io/mortgage-lab/offline.html" download="mortgage-lab.html">⬇ 下載離線單檔 HTML</a>
+        </div>
+      </div>
+      <div class="preview">
+        <img src="../../cards/mortgage-lab.svg" width="1200" height="630" alt="房貸精算室 — 零廣告房貸精算室：本息／本金攤還、寬限期前後月付暴增衝擊、提前還款 vs 定投 ETF 雙曲線對決與匯出 CSV（Beta）。">
+      </div>
+    </div>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>它解決了什麼問題？</h2>
+        <div class="vs-grid">
+          <div class="vs-card"><p class="vs-old">常見困擾：市面房貸試算網常塞滿房仲廣告與留資彈窗，也少見寬限期前後衝擊對比</p><p class="vs-new">TaiOne 解法：純淨 80/20 精算介面，免註冊、零廣告、100% 本機離線運算</p></div>
+          <div class="vs-card"><p class="vs-old">常見困擾：多數比較表忽略「提前還清後釋出的月付金」，導致提前還款與投資 ETF 預算不對等</p><p class="vs-new">TaiOne 解法：嚴格採用同月總現金流出一致模型，還清後省下的月付金自動轉投同檔 ETF 複利滾存</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>最大賣點與特色</h2>
+        <div class="cards">
+          <div class="card"><h3>01</h3><p>支援本息／本金平均攤還、寬限期（0–5 年）前後利息本金堆疊對照與 +0.5%／+1.0% 升息壓力測試</p></div>
+          <div class="card"><h3>02</h3><p>原生向量 SVG 互動雙曲線圖：淨資產對決（標註黃金交叉）、剩餘本金 vs ETF 市值、逐年本息結構</p></div>
+          <div class="card"><h3>03</h3><p>內建 UTF-8 BOM 匯出 CSV（Excel 開啟不亂碼）、# 片段隱私分享連結與離線單檔 HTML 下載</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>最適合這些使用情境</h2>
+        <ul class="scenes">
+          <li>買房前評估 2～5 年寬限期滿後的月付金暴增幅度與升息風險</li>
+          <li>試算手頭多餘資金與年終單筆投入，提前還貸與定投 ETF 何時出現黃金交叉</li>
+          <li>一鍵匯出逐年或逐月攤還明細 CSV 供 Excel 規劃家庭現金流</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>常見問題</h2>
+        <div class="faq">
+          <details open><summary>提前還款 vs 投入 ETF 如何確保比較公平？</summary><p>兩種方案每月的總現金流出完全一致。提前還款（採縮短年期）清償後，原本釋出的房貸月付金與多餘資金會自動轉投同一檔 ETF 複利至原貸款期滿，並通過零套利平價驗證。</p></details>
+          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。房貸精算室 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
+          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>你可能也會喜歡</h2>
+        <div class="related">
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/calculator/"><strong>計算機</strong><span>大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。</span></a>
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/mental-math/"><strong>心算挑戰</strong><span>自訂難度，邀朋友挑戰你的分數。</span></a>
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/counter/"><strong>計數器</strong><span>大按鍵，輕輕一按就 +1。</span></a>
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/trip-tax/"><strong>旅遊分帳退稅</strong><span>免註冊旅遊分帳與退稅刷卡實價計算機，內建 ¥5,500 湊單雷達、最少轉帳與 LINE 結帳文（Beta）。</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
+      <span><a href="https://github.com/peterkuo/mortgage-lab">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
+    </div>
+  </footer>
+</body>
+</html>
