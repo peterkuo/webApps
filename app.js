@@ -135,6 +135,31 @@ function copyButton(entry) {
 }
 
 
+const REGIONS = ['JP','US','DE','GB','KR','TW','FR','CA'];
+const REGION_FLAGS = {JP:'🇯🇵',US:'🇺🇸',DE:'🇩🇪',GB:'🇬🇧',KR:'🇰🇷',TW:'🇹🇼',FR:'🇫🇷',CA:'🇨🇦'};
+const REGION_NAMES = {
+  en:     {label:'Regional', all:'All', JP:'Japan', US:'USA', DE:'Germany', GB:'UK', KR:'Korea', TW:'Taiwan', FR:'France', CA:'Canada'},
+  'zh-TW':{label:'各國特化', all:'全部', JP:'日本', US:'美國', DE:'德國', GB:'英國', KR:'韓國', TW:'台灣', FR:'法國', CA:'加拿大'},
+  'zh-CN':{label:'各国特化', all:'全部', JP:'日本', US:'美国', DE:'德国', GB:'英国', KR:'韩国', TW:'台湾', FR:'法国', CA:'加拿大'},
+  ja:     {label:'地域特化', all:'すべて', JP:'日本', US:'米国', DE:'ドイツ', GB:'英国', KR:'韓国', TW:'台湾', FR:'フランス', CA:'カナダ'},
+  ko:     {label:'지역 특화', all:'전체', JP:'일본', US:'미국', DE:'독일', GB:'영국', KR:'한국', TW:'대만', FR:'프랑스', CA:'캐나다'},
+  de:     {label:'Regional', all:'Alle', JP:'Japan', US:'USA', DE:'Deutschland', GB:'UK', KR:'Korea', TW:'Taiwan', FR:'Frankreich', CA:'Kanada'},
+  fr:     {label:'Régional', all:'Tous', JP:'Japon', US:'USA', DE:'Allemagne', GB:'R.-U.', KR:'Corée', TW:'Taïwan', FR:'France', CA:'Canada'}
+};
+const LANG_PREFERRED_REGIONS = {'zh-TW':['TW'], ja:['JP'], ko:['KR'], de:['DE'], fr:['FR','CA'], en:['US','GB','CA']};
+
+function readInitialRegion() {
+  if (typeof location === 'undefined') return '';
+  const search = location.search || '';
+  const fromQuery = typeof URLSearchParams === 'function'
+    ? new URLSearchParams(search).get('region')
+    : (search.match(/(?:^\?|&)region=([A-Za-z]{2})(?:&|$)/i) || [])[1];
+  const fromHash = ((location.hash || '').match(/(?:^|[#&])region=([A-Za-z]{2})(?:&|$)/i) || [])[1];
+  const raw = (fromQuery || fromHash || '').toUpperCase();
+  return REGIONS.includes(raw) ? raw : '';
+}
+let activeRegion = readInitialRegion();
+
 const query = el('query');
 // Keep the whole native link for keyboard, context menu and new-tab actions.
 const entries = [...document.querySelectorAll('a.entry')];
@@ -155,6 +180,64 @@ entries.forEach((entry,i)=>{
 });
 for (const link of document.links) selectableLink(link);
 
+// Build 8-country regional directory filter bar (JP/US/DE/GB/KR/TW/FR/CA).
+const regionCounts = Object.fromEntries(REGIONS.map(r => [r, 0]));
+for (const entry of entries) {
+  const r = (entry.dataset.region || '').toUpperCase();
+  if (r && Object.hasOwn(regionCounts, r)) regionCounts[r]++;
+}
+const regionBar = document.createElement('div');
+regionBar.id = 'regionBar';
+regionBar.className = 'region-bar';
+const regionLabelEl = document.createElement('span');
+regionLabelEl.className = 'region-label';
+regionBar.append(regionLabelEl);
+const regionButtons = new Map();
+function makeRegionPill(code) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'region-pill';
+  btn.dataset.region = code;
+  btn.onclick = () => {
+    activeRegion = activeRegion === code ? '' : code;
+    if (location.protocol !== 'file:') {
+      const url = new URL(location.href);
+      if (activeRegion) url.searchParams.set('region', activeRegion);
+      else url.searchParams.delete('region');
+      if (/region=/i.test(url.hash)) url.hash = '';
+      history.replaceState(null, '', url);
+    }
+    syncRegionUI();
+    filter();
+  };
+  regionBar.append(btn);
+  regionButtons.set(code, btn);
+}
+makeRegionPill('');
+for (const code of REGIONS) makeRegionPill(code);
+document.querySelector('.tools')?.after(regionBar);
+
+function syncRegionUI() {
+  const lang = document.documentElement.lang || 'en';
+  const labels = REGION_NAMES[lang] || REGION_NAMES.en;
+  regionLabelEl.textContent = labels.label;
+  for (const [code, btn] of regionButtons) {
+    btn.setAttribute('aria-pressed', String(activeRegion === code));
+    if (!code) {
+      btn.textContent = labels.all;
+    } else {
+      const count = regionCounts[code] || 0;
+      btn.innerHTML = `${REGION_FLAGS[code]} ${labels[code]} <small>${count}</small>`;
+    }
+  }
+  const preferred = LANG_PREFERRED_REGIONS[lang] || [];
+  for (const entry of entries) {
+    const r = (entry.dataset.region || '').toUpperCase();
+    const row = entry.parentElement;
+    if (row) row.classList.toggle('region-deprioritized', !activeRegion && !!r && !preferred.includes(r));
+  }
+}
+
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
 view.setItems(entries.map((entry,i) => {
   const row = document.createElement('div');
@@ -165,15 +248,22 @@ view.setItems(entries.map((entry,i) => {
   const date = entry.querySelector('time');
   const name = () => entry.querySelector('strong').textContent;
   const id = new URL(entry.href).pathname.split('/')[1];
+  const region = (entry.dataset.region || '').toUpperCase();
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry,copyButton(entry));
-  return {row,star,id,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
+  return {row,star,id,region,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
-  const text = [item.name(), messages.en['app'+item.i], item.id, group, searchTerms[item.id],
+  if (activeRegion && item.region !== activeRegion) return false;
+  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, group, searchTerms[item.id],
     item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
     item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
+});
+
+window.addEventListener('hashchange', () => {
+  const next = readInitialRegion();
+  if (next !== activeRegion) { activeRegion = next; syncRegionUI(); filter(); }
 });
 
 function filter() {
@@ -219,7 +309,20 @@ function translate() {
     button.setAttribute('aria-label',t.copyLink+' · '+entry.querySelector('strong').textContent);
     const destination = directoryURL(entry.href,code);
     entry.setAttribute('href',destination);
+    const region = (entry.dataset.region || '').toUpperCase();
+    if (region) {
+      const strong = entry.querySelector('strong');
+      let badge = strong.querySelector('.region-badge');
+      if (!badge) {
+        badge = document.createElement('span');
+        badge.className = 'region-badge';
+        badge.setAttribute('dir', 'ltr');
+        strong.append(badge);
+      }
+      badge.textContent = region;
+    }
   }
+  syncRegionUI();
   view.translate(code,t);
   filter();
 }

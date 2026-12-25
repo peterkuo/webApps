@@ -58,13 +58,13 @@ test('one portable file with same version and full license', () => {
   assert.equal(html,offlineHTML(),'Rebuild with node tools/offline.mjs');
   assert.ok(html.includes(read('LICENSE').trimEnd()));
   assert.ok(html.includes(read('version.js').trim()));
-  assert.doesNotMatch(html.replace(/<a class="entry [a-z]+" href="https:\/\/peterkuo\.github\.io\/[\w-]+\/">/g,''), /(?:href|src)\s*=|goatcounter|google-site-verification/i);
+  assert.doesNotMatch(html.replace(/<a class="entry [a-z]+"(?:\s+data-region="[A-Z]{2}")?\s+href="https:\/\/peterkuo\.github\.io\/[\w-]+\/"(?:\s+data-region="[A-Z]{2}")?>/g,''), /(?:href|src)\s*=|goatcounter|google-site-verification/i);
   assert.doesNotMatch(read('style.css'),/@import\b|url\(/i);
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
 test('86 public destinations are unique and equally accessible offline', () => {
-  const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)].map(m=>m[1]);
+  const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+"(?:\s+data-region="[A-Z]{2}")?\s+href="([^"]+)"(?:\s+data-region="[A-Z]{2}")?>/g)].map(m=>m[1]);
   const links=paths('index.html');
   assert.equal(links.length,86);
   assert.equal(new Set(links).size,86);
@@ -87,7 +87,7 @@ test('86 public destinations are unique and equally accessible offline', () => {
 test('each current public path belongs to exactly one named category', () => {
   const {directoryGroups, directoryCategory} = runInNewContext(
     read('directory-view.js')+'\n({directoryGroups,directoryCategory})');
-  const paths = [...read('index.html').matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)]
+  const paths = [...read('index.html').matchAll(/<a class="entry [a-z]+"(?:\s+data-region="[A-Z]{2}")?\s+href="([^"]+)"(?:\s+data-region="[A-Z]{2}")?>/g)]
     .map(([,url])=>new URL(url).pathname.split('/')[1]);
   const grouped = Object.values(directoryGroups).flat();
   assert.deepEqual(grouped.sort(),paths.sort(),'Update categories when adding or renaming a site');
@@ -171,7 +171,7 @@ test('text, icon and version keep a single native destination independent of the
 test('only note-paper, focus-clock and same-frame opt into browser updates, preserving the chosen language',()=>{
   const context={URL};
   runInNewContext(read('directory-view.js'),context);
-  const entries=[...read('index.html').matchAll(/<a class="entry [a-z]+" href="([^"]+)">/g)];
+  const entries=[...read('index.html').matchAll(/<a class="entry [a-z]+"(?:\s+data-region="[A-Z]{2}")?\s+href="([^"]+)"(?:\s+data-region="[A-Z]{2}")?>/g)];
   const optedIn=['https://peterkuo.github.io/note-paper/','https://peterkuo.github.io/focus-clock/','https://peterkuo.github.io/same-frame/'];
   assert.equal(context.directoryCategory('focus-clock'),'timeTools');
   for(const base of optedIn) assert.equal(entries.filter(([,url])=>url===base).length,1);

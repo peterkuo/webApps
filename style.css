@@ -240,3 +240,11 @@ dialog .info{margin-bottom:8px}
 
 .release{white-space:nowrap;flex:none}
 #version{color:#294438}
+.region-badge{display:inline-block;margin-inline-start:6px;padding:1px 6px;border-radius:999px;font-size:.72em;font-weight:700;letter-spacing:.04em;vertical-align:middle;background:#e6efe9;color:#1b5a49;border:1px solid #c7ddd1}
+.region-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 12px;padding:8px 10px;border-radius:14px;background:#f2f5f1;border:1px solid #d9e2da;font-size:13px}
+.region-label{font-weight:700;color:#2e4a40;margin-inline-end:2px;white-space:nowrap}
+.region-pill{min-height:30px;padding:4px 10px;border-radius:999px;border:1px solid #ccd8cf;background:#fff;color:#233b33;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.region-pill:hover{border-color:var(--green);color:var(--green)}
+.region-pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.region-pill small{opacity:.78;font-size:.86em;font-variant-numeric:tabular-nums}
+.listing.region-deprioritized{order:2;opacity:.88}

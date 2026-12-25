@@ -38,13 +38,15 @@ function loadDirectoryData() {
     dirSrc + '\n({ directoryGroups, directoryCategory })'
   );
 
-  const entryRe = /<a class="entry ([a-z]+)" href="https:\/\/peterkuo\.github\.io\/([\w-]+)\/">[\s\S]*?<svg class="tile" viewBox="0 0 24 24"[^>]*>([\s\S]*?)<\/svg>[\s\S]*?<strong data-text="(app\d+)">([^<]+)<\/strong><small data-text="(summary\d+)">([^<]+)<\/small>[\s\S]*?<code dir="ltr">([^<]+)<\/code>/g;
+  const entryRe = /<a class="entry ([a-z]+)"(?:\s+data-region="([A-Z]{2})")?\s+href="https:\/\/peterkuo\.github\.io\/([\w-]+)\/"(?:\s+data-region="([A-Z]{2})")?>[\s\S]*?<svg class="tile" viewBox="0 0 24 24"[^>]*>([\s\S]*?)<\/svg>[\s\S]*?<strong data-text="(app\d+)">([^<]+)<\/strong><small data-text="(summary\d+)">([^<]+)<\/small>[\s\S]*?<code dir="ltr">([^<]+)<\/code>/g;
   const apps = [];
   for (const m of html.matchAll(entryRe)) {
-    const [, tone, slug, iconInner, appKey, , sumKey, version] = m;
+    const [, tone, regBefore, slug, regAfter, iconInner, appKey, , sumKey, version] = m;
+    const region = regBefore || regAfter || '';
     const cat = directoryCategory(slug);
     apps.push({
       slug,
+      region,
       tone: PALETTES[tone] ? tone : 'forest',
       iconInner: iconInner.trim(),
       appKey,
