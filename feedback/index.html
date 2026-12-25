@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="author" content="TaiOne">
+  <meta name="theme-color" content="#f3f6f3">
+  <meta name="description" content="Report an issue, share a suggestion, or wish for a new offline web app. No sign-in required.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Feedback & Wishes">
+  <meta property="og:description" content="Report an issue, share a suggestion, or wish for a new offline web app. No sign-in required.">
+  <title>Feedback &amp; Wishes</title>
+  <link rel="icon" href="../icons/app-192.png">
+  <link rel="apple-touch-icon" href="../icons/app-180.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./config.js"></script>
+  <script defer src="./apps.js"></script>
+  <script defer src="./locales.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div class="header-left">
+        <a id="backLink" class="brand" href="../" data-aria-text="backDirectory" aria-label="Back to app directory">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 20 20" fill="#136957" aria-hidden="true">
+            <rect width="8" height="8" rx="2"/>
+            <rect x="12" y="12" width="8" height="8" rx="2"/>
+            <rect y="12" width="8" height="8" rx="2"/>
+            <circle cx="16" cy="4" r="4" fill="#dc8b3f"/>
+          </svg>
+          <span data-text="backShort">Apps</span>
+        </a>
+        <small class="release" dir="ltr"><span id="version">v001</span> by TaiOne</small>
+      </div>
+      <div class="header-right">
+        <select id="language" aria-label="Language"></select>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1 data-text="pageTitle">Feedback &amp; Wishes</h1>
+        <p class="subtitle" data-text="subtitle">No sign-in needed. Send a quick note in 10 seconds.</p>
+      </section>
+
+      <section id="formCard" class="card" aria-live="off">
+        <form id="feedbackForm" novalidate>
+          <fieldset class="field">
+            <legend class="field-label">
+              <span class="step-num" dir="ltr">1</span>
+              <span data-text="typeLabel">Type</span>
+            </legend>
+            <div class="type-grid">
+              <label class="type-option">
+                <input type="radio" name="type" value="bug">
+                <span class="type-face">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 8v5M12 16h.01"/>
+                  </svg>
+                  <span data-text="typeBug">Report issue</span>
+                </span>
+              </label>
+              <label class="type-option">
+                <input type="radio" name="type" value="suggestion" checked>
+                <span class="type-face">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 18h6M10 21h4"/>
+                    <path d="M12 3a6 6 0 0 0-3.8 10.6c.7.6 1.1 1.4 1.2 2.3l.1.1h5l.1-.1c.1-.9.5-1.7 1.2-2.3A6 6 0 0 0 12 3z"/>
+                  </svg>
+                  <span data-text="typeSuggestion">Suggestion</span>
+                </span>
+              </label>
+              <label class="type-option">
+                <input type="radio" name="type" value="wish">
+                <span class="type-face">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="4" y="4" width="16" height="16" rx="3"/>
+                    <path d="M12 8v8M8 12h8"/>
+                  </svg>
+                  <span data-text="typeWish">Wish for new app</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <div class="field-head">
+              <label class="field-label" for="app">
+                <span class="step-num" dir="ltr">2</span>
+                <span data-text="appLabel">Source app</span>
+              </label>
+              <span id="versionBadge" class="version-badge" dir="ltr" hidden></span>
+            </div>
+            <select id="app" name="app" aria-describedby="appHint"></select>
+            <p id="appHint" class="field-hint" data-text="appHint">Auto-filled from the link you clicked, or pick another option.</p>
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label class="field-label" for="message">
+                <span class="step-num" dir="ltr">3</span>
+                <span data-text="messageLabel">Message</span>
+              </label>
+              <span id="charCount" class="char-count" dir="ltr">0 / 2000</span>
+            </div>
+            <textarea id="message" name="message" rows="5" maxlength="2000" required placeholder="Tell us what happened, what could be smoother, or what tool you wish existed."></textarea>
+            <input id="details" name="details" type="text" maxlength="400" autocomplete="off" aria-label="Optional device or extra note" placeholder="Optional: device, browser, or extra note">
+          </div>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Website</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div id="statusBox" class="status-box" role="status" aria-live="polite" hidden>
+            <p id="statusText"></p>
+            <button id="copyDraft" class="btn-secondary" type="button" data-text="copyDraft" hidden>Copy message</button>
+          </div>
+
+          <div class="actions">
+            <button id="submitBtn" class="btn-primary" type="submit">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h13M13 6l6 6-6 6"/>
+              </svg>
+              <span data-text="submit">Send feedback</span>
+            </button>
+          </div>
+
+          <p class="privacy-note" data-text="privacyNote">No account, cookies, or IP logging. Please avoid sharing passwords or personal information.</p>
+        </form>
+      </section>
+
+      <section id="successCard" class="card success-card" role="status" aria-live="polite" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="m8.5 12.5 2.4 2.4 4.8-5.2"/>
+          </svg>
+        </div>
+        <h2 data-text="successTitle">Received — thank you</h2>
+        <p id="successBody" data-text="successBody">Your note has been queued for the weekly product review.</p>
+        <p id="successRef" class="success-ref" dir="ltr" hidden></p>
+        <div class="success-actions">
+          <button id="writeAnother" class="btn-primary" type="button" data-text="writeAnother">Write another</button>
+          <a id="successBack" class="btn-secondary" href="../" data-text="backDirectory">Back to app directory</a>
+        </div>
+      </section>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+
+    <footer>
+      <p data-text="author">TaiOne sounds like Taiwan. If these little tools make your day a bit easier, I hope they’ll bring Taiwan a little closer to your heart.</p>
+      <a href="../LICENSE" dir="ltr">© 2026 TaiOne · MIT License</a>
+    </footer>
+  </div>
+</body>
+</html>

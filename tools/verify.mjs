@@ -1,5 +1,6 @@
 import './history.test.mjs';
 import './publish.test.mjs';
+import './feedback.test.mjs';
 import { homeFiles } from './home.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
