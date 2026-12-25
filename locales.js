@@ -141,7 +141,9 @@ const messages = {
     "app42": "SignLocal",
     "summary42": "100% local offline PDF signing and photo-to-transparent stamp maker with direct PDF and PNG export.",
     "app43": "SyncCheck",
-    "summary43": "Serverless URL telepathy spectrum quiz with tiny hash links, roasts, and 9:16 IG Story cards."
+    "summary43": "Serverless URL telepathy spectrum quiz with tiny hash links, roasts, and 9:16 IG Story cards.",
+    "app44": "Game of the Amazons",
+    "summary44": "Move queens and shoot arrows to claim territory on 10×10, 8×8, or 6×6 boards with Pie Rule, 6-level AI, studies, setup, and P2P."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -283,7 +285,9 @@ const messages = {
     "app42": "本機簽名印章",
     "summary42": "100% 本機離線 PDF 簽名與拍照秒變透明紅章，支援多頁簽署與直接匯出 PDF / PNG。",
     "app43": "SyncCheck 心電感應",
-    "summary43": "零後端 URL 心電感應光譜考卷，超短連結盲猜揭曉、毒舌吐槽與 9:16 IG 限動圖卡。"
+    "summary43": "零後端 URL 心電感應光譜考卷，超短連結盲猜揭曉、毒舌吐槽與 9:16 IG 限動圖卡。",
+    "app44": "亞馬遜棋",
+    "summary44": "移動皇后並射箭封鎖領地，支援 10×10／8×8／6×6 棋盤、選用首手交換平衡、L1–L6 領地 AI、打譜、擺殘局與 P2P 對戰。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -425,7 +429,9 @@ const messages = {
     "app42": "本地签名印章",
     "summary42": "100% 本地离线 PDF 签名与拍照变透明红章，支持多页签署并直接导出 PDF / PNG。",
     "app43": "SyncCheck 心电感应",
-    "summary43": "零后端 URL 心电感应光谱考卷，超短链接盲猜揭晓、吐槽与 9:16 快拍图卡。"
+    "summary43": "零后端 URL 心电感应光谱考卷，超短链接盲猜揭晓、吐槽与 9:16 快拍图卡。",
+    "app44": "亚马逊棋",
+    "summary44": "移动皇后并射箭封锁领地，支持 10×10／8×8／6×6 棋盘、可选首手交换平衡、L1–L6 领地 AI、打谱、摆残局与 P2P 对战。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -567,7 +573,9 @@ const messages = {
     "app42": "ローカル署名・ハンコ",
     "summary42": "アップロード不要の100%ローカルPDF署名＆写真から透明ハンコ作成ツール。PDF・PNGを直接出力。",
     "app43": "SyncCheck 以心伝心クイズ",
-    "summary43": "サーバー不要のURL以心伝心スペクトラムクイズ。極短リンクと9:16ストーリー画像対応。"
+    "summary43": "サーバー不要のURL以心伝心スペクトラムクイズ。極短リンクと9:16ストーリー画像対応。",
+    "app44": "アマゾンズ",
+    "summary44": "クイーンを動かして矢を放ち領地を争う戦略ボードゲーム。10×10／8×8／6×6盤、パイルール、6段階AI、定石、詰問題、P2P対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -709,7 +717,9 @@ const messages = {
     "app42": "로컬 서명・도장",
     "summary42": "업로드 없는 100% 로컬 PDF 서명 및 사진 투명 도장 변환 도구. PDF·PNG 직접 내보내기 지원.",
     "app43": "SyncCheck 텔레파시 퀴즈",
-    "summary43": "서버 없는 URL 텔레파시 스펙트럼 퀴즈. 초단축 링크와 9:16 스토리 카드 생성 지원."
+    "summary43": "서버 없는 URL 텔레파시 스펙트럼 퀴즈. 초단축 링크와 9:16 스토리 카드 생성 지원.",
+    "app44": "아마존스",
+    "summary44": "퀸을 움직이고 화살을 쏴 영역을 차지하는 전략 보드게임. 10×10/8×8/6×6 보드, 파이 룰, 6단계 AI, 기보 학습, P2P 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -851,7 +861,9 @@ const messages = {
     "app42": "Firma y sello local",
     "summary42": "Firma de PDF y creación de sellos transparentes 100% local y sin conexión, con exportación directa a PDF y PNG.",
     "app43": "SyncCheck Quiz de Telepatía",
-    "summary43": "Quiz de telepatía por URL sin servidor con enlaces ultracortos y tarjetas 9:16."
+    "summary43": "Quiz de telepatía por URL sin servidor con enlaces ultracortos y tarjetas 9:16.",
+    "app44": "Juego de las Amazonas",
+    "summary44": "Mueve reinas y dispara flechas para conquistar territorio en tableros de 10×10, 8×8 o 6×6 con regla del pastel, IA de 6 niveles, estudio y P2P."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -993,7 +1005,9 @@ const messages = {
     "app42": "Assinatura e carimbo local",
     "summary42": "Assinatura de PDF e criação de carimbos transparentes 100% local e offline, com exportação direta em PDF e PNG.",
     "app43": "SyncCheck Quiz de Telepatia",
-    "summary43": "Quiz de telepatia via URL sem servidor com links curtos e cartões 9:16 para Stories."
+    "summary43": "Quiz de telepatia via URL sem servidor com links curtos e cartões 9:16 para Stories.",
+    "app44": "Jogo das Amazonas",
+    "summary44": "Mova rainhas e dispare flechas para dominar território em tabuleiros 10×10, 8×8 ou 6×6 com regra da torta, IA de 6 níveis, estudo e P2P."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1135,7 +1149,9 @@ const messages = {
     "app42": "Signature et tampon local",
     "summary42": "Signature PDF et création de tampons transparents 100 % local et hors ligne, avec export PDF et PNG direct.",
     "app43": "SyncCheck Quiz Télépathie",
-    "summary43": "Quiz de télépathie par URL sans serveur avec liens courts et cartes Story 9:16."
+    "summary43": "Quiz de télépathie par URL sans serveur avec liens courts et cartes Story 9:16.",
+    "app44": "Jeu des Amazones",
+    "summary44": "Déplacez des reines et tirez des flèches pour conquérir le territoire sur plateaux 10×10, 8×8 ou 6×6 avec règle du gâteau, IA 6 niveaux et P2P."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1277,7 +1293,9 @@ const messages = {
     "app42": "Lokale Signatur & Stempel",
     "summary42": "100 % lokale Offline-PDF-Signatur und transparenter Stempel aus Fotos mit direktem PDF- und PNG-Export.",
     "app43": "SyncCheck Telepathie-Quiz",
-    "summary43": "Serverloses URL-Telepathie-Quiz mit Kurzlinks und 9:16-Story-Karten."
+    "summary43": "Serverloses URL-Telepathie-Quiz mit Kurzlinks und 9:16-Story-Karten.",
+    "app44": "Spiel der Amazonen",
+    "summary44": "Bewege Damen und schieße Pfeile um Gebiet auf 10×10-, 8×8- oder 6×6-Brettern mit Tortenregel, 6-Stufen-KI, Studien, Aufbau und P2P."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1419,7 +1437,9 @@ const messages = {
     "app42": "Firma e timbro locale",
     "summary42": "Firma PDF e timbri trasparenti da foto 100% locali e offline, con esportazione diretta in PDF e PNG.",
     "app43": "SyncCheck Quiz Telepatia",
-    "summary43": "Quiz di telepatia via URL senza server con link brevi e schede Story 9:16."
+    "summary43": "Quiz di telepatia via URL senza server con link brevi e schede Story 9:16.",
+    "app44": "Gioco delle Amazzoni",
+    "summary44": "Muovi regine e scaglia frecce per conquistare territorio su scacchiere 10×10, 8×8 o 6×6 con regola della torta, IA a 6 livelli e P2P."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1561,7 +1581,9 @@ const messages = {
     "app42": "Подпись и печать локально",
     "summary42": "Подпись PDF и создание прозрачных печатей из фото 100% локально и офлайн с экспортом в PDF и PNG.",
     "app43": "SyncCheck Тест телепатии",
-    "summary43": "Тест телепатии по URL без сервера с короткими ссылками и карточками 9:16."
+    "summary43": "Тест телепатии по URL без сервера с короткими ссылками и карточками 9:16.",
+    "app44": "Амазонки",
+    "summary44": "Ходите ферзями и стреляйте стрелами за территорию на досках 10×10, 8×8 и 6×6 с правилом пирога, ИИ 6 уровней, разбором и P2P."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1703,7 +1725,9 @@ const messages = {
     "app42": "Yerel İmza ve Kaşe",
     "summary42": "Doğrudan PDF ve PNG dışa aktarımlı %100 yerel çevrimdışı PDF imzalama ve fotoğraftan şeffaf kaşe aracı.",
     "app43": "SyncCheck Telepati Testi",
-    "summary43": "Sunucusuz URL telepati spektrum testi; kısa bağlantılar ve 9:16 hikâye kartları."
+    "summary43": "Sunucusuz URL telepati spektrum testi; kısa bağlantılar ve 9:16 hikâye kartları.",
+    "app44": "Amazonlar Oyunu",
+    "summary44": "Vezirleri hareket ettirip ok atarak bölge kazanın. 10×10/8×8/6×6 tahta, pasta kuralı, 6 seviye yapay zekâ, etüt, kurulum ve P2P."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1845,7 +1869,9 @@ const messages = {
     "app42": "توقيع وختم محلي",
     "summary42": "توقيع PDF وتحويل صور الأختام إلى ختم شفاف محليًا بالكامل دون اتصال مع تصدير مباشر بصيغتي PDF وPNG.",
     "app43": "SyncCheck اختبار التخاطر",
-    "summary43": "اختبار تخاطر عبر رابط قصير دون خادم مع بطاقات قصة 9:16 ومقارنة الأطياف."
+    "summary43": "اختبار تخاطر عبر رابط قصير دون خادم مع بطاقات قصة 9:16 ومقارنة الأطياف.",
+    "app44": "لعبة الأمازون",
+    "summary44": "حرّك الملكات وأطلق السهام للسيطرة على المنطقة على لوحات 10×10 أو 8×8 أو 6×6 مع قاعدة الكعكة وذكاء اصطناعي من 6 مستويات ولعب P2P."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1987,7 +2013,9 @@ const messages = {
     "app42": "लोकल हस्ताक्षर व मुहर",
     "summary42": "सीधे PDF और PNG एक्सपोर्ट के साथ 100% लोकल ऑफ़लाइन PDF हस्ताक्षर और फ़ोटो से पारदर्शी मुहर टूल।",
     "app43": "SyncCheck टेलीपैथी क्विज़",
-    "summary43": "बिना सर्वर वाला URL टेलीपैथी स्पेक्ट्रम क्विज़, छोटे लिंक और 9:16 स्टोरी कार्ड सहित।"
+    "summary43": "बिना सर्वर वाला URL टेलीपैथी स्पेक्ट्रम क्विज़, छोटे लिंक और 9:16 स्टोरी कार्ड सहित।",
+    "app44": "अमेज़न्स खेल",
+    "summary44": "10×10, 8×8 या 6×6 बोर्ड पर रानियों को चलाकर और तीर चलाकर क्षेत्र जीतें—पाई नियम, 6-स्तरीय AI, अध्ययन, सेटअप और P2P सहित।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2129,7 +2157,9 @@ const messages = {
     "app42": "স্থানীয় স্বাক্ষর ও সিল",
     "summary42": "সরাসরি PDF ও PNG এক্সপোর্টসহ ১০০% লোকাল অফলাইন PDF স্বাক্ষর ও ছবি থেকে স্বচ্ছ সিল তৈরির টুল।",
     "app43": "SyncCheck টেলিপ্যাথি কুইজ",
-    "summary43": "সার্ভারবিহীন URL টেলিপ্যাথি স্পেকট্রাম কুইজ, ছোট লিঙ্ক ও 9:16 স্টোরি কার্ডসহ।"
+    "summary43": "সার্ভারবিহীন URL টেলিপ্যাথি স্পেকট্রাম কুইজ, ছোট লিঙ্ক ও 9:16 স্টোরি কার্ডসহ।",
+    "app44": "অ্যামাজনস খেলা",
+    "summary44": "10×10, 8×8 বা 6×6 বোর্ডে রানি সরিয়ে তীর ছুড়ে অঞ্চল দখল করুন—পাই নিয়ম, ৬-স্তরের AI, স্টাডি, সেটআপ ও P2P সহ।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2271,7 +2301,9 @@ const messages = {
     "app42": "Tanda Tangan & Stempel Lokal",
     "summary42": "Tanda tangan PDF dan pembuat stempel transparan dari foto 100% lokal luring dengan ekspor PDF & PNG langsung.",
     "app43": "SyncCheck Kuis Telepati",
-    "summary43": "Kuis telepati spektrum URL tanpa server dengan tautan singkat dan kartu Story 9:16."
+    "summary43": "Kuis telepati spektrum URL tanpa server dengan tautan singkat dan kartu Story 9:16.",
+    "app44": "Permainan Amazon",
+    "summary44": "Gerakkan ratu dan tembakkan panah untuk menguasai wilayah di papan 10×10, 8×8, atau 6×6 dengan aturan pie, AI 6 level, studi, dan P2P."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2413,7 +2445,9 @@ const messages = {
     "app42": "Ký tên & Dấu cục bộ",
     "summary42": "Ký PDF và tách nền con dấu trong suốt từ ảnh 100% cục bộ ngoại tuyến, xuất thẳng PDF và PNG.",
     "app43": "SyncCheck Đố tâm linh",
-    "summary43": "Đố tâm linh phổ điểm qua URL không cần máy chủ, liên kết siêu ngắn và thẻ Story 9:16."
+    "summary43": "Đố tâm linh phổ điểm qua URL không cần máy chủ, liên kết siêu ngắn và thẻ Story 9:16.",
+    "app44": "Cờ Amazon",
+    "summary44": "Di chuyển hậu và bắn tên chiếm lãnh thổ trên bàn 10×10, 8×8 hoặc 6×6 với luật chia bánh, AI 6 cấp, học ván, xếp cờ và P2P."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2555,7 +2589,9 @@ const messages = {
     "app42": "เซ็นและตราประทับในเครื่อง",
     "summary42": "เซ็น PDF และแปลงรูปตราประทับเป็นพื้นหลังใสในเครื่อง 100% ออฟไลน์ ส่งออก PDF และ PNG ได้ทันที",
     "app43": "SyncCheck แบบทดสอบใจตรงกัน",
-    "summary43": "แบบทดสอบใจตรงกันแบบสเปกตรัมผ่านลิงก์สั้นไร้เซิร์ฟเวอร์ พร้อมการ์ดสตอรี 9:16"
+    "summary43": "แบบทดสอบใจตรงกันแบบสเปกตรัมผ่านลิงก์สั้นไร้เซิร์ฟเวอร์ พร้อมการ์ดสตอรี 9:16",
+    "app44": "หมากแอมะซอน",
+    "summary44": "เดินควีนและยิงธนูยึดพื้นที่บนกระดาน 10×10, 8×8 หรือ 6×6 พร้อมกฎพาย, AI 6 ระดับ, ศึกษาหมาก, ตั้งกระดาน และ P2P"
   }
 };
 

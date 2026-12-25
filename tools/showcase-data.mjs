@@ -1410,6 +1410,38 @@ export const SHOWCASE = {
       keywords: '心電感應, 默契測驗, 光譜考卷, 情侶測驗, 閨蜜測驗, IG 限動圖卡, 零後端測驗, TaiOne',
       faq: ['考卷答案或暱稱會上傳到任何伺服器嗎？', '完全不會！答案只壓縮在網址片段（#）中，不會傳送給伺服器也不會納入瀏覽統計。']
     }
+  },
+  amazons: {
+    en: {
+      headline: 'Calm, minimal Game of the Amazons with 10×10, 8×8, and 6×6 boards, optional Pie Rule, 6-level territory AI, study mode, endgame setup, and P2P.',
+      problem: [
+        ['Most Amazons apps lack balanced opening variants, endgame tools, or accurate territory evaluation', 'Supports 10×10 (4v4), 8×8 (4v4), and 6×6 (2v2) boards with optional Pie Rule swap, study puzzles, and interactive endgame setup'],
+        ['Shallow demo AIs miss trapping tactics and give inconsistent win rates', 'Pure JavaScript engine with bidirectional Queen/King territory potential, exact separated-endgame move counting, PVS Alpha-Beta, and L1–L6 monotonic calibration']
+      ],
+      highlights: [
+        'Full two-step play (move queen, shoot arrow—including back onto the starting square) with zero draws',
+        'Calibrated L1–L6 AI, opponentLevel-adjusted evaluation, scrollable interactive move log, and .txt/code import & export',
+        'Zero-server WebRTC P2P multiplayer with 4-digit room codes, QR scan, up to 8 spectators, and 18-language offline HTML support'
+      ],
+      scenarios: ['Playing relaxed or deep strategic territory battles solo against calibrated AI levels', 'Solving trapping puzzles or sharing custom endgame links with friends via QR code', 'Running pass-and-play or online 4-digit room matches on phones, tablets, and desktops'],
+      keywords: 'Game of the Amazons, Amazons board game, territory strategy game, Pie Rule, endgame setup, offline board game, P2P, TaiOne',
+      faq: ['Can an Amazon shoot an arrow back to the square it just moved from?', 'Yes. Once a queen leaves its starting square, that square immediately becomes empty and may be crossed or blocked by its own arrow.']
+    },
+    'zh-TW': {
+      headline: '極簡離線亞馬遜棋——支援 10×10／8×8／6×6 棋盤、選用首手交換平衡、L1–L6 領地 AI、名局打譜、擺殘局與 P2P 連線對戰。',
+      problem: [
+        ['多數亞馬遜棋網頁缺乏完整殘局工具、打譜題庫與公平開局平衡', '預設標準 10×10（4v4），並支援 8×8、6×6 切換、選用首手交換平衡（Pie Rule）、題庫打譜與自由擺殘局'],
+        ['一般示範型 AI 容易漏算圍殺且勝率評估失真', '純 JS 內建雙向 Queen/King 領地勢能、分離領地精確算步、PVS Alpha-Beta 與 Zobrist TT，L1–L6 皆通過單調分級校準']
+      ],
+      highlights: [
+        '完整實作兩段操作（皇后直線移動＋射箭封鎖，允許射回原位），絕無和局、困斃即負',
+        '可捲動互動棋譜、依對手實力換算勝率（opponentLevel）、盤面碼 AMZ 匯出／貼上匯入與二人電腦輔助',
+        '免伺服器 WebRTC P2P 四碼開房＋QR 掃碼＋最多 8 人唯讀觀戰，支援 18 語系與單檔離線版'
+      ],
+      scenarios: ['通勤或休息時單人挑戰 L1–L6 分級領地 AI', '在名局打譜與圍殺題庫練習封口技巧，或擺殘局產生 QR 碼分享給棋友', '同機雙人或線上 4 碼開房對戰，隨時透過悔棋與評估檢討走法'],
+      keywords: '亞馬遜棋, Game of the Amazons, 領地策略棋, 首手交換平衡, Pie Rule, 擺殘局, 名局打譜, P2P 對戰, 離線桌遊, TaiOne',
+      faq: ['皇后移動後可以把箭射回剛離開的原位嗎？', '可以！皇后離開後原位立刻視為空格，本回合射箭可以穿過或直接封鎖剛離開的原位。']
+    }
   }
 };
 

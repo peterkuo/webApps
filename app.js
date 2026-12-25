@@ -54,7 +54,8 @@ const searchTerms = {
   "snap-polish": "截圖 美化 打碼 馬賽克 模糊 標註 紅框 步驟 EXIF 去敏 截图 美化 打码 马赛克 模糊 标注 screenshot redact mosaic blur pixelate exif strip annotate callout macos frame スクショ モザイク ぼかし 注釈 스크린샷 모자이크 블러 캡처",
   "trip-tax": "旅遊 分帳 退稅 免稅 匯率 刷卡 回饋 唐吉訶德 藥妝 日本 自由行 結算 最小轉帳 旅游 分账 退税 免税 汇率 返现 药妆 结算 travel split expense bill tax free refund cashback fx jpy krw eur usd donki line 旅行 割り勘 免税 還元 ドンキ 여행 정산 면세 환율",
   "sign-local": "PDF 簽名 簽署 透明印章 紅章 印章 去背 蓋章 合約 勞務報酬單 離線 签名 签署 透明印章 红章 去背 盖章 合同 离线 sign signature stamp seal transparent red ink contract invoice offline pdf ハンコ 印鑑 署名 透過 도장 서명 투명",
-  "sync-check": "心電感應 默契 測驗 光譜 情侶 閨蜜 死黨 盲猜 限動 IG 吐槽 反殺 零後端 心电感应 默契 测验 光谱 情侣 闺蜜 盲猜 快拍 吐槽 反杀 telepathy sync spectrum quiz url hash couple bestie roast ig story serverless 以心伝心 クイズ 텔레파시 퀴즈"
+  "sync-check": "心電感應 默契 測驗 光譜 情侶 閨蜜 死黨 盲猜 限動 IG 吐槽 反殺 零後端 心电感应 默契 测验 光谱 情侣 闺蜜 盲猜 快拍 吐槽 反杀 telepathy sync spectrum quiz url hash couple bestie roast ig story serverless 以心伝心 クイズ 텔레파시 퀴즈",
+  "amazons": "亞馬遜棋 亚马逊棋 領地 领地 皇后 射箭 首手交換 首手交换 Pie Rule 殘局 残局 打譜 打谱 名局 圍殺 围杀 10x10 8x8 6x6 P2P amazons game of the amazons territory queen arrow アマゾンズ 아마존스 cờ amazon หมากแอมะซอน"
 };
 
 function matchesSearch(fields, query) {
