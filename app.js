@@ -76,6 +76,7 @@ const searchTerms = {
   "mancala": "播棋 寶石棋 宝石棋 非洲棋 卡拉棋 6級AI 殘局 残局 名局 P2P mancala kalah oware sowing board game マンカラ 만칼라 ô ăn quan หมากหลุม",
   "quoridor": "步步為營 步步为营 圍牆棋 围墙棋 迷宮棋 迷宫棋 桌遊 桌游 6級AI P2P quoridor wall maze abstract strategy コリドール 쿼리도",
   "personal-color": "四季個人色彩 個人色彩 色彩診斷 冷暖皮 四季型 春夏秋冬 暖亮 冷柔 暖深 冷豔 色布 金銀 飾品 測驗 色票 卡 零上傳 本機 離線 个人色彩 色彩诊断 冷暖皮 金银 测试 personal color draping undertone spring summer autumn winter gold silver quiz palette card png パーソナルカラー 퍼스널컬러 colorimetría armocromia",
+  "id-photo-crop": "證件照 大頭照 半身照 護照 美簽 日簽 申根 身分證 1吋 2吋 35x45 4x6 沖洗 排版 300DPI 超商 去背 白底 藍底 紅底 亮度 色溫 零上傳 離線 证件照 护照 美签 日签 裁剪 冲印 排版 id photo passport visa crop 2x2 4x6 print sheet 300dpi background offline 証明写真 パスポート 증명사진 여권",
   "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
 

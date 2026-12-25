@@ -185,7 +185,9 @@ const messages = {
     "app64": "Shogi",
     "summary64": "Play Japanese Chess (Shogi) offline with 6 AI levels, drops & promotions, classic studies, and P2P QR rooms.",
     "app65": "Personal Color",
-    "summary65": "Private, zero-upload four-season personal color draping with gold/silver check, 5-question quiz, and shareable PNG palette cards."
+    "summary65": "Private, zero-upload four-season personal color draping with gold/silver check, 5-question quiz, and shareable PNG palette cards.",
+    "app66": "ID Photo Crop",
+    "summary66": "Crop passport, visa and ID photos to exact mm specs with head guides, light/BG tweaks, and 300 DPI 4×6 print sheets locally."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -371,7 +373,9 @@ const messages = {
     "app64": "將棋",
     "summary64": "正統日本將棋，完整支援打入與升變、6 級 AI、名局與詰將棋打譜、擺殘局與 QR P2P 對戰。",
     "app65": "四季個人色彩",
-    "summary65": "100% 純本機零上傳四季個人色彩測評：前鏡頭／自拍套框、雙季 PK、金銀飾品對比、5 題測評與 IG/Threads 命定色票卡（Beta）。"
+    "summary65": "100% 純本機零上傳四季個人色彩測評：前鏡頭／自拍套框、雙季 PK、金銀飾品對比、5 題測評與 IG/Threads 命定色票卡（Beta）。",
+    "app66": "證件照裁切",
+    "summary66": "零上傳各國證件照精準裁切（2吋/1吋/美簽/日簽/申根）、頭部比例線、素牆換底與 300 DPI 4×6 吋沖洗排版。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -557,7 +561,9 @@ const messages = {
     "app64": "将棋",
     "summary64": "正统日本将棋，完整支持打入与升变、6 级 AI、名局与诘将棋打谱、摆残局与 QR P2P 对战。",
     "app65": "四季个人色彩",
-    "summary65": "100% 纯本地零上传四季个人色彩测评：前置镜头/自拍套框、双季对比、金银饰品对照、5 题快测与命定色卡导出。"
+    "summary65": "100% 纯本地零上传四季个人色彩测评：前置镜头/自拍套框、双季对比、金银饰品对照、5 题快测与命定色卡导出。",
+    "app66": "证件照裁剪",
+    "summary66": "零上传各国证件照精准裁剪（2寸/1寸/美签/日签/申根）、头部比例线、素墙换底与 300 DPI 4×6 寸冲印排版。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -743,7 +749,9 @@ const messages = {
     "app64": "将棋",
     "summary64": "6段階AI・名局棋譜・詰将棋・QR P2P対戦に対応したオフライン将棋。",
     "app65": "パーソナルカラー",
-    "summary65": "端末内完結・送信ゼロのパーソナルカラー診断。四季ドレープ比較、金銀チェック、5問テスト、PNGパレットカード書き出し対応。"
+    "summary65": "端末内完結・送信ゼロのパーソナルカラー診断。四季ドレープ比較、金銀チェック、5問テスト、PNGパレットカード書き出し対応。",
+    "app66": "証明写真メーカー",
+    "summary66": "パスポート・ビザ・証明写真を正確なmm比率でローカル切り抜き。ガイド線・色調・背景色変更・300 DPI 4×6印刷配置に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -929,7 +937,9 @@ const messages = {
     "app64": "쇼기",
     "summary64": "6단계 AI, 기보 연구, 쓰메쇼기, QR P2P를 지원하는 오프라인 일본 쇼기.",
     "app65": "퍼스널 컬러",
-    "summary65": "업로드 없는 100% 기기 내 퍼스널 컬러 진단: 사계절 드레이프, 골드·실버 비교, 5문항 테스트, PNG 컬러 카드 저장."
+    "summary65": "업로드 없는 100% 기기 내 퍼스널 컬러 진단: 사계절 드레이프, 골드·실버 비교, 5문항 테스트, PNG 컬러 카드 저장.",
+    "app66": "증명사진 자르기",
+    "summary66": "여권·비자·증명사진을 정확한 mm 규격으로 오프라인 자르기. 가이드선·보정·배경 변경·300 DPI 4×6 인쇄 배치 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1115,7 +1125,9 @@ const messages = {
     "app64": "Shogi",
     "summary64": "Shogi (ajedrez japonés) offline con 6 niveles de IA, partidas clásicas y P2P QR.",
     "app65": "Colorimetría Personal",
-    "summary65": "Análisis de colorimetría personal de 4 estaciones 100% local sin subidas, con prueba oro/plata, test de 5 preguntas y tarjeta PNG."
+    "summary65": "Análisis de colorimetría personal de 4 estaciones 100% local sin subidas, con prueba oro/plata, test de 5 preguntas y tarjeta PNG.",
+    "app66": "Foto de Carnet",
+    "summary66": "Recorta fotos de pasaporte, visa y carnet a mm exactos con guías, ajustes de luz/fondo y láminas 4×6 de 300 DPI sin subir fotos."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1301,7 +1313,9 @@ const messages = {
     "app64": "Shogi",
     "summary64": "Shogi (xadrez japonês) offline com 6 níveis de IA, estudos e salas P2P via QR.",
     "app65": "Coloração Pessoal",
-    "summary65": "Coloração pessoal das 4 estações 100% local e sem uploads: tecidos, teste ouro/prata, quiz de 5 perguntas e cartão PNG."
+    "summary65": "Coloração pessoal das 4 estações 100% local e sem uploads: tecidos, teste ouro/prata, quiz de 5 perguntas e cartão PNG.",
+    "app66": "Foto para Documento",
+    "summary66": "Recorte fotos de passaporte, visto e documento em mm exatos com guias, ajustes de luz/fundo e folhas 4×6 de 300 DPI localmente."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1487,7 +1501,9 @@ const messages = {
     "app64": "Shogi",
     "summary64": "Shogi (échecs japonais) hors ligne avec 6 niveaux d’IA, études et P2P QR.",
     "app65": "Colorimétrie Personnelle",
-    "summary65": "Colorimétrie personnelle 4 saisons 100 % locale sans envoi : drapés, test or/argent, quiz en 5 questions et carte PNG."
+    "summary65": "Colorimétrie personnelle 4 saisons 100 % locale sans envoi : drapés, test or/argent, quiz en 5 questions et carte PNG.",
+    "app66": "Photo d'Identité",
+    "summary66": "Recadrez photos d’identité et passeport au mm exact avec repères, réglages et planche 4×6 300 DPI hors ligne."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1673,7 +1689,9 @@ const messages = {
     "app64": "Shogi",
     "summary64": "Shogi (japanisches Schach) offline mit 6 KI-Stufen, Studien und QR-P2P.",
     "app65": "Farbtypberatung",
-    "summary65": "100 % lokale 4-Jahreszeiten-Farbtypberatung ohne Upload: Tücher, Gold/Silber-Check, 5-Fragen-Test und PNG-Farbkarte."
+    "summary65": "100 % lokale 4-Jahreszeiten-Farbtypberatung ohne Upload: Tücher, Gold/Silber-Check, 5-Fragen-Test und PNG-Farbkarte.",
+    "app66": "Passbild-Zuschnitt",
+    "summary66": "Pass- und Visafotos lokal millimetergenau mit Hilfslinien zuschneiden und als 300-DPI-4×6-Druckbogen exportieren."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1859,7 +1877,9 @@ const messages = {
     "app64": "Shogi",
     "summary64": "Shogi (scacchi giapponesi) offline con 6 livelli IA, studi e stanze P2P QR.",
     "app65": "Armocromia",
-    "summary65": "Armocromia delle 4 stagioni 100% locale senza caricamenti: drappi, test oro/argento, quiz di 5 domande e card PNG."
+    "summary65": "Armocromia delle 4 stagioni 100% locale senza caricamenti: drappi, test oro/argento, quiz di 5 domande e card PNG.",
+    "app66": "Fototessera",
+    "summary66": "Ritaglia fototessere e passaporti in mm esatti offline con guide, regolazione luci/sfondo e foglio 4×6 a 300 DPI."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2045,7 +2065,9 @@ const messages = {
     "app64": "Сёги",
     "summary64": "Сёги (японские шахматы) офлайн: 6 уровней ИИ, задачи и P2P по QR.",
     "app65": "Цветотип",
-    "summary65": "Локальный анализ цветотипа 4 сезонов без загрузки фото: драпировка, тест золото/серебро, квиз из 5 вопросов и PNG-карта."
+    "summary65": "Локальный анализ цветотипа 4 сезонов без загрузки фото: драпировка, тест золото/серебро, квиз из 5 вопросов и PNG-карта.",
+    "app66": "Фото на документы",
+    "summary66": "Локальная обрезка фото на паспорт и визы в точных мм с сеткой, коррекцией фона и раскладкой 4×6 (300 DPI)."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2231,7 +2253,9 @@ const messages = {
     "app64": "Şogi",
     "summary64": "6 yapay zeka seviyesi, klasik oyunlar ve QR P2P ile çevrimdışı Şogi.",
     "app65": "Kişisel Renk Analizi",
-    "summary65": "Yükleme olmadan %100 cihaz içi 4 mevsim kişisel renk analizi: kumaş çerçeveleri, altın/gümüş testi, 5 soruluk test ve PNG kart."
+    "summary65": "Yükleme olmadan %100 cihaz içi 4 mevsim kişisel renk analizi: kumaş çerçeveleri, altın/gümüş testi, 5 soruluk test ve PNG kart.",
+    "app66": "Vesikalık Kırpma",
+    "summary66": "Pasaport, vize ve vesikalık fotoğrafları çevrimdışı tam mm ölçüsüyle kırpıp 300 DPI 4×6 baskı sayfası olarak dışa aktarın."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2417,7 +2441,9 @@ const messages = {
     "app64": "شوغي",
     "summary64": "الشوغي (الشطرنج الياباني) دون إنترنت مع 6 مستويات ذكاء اصطناعي وغرف QR P2P.",
     "app65": "الألوان الشخصية",
-    "summary65": "تحليل الألوان الشخصية للفصول الأربعة محليًا بالكامل دون رفع الصور، مع مقارنة الذهب والفضة واختبار من 5 أسئلة وبطاقة PNG."
+    "summary65": "تحليل الألوان الشخصية للفصول الأربعة محليًا بالكامل دون رفع الصور، مع مقارنة الذهب والفضة واختبار من 5 أسئلة وبطاقة PNG.",
+    "app66": "قص صور الهوية",
+    "summary66": "قص صور الجواز والتأشيرة والهوية بالمليمترات الدقيقة محليًا مع خطوط توجيه وإعداد طباعة 4×6 بدقة 300 DPI."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2603,7 +2629,9 @@ const messages = {
     "app64": "शोगी",
     "summary64": "6 AI स्तर, क्लासिक स्टडी और QR P2P रूम के साथ ऑफ़लाइन जापानी शोगी।",
     "app65": "पर्सनल कलर",
-    "summary65": "बिना फोटो अपलोड किए 100% लोकल 4-सीज़न पर्सनल कलर जाँच: ड्रेप फ्रेम, गोल्ड/सिल्वर तुलना, 5-प्रश्नों का क्विज़ और PNG कार्ड।"
+    "summary65": "बिना फोटो अपलोड किए 100% लोकल 4-सीज़न पर्सनल कलर जाँच: ड्रेप फ्रेम, गोल्ड/सिल्वर तुलना, 5-प्रश्नों का क्विज़ और PNG कार्ड।",
+    "app66": "आईडी फोटो क्रॉप",
+    "summary66": "पासपोर्ट, वीज़ा और आईडी फोटो को ऑफ़लाइन सटीक मिमी में क्रॉप करें और 300 DPI 4×6 प्रिंट शीट बनाएँ।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2789,7 +2817,9 @@ const messages = {
     "app64": "শোগি",
     "summary64": "৬ স্তরের AI ও QR P2P রুমসহ অফলাইন জাপানি শোগি।",
     "app65": "পার্সোনাল কালার",
-    "summary65": "কোনো ছবি আপলোড ছাড়াই ১০০% লোকাল ৪-সিজন পার্সোনাল কালার পরীক্ষা: ড্রেপ ফ্রেম, গোল্ড/সিলভার যাচাই, ৫ প্রশ্নের কুইজ ও PNG কার্ড।"
+    "summary65": "কোনো ছবি আপলোড ছাড়াই ১০০% লোকাল ৪-সিজন পার্সোনাল কালার পরীক্ষা: ড্রেপ ফ্রেম, গোল্ড/সিলভার যাচাই, ৫ প্রশ্নের কুইজ ও PNG কার্ড।",
+    "app66": "আইডি ফটো ক্রপ",
+    "summary66": "পাসপোর্ট, ভিসা ও আইডি ফটো অফলাইনে সঠিক মিমি মাপে ক্রপ করুন ও 300 DPI 4×6 প্রিন্ট শিট তৈরি করুন।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2975,7 +3005,9 @@ const messages = {
     "app64": "Shogi",
     "summary64": "Shogi (catur Jepang) offline dengan 6 level AI, studi klasik, dan P2P QR.",
     "app65": "Warna Personal",
-    "summary65": "Tes warna personal 4 musim 100% lokal tanpa unggah foto: bingkai drape, cek emas/perak, kuis 5 pertanyaan, dan kartu PNG."
+    "summary65": "Tes warna personal 4 musim 100% lokal tanpa unggah foto: bingkai drape, cek emas/perak, kuis 5 pertanyaan, dan kartu PNG.",
+    "app66": "Crop Pas Foto",
+    "summary66": "Potong pas foto & visa sesuai mm resmi secara lokal dengan panduan kepala, edit warna/latar, dan lembar cetak 4×6 300 DPI."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3161,7 +3193,9 @@ const messages = {
     "app64": "Cờ Shogi",
     "summary64": "Cờ Shogi Nhật Bản ngoại tuyến với 6 cấp AI, kỳ phổ kinh điển và P2P QR.",
     "app65": "Màu Sắc Cá Nhân",
-    "summary65": "Phân tích màu sắc cá nhân 4 mùa 100% cục bộ không tải ảnh lên: khung vải, so sánh vàng/bạc, trắc nghiệm 5 câu và thẻ PNG."
+    "summary65": "Phân tích màu sắc cá nhân 4 mùa 100% cục bộ không tải ảnh lên: khung vải, so sánh vàng/bạc, trắc nghiệm 5 câu và thẻ PNG.",
+    "app66": "Cắt ảnh thẻ",
+    "summary66": "Cắt ảnh hộ chiếu, visa và ảnh thẻ đúng mm ngay trên máy với khung tỷ lệ, chỉnh sáng/nền và xuất tờ in 4×6 300 DPI."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3347,7 +3381,9 @@ const messages = {
     "app64": "โชงิ",
     "summary64": "โชงิ (หมากรุกญี่ปุ่น) ออฟไลน์พร้อม AI 6 ระดับ ศึกษากระดานคลาสสิก และ P2P QR",
     "app65": "สีประจำตัว",
-    "summary65": "วิเคราะห์สีประจำตัว 4 ฤดูแบบออฟไลน์ในเครื่อง 100% ไม่อัปโหลดรูป เทียบผ้าสี ทอง/เงิน แบบทดสอบ 5 ข้อ และการ์ด PNG"
+    "summary65": "วิเคราะห์สีประจำตัว 4 ฤดูแบบออฟไลน์ในเครื่อง 100% ไม่อัปโหลดรูป เทียบผ้าสี ทอง/เงิน แบบทดสอบ 5 ข้อ และการ์ด PNG",
+    "app66": "ตัดรูปติดบัตร",
+    "summary66": "ตัดรูปพาสปอร์ต วีซ่า และบัตรตามขนาด มม. จริงแบบออฟไลน์ พร้อมเส้นไกด์ ปรับสี/พื้นหลัง และจัดหน้าพิมพ์ 4×6 300 DPI"
   }
 };
 
