@@ -139,7 +139,9 @@ const messages = {
     "app41": "TripTax",
     "summary41": "No-signup travel expense splitter with tax-free refund, card cashback, ¥5,500 radar, and minimal transfers.",
     "app42": "SignLocal",
-    "summary42": "100% local offline PDF signing and photo-to-transparent stamp maker with direct PDF and PNG export."
+    "summary42": "100% local offline PDF signing and photo-to-transparent stamp maker with direct PDF and PNG export.",
+    "app43": "SyncCheck",
+    "summary43": "Serverless URL telepathy spectrum quiz with tiny hash links, roasts, and 9:16 IG Story cards."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -279,7 +281,9 @@ const messages = {
     "app41": "旅遊分帳退稅",
     "summary41": "免註冊旅遊分帳與退稅刷卡實價計算機，內建 ¥5,500 湊單雷達、最少轉帳與 LINE 結帳文（Beta）。",
     "app42": "本機簽名印章",
-    "summary42": "100% 本機離線 PDF 簽名與拍照秒變透明紅章，支援多頁簽署與直接匯出 PDF / PNG。"
+    "summary42": "100% 本機離線 PDF 簽名與拍照秒變透明紅章，支援多頁簽署與直接匯出 PDF / PNG。",
+    "app43": "SyncCheck 心電感應",
+    "summary43": "零後端 URL 心電感應光譜考卷，超短連結盲猜揭曉、毒舌吐槽與 9:16 IG 限動圖卡。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -419,7 +423,9 @@ const messages = {
     "app41": "旅游分账退税",
     "summary41": "免注册旅游分账与退税刷卡实价计算器，内置 ¥5,500 凑单雷达、最少转账与群聊结账单（Beta）。",
     "app42": "本地签名印章",
-    "summary42": "100% 本地离线 PDF 签名与拍照变透明红章，支持多页签署并直接导出 PDF / PNG。"
+    "summary42": "100% 本地离线 PDF 签名与拍照变透明红章，支持多页签署并直接导出 PDF / PNG。",
+    "app43": "SyncCheck 心电感应",
+    "summary43": "零后端 URL 心电感应光谱考卷，超短链接盲猜揭晓、吐槽与 9:16 快拍图卡。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -559,7 +565,9 @@ const messages = {
     "app41": "旅行割り勘・免税",
     "summary41": "登録不要の旅行割り勘・免税計算ツール。¥5,500 免税レーダーと最小回数精算に対応。",
     "app42": "ローカル署名・ハンコ",
-    "summary42": "アップロード不要の100%ローカルPDF署名＆写真から透明ハンコ作成ツール。PDF・PNGを直接出力。"
+    "summary42": "アップロード不要の100%ローカルPDF署名＆写真から透明ハンコ作成ツール。PDF・PNGを直接出力。",
+    "app43": "SyncCheck 以心伝心クイズ",
+    "summary43": "サーバー不要のURL以心伝心スペクトラムクイズ。極短リンクと9:16ストーリー画像対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -699,7 +707,9 @@ const messages = {
     "app41": "여행 정산·면세",
     "summary41": "가입 없는 여행 정산·면세 계산기. ¥5,500 면세 레이더와 최소 이체 정산을 지원합니다.",
     "app42": "로컬 서명・도장",
-    "summary42": "업로드 없는 100% 로컬 PDF 서명 및 사진 투명 도장 변환 도구. PDF·PNG 직접 내보내기 지원."
+    "summary42": "업로드 없는 100% 로컬 PDF 서명 및 사진 투명 도장 변환 도구. PDF·PNG 직접 내보내기 지원.",
+    "app43": "SyncCheck 텔레파시 퀴즈",
+    "summary43": "서버 없는 URL 텔레파시 스펙트럼 퀴즈. 초단축 링크와 9:16 스토리 카드 생성 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -839,7 +849,9 @@ const messages = {
     "app41": "Gastos de viaje",
     "summary41": "División de gastos de viaje sin registro con reembolso tax-free, cashback, radar ¥5.500 y transferencias mínimas.",
     "app42": "Firma y sello local",
-    "summary42": "Firma de PDF y creación de sellos transparentes 100% local y sin conexión, con exportación directa a PDF y PNG."
+    "summary42": "Firma de PDF y creación de sellos transparentes 100% local y sin conexión, con exportación directa a PDF y PNG.",
+    "app43": "SyncCheck Quiz de Telepatía",
+    "summary43": "Quiz de telepatía por URL sin servidor con enlaces ultracortos y tarjetas 9:16."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -979,7 +991,9 @@ const messages = {
     "app41": "Divisão de viagem",
     "summary41": "Divisão de despesas de viagem sem cadastro com tax-free, cashback, radar ¥5.500 e transferências mínimas.",
     "app42": "Assinatura e carimbo local",
-    "summary42": "Assinatura de PDF e criação de carimbos transparentes 100% local e offline, com exportação direta em PDF e PNG."
+    "summary42": "Assinatura de PDF e criação de carimbos transparentes 100% local e offline, com exportação direta em PDF e PNG.",
+    "app43": "SyncCheck Quiz de Telepatia",
+    "summary43": "Quiz de telepatia via URL sem servidor com links curtos e cartões 9:16 para Stories."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1119,7 +1133,9 @@ const messages = {
     "app41": "Partage voyage",
     "summary41": "Partage de frais de voyage sans compte avec détaxe, cashback, radar ¥5 500 et virements minimaux.",
     "app42": "Signature et tampon local",
-    "summary42": "Signature PDF et création de tampons transparents 100 % local et hors ligne, avec export PDF et PNG direct."
+    "summary42": "Signature PDF et création de tampons transparents 100 % local et hors ligne, avec export PDF et PNG direct.",
+    "app43": "SyncCheck Quiz Télépathie",
+    "summary43": "Quiz de télépathie par URL sans serveur avec liens courts et cartes Story 9:16."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1259,7 +1275,9 @@ const messages = {
     "app41": "Reisekosten",
     "summary41": "Reisekosten teilen ohne Konto mit Tax-Free, Cashback, ¥5.500-Radar und minimalen Überweisungen.",
     "app42": "Lokale Signatur & Stempel",
-    "summary42": "100 % lokale Offline-PDF-Signatur und transparenter Stempel aus Fotos mit direktem PDF- und PNG-Export."
+    "summary42": "100 % lokale Offline-PDF-Signatur und transparenter Stempel aus Fotos mit direktem PDF- und PNG-Export.",
+    "app43": "SyncCheck Telepathie-Quiz",
+    "summary43": "Serverloses URL-Telepathie-Quiz mit Kurzlinks und 9:16-Story-Karten."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1399,7 +1417,9 @@ const messages = {
     "app41": "Spese viaggio",
     "summary41": "Divisione spese di viaggio senza account con tax-free, cashback, radar ¥5.500 e bonifici minimi.",
     "app42": "Firma e timbro locale",
-    "summary42": "Firma PDF e timbri trasparenti da foto 100% locali e offline, con esportazione diretta in PDF e PNG."
+    "summary42": "Firma PDF e timbri trasparenti da foto 100% locali e offline, con esportazione diretta in PDF e PNG.",
+    "app43": "SyncCheck Quiz Telepatia",
+    "summary43": "Quiz di telepatia via URL senza server con link brevi e schede Story 9:16."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1539,7 +1559,9 @@ const messages = {
     "app41": "Расходы в поездке",
     "summary41": "Учёт расходов в поездке без входа с tax-free, кэшбэком, радаром ¥5 500 и минимумом переводов.",
     "app42": "Подпись и печать локально",
-    "summary42": "Подпись PDF и создание прозрачных печатей из фото 100% локально и офлайн с экспортом в PDF и PNG."
+    "summary42": "Подпись PDF и создание прозрачных печатей из фото 100% локально и офлайн с экспортом в PDF и PNG.",
+    "app43": "SyncCheck Тест телепатии",
+    "summary43": "Тест телепатии по URL без сервера с короткими ссылками и карточками 9:16."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1679,7 +1701,9 @@ const messages = {
     "app41": "Seyahat bölüş",
     "summary41": "Kayıtsız seyahat harcama bölüşümü: tax-free, nakit iade, ¥5.500 radarı ve en az transfer.",
     "app42": "Yerel İmza ve Kaşe",
-    "summary42": "Doğrudan PDF ve PNG dışa aktarımlı %100 yerel çevrimdışı PDF imzalama ve fotoğraftan şeffaf kaşe aracı."
+    "summary42": "Doğrudan PDF ve PNG dışa aktarımlı %100 yerel çevrimdışı PDF imzalama ve fotoğraftan şeffaf kaşe aracı.",
+    "app43": "SyncCheck Telepati Testi",
+    "summary43": "Sunucusuz URL telepati spektrum testi; kısa bağlantılar ve 9:16 hikâye kartları."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1819,7 +1843,9 @@ const messages = {
     "app41": "تقسيم مصاريف السفر",
     "summary41": "تقسيم مصاريف السفر دون تسجيل مع الإعفاء الضريبي واسترداد البطاقة ورادار ¥5,500.",
     "app42": "توقيع وختم محلي",
-    "summary42": "توقيع PDF وتحويل صور الأختام إلى ختم شفاف محليًا بالكامل دون اتصال مع تصدير مباشر بصيغتي PDF وPNG."
+    "summary42": "توقيع PDF وتحويل صور الأختام إلى ختم شفاف محليًا بالكامل دون اتصال مع تصدير مباشر بصيغتي PDF وPNG.",
+    "app43": "SyncCheck اختبار التخاطر",
+    "summary43": "اختبار تخاطر عبر رابط قصير دون خادم مع بطاقات قصة 9:16 ومقارنة الأطياف."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1959,7 +1985,9 @@ const messages = {
     "app41": "यात्रा खर्च विभाजन",
     "summary41": "बिना लॉगिन यात्रा खर्च विभाजन: टैक्स-फ्री, कार्ड कैशबैक, ¥5,500 रडार और न्यूनतम ट्रांसफर।",
     "app42": "लोकल हस्ताक्षर व मुहर",
-    "summary42": "सीधे PDF और PNG एक्सपोर्ट के साथ 100% लोकल ऑफ़लाइन PDF हस्ताक्षर और फ़ोटो से पारदर्शी मुहर टूल।"
+    "summary42": "सीधे PDF और PNG एक्सपोर्ट के साथ 100% लोकल ऑफ़लाइन PDF हस्ताक्षर और फ़ोटो से पारदर्शी मुहर टूल।",
+    "app43": "SyncCheck टेलीपैथी क्विज़",
+    "summary43": "बिना सर्वर वाला URL टेलीपैथी स्पेक्ट्रम क्विज़, छोटे लिंक और 9:16 स्टोरी कार्ड सहित।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2099,7 +2127,9 @@ const messages = {
     "app41": "ভ্রমণ খরচ ভাগ",
     "summary41": "লগইন ছাড়াই ভ্রমণ খরচ ভাগ: ট্যাক্স-ফ্রি, ক্যাশব্যাক, ¥5,500 রাডার ও সর্বনিম্ন ট্রান্সফার।",
     "app42": "স্থানীয় স্বাক্ষর ও সিল",
-    "summary42": "সরাসরি PDF ও PNG এক্সপোর্টসহ ১০০% লোকাল অফলাইন PDF স্বাক্ষর ও ছবি থেকে স্বচ্ছ সিল তৈরির টুল।"
+    "summary42": "সরাসরি PDF ও PNG এক্সপোর্টসহ ১০০% লোকাল অফলাইন PDF স্বাক্ষর ও ছবি থেকে স্বচ্ছ সিল তৈরির টুল।",
+    "app43": "SyncCheck টেলিপ্যাথি কুইজ",
+    "summary43": "সার্ভারবিহীন URL টেলিপ্যাথি স্পেকট্রাম কুইজ, ছোট লিঙ্ক ও 9:16 স্টোরি কার্ডসহ।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2239,7 +2269,9 @@ const messages = {
     "app41": "Patungan liburan",
     "summary41": "Patungan liburan tanpa daftar dengan tax-free, cashback kartu, radar ¥5.500, dan transfer minimal.",
     "app42": "Tanda Tangan & Stempel Lokal",
-    "summary42": "Tanda tangan PDF dan pembuat stempel transparan dari foto 100% lokal luring dengan ekspor PDF & PNG langsung."
+    "summary42": "Tanda tangan PDF dan pembuat stempel transparan dari foto 100% lokal luring dengan ekspor PDF & PNG langsung.",
+    "app43": "SyncCheck Kuis Telepati",
+    "summary43": "Kuis telepati spektrum URL tanpa server dengan tautan singkat dan kartu Story 9:16."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2379,7 +2411,9 @@ const messages = {
     "app41": "Chia tiền du lịch",
     "summary41": "Chia tiền du lịch không đăng nhập với hoàn thuế, hoàn tiền thẻ, radar ¥5.500 và chuyển khoản tối thiểu.",
     "app42": "Ký tên & Dấu cục bộ",
-    "summary42": "Ký PDF và tách nền con dấu trong suốt từ ảnh 100% cục bộ ngoại tuyến, xuất thẳng PDF và PNG."
+    "summary42": "Ký PDF và tách nền con dấu trong suốt từ ảnh 100% cục bộ ngoại tuyến, xuất thẳng PDF và PNG.",
+    "app43": "SyncCheck Đố tâm linh",
+    "summary43": "Đố tâm linh phổ điểm qua URL không cần máy chủ, liên kết siêu ngắn và thẻ Story 9:16."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2519,7 +2553,9 @@ const messages = {
     "app41": "หารค่าเที่ยว",
     "summary41": "หารค่าเที่ยวไม่ต้องสมัคร พร้อมคืนภาษี แคชแบ็กบัตร เรดาร์ ¥5,500 และโอนน้อยที่สุด",
     "app42": "เซ็นและตราประทับในเครื่อง",
-    "summary42": "เซ็น PDF และแปลงรูปตราประทับเป็นพื้นหลังใสในเครื่อง 100% ออฟไลน์ ส่งออก PDF และ PNG ได้ทันที"
+    "summary42": "เซ็น PDF และแปลงรูปตราประทับเป็นพื้นหลังใสในเครื่อง 100% ออฟไลน์ ส่งออก PDF และ PNG ได้ทันที",
+    "app43": "SyncCheck แบบทดสอบใจตรงกัน",
+    "summary43": "แบบทดสอบใจตรงกันแบบสเปกตรัมผ่านลิงก์สั้นไร้เซิร์ฟเวอร์ พร้อมการ์ดสตอรี 9:16"
   }
 };
 

@@ -1378,6 +1378,38 @@ export const SHOWCASE = {
       keywords: '本機 PDF 簽名, 離線簽名, 拍照透明印章, 印章去背, 紅章去背, 勞務報酬單簽章, 免費合約簽署, TaiOne',
       faq: ['合約 PDF 或印章照片會上傳到任何伺服器嗎？', '完全不會！所有解析、去背、合成與 PDF/PNG 匯出皆 100% 在你的瀏覽器本機端完成。']
     }
+  },
+  'sync-check': {
+    en: {
+      headline: 'Serverless URL telepathy spectrum quiz — pack 5 answers into a tiny link and export a 9:16 IG Story card (Beta).',
+      problem: [
+        ['Bestie and couple quizzes force logins, ads, and clunky 20-question forms', 'Bit-packs 5 continuous 0–100 spectrum answers into a tiny URL hash (#s=...) with zero backend'],
+        ['Multiple-choice quizzes lack the hilarious "almost guessed it" tension', 'Overlapping spectrum bars pinpoint your best hit and biggest wreck with playful roasts and instant counter-quiz']
+      ],
+      highlights: [
+        '35-bit Base64URL compression creates ultra-short shareable links (around 15–25 characters)',
+        '3 built-in spicy packs (Couple, Bestie, Foodie) plus inline editing for custom questions',
+        'Local 1080×1920 9:16 IG Story PNG export, copyable score recap, and one-tap role-swap counter-quiz'
+      ],
+      scenarios: ['Testing how well a partner or bestie really knows you over chat', 'Party icebreakers with instant overlapping spectrum reveals', 'Sharing dramatic 9:16 sync cards straight to Instagram Stories'],
+      keywords: 'telepathy quiz, spectrum quiz, url hash quiz, bestie quiz, couple quiz, ig story card, serverless quiz, TaiOne',
+      faq: ['Are my quiz answers or nickname uploaded anywhere?', 'Never. Everything is encoded strictly inside the URL fragment (#) and stays completely inside your browser.']
+    },
+    'zh-TW': {
+      headline: '零後端 URL 心電感應光譜考卷——5 題答案壓進超短連結，30 秒揭曉默契並匯出 9:16 限動圖卡（Beta）。',
+      problem: [
+        ['網路默契測驗常要註冊、看一堆廣告，還得填完 20 題冗長選擇題', '把 5 題 0–100 光譜答案位元壓縮成超短網址片段（#s=...），免登入、零伺服器'],
+        ['傳統四選一少了「差一點就猜中」的戲劇張力', '揭曉頁直接疊出雙色光譜對比與毒舌最準／最翻車評語，還能一鍵反殺出題']
+      ],
+      highlights: [
+        '35-bit 位元壓縮成 6 碼 Base64URL，貼進 LINE / IG 不折行不破版；自訂題目自動改用 #c=',
+        '內建情侶、閨蜜、吃貨 3 套高梗題包＋單題 ✏️ 即時自訂＋「化身好友 B 試玩」閉環',
+        '純本機 Canvas 繪製 1080×1920 9:16 IG 限動 PNG 圖卡，支援 Safari 長按儲存與一鍵反殺換角色'
+      ],
+      scenarios: ['丟給另一半或死黨測試到底是靈魂伴侶還是塑料友情', '聚會破冰輪流盲猜彼此的奇葩生活怪癖', '匯出高對比深色 9:16 默契對比圖卡直發 IG 限動'],
+      keywords: '心電感應, 默契測驗, 光譜考卷, 情侶測驗, 閨蜜測驗, IG 限動圖卡, 零後端測驗, TaiOne',
+      faq: ['考卷答案或暱稱會上傳到任何伺服器嗎？', '完全不會！答案只壓縮在網址片段（#）中，不會傳送給伺服器也不會納入瀏覽統計。']
+    }
   }
 };
 

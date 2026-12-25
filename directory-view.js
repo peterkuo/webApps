@@ -49,7 +49,7 @@ const directoryGroups = {
   measures: ['find-me','clinometer','sound-meter'],
   music: ['tempo','tuner'],
   twoPlayer: ['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','rock-paper-scissors'],
-  fun: ['dice','drinks','lucky-top','same-frame','stage-draw','chroma-daily'],
+  fun: ['dice','drinks','lucky-top','same-frame','stage-draw','chroma-daily','sync-check'],
   other: []
 };
 
