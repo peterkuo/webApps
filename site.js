@@ -269,9 +269,9 @@ inspect.onclick = async () => {
       links.push([a, slug]);
     }
 
-    // Compact online-only "TaiOne's Picks" + "Board & Chess Hall" bar above search tools.
+    // Compact online-only "TaiOne's Picks" + "PDF Suite" + "Board & Chess Hall" bar above search tools.
     const toolsBar = document.querySelector('.tools');
-    let picksBar, picksLabel, boardBtn, pickPills = [];
+    let picksBar, picksLabel, pdfBtn, boardBtn, pickPills = [];
     if (toolsBar && !document.getElementById('authorPicksBar')) {
       picksBar = document.createElement('section');
       picksBar.id = 'authorPicksBar';
@@ -286,8 +286,11 @@ inspect.onclick = async () => {
         picksBar.append(pill);
         pickPills.push([pill, slug]);
       }
+      pdfBtn = document.createElement('a');
+      pdfBtn.style.cssText = 'margin-inline-start:auto;padding:4px 11px;border-radius:999px;background:#2563a6;color:#fff;text-decoration:none;white-space:nowrap;font-weight:700';
+      picksBar.append(pdfBtn);
       boardBtn = document.createElement('a');
-      boardBtn.style.cssText = 'margin-inline-start:auto;padding:4px 11px;border-radius:999px;background:#136957;color:#fff;text-decoration:none;white-space:nowrap;font-weight:700';
+      boardBtn.style.cssText = 'padding:4px 11px;border-radius:999px;background:#136957;color:#fff;text-decoration:none;white-space:nowrap;font-weight:700';
       picksBar.append(boardBtn);
       toolsBar.before(picksBar);
     }
@@ -308,6 +311,8 @@ inspect.onclick = async () => {
           pill.textContent = name;
           pill.href = 'https://peterkuo.github.io/' + slug + '/?lang=' + encodeURIComponent(lang);
         }
+        pdfBtn.textContent = zh ? '📄 PDF 專區 ↗' : '📄 PDF Suite ↗';
+        pdfBtn.href = zh ? './about/zh-tw/pdf-tools/' : './about/pdf-tools/';
         boardBtn.textContent = zh ? '♟ 離線棋院 ↗' : '♟ Board Hall ↗';
         boardBtn.href = zh ? './about/zh-tw/board-games/' : './about/board-games/';
       }

@@ -66,10 +66,12 @@ h2{font-size:clamp(1.28rem,2.6vw,1.65rem);letter-spacing:-.02em;margin:0 0 16px}
 @media(prefers-color-scheme:dark){.pick-open{color:#0d1a16}}
 .pick-more{border:1px solid var(--line);background:var(--paper)}
 .pick-more:hover{border-color:var(--accent);color:var(--accent)}
-.board-banner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:20px 0 28px;text-decoration:none}
+.banner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:20px 0 28px}
+.board-banner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:20px 24px;text-decoration:none}
 .board-banner:hover{border-color:var(--accent)}
-.board-banner h2{margin:0 0 4px;font-size:1.28rem}
-.board-banner p{margin:0;color:var(--muted);font-size:.95rem}
+.pdf-banner{background:var(--paper);border:1px solid var(--line)}
+.board-banner h2{margin:0 0 4px;font-size:1.22rem}
+.board-banner p{margin:0;color:var(--muted);font-size:.93rem}
 .badge-master{display:inline-block;font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--accent);margin-inline-start:6px;vertical-align:middle}
 footer{border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:.9rem}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}

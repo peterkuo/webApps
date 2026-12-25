@@ -6,7 +6,7 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { runInNewContext } from 'node:vm';
-import { AUTHOR_PICKS, CATEGORY_LABELS, SHOWCASE } from './showcase-data.mjs';
+import { AUTHOR_PICKS, CATEGORY_LABELS, PDF_CORE_SLUGS, PDF_SUPPORT_SLUGS, SHOWCASE } from './showcase-data.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
@@ -208,10 +208,12 @@ h2{font-size:clamp(1.28rem,2.6vw,1.65rem);letter-spacing:-.02em;margin:0 0 16px}
 @media(prefers-color-scheme:dark){.pick-open{color:#0d1a16}}
 .pick-more{border:1px solid var(--line);background:var(--paper)}
 .pick-more:hover{border-color:var(--accent);color:var(--accent)}
-.board-banner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:20px 0 28px;text-decoration:none}
+.banner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:20px 0 28px}
+.board-banner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:20px 24px;text-decoration:none}
 .board-banner:hover{border-color:var(--accent)}
-.board-banner h2{margin:0 0 4px;font-size:1.28rem}
-.board-banner p{margin:0;color:var(--muted);font-size:.95rem}
+.pdf-banner{background:var(--paper);border:1px solid var(--line)}
+.board-banner h2{margin:0 0 4px;font-size:1.22rem}
+.board-banner p{margin:0;color:var(--muted);font-size:.93rem}
 .badge-master{display:inline-block;font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--accent);margin-inline-start:6px;vertical-align:middle}
 footer{border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:.9rem}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
@@ -320,6 +322,7 @@ function buildAppPage(app, lang, allApps) {
       </a>
       <nav class="nav-links" aria-label="${isZh ? '導覽' : 'Navigation'}">
         <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>
+        <a href="${isZh ? `${SITE}about/zh-tw/pdf-tools/` : `${SITE}about/pdf-tools/`}">📄 ${isZh ? 'PDF 專區' : 'PDF Suite'}</a>
         <a href="${isZh ? `${SITE}about/zh-tw/board-games/` : `${SITE}about/board-games/`}">♟ ${isZh ? '離線棋院' : 'Board & Chess'}</a>
         <a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '所有介紹頁' : 'All guides'}</a>
         <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
@@ -430,6 +433,8 @@ function buildHubPage(lang, allApps, directoryGroups) {
   const boardApps = allApps.filter(a => a.cat === 'twoPlayer');
   const masterCount = boardApps.filter(a => a.slug.endsWith('-master')).length;
   const boardHref = isZh ? `${SITE}about/zh-tw/board-games/` : `${SITE}about/board-games/`;
+  const pdfHref = isZh ? `${SITE}about/zh-tw/pdf-tools/` : `${SITE}about/pdf-tools/`;
+  const pdfCount = [...PDF_CORE_SLUGS, ...PDF_SUPPORT_SLUGS].filter(s => bySlug.has(s)).length;
 
   const sections = Object.entries(directoryGroups)
     .map(([cat, slugs]) => {
@@ -478,6 +483,7 @@ function buildHubPage(lang, allApps, directoryGroups) {
       <a class="brand" href="${SITE}?lang=${lang}">TaiOne · webApps</a>
       <nav class="nav-links">
         <a href="${SITE}?lang=${lang}">${isZh ? '快速工具清單' : 'Quick directory'}</a>
+        <a href="${pdfHref}">📄 ${isZh ? 'PDF 專區' : 'PDF Suite'}</a>
         <a href="${boardHref}">♟ ${isZh ? '離線棋院' : 'Board & Chess'}</a>
         <a href="${ORIGIN}">${isZh ? 'BlinkView 與所有專案' : 'BlinkView & Home'}</a>
         <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
@@ -495,13 +501,22 @@ function buildHubPage(lang, allApps, directoryGroups) {
       </div>
       <div class="picks-grid">${picksHtml}</div>
     </section>
-    <a class="board-banner" href="${boardHref}">
-      <div>
-        <h2>♟ ${isZh ? `TaiOne 離線棋院（共 ${boardApps.length} 款棋類與對決）` : `TaiOne Offline Board & Chess Hall (${boardApps.length} games)`}</h2>
-        <p>${isZh ? `包含 ${masterCount} 款世界冠軍級 WASM/NNUE 特級大師引擎與多款經典桌遊，支援名局打譜、擺殘局與 QR P2P 對戰。` : `Includes ${masterCount} world-champion WASM/NNUE grandmaster engines plus classic board duels — 100% offline and ad-free.`}</p>
-      </div>
-      <span class="btn btn-primary">${isZh ? '進入離線棋院 →' : 'Explore Board Hall →'}</span>
-    </a>
+    <div class="banner-grid">
+      <a class="board-banner pdf-banner" href="${pdfHref}">
+        <div>
+          <h2>📄 ${isZh ? `零上傳 PDF 與文件專區（${pdfCount} 款工具）` : `Zero-Upload PDF & Document Suite (${pdfCount} tools)`}</h2>
+          <p>${isZh ? '合併拆分、簽名蓋透明紅章、證件 A4 1:1 排版、打碼瘦身——拔掉網路線一樣跑，合約與身分證絕不上傳。' : 'Merge, split, sign PDFs, lay out 1:1 ID sheets, redact and shrink images — 100% locally with zero uploads.'}</p>
+        </div>
+        <span class="btn btn-primary">${isZh ? '進入 PDF 專區 →' : 'Open PDF Suite →'}</span>
+      </a>
+      <a class="board-banner" href="${boardHref}">
+        <div>
+          <h2>♟ ${isZh ? `TaiOne 離線棋院（共 ${boardApps.length} 款棋類）` : `TaiOne Offline Board & Chess Hall (${boardApps.length} games)`}</h2>
+          <p>${isZh ? `包含 ${masterCount} 款世界冠軍級 WASM/NNUE 特級大師引擎與多款經典桌遊，支援打譜、擺殘局與 QR P2P 對戰。` : `Includes ${masterCount} world-champion WASM/NNUE grandmaster engines plus classic board duels — 100% offline.`}</p>
+        </div>
+        <span class="btn btn-primary">${isZh ? '進入離線棋院 →' : 'Explore Board Hall →'}</span>
+      </a>
+    </div>
     ${sections}
   </main>
   <footer>
@@ -578,6 +593,7 @@ function buildBoardHallPage(lang, allApps) {
       <a class="brand" href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">TaiOne · ${isZh ? '離線棋院' : 'Board Hall'}</a>
       <nav class="nav-links">
         <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>
+        <a href="${isZh ? `${SITE}about/zh-tw/pdf-tools/` : `${SITE}about/pdf-tools/`}">📄 ${isZh ? 'PDF 專區' : 'PDF Suite'}</a>
         <a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '所有介紹頁' : 'All guides'}</a>
         <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
       </nav>
@@ -611,6 +627,139 @@ function buildBoardHallPage(lang, allApps) {
 `;
 }
 
+function buildPdfSuitePage(lang, allApps) {
+  const isZh = lang === 'zh-TW';
+  const enUrl = `${SITE}about/pdf-tools/`;
+  const zhUrl = `${SITE}about/zh-tw/pdf-tools/`;
+  const canonical = isZh ? zhUrl : enUrl;
+  const altUrl = isZh ? enUrl : zhUrl;
+  const baseToAbout = isZh ? '../../' : '../';
+  const bySlug = new Map(allApps.map(a => [a.slug, a]));
+  const coreApps = PDF_CORE_SLUGS.map(s => bySlug.get(s)).filter(Boolean);
+  const supportApps = PDF_SUPPORT_SLUGS.map(s => bySlug.get(s)).filter(Boolean);
+  const total = coreApps.length + supportApps.length;
+
+  const title = isZh
+    ? '零上傳 PDF 與文件專區｜免費離線合併、簽名蓋章、證件 A4 排版 — TaiOne'
+    : 'Zero-Upload PDF & Document Suite — Free Offline Merge, Sign & Print | TaiOne';
+  const desc = isZh
+    ? '拔掉網路線也能跑的免費 PDF 與證件文件工具：合併拆分、手寫簽名＋透明紅印章、身分證收據 A4 1:1 排版、截圖打碼與批次壓圖。100% 本機處理、無次數限制、零浮水印。'
+    : 'Free, ad-free, 100% local PDF and document tools by TaiOne. Merge, split, sign PDFs, lay out 1:1 ID & receipt sheets, redact screenshots, and compress image batches with zero cloud uploads.';
+
+  const renderCard = a => {
+    const guideHref = isZh ? `${SITE}about/zh-tw/${a.slug}/` : `${SITE}about/${a.slug}/`;
+    const liveHref = `${ORIGIN}${a.slug}/?lang=${lang}`;
+    return `<div class="pick-card"><div><strong>${esc(isZh ? a.nameZh : a.nameEn)}</strong><p>${esc(isZh ? a.sumZh : a.sumEn)}</p></div><div class="pick-actions"><a class="pick-open" href="${liveHref}">▶ ${isZh ? '立即使用' : 'Open tool'}</a><a class="pick-more" href="${guideHref}">${isZh ? '查看介紹' : 'Guide'}</a></div></div>`;
+  };
+
+  const faqs = isZh ? [
+    ['真的沒有把我的合約、身分證或 PDF 上傳到伺服器嗎？怎麼驗證？', '100% 沒有上傳！最簡單也最硬核的驗證方法：打開工具網頁後，直接拔掉電腦網路線或把手機切成飛航模式，你會發現合併、簽名、去背印章與匯出 PDF 依然全速正常運作。'],
+    ['跟 iLovePDF、Smallpdf 等常見線上 PDF 網站有什麼差別？', '沒有每日免費次數上限、不強迫註冊登入、不在你的文件上偷蓋工具浮水印、零廣告，而且所有檔案都在你的本機瀏覽器內完成處理，完全免除雲端個資外洩風險。'],
+    ['可以在手機上排版證件、簽完 PDF 再拿去超商（ibon / FamiPort）列印嗎？', '可以！用「影印台紙」將身分證正反面或收據排成 1:1 實尺寸 A4 PDF 並加上「僅供某用途」防盜浮水印，或用「本地簽名」簽好合約後直接存成標準 PDF 即可列印或寄出。']
+  ] : [
+    ['How can I verify my contracts and IDs are never uploaded to a server?', 'Open any tool here, then turn on Airplane Mode or disconnect Wi-Fi. Merging, signing, transparent stamping, watermarking, and PDF export all keep working at full speed — proving 100% local execution.'],
+    ['How is this different from iLovePDF or Smallpdf?', 'Zero cloud uploads, zero daily task caps, zero forced sign-ups, zero tool watermarks, and zero ads — plus you can press Ctrl+S to save any tool as a standalone offline HTML file.'],
+    ['Does it work on phones, tablets, and computers?', 'Yes! Every tool runs in Safari, Chrome, Edge, or Firefox across iOS, Android, Windows, macOS, and Linux — and you can also pair them with BlinkView for ultra-fast Windows PDF reading and text search.']
+  ];
+
+  const colLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    url: canonical,
+    description: desc,
+    creator: { '@type': 'Person', name: 'TaiOne', url: ORIGIN }
+  };
+  const faqLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(([q, a]) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a }
+    }))
+  };
+
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>${esc(title)}</title>
+  <meta name="description" content="${esc(desc)}">
+  <meta name="keywords" content="${isZh ? '免費 PDF 合併 離線, 線上 PDF 簽名 免上傳, 透明紅印章去背, 身分證影印 A4 排版, 零上傳 PDF 工具, 取代 iLovePDF, TaiOne' : 'free offline PDF merger, sign PDF locally no upload, private PDF tools, iLovePDF offline alternative, A4 ID card print layout, TaiOne'}">
+  <link rel="canonical" href="${canonical}">
+  <link rel="alternate" hreflang="x-default" href="${enUrl}">
+  <link rel="alternate" hreflang="en" href="${enUrl}">
+  <link rel="alternate" hreflang="zh-Hant" href="${zhUrl}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · Zero-Upload PDF Suite">
+  <meta property="og:url" content="${canonical}">
+  <meta property="og:title" content="${esc(title)}">
+  <meta property="og:description" content="${esc(desc)}">
+  <link rel="icon" href="${baseToAbout}../icons/app-192.png">
+  <link rel="stylesheet" href="${baseToAbout}style.css">
+  <script type="application/ld+json">${JSON.stringify(colLd)}</script>
+  <script type="application/ld+json">${JSON.stringify(faqLd)}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">TaiOne · ${isZh ? '零上傳 PDF 專區' : 'Zero-Upload PDF Suite'}</a>
+      <nav class="nav-links">
+        <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>
+        <a href="${isZh ? `${SITE}about/zh-tw/board-games/` : `${SITE}about/board-games/`}">♟ ${isZh ? '離線棋院' : 'Board & Chess'}</a>
+        <a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '所有介紹頁' : 'All guides'}</a>
+        <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" style="padding-top:34px;padding-bottom:44px">
+    <p class="eyebrow">ZERO-UPLOAD PDF &amp; DOCUMENT SUITE · ${total} ${isZh ? '款本機工具' : 'LOCAL TOOLS'}</p>
+    <h1>${isZh ? '拔掉網路線也能跑——你的合約與身分證，永遠不該上傳到不明網站' : 'Unplug your Wi-Fi and it still runs — your contracts and IDs never leave your device'}</h1>
+    <p class="lead">${isZh ? '免安裝 無廣告 開源 免費 可自行下載離線使用。無每日次數限制、不偷蓋浮水印，全程在瀏覽器本機完成 PDF 合併、簽名蓋章與證件排版。' : 'No install · Ad-free · Open source · Free · Downloadable offline HTML. Merge, split, sign PDFs, and prepare 1:1 print sheets locally with zero limits or watermarks.'}</p>
+
+    <section class="cat-group">
+      <h2>📄 ${isZh ? `核心 PDF 與證件列印工具（${coreApps.length} 款）` : `Core PDF, Signing & Print Layout (${coreApps.length})`}</h2>
+      <p style="color:var(--muted);margin:-6px 0 14px">${isZh ? '處理合約、報稅單據、身分證影本與日常 PDF 最痛的三大步驟，全在你的裝置本地完成。' : 'The three most private document tasks — merging/splitting, signing/stamping, and 1:1 ID/receipt print layout — 100% local.'}</p>
+      <div class="picks-grid">${coreApps.map(renderCard).join('')}</div>
+    </section>
+
+    <section class="cat-group">
+      <h2>🛡️ ${isZh ? `文件去敏、圖片瘦身與閱讀輔助（${supportApps.length} 款）` : `Redaction, Batch Shrinking & Study Aids (${supportApps.length})`}</h2>
+      <p style="color:var(--muted);margin:-6px 0 14px">${isZh ? '把截圖打碼去 EXIF、百張圖片先瘦身再合成 PDF，每一環都不經雲端。' : 'Redact screenshots, strip EXIF, and shrink large photo batches before assembling your final PDF.'}</p>
+      <div class="picks-grid">${supportApps.map(renderCard).join('')}</div>
+    </section>
+
+    <section class="cat-group">
+      <a class="board-banner" href="${ORIGIN}BlinkView/${isZh ? 'zh-TW/' : ''}">
+        <div>
+          <h2>⚡ ${isZh ? '桌面加值：BlinkView 閃視（Windows 高速 PDF 與看圖軟體）' : 'Desktop Bonus: BlinkView (Fast Windows PDF & Photo Viewer)'}</h2>
+          <p>${isZh ? '免安裝開源 Windows 桌面軟體，支援高速開啟大型 PDF、原文全文搜尋（F3 跳轉）與漫畫連續捲動。' : 'Free, open-source portable Windows viewer with instant PDF browsing, full-text search (F3), and smooth scrolling.'}</p>
+        </div>
+        <span class="btn btn-primary">${isZh ? '前往 BlinkView →' : 'Get BlinkView →'}</span>
+      </a>
+    </section>
+
+    <section class="cat-group">
+      <h2>${isZh ? '常見問題（隱私與離線驗證）' : 'Frequently Asked Questions'}</h2>
+      <div class="faq">
+        ${faqs.map(([q, a]) => `<details open><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n        ')}
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 TaiOne · Taiwan</span>
+      <span><a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '瀏覽所有工具介紹' : 'All product guides'}</a> · <a href="${SITE}?lang=${lang}">${isZh ? '返回工具目錄' : 'App directory'}</a></span>
+    </div>
+  </footer>
+</body>
+</html>
+`;
+}
+
 function buildSitemapXml(allApps) {
   const langs = ['en','zh-TW','zh-CN','ja','ko','es','pt','fr','de','it','ru','tr','ar','hi','bn','id','vi','th'];
   const urls = [
@@ -620,6 +769,8 @@ function buildSitemapXml(allApps) {
     `${SITE}about/zh-tw/`,
     `${SITE}about/board-games/`,
     `${SITE}about/zh-tw/board-games/`,
+    `${SITE}about/pdf-tools/`,
+    `${SITE}about/zh-tw/pdf-tools/`,
     ...allApps.flatMap(a => [`${SITE}about/${a.slug}/`, `${SITE}about/zh-tw/${a.slug}/`]),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`;
@@ -639,6 +790,10 @@ export function buildShowcase() {
   mkdirSync(path.join(aboutDir, 'zh-tw', 'board-games'), { recursive: true });
   writeFileSync(path.join(aboutDir, 'board-games', 'index.html'), buildBoardHallPage('en', apps), 'utf8');
   writeFileSync(path.join(aboutDir, 'zh-tw', 'board-games', 'index.html'), buildBoardHallPage('zh-TW', apps), 'utf8');
+  mkdirSync(path.join(aboutDir, 'pdf-tools'), { recursive: true });
+  mkdirSync(path.join(aboutDir, 'zh-tw', 'pdf-tools'), { recursive: true });
+  writeFileSync(path.join(aboutDir, 'pdf-tools', 'index.html'), buildPdfSuitePage('en', apps), 'utf8');
+  writeFileSync(path.join(aboutDir, 'zh-tw', 'pdf-tools', 'index.html'), buildPdfSuitePage('zh-TW', apps), 'utf8');
 
   for (const app of apps) {
     writeFileSync(path.join(cardsDir, `${app.slug}.svg`), buildCardSvg(app), 'utf8');

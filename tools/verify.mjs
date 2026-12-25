@@ -73,9 +73,10 @@ test('86 public destinations are unique and equally accessible offline', () => {
   for (const file of ['index.html','offline.html','app.js','site.js']) {
     assert.doesNotMatch(read(file),/localhost|127\.0\.0\.1|192\.168\.|catalog\.local|catalog\.json/i);
   }
-  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length, 19 + 4 + links.length * 2);
+  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length, 19 + 6 + links.length * 2);
   assert.ok(existsSync('about/index.html') && existsSync('about/zh-tw/index.html'));
   assert.ok(existsSync('about/board-games/index.html') && existsSync('about/zh-tw/board-games/index.html'));
+  assert.ok(existsSync('about/pdf-tools/index.html') && existsSync('about/zh-tw/pdf-tools/index.html'));
   for (const url of links) {
     const slug = new URL(url).pathname.split('/')[1];
     assert.ok(existsSync(`about/${slug}/index.html`), `missing en guide: ${slug}`);

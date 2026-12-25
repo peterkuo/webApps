@@ -1827,8 +1827,172 @@ export const SHOWCASE = {
       keywords: '房貸試算, 房貸精算室, 寬限期試算, 本息平均攤還, 本金平均攤還, 提前還款 vs ETF, 升息壓力測試, CSV 匯出, 免費無廣告, TaiOne',
       faq: ['提前還款 vs 投入 ETF 如何確保比較公平？', '兩種方案每月的總現金流出完全一致。提前還款（採縮短年期）清償後，原本釋出的房貸月付金與多餘資金會自動轉投同一檔 ETF 複利至原貸款期滿，並通過零套利平價驗證。']
     }
+  },
+  'pdf-forge': {
+    en: {
+      headline: 'Merge, split, extract, rotate, paginate, and watermark PDFs 100% locally — zero cloud uploads.',
+      problem: [
+        ['Online PDF sites cap free tasks, stamp watermarks, and force you to upload private contracts to unknown servers', 'Runs entirely in your local browser memory — unplug your Wi-Fi and it still works'],
+        ['Converting images to PDF or reordering pages usually requires heavy paid software', 'Drag, reorder, rotate, add page numbers or images-to-PDF instantly with zero limits']
+      ],
+      highlights: [
+        'Merge, split, extract pages, rotate, add page numbers, watermarks, and convert images to PDF',
+        '100% local processing — your contracts, IDs, and tax files never leave your device',
+        'No daily limits, no watermarks, no sign-up, and downloadable as a standalone offline HTML file'
+      ],
+      scenarios: ['Combining contracts, invoices, and scanned pages privately', 'Splitting or extracting specific chapters from large PDFs offline', 'Converting receipts and photos into a clean PDF without uploading'],
+      keywords: 'free offline PDF merger, private PDF splitter no upload, iLovePDF offline alternative, local PDF watermark, TaiOne',
+      faq: ['How can I be sure my PDF is not uploaded to a server?', 'Disconnect from Wi-Fi or turn on Airplane Mode right after opening the page — every merge, split, and export still runs at full speed locally.']
+    },
+    'zh-TW': {
+      headline: '合併、拆分、抽頁、旋轉、頁碼、浮水印與圖片轉 PDF——100% 本機零上傳，不限次數無浮水印。',
+      problem: [
+        ['常見線上 PDF 網站每天限免幾次、動不動蓋浮水印，還得把私密合約上傳到不明雲端', '全程在你的瀏覽器本地運算，拔掉網路線一樣正常合併輸出，檔案絕不離開裝置'],
+        ['只是想抽幾頁、轉正方向或把幾張照片合成一份 PDF，不想裝肥大付費軟體', '免安裝免登入，拖拉排序、加頁碼與浮水印一氣呵成']
+      ],
+      highlights: [
+        '一次搞定 PDF 合併、拆分、抽頁、旋轉、頁碼、浮水印與圖片轉 PDF',
+        '100% 本機處理、零上傳、不限檔案次數，也絕不偷加工具浮水印',
+        '免費開源、18 國語言，可 Ctrl+S 下載離線單檔永久使用'
+      ],
+      scenarios: ['安心合併合約、報稅資料、履歷與公司內部文件', '從大型 PDF 簡報或講義中快速抽出需要的頁數', '將多張收據與掃描照片離線合成單一 PDF'],
+      keywords: '免費 PDF 合併 離線, 零上傳 PDF 工具, PDF 拆分抽頁旋轉, 取代 iLovePDF, TaiOne',
+      faq: ['怎麼確定我的機密 PDF 真的沒有被上傳到伺服器？', '最直接的驗證方式：打開網頁後把網路線拔掉或開飛航模式，你會發現合併、拆分與匯出依然 100% 正常運作！']
+    }
+  },
+  'sign-local': {
+    en: {
+      headline: 'Sign PDFs and apply transparent red ink stamps 100% locally — your contracts never touch a cloud server.',
+      problem: [
+        ['E-signing a contract or invoice online usually means uploading sensitive IDs and signatures to third-party clouds', 'Draws your signature and removes stamp backgrounds purely inside your browser with zero uploads'],
+        ['Scanned physical stamps leave an ugly white rectangle covering contract text', 'Automatic background removal produces crisp, authentic transparent red stamps']
+      ],
+      highlights: [
+        'Hand-draw signatures or import a photo of your physical stamp with instant transparent background removal',
+        'Place, resize, and export signed PDFs completely offline with zero server transfer',
+        'Free, ad-free, MIT open source, and works on phones, tablets, and desktops'
+      ],
+      scenarios: ['Signing freelance contracts, NDAs, and labor fee receipts privately', 'Stamping official forms with a clean transparent red seal', 'Approving PDF paperwork on the go without paid e-sign subscriptions'],
+      keywords: 'sign PDF locally no upload, offline PDF signature, transparent red stamp PDF, free contract signer, TaiOne',
+      faq: ['Are my signature and contract stored on any server?', 'Never. Your PDF, signature strokes, and stamp image exist only in your local browser session and are never uploaded.']
+    },
+    'zh-TW': {
+      headline: '合約、勞務報酬單本機手寫簽名＋透明紅印章去背蓋章——文件與印鑑絕不上傳雲端！',
+      problem: [
+        ['收到 PDF 合約或勞務報酬單要簽名蓋章，又怕把身分與簽名上傳到免費線上簽署網站', '100% 在本機瀏覽器完成簽名與匯出，開飛航模式照樣簽完存檔'],
+        ['手機拍下印章貼進 PDF 總有一塊醜醜的白底蓋住文字', '內建印章自動去背，蓋上去就像真實透明紅印泥一樣自然']
+      ],
+      highlights: [
+        '支援手寫簽名與實體印章拍照自動去背（透明紅章），效果逼真俐落',
+        '全程零上傳、免註冊、免付月費訂閱，保障合約與印鑑隱私',
+        '手機、平板、電腦皆順手，可下載離線單檔永久備用'
+      ],
+      scenarios: ['接案族簽署合約、保密協議（NDA）與勞務報酬單', '公司行號與個人快速在 PDF 表單蓋上透明印鑑', '在外臨時需要回簽文件，不用找印表機列印再掃描']
+    ,
+      keywords: '線上 PDF 簽名 免上傳, 透明紅印章去背蓋章, 勞務報酬單簽名, 離線 PDF 簽署, TaiOne',
+      faq: ['我的簽名、印章和合約內容會被留存在任何伺服器嗎？', '完全不會！所有影像去背與 PDF 合成都在你的裝置本地完成，關掉分頁就完全不留雲端痕跡。']
+    }
+  },
+  'print-sheet': {
+    en: {
+      headline: 'Lay out ID cards, receipts, and passport photos at exact 1:1 A4 scale with anti-theft watermarks — ready for printing.',
+      problem: [
+        ['Printing front-and-back ID cards or multiple receipts onto one A4 sheet in Word is a sizing nightmare', 'Exact 1:1 real-world sizing for ID cards, bankbooks, receipts, and 2-inch passport photos on A4 or 4×6'],
+        ['Worried about sending unprotected ID scans to copy shops or convenience-store printers', 'Add custom “For X use only” anti-theft watermarks and black-and-white photocopy mode locally before exporting PDF']
+      ],
+      highlights: [
+        'True 1:1 physical dimensions on A4 / 4×6 sheets for IDs, health cards, receipts, and passport photos',
+        'One-tap custom anti-theft watermark and crisp black-and-white photocopy filter',
+        '100% local zero-upload processing — export a clean print-ready PDF in seconds'
+      ],
+      scenarios: ['Preparing front-and-back ID card copies with “For bank/rental use only” watermarks', 'Arranging multiple invoices and receipts neatly onto one A4 expense sheet', 'Laying out 2-inch passport photos on a 4×6 sheet for low-cost kiosk printing'],
+      keywords: 'A4 ID card print layout, photocopy sheet PDF, anti-theft ID watermark, 4x6 passport photo layout, TaiOne',
+      faq: ['Are my ID card photos uploaded anywhere when generating the print PDF?', 'Never! Everything — cropping, 1:1 sizing, watermarking, and PDF generation — runs 100% locally on your device.']
+    },
+    'zh-TW': {
+      headline: '身分證、健保卡、存摺、報帳收據與 2 吋大頭照 A4 1:1 實尺寸排版＋防盜浮水印，一鍵出 PDF 去超商印！',
+      problem: [
+        ['想把身分證正反面或好幾張發票排進同一張 A4 影印，用 Word 調尺寸每次印出來都太大或歪掉', '內建 1:1 真實實體尺寸版型（身分證、健保卡、存摺、收據、4×6 大頭照），排好直接輸出精準 PDF'],
+        ['把證件拿去影印或傳出去最怕被盜用，又不放心把證件照上傳到外部排版網站', '100% 本機零上傳，一鍵加上「僅供某某用途」防盜浮水印與黑白影印模式']
+      ],
+      highlights: [
+        'A4 / 4×6 真實 1:1 尺寸精準排版，直接匯出 PDF 拿去 ibon / FamiPort 列印',
+        '內建防盜浮水印與清晰黑白影印濾鏡，保護個資又省彩色列印費',
+        '零上傳、免安裝、免費開源，手機拍完立刻排版存檔'
+      ],
+      scenarios: ['辦銀行、租屋、辦門號需要「加浮水印的身分證正反面 A4 影本」', '公司報帳把多張發票與收據整齊排成一張 A4', '把 2 吋大頭照排滿一張 4×6 相紙去超商銅板價列印'],
+      keywords: '身分證影印 A4 排版, 影印台紙 PDF, 證件防盜浮水印, 4x6 大頭照排版, 超商列印, TaiOne',
+      faq: ['我的身分證和存摺照片會被上傳到網路嗎？', '絕對不會！裁切、1:1 縮放、加浮水印到輸出 PDF 全部在你的裝置本機運算，零上傳、最安心。']
+    }
+  },
+  'snap-polish': {
+    en: {
+      headline: 'Redact sensitive info, strip EXIF metadata, and polish screenshots locally before sharing or adding to PDFs.',
+      problem: [
+        ['Sharing screenshots of emails, invoices, or dashboards risks leaking names, emails, or hidden EXIF data', 'One-drag mosaic/blur redaction, crisp callout boxes, and automatic EXIF stripping — 100% locally'],
+        ['Heavy image editors take too long just to blur two lines and add a red arrow', 'Opens instantly in your browser with clean macOS-style framing and step callouts']
+      ],
+      highlights: [
+        'Fast mosaic/blur redaction, red highlight boxes, step numbers, and clean frames',
+        'Automatic EXIF metadata stripping protects hidden device and GPS details',
+        'Zero uploads, zero ads, works completely offline'
+      ],
+      scenarios: ['Redacting personal info from receipts or screenshots before pasting into PDFs', 'Creating clean annotated bug reports, tutorials, and documentation', 'Polishing screenshots for social posts and presentations'],
+      keywords: 'local screenshot redaction, blur sensitive info offline, strip EXIF metadata, screenshot annotator, TaiOne',
+      faq: ['Does Snap Polish upload my screenshots to any server?', 'No. All blurring, annotation, EXIF stripping, and export run 100% locally in your browser.']
+    },
+    'zh-TW': {
+      headline: '截圖快速馬賽克打碼、加紅框步驟標註、一鍵清除 EXIF 隱私——放進 PDF 或分享前最安心的最後一步。',
+      problem: [
+        ['截圖對話、報表或帳單要貼進 PDF 報告或社群，總怕漏遮個資或外洩 EXIF 資訊', '拖曳就能精準馬賽克／模糊打碼，匯出時自動清除 EXIF 隱藏資訊'],
+        ['只是想畫個紅框、標註 1-2-3 步驟，開 Photoshop 太重太慢', '開瀏覽器一秒搞定標註、質感外框與去敏匯出，完全零上傳']
+      ],
+      highlights: [
+        '馬賽克／模糊打碼、紅框重點標註、步驟圓點與乾淨外框美化一次到位',
+        '匯出自動去敏清除 EXIF 資訊，避免不小心外洩拍攝與裝置細節',
+        '100% 本地瀏覽器處理、免安裝、支援離線使用'
+      ],
+      scenarios: ['把截圖貼進 PDF 報表、教學手冊或提案簡報前快速標註去敏', '分享帳單、訂單或對話截圖到社群前遮蔽個資', '工程師與客服製作清晰步驟說明圖'],
+      keywords: '截圖打碼工具, 圖片馬賽克去敏, 清除 EXIF, 截圖標註美化, 零上傳, TaiOne',
+      faq: ['打碼後的截圖會經過雲端伺服器嗎？', '完全不會！所有打碼、標註與 EXIF 清除都在你自己的裝置本地執行。']
+    }
+  },
+  'batch-pix': {
+    en: {
+      headline: 'Compress, resize, crop, and watermark 100+ photos locally in one click — zero cloud uploads, instant ZIP.',
+      problem: [
+        ['Online image compressors cap you at 20 files and force you to upload huge photo batches to remote servers', 'Processes hundreds of images locally at native browser speed and packs them into one ZIP'],
+        ['Large raw photos bloat PDF attachments and fail email or form upload size limits', 'Shrink and convert to WebP/JPEG/PNG in seconds with preset sizes for documents and social media']
+      ],
+      highlights: [
+        'Batch compress, resize, crop, convert (WebP / JPEG / PNG), watermark, and export ZIP locally',
+        'No file count caps, no upload wait times, and total privacy for document images',
+        '100% free, ad-free, and works offline in a single HTML file'
+      ],
+      scenarios: ['Shrinking dozens of scanned pages before combining them into a lightweight PDF', 'Batch resizing product photos for online stores and catalogs', 'Adding watermarks to photography or portfolio batches offline'],
+      keywords: 'batch image compressor offline, local TinyPNG alternative, bulk resize watermark ZIP, zero upload image optimizer, TaiOne',
+      faq: ['Is there a file count limit like online compressors?', 'No! Because everything runs locally on your own CPU/browser, there are no server queues or 20-file limits.']
+    },
+    'zh-TW': {
+      headline: '百張圖片一鍵本機壓縮、裁切、轉檔、加浮水印並打包 ZIP——免上傳、無張數限制，幫 PDF 附件極速瘦身！',
+      problem: [
+        ['線上壓圖網站每次限傳 20 張，還要等漫長上傳、擔心圖片外洩', '100% 本機高速批次處理，幾百張圖直接壓縮轉檔並打包 ZIP，完全免上傳'],
+        ['掃描文件或商品照片太大，合併成 PDF 或寄 Email 一直超過容量上限', '一鍵批次瘦身轉 WebP / JPEG / PNG，檔案體積立刻減半以上']
+      ],
+      highlights: [
+        '批次壓縮瘦身、統一切割尺寸、加浮水印、格式轉換與打包 ZIP 一次完成',
+        '沒有伺服器佇列與張數上限，機密文件圖檔絕不離開本機',
+        '免費開源、無廣告、支援離線單檔保存'
+      ],
+      scenarios: ['把幾十張文件照片先批次瘦身，再丟進 PDF 工具箱合併成輕量 PDF', '電商賣家、部落客一次處理數十張商品圖與浮水印', '攝影師與設計師離線批次轉檔打包交付'],
+      keywords: '批次圖片壓縮 離線, 零上傳壓圖, 批次加浮水印打包 ZIP, 取代 TinyPNG, TaiOne',
+      faq: ['一次壓縮上百張圖會像線上壓圖站一樣被限制張數嗎？', '不會！因為全程用你自己的裝置本地運算，沒有伺服器成本限制，想壓多少張就壓多少張。']
+    }
   }
 };
+
+export const PDF_CORE_SLUGS = ['pdf-forge', 'sign-local', 'print-sheet', 'doc-cam'];
+export const PDF_SUPPORT_SLUGS = ['snap-polish', 'batch-pix', 'text-diff', 'quick-quote', 'mask-study'];
 
 export const AUTHOR_PICKS = [
   {
