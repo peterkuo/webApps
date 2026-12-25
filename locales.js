@@ -209,7 +209,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Ad-free offline Sudoku with large high-contrast digits, pencil marks, unlimited undo, and a step-by-step human logic coach.",
     "app77": "Mortgage Lab",
-    "summary77": "Zero-ad mortgage amortization, grace-period payment shock, early repayment vs ETF net worth curves, and Excel-ready CSV export."
+    "summary77": "Zero-ad mortgage amortization, grace-period payment shock, early repayment vs ETF net worth curves, and Excel-ready CSV export.",
+    "app78": "BoothCaliper",
+    "summary78": "Measure small samples beside a 90×54 mm business card locally with DLT Homography and export spec card PNG, vCard (.vcf), and delivery .ics."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -419,7 +421,9 @@ const messages = {
     "app76": "純淨數獨",
     "summary76": "零廣告離線純淨數獨，支援護眼大字、雙筆記模式、無限悔棋、唯一解生成與兩段式人類邏輯提示教練。",
     "app77": "房貸精算室",
-    "summary77": "零廣告房貸精算室：本息／本金攤還、寬限期前後月付暴增衝擊、提前還款 vs 定投 ETF 雙曲線對決與匯出 CSV（Beta）。"
+    "summary77": "零廣告房貸精算室：本息／本金攤還、寬限期前後月付暴增衝擊、提前還款 vs 定投 ETF 雙曲線對決與匯出 CSV（Beta）。",
+    "app78": "名片即卡尺",
+    "summary78": "把 90×54 mm 名片平放小樣品旁一拍，純本機 Homography 校正量測毫米尺寸、建立 vCard 名片檔、交期 .ics 與工廠估價規格卡 PNG（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -629,7 +633,9 @@ const messages = {
     "app76": "纯净数独",
     "summary76": "零广告离线纯净数独，支持护眼大字、双笔记模式、无限悔棋、唯一解生成与两段式人类逻辑提示教练。",
     "app77": "房贷精算室",
-    "summary77": "零广告房贷精算室：等额本息/本金摊还、宽限期后月供冲击、提前还款 vs 定投 ETF 双曲线对决与导出 CSV。"
+    "summary77": "零广告房贷精算室：等额本息/本金摊还、宽限期后月供冲击、提前还款 vs 定投 ETF 双曲线对决与导出 CSV。",
+    "app78": "名片即卡尺",
+    "summary78": "把 90×54 mm 名片平放小样品旁一拍，纯本地 Homography 校正量测毫米尺寸、建立 vCard 名片档、交期 .ics 与工厂报价规格卡 PNG（Beta）。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -839,7 +845,9 @@ const messages = {
     "app76": "数独 Zen",
     "summary76": "広告なしのオフライン数独。大きく見やすい数字、メモ、無制限の取り消し、一意解生成、段階的な論理コーチを搭載。",
     "app77": "住宅ローン試算室",
-    "summary77": "広告ゼロの住宅ローン試算室。元利均等・元金均等、据置期間後の返済増、繰上返済とETF積立の純資産比較、CSV出力に対応。"
+    "summary77": "広告ゼロの住宅ローン試算室。元利均等・元金均等、据置期間後の返済増、繰上返済とETF積立の純資産比較、CSV出力に対応。",
+    "app78": "名刺ノギス",
+    "summary78": "90×54 mmの名刺をサンプル横に置いて撮影し、端末内のホモグラフィ補正でmm計測、vCard、納期.ics、仕様カードPNGを作成（Beta）。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1049,7 +1057,9 @@ const messages = {
     "app76": "스도쿠 젠",
     "summary76": "광고 없는 오프라인 스도쿠. 크고 선명한 숫자, 메모, 무제한 실행 취소, 유일해 생성, 단계별 논리 코치를 제공합니다.",
     "app77": "주택담보대출 계산실",
-    "summary77": "광고 없는 주택담보대출 계산실. 원리금/원금균등 상환, 거치기간 종료 충격, 중도상환 vs ETF 순자산 비교, CSV 내보내기 지원."
+    "summary77": "광고 없는 주택담보대출 계산실. 원리금/원금균등 상환, 거치기간 종료 충격, 중도상환 vs ETF 순자산 비교, CSV 내보내기 지원.",
+    "app78": "명함 캘리퍼스",
+    "summary78": "90×54 mm 명함을 샘플 옆에 놓고 기기 내 호모그래피 보정으로 mm 측정, vCard, 납기 .ics, 견적 사양 카드 PNG를 생성합니다(Beta)."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1259,7 +1269,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Sudoku sin anuncios y sin conexión con dígitos grandes de alto contraste, notas, deshacer ilimitado y un entrenador de lógica paso a paso.",
     "app77": "Laboratorio Hipotecario",
-    "summary77": "Calculadora hipotecaria sin anuncios: amortización, impacto tras carencia, comparativa amortizar vs ETF y exportación CSV."
+    "summary77": "Calculadora hipotecaria sin anuncios: amortización, impacto tras carencia, comparativa amortizar vs ETF y exportación CSV.",
+    "app78": "Calibre Tarjeta",
+    "summary78": "Mide muestras pequeñas junto a una tarjeta de 90×54 mm localmente con homografía y exporta ficha PNG, vCard (.vcf) e .ics (Beta)."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1469,7 +1481,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Sudoku sem anúncios e offline com dígitos grandes de alto contraste, notas, desfazer ilimitado e um treinador de lógica passo a passo.",
     "app77": "Simulador Imobiliário",
-    "summary77": "Simulador imobiliário sem anúncios: amortização, impacto pós-carência, comparação quitar vs ETF e exportação CSV."
+    "summary77": "Simulador imobiliário sem anúncios: amortização, impacto pós-carência, comparação quitar vs ETF e exportação CSV.",
+    "app78": "Paquímetro Cartão",
+    "summary78": "Meça pequenas amostras ao lado de um cartão 90×54 mm localmente com homografia e exporte ficha PNG, vCard (.vcf) e .ics (Beta)."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1679,7 +1693,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Sudoku sans publicité et hors ligne avec grands chiffres contrastés, notes, annulation illimitée et coach logique étape par étape.",
     "app77": "Simulateur de Prêt",
-    "summary77": "Simulateur de prêt sans pub : amortissement, choc après différé, remboursement anticipé vs ETF et export CSV."
+    "summary77": "Simulateur de prêt sans pub : amortissement, choc après différé, remboursement anticipé vs ETF et export CSV.",
+    "app78": "Pied à carte",
+    "summary78": "Mesurez de petits échantillons près d’une carte 90×54 mm en local (homographie) et exportez fiche PNG, vCard (.vcf) et .ics (Beta)."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1889,7 +1905,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Werbefreies Offline-Sudoku mit großen kontrastreichen Ziffern, Notizen, unbegrenztem Rückgängig und schrittweisem Logik-Coach.",
     "app77": "Baufi-Rechner",
-    "summary77": "Werbefreier Baufi-Rechner: Tilgungsplan, Ratensprung nach tilgungsfreier Zeit, Sondertilgung vs. ETF und CSV-Export."
+    "summary77": "Werbefreier Baufi-Rechner: Tilgungsplan, Ratensprung nach tilgungsfreier Zeit, Sondertilgung vs. ETF und CSV-Export.",
+    "app78": "Visitenkarten-Messschieber",
+    "summary78": "Kleine Muster neben einer 90×54-mm-Visitenkarte lokal per Homografie messen und Datenblatt-PNG, vCard (.vcf) und .ics exportieren (Beta)."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2099,7 +2117,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Sudoku senza pubblicità e offline con cifre grandi ad alto contrasto, note, annullamento illimitato e coach logico passo dopo passo.",
     "app77": "Calcolo Mutuo",
-    "summary77": "Calcolo mutuo senza pubblicità: ammortamento, salto rata dopo preammortamento, estinzione anticipata vs ETF ed export CSV."
+    "summary77": "Calcolo mutuo senza pubblicità: ammortamento, salto rata dopo preammortamento, estinzione anticipata vs ETF ed export CSV.",
+    "app78": "Calibro Biglietto",
+    "summary78": "Misura piccoli campioni accanto a un biglietto 90×54 mm in locale con omografia ed esporta scheda PNG, vCard (.vcf) e .ics (Beta)."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2309,7 +2329,9 @@ const messages = {
     "app76": "Судоку Дзен",
     "summary76": "Судоку без рекламы и офлайн: крупные контрастные цифры, заметки, безлимитная отмена и пошаговый логический тренер.",
     "app77": "Ипотечный калькулятор",
-    "summary77": "Ипотечный калькулятор без рекламы: график платежей, скачок после льготного периода, досрочное погашение vs ETF и экспорт CSV."
+    "summary77": "Ипотечный калькулятор без рекламы: график платежей, скачок после льготного периода, досрочное погашение vs ETF и экспорт CSV.",
+    "app78": "Визитка-штангенциркуль",
+    "summary78": "Локально измеряйте мелкие образцы рядом с визиткой 90×54 мм (гомография) и экспортируйте карточку PNG, vCard (.vcf) и .ics (Beta)."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2519,7 +2541,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Reklamsız çevrimdışı Sudoku: büyük yüksek kontrastlı rakamlar, notlar, sınırsız geri alma ve adım adım mantık koçu.",
     "app77": "Konut Kredisi Lab",
-    "summary77": "Reklamsız konut kredisi lab: itfa planı, ödemesiz dönem sonrası sıçrama, erken ödeme vs ETF karşılaştırması ve CSV dışa aktarma."
+    "summary77": "Reklamsız konut kredisi lab: itfa planı, ödemesiz dönem sonrası sıçrama, erken ödeme vs ETF karşılaştırması ve CSV dışa aktarma.",
+    "app78": "Kartvizit Kumpas",
+    "summary78": "90×54 mm kartvizit yanındaki küçük numuneleri cihazda homografiyle ölçün; teknik kart PNG, vCard (.vcf) ve .ics dışa aktarın (Beta)."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2729,7 +2753,9 @@ const messages = {
     "app76": "سودوكو زن",
     "summary76": "سودوكو دون إعلانات ودون اتصال مع أرقام كبيرة واضحة وملاحظات وتراجع غير محدود ومدرب منطقي خطوة بخطوة.",
     "app77": "مختبر الرهن العقاري",
-    "summary77": "مختبر رهن عقاري بلا إعلانات: جدول السداد، صدمة انتهاء فترة السماح، مقارنة السداد المبكر مع ETF وتصدير CSV."
+    "summary77": "مختبر رهن عقاري بلا إعلانات: جدول السداد، صدمة انتهاء فترة السماح، مقارنة السداد المبكر مع ETF وتصدير CSV.",
+    "app78": "فرجار البطاقة",
+    "summary78": "قس العينات الصغيرة بجانب بطاقة عمل 90×54 مم محليًا بتصحيح المنظور وصدّر بطاقة مواصفات PNG وملف vCard (.vcf) وتذكير .ics (Beta)."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2939,7 +2965,9 @@ const messages = {
     "app76": "सुडोकू ज़ेन",
     "summary76": "बिना विज्ञापन ऑफ़लाइन सुडोकू: बड़े स्पष्ट अंक, पेंसिल नोट्स, असीमित पूर्ववत और चरण-दर-चरण लॉजिक कोच।",
     "app77": "होम लोन कैलकुलेटर",
-    "summary77": "बिना विज्ञापन वाला होम लोन कैलकुलेटर: किस्त तालिका, छूट अवधि के बाद उछाल, पूर्व भुगतान बनाम ETF तुलना और CSV निर्यात।"
+    "summary77": "बिना विज्ञापन वाला होम लोन कैलकुलेटर: किस्त तालिका, छूट अवधि के बाद उछाल, पूर्व भुगतान बनाम ETF तुलना और CSV निर्यात।",
+    "app78": "कार्ड कैलिपर",
+    "summary78": "90×54 मिमी कार्ड के साथ छोटे सैंपल को लोकल होमोग्राफ़ी से मापें और स्पेक कार्ड PNG, vCard (.vcf) व .ics एक्सपोर्ट करें (Beta)।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3149,7 +3177,9 @@ const messages = {
     "app76": "সুডোকু জেন",
     "summary76": "বিজ্ঞাপনমুক্ত অফলাইন সুডোকু: বড় স্পষ্ট সংখ্যা, নোট, সীমাহীন পূর্বাবস্থা এবং ধাপে ধাপে লজিক কোচ।",
     "app77": "হোম লোন ক্যালকুলেটর",
-    "summary77": "বিজ্ঞাপনমুক্ত হোম লোন ক্যালকুলেটর: কিস্তির সূচি, বিরতির পর কিস্তি বৃদ্ধি, আগাম পরিশোধ বনাম ETF তুলনা ও CSV এক্সপোর্ট।"
+    "summary77": "বিজ্ঞাপনমুক্ত হোম লোন ক্যালকুলেটর: কিস্তির সূচি, বিরতির পর কিস্তি বৃদ্ধি, আগাম পরিশোধ বনাম ETF তুলনা ও CSV এক্সপোর্ট।",
+    "app78": "কার্ড ক্যালিপার",
+    "summary78": "৯০×৫৪ মিমি কার্ডের পাশে ছোট নমুনা লোকাল হোমোগ্রাফি দিয়ে মেপে স্পেক কার্ড PNG, vCard (.vcf) ও .ics এক্সপোর্ট করুন (Beta)।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3359,7 +3389,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Sudoku bebas iklan dan offline dengan angka besar kontras tinggi, catatan, undo tanpa batas, dan pelatih logika bertahap.",
     "app77": "Kalkulator KPR",
-    "summary77": "Kalkulator KPR bebas iklan: jadwal cicilan, lonjakan pasca masa tenggang, pelunasan cepat vs ETF, dan ekspor CSV."
+    "summary77": "Kalkulator KPR bebas iklan: jadwal cicilan, lonjakan pasca masa tenggang, pelunasan cepat vs ETF, dan ekspor CSV.",
+    "app78": "Kaliper Kartu Nama",
+    "summary78": "Ukur sampel kecil di samping kartu nama 90×54 mm secara lokal dengan homografi dan ekspor kartu spesifikasi PNG, vCard (.vcf), serta .ics (Beta)."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3569,7 +3601,9 @@ const messages = {
     "app76": "Sudoku Zen",
     "summary76": "Sudoku ngoại tuyến không quảng cáo với chữ số lớn tương phản cao, ghi chú, hoàn tác không giới hạn và huấn luyện viên logic từng bước.",
     "app77": "Máy tính vay mua nhà",
-    "summary77": "Máy tính vay mua nhà không quảng cáo: lịch trả nợ, cú sốc sau ân hạn, so sánh trả sớm vs ETF và xuất CSV."
+    "summary77": "Máy tính vay mua nhà không quảng cáo: lịch trả nợ, cú sốc sau ân hạn, so sánh trả sớm vs ETF và xuất CSV.",
+    "app78": "Thước kẹp danh thiếp",
+    "summary78": "Đo mẫu nhỏ cạnh danh thiếp 90×54 mm cục bộ bằng phép biến đổi Homography và xuất thẻ thông số PNG, vCard (.vcf), lịch .ics (Beta)."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3779,7 +3813,9 @@ const messages = {
     "app76": "ซูโดกุ เซน",
     "summary76": "ซูโดกุออฟไลน์ไร้โฆษณา ตัวเลขใหญ่คมชัด จดตัวเลือก ย้อนกลับไม่จำกัด และโค้ชตรรกะสอนทีละขั้น",
     "app77": "คำนวณสินเชื่อบ้าน",
-    "summary77": "คำนวณสินเชื่อบ้านไร้โฆษณา: ตารางผ่อนชำระ ผลกระทบหลังปลอดเงินต้น เทียบโปะบ้าน vs ลงทุน ETF และส่งออก CSV"
+    "summary77": "คำนวณสินเชื่อบ้านไร้โฆษณา: ตารางผ่อนชำระ ผลกระทบหลังปลอดเงินต้น เทียบโปะบ้าน vs ลงทุน ETF และส่งออก CSV",
+    "app78": "คาลิปเปอร์นามบัตร",
+    "summary78": "วัดชิ้นงานเล็กข้างนามบัตร 90×54 มม. บนเครื่องด้วยโฮโมกราฟี และส่งออกการ์ดสเปก PNG, vCard (.vcf) และ .ics (Beta)"
   }
 };
 
