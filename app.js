@@ -51,7 +51,8 @@ const searchTerms = {
   "battleship": "海戰棋 海战棋 戰艦 战舰 防作弊 SHA-256 貝氏 贝氏 Bayesian 悔棋 練習題 练习题 P2P battleship naval battle バトルシップ 해전게임",
   "stage-draw": "抽獎 抽籤 摸彩 尾牙 大螢幕 投影 補抽 交換禮物 抽签 摸彩箱 抽奖 大屏 补抽 raffle lucky draw stage projector giveaway 抽選 くじ引き 추첨 뽑기",
   "chroma-daily": "調色 配色 色彩 色感 色票 色差 記憶 每日挑戰 调色 配色 色彩 色差 记忆 每日挑战 color palette pantone ciede2000 delta e wordle poster memory hue saturation カラー 色当て カラーテスト 색상 색감 색차",
-  "snap-polish": "截圖 美化 打碼 馬賽克 模糊 標註 紅框 步驟 EXIF 去敏 截图 美化 打码 马赛克 模糊 标注 screenshot redact mosaic blur pixelate exif strip annotate callout macos frame スクショ モザイク ぼかし 注釈 스크린샷 모자이크 블러 캡처"
+  "snap-polish": "截圖 美化 打碼 馬賽克 模糊 標註 紅框 步驟 EXIF 去敏 截图 美化 打码 马赛克 模糊 标注 screenshot redact mosaic blur pixelate exif strip annotate callout macos frame スクショ モザイク ぼかし 注釈 스크린샷 모자이크 블러 캡처",
+  "trip-tax": "旅遊 分帳 退稅 免稅 匯率 刷卡 回饋 唐吉訶德 藥妝 日本 自由行 結算 最小轉帳 旅游 分账 退税 免税 汇率 返现 药妆 结算 travel split expense bill tax free refund cashback fx jpy krw eur usd donki line 旅行 割り勘 免税 還元 ドンキ 여행 정산 면세 환율"
 };
 
 function matchesSearch(fields, query) {

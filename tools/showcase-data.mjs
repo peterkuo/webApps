@@ -1314,6 +1314,38 @@ export const SHOWCASE = {
       keywords: '截圖美化, 防還原打碼, 馬賽克工具, 模糊打碼, EXIF 清除, macOS 外框, 離線截圖工具, TaiOne',
       faq: ['截圖會被上傳到任何伺服器嗎？', '完全不會！載入、EXIF 淨化、真像素打碼與 PNG 匯出皆 100% 在你的瀏覽器本機完成，也不會存進 localStorage。']
     }
+  },
+  'trip-tax': {
+    en: {
+      headline: 'No-signup travel expense splitter with tax-free refund math, card cashback, and minimal transfers (Beta).',
+      problem: [
+        ['Split-bill apps ignore tax-free refunds and overseas credit card fees or cashback', 'Backs out tax-inclusive prices (÷1.10 / ÷1.08) and applies card fee vs cashback to show the true net TWD cost'],
+        ['Cloud travel ledgers force logins or overwrite edits when friends open shared links', 'Zero sign-up, local-first storage, and #share= URL fragment snapshots that open strictly read-only']
+      ],
+      highlights: [
+        'Preloaded Tokyo 5-Day sample trip so you can experience settlement in 3 seconds',
+        'Don Quijote ¥5,500 tax-free radar with quick-add items and one-tap transfer into the expense form',
+        'Greedy minimal-transfer algorithm with ±1 TWD rounding drift absorption, LINE export, and 18 languages'
+      ],
+      scenarios: ['Splitting group expenses and drugstore hauls on Japan, Korea, Europe, or US trips', 'Checking whether a Don Quijote basket has reached the ¥5,500 tax-free threshold', 'Sharing a read-only settlement summary in a LINE group chat without forcing sign-ups'],
+      keywords: 'travel expense splitter, tax-free calculator, Japan ¥5500 tax free, card cashback calculator, minimal transfers, LINE settlement, TaiOne',
+      faq: ['Do my friends need to sign up to view the settlement?', 'No. Copy the formatted LINE settlement message or send the #share= read-only snapshot link—no account or server required.']
+    },
+    'zh-TW': {
+      headline: '免註冊旅遊分帳 × 退稅刷卡實價計算機，一鍵算出真實台幣淨價與最少轉帳（Beta）。',
+      problem: [
+        ['一般分帳 App 算不出藥妝退稅與海外刷卡手續費／回饋抵銷', '採含稅價回推（一般 ÷1.10、食品 ÷1.08）並套用刷卡淨回饋，即時拆解真實台幣淨價'],
+        ['雲端帳本常要註冊登入，多人同時編輯連結還容易互相覆蓋', '零註冊本機保存，分享網址採 #share= 唯讀快照模式，點開即看絕不覆蓋衝突']
+      ],
+      highlights: [
+        '開箱預載「東京 5 日自由行」範例帳本，3 秒立即體驗完整分帳與結算',
+        '唐吉訶德 ¥5,500 退稅湊單雷達，達標轉綠燈並可一鍵整車帶入記帳',
+        '貪婪最小現金流演算法自動吸收 ±1 元尾差，支援動態 2–10 人、LINE 結帳文與離線單檔'
+      ],
+      scenarios: ['日韓歐美自由行與好友一起分攤藥妝退稅、餐飲與車票費用', '在唐吉訶德或藥妝店結帳前快速湊滿 ¥5,500 免稅門檻', '旅行最後一天一鍵貼出 LINE 群組結帳清單與唯讀快照連結'],
+      keywords: '旅遊分帳, 免註冊分帳, 日本退稅計算機, 唐吉訶德 5500, 海外刷卡回饋, 最少轉帳結算, LINE 分帳, TaiOne',
+      faq: ['旅伴需要註冊帳號才能看結算嗎？', '完全不用！直接複製 LINE 結帳文字或傳送 #share= 唯讀快照網址即可開啟檢視，不經過任何雲端伺服器。']
+    }
   }
 };
 

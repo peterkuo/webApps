@@ -135,7 +135,9 @@ const messages = {
     "app39": "Chroma Daily",
     "summary39": "Daily 5-color memory challenge scored with true CIEDE2000 ΔE, Wordle-style sharing, and PNG posters.",
     "app40": "SnapPolish",
-    "summary40": "Beautify screenshots, overwrite secrets with true pixel mosaic/blur, add callouts, and strip EXIF/GPS locally."
+    "summary40": "Beautify screenshots, overwrite secrets with true pixel mosaic/blur, add callouts, and strip EXIF/GPS locally.",
+    "app41": "TripTax",
+    "summary41": "No-signup travel expense splitter with tax-free refund, card cashback, ¥5,500 radar, and minimal transfers."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -271,7 +273,9 @@ const messages = {
     "app39": "每日調色狙擊手",
     "summary39": "每日 5 題色彩記憶盲調挑戰，採真實 CIEDE2000 色差算分，支援 Wordle 戰績複製與 PNG 色票海報匯出（Beta）。",
     "app40": "截圖美化打碼",
-    "summary40": "零伺服器截圖美化與防還原真像素打碼工具，支援紅框與步驟徽章、macOS 外框及自動剝離 EXIF/GPS（Beta）。"
+    "summary40": "零伺服器截圖美化與防還原真像素打碼工具，支援紅框與步驟徽章、macOS 外框及自動剝離 EXIF/GPS（Beta）。",
+    "app41": "旅遊分帳退稅",
+    "summary41": "免註冊旅遊分帳與退稅刷卡實價計算機，內建 ¥5,500 湊單雷達、最少轉帳與 LINE 結帳文（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -407,7 +411,9 @@ const messages = {
     "app39": "每日调色狙击手",
     "summary39": "每日 5 题色彩记忆盲调挑战，采用真实 CIEDE2000 色差评分，支持战绩复制与 PNG 色卡海报导出（Beta）。",
     "app40": "截图美化打码",
-    "summary40": "零服务器截图美化与防还原真像素打码工具，支持红框与步骤徽章、macOS 外框及自动剥离 EXIF/GPS（Beta）。"
+    "summary40": "零服务器截图美化与防还原真像素打码工具，支持红框与步骤徽章、macOS 外框及自动剥离 EXIF/GPS（Beta）。",
+    "app41": "旅游分账退税",
+    "summary41": "免注册旅游分账与退税刷卡实价计算器，内置 ¥5,500 凑单雷达、最少转账与群聊结账单（Beta）。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -543,7 +549,9 @@ const messages = {
     "app39": "毎日カラー記憶チャレンジ",
     "summary39": "CIEDE2000 ΔE で精密採点する毎日 5 色の記憶調色チャレンジ。結果コピーと PNG ポスター出力に対応。",
     "app40": "スクショ補正・モザイク",
-    "summary40": "不可逆のピクセルモザイク・ぼかし、注釈、macOS 枠、EXIF/GPS 自動削除を端末内だけで完結するスクショ補正ツール。"
+    "summary40": "不可逆のピクセルモザイク・ぼかし、注釈、macOS 枠、EXIF/GPS 自動削除を端末内だけで完結するスクショ補正ツール。",
+    "app41": "旅行割り勘・免税",
+    "summary41": "登録不要の旅行割り勘・免税計算ツール。¥5,500 免税レーダーと最小回数精算に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -679,7 +687,9 @@ const messages = {
     "app39": "데일리 컬러 맞추기",
     "summary39": "CIEDE2000 ΔE로 정밀 채점하는 매일 5색 기억 조색 챌린지. 결과 복사 및 PNG 포스터 저장 지원.",
     "app40": "스크린샷 보정·모자이크",
-    "summary40": "복구 불가능한 픽셀 모자이크·블러, 강조 표시, macOS 창 프레임, EXIF/GPS 자동 삭제를 기기 내에서 처리하는 캡처 도구."
+    "summary40": "복구 불가능한 픽셀 모자이크·블러, 강조 표시, macOS 창 프레임, EXIF/GPS 자동 삭제를 기기 내에서 처리하는 캡처 도구.",
+    "app41": "여행 정산·면세",
+    "summary41": "가입 없는 여행 정산·면세 계산기. ¥5,500 면세 레이더와 최소 이체 정산을 지원합니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -815,7 +825,9 @@ const messages = {
     "app39": "Reto Diario del Color",
     "summary39": "Reto diario de 5 colores con fórmula CIEDE2000 ΔE, resultado estilo Wordle y póster PNG.",
     "app40": "SnapPolish Capturas",
-    "summary40": "Embellece capturas, oculta datos con mosaico o desenfoque real de píxeles, añade marcas y elimina EXIF/GPS en local."
+    "summary40": "Embellece capturas, oculta datos con mosaico o desenfoque real de píxeles, añade marcas y elimina EXIF/GPS en local.",
+    "app41": "Gastos de viaje",
+    "summary41": "División de gastos de viaje sin registro con reembolso tax-free, cashback, radar ¥5.500 y transferencias mínimas."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -951,7 +963,9 @@ const messages = {
     "app39": "Desafio Diário de Cor",
     "summary39": "Desafio diário de 5 cores com fórmula CIEDE2000 ΔE, compartilhamento estilo Wordle e pôster PNG.",
     "app40": "SnapPolish Capturas",
-    "summary40": "Embeleze capturas, oculte dados com mosaico ou desfoque real de pixels, adicione destaques e remova EXIF/GPS localmente."
+    "summary40": "Embeleze capturas, oculte dados com mosaico ou desfoque real de pixels, adicione destaques e remova EXIF/GPS localmente.",
+    "app41": "Divisão de viagem",
+    "summary41": "Divisão de despesas de viagem sem cadastro com tax-free, cashback, radar ¥5.500 e transferências mínimas."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1087,7 +1101,9 @@ const messages = {
     "app39": "Défi Couleur du Jour",
     "summary39": "Défi quotidien de 5 couleurs évalué en CIEDE2000 ΔE, partage style Wordle et affiche PNG.",
     "app40": "SnapPolish Captures",
-    "summary40": "Sublimez vos captures, masquez vos secrets par mosaïque ou flou irréversible, annotez et supprimez EXIF/GPS en local."
+    "summary40": "Sublimez vos captures, masquez vos secrets par mosaïque ou flou irréversible, annotez et supprimez EXIF/GPS en local.",
+    "app41": "Partage voyage",
+    "summary41": "Partage de frais de voyage sans compte avec détaxe, cashback, radar ¥5 500 et virements minimaux."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1223,7 +1239,9 @@ const messages = {
     "app39": "Tägliches Farbgedächtnis",
     "summary39": "Tägliche 5-Farben-Challenge mit echtem CIEDE2000 ΔE, Wordle-Teilen und PNG-Posterexport.",
     "app40": "SnapPolish Screenshots",
-    "summary40": "Screenshots verschönern, sensible Bereiche per echtem Pixel-Mosaik/Blur schwärzen, markieren und EXIF/GPS lokal entfernen."
+    "summary40": "Screenshots verschönern, sensible Bereiche per echtem Pixel-Mosaik/Blur schwärzen, markieren und EXIF/GPS lokal entfernen.",
+    "app41": "Reisekosten",
+    "summary41": "Reisekosten teilen ohne Konto mit Tax-Free, Cashback, ¥5.500-Radar und minimalen Überweisungen."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1359,7 +1377,9 @@ const messages = {
     "app39": "Sfida Colore Quotidiana",
     "summary39": "Sfida quotidiana di 5 colori con formula CIEDE2000 ΔE, condivisione Wordle e poster PNG.",
     "app40": "SnapPolish Screenshot",
-    "summary40": "Abbellisci gli screenshot, oscura i dati con mosaico o sfocatura reale dei pixel, aggiungi note e rimuovi EXIF/GPS in locale."
+    "summary40": "Abbellisci gli screenshot, oscura i dati con mosaico o sfocatura reale dei pixel, aggiungi note e rimuovi EXIF/GPS in locale.",
+    "app41": "Spese viaggio",
+    "summary41": "Divisione spese di viaggio senza account con tax-free, cashback, radar ¥5.500 e bonifici minimi."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1495,7 +1515,9 @@ const messages = {
     "app39": "Цвет дня",
     "summary39": "Ежедневный тест памяти на 5 цветов по CIEDE2000 ΔE с копированием результата и PNG-постером.",
     "app40": "Скриншоты и размытие",
-    "summary40": "Оформляйте скриншоты, необратимо размывайте секреты по пикселям, добавляйте выноски и удаляйте EXIF/GPS локально."
+    "summary40": "Оформляйте скриншоты, необратимо размывайте секреты по пикселям, добавляйте выноски и удаляйте EXIF/GPS локально.",
+    "app41": "Расходы в поездке",
+    "summary41": "Учёт расходов в поездке без входа с tax-free, кэшбэком, радаром ¥5 500 и минимумом переводов."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1631,7 +1653,9 @@ const messages = {
     "app39": "Günlük Renk Tahmini",
     "summary39": "Gerçek CIEDE2000 ΔE puanlı günlük 5 renk hafıza oyunu, sonuç paylaşımı ve PNG poster.",
     "app40": "SnapPolish Ekran Görüntüsü",
-    "summary40": "Ekran görüntülerini güzelleştirin, gizli verileri kalıcı piksel mozaik/bulanıklıkla gizleyin ve EXIF/GPS verisini yerel temizleyin."
+    "summary40": "Ekran görüntülerini güzelleştirin, gizli verileri kalıcı piksel mozaik/bulanıklıkla gizleyin ve EXIF/GPS verisini yerel temizleyin.",
+    "app41": "Seyahat bölüş",
+    "summary41": "Kayıtsız seyahat harcama bölüşümü: tax-free, nakit iade, ¥5.500 radarı ve en az transfer."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1767,7 +1791,9 @@ const messages = {
     "app39": "تحدي الألوان اليومي",
     "summary39": "تحدٍ يومي من 5 ألوان بمعادلة CIEDE2000 ΔE مع مشاركة النتائج وتصدير ملصق PNG.",
     "app40": "تحرير وإخفاء لقطات الشاشة",
-    "summary40": "حسّن لقطات الشاشة، وأخفِ البيانات الحساسة ببكسلة أو تمويه حقيقي، وأضف التوضيحات مع إزالة EXIF/GPS محليًا."
+    "summary40": "حسّن لقطات الشاشة، وأخفِ البيانات الحساسة ببكسلة أو تمويه حقيقي، وأضف التوضيحات مع إزالة EXIF/GPS محليًا.",
+    "app41": "تقسيم مصاريف السفر",
+    "summary41": "تقسيم مصاريف السفر دون تسجيل مع الإعفاء الضريبي واسترداد البطاقة ورادار ¥5,500."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1903,7 +1929,9 @@ const messages = {
     "app39": "दैनिक रंग चुनौती",
     "summary39": "CIEDE2000 ΔE स्कोरिंग वाली दैनिक 5 रंग स्मृति चुनौती, शेयरिंग और PNG पोस्टर के साथ।",
     "app40": "स्क्रीनशॉट संपादन और धुंधला",
-    "summary40": "स्क्रीनशॉट सजाएँ, संवेदनशील जानकारी को स्थायी पिक्सेल मोज़ेक/ब्लर से छुपाएँ और EXIF/GPS स्थानीय रूप से हटाएँ।"
+    "summary40": "स्क्रीनशॉट सजाएँ, संवेदनशील जानकारी को स्थायी पिक्सेल मोज़ेक/ब्लर से छुपाएँ और EXIF/GPS स्थानीय रूप से हटाएँ।",
+    "app41": "यात्रा खर्च विभाजन",
+    "summary41": "बिना लॉगिन यात्रा खर्च विभाजन: टैक्स-फ्री, कार्ड कैशबैक, ¥5,500 रडार और न्यूनतम ट्रांसफर।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2039,7 +2067,9 @@ const messages = {
     "app39": "দৈনিক রঙের চ্যালেঞ্জ",
     "summary39": "CIEDE2000 ΔE স্কোরসহ দৈনিক ৫ রঙের স্মৃতি চ্যালেঞ্জ, শেয়ার ও PNG পোস্টার এক্সপোর্ট।",
     "app40": "স্ক্রিনশট সাজানো ও ঝাপসা",
-    "summary40": "স্ক্রিনশট সাজান, গোপন তথ্য স্থায়ী পিক্সেল মোজাইক/ব্লার দিয়ে ঢাকুন এবং EXIF/GPS স্থানীয়ভাবে মুছুন।"
+    "summary40": "স্ক্রিনশট সাজান, গোপন তথ্য স্থায়ী পিক্সেল মোজাইক/ব্লার দিয়ে ঢাকুন এবং EXIF/GPS স্থানীয়ভাবে মুছুন।",
+    "app41": "ভ্রমণ খরচ ভাগ",
+    "summary41": "লগইন ছাড়াই ভ্রমণ খরচ ভাগ: ট্যাক্স-ফ্রি, ক্যাশব্যাক, ¥5,500 রাডার ও সর্বনিম্ন ট্রান্সফার।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2175,7 +2205,9 @@ const messages = {
     "app39": "Tantangan Warna Harian",
     "summary39": "Tantangan memori 5 warna harian dengan skor CIEDE2000 ΔE, berbagi ala Wordle, dan poster PNG.",
     "app40": "SnapPolish Tangkapan Layar",
-    "summary40": "Percantik tangkapan layar, samarkan data dengan mozaik/blur piksel permanen, beri anotasi, dan hapus EXIF/GPS secara lokal."
+    "summary40": "Percantik tangkapan layar, samarkan data dengan mozaik/blur piksel permanen, beri anotasi, dan hapus EXIF/GPS secara lokal.",
+    "app41": "Patungan liburan",
+    "summary41": "Patungan liburan tanpa daftar dengan tax-free, cashback kartu, radar ¥5.500, dan transfer minimal."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2311,7 +2343,9 @@ const messages = {
     "app39": "Thử thách pha màu",
     "summary39": "Thử thách ghi nhớ 5 màu hằng ngày chấm điểm CIEDE2000 ΔE, chia sẻ kết quả và xuất poster PNG.",
     "app40": "Làm đẹp & che ảnh màn hình",
-    "summary40": "Làm đẹp ảnh chụp màn hình, che dữ liệu bằng mosaic/làm mờ pixel không thể khôi phục, chú thích và xóa EXIF/GPS cục bộ."
+    "summary40": "Làm đẹp ảnh chụp màn hình, che dữ liệu bằng mosaic/làm mờ pixel không thể khôi phục, chú thích và xóa EXIF/GPS cục bộ.",
+    "app41": "Chia tiền du lịch",
+    "summary41": "Chia tiền du lịch không đăng nhập với hoàn thuế, hoàn tiền thẻ, radar ¥5.500 và chuyển khoản tối thiểu."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2447,7 +2481,9 @@ const messages = {
     "app39": "ท้าทายผสมสีรายวัน",
     "summary39": "ท้าทายจำสี 5 สีรายวัน คำนวณด้วย CIEDE2000 ΔE แชร์ผลและบันทึกโปสเตอร์ PNG ได้ทันที",
     "app40": "ตกแต่งและเบลอภาพหน้าจอ",
-    "summary40": "ตกแต่งภาพหน้าจอ ปิดบังข้อมูลด้วยโมเสก/เบลอระดับพิกเซลแบบกู้คืนไม่ได้ เพิ่มกรอบเน้น และลบ EXIF/GPS ในเครื่องทันที"
+    "summary40": "ตกแต่งภาพหน้าจอ ปิดบังข้อมูลด้วยโมเสก/เบลอระดับพิกเซลแบบกู้คืนไม่ได้ เพิ่มกรอบเน้น และลบ EXIF/GPS ในเครื่องทันที",
+    "app41": "หารค่าเที่ยว",
+    "summary41": "หารค่าเที่ยวไม่ต้องสมัคร พร้อมคืนภาษี แคชแบ็กบัตร เรดาร์ ¥5,500 และโอนน้อยที่สุด"
   }
 };
 
