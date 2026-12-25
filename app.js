@@ -87,6 +87,7 @@ const searchTerms = {
   "cycle-private": "經期 月經 生理期 排卵 易孕期 私密 日曆 備份 加密 PIN 提醒 经期 月经 排卵 易孕 私密 日历 零云端 零雲端 period cycle ovulation fertility calendar private zero cloud offline encrypted json backup ics reminder pin lock 生理日 カレンダー 排卵 妊活 생리 캘린더 배란",
   "sudoku-zen": "數獨 純淨數獨 邏輯教練 筆記 候選數 唯一解 悔棋 護眼 大字 長輩 零廣告 離線 数独 纯净数独 逻辑教练 笔记 唯一解 悔棋 护眼 大字 零广告 离线 sudoku zen logic coach pencil marks notes unique solution undo high contrast dark mode ad-free offline 数独 ナンプレ 스도쿠 سودوكو सुडोकू",
   "booth-caliper": "名片即卡尺 名片 卡尺 樣品 樣本 展場 業務 報價 估價 規格卡 透視 校正 量測 毫米 mm vcard vcf ics 交期 離線 零上傳 booth caliper homography business card quote spec sheet 90x54 名片量测 报价 规格卡 离线",
+  "tax-radar": "統編雷達 統編 發票 電子發票 雙碼 報帳 零用金 重複請款 跨期 漏打統編 打錯統編 CSV Excel 退件 圖卡 離線 零上傳 统编雷达 发票 电子发票 双码 报账 重复请款 tax radar taiwan einvoice invoice qr dual qr expense receipt csv",
   "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
 

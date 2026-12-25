@@ -2,13 +2,13 @@
   <rect width="1200" height="630" fill="#e6f0ea"/>
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#d3e5db" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#e6f0ea" stroke="#d3e5db" stroke-width="2"/>
-  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#136957" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="11" rx="1.8"/><path d="M6.5 8.5h5M6.5 12h8M3 19.5h18M5 18v3M9.5 18.5v2M14 18.5v2M19 18v3" stroke-width="1.5"/></g>
-  <text x="248" y="156" fill="#136957" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · 90×54 mm BUSINESS CARD CALIPER</text>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#136957" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="11" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6.5 8.5h5M6.5 12h8M3 19.5h18M5 18v3M9.5 18.5v2M14 18.5v2M19 18v3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></g>
+  <text x="248" y="156" fill="#136957" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Measure small samples beside a 90×54 mm business card locally with DLT Homography and export spec card PNG, vCard (.vcf), and delivery .ics.</text>
   <text x="248" y="216" fill="#144c3c" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">BoothCaliper</text>
   <text x="96" y="308" fill="#144c3c" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">名片即卡尺</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Local DLT Homography mm measurement · Spec card PNG · vCard · .ics</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Measure small samples beside a 90×54 mm business card locally with DLT H</text>
   <g transform="translate(96 446)">
     <rect width="1008" height="72" rx="18" fill="#e6f0ea"/>
-    <text x="28" y="45" fill="#144c3c" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Zero upload · Open source · Free · Downloadable offline HTML</text>
+    <text x="28" y="45" fill="#144c3c" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
   </g>
 </svg>

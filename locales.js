@@ -211,7 +211,9 @@ const messages = {
     "app77": "Mortgage Lab",
     "summary77": "Zero-ad mortgage amortization, grace-period payment shock, early repayment vs ETF net worth curves, and Excel-ready CSV export.",
     "app78": "BoothCaliper",
-    "summary78": "Measure small samples beside a 90×54 mm business card locally with DLT Homography and export spec card PNG, vCard (.vcf), and delivery .ics."
+    "summary78": "Measure small samples beside a 90×54 mm business card locally with DLT Homography and export spec card PNG, vCard (.vcf), and delivery .ics.",
+    "app79": "TaxRadar",
+    "summary79": "Zero-OCR, zero-upload Taiwan e-Invoice dual-QR scanner. Catch missing/wrong Tax IDs, duplicates, and wrong periods locally; export UTF-8 BOM CSV and red-box rejection cards."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -423,7 +425,9 @@ const messages = {
     "app77": "房貸精算室",
     "summary77": "零廣告房貸精算室：本息／本金攤還、寬限期前後月付暴增衝擊、提前還款 vs 定投 ETF 雙曲線對決與匯出 CSV（Beta）。",
     "app78": "名片即卡尺",
-    "summary78": "把 90×54 mm 名片平放小樣品旁一拍，純本機 Homography 校正量測毫米尺寸、建立 vCard 名片檔、交期 .ics 與工廠估價規格卡 PNG（Beta）。"
+    "summary78": "把 90×54 mm 名片平放小樣品旁一拍，純本機 Homography 校正量測毫米尺寸、建立 vCard 名片檔、交期 .ics 與工廠估價規格卡 PNG（Beta）。",
+    "app79": "統編雷達",
+    "summary79": "零 OCR 零上傳連掃台灣電子發票雙 QR，0.3 秒音震攔截漏統編／打錯統編／重複請款／跨期，一鍵匯出 Excel 不亂碼 CSV 與紅框退件圖卡。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -635,7 +639,9 @@ const messages = {
     "app77": "房贷精算室",
     "summary77": "零广告房贷精算室：等额本息/本金摊还、宽限期后月供冲击、提前还款 vs 定投 ETF 双曲线对决与导出 CSV。",
     "app78": "名片即卡尺",
-    "summary78": "把 90×54 mm 名片平放小样品旁一拍，纯本地 Homography 校正量测毫米尺寸、建立 vCard 名片档、交期 .ics 与工厂报价规格卡 PNG（Beta）。"
+    "summary78": "把 90×54 mm 名片平放小样品旁一拍，纯本地 Homography 校正量测毫米尺寸、建立 vCard 名片档、交期 .ics 与工厂报价规格卡 PNG（Beta）。",
+    "app79": "统编雷达",
+    "summary79": "零 OCR 零上传连扫台湾电子发票双 QR，即时拦截漏统编、错统编、重复请款与跨期，一键导出 UTF-8 BOM CSV 与红框退件图卡。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -847,7 +853,9 @@ const messages = {
     "app77": "住宅ローン試算室",
     "summary77": "広告ゼロの住宅ローン試算室。元利均等・元金均等、据置期間後の返済増、繰上返済とETF積立の純資産比較、CSV出力に対応。",
     "app78": "名刺ノギス",
-    "summary78": "90×54 mmの名刺をサンプル横に置いて撮影し、端末内のホモグラフィ補正でmm計測、vCard、納期.ics、仕様カードPNGを作成（Beta）。"
+    "summary78": "90×54 mmの名刺をサンプル横に置いて撮影し、端末内のホモグラフィ補正でmm計測、vCard、納期.ics、仕様カードPNGを作成（Beta）。",
+    "app79": "統編レーダー",
+    "summary79": "OCR不要・アップロード不要で台湾電子レシートの2つのQRを連続スキャン。番号漏れ・誤り・重複・期間外を即検出し、CSVと差戻し画像を出力。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1059,7 +1067,9 @@ const messages = {
     "app77": "주택담보대출 계산실",
     "summary77": "광고 없는 주택담보대출 계산실. 원리금/원금균등 상환, 거치기간 종료 충격, 중도상환 vs ETF 순자산 비교, CSV 내보내기 지원.",
     "app78": "명함 캘리퍼스",
-    "summary78": "90×54 mm 명함을 샘플 옆에 놓고 기기 내 호모그래피 보정으로 mm 측정, vCard, 납기 .ics, 견적 사양 카드 PNG를 생성합니다(Beta)."
+    "summary78": "90×54 mm 명함을 샘플 옆에 놓고 기기 내 호모그래피 보정으로 mm 측정, vCard, 납기 .ics, 견적 사양 카드 PNG를 생성합니다(Beta).",
+    "app79": "통변 레이더",
+    "summary79": "OCR·업로드 없이 대만 전자영수증 이중 QR을 연속 스캔합니다. 사업자번호 누락·오류·중복·기간 초과를 감지하고 CSV와 반려 카드를 내보냅니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1271,7 +1281,9 @@ const messages = {
     "app77": "Laboratorio Hipotecario",
     "summary77": "Calculadora hipotecaria sin anuncios: amortización, impacto tras carencia, comparativa amortizar vs ETF y exportación CSV.",
     "app78": "Calibre Tarjeta",
-    "summary78": "Mide muestras pequeñas junto a una tarjeta de 90×54 mm localmente con homografía y exporta ficha PNG, vCard (.vcf) e .ics (Beta)."
+    "summary78": "Mide muestras pequeñas junto a una tarjeta de 90×54 mm localmente con homografía y exporta ficha PNG, vCard (.vcf) e .ics (Beta).",
+    "app79": "Radar fiscal",
+    "summary79": "Escáner local sin OCR ni subidas para facturas electrónicas de Taiwán con doble QR. Detecta ID fiscal faltante o erróneo, duplicados y períodos incorrectos; exporta CSV y tarjeta de rechazo."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1483,7 +1495,9 @@ const messages = {
     "app77": "Simulador Imobiliário",
     "summary77": "Simulador imobiliário sem anúncios: amortização, impacto pós-carência, comparação quitar vs ETF e exportação CSV.",
     "app78": "Paquímetro Cartão",
-    "summary78": "Meça pequenas amostras ao lado de um cartão 90×54 mm localmente com homografia e exporte ficha PNG, vCard (.vcf) e .ics (Beta)."
+    "summary78": "Meça pequenas amostras ao lado de um cartão 90×54 mm localmente com homografia e exporte ficha PNG, vCard (.vcf) e .ics (Beta).",
+    "app79": "Radar fiscal",
+    "summary79": "Leitor local sem OCR nem envios para notas fiscais eletrônicas de Taiwan com QR duplo. Detecta ID fiscal ausente ou errado, duplicatas e período incorreto; exporta CSV e cartão de recusa."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1695,7 +1709,9 @@ const messages = {
     "app77": "Simulateur de Prêt",
     "summary77": "Simulateur de prêt sans pub : amortissement, choc après différé, remboursement anticipé vs ETF et export CSV.",
     "app78": "Pied à carte",
-    "summary78": "Mesurez de petits échantillons près d’une carte 90×54 mm en local (homographie) et exportez fiche PNG, vCard (.vcf) et .ics (Beta)."
+    "summary78": "Mesurez de petits échantillons près d’une carte 90×54 mm en local (homographie) et exportez fiche PNG, vCard (.vcf) et .ics (Beta).",
+    "app79": "Radar fiscal",
+    "summary79": "Scanner local sans OCR ni envoi pour factures électroniques taïwanaises à double QR. Détecte identifiant fiscal manquant/erroné, doublons et mauvaise période; export CSV et carte de rejet."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1907,7 +1923,9 @@ const messages = {
     "app77": "Baufi-Rechner",
     "summary77": "Werbefreier Baufi-Rechner: Tilgungsplan, Ratensprung nach tilgungsfreier Zeit, Sondertilgung vs. ETF und CSV-Export.",
     "app78": "Visitenkarten-Messschieber",
-    "summary78": "Kleine Muster neben einer 90×54-mm-Visitenkarte lokal per Homografie messen und Datenblatt-PNG, vCard (.vcf) und .ics exportieren (Beta)."
+    "summary78": "Kleine Muster neben einer 90×54-mm-Visitenkarte lokal per Homografie messen und Datenblatt-PNG, vCard (.vcf) und .ics exportieren (Beta).",
+    "app79": "Steuer-Radar",
+    "summary79": "Lokaler Scanner ohne OCR oder Upload für taiwanische E-Rechnungen mit Doppel-QR. Erkennt fehlende/falsche Steuer-ID, Duplikate und falschen Zeitraum; exportiert CSV und Ablehnungskarte."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2119,7 +2137,9 @@ const messages = {
     "app77": "Calcolo Mutuo",
     "summary77": "Calcolo mutuo senza pubblicità: ammortamento, salto rata dopo preammortamento, estinzione anticipata vs ETF ed export CSV.",
     "app78": "Calibro Biglietto",
-    "summary78": "Misura piccoli campioni accanto a un biglietto 90×54 mm in locale con omografia ed esporta scheda PNG, vCard (.vcf) e .ics (Beta)."
+    "summary78": "Misura piccoli campioni accanto a un biglietto 90×54 mm in locale con omografia ed esporta scheda PNG, vCard (.vcf) e .ics (Beta).",
+    "app79": "Radar fiscale",
+    "summary79": "Scanner locale senza OCR né caricamenti per fatture elettroniche di Taiwan a doppio QR. Rileva codice fiscale mancante/errato, duplicati e periodo errato; esporta CSV e scheda di rifiuto."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2331,7 +2351,9 @@ const messages = {
     "app77": "Ипотечный калькулятор",
     "summary77": "Ипотечный калькулятор без рекламы: график платежей, скачок после льготного периода, досрочное погашение vs ETF и экспорт CSV.",
     "app78": "Визитка-штангенциркуль",
-    "summary78": "Локально измеряйте мелкие образцы рядом с визиткой 90×54 мм (гомография) и экспортируйте карточку PNG, vCard (.vcf) и .ics (Beta)."
+    "summary78": "Локально измеряйте мелкие образцы рядом с визиткой 90×54 мм (гомография) и экспортируйте карточку PNG, vCard (.vcf) и .ics (Beta).",
+    "app79": "Налоговый радар",
+    "summary79": "Локальный сканер без OCR и загрузки для двойных QR-кодов электронных чеков Тайваня. Выявляет отсутствие/ошибку ИНН, дубли и неверный период; экспорт CSV и карточки отказа."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2543,7 +2565,9 @@ const messages = {
     "app77": "Konut Kredisi Lab",
     "summary77": "Reklamsız konut kredisi lab: itfa planı, ödemesiz dönem sonrası sıçrama, erken ödeme vs ETF karşılaştırması ve CSV dışa aktarma.",
     "app78": "Kartvizit Kumpas",
-    "summary78": "90×54 mm kartvizit yanındaki küçük numuneleri cihazda homografiyle ölçün; teknik kart PNG, vCard (.vcf) ve .ics dışa aktarın (Beta)."
+    "summary78": "90×54 mm kartvizit yanındaki küçük numuneleri cihazda homografiyle ölçün; teknik kart PNG, vCard (.vcf) ve .ics dışa aktarın (Beta).",
+    "app79": "Vergi Radarı",
+    "summary79": "OCR ve yükleme olmadan Tayvan e-fatura çift QR tarayıcısı. Eksik/hatalı vergi numarasını, mükerrer ve dönem dışı faturaları yerelde yakalar; CSV ve ret kartı dışa aktarır."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2755,7 +2779,9 @@ const messages = {
     "app77": "مختبر الرهن العقاري",
     "summary77": "مختبر رهن عقاري بلا إعلانات: جدول السداد، صدمة انتهاء فترة السماح، مقارنة السداد المبكر مع ETF وتصدير CSV.",
     "app78": "فرجار البطاقة",
-    "summary78": "قس العينات الصغيرة بجانب بطاقة عمل 90×54 مم محليًا بتصحيح المنظور وصدّر بطاقة مواصفات PNG وملف vCard (.vcf) وتذكير .ics (Beta)."
+    "summary78": "قس العينات الصغيرة بجانب بطاقة عمل 90×54 مم محليًا بتصحيح المنظور وصدّر بطاقة مواصفات PNG وملف vCard (.vcf) وتذكير .ics (Beta).",
+    "app79": "رادار الضريبة",
+    "summary79": "ماسح محلي دون OCR أو رفع لرمزي QR لفواتير تايوان الإلكترونية. يكتشف الرقم الضريبي المفقود أو الخاطئ والتكرار والفترة غير الصحيحة ويصدر CSV وبطاقة رفض."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2967,7 +2993,9 @@ const messages = {
     "app77": "होम लोन कैलकुलेटर",
     "summary77": "बिना विज्ञापन वाला होम लोन कैलकुलेटर: किस्त तालिका, छूट अवधि के बाद उछाल, पूर्व भुगतान बनाम ETF तुलना और CSV निर्यात।",
     "app78": "कार्ड कैलिपर",
-    "summary78": "90×54 मिमी कार्ड के साथ छोटे सैंपल को लोकल होमोग्राफ़ी से मापें और स्पेक कार्ड PNG, vCard (.vcf) व .ics एक्सपोर्ट करें (Beta)।"
+    "summary78": "90×54 मिमी कार्ड के साथ छोटे सैंपल को लोकल होमोग्राफ़ी से मापें और स्पेक कार्ड PNG, vCard (.vcf) व .ics एक्सपोर्ट करें (Beta)।",
+    "app79": "टैक्स रडार",
+    "summary79": "बिना OCR या अपलोड के ताइवान ई-इनवॉइस डुअल QR स्कैनर। छूटे या गलत टैक्स आईडी, डुप्लिकेट और गलत अवधि को स्थानीय रूप से पकड़ें; CSV और रिजेक्शन कार्ड निर्यात करें।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3179,7 +3207,9 @@ const messages = {
     "app77": "হোম লোন ক্যালকুলেটর",
     "summary77": "বিজ্ঞাপনমুক্ত হোম লোন ক্যালকুলেটর: কিস্তির সূচি, বিরতির পর কিস্তি বৃদ্ধি, আগাম পরিশোধ বনাম ETF তুলনা ও CSV এক্সপোর্ট।",
     "app78": "কার্ড ক্যালিপার",
-    "summary78": "৯০×৫৪ মিমি কার্ডের পাশে ছোট নমুনা লোকাল হোমোগ্রাফি দিয়ে মেপে স্পেক কার্ড PNG, vCard (.vcf) ও .ics এক্সপোর্ট করুন (Beta)।"
+    "summary78": "৯০×৫৪ মিমি কার্ডের পাশে ছোট নমুনা লোকাল হোমোগ্রাফি দিয়ে মেপে স্পেক কার্ড PNG, vCard (.vcf) ও .ics এক্সপোর্ট করুন (Beta)।",
+    "app79": "ট্যাক্স রাডার",
+    "summary79": "OCR বা আপলোড ছাড়াই তাইওয়ান ই-ইনভয়েস ডুয়াল QR স্ক্যানার। অনুপস্থিত/ভুল ট্যাক্স আইডি, ডুপ্লিকেট ও ভুল মেয়াদ স্থানীয়ভাবে ধরে; CSV ও রিজেকশন কার্ড রপ্তানি করে।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3391,7 +3421,9 @@ const messages = {
     "app77": "Kalkulator KPR",
     "summary77": "Kalkulator KPR bebas iklan: jadwal cicilan, lonjakan pasca masa tenggang, pelunasan cepat vs ETF, dan ekspor CSV.",
     "app78": "Kaliper Kartu Nama",
-    "summary78": "Ukur sampel kecil di samping kartu nama 90×54 mm secara lokal dengan homografi dan ekspor kartu spesifikasi PNG, vCard (.vcf), serta .ics (Beta)."
+    "summary78": "Ukur sampel kecil di samping kartu nama 90×54 mm secara lokal dengan homografi dan ekspor kartu spesifikasi PNG, vCard (.vcf), serta .ics (Beta).",
+    "app79": "Radar Pajak",
+    "summary79": "Pemindai lokal tanpa OCR atau unggahan untuk QR ganda e-faktur Taiwan. Deteksi NPWP kosong/salah, duplikat, dan periode salah; ekspor CSV serta kartu penolakan."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3603,7 +3635,9 @@ const messages = {
     "app77": "Máy tính vay mua nhà",
     "summary77": "Máy tính vay mua nhà không quảng cáo: lịch trả nợ, cú sốc sau ân hạn, so sánh trả sớm vs ETF và xuất CSV.",
     "app78": "Thước kẹp danh thiếp",
-    "summary78": "Đo mẫu nhỏ cạnh danh thiếp 90×54 mm cục bộ bằng phép biến đổi Homography và xuất thẻ thông số PNG, vCard (.vcf), lịch .ics (Beta)."
+    "summary78": "Đo mẫu nhỏ cạnh danh thiếp 90×54 mm cục bộ bằng phép biến đổi Homography và xuất thẻ thông số PNG, vCard (.vcf), lịch .ics (Beta).",
+    "app79": "Radar hóa đơn",
+    "summary79": "Quét QR kép hóa đơn điện tử Đài Loan cục bộ, không OCR hay tải lên. Bắt lỗi thiếu/sai mã số thuế, trùng lặp, sai kỳ; xuất CSV và thẻ từ chối."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3815,7 +3849,9 @@ const messages = {
     "app77": "คำนวณสินเชื่อบ้าน",
     "summary77": "คำนวณสินเชื่อบ้านไร้โฆษณา: ตารางผ่อนชำระ ผลกระทบหลังปลอดเงินต้น เทียบโปะบ้าน vs ลงทุน ETF และส่งออก CSV",
     "app78": "คาลิปเปอร์นามบัตร",
-    "summary78": "วัดชิ้นงานเล็กข้างนามบัตร 90×54 มม. บนเครื่องด้วยโฮโมกราฟี และส่งออกการ์ดสเปก PNG, vCard (.vcf) และ .ics (Beta)"
+    "summary78": "วัดชิ้นงานเล็กข้างนามบัตร 90×54 มม. บนเครื่องด้วยโฮโมกราฟี และส่งออกการ์ดสเปก PNG, vCard (.vcf) และ .ics (Beta)",
+    "app79": "เรดาร์ใบกำกับ",
+    "summary79": "สแกน QR คู่ใบกำกับอิเล็กทรอนิกส์ไต้หวันแบบออฟไลน์ ไร้ OCR ไม่อัปโหลด จับผิดเลขผู้เสียภาษีขาด/ผิด ซ้ำ หรือข้ามงวด ส่งออก CSV และการ์ดตีกลับ"
   }
 };
 
