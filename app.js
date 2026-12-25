@@ -77,6 +77,7 @@ const searchTerms = {
   "quoridor": "步步為營 步步为营 圍牆棋 围墙棋 迷宮棋 迷宫棋 桌遊 桌游 6級AI P2P quoridor wall maze abstract strategy コリドール 쿼리도",
   "personal-color": "四季個人色彩 個人色彩 色彩診斷 冷暖皮 四季型 春夏秋冬 暖亮 冷柔 暖深 冷豔 色布 金銀 飾品 測驗 色票 卡 零上傳 本機 離線 个人色彩 色彩诊断 冷暖皮 金银 测试 personal color draping undertone spring summer autumn winter gold silver quiz palette card png パーソナルカラー 퍼스널컬러 colorimetría armocromia",
   "id-photo-crop": "證件照 大頭照 半身照 護照 美簽 日簽 申根 身分證 1吋 2吋 35x45 4x6 沖洗 排版 300DPI 超商 去背 白底 藍底 紅底 亮度 色溫 零上傳 離線 证件照 护照 美签 日签 裁剪 冲印 排版 id photo passport visa crop 2x2 4x6 print sheet 300dpi background offline 証明写真 パスポート 증명사진 여권",
+  "resume-craft": "履歷 履歷工坊 履歷產生器 履歷表 求職 自傳 工作經歷 ATS A4 PDF 無浮水印 免費 離線 JSON 匯出 備份 简历 简历工坊 简历生成器 求职 无水印 离线 resume craft cv builder maker ats a4 pdf export json backup free no watermark offline 履歴書 職務経歴書 이력서 생성기 cv erstellen",
   "watermark-shield": "浮水印 證件浮水印 防盜 身分證 護照 合約 租屋 簽約 信用卡 入職 批次 ZIP 離線 斷網 零上傳 EXIF 清除 水印 证件水印 防盗 身份证 护照 合同 watermark shield id passport contract anti-theft batch offline exif 透かし 워터마크",
   "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
