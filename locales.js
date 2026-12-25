@@ -145,7 +145,9 @@ const messages = {
     "app44": "Game of the Amazons",
     "summary44": "Move queens and shoot arrows to claim territory on 10×10, 8×8, or 6×6 boards with Pie Rule, 6-level AI, studies, setup, and P2P.",
     "app45": "BatchPix",
-    "summary45": "Compress, crop, watermark, and ZIP 100+ images locally with no 20-file limit and zero uploads."
+    "summary45": "Compress, crop, watermark, and ZIP 100+ images locally with no 20-file limit and zero uploads.",
+    "app46": "Undercover Pass",
+    "summary46": "One-phone pass-and-play Undercover party game with hold-to-peek cards, timer, and 9:16 MVP posters."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -291,7 +293,9 @@ const messages = {
     "app44": "亞馬遜棋",
     "summary44": "移動皇后並射箭封鎖領地，支援 10×10／8×8／6×6 棋盤、選用首手交換平衡、L1–L6 領地 AI、打譜、擺殘局與 P2P 對戰。",
     "app45": "批次壓縮裁切盒 BatchPix",
-    "summary45": "本機百張圖極速壓縮、社群比例裁切、浮水印與打包 ZIP，無 20 張上限、全程零上傳。"
+    "summary45": "本機百張圖極速壓縮、社群比例裁切、浮水印與打包 ZIP，無 20 張上限、全程零上傳。",
+    "app46": "誰是臥底",
+    "summary46": "一機傳玩防偷窺「誰是臥底」，長按看詞放開即蓋、倒數投票與 9:16 影帝戰報海報。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -437,7 +441,9 @@ const messages = {
     "app44": "亚马逊棋",
     "summary44": "移动皇后并射箭封锁领地，支持 10×10／8×8／6×6 棋盘、可选首手交换平衡、L1–L6 领地 AI、打谱、摆残局与 P2P 对战。",
     "app45": "批量压缩裁剪盒 BatchPix",
-    "summary45": "本地百图极速压缩、社交比例裁剪、水印与打包 ZIP，无 20 张上限、全程零上传。"
+    "summary45": "本地百图极速压缩、社交比例裁剪、水印与打包 ZIP，无 20 张上限、全程零上传。",
+    "app46": "谁是卧底",
+    "summary46": "一机传玩防偷窥“谁是卧底”，长按看词松手即盖、倒计时投票与 9:16 影帝战报海报。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -583,7 +589,9 @@ const messages = {
     "app44": "アマゾンズ",
     "summary44": "クイーンを動かして矢を放ち領地を争う戦略ボードゲーム。10×10／8×8／6×6盤、パイルール、6段階AI、定石、詰問題、P2P対応。",
     "app45": "画像一括圧縮 BatchPix",
-    "summary45": "20枚上限なし・アップロードゼロで、100枚以上の画像をブラウザ内で一括圧縮・トリミング・透かし・ZIP保存。"
+    "summary45": "20枚上限なし・アップロードゼロで、100枚以上の画像をブラウザ内で一括圧縮・トリミング・透かし・ZIP保存。",
+    "app46": "アンダーカバー人狼",
+    "summary46": "スマホ1台で回して遊ぶワードウルフ。長押しで秘密の単語を確認、タイマーと9:16結果ポスター付き。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -729,7 +737,9 @@ const messages = {
     "app44": "아마존스",
     "summary44": "퀸을 움직이고 화살을 쏴 영역을 차지하는 전략 보드게임. 10×10/8×8/6×6 보드, 파이 룰, 6단계 AI, 기보 학습, P2P 지원.",
     "app45": "이미지 일괄 압축 BatchPix",
-    "summary45": "20장 제한·업로드 없이 브라우저에서 100장 이상을 일괄 압축·자르기·워터마크·ZIP 저장합니다."
+    "summary45": "20장 제한·업로드 없이 브라우저에서 100장 이상을 일괄 압축·자르기·워터마크·ZIP 저장합니다.",
+    "app46": "라이어 게임",
+    "summary46": "휴대폰 하나로 즐기는 라이어 게임. 길게 눌러 단어 확인, 타이머와 9:16 결과 포스터 제공."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -875,7 +885,9 @@ const messages = {
     "app44": "Juego de las Amazonas",
     "summary44": "Mueve reinas y dispara flechas para conquistar territorio en tableros de 10×10, 8×8 o 6×6 con regla del pastel, IA de 6 niveles, estudio y P2P.",
     "app45": "Compresor por lotes BatchPix",
-    "summary45": "Comprime, recorta, añade marca de agua y empaqueta 100+ imágenes en ZIP localmente sin límite de 20 archivos."
+    "summary45": "Comprime, recorta, añade marca de agua y empaqueta 100+ imágenes en ZIP localmente sin límite de 20 archivos.",
+    "app46": "El Infiltrado",
+    "summary46": "Juego de fiesta El Infiltrado para un solo móvil: mantén para ver tu palabra, temporizador y póster 9:16."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1021,7 +1033,9 @@ const messages = {
     "app44": "Jogo das Amazonas",
     "summary44": "Mova rainhas e dispare flechas para dominar território em tabuleiros 10×10, 8×8 ou 6×6 com regra da torta, IA de 6 níveis, estudo e P2P.",
     "app45": "Compressor em lote BatchPix",
-    "summary45": "Comprima, corte, aplique marca d’água e salve 100+ imagens em ZIP localmente sem limite de 20 arquivos."
+    "summary45": "Comprima, corte, aplique marca d’água e salve 100+ imagens em ZIP localmente sem limite de 20 arquivos.",
+    "app46": "O Infiltrado",
+    "summary46": "Jogo de festa O Infiltrado para um celular: segure para ver a palavra, cronômetro e pôster 9:16."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1167,7 +1181,9 @@ const messages = {
     "app44": "Jeu des Amazones",
     "summary44": "Déplacez des reines et tirez des flèches pour conquérir le territoire sur plateaux 10×10, 8×8 ou 6×6 avec règle du gâteau, IA 6 niveaux et P2P.",
     "app45": "Compression par lot BatchPix",
-    "summary45": "Compressez, recadrez, filigranez et zippez 100+ images localement sans limite de 20 fichiers ni envoi serveur."
+    "summary45": "Compressez, recadrez, filigranez et zippez 100+ images localement sans limite de 20 fichiers ni envoi serveur.",
+    "app46": "L'Infiltré",
+    "summary46": "Jeu d’ambiance L’Infiltré sur un seul téléphone : maintenez pour voir le mot, minuteur et affiche 9:16."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1313,7 +1329,9 @@ const messages = {
     "app44": "Spiel der Amazonen",
     "summary44": "Bewege Damen und schieße Pfeile um Gebiet auf 10×10-, 8×8- oder 6×6-Brettern mit Tortenregel, 6-Stufen-KI, Studien, Aufbau und P2P.",
     "app45": "Stapel-Kompressor BatchPix",
-    "summary45": "100+ Bilder lokal komprimieren, zuschneiden, mit Wasserzeichen versehen und als ZIP speichern – ohne 20-Dateien-Limit."
+    "summary45": "100+ Bilder lokal komprimieren, zuschneiden, mit Wasserzeichen versehen und als ZIP speichern – ohne 20-Dateien-Limit.",
+    "app46": "Der Maulwurf",
+    "summary46": "Partyspiel Der Maulwurf für ein Handy: gedrückt halten zum Spicken, Timer und 9:16-Ergebnisposter."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1459,7 +1477,9 @@ const messages = {
     "app44": "Gioco delle Amazzoni",
     "summary44": "Muovi regine e scaglia frecce per conquistare territorio su scacchiere 10×10, 8×8 o 6×6 con regola della torta, IA a 6 livelli e P2P.",
     "app45": "Compressione in blocco BatchPix",
-    "summary45": "Comprimi, ritaglia, applica filigrana e crea ZIP di 100+ immagini in locale senza limite di 20 file."
+    "summary45": "Comprimi, ritaglia, applica filigrana e crea ZIP di 100+ immagini in locale senza limite di 20 file.",
+    "app46": "L'Infiltrato",
+    "summary46": "Gioco di gruppo L’Infiltrato per un solo telefono: tieni premuto per leggere, timer e poster 9:16."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1605,7 +1625,9 @@ const messages = {
     "app44": "Амазонки",
     "summary44": "Ходите ферзями и стреляйте стрелами за территорию на досках 10×10, 8×8 и 6×6 с правилом пирога, ИИ 6 уровней, разбором и P2P.",
     "app45": "Пакетное сжатие BatchPix",
-    "summary45": "Сжимайте, обрезайте, добавляйте водяной знак и архивируйте 100+ изображений локально без лимита в 20 файлов."
+    "summary45": "Сжимайте, обрезайте, добавляйте водяной знак и архивируйте 100+ изображений локально без лимита в 20 файлов.",
+    "app46": "Шпион в группе",
+    "summary46": "Игра для компании на одном телефоне: удерживайте карту, чтобы увидеть слово, таймер и постер 9:16."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1751,7 +1773,9 @@ const messages = {
     "app44": "Amazonlar Oyunu",
     "summary44": "Vezirleri hareket ettirip ok atarak bölge kazanın. 10×10/8×8/6×6 tahta, pasta kuralı, 6 seviye yapay zekâ, etüt, kurulum ve P2P.",
     "app45": "Toplu Görsel Sıkıştırma BatchPix",
-    "summary45": "20 dosya sınırı ve yükleme olmadan 100+ görseli tarayıcıda sıkıştırın, kırpın, filigranlayın ve ZIP yapın."
+    "summary45": "20 dosya sınırı ve yükleme olmadan 100+ görseli tarayıcıda sıkıştırın, kırpın, filigranlayın ve ZIP yapın.",
+    "app46": "Ajan Kim",
+    "summary46": "Tek telefonla oynanan Ajan Kim parti oyunu: kelimeyi görmek için basılı tut, zamanlayıcı ve 9:16 poster."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1897,7 +1921,9 @@ const messages = {
     "app44": "لعبة الأمازون",
     "summary44": "حرّك الملكات وأطلق السهام للسيطرة على المنطقة على لوحات 10×10 أو 8×8 أو 6×6 مع قاعدة الكعكة وذكاء اصطناعي من 6 مستويات ولعب P2P.",
     "app45": "ضغط الصور دفعة واحدة BatchPix",
-    "summary45": "اضغط وقص وأضف علامة مائية واجمع أكثر من 100 صورة في ZIP محليًا بلا حد 20 ملفًا وبدون رفع."
+    "summary45": "اضغط وقص وأضف علامة مائية واجمع أكثر من 100 صورة في ZIP محليًا بلا حد 20 ملفًا وبدون رفع.",
+    "app46": "العميل السري",
+    "summary46": "لعبة الحفلات العميل السري بهاتف واحد: اضغط مطولًا لرؤية الكلمة مع مؤقت وملصق 9:16 للنتائج."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2043,7 +2069,9 @@ const messages = {
     "app44": "अमेज़न्स खेल",
     "summary44": "10×10, 8×8 या 6×6 बोर्ड पर रानियों को चलाकर और तीर चलाकर क्षेत्र जीतें—पाई नियम, 6-स्तरीय AI, अध्ययन, सेटअप और P2P सहित।",
     "app45": "बैच इमेज कंप्रेसर BatchPix",
-    "summary45": "20 फ़ाइल की सीमा और अपलोड के बिना ब्राउज़र में 100+ छवियाँ कंप्रेस, क्रॉप, वॉटरमार्क और ZIP करें।"
+    "summary45": "20 फ़ाइल की सीमा और अपलोड के बिना ब्राउज़र में 100+ छवियाँ कंप्रेस, क्रॉप, वॉटरमार्क और ZIP करें।",
+    "app46": "अंडरकवर गेम",
+    "summary46": "एक फ़ोन पर खेलने वाला अंडरकवर पार्टी गेम: शब्द देखने के लिए दबाए रखें, टाइमर और 9:16 पोस्टर।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2189,7 +2217,9 @@ const messages = {
     "app44": "অ্যামাজনস খেলা",
     "summary44": "10×10, 8×8 বা 6×6 বোর্ডে রানি সরিয়ে তীর ছুড়ে অঞ্চল দখল করুন—পাই নিয়ম, ৬-স্তরের AI, স্টাডি, সেটআপ ও P2P সহ।",
     "app45": "ব্যাচ ইমেজ কমপ্রেসর BatchPix",
-    "summary45": "২০ ফাইলের সীমা ও আপলোড ছাড়াই ব্রাউজারে ১০০+ ছবি কমপ্রেস, ক্রপ, ওয়াটারমার্ক ও ZIP করুন।"
+    "summary45": "২০ ফাইলের সীমা ও আপলোড ছাড়াই ব্রাউজারে ১০০+ ছবি কমপ্রেস, ক্রপ, ওয়াটারমার্ক ও ZIP করুন।",
+    "app46": "আন্ডারকভার খেলা",
+    "summary46": "এক ফোনে খেলার আন্ডারকভার পার্টি গেম: শব্দ দেখতে চেপে ধরুন, টাইমার ও 9:16 পোস্টারসহ।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2335,7 +2365,9 @@ const messages = {
     "app44": "Permainan Amazon",
     "summary44": "Gerakkan ratu dan tembakkan panah untuk menguasai wilayah di papan 10×10, 8×8, atau 6×6 dengan aturan pie, AI 6 level, studi, dan P2P.",
     "app45": "Kompres Gambar Massal BatchPix",
-    "summary45": "Kompres, potong, beri watermark, dan ZIP 100+ gambar secara lokal tanpa batas 20 file dan tanpa unggah."
+    "summary45": "Kompres, potong, beri watermark, dan ZIP 100+ gambar secara lokal tanpa batas 20 file dan tanpa unggah.",
+    "app46": "Siapa Penyamar",
+    "summary46": "Game pesta Siapa Penyamar satu ponsel: tahan untuk lihat kata, timer, dan poster hasil 9:16."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2481,7 +2513,9 @@ const messages = {
     "app44": "Cờ Amazon",
     "summary44": "Di chuyển hậu và bắn tên chiếm lãnh thổ trên bàn 10×10, 8×8 hoặc 6×6 với luật chia bánh, AI 6 cấp, học ván, xếp cờ và P2P.",
     "app45": "Nén ảnh hàng loạt BatchPix",
-    "summary45": "Nén, cắt, đóng dấu và đóng gói ZIP 100+ ảnh ngay trên trình duyệt, không giới hạn 20 tệp, không tải lên."
+    "summary45": "Nén, cắt, đóng dấu và đóng gói ZIP 100+ ảnh ngay trên trình duyệt, không giới hạn 20 tệp, không tải lên.",
+    "app46": "Ai là Gián điệp",
+    "summary46": "Trò chơi nhóm Ai là Gián điệp trên một điện thoại: nhấn giữ để xem từ, hẹn giờ và áp phích 9:16."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2627,7 +2661,9 @@ const messages = {
     "app44": "หมากแอมะซอน",
     "summary44": "เดินควีนและยิงธนูยึดพื้นที่บนกระดาน 10×10, 8×8 หรือ 6×6 พร้อมกฎพาย, AI 6 ระดับ, ศึกษาหมาก, ตั้งกระดาน และ P2P",
     "app45": "บีบอัดรูปเป็นชุด BatchPix",
-    "summary45": "บีบอัด ครอป ใส่ลายน้ำ และรวมไฟล์ ZIP กว่า 100 รูปในเบราว์เซอร์โดยไม่จำกัด 20 ไฟล์และไม่อัปโหลด"
+    "summary45": "บีบอัด ครอป ใส่ลายน้ำ และรวมไฟล์ ZIP กว่า 100 รูปในเบราว์เซอร์โดยไม่จำกัด 20 ไฟล์และไม่อัปโหลด",
+    "app46": "ใครคือสายลับ",
+    "summary46": "เกมปาร์ตี้ใครคือสายลับด้วยมือถือเครื่องเดียว กดค้างเพื่อดูคำ จับเวลา และโปสเตอร์สรุปผล 9:16"
   }
 };
 
