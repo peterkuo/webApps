@@ -3,10 +3,10 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#d3dde6" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#e6ebf0" stroke="#d3dde6" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#2d4b66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M9 4.5v15M15 4.5v15"/><circle cx="5.75" cy="16.5" r="1" fill="currentColor"/></g>
-  <text x="248" y="156" fill="#2d4b66" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · v001 · BETA</text>
+  <text x="248" y="156" fill="#2d4b66" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Browser-local EXIF archival film frame studio and seamless 2-/3-slide IG 4:5 carousel slicer with live swipe preview.</text>
   <text x="248" y="216" fill="#1d2d3d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">FilmCarousel</text>
   <text x="96" y="308" fill="#1d2d3d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">FilmCarousel 膠片相框</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">EXIF archival film frames and seamless IG 4:5 carousel slicer — 100% local.</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Browser-local EXIF archival film frame studio and seamless 2-/3-slide IG</text>
   <g transform="translate(96 446)">
     <rect width="1008" height="72" rx="18" fill="#e6ebf0"/>
     <text x="28" y="45" fill="#1d2d3d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>

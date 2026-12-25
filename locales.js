@@ -163,7 +163,9 @@ const messages = {
     "app53": "MaskStudy",
     "summary53": "Snap a study sheet offline and drill red-ink keywords with pastel masking tapes or a Japanese-style red memory filter sheet.",
     "app54": "SoundNest",
-    "summary54": "Zero-file procedural WebAudio white noise and study-room ambient mixer with 6 live tracks, presets, and a sleep fade timer."
+    "summary54": "Zero-file procedural WebAudio white noise and study-room ambient mixer with 6 live tracks, presets, and a sleep fade timer.",
+    "app55": "Print Sheet",
+    "summary55": "Zero-upload 1:1 A4 and 4×6 layout sheet for ID cards, receipts, and passport photos with watermark and PDF export."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -327,7 +329,9 @@ const messages = {
     "app53": "紅膜挖空",
     "summary53": "講義拍照挖空與日本暗記紅膜測驗神器：支援馬卡龍膠帶翻開評分、只蓋「再考一次」與本地照片免上傳離線背誦（Beta）。",
     "app54": "白噪音混音台",
-    "summary54": "零音檔純瀏覽器即時合成白噪音混音台：6 軌環境音、一鍵專注配方、睡眠漸弱定時與分享連結，離線可用（Beta）。"
+    "summary54": "零音檔純瀏覽器即時合成白噪音混音台：6 軌環境音、一鍵專注配方、睡眠漸弱定時與分享連結，離線可用（Beta）。",
+    "app55": "影印台紙",
+    "summary55": "本機零上傳！證件與收據 1:1 排進 A4／4×6，一鍵加浮水印出超商可印 PDF"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -491,7 +495,9 @@ const messages = {
     "app53": "红膜挖空",
     "summary53": "讲义拍照挖空与暗记红膜测验工具：支持马卡龙胶带翻开评分、仅重考错题与本地照片免上传离线背诵。",
     "app54": "白噪音混音台",
-    "summary54": "零音频纯浏览器实时合成白噪音混音台：6 轨环境音、一键专注配方、睡眠渐弱定时与分享链接，离线可用。"
+    "summary54": "零音频纯浏览器实时合成白噪音混音台：6 轨环境音、一键专注配方、睡眠渐弱定时与分享链接，离线可用。",
+    "app55": "复印台纸",
+    "summary55": "本地零上传！证件与票据 1:1 排进 A4／4×6，一键加水印导出可打印 PDF"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -655,7 +661,9 @@ const messages = {
     "app53": "暗記赤シート",
     "summary53": "ノート写真をオフラインで読み込み、パステルテープや赤シート（乗算フィルター）で赤字の重要語句を暗記テストできます。",
     "app54": "環境音ミキサー",
-    "summary54": "音声ファイル不要・完全オフラインのWebAudio環境音ミキサー。6トラックのリアルタイム合成、集中プリセット、スリープタイマーを搭載。"
+    "summary54": "音声ファイル不要・完全オフラインのWebAudio環境音ミキサー。6トラックのリアルタイム合成、集中プリセット、スリープタイマーを搭載。",
+    "app55": "印刷レイアウト紙",
+    "summary55": "アップロード不要！身分証や領収書を A4・4×6 に原寸配置、透かし入り印刷用 PDF を出力。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -819,7 +827,9 @@ const messages = {
     "app53": "암기 가림막",
     "summary53": "노트 사진을 오프라인으로 불러와 파스텔 가림 테이프나 빨간 셀로판 필터로 핵심 빨간 글씨를 암기 테스트합니다.",
     "app54": "백색소음 믹서",
-    "summary54": "오디오 파일 없이 브라우저에서 실시간 합성하는 6트랙 백색소음 믹서. 집중 프리셋, 수면 페이드 타이머, 오프라인 사용을 지원합니다."
+    "summary54": "오디오 파일 없이 브라우저에서 실시간 합성하는 6트랙 백색소음 믹서. 집중 프리셋, 수면 페이드 타이머, 오프라인 사용을 지원합니다.",
+    "app55": "인쇄 배치지",
+    "summary55": "업로드 없는 로컬 처리! 신분증·영수증을 A4·4×6 실물 크기로 배치하고 워터마크 PDF로 저장."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -983,7 +993,9 @@ const messages = {
     "app53": "Cinta de estudio",
     "summary53": "Fotografía tus apuntes sin conexión y repasa palabras clave en rojo con cintas pastel o un filtro rojo tipo akashito.",
     "app54": "Mezclador de ruido blanco",
-    "summary54": "Mezclador de ruido blanco WebAudio sin archivos con 6 pistas en vivo, ajustes rápidos, temporizador de apagado gradual y modo sin conexión."
+    "summary54": "Mezclador de ruido blanco WebAudio sin archivos con 6 pistas en vivo, ajustes rápidos, temporizador de apagado gradual y modo sin conexión.",
+    "app55": "Hoja de Impresión",
+    "summary55": "Sin subir archivos: maqueta documentos y recibos a escala 1:1 en A4 y 4×6 con marca de agua en PDF."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1147,7 +1159,9 @@ const messages = {
     "app53": "Estudo com fita",
     "summary53": "Use fotos dos seus resumos offline e memorize palavras em vermelho com fitas pastel ou um filtro vermelho translúcido.",
     "app54": "Mixer de ruído branco",
-    "summary54": "Mixer de ruído branco WebAudio sem arquivos com 6 faixas ao vivo, predefinições, timer de sono com redução suave e uso offline."
+    "summary54": "Mixer de ruído branco WebAudio sem arquivos com 6 faixas ao vivo, predefinições, timer de sono com redução suave e uso offline.",
+    "app55": "Folha de Impressão",
+    "summary55": "Sem upload: alinhe documentos e recibos em escala 1:1 no A4 e 4×6 com marca d’água em PDF."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1311,7 +1325,9 @@ const messages = {
     "app53": "Masque d'étude",
     "summary53": "Chargez vos fiches hors ligne et révisez les mots en rouge avec des rubans pastel ou un filtre rouge façon akashito.",
     "app54": "Mixeur de bruit blanc",
-    "summary54": "Mixeur de bruit blanc WebAudio sans fichier audio : 6 pistes synthétisées en direct, préréglages, minuterie de sommeil progressive et mode hors ligne."
+    "summary54": "Mixeur de bruit blanc WebAudio sans fichier audio : 6 pistes synthétisées en direct, préréglages, minuterie de sommeil progressive et mode hors ligne.",
+    "app55": "Feuille d'impression",
+    "summary55": "Sans envoi : mettez en page pièces d’identité et reçus en A4 et 4×6 à l’échelle 1:1 avec filigrane PDF."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1475,7 +1491,9 @@ const messages = {
     "app53": "Abdeck-Lernen",
     "summary53": "Lernzettel offline öffnen und rote Schlüsselbegriffe mit Pastell-Klebeband oder roter Abdeckfolie abfragen.",
     "app54": "Weißes-Rauschen-Mixer",
-    "summary54": "Dateifreier WebAudio-Mixer für weißes Rauschen mit 6 Live-Spuren, Fokus-Presets, sanftem Einschlaf-Timer und vollständiger Offline-Nutzung."
+    "summary54": "Dateifreier WebAudio-Mixer für weißes Rauschen mit 6 Live-Spuren, Fokus-Presets, sanftem Einschlaf-Timer und vollständiger Offline-Nutzung.",
+    "app55": "Druckbogen",
+    "summary55": "Ohne Upload: Ausweise & Belege im Maßstab 1:1 auf A4 und 4×6 mit Wasserzeichen als Druck-PDF."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1639,7 +1657,9 @@ const messages = {
     "app53": "Studio a maschera",
     "summary53": "Carica gli appunti offline e ripassa le parole in rosso con nastri pastello o un filtro rosso stile akashito.",
     "app54": "Mixer di rumore bianco",
-    "summary54": "Mixer di rumore bianco WebAudio senza file audio con 6 tracce dal vivo, preset di concentrazione, timer di spegnimento graduale e uso offline."
+    "summary54": "Mixer di rumore bianco WebAudio senza file audio con 6 tracce dal vivo, preset di concentrazione, timer di spegnimento graduale e uso offline.",
+    "app55": "Foglio di Stampa",
+    "summary55": "Nessun caricamento: impagina documenti e ricevute 1:1 su A4 e 4×6 con filigrana in PDF."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1803,7 +1823,9 @@ const messages = {
     "app53": "Маски для учёбы",
     "summary53": "Загружайте конспекты офлайн и учите красные термины с пастельным скотчем или красным фильтром для запоминания.",
     "app54": "Микшер белого шума",
-    "summary54": "Офлайн-микшер белого шума на WebAudio без аудиофайлов: 6 живых дорожек, пресеты для фокуса, плавный таймер сна и ссылки на миксы."
+    "summary54": "Офлайн-микшер белого шума на WebAudio без аудиофайлов: 6 живых дорожек, пресеты для фокуса, плавный таймер сна и ссылки на миксы.",
+    "app55": "Лист для печати",
+    "summary55": "Без загрузки на сервер: макет документов и чеков 1:1 на A4 и 4×6 с водяным знаком в PDF."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1967,7 +1989,9 @@ const messages = {
     "app53": "Maske Çalışma",
     "summary53": "Ders notu fotoğraflarını çevrimdışı açıp pastel bantlar veya kırmızı bellek filtresiyle anahtar kelimeleri çalışın.",
     "app54": "Beyaz gürültü mikseri",
-    "summary54": "Ses dosyası gerektirmeyen çevrimdışı WebAudio beyaz gürültü mikseri: 6 canlı kanal, odak ön ayarları ve yumuşak uyku zamanlayıcısı."
+    "summary54": "Ses dosyası gerektirmeyen çevrimdışı WebAudio beyaz gürültü mikseri: 6 canlı kanal, odak ön ayarları ve yumuşak uyku zamanlayıcısı.",
+    "app55": "Baskı Sayfası",
+    "summary55": "Yükleme olmadan: kimlik ve fişleri 1:1 A4 ve 4×6 düzenine yerleştirip filigranlı PDF alın."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2131,7 +2155,9 @@ const messages = {
     "app53": "شريط المذاكرة",
     "summary53": "افتح صور الملاحظات دون اتصال وراجع الكلمات الحمراء بأشرطة باستيل أو غشاء أحمر للحفظ السريع.",
     "app54": "مازج الضوضاء البيضاء",
-    "summary54": "مازج ضوضاء بيضاء يعمل بتقنية WebAudio دون ملفات صوتية مع 6 مسارات حية وإعدادات تركيز ومؤقت نوم متدرج ودعم كامل دون اتصال."
+    "summary54": "مازج ضوضاء بيضاء يعمل بتقنية WebAudio دون ملفات صوتية مع 6 مسارات حية وإعدادات تركيز ومؤقت نوم متدرج ودعم كامل دون اتصال.",
+    "app55": "ورقة الطباعة",
+    "summary55": "دون رفع ملفات: رتب الهويات والفواتير بمقياس 1:1 على A4 و4×6 مع علامة مائية وتصدير PDF."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2295,7 +2321,9 @@ const messages = {
     "app53": "मास्क अध्ययन",
     "summary53": "नोट्स की फोटो ऑफ़लाइन खोलें और पेस्टल टेप या लाल फ़िल्टर शीट से लाल अक्षरों वाले मुख्य शब्द दोहराएँ।",
     "app54": "सफ़ेद शोर मिक्सर",
-    "summary54": "बिना ऑडियो फ़ाइल के लाइव WebAudio व्हाइट नॉइज़ मिक्सर: 6 ट्रैक, फ़ोकस प्रीसेट, स्लीप फ़ेड टाइमर और ऑफ़लाइन समर्थन।"
+    "summary54": "बिना ऑडियो फ़ाइल के लाइव WebAudio व्हाइट नॉइज़ मिक्सर: 6 ट्रैक, फ़ोकस प्रीसेट, स्लीप फ़ेड टाइमर और ऑफ़लाइन समर्थन।",
+    "app55": "प्रिंट शीट",
+    "summary55": "बिना अपलोड के: आईडी व रसीदों को 1:1 A4 और 4×6 पर वॉटरमार्क के साथ प्रिंट-रेडी PDF बनाएं।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2459,7 +2487,9 @@ const messages = {
     "app53": "মাস্ক পড়া",
     "summary53": "নোটের ছবি অফলাইনে খুলে প্যাস্টেল টেপ বা লাল ফিল্টার শিট দিয়ে লাল কালির মূল শব্দগুলো অনুশীলন করুন।",
     "app54": "হোয়াইট নয়েজ মিক্সার",
-    "summary54": "অডিও ফাইল ছাড়াই লাইভ WebAudio হোয়াইট নয়েজ মিক্সার: ৬টি ট্র্যাক, ফোকাস প্রিসেট, স্লিপ ফেড टाइমার ও সম্পূর্ণ অফলাইন ব্যবহার।"
+    "summary54": "অডিও ফাইল ছাড়াই লাইভ WebAudio হোয়াইট নয়েজ মিক্সার: ৬টি ট্র্যাক, ফোকাস প্রিসেট, স্লিপ ফেড टाइমার ও সম্পূর্ণ অফলাইন ব্যবহার।",
+    "app55": "প্রিন্ট শিট",
+    "summary55": "আপলোড ছাড়াই: আইডি ও রসিদ 1:1 A4 ও 4×6 শিটে সাজিয়ে ওয়াটারমার্কসহ প্রিন্ট PDF তৈরি করুন।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2623,7 +2653,9 @@ const messages = {
     "app53": "Tutup Hafalan",
     "summary53": "Buka foto catatan secara offline dan hafalkan kata kunci bertinta merah dengan selotip pastel atau filter merah.",
     "app54": "Mixer derau putih",
-    "summary54": "Mixer derau putih WebAudio tanpa file audio dengan 6 trek langsung, preset fokus, timer tidur redup bertahap, dan dukungan offline."
+    "summary54": "Mixer derau putih WebAudio tanpa file audio dengan 6 trek langsung, preset fokus, timer tidur redup bertahap, dan dukungan offline.",
+    "app55": "Lembar Cetak",
+    "summary55": "Tanpa unggah: susun KTP & struk skala 1:1 di A4 dan 4×6 dengan watermark lalu ekspor PDF."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2787,7 +2819,9 @@ const messages = {
     "app53": "Che chữ học bài",
     "summary53": "Mở ảnh ghi chú ngoại tuyến và ôn từ khóa mực đỏ bằng băng dán pastel hoặc tấm lọc đỏ kiểu Nhật.",
     "app54": "Bộ trộn tiếng ồn trắng",
-    "summary54": "Bộ trộn tiếng ồn trắng WebAudio không cần tệp âm thanh với 6 rãnh trực tiếp, cấu hình tập trung, hẹn giờ ngủ mờ dần và dùng ngoại tuyến."
+    "summary54": "Bộ trộn tiếng ồn trắng WebAudio không cần tệp âm thanh với 6 rãnh trực tiếp, cấu hình tập trung, hẹn giờ ngủ mờ dần và dùng ngoại tuyến.",
+    "app55": "Trang In",
+    "summary55": "Không tải lên: xếp giấy tờ và hóa đơn đúng tỷ lệ 1:1 trên A4 & 4×6 kèm dấu mờ và xuất PDF."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2951,7 +2985,9 @@ const messages = {
     "app53": "แผ่นแดงช่วยจำ",
     "summary53": "เปิดรูปเลกเชอร์แบบออฟไลน์ แล้วทบทวนคำสำคัญหมึกแดงด้วยเทปสีพาสเทลหรือแผ่นฟิลเตอร์สีแดงช่วยจำ",
     "app54": "มิกเซอร์ไวท์นอยส์",
-    "summary54": "มิกเซอร์ไวท์นอยส์ WebAudio ไม่ใช้ไฟล์เสียง 6 แทร็กสังเคราะห์สด พร้อมพรีเซ็ตโฟกัสและตัวตั้งเวลานอนแบบค่อย ๆ หรี่เสียง ใช้ออฟไลน์ได้"
+    "summary54": "มิกเซอร์ไวท์นอยส์ WebAudio ไม่ใช้ไฟล์เสียง 6 แทร็กสังเคราะห์สด พร้อมพรีเซ็ตโฟกัสและตัวตั้งเวลานอนแบบค่อย ๆ หรี่เสียง ใช้ออฟไลน์ได้",
+    "app55": "กระดาษจัดพิมพ์",
+    "summary55": "ไม่อัปโหลด: จัดวางบัตรและใบเสร็จขนาดจริง 1:1 บน A4 และ 4×6 พร้อมลายน้ำและส่งออก PDF"
   }
 };
 

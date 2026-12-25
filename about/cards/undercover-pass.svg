@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#13111C"/>
-  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#1C1829" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="3"/>
-  <rect x="96" y="108" width="116" height="116" rx="28" fill="#241F35" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="2"/>
-  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 12s1.5-2.5 3.5-2.5 3.5 2.5 3.5 2.5-1.5 2.5-3.5 2.5S8.5 12 8.5 12Z"/><circle cx="12" cy="12" r="1" fill="#F43F5E"/></g>
-  <text x="248" y="156" fill="#FBBF24" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · PASS-AND-PLAY PARTY GAME</text>
-  <text x="248" y="216" fill="#F8FAFC" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Undercover Pass</text>
-  <text x="96" y="308" fill="#FBBF24" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600">誰是臥底・一機傳玩版</text>
-  <text x="96" y="372" fill="#B8B2CC" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">3-sec setup · Hold to peek, release to hide · 24 bilingual pairs · 9:16 MVP poster</text>
+  <rect width="1200" height="630" fill="#eeeaf6"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#dfd6f0" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#eeeaf6" stroke="#dfd6f0" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#6244a8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 12s1.5-2.5 3.5-2.5 3.5 2.5 3.5 2.5-1.5 2.5-3.5 2.5S8.5 12 8.5 12Z"/><circle cx="12" cy="12" r="1" fill="currentColor"/></g>
+  <text x="248" y="156" fill="#6244a8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · One-phone pass-and-play Undercover party game with hold-to-peek cards, timer, and 9:16 MVP posters.</text>
+  <text x="248" y="216" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Undercover Pass</text>
+  <text x="96" y="308" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">誰是臥底</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">One-phone pass-and-play Undercover party game with hold-to-peek cards, t</text>
   <g transform="translate(96 446)">
-    <rect width="1008" height="72" rx="18" fill="#241F35"/>
-    <text x="28" y="45" fill="#F8FAFC" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+    <rect width="1008" height="72" rx="18" fill="#eeeaf6"/>
+    <text x="28" y="45" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
   </g>
 </svg>

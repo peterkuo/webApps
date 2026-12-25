@@ -1570,6 +1570,38 @@ export const SHOWCASE = {
       keywords: 'EXIF 相框, 膠片相框, 徠卡白框, IG 無縫輪播切片, 4:5 跨頁切圖, 攝影排版工具, 免費免上傳, TaiOne',
       faq: ['上傳的照片會被送到伺服器嗎？', '完全不會。照片解碼、EXIF 讀取、套框切片與 PNG 匯出全程在你的瀏覽器本地完成，預設也不會印出 GPS 座標。']
     }
+  },
+  'print-sheet': {
+    en: {
+      headline: 'Zero-upload 1:1 A4 & 4×6 layout sheet for ID cards, receipts, and passport photos with watermark and PDF export.',
+      problem: [
+        ['Aligning front and back of an ID card or multiple receipts to exact 1:1 A4 size on a phone is frustrating, and free web tools upload sensitive IDs to servers', 'Runs 100% locally in your browser with true millimeter slots (85.6×54 mm) and outputs a 300 DPI print-ready PDF directly'],
+        ['Printing 2-inch passport photos at kiosks costs a lot when you only need a single 4×6 sheet', 'Upload 1 portrait to automatically tile 8 standard 35×45 mm photos onto a 4×6 sheet ready for convenience-store printing']
+      ],
+      highlights: [
+        '4 physical-scale templates: ID Front & Back, ID + Passbook, 4 Receipts, and 4×6 8-up ID Photos',
+        'One-tap diagonal anti-misuse watermark with quick presets and crisp B&W Photocopy mode',
+        'Zero external libraries, zero uploads—photos stay in memory only and clear automatically on reload'
+      ],
+      scenarios: ['Printing front/back ID cards and bankbook covers for insurance, banking, or visa applications', 'Combining 4 expense receipts onto one A4 PDF for reimbursement', 'Tiling 8 standard 2-inch photos on a 4×6 sheet for low-cost convenience-store photo printing'],
+      keywords: 'ID card A4 layout, print ID front and back 1:1, receipt A4 collage PDF, 4x6 passport photo sheet, offline watermark PDF, zero upload ID print, TaiOne',
+      faq: ['Are my ID card or receipt photos uploaded or saved anywhere?', 'Never. All layout, watermarking, and PDF generation run strictly inside your browser memory and vanish as soon as you reload or close the page.']
+    },
+    'zh-TW': {
+      headline: '本機零上傳！證件與收據 1:1 排進 A4／4×6，一鍵加浮水印出超商可印 PDF。',
+      problem: [
+        ['辦保險、開戶或報帳要把身分證正反面與收據排成 A4 1:1 實尺寸，手機超難對齊，又不敢把證件上傳到免費網站', '全程在瀏覽器本機運算、照片絕不上傳，內建精準公釐虛線框，直接輸出 300 DPI 超商可印 PDF'],
+        ['拍大頭照或補印 2 吋照很花錢，自己排 4×6 相紙又常比例跑掉', '放入 1 張大頭照就自動排滿 8 張標準 2 吋（35×45 mm）於 4×6 相紙，去超商 6 元就能印']
+      ],
+      highlights: [
+        '內建 4 組物理實尺寸版型：證件正反、證件＋存摺、收據 4 格、大頭照 4×6（8 張自動拼版）',
+        '一鍵開啟斜紋防盜浮水印（附常用快速晶片）與黑白影印風，超商印黑白更清楚省錢',
+        '零外部相依、零上傳；照片只存記憶體、重整或關頁自動清空，完整支援 18 語系與單檔離線版'
+      ],
+      scenarios: ['辦理開戶、簽證、保險理賠時印製 1:1 身分證正反面與存摺封面', '公司報帳把 2～4 張發票收據拼進同一張 A4 PDF 省列印費', '把大頭照排滿 4×6 相紙拿去 7-11 ibon／全家 FamiPort 省錢列印'],
+      keywords: '證件排版 A4, 身分證正反面列印, 1:1 實尺寸影印, 證件防盜浮水印, 收據拼頁 PDF, 4x6 大頭照排版, 超商列印, 零上傳, TaiOne',
+      faq: ['放入的證件照或收據會上傳到雲端或留在手機快取嗎？', '完全不會！所有排版、浮水印與 PDF 編碼都在本機記憶體完成，重新整理或關閉網頁後照片就會自動清空。']
+    }
   }
 };
 

@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#fff4eb"/>
-  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#fed7aa" stroke-width="3"/>
-  <rect x="96" y="108" width="116" height="116" rx="28" fill="#f97316"/>
-  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></g>
-  <text x="248" y="156" fill="#c2410c" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · 100% LOCAL · NO 20-FILE CAP</text>
-  <text x="248" y="216" fill="#111318" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">BatchPix</text>
-  <text x="96" y="308" fill="#111318" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.9">批次壓縮裁切盒 BatchPix</text>
-  <text x="96" y="372" fill="#4b5563" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Compress, crop, watermark, and ZIP 100+ images locally with zero uploads.</text>
+  <rect width="1200" height="630" fill="#f4eae3"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#ebd8cb" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#f4eae3" stroke="#ebd8cb" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#b44d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></g>
+  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Compress, crop, watermark, and ZIP 100+ images locally with no 20-file limit and zero uploads.</text>
+  <text x="248" y="216" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">BatchPix</text>
+  <text x="96" y="308" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">批次壓縮裁切盒 BatchPix</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Compress, crop, watermark, and ZIP 100+ images locally with no 20-file l</text>
   <g transform="translate(96 446)">
-    <rect width="1008" height="72" rx="18" fill="#fff4eb"/>
-    <text x="28" y="45" fill="#9a3412" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+    <rect width="1008" height="72" rx="18" fill="#f4eae3"/>
+    <text x="28" y="45" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
   </g>
 </svg>
