@@ -1506,6 +1506,38 @@ export const SHOWCASE = {
       keywords: '指尖命運輪盤, 多指抽籤, 誰買單, 喝酒遊戲, 聚會破冰, 隨機分隊, 離線小遊戲, TaiOne',
       faq: ['為什麼最多支援 5 根手指？', 'iPhone 螢幕與 iOS Safari 的硬體上限為 5 點同時觸控。為了跨裝置一致體驗並避免靜默失效，工具會明確標示 5 指上限並在超過時提示。']
     }
+  },
+  'pdf-forge': {
+    en: {
+      headline: 'Zero-upload local PDF workbench — merge, reorder, rotate, extract, number, and watermark PDFs offline (Beta).',
+      problem: [
+        ['Online PDF sites force you to upload sensitive contracts, payslips, and ID scans to unknown servers', 'Powered by self-hosted pdf-lib and PDF.js strictly in browser memory — 0 KB uploaded, works in airplane mode'],
+        ['Free tiers impose strict file caps, pop-up ads, and lossy rasterizing that breaks selectable text', 'Copies imported PDF pages losslessly with vector text & links intact, plus crisp CJK watermark stamps with no huge font downloads']
+      ],
+      highlights: [
+        'Drag cards (or tap ‹ › on mobile) to reorder across multiple PDFs and JPG/PNG/WebP images',
+        'Single-page or batch 90° rotation, Undo safety net (20 steps / Ctrl+Z), and one-click extract of selected pages',
+        'Live rotation-aware page numbers, diagonal ASCII/CJK watermarks, and standalone offline HTML with PDF engines embedded'
+      ],
+      scenarios: ['Combining proposals and quotation annexes before sending to clients', 'Extracting only signed pages or removing internal memo pages locally', 'Bundling receipt photos and ID scans into a watermarked PDF offline'],
+      keywords: 'local pdf merger, offline pdf organizer, zero upload pdf workbench, split pdf extract pages, watermark pdf browser, image to pdf, TaiOne',
+      faq: ['Do my PDFs ever leave my computer or phone?', 'Never. Parsing, thumbnails, reordering, rotation, numbering, watermarking, and PDF export run 100% locally in browser memory.']
+    },
+    'zh-TW': {
+      headline: '100% 本機零上傳 PDF 工作台——無損合併、拖曳重排、旋轉、抽頁拆分、加頁碼與斜向浮水印（Beta）。',
+      problem: [
+        ['線上 PDF 網站需要將合約、薪資單、身分證件等敏感檔案上傳到雲端伺服器', '全程透過本機內建 pdf-lib 與 PDF.js 於瀏覽器記憶體運算，0 KB 上傳、飛航模式照常運作'],
+        ['免費版常有頁數限制、彈窗廣告，或轉成圖片導致文字無法選取', '原 PDF 頁面採向量無損複製保留文字與連結，中文浮水印採高解析透明圖章免下載龐大字型']
+      ],
+      highlights: [
+        '多檔拖曳重排（手機內建 ‹ › 鍵調序），並支援 JPG / PNG / WebP 圖片直接轉 A4 頁',
+        '單頁與批次旋轉 90°、刪除附 20 步復原（Ctrl/⌘+Z），一鍵僅匯出勾選頁拆分',
+        '旋轉感知底端頁碼、即時斜向防盜浮水印，另可下載內嵌雙引擎的離線單檔 HTML'
+      ],
+      scenarios: ['合併提案簡報與報價附件後直接寄送客戶', '抽出特定簽核頁或移除內部備註頁，敏感文件絕不外流', '將報帳收據與證件照片本機轉成含浮水印的 PDF'],
+      keywords: '本機 PDF 合併, 離線 PDF 整理, 零上傳 PDF, PDF 拆分抽頁, PDF 浮水印, PDF 加頁碼, 圖片轉 PDF, TaiOne',
+      faq: ['匯入的 PDF 或圖片會上傳到伺服器嗎？', '完全不會！所有解析、縮圖渲染、重排、旋轉、浮水印與匯出皆在瀏覽器本機記憶體完成。']
+    }
   }
 };
 
