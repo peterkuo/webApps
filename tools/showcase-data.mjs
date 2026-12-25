@@ -3,6 +3,38 @@
 // Any newly added app not listed here automatically falls back to locales.js + category defaults.
 
 export const SHOWCASE = {
+  'pulse-read': {
+    en: {
+      headline: 'Turn your phone camera into a zero-upload optical instrument for flickering digits and fault LEDs.',
+      problem: [
+        ['Freezer, AC, and meter 7-segment screens look broken on camera due to PWM flicker', 'Captures 10 ROI frames in 0.2s, aligns hand-shake via 1D ZNCC, and fuses with Temporal Max/Min without OCR guessing'],
+        ['Recording 30MB videos of blinking fault LEDs just to ask technicians what went wrong is slow and messy', 'Samples 1–3 dual-ring LED probes for 4s, cancels ambient flicker, and outputs a ~50KB square-wave diagnostic PNG']
+      ],
+      highlights: [
+        'Deterministic 1D projection alignment + Temporal Max (LED) / Min (LCD) digit repair',
+        'Dual-ring 32x32px ambient subtraction cancels fluorescent flicker on up to 3 fault LEDs',
+        'Instant 30–80KB PNG diagnostic cards, copyable text summary, and interactive Demo simulator'
+      ],
+      scenarios: ['Reading PWM-flickering freezer, HVAC, or digital meter numbers clearly on camera', 'Capturing multi-flash machine error codes as square-wave cards for LINE troubleshooting', 'Explaining intermittent alarm LED behavior remotely without recording videos'],
+      keywords: 'PulseRead, PWM flicker repair, 7-segment display, fault LED oscilloscope, blink code, diagnostic PNG, offline web app, TaiOne',
+      faq: ['Does PulseRead use AI/OCR or upload camera frames?', 'No. All processing uses deterministic local physics (Temporal Max/Min and dual-ring subtraction). Zero frames leave your device, and no video files are saved.']
+    },
+    'zh-TW': {
+      headline: '真正把手機鏡頭變成零上傳光學儀器：0.2 秒修補 PWM 破字、4 秒免錄影畫出故障燈亮滅方波。',
+      problem: [
+        ['冰櫃、冷氣或電子錶的七段螢幕因 PWM 頻閃，用手機一拍就缺筆破字', '0.2 秒連抓 10 幀極小 ROI，以 1D 投影互相關對齊手震位移，再用 Temporal Max/Min 疊幀補齊，不做易猜錯的 OCR'],
+        ['拍機台故障燈要錄 30MB 影片傳 LINE，師傅還得反覆重看數連閃幾下', '點選 1～3 顆故障燈取樣 4 秒，外環自動扣除日光燈頻閃，秒出 30–80KB 亮滅方波診斷 PNG 圖卡']
+      ],
+      highlights: [
+        '1D 投影 ZNCC 手震對齊＋亮字 LED Max / 暗字 LCD Min 雙極性疊幀修復',
+        '32×32px 雙環背景參考環扣環境光頻閃，自動辨識連閃碼（如連閃 3 下）、頻率與佔空比',
+        '內建免相機即時光學模擬器（Demo），桌機與無實物時也能完整體驗並輸出 50KB 診斷卡'
+      ],
+      scenarios: ['冰櫃、冷氣控制器與儀表板七段螢幕清晰存證', '機台／UPS／家電異常警報燈連閃碼截圖報修傳 LINE', '值班交接免錄影，直接貼上亮滅方波圖卡與文字摘要'],
+      keywords: '機台脈搏與破字修復鏡, PulseRead, PWM 破字, 七段顯示器, 故障燈, 閃燈頻率, 方波, 連閃碼, 離線工具, 免費無廣告, TaiOne',
+      faq: ['會上傳照片或影片到雲端嗎？', '完全不會。所有運算 100% 留在本機瀏覽器進行，不錄影、不進相簿、無外部 API，也可下載 offline.html 離線單檔。']
+    }
+  },
   'parcel-board': {
     en: {
       headline: 'Zero-upload parcel desk check-in with irreversible label mosaic and zero-PII LINE pickup boards.',

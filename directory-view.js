@@ -46,7 +46,7 @@ const directoryGroups = {
   typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
   writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish','sign-local','batch-pix','flash-deck','pdf-forge','film-carousel','mask-study','print-sheet','id-photo-crop','watermark-shield','resume-craft','parcel-board'],
   lights: ['night-light','fill-light','lightbox'],
-  measures: ['find-me','clinometer','sound-meter','booth-caliper'],
+  measures: ['find-me','clinometer','sound-meter','booth-caliper','pulse-read'],
   music: ['tempo','tuner','ear-wordle','sound-nest'],
   twoPlayer: ['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','rock-paper-scissors','amazons','checkers','dark-chess','go-19x19','go-19x19-master','liars-dice','mancala','quoridor','shogi'],
   fun: ['dice','drinks','lucky-top','same-frame','stage-draw','chroma-daily','sync-check','undercover-pass','finger-roulette','big-two','personal-color','word-guess-daily','pick-red','chinese-poker','texas-holdem','sudoku-zen'],
