@@ -1282,6 +1282,38 @@ export const SHOWCASE = {
       keywords: '每日調色遊戲, 色感測試, 色彩記憶挑戰, CIEDE2000, 色差 ΔE, 色票海報, TaiOne',
       faq: ['完成每日 5 題後重整頁面會不會不見？', '不會！當日戰績只會保存在你自己的瀏覽器本機儲存空間，不上傳任何伺服器，也能隨時重新挑戰或切換練習模式。']
     }
+  },
+  'snap-polish': {
+    en: {
+      headline: 'Zero-server screenshot beautifier with irreversible pixel-level redaction and EXIF stripping (Beta).',
+      problem: [
+        ['Overlay blur tools leave original pixels or metadata recoverable', 'Overwrites Canvas pixels destructively via block-averaged mosaic and multi-pass downsample blur, stripping EXIF/GPS locally'],
+        ['Cloud screenshot editors require logins, uploads, or paid watermarks', 'Instant 3-second workflow with Ctrl+V paste, Ctrl+C PNG copy, zero uploads, zero ads, and offline single-file support']
+      ],
+      highlights: [
+        'True irreversible pixel mosaic and frosted blur plus red callout boxes and auto-numbering ① ② ③ step badges',
+        '8 curated backgrounds (including true alpha transparency), padding/radius/shadow sliders, and optional macOS window chrome',
+        'Built-in SaaS confidential demo image so you can test redacting and copying a crisp PNG immediately'
+      ],
+      scenarios: ['Redacting API keys, emails, and billing info before posting to Slack, Notion, or X', 'Framing technical documentation and changelog screenshots with numbered steps', 'Stripping camera EXIF and GPS coordinates privately inside your browser'],
+      keywords: 'screenshot beautifier, pixel redaction, mosaic blur, strip exif online, macos frame, offline screenshot editor, TaiOne',
+      faq: ['Are my screenshots uploaded to any server?', 'No. All image loading, EXIF stripping, pixel redaction, and PNG export run 100% locally inside your browser.']
+    },
+    'zh-TW': {
+      headline: '零伺服器、3 秒上手的截圖美化與防還原真像素打碼工作站，自動剝離 EXIF/GPS（Beta）。',
+      problem: [
+        ['一般遮罩或 CSS 模糊打碼容易被還原，甚至洩漏原圖中繼資料', '採 Canvas 區塊均值馬賽克與雙次降採樣模糊直接覆寫底層像素，匯入匯出皆自動剝離 EXIF / GPS'],
+        ['線上截圖美化工具常要求登入、上傳雲端或強制加浮水印', '開箱即用支援 Ctrl+V 貼上、Ctrl+C 複製 PNG，全程本機處理、零廣告且可下載離線單檔']
+      ],
+      highlights: [
+        '防還原真像素馬賽克與毛玻璃模糊，搭配聚光紅框與 ① ② ③ 自動遞增步驟徽章，誤刪可一鍵復原',
+        '8 組精選漸層背景（含真正 Alpha 透明 PNG）、留白／圓角／陰影滑桿與可編輯 macOS 視窗標題列',
+        '內建虛構 SaaS 機密範例圖，打開網頁不用找圖就能立即體驗塗碼美化閉環'
+      ],
+      scenarios: ['貼到 Slack、Notion、GitHub 或社群前快速塗掉 API Key、信箱與帳單資料', '製作教學文章與產品更新截圖，加上 ① ② ③ 步驟徽章與極光外框', '在本機端安全剝離照片與截圖的 EXIF / GPS 定位資訊'],
+      keywords: '截圖美化, 防還原打碼, 馬賽克工具, 模糊打碼, EXIF 清除, macOS 外框, 離線截圖工具, TaiOne',
+      faq: ['截圖會被上傳到任何伺服器嗎？', '完全不會！載入、EXIF 淨化、真像素打碼與 PNG 匯出皆 100% 在你的瀏覽器本機完成，也不會存進 localStorage。']
+    }
   }
 };
 
