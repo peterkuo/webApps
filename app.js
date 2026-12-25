@@ -84,6 +84,7 @@ const searchTerms = {
   "fire-planner": "財務自由 蒙地卡羅 退休 提領率 4%法則 股災 順序風險 實質購買力 通膨 財務規劃 财务自由 蒙特卡洛 退休 提领率 通胀 fire planner projectionlab monte carlo retirement swr 4 percent rule coast lean fat fire sequence of returns ファイア モンテカルロ 資産運用 은퇴 몬테카를로",
   "texas-holdem": "德州撲克 德撲 德州扑克 撲克牌 撲克 邊池 短牌 無限注 底池限注 勝率 底池賠率 翻牌 轉牌 河牌 單挑 離線 texas holdem poker no limit pot limit short deck 6+ side pot equity pot odds heads up mental poker sra offline free テキサスホールデム 텍사스 홀덤 póker pôquer холдем",
   "cycle-private": "經期 月經 生理期 排卵 易孕期 私密 日曆 備份 加密 PIN 提醒 经期 月经 排卵 易孕 私密 日历 零云端 零雲端 period cycle ovulation fertility calendar private zero cloud offline encrypted json backup ics reminder pin lock 生理日 カレンダー 排卵 妊活 생리 캘린더 배란",
+  "sudoku-zen": "數獨 純淨數獨 邏輯教練 筆記 候選數 唯一解 悔棋 護眼 大字 長輩 零廣告 離線 数独 纯净数独 逻辑教练 笔记 唯一解 悔棋 护眼 大字 零广告 离线 sudoku zen logic coach pencil marks notes unique solution undo high contrast dark mode ad-free offline 数独 ナンプレ 스도쿠 سودوكو सुडोकू",
   "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
 

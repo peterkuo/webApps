@@ -205,7 +205,9 @@ const messages = {
     "app74": "Texas Hold'em",
     "summary74": "2–6 player Texas Hold’em (NL/FL/PL/Short Deck 6+) with exact side pots, Lv.1–6 AI, live equity eval, 10 puzzles, and zero-trust Mental Poker P2P.",
     "app75": "Cycle Private",
-    "summary75": "100% local, zero-cloud private period and ovulation calendar with encrypted JSON backup, .ics reminders, and optional PIN lock."
+    "summary75": "100% local, zero-cloud private period and ovulation calendar with encrypted JSON backup, .ics reminders, and optional PIN lock.",
+    "app76": "Sudoku Zen",
+    "summary76": "Ad-free offline Sudoku with large high-contrast digits, pencil marks, unlimited undo, and a step-by-step human logic coach."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -411,7 +413,9 @@ const messages = {
     "app74": "德州撲克",
     "summary74": "2–6 人德州撲克（無限注／限注／底池限注／短牌 6+），精準邊池、Lv.1–6 AI、即時勝率評估、10 題經典決策與 Mental Poker 加密 P2P。",
     "app75": "私密經期日曆",
-    "summary75": "100% 本機零雲端私密經期日曆，推算下次經期、排卵與易孕期，內建加密 JSON 備份、.ics 行事曆提醒與選用 PIN 鎖。"
+    "summary75": "100% 本機零雲端私密經期日曆，推算下次經期、排卵與易孕期，內建加密 JSON 備份、.ics 行事曆提醒與選用 PIN 鎖。",
+    "app76": "純淨數獨",
+    "summary76": "零廣告離線純淨數獨，支援護眼大字、雙筆記模式、無限悔棋、唯一解生成與兩段式人類邏輯提示教練。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -617,7 +621,9 @@ const messages = {
     "app74": "德州扑克",
     "summary74": "2–6 人德州扑克（无限注／限注／底池限注／短牌 6+），精准边池、Lv.1–6 AI、实时胜率评估、10 题经典决策与 Mental Poker 加密 P2P。",
     "app75": "私密经期日历",
-    "summary75": "100% 本地零云端私密经期日历，推算下次经期、排卵与易孕期，内置加密 JSON 备份、.ics 日历提醒与可选 PIN 锁。"
+    "summary75": "100% 本地零云端私密经期日历，推算下次经期、排卵与易孕期，内置加密 JSON 备份、.ics 日历提醒与可选 PIN 锁。",
+    "app76": "纯净数独",
+    "summary76": "零广告离线纯净数独，支持护眼大字、双笔记模式、无限悔棋、唯一解生成与两段式人类逻辑提示教练。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -823,7 +829,9 @@ const messages = {
     "app74": "テキサスホールデム",
     "summary74": "2〜6人テキサスホールデム（NL/FL/PL/ショートデック6+）。サイドポット精算、Lv.1–6 AI、勝率評価、10問パズル、Mental Poker P2P対応。",
     "app75": "プライベート生理日カレンダー",
-    "summary75": "100%端末内・クラウド不要のプライベート生理日カレンダー。暗号化JSONバックアップ、.ics通知、PINロック対応。"
+    "summary75": "100%端末内・クラウド不要のプライベート生理日カレンダー。暗号化JSONバックアップ、.ics通知、PINロック対応。",
+    "app76": "数独 Zen",
+    "summary76": "広告なしのオフライン数独。大きく見やすい数字、メモ、無制限の取り消し、一意解生成、段階的な論理コーチを搭載。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1029,7 +1037,9 @@ const messages = {
     "app74": "텍사스 홀덤",
     "summary74": "2–6인 텍사스 홀덤(NL/FL/PL/숏덱 6+). 정확한 사이드 팟, Lv.1–6 AI, 실시간 에퀴티 평가, 10개 퍼즐, Mental Poker P2P 지원.",
     "app75": "프라이빗 생리 캘린더",
-    "summary75": "100% 기기 내 저장·무클라우드 생리 캘린더. 암호화 JSON 백업, .ics 알림, 선택형 PIN 잠금 지원."
+    "summary75": "100% 기기 내 저장·무클라우드 생리 캘린더. 암호화 JSON 백업, .ics 알림, 선택형 PIN 잠금 지원.",
+    "app76": "스도쿠 젠",
+    "summary76": "광고 없는 오프라인 스도쿠. 크고 선명한 숫자, 메모, 무제한 실행 취소, 유일해 생성, 단계별 논리 코치를 제공합니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1235,7 +1245,9 @@ const messages = {
     "app74": "Texas Hold'em (Póker)",
     "summary74": "Texas Hold’em de 2–6 jugadores (NL/FL/PL/Short Deck 6+) con botes secundarios exactos, IA Lv.1–6, evaluación de equity, 10 retos y P2P Mental Poker.",
     "app75": "Calendario Menstrual Privado",
-    "summary75": "Calendario menstrual y de ovulación 100% local y sin nube con copia JSON cifrada, recordatorios .ics y PIN opcional."
+    "summary75": "Calendario menstrual y de ovulación 100% local y sin nube con copia JSON cifrada, recordatorios .ics y PIN opcional.",
+    "app76": "Sudoku Zen",
+    "summary76": "Sudoku sin anuncios y sin conexión con dígitos grandes de alto contraste, notas, deshacer ilimitado y un entrenador de lógica paso a paso."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1441,7 +1453,9 @@ const messages = {
     "app74": "Texas Hold'em (Pôquer)",
     "summary74": "Texas Hold’em para 2–6 jogadores (NL/FL/PL/Short Deck 6+) com side pots exatos, IA Lv.1–6, avaliação de equity, 10 desafios e P2P Mental Poker.",
     "app75": "Calendário Menstrual Privado",
-    "summary75": "Calendário menstrual e de ovulação 100% local e sem nuvem com backup JSON criptografado, lembretes .ics e PIN opcional."
+    "summary75": "Calendário menstrual e de ovulação 100% local e sem nuvem com backup JSON criptografado, lembretes .ics e PIN opcional.",
+    "app76": "Sudoku Zen",
+    "summary76": "Sudoku sem anúncios e offline com dígitos grandes de alto contraste, notas, desfazer ilimitado e um treinador de lógica passo a passo."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1647,7 +1661,9 @@ const messages = {
     "app74": "Texas Hold'em (Poker)",
     "summary74": "Texas Hold’em 2–6 joueurs (NL/FL/PL/Short Deck 6+) avec pots secondaires exacts, IA Lv.1–6, évaluation d’équité, 10 défis et P2P Mental Poker.",
     "app75": "Calendrier Menstruel Privé",
-    "summary75": "Calendrier menstruel et d’ovulation 100 % local sans cloud avec sauvegarde JSON chiffrée, rappels .ics et code PIN optionnel."
+    "summary75": "Calendrier menstruel et d’ovulation 100 % local sans cloud avec sauvegarde JSON chiffrée, rappels .ics et code PIN optionnel.",
+    "app76": "Sudoku Zen",
+    "summary76": "Sudoku sans publicité et hors ligne avec grands chiffres contrastés, notes, annulation illimitée et coach logique étape par étape."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1853,7 +1869,9 @@ const messages = {
     "app74": "Texas Hold'em Poker",
     "summary74": "Texas Hold’em für 2–6 Spieler (NL/FL/PL/Short Deck 6+) mit exakten Side Pots, KI Lv.1–6, Equity-Analyse, 10 Rätseln und Mental Poker P2P.",
     "app75": "Privater Zykluskalender",
-    "summary75": "100 % lokaler Perioden- und Eisprungkalender ohne Cloud mit verschlüsseltem JSON-Backup, .ics-Erinnerungen und optionaler PIN."
+    "summary75": "100 % lokaler Perioden- und Eisprungkalender ohne Cloud mit verschlüsseltem JSON-Backup, .ics-Erinnerungen und optionaler PIN.",
+    "app76": "Sudoku Zen",
+    "summary76": "Werbefreies Offline-Sudoku mit großen kontrastreichen Ziffern, Notizen, unbegrenztem Rückgängig und schrittweisem Logik-Coach."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2059,7 +2077,9 @@ const messages = {
     "app74": "Texas Hold'em Poker",
     "summary74": "Texas Hold’em 2–6 giocatori (NL/FL/PL/Short Deck 6+) con side pot esatti, IA Lv.1–6, valutazione equity, 10 quiz e P2P Mental Poker.",
     "app75": "Calendario Mestruale Privato",
-    "summary75": "Calendario mestruale e dell’ovulazione 100% locale senza cloud con backup JSON cifrato, promemoria .ics e PIN opzionale."
+    "summary75": "Calendario mestruale e dell’ovulazione 100% locale senza cloud con backup JSON cifrato, promemoria .ics e PIN opzionale.",
+    "app76": "Sudoku Zen",
+    "summary76": "Sudoku senza pubblicità e offline con cifre grandi ad alto contrasto, note, annullamento illimitato e coach logico passo dopo passo."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2265,7 +2285,9 @@ const messages = {
     "app74": "Техасский холдем",
     "summary74": "Техасский холдем 2–6 игроков (NL/FL/PL/Short Deck 6+): точные побочные банки, ИИ Lv.1–6, оценка эквити, 10 задач и Mental Poker P2P.",
     "app75": "Приватный календарь цикла",
-    "summary75": "Полностью локальный календарь цикла и овуляции без облака с шифрованным JSON-бэкапом, .ics-напоминаниями и PIN."
+    "summary75": "Полностью локальный календарь цикла и овуляции без облака с шифрованным JSON-бэкапом, .ics-напоминаниями и PIN.",
+    "app76": "Судоку Дзен",
+    "summary76": "Судоку без рекламы и офлайн: крупные контрастные цифры, заметки, безлимитная отмена и пошаговый логический тренер."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2471,7 +2493,9 @@ const messages = {
     "app74": "Texas Hold'em Poker",
     "summary74": "2–6 oyunculu Texas Hold’em (NL/FL/PL/Short Deck 6+): kesin yan potlar, YZ Lv.1–6, equity analizi, 10 bulmaca ve Mental Poker P2P.",
     "app75": "Özel Regl Takvimi",
-    "summary75": "Şifreli JSON yedekleme, .ics hatırlatıcılar ve isteğe bağlı PIN kilidi sunan %100 yerel, bulutsuz regl takvimi."
+    "summary75": "Şifreli JSON yedekleme, .ics hatırlatıcılar ve isteğe bağlı PIN kilidi sunan %100 yerel, bulutsuz regl takvimi.",
+    "app76": "Sudoku Zen",
+    "summary76": "Reklamsız çevrimdışı Sudoku: büyük yüksek kontrastlı rakamlar, notlar, sınırsız geri alma ve adım adım mantık koçu."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2677,7 +2701,9 @@ const messages = {
     "app74": "تكساس هولدم",
     "summary74": "تكساس هولدم لـ 2–6 لاعبين (NL/FL/PL/Short Deck 6+) مع حساب دقيق للأوعية الجانبية وذكاء اصطناعي Lv.1–6 وتقييم احتمالات الفوز وP2P مشفّر.",
     "app75": "تقويم الدورة الخاص",
-    "summary75": "تقويم خاص للدورة والإباضة محلي 100% بدون سحابة مع نسخ احتياطي مشفّر JSON وتذكيرات .ics وقفل PIN اختياري."
+    "summary75": "تقويم خاص للدورة والإباضة محلي 100% بدون سحابة مع نسخ احتياطي مشفّر JSON وتذكيرات .ics وقفل PIN اختياري.",
+    "app76": "سودوكو زن",
+    "summary76": "سودوكو دون إعلانات ودون اتصال مع أرقام كبيرة واضحة وملاحظات وتراجع غير محدود ومدرب منطقي خطوة بخطوة."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2883,7 +2909,9 @@ const messages = {
     "app74": "टेक्सास होल्डम",
     "summary74": "2–6 खिलाड़ी टेक्सास होल्डम (NL/FL/PL/Short Deck 6+): सटीक साइड पॉट, Lv.1–6 AI, लाइव इक्विटी मूल्यांकन, 10 पहेलियाँ और Mental Poker P2P।",
     "app75": "निजी पीरियड कैलेंडर",
-    "summary75": "एन्क्रिप्टेड JSON बैकअप, .ics रिमाइंडर और वैकल्पिक PIN लॉक के साथ 100% स्थानीय, बिना क्लाउड का निजी पीरियड कैलेंडर।"
+    "summary75": "एन्क्रिप्टेड JSON बैकअप, .ics रिमाइंडर और वैकल्पिक PIN लॉक के साथ 100% स्थानीय, बिना क्लाउड का निजी पीरियड कैलेंडर।",
+    "app76": "सुडोकू ज़ेन",
+    "summary76": "बिना विज्ञापन ऑफ़लाइन सुडोकू: बड़े स्पष्ट अंक, पेंसिल नोट्स, असीमित पूर्ववत और चरण-दर-चरण लॉजिक कोच।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3089,7 +3117,9 @@ const messages = {
     "app74": "টেক্সাস হোল্ডেম",
     "summary74": "২–৬ জন টেক্সাস হোল্ডেম (NL/FL/PL/Short Deck 6+): সঠিক সাইড পট, Lv.1–6 AI, লাইভ ইক্যুইটি মূল্যায়ন, ১০টি ধাঁধা ও Mental Poker P2P।",
     "app75": "ব্যক্তিগত পিরিয়ড ক্যালেন্ডার",
-    "summary75": "এনক্রিপ্টেড JSON ব্যাকআপ, .ics রিমাইন্ডার ও ঐচ্ছিক PIN লকসহ ১০০% স্থানীয়, ক্লাউডমুক্ত ব্যক্তিগত পিরিয়ড ক্যালেন্ডার।"
+    "summary75": "এনক্রিপ্টেড JSON ব্যাকআপ, .ics রিমাইন্ডার ও ঐচ্ছিক PIN লকসহ ১০০% স্থানীয়, ক্লাউডমুক্ত ব্যক্তিগত পিরিয়ড ক্যালেন্ডার।",
+    "app76": "সুডোকু জেন",
+    "summary76": "বিজ্ঞাপনমুক্ত অফলাইন সুডোকু: বড় স্পষ্ট সংখ্যা, নোট, সীমাহীন পূর্বাবস্থা এবং ধাপে ধাপে লজিক কোচ।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3295,7 +3325,9 @@ const messages = {
     "app74": "Texas Hold'em Poker",
     "summary74": "Texas Hold’em 2–6 pemain (NL/FL/PL/Short Deck 6+) dengan side pot akurat, AI Lv.1–6, evaluasi equity, 10 teka-teki, dan P2P Mental Poker.",
     "app75": "Kalender Haid Privat",
-    "summary75": "Kalender haid dan ovulasi 100% lokal tanpa cloud dengan cadangan JSON terenkripsi, pengingat .ics, dan kunci PIN opsional."
+    "summary75": "Kalender haid dan ovulasi 100% lokal tanpa cloud dengan cadangan JSON terenkripsi, pengingat .ics, dan kunci PIN opsional.",
+    "app76": "Sudoku Zen",
+    "summary76": "Sudoku bebas iklan dan offline dengan angka besar kontras tinggi, catatan, undo tanpa batas, dan pelatih logika bertahap."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3501,7 +3533,9 @@ const messages = {
     "app74": "Texas Hold'em (Xì Tố)",
     "summary74": "Texas Hold’em 2–6 người chơi (NL/FL/PL/Short Deck 6+) với side pot chính xác, AI Lv.1–6, đánh giá equity, 10 bài tập và P2P Mental Poker.",
     "app75": "Lịch Kinh Nguyệt Riêng Tư",
-    "summary75": "Lịch kinh nguyệt và rụng trứng cục bộ 100% không đám mây với sao lưu JSON mã hóa, nhắc .ics và khóa PIN tùy chọn."
+    "summary75": "Lịch kinh nguyệt và rụng trứng cục bộ 100% không đám mây với sao lưu JSON mã hóa, nhắc .ics và khóa PIN tùy chọn.",
+    "app76": "Sudoku Zen",
+    "summary76": "Sudoku ngoại tuyến không quảng cáo với chữ số lớn tương phản cao, ghi chú, hoàn tác không giới hạn và huấn luyện viên logic từng bước."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3707,7 +3741,9 @@ const messages = {
     "app74": "เท็กซัส โฮลเอ็ม",
     "summary74": "เท็กซัส โฮลเอ็ม 2–6 ผู้เล่น (NL/FL/PL/Short Deck 6+) คำนวณไซด์พอตแม่นยำ AI Lv.1–6 ประเมินโอกาสชนะ โจทย์ 10 ข้อ และ Mental Poker P2P",
     "app75": "ปฏิทินรอบเดือนส่วนตัว",
-    "summary75": "ปฏิทินรอบเดือนและวันตกไข่แบบเก็บในเครื่อง 100% ไม่พึ่งคลาวด์ พร้อมสำรองข้อมูล JSON เข้ารหัส แจ้งเตือน .ics และล็อก PIN"
+    "summary75": "ปฏิทินรอบเดือนและวันตกไข่แบบเก็บในเครื่อง 100% ไม่พึ่งคลาวด์ พร้อมสำรองข้อมูล JSON เข้ารหัส แจ้งเตือน .ics และล็อก PIN",
+    "app76": "ซูโดกุ เซน",
+    "summary76": "ซูโดกุออฟไลน์ไร้โฆษณา ตัวเลขใหญ่คมชัด จดตัวเลือก ย้อนกลับไม่จำกัด และโค้ชตรรกะสอนทีละขั้น"
   }
 };
 

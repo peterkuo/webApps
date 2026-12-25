@@ -1699,6 +1699,38 @@ export const SHOWCASE = {
       keywords: '德州撲克, 免費德州撲克, 短牌 6+, 邊池計算, 底池賠率, Mental Poker 加密, 離線撲克 HTML, TaiOne',
       faq: ['這款德州撲克涉及真錢或儲值嗎？', '完全不會。所有籌碼皆為純虛擬計分，歸零可一鍵免費補充，無廣告、無儲值、無兌換或任何賭博導流。']
     }
+  },
+  'sudoku-zen': {
+    en: {
+      headline: 'Ad-free, offline Sudoku with large high-contrast digits and a gentle human logic coach.',
+      problem: [
+        ['Sudoku apps interrupt every puzzle with video ads and energy limits', 'Zero ads, zero stamina caps, and opens into a ready puzzle in under a second'],
+        ['Hint buttons bluntly spoil the answer instead of teaching the pattern', 'A 2-step Logic Coach highlights where to look first, then explains why before offering to apply it']
+      ],
+      highlights: [
+        'Guaranteed unique-solution puzzles across Easy, Medium, Hard, and Expert generated locally',
+        'Two-step Logic Coach teaching Hidden Singles, Naked Singles, Pointing Pairs, and Naked Pairs',
+        'Warm paper light mode, night-ink dark mode, extra-large digit option, pencil marks, unlimited undo, and link sharing'
+      ],
+      scenarios: ['Daily calm brain training with zero ads', 'Comfortable large-digit play for seniors and low-glare reading', 'Learning real human Sudoku deduction techniques step by step'],
+      keywords: 'ad-free sudoku, offline sudoku, sudoku logic coach, large print sudoku, pencil marks, unique solution sudoku, TaiOne',
+      faq: ['Does the hint button just give away the number?', 'No. Tap Hint once to highlight the target region and blocking clues. Tap Explain why to read the logical deduction—only tap Apply hint if you want it filled in.']
+    },
+    'zh-TW': {
+      headline: '零廣告、離線可用的護眼純淨數獨，內建兩段式人類邏輯提示教練。',
+      problem: [
+        ['多數數獨 App 滿屏廣告、還有體力限制打斷思考', '零廣告、無體力上限，打開 1 秒直接開玩已驗證唯一解的題目'],
+        ['一般提示按鈕直接掀出答案，沒學到推理技巧', '兩段式邏輯教練先指出觀察宮格與阻擋線索，再白話講解原因，最後才讓你選擇是否套用']
+      ],
+      highlights: [
+        '純前端保證唯一解，支援簡單／中等／困難／專家四種難度與 180° 對稱盤面',
+        '內建人類邏輯教練：優先引導宮內排除、行列排除、唯一餘數、指向數對與顯性數對',
+        '護眼紙感與夜間深墨雙主題、長輩特大字級、雙筆記模式、無限悔棋、錯誤提醒開關與題目連結分享'
+      ],
+      scenarios: ['通勤或睡前零打擾靜心解題', '長輩或需要高對比大字閱讀的玩家', '想真正學會數獨推理技巧的新手與進階玩家'],
+      keywords: '無廣告數獨, 離線數獨, 純淨數獨, 數獨邏輯提示, 大字數獨, 護眼數獨, 候選數筆記, TaiOne',
+      faq: ['按「提示」會不會直接破梗答案？', '不會！第 1 步只高亮觀察區域與阻擋線索；再按「說明原因」才用白話解釋推理並顯示數字，確定要填入時再按「套用提示」即可（隨時可悔棋）。']
+    }
   }
 };
 
