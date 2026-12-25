@@ -193,7 +193,9 @@ const messages = {
     "app68": "Resume Craft",
     "summary68": "Clean, zero-watermark A4 ATS resume builder with 3 templates, drag-and-drop sorting, instant PDF print, and JSON backup.",
     "app69": "Word Guess Daily",
-    "summary69": "Ad-free 5-letter English word guessing game with Daily puzzle, unlimited Practice, colorblind mode, streak curve, and spoiler-free emoji sharing."
+    "summary69": "Ad-free 5-letter English word guessing game with Daily puzzle, unlimited Practice, colorblind mode, streak curve, and spoiler-free emoji sharing.",
+    "app70": "Pick Red",
+    "summary70": "2–4 player Pick Red with live 52-card tracker, Bayesian Lv.1–6 AI, evaluation, rule variants, 10 puzzles, and Mental Poker P2P."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -387,7 +389,9 @@ const messages = {
     "app68": "履歷工坊",
     "summary68": "零浮水印純淨 A4 ATS 履歷產生器：3 套高質感模板、拖曳排序、即時單頁預覽、一鍵輸出 PDF 與 JSON 備份。",
     "app69": "每日五字猜詞",
-    "summary69": "零廣告經典 5 字母英文猜詞，支援全球同題每日挑戰、無限練習、色盲高對比模式、連勝曲線與不劇透 Emoji 戰績分享。"
+    "summary69": "零廣告經典 5 字母英文猜詞，支援全球同題每日挑戰、無限練習、色盲高對比模式、連勝曲線與不劇透 Emoji 戰績分享。",
+    "app70": "撿紅點",
+    "summary70": "2–4 人撿紅點：52 張記牌矩陣、貝氏 Lv.1–6 AI、即時評估、變體規則、10 道殘局、逐張解密加密 P2P 連線與離線單檔。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -581,7 +585,9 @@ const messages = {
     "app68": "简历工坊",
     "summary68": "零水印纯净 A4 ATS 简历生成器：3 套高质感模板、拖拽排序、实时单页预览、一键导出 PDF 与 JSON 备份。",
     "app69": "每日五字猜词",
-    "summary69": "零广告经典 5 字母英文猜词，支持每日全球同题、无限练习、色盲高对比模式、连胜曲线与不剧透表情战绩分享。"
+    "summary69": "零广告经典 5 字母英文猜词，支持每日全球同题、无限练习、色盲高对比模式、连胜曲线与不剧透表情战绩分享。",
+    "app70": "捡红点",
+    "summary70": "2–4 人捡红点：52 张记牌矩阵、贝叶斯 Lv.1–6 AI、实时评估、变体规则、10 道残局、逐张解密加密 P2P 联机与离线单文件。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -775,7 +781,9 @@ const messages = {
     "app68": "履歴書メーカー",
     "summary68": "透かしなし・完全オフラインの A4 ATS 履歴書メーカー。3 テンプレート、並び替え、PDF 出力、JSON バックアップ対応。",
     "app69": "毎日5文字クイズ",
-    "summary69": "広告なしの5文字英単語クイズ。毎日の共通問題、無制限練習、色覚配慮モード、連勝グラフ、ネタバレなし共有に対応。"
+    "summary69": "広告なしの5文字英単語クイズ。毎日の共通問題、無制限練習、色覚配慮モード、連勝グラフ、ネタバレなし共有に対応。",
+    "app70": "赤点拾い",
+    "summary70": "2〜4人用赤点拾い：52枚記牌マトリクス、Lv.1–6 AI、リアルタイム評価、10問の詰み問題、Mental Poker P2P 対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -969,7 +977,9 @@ const messages = {
     "app68": "이력서 만들기",
     "summary68": "워터마크 없는 오프라인 A4 ATS 이력서 생성기. 3가지 템플릿, 순서 변경, PDF 저장, JSON 백업을 지원합니다.",
     "app69": "매일 5글자 퀴즈",
-    "summary69": "광고 없는 5글자 영단어 퀴즈. 매일 공통 문제, 무제한 연습, 고대비 색각 모드, 연승 그래프, 스포일러 없는 공유 지원."
+    "summary69": "광고 없는 5글자 영단어 퀴즈. 매일 공통 문제, 무제한 연습, 고대비 색각 모드, 연승 그래프, 스포일러 없는 공유 지원.",
+    "app70": "픽 레드",
+    "summary70": "2~4인 픽 레드: 52장 카드 추적, 베이지안 Lv.1–6 AI, 실시간 평가, 10개 퍼즐 및 Mental Poker P2P 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1163,7 +1173,9 @@ const messages = {
     "app68": "Creador de CV",
     "summary68": "Creador de CV A4 compatible con ATS, sin marca de agua ni registro: 3 plantillas, ordenamiento, PDF y respaldo JSON.",
     "app69": "Palabra Diaria",
-    "summary69": "Juego de adivinar palabras de 5 letras sin anuncios, con reto diario, práctica ilimitada, modo daltónico, racha y resultados sin spoilers."
+    "summary69": "Juego de adivinar palabras de 5 letras sin anuncios, con reto diario, práctica ilimitada, modo daltónico, racha y resultados sin spoilers.",
+    "app70": "Recoger Rojos",
+    "summary70": "Recoger Rojos para 2–4 jugadores con matriz de 52 cartas, IA Lv.1–6, evaluación, 10 puzles y P2P cifrado Mental Poker."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1357,7 +1369,9 @@ const messages = {
     "app68": "Criador de Currículo",
     "summary68": "Criador de currículo A4 compatível com ATS, sem marca d’água: 3 modelos, reordenação, exportação PDF e backup JSON.",
     "app69": "Palavra Diária",
-    "summary69": "Jogo de palavras de 5 letras sem anúncios, com desafio diário, prática ilimitada, modo daltônico, gráfico de sequência e compartilhamento sem spoilers."
+    "summary69": "Jogo de palavras de 5 letras sem anúncios, com desafio diário, prática ilimitada, modo daltônico, gráfico de sequência e compartilhamento sem spoilers.",
+    "app70": "Pegar Vermelhos",
+    "summary70": "Pegar Vermelhos para 2–4 jogadores com rastreio de 52 cartas, IA Lv.1–6, avaliação, 10 desafios e P2P Mental Poker."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1551,7 +1565,9 @@ const messages = {
     "app68": "Créateur de CV",
     "summary68": "Créateur de CV A4 compatible ATS sans filigrane : 3 modèles, réorganisation, export PDF instantané et sauvegarde JSON.",
     "app69": "Mot du Jour",
-    "summary69": "Jeu de mots de 5 lettres sans publicité avec défi quotidien, entraînement illimité, mode daltonien, courbe de série et partage sans spoiler."
+    "summary69": "Jeu de mots de 5 lettres sans publicité avec défi quotidien, entraînement illimité, mode daltonien, courbe de série et partage sans spoiler.",
+    "app70": "Pick Red (Cartes Rouges)",
+    "summary70": "Pick Red (2–4 joueurs) avec suivi des 52 cartes, IA Lv.1–6, évaluation, 10 défis et P2P chiffré Mental Poker."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1745,7 +1761,9 @@ const messages = {
     "app68": "Lebenslauf-Editor",
     "summary68": "ATS-freundlicher A4-Lebenslauf-Editor ohne Wasserzeichen: 3 Vorlagen, Sortierung, PDF-Druck und JSON-Backup.",
     "app69": "Wort des Tages",
-    "summary69": "Werbefreies 5-Buchstaben-Wortratespiel mit Tagesrätsel, unbegrenztem Üben, Farbenblind-Modus, Serienkurve und spoilerfreiem Teilen."
+    "summary69": "Werbefreies 5-Buchstaben-Wortratespiel mit Tagesrätsel, unbegrenztem Üben, Farbenblind-Modus, Serienkurve und spoilerfreiem Teilen.",
+    "app70": "Rot Sammeln",
+    "summary70": "Rot Sammeln für 2–4 Spieler mit 52-Karten-Matrix, KI Lv.1–6, Bewertung, 10 Rätseln und Mental-Poker-P2P."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1939,7 +1957,9 @@ const messages = {
     "app68": "Creatore di CV",
     "summary68": "Creatore di CV A4 compatibile ATS senza filigrana: 3 modelli, riordino, esportazione PDF e backup JSON.",
     "app69": "Parola del Giorno",
-    "summary69": "Gioco di parole da 5 lettere senza pubblicità con sfida quotidiana, pratica illimitata, modalità daltonici, grafico delle serie e condivisione senza spoiler."
+    "summary69": "Gioco di parole da 5 lettere senza pubblicità con sfida quotidiana, pratica illimitata, modalità daltonici, grafico delle serie e condivisione senza spoiler.",
+    "app70": "Raccogli Rossi",
+    "summary70": "Raccogli Rossi per 2–4 giocatori con matrice 52 carte, IA Lv.1–6, valutazione, 10 puzzle e P2P Mental Poker."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2133,7 +2153,9 @@ const messages = {
     "app68": "Конструктор резюме",
     "summary68": "Чистый конструктор резюме A4 для ATS без водяных знаков: 3 шаблона, сортировка, экспорт PDF и резервная копия JSON.",
     "app69": "Слово дня",
-    "summary69": "Игра по угадыванию английских слов из 5 букв без рекламы: слово дня, безлимитная практика, контрастный режим, график серий и обмен без спойлеров."
+    "summary69": "Игра по угадыванию английских слов из 5 букв без рекламы: слово дня, безлимитная практика, контрастный режим, график серий и обмен без спойлеров.",
+    "app70": "Сбор красных",
+    "summary70": "Сбор красных (2–4 игрока): учёт 52 карт, ИИ Lv.1–6, оценка, 10 задач и шифрованный P2P Mental Poker."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2327,7 +2349,9 @@ const messages = {
     "app68": "Özgeçmiş Oluşturucu",
     "summary68": "Filigransız, çevrimdışı A4 ATS özgeçmiş oluşturucu: 3 şablon, sıralama, anında PDF çıktısı ve JSON yedekleme.",
     "app69": "Günün Kelimesi",
-    "summary69": "Reklamsız 5 harfli İngilizce kelime oyunu: günün kelimesi, sınırsız pratik, renk körü modu, seri grafiği ve spoilersız paylaşım."
+    "summary69": "Reklamsız 5 harfli İngilizce kelime oyunu: günün kelimesi, sınırsız pratik, renk körü modu, seri grafiği ve spoilersız paylaşım.",
+    "app70": "Kırmızı Topla",
+    "summary70": "2–4 kişilik Kırmızı Topla: 52 kart takibi, Lv.1–6 YZ, analiz, 10 bulmaca ve Mental Poker P2P."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2521,7 +2545,9 @@ const messages = {
     "app68": "صانع السيرة الذاتية",
     "summary68": "صانع سيرة ذاتية A4 متوافق مع ATS بدون علامة مائية: 3 قوالب، إعادة ترتيب، تصدير PDF ونسخ احتياطي JSON.",
     "app69": "كلمة اليوم",
-    "summary69": "لعبة تخمين كلمات إنجليزية من 5 أحرف بلا إعلانات، مع لغز يومي وتدريب غير محدود ووضع تباين عالٍ ومنحنى انتصارات ومشاركة بلا حرق."
+    "summary69": "لعبة تخمين كلمات إنجليزية من 5 أحرف بلا إعلانات، مع لغز يومي وتدريب غير محدود ووضع تباين عالٍ ومنحنى انتصارات ومشاركة بلا حرق.",
+    "app70": "التقاط الأحمر",
+    "summary70": "التقاط الأحمر (2–4 لاعبين) مع تتبع 52 بطاقة، ذكاء Lv.1–6، تقييم مباشر، 10 ألغاز، ولعب P2P مشفّر."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2715,7 +2741,9 @@ const messages = {
     "app68": "रिज्यूमे निर्माता",
     "summary68": "वॉटरमार्क-मुक्त A4 ATS रिज्यूमे निर्माता: 3 टेम्पलेट, क्रम बदलना, PDF प्रिंट और JSON बैकअप।",
     "app69": "दैनिक शब्द पहेली",
-    "summary69": "विज्ञापन-मुक्त 5-अक्षर अंग्रेज़ी शब्द गेम: दैनिक पहेली, असीमित अभ्यास, हाई-कंट्रास्ट मोड, स्ट्रीक ग्राफ़ और बिना स्पॉइलर शेयरिंग।"
+    "summary69": "विज्ञापन-मुक्त 5-अक्षर अंग्रेज़ी शब्द गेम: दैनिक पहेली, असीमित अभ्यास, हाई-कंट्रास्ट मोड, स्ट्रीक ग्राफ़ और बिना स्पॉइलर शेयरिंग।",
+    "app70": "पिक रेड",
+    "summary70": "2–4 खिलाड़ियों का पिक रेड: 52-पत्ते ट्रैकर, Lv.1–6 AI, मूल्यांकन, 10 पहेलियाँ और Mental Poker P2P।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2909,7 +2937,9 @@ const messages = {
     "app68": "রিজিউমে নির্মাতা",
     "summary68": "ওয়াটারমার্ক-মুক্ত A4 ATS রিজিউমে নির্মাতা: ৩টি টেমপ্লেট, সাজানো, PDF প্রিন্ট এবং JSON ব্যাকআপ।",
     "app69": "দৈনিক শব্দ ধাঁধা",
-    "summary69": "বিজ্ঞাপন-মুক্ত ৫-অক্ষরের ইংরেজি শব্দ খেলা: দৈনিক ধাঁধা, সীমাহীন অনুশীলন, উচ্চ-কনট্রাস্ট মোড, স্ট্রিক গ্রাফ ও স্পয়লার-মুক্ত শেয়ার।"
+    "summary69": "বিজ্ঞাপন-মুক্ত ৫-অক্ষরের ইংরেজি শব্দ খেলা: দৈনিক ধাঁধা, সীমাহীন অনুশীলন, উচ্চ-কনট্রাস্ট মোড, স্ট্রিক গ্রাফ ও স্পয়লার-মুক্ত শেয়ার।",
+    "app70": "পিক রেড",
+    "summary70": "২–৪ জনের পিক রেড: ৫২-কার্ড ট্র্যাকার, Lv.1–6 AI, মূল্যায়ন, ১০টি ধাঁধা ও Mental Poker P2P।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3103,7 +3133,9 @@ const messages = {
     "app68": "Pembuat CV",
     "summary68": "Pembuat CV A4 ramah ATS tanpa tanda air: 3 templat, atur urutan, cetak PDF instan, dan cadangan JSON.",
     "app69": "Tebak Kata Harian",
-    "summary69": "Permainan tebak kata Inggris 5 huruf tanpa iklan dengan tantangan harian, latihan tanpa batas, mode buta warna, grafik rekor, dan berbagi tanpa spoiler."
+    "summary69": "Permainan tebak kata Inggris 5 huruf tanpa iklan dengan tantangan harian, latihan tanpa batas, mode buta warna, grafik rekor, dan berbagi tanpa spoiler.",
+    "app70": "Pick Red (Ambil Merah)",
+    "summary70": "Pick Red 2–4 pemain dengan pelacak 52 kartu, AI Lv.1–6, evaluasi, 10 teka-teki, dan P2P Mental Poker."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3297,7 +3329,9 @@ const messages = {
     "app68": "Tạo CV",
     "summary68": "Công cụ tạo CV A4 chuẩn ATS không đóng dấu: 3 mẫu đẹp, sắp xếp linh hoạt, xuất PDF và sao lưu JSON.",
     "app69": "Đoán Từ Hằng Ngày",
-    "summary69": "Trò chơi đoán từ tiếng Anh 5 chữ cái không quảng cáo với thử thách hằng ngày, luyện tập không giới hạn, chế độ mù màu, biểu đồ chuỗi thắng và chia sẻ không lộ đáp án."
+    "summary69": "Trò chơi đoán từ tiếng Anh 5 chữ cái không quảng cáo với thử thách hằng ngày, luyện tập không giới hạn, chế độ mù màu, biểu đồ chuỗi thắng và chia sẻ không lộ đáp án.",
+    "app70": "Nhặt Điểm Đỏ",
+    "summary70": "Nhặt Điểm Đỏ 2–4 người: bảng nhớ 52 lá, AI Lv.1–6, đánh giá, 10 thế bài và P2P mã hóa Mental Poker."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3491,7 +3525,9 @@ const messages = {
     "app68": "สร้างเรซูเม่",
     "summary68": "เครื่องมือสร้างเรซูเม่ A4 รองรับ ATS ไร้ลายน้ำ: 3 เทมเพลต จัดลำดับได้ พิมพ์ PDF และสำรอง JSON",
     "app69": "ทายคำรายวัน",
-    "summary69": "เกมทายคำอังกฤษ 5 ตัวอักษรไร้โฆษณา พร้อมโจทย์รายวัน ฝึกไม่จำกัด โหมดสีคอนทราสต์สูง กราฟชนะต่อเนื่อง และแชร์ผลแบบไม่สปอยล์"
+    "summary69": "เกมทายคำอังกฤษ 5 ตัวอักษรไร้โฆษณา พร้อมโจทย์รายวัน ฝึกไม่จำกัด โหมดสีคอนทราสต์สูง กราฟชนะต่อเนื่อง และแชร์ผลแบบไม่สปอยล์",
+    "app70": "เก็บแต้มแดง",
+    "summary70": "เก็บแต้มแดง 2–4 คน พร้อมตารางจำไพ่ 52 ใบ AI Lv.1–6 วิเคราะห์เรียลไทม์ 10 ปริศนา และ P2P เข้ารหัส"
   }
 };
 
