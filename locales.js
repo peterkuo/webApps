@@ -221,7 +221,9 @@ const messages = {
     "app82": "MeterPair",
     "summary82": "Zero-OCR, 100% local dual-period utility meter comparison card generator with previous strip overlay and 0.1 red-digit mask.",
     "app83": "Pill Relay",
-    "summary83": "Macro pill & syringe photo SOP cards, .ics alarms, and low-density QR check-off relay — 100% local."
+    "summary83": "Macro pill & syringe photo SOP cards, .ics alarms, and low-density QR check-off relay — 100% local.",
+    "app84": "SnapUrgency",
+    "summary84": "Red/amber/blue urgency shutters, local Taiwan 3-segment Code 39 bill scanner, .ics VALARM export, and 14-day auto-shredding sandbox."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -443,7 +445,9 @@ const messages = {
     "app82": "抄錶雙影帳",
     "summary82": "刻意不做易錯反光 OCR，疊加上期數字條與台灣電／水／瓦斯錶紅字 0.1 遮罩，一拍輸出零爭議 LINE 雙期對帳圖卡（Beta）。",
     "app83": "藥格接力卡",
-    "summary83": "微距拍藥丸針筒，一鍵出雙語防呆圖卡、.ics 鬧鐘與低密度 QR 接力打卡（100% 本機零上傳）。"
+    "summary83": "微距拍藥丸針筒，一鍵出雙語防呆圖卡、.ics 鬧鐘與低密度 QR 接力打卡（100% 本機零上傳）。",
+    "app84": "拍拍急迫卡",
+    "summary84": "紅黃藍三色急迫快門、本機解析台灣超商三段式 Code 39 帳單條碼、一鍵匯出 .ics 行事曆鬧鐘與右滑 14 天自動碎紙沙盒。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -665,7 +669,9 @@ const messages = {
     "app82": "抄表双影账",
     "summary82": "刻意不做易错反光 OCR，叠加上期数字条与红字 0.1 遮罩，一拍输出零争议双期对账图卡（Beta）。",
     "app83": "药格接力卡",
-    "summary83": "微距拍药丸针筒，一键生成双语防呆图卡、.ics 闹钟与低密度 QR 接力打卡（100% 本地）。"
+    "summary83": "微距拍药丸针筒，一键生成双语防呆图卡、.ics 闹钟与低密度 QR 接力打卡（100% 本地）。",
+    "app84": "拍拍急迫卡",
+    "summary84": "红黄蓝三色急迫快门、本地解析三段式 Code 39 账单条码、一键导出 .ics 日历闹钟与右滑 14 天自动碎纸沙盒。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -887,7 +893,9 @@ const messages = {
     "app82": "検針ペア帳",
     "summary82": "OCR不要・完全ローカルで前回検針帯と0.1赤枠を重ね、2期比較PNGカードを即生成（Beta）。",
     "app83": "おくすりリレーカード",
-    "summary83": "錠剤やシリンジの接写で二言語SOPカード・.icsアラーム・低密度QR服薬リレーを完全ローカル生成。"
+    "summary83": "錠剤やシリンジの接写で二言語SOPカード・.icsアラーム・低密度QR服薬リレーを完全ローカル生成。",
+    "app84": "撮って期限カード",
+    "summary84": "赤・黄・青の期限シャッター、Code 39 請求書バーコード解析、.ics アラーム出力、14日自動シュレッダー。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1109,7 +1117,9 @@ const messages = {
     "app82": "계량기 비교장",
     "summary82": "OCR 없이 지난번 숫자 띠와 0.1 빨간 소수 마스크를 겹쳐 2기 비교 카드를 즉시 생성합니다(Beta).",
     "app83": "약통 릴레이 카드",
-    "summary83": "알약·주사기 접사 사진으로 이중언어 SOP 카드, .ics 알람, 저밀도 QR 복용 릴레이를 로컬 생성."
+    "summary83": "알약·주사기 접사 사진으로 이중언어 SOP 카드, .ics 알람, 저밀도 QR 복용 릴레이를 로컬 생성.",
+    "app84": "찰칵 마감카드",
+    "summary84": "긴급도 3색 셔터, 로컬 Code 39 고지서 바코드 스캔, .ics 알람 내보내기 및 14일 자동 파쇄함."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1331,7 +1341,9 @@ const messages = {
     "app82": "MeterPair · Lecturas",
     "summary82": "Comparador local de medidores sin OCR: superpone la tira anterior y la máscara 0.1 para crear tarjetas PNG (Beta).",
     "app83": "Tarjeta de Medicación",
-    "summary83": "Tarjetas SOP bilingües con fotos de pastillas y jeringas, alarmas .ics y relevo QR 100% local."
+    "summary83": "Tarjetas SOP bilingües con fotos de pastillas y jeringas, alarmas .ics y relevo QR 100% local.",
+    "app84": "SnapUrgency · Plazos",
+    "summary84": "Obturadores de urgencia rojo/ámbar/azul, escáner local Code 39, alarmas .ics VALARM y autodestrucción en 14 días."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1553,7 +1565,9 @@ const messages = {
     "app82": "MeterPair · Medidores",
     "summary82": "Comparador local de medidores sem OCR: sobrepõe a leitura anterior e máscara 0.1 para gerar cartão PNG (Beta).",
     "app83": "Cartão de Remédios",
-    "summary83": "Cartões SOP bilíngues com fotos de comprimidos e seringas, alarmes .ics e revezamento QR local."
+    "summary83": "Cartões SOP bilíngues com fotos de comprimidos e seringas, alarmes .ics e revezamento QR local.",
+    "app84": "SnapUrgency · Prazos",
+    "summary84": "Obturadores de urgência vermelho/âmbar/azul, leitor local Code 39, alarmes .ics VALARM e triturador automático em 14 dias."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1775,7 +1789,9 @@ const messages = {
     "app82": "MeterPair · Relevés",
     "summary82": "Comparateur local de compteurs sans OCR : superpose la bande précédente et le masque 0.1 en carte PNG (Beta).",
     "app83": "Carte Relais Pilulier",
-    "summary83": "Fiches SOP bilingues avec photos de pilules et seringues, alarmes .ics et relais QR 100% local."
+    "summary83": "Fiches SOP bilingues avec photos de pilules et seringues, alarmes .ics et relais QR 100% local.",
+    "app84": "SnapUrgency · Délais",
+    "summary84": "Déclencheurs d’urgence rouge/ambre/bleu, lecteur local Code 39, alarmes .ics VALARM et destruction auto à 14 jours."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1997,7 +2013,9 @@ const messages = {
     "app82": "MeterPair · Zähler",
     "summary82": "Lokaler Zählervergleich ohne OCR: blendet den Vorstreifen und 0.1-Maske ein und erstellt PNG-Nachweise (Beta).",
     "app83": "Medikamenten-Übergabekarte",
-    "summary83": "Zweisprachige SOP-Karten mit Makrofotos, .ics-Alarme und QR-Übergabe komplett lokal."
+    "summary83": "Zweisprachige SOP-Karten mit Makrofotos, .ics-Alarme und QR-Übergabe komplett lokal.",
+    "app84": "SnapUrgency · Fristen",
+    "summary84": "Dringlichkeits-Auslöser (Rot/Gelb/Blau), lokaler Code-39-Scanner, .ics-Alarme (VALARM) und 14-Tage-Schredder."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2219,7 +2237,9 @@ const messages = {
     "app82": "MeterPair · Letture",
     "summary82": "Confronto locale contatori senza OCR: sovrappone la striscia precedente e la maschera 0.1 in card PNG (Beta).",
     "app83": "Scheda Farmaci",
-    "summary83": "Schede SOP bilingui con foto macro di pillole e siringhe, allarmi .ics e passaggio QR locale."
+    "summary83": "Schede SOP bilingui con foto macro di pillole e siringhe, allarmi .ics e passaggio QR locale.",
+    "app84": "SnapUrgency · Scadenze",
+    "summary84": "Scatti di urgenza rosso/ambra/blu, scanner locale Code 39, allarmi .ics VALARM e triturazione automatica a 14 giorni."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2441,7 +2461,9 @@ const messages = {
     "app82": "Учёт счётчиков",
     "summary82": "Локальное сравнение счётчиков без OCR: наложение прошлой полосы и маски 0.1 с карточкой PNG (Beta).",
     "app83": "Карточка приёма лекарств",
-    "summary83": "Двуязычные карточки SOP с макрофото лекарств, напоминания .ics и QR-передача локально."
+    "summary83": "Двуязычные карточки SOP с макрофото лекарств, напоминания .ics и QR-передача локально.",
+    "app84": "Сроки-карта",
+    "summary84": "Кнопки срочности (красный/жёлтый/синий), локальный сканер Code 39, .ics-будильники и автоудаление через 14 дней."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2663,7 +2685,9 @@ const messages = {
     "app82": "Sayaç Çifti",
     "summary82": "OCR olmadan yerel sayaç karşılaştırma: önceki şerit ve 0.1 maske ile PNG kanıt kartı üretir (Beta).",
     "app83": "İlaç Takip Kartı",
-    "summary83": "Hap ve şırınga fotoğraflı çift dilli SOP kartları, .ics alarmlar ve yerel QR devir takibi."
+    "summary83": "Hap ve şırınga fotoğraflı çift dilli SOP kartları, .ics alarmlar ve yerel QR devir takibi.",
+    "app84": "SnapUrgency · Süreler",
+    "summary84": "Kırmızı/sarı/mavi aciliyet deklanşörleri, yerel Code 39 okuyucu, .ics VALARM dışa aktarma ve 14 günde otomatik imha."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2885,7 +2909,9 @@ const messages = {
     "app82": "مقارنة العدادات",
     "summary82": "مقارنة محلية للعدادات دون OCR مع تراكب الشريط السابق وقناع 0.1 وتصدير بطاقة PNG (Beta).",
     "app83": "بطاقة تناوب الدواء",
-    "summary83": "بطاقات إرشادية ثنائية اللغة بصور الأدوية ومنبهات .ics ومزامنة QR محلية بالكامل."
+    "summary83": "بطاقات إرشادية ثنائية اللغة بصور الأدوية ومنبهات .ics ومزامنة QR محلية بالكامل.",
+    "app84": "بطاقات المواعيد",
+    "summary84": "أزرار تصوير بالأولوية (أحمر/كهرماني/أزرق)، قارئ Code 39 محلي، منبهات ‎.ics وحذف تلقائي خلال 14 يومًا."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -3107,7 +3133,9 @@ const messages = {
     "app82": "मीटर जोड़ी",
     "summary82": "बिना OCR के स्थानीय मीटर तुलना: पिछली पट्टी व 0.1 मास्क के साथ दो-अवधि PNG कार्ड बनाएँ (Beta).",
     "app83": "दवा रिले कार्ड",
-    "summary83": "दवा व सिरिंज फ़ोटो से द्विभाषी SOP कार्ड, .ics अलार्म और ऑफ़लाइन QR रिले — 100% स्थानीय।"
+    "summary83": "दवा व सिरिंज फ़ोटो से द्विभाषी SOP कार्ड, .ics अलार्म और ऑफ़लाइन QR रिले — 100% स्थानीय।",
+    "app84": "तुरंत बिल कार्ड",
+    "summary84": "लाल/पीला/नीला तात्कालिकता शटर, लोकल Code 39 बिल स्कैनर, .ics अलार्म एक्सपोर्ट और 14-दिन ऑटो-श्रेड सैंडबॉक्स।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3329,7 +3357,9 @@ const messages = {
     "app82": "মিটার জোড়া",
     "summary82": "OCR ছাড়াই স্থানীয় মিটার তুলনা: আগের স্ট্রিপ ও 0.1 মাস্কসহ PNG প্রমাণ কার্ড তৈরি করুন (Beta).",
     "app83": "ওষুধ রিলে কার্ড",
-    "summary83": "ওষুধ ও সিরিঞ্জের ছবিতে দ্বিভাষিক SOP কার্ড, .ics অ্যালার্ম ও অফলাইন QR রিলে।"
+    "summary83": "ওষুধ ও সিরিঞ্জের ছবিতে দ্বিভাষিক SOP কার্ড, .ics অ্যালার্ম ও অফলাইন QR রিলে।",
+    "app84": "জরুরি বিল কার্ড",
+    "summary84": "লাল/হলুদ/নীল জরুরি শাটার, লোকাল Code 39 বিল স্ক্যানার, .ics অ্যালার্ম ও ১৪ দিনের অটো-শ্রেড স্যান্ডবক্স।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3551,7 +3581,9 @@ const messages = {
     "app82": "Catat Meteran",
     "summary82": "Pembanding meteran lokal tanpa OCR dengan hamparan strip lama dan masker 0.1 menjadi kartu PNG (Beta).",
     "app83": "Kartu Estafet Obat",
-    "summary83": "Kartu SOP dwibahasa dari foto obat & spuit, alarm .ics, dan estafet QR 100% lokal."
+    "summary83": "Kartu SOP dwibahasa dari foto obat & spuit, alarm .ics, dan estafet QR 100% lokal.",
+    "app84": "SnapUrgency · Batas",
+    "summary84": "Rana urgensi merah/kuning/biru, pemindai Code 39 lokal, ekspor alarm .ics VALARM, dan penghancur otomatis 14 hari."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3773,7 +3805,9 @@ const messages = {
     "app82": "So sánh đồng hồ",
     "summary82": "So sánh đồng hồ cục bộ không OCR: chồng dải số cũ và mặt nạ 0.1 để xuất thẻ PNG (Beta).",
     "app83": "Thẻ Giao Ca Thuốc",
-    "summary83": "Thẻ SOP song ngữ từ ảnh thuốc & ống tiêm, báo thức .ics và giao ca QR cục bộ 100%."
+    "summary83": "Thẻ SOP song ngữ từ ảnh thuốc & ống tiêm, báo thức .ics và giao ca QR cục bộ 100%.",
+    "app84": "Thẻ hạn gấp",
+    "summary84": "Nút chụp khẩn cấp đỏ/vàng/xanh, quét mã Code 39 tại máy, xuất báo thức .ics và tự hủy sau 14 ngày."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3995,7 +4029,9 @@ const messages = {
     "app82": "เทียบมิเตอร์",
     "summary82": "เทียบมิเตอร์แบบออฟไลน์ไม่ใช้ OCR ซ้อนแถบครั้งก่อนและหน้ากาก 0.1 ส่งออกการ์ด PNG (Beta).",
     "app83": "การ์ดส่งต่อยา",
-    "summary83": "การ์ด SOP สองภาษาจากรูปยาและไซริงค์ นาฬิกาปลุก .ics และ QR ส่งต่อแบบออฟไลน์ 100%."
+    "summary83": "การ์ด SOP สองภาษาจากรูปยาและไซริงค์ นาฬิกาปลุก .ics และ QR ส่งต่อแบบออฟไลน์ 100%.",
+    "app84": "การ์ดด่วนกำหนดจ่าย",
+    "summary84": "ปุ่มชัตเตอร์ด่วนแดง/เหลือง/ฟ้า สแกนบาร์โค้ด Code 39 ในเครื่อง ส่งออกนาฬิกาปลุก .ics และย่อยทิ้งอัตโนมัติใน 14 วัน"
   }
 };
 

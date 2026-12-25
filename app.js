@@ -11,6 +11,7 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const searchTerms = {
+  'snap-urgency': '拍拍急迫卡 急迫 死線 截止 帳單 超商 三段式 條碼 電費 信用卡 停車 效期 藥袋 碎紙 行事曆 鬧鐘 提醒 零上傳 離線 账单 条码 碎纸 日历 闹钟 snap urgency deadline bill barcode code 39 code39 ics valarm calendar alarm shredder sandbox zero upload offline beta 請求書 バーコード 마감 바코드',
   'pill-relay': '藥格 藥丸 針筒 吃藥 鬧鐘 看護 雙語 長輩 防呆 接力 QR pill medication medicine syringe caregiver elderly SOP ICS alarm relay',
   "meter-pair": "抄錶 抄表 雙影帳 双影账 電錶 水錶 瓦斯錶 电表 水表 燃气表 租屋 對帳 对账 房東 房客 0.1 紅字 遮罩 疊影 雙期 圖卡 零OCR 離線 meter pair utility electric water gas landlord tenant reading overlay strip line card offline beta 検針 계량기",
   "pulse-read": "機台 脈搏 破字 修復 七段 顯示器 冰櫃 電子錶 故障燈 閃燈 波形 方波 診斷 頻閃 PWM LED LCD 連閃 診斷卡 LINE 维修 机台 闪烁 故障灯 波形 破字 修复 pulse read pwm repair 7-segment flicker oscilloscope blink fault led square wave diagnostic png",
