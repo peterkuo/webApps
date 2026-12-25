@@ -44,7 +44,7 @@ const directoryGroups = {
   timeTools: ['clock','countdown','timer','focus-clock','stopwatch','simple-stopwatch'],
   mathTools: ['calculator','mental-math','counter','trip-tax'],
   typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
-  writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish'],
+  writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish','sign-local'],
   lights: ['night-light','fill-light','lightbox'],
   measures: ['find-me','clinometer','sound-meter'],
   music: ['tempo','tuner'],

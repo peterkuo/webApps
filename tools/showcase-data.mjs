@@ -1346,6 +1346,38 @@ export const SHOWCASE = {
       keywords: '旅遊分帳, 免註冊分帳, 日本退稅計算機, 唐吉訶德 5500, 海外刷卡回饋, 最少轉帳結算, LINE 分帳, TaiOne',
       faq: ['旅伴需要註冊帳號才能看結算嗎？', '完全不用！直接複製 LINE 結帳文字或傳送 #share= 唯讀快照網址即可開啟檢視，不經過任何雲端伺服器。']
     }
+  },
+  'sign-local': {
+    en: {
+      headline: '100% local offline PDF signing and photo-to-transparent stamp maker — zero uploads, instant PNG & PDF export (Beta).',
+      problem: [
+        ['Online PDF signers upload sensitive contracts and IDs to cloud servers', 'Runs entirely inside your browser via self-hosted pdf.js and Canvas with zero uploads or sign-ups'],
+        ['Photos of red stamps on paper leave ugly gray shadows over contract lines', 'Redness-dominance pixel filter (R − max(G, B)) strips shadows and paper gray for crisp translucent ink']
+      ],
+      highlights: [
+        'Smooth Bezier handwritten signature pad with black, blue, and stamp-red ink',
+        'Live photo-to-transparent stamp studio with 90° rotation, grid verification, and blue/dark ink mode',
+        'Multi-page PDF signing, one-click date & checkmark, saved stamps tray, and direct zero-dependency PDF/PNG export'
+      ],
+      scenarios: ['Signing freelance service agreements, NDAs, and invoices without uploading private files', 'Turning a stamped paper seal photo into a reusable transparent red stamp in seconds', 'Checking consent boxes and stamping today’s date on mobile or desktop offline'],
+      keywords: 'local pdf signer, offline pdf signature, photo to transparent stamp, remove white background stamp, red seal extractor, TaiOne',
+      faq: ['Are my PDFs or stamps ever uploaded to a server?', 'Never. PDF rendering, signature drawing, stamp background removal, and PNG/PDF export run 100% locally inside your browser.']
+    },
+    'zh-TW': {
+      headline: '100% 本機離線 PDF 簽名＋拍照秒變透明紅章，合約零上傳立刻匯出（Beta）。',
+      problem: [
+        ['線上 PDF 簽名網站需要把敏感合約與印鑑上傳到雲端伺服器', '全程透過本機託管 pdf.js 與 Canvas 運算，免註冊、零上傳、斷網也能簽'],
+        ['白紙印章拍照常有手影與紙張暗角，貼到合約格線上出現醜醜灰塊', '採用紅色主導度去背演算法（R − max(G, B)），抗陰影濾除灰底只留銳利半透明印泥']
+      ],
+      highlights: [
+        '平滑貝茲曲線手寫簽名板，支援墨黑／藍墨／印泥紅與三段筆寬及自動透明裁邊',
+        '內建含陰影白紙紅章範例、90° 旋轉、藍／黑章去背模式與即時格線驗證',
+        '多頁 PDF 獨立記錄簽章位置、一鍵日期與勾選 ✓、本機簽章庫，並直接匯出標準 PDF / 高解析 PNG'
+      ],
+      scenarios: ['自由工作者與中小企業本機簽署勞務報酬單、保密條款與報價合約', '將實體公司章／個人章拍照 3 秒轉成可重複使用的透明紅印', '手機或平板離線幫文件打勾、壓今日日期並立刻匯出 PDF 寄送'],
+      keywords: '本機 PDF 簽名, 離線簽名, 拍照透明印章, 印章去背, 紅章去背, 勞務報酬單簽章, 免費合約簽署, TaiOne',
+      faq: ['合約 PDF 或印章照片會上傳到任何伺服器嗎？', '完全不會！所有解析、去背、合成與 PDF/PNG 匯出皆 100% 在你的瀏覽器本機端完成。']
+    }
   }
 };
 

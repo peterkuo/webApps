@@ -137,7 +137,9 @@ const messages = {
     "app40": "SnapPolish",
     "summary40": "Beautify screenshots, overwrite secrets with true pixel mosaic/blur, add callouts, and strip EXIF/GPS locally.",
     "app41": "TripTax",
-    "summary41": "No-signup travel expense splitter with tax-free refund, card cashback, ¥5,500 radar, and minimal transfers."
+    "summary41": "No-signup travel expense splitter with tax-free refund, card cashback, ¥5,500 radar, and minimal transfers.",
+    "app42": "SignLocal",
+    "summary42": "100% local offline PDF signing and photo-to-transparent stamp maker with direct PDF and PNG export."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -275,7 +277,9 @@ const messages = {
     "app40": "截圖美化打碼",
     "summary40": "零伺服器截圖美化與防還原真像素打碼工具，支援紅框與步驟徽章、macOS 外框及自動剝離 EXIF/GPS（Beta）。",
     "app41": "旅遊分帳退稅",
-    "summary41": "免註冊旅遊分帳與退稅刷卡實價計算機，內建 ¥5,500 湊單雷達、最少轉帳與 LINE 結帳文（Beta）。"
+    "summary41": "免註冊旅遊分帳與退稅刷卡實價計算機，內建 ¥5,500 湊單雷達、最少轉帳與 LINE 結帳文（Beta）。",
+    "app42": "本機簽名印章",
+    "summary42": "100% 本機離線 PDF 簽名與拍照秒變透明紅章，支援多頁簽署與直接匯出 PDF / PNG。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -413,7 +417,9 @@ const messages = {
     "app40": "截图美化打码",
     "summary40": "零服务器截图美化与防还原真像素打码工具，支持红框与步骤徽章、macOS 外框及自动剥离 EXIF/GPS（Beta）。",
     "app41": "旅游分账退税",
-    "summary41": "免注册旅游分账与退税刷卡实价计算器，内置 ¥5,500 凑单雷达、最少转账与群聊结账单（Beta）。"
+    "summary41": "免注册旅游分账与退税刷卡实价计算器，内置 ¥5,500 凑单雷达、最少转账与群聊结账单（Beta）。",
+    "app42": "本地签名印章",
+    "summary42": "100% 本地离线 PDF 签名与拍照变透明红章，支持多页签署并直接导出 PDF / PNG。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -551,7 +557,9 @@ const messages = {
     "app40": "スクショ補正・モザイク",
     "summary40": "不可逆のピクセルモザイク・ぼかし、注釈、macOS 枠、EXIF/GPS 自動削除を端末内だけで完結するスクショ補正ツール。",
     "app41": "旅行割り勘・免税",
-    "summary41": "登録不要の旅行割り勘・免税計算ツール。¥5,500 免税レーダーと最小回数精算に対応。"
+    "summary41": "登録不要の旅行割り勘・免税計算ツール。¥5,500 免税レーダーと最小回数精算に対応。",
+    "app42": "ローカル署名・ハンコ",
+    "summary42": "アップロード不要の100%ローカルPDF署名＆写真から透明ハンコ作成ツール。PDF・PNGを直接出力。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -689,7 +697,9 @@ const messages = {
     "app40": "스크린샷 보정·모자이크",
     "summary40": "복구 불가능한 픽셀 모자이크·블러, 강조 표시, macOS 창 프레임, EXIF/GPS 자동 삭제를 기기 내에서 처리하는 캡처 도구.",
     "app41": "여행 정산·면세",
-    "summary41": "가입 없는 여행 정산·면세 계산기. ¥5,500 면세 레이더와 최소 이체 정산을 지원합니다."
+    "summary41": "가입 없는 여행 정산·면세 계산기. ¥5,500 면세 레이더와 최소 이체 정산을 지원합니다.",
+    "app42": "로컬 서명・도장",
+    "summary42": "업로드 없는 100% 로컬 PDF 서명 및 사진 투명 도장 변환 도구. PDF·PNG 직접 내보내기 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -827,7 +837,9 @@ const messages = {
     "app40": "SnapPolish Capturas",
     "summary40": "Embellece capturas, oculta datos con mosaico o desenfoque real de píxeles, añade marcas y elimina EXIF/GPS en local.",
     "app41": "Gastos de viaje",
-    "summary41": "División de gastos de viaje sin registro con reembolso tax-free, cashback, radar ¥5.500 y transferencias mínimas."
+    "summary41": "División de gastos de viaje sin registro con reembolso tax-free, cashback, radar ¥5.500 y transferencias mínimas.",
+    "app42": "Firma y sello local",
+    "summary42": "Firma de PDF y creación de sellos transparentes 100% local y sin conexión, con exportación directa a PDF y PNG."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -965,7 +977,9 @@ const messages = {
     "app40": "SnapPolish Capturas",
     "summary40": "Embeleze capturas, oculte dados com mosaico ou desfoque real de pixels, adicione destaques e remova EXIF/GPS localmente.",
     "app41": "Divisão de viagem",
-    "summary41": "Divisão de despesas de viagem sem cadastro com tax-free, cashback, radar ¥5.500 e transferências mínimas."
+    "summary41": "Divisão de despesas de viagem sem cadastro com tax-free, cashback, radar ¥5.500 e transferências mínimas.",
+    "app42": "Assinatura e carimbo local",
+    "summary42": "Assinatura de PDF e criação de carimbos transparentes 100% local e offline, com exportação direta em PDF e PNG."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1103,7 +1117,9 @@ const messages = {
     "app40": "SnapPolish Captures",
     "summary40": "Sublimez vos captures, masquez vos secrets par mosaïque ou flou irréversible, annotez et supprimez EXIF/GPS en local.",
     "app41": "Partage voyage",
-    "summary41": "Partage de frais de voyage sans compte avec détaxe, cashback, radar ¥5 500 et virements minimaux."
+    "summary41": "Partage de frais de voyage sans compte avec détaxe, cashback, radar ¥5 500 et virements minimaux.",
+    "app42": "Signature et tampon local",
+    "summary42": "Signature PDF et création de tampons transparents 100 % local et hors ligne, avec export PDF et PNG direct."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1241,7 +1257,9 @@ const messages = {
     "app40": "SnapPolish Screenshots",
     "summary40": "Screenshots verschönern, sensible Bereiche per echtem Pixel-Mosaik/Blur schwärzen, markieren und EXIF/GPS lokal entfernen.",
     "app41": "Reisekosten",
-    "summary41": "Reisekosten teilen ohne Konto mit Tax-Free, Cashback, ¥5.500-Radar und minimalen Überweisungen."
+    "summary41": "Reisekosten teilen ohne Konto mit Tax-Free, Cashback, ¥5.500-Radar und minimalen Überweisungen.",
+    "app42": "Lokale Signatur & Stempel",
+    "summary42": "100 % lokale Offline-PDF-Signatur und transparenter Stempel aus Fotos mit direktem PDF- und PNG-Export."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1379,7 +1397,9 @@ const messages = {
     "app40": "SnapPolish Screenshot",
     "summary40": "Abbellisci gli screenshot, oscura i dati con mosaico o sfocatura reale dei pixel, aggiungi note e rimuovi EXIF/GPS in locale.",
     "app41": "Spese viaggio",
-    "summary41": "Divisione spese di viaggio senza account con tax-free, cashback, radar ¥5.500 e bonifici minimi."
+    "summary41": "Divisione spese di viaggio senza account con tax-free, cashback, radar ¥5.500 e bonifici minimi.",
+    "app42": "Firma e timbro locale",
+    "summary42": "Firma PDF e timbri trasparenti da foto 100% locali e offline, con esportazione diretta in PDF e PNG."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1517,7 +1537,9 @@ const messages = {
     "app40": "Скриншоты и размытие",
     "summary40": "Оформляйте скриншоты, необратимо размывайте секреты по пикселям, добавляйте выноски и удаляйте EXIF/GPS локально.",
     "app41": "Расходы в поездке",
-    "summary41": "Учёт расходов в поездке без входа с tax-free, кэшбэком, радаром ¥5 500 и минимумом переводов."
+    "summary41": "Учёт расходов в поездке без входа с tax-free, кэшбэком, радаром ¥5 500 и минимумом переводов.",
+    "app42": "Подпись и печать локально",
+    "summary42": "Подпись PDF и создание прозрачных печатей из фото 100% локально и офлайн с экспортом в PDF и PNG."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1655,7 +1677,9 @@ const messages = {
     "app40": "SnapPolish Ekran Görüntüsü",
     "summary40": "Ekran görüntülerini güzelleştirin, gizli verileri kalıcı piksel mozaik/bulanıklıkla gizleyin ve EXIF/GPS verisini yerel temizleyin.",
     "app41": "Seyahat bölüş",
-    "summary41": "Kayıtsız seyahat harcama bölüşümü: tax-free, nakit iade, ¥5.500 radarı ve en az transfer."
+    "summary41": "Kayıtsız seyahat harcama bölüşümü: tax-free, nakit iade, ¥5.500 radarı ve en az transfer.",
+    "app42": "Yerel İmza ve Kaşe",
+    "summary42": "Doğrudan PDF ve PNG dışa aktarımlı %100 yerel çevrimdışı PDF imzalama ve fotoğraftan şeffaf kaşe aracı."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1793,7 +1817,9 @@ const messages = {
     "app40": "تحرير وإخفاء لقطات الشاشة",
     "summary40": "حسّن لقطات الشاشة، وأخفِ البيانات الحساسة ببكسلة أو تمويه حقيقي، وأضف التوضيحات مع إزالة EXIF/GPS محليًا.",
     "app41": "تقسيم مصاريف السفر",
-    "summary41": "تقسيم مصاريف السفر دون تسجيل مع الإعفاء الضريبي واسترداد البطاقة ورادار ¥5,500."
+    "summary41": "تقسيم مصاريف السفر دون تسجيل مع الإعفاء الضريبي واسترداد البطاقة ورادار ¥5,500.",
+    "app42": "توقيع وختم محلي",
+    "summary42": "توقيع PDF وتحويل صور الأختام إلى ختم شفاف محليًا بالكامل دون اتصال مع تصدير مباشر بصيغتي PDF وPNG."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -1931,7 +1957,9 @@ const messages = {
     "app40": "स्क्रीनशॉट संपादन और धुंधला",
     "summary40": "स्क्रीनशॉट सजाएँ, संवेदनशील जानकारी को स्थायी पिक्सेल मोज़ेक/ब्लर से छुपाएँ और EXIF/GPS स्थानीय रूप से हटाएँ।",
     "app41": "यात्रा खर्च विभाजन",
-    "summary41": "बिना लॉगिन यात्रा खर्च विभाजन: टैक्स-फ्री, कार्ड कैशबैक, ¥5,500 रडार और न्यूनतम ट्रांसफर।"
+    "summary41": "बिना लॉगिन यात्रा खर्च विभाजन: टैक्स-फ्री, कार्ड कैशबैक, ¥5,500 रडार और न्यूनतम ट्रांसफर।",
+    "app42": "लोकल हस्ताक्षर व मुहर",
+    "summary42": "सीधे PDF और PNG एक्सपोर्ट के साथ 100% लोकल ऑफ़लाइन PDF हस्ताक्षर और फ़ोटो से पारदर्शी मुहर टूल।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2069,7 +2097,9 @@ const messages = {
     "app40": "স্ক্রিনশট সাজানো ও ঝাপসা",
     "summary40": "স্ক্রিনশট সাজান, গোপন তথ্য স্থায়ী পিক্সেল মোজাইক/ব্লার দিয়ে ঢাকুন এবং EXIF/GPS স্থানীয়ভাবে মুছুন।",
     "app41": "ভ্রমণ খরচ ভাগ",
-    "summary41": "লগইন ছাড়াই ভ্রমণ খরচ ভাগ: ট্যাক্স-ফ্রি, ক্যাশব্যাক, ¥5,500 রাডার ও সর্বনিম্ন ট্রান্সফার।"
+    "summary41": "লগইন ছাড়াই ভ্রমণ খরচ ভাগ: ট্যাক্স-ফ্রি, ক্যাশব্যাক, ¥5,500 রাডার ও সর্বনিম্ন ট্রান্সফার।",
+    "app42": "স্থানীয় স্বাক্ষর ও সিল",
+    "summary42": "সরাসরি PDF ও PNG এক্সপোর্টসহ ১০০% লোকাল অফলাইন PDF স্বাক্ষর ও ছবি থেকে স্বচ্ছ সিল তৈরির টুল।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2207,7 +2237,9 @@ const messages = {
     "app40": "SnapPolish Tangkapan Layar",
     "summary40": "Percantik tangkapan layar, samarkan data dengan mozaik/blur piksel permanen, beri anotasi, dan hapus EXIF/GPS secara lokal.",
     "app41": "Patungan liburan",
-    "summary41": "Patungan liburan tanpa daftar dengan tax-free, cashback kartu, radar ¥5.500, dan transfer minimal."
+    "summary41": "Patungan liburan tanpa daftar dengan tax-free, cashback kartu, radar ¥5.500, dan transfer minimal.",
+    "app42": "Tanda Tangan & Stempel Lokal",
+    "summary42": "Tanda tangan PDF dan pembuat stempel transparan dari foto 100% lokal luring dengan ekspor PDF & PNG langsung."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2345,7 +2377,9 @@ const messages = {
     "app40": "Làm đẹp & che ảnh màn hình",
     "summary40": "Làm đẹp ảnh chụp màn hình, che dữ liệu bằng mosaic/làm mờ pixel không thể khôi phục, chú thích và xóa EXIF/GPS cục bộ.",
     "app41": "Chia tiền du lịch",
-    "summary41": "Chia tiền du lịch không đăng nhập với hoàn thuế, hoàn tiền thẻ, radar ¥5.500 và chuyển khoản tối thiểu."
+    "summary41": "Chia tiền du lịch không đăng nhập với hoàn thuế, hoàn tiền thẻ, radar ¥5.500 và chuyển khoản tối thiểu.",
+    "app42": "Ký tên & Dấu cục bộ",
+    "summary42": "Ký PDF và tách nền con dấu trong suốt từ ảnh 100% cục bộ ngoại tuyến, xuất thẳng PDF và PNG."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2483,7 +2517,9 @@ const messages = {
     "app40": "ตกแต่งและเบลอภาพหน้าจอ",
     "summary40": "ตกแต่งภาพหน้าจอ ปิดบังข้อมูลด้วยโมเสก/เบลอระดับพิกเซลแบบกู้คืนไม่ได้ เพิ่มกรอบเน้น และลบ EXIF/GPS ในเครื่องทันที",
     "app41": "หารค่าเที่ยว",
-    "summary41": "หารค่าเที่ยวไม่ต้องสมัคร พร้อมคืนภาษี แคชแบ็กบัตร เรดาร์ ¥5,500 และโอนน้อยที่สุด"
+    "summary41": "หารค่าเที่ยวไม่ต้องสมัคร พร้อมคืนภาษี แคชแบ็กบัตร เรดาร์ ¥5,500 และโอนน้อยที่สุด",
+    "app42": "เซ็นและตราประทับในเครื่อง",
+    "summary42": "เซ็น PDF และแปลงรูปตราประทับเป็นพื้นหลังใสในเครื่อง 100% ออฟไลน์ ส่งออก PDF และ PNG ได้ทันที"
   }
 };
 
