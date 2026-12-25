@@ -1474,6 +1474,38 @@ export const SHOWCASE = {
       keywords: '免費記憶閃卡, 無付費牆 Quizlet 替代, 離線單字卡, SM-2 間隔重複, 3D 翻卡, 配對消消樂, 四選一測驗, TaiOne',
       faq: ['需要註冊帳號或付費才能使用測驗和配對模式嗎？', '完全不用！所有刷題模式、無限建卡、語音朗讀、JSON 備份與連結分享全部免費，且資料只存在你的裝置上。']
     }
+  },
+  'finger-roulette': {
+    en: {
+      headline: 'A multi-touch neon party picker that decides who pays, drinks, or joins which team in 3 seconds.',
+      problem: [
+        ['Group decisions at dinner or game night drag on forever or require downloading an ad-filled app', 'Open one link, put 2–5 fingers on the screen, and lock in a fair result in 3 seconds with zero ads'],
+        ['Most finger-picker tools break silently on desktop or when a 6th finger touches an iPhone', 'Clearly shows the 5-finger iPhone hardware cap and includes desktop mouse simulation plus a 1-click 4-player demo']
+      ],
+      highlights: [
+        'True multi-touch (up to 5 fingers) with Pick 1, Pick 2, and 2 Teams modes backed by crypto.getRandomValues()',
+        'Accelerating 3-second heartbeat drum and explosion chord synthesized locally with Web Audio — zero MP3 downloads',
+        '4 instant party topics (Who Pays?, Who Drinks?, Truth or Dare, Who Gets Food?), 18 languages, and 100% offline HTML'
+      ],
+      scenarios: ['Deciding who pays the bill or grabs takeout in seconds', 'Picking players for Truth or Dare or drinking games', 'Splitting friends into Cyan vs. Pink teams at board-game nights'],
+      keywords: 'finger roulette, multi-touch finger picker, who pays app, party picker, random team splitter, offline party game, TaiOne',
+      faq: ['Why is the limit 5 fingers?', 'iPhone displays and iOS Safari support up to 5 simultaneous touch points. Finger Roulette shows this cap openly and alerts gently on a 6th touch instead of failing silently.']
+    },
+    'zh-TW': {
+      headline: '打開網址把手機放桌中央——2～5 人同時壓上螢幕，3 秒霓虹心跳鎖定誰買單、誰喝酒或自動分隊（Beta）。',
+      problem: [
+        ['聚餐、酒吧、桌遊要決定誰買單或怎麼分隊，還要下載塞滿廣告的 App', '免安裝零廣告，2～5 人手指壓上螢幕 3 秒內公平揭曉'],
+        ['一般多指抽籤網頁在電腦不能試玩，iPhone 超過 5 指還會靜默失效', '常駐揭露 iPhone 5 指硬體上限，第 6 指溫柔提醒，電腦版支援滑鼠點擊與一鍵模擬 4 人']
+      ],
+      highlights: [
+        '真多指觸控支援抽 1 人、抽 2 人與自動分 2 隊（藍粉霓虹光束串聯），採無偏差亂數洗牌',
+        '3 秒加速心跳低音鼓點與鎖定爆裂和弦皆由 Web Audio 即時合成，零外部音檔、100% 離線',
+        '內建 4 大聚會主題大字標題（誰買單／誰喝這杯／真心話大冒險／誰去拿外送）與 18 國語言'
+      ],
+      scenarios: ['聚餐結帳 3 秒決定誰買單或誰去拿外送', '酒吧破冰與真心話大冒險快速鎖定天選之人', '桌遊之夜把朋友隨機分成藍隊 vs 粉隊'],
+      keywords: '指尖命運輪盤, 多指抽籤, 誰買單, 喝酒遊戲, 聚會破冰, 隨機分隊, 離線小遊戲, TaiOne',
+      faq: ['為什麼最多支援 5 根手指？', 'iPhone 螢幕與 iOS Safari 的硬體上限為 5 點同時觸控。為了跨裝置一致體驗並避免靜默失效，工具會明確標示 5 指上限並在超過時提示。']
+    }
   }
 };
 
