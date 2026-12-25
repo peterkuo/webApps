@@ -223,7 +223,9 @@ const messages = {
     "app83": "Pill Relay",
     "summary83": "Macro pill & syringe photo SOP cards, .ics alarms, and low-density QR check-off relay — 100% local.",
     "app84": "SnapUrgency",
-    "summary84": "Red/amber/blue urgency shutters, local Taiwan 3-segment Code 39 bill scanner, .ics VALARM export, and 14-day auto-shredding sandbox."
+    "summary84": "Red/amber/blue urgency shutters, local Taiwan 3-segment Code 39 bill scanner, .ics VALARM export, and 14-day auto-shredding sandbox.",
+    "app85": "PinGuide",
+    "summary85": "Pin one overview photo with a 3× anti-thumb loupe to auto-detect wire colors, export 1080px PNG instruction cards, and track reverse reassembly offline."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -447,7 +449,9 @@ const messages = {
     "app83": "藥格接力卡",
     "summary83": "微距拍藥丸針筒，一鍵出雙語防呆圖卡、.ics 鬧鐘與低密度 QR 接力打卡（100% 本機零上傳）。",
     "app84": "拍拍急迫卡",
-    "summary84": "紅黃藍三色急迫快門、本機解析台灣超商三段式 Code 39 帳單條碼、一鍵匯出 .ics 行事曆鬧鐘與右滑 14 天自動碎紙沙盒。"
+    "summary84": "紅黃藍三色急迫快門、本機解析台灣超商三段式 Code 39 帳單條碼、一鍵匯出 .ics 行事曆鬧鐘與右滑 14 天自動碎紙沙盒。",
+    "app85": "圖釘母子雙鏡",
+    "summary85": "拍一張全景母圖，用防胖手指 3× 偏移放大鏡下編號圖釘並自動辨識線色，輸出 1080px 母子雙鏡指令卡兼逆序裝回打勾清單。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -671,7 +675,9 @@ const messages = {
     "app83": "药格接力卡",
     "summary83": "微距拍药丸针筒，一键生成双语防呆图卡、.ics 闹钟与低密度 QR 接力打卡（100% 本地）。",
     "app84": "拍拍急迫卡",
-    "summary84": "红黄蓝三色急迫快门、本地解析三段式 Code 39 账单条码、一键导出 .ics 日历闹钟与右滑 14 天自动碎纸沙盒。"
+    "summary84": "红黄蓝三色急迫快门、本地解析三段式 Code 39 账单条码、一键导出 .ics 日历闹钟与右滑 14 天自动碎纸沙盒。",
+    "app85": "图钉母子双镜",
+    "summary85": "拍一张全景母图，用防胖手指 3× 偏移放大镜下编号图钉并自动识别线色，导出 1080px 母子双镜指令卡兼逆序装回清单。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -895,7 +901,9 @@ const messages = {
     "app83": "おくすりリレーカード",
     "summary83": "錠剤やシリンジの接写で二言語SOPカード・.icsアラーム・低密度QR服薬リレーを完全ローカル生成。",
     "app84": "撮って期限カード",
-    "summary84": "赤・黄・青の期限シャッター、Code 39 請求書バーコード解析、.ics アラーム出力、14日自動シュレッダー。"
+    "summary84": "赤・黄・青の期限シャッター、Code 39 請求書バーコード解析、.ics アラーム出力、14日自動シュレッダー。",
+    "app85": "ピン拡大ガイド",
+    "summary85": "全景1枚に指を避ける3×ルーペで番号ピンと配線色を自動判定し、PNG指示カードと逆順の復元チェックリストをオフラインで作成します。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1119,7 +1127,9 @@ const messages = {
     "app83": "약통 릴레이 카드",
     "summary83": "알약·주사기 접사 사진으로 이중언어 SOP 카드, .ics 알람, 저밀도 QR 복용 릴레이를 로컬 생성.",
     "app84": "찰칵 마감카드",
-    "summary84": "긴급도 3색 셔터, 로컬 Code 39 고지서 바코드 스캔, .ics 알람 내보내기 및 14일 자동 파쇄함."
+    "summary84": "긴급도 3색 셔터, 로컬 Code 39 고지서 바코드 스캔, .ics 알람 내보내기 및 14일 자동 파쇄함.",
+    "app85": "핀 확대 가이드",
+    "summary85": "전체 사진 1장에 3× 돋보기로 번호 핀과 배선 색상을 자동 감지하고 PNG 안내 카드와 역순 재조립 체크리스트를 오프라인으로 만듭니다."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1343,7 +1353,9 @@ const messages = {
     "app83": "Tarjeta de Medicación",
     "summary83": "Tarjetas SOP bilingües con fotos de pastillas y jeringas, alarmas .ics y relevo QR 100% local.",
     "app84": "SnapUrgency · Plazos",
-    "summary84": "Obturadores de urgencia rojo/ámbar/azul, escáner local Code 39, alarmas .ics VALARM y autodestrucción en 14 días."
+    "summary84": "Obturadores de urgencia rojo/ámbar/azul, escáner local Code 39, alarmas .ics VALARM y autodestrucción en 14 días.",
+    "app85": "PinGuide Lupa",
+    "summary85": "Coloca pines numerados con lupa 3× sobre una foto general, detecta colores de cables y exporta tarjetas PNG con lista inversa sin conexión."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1567,7 +1579,9 @@ const messages = {
     "app83": "Cartão de Remédios",
     "summary83": "Cartões SOP bilíngues com fotos de comprimidos e seringas, alarmes .ics e revezamento QR local.",
     "app84": "SnapUrgency · Prazos",
-    "summary84": "Obturadores de urgência vermelho/âmbar/azul, leitor local Code 39, alarmes .ics VALARM e triturador automático em 14 dias."
+    "summary84": "Obturadores de urgência vermelho/âmbar/azul, leitor local Code 39, alarmes .ics VALARM e triturador automático em 14 dias.",
+    "app85": "PinGuide Lupa",
+    "summary85": "Marque uma foto geral com lupa 3× antidedo, detecte cores de cabos e exporte cartões PNG com checklist de remontagem reversa offline."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1791,7 +1805,9 @@ const messages = {
     "app83": "Carte Relais Pilulier",
     "summary83": "Fiches SOP bilingues avec photos de pilules et seringues, alarmes .ics et relais QR 100% local.",
     "app84": "SnapUrgency · Délais",
-    "summary84": "Déclencheurs d’urgence rouge/ambre/bleu, lecteur local Code 39, alarmes .ics VALARM et destruction auto à 14 jours."
+    "summary84": "Déclencheurs d’urgence rouge/ambre/bleu, lecteur local Code 39, alarmes .ics VALARM et destruction auto à 14 jours.",
+    "app85": "PinGuide Loupe",
+    "summary85": "Placez des repères numérotés avec loupe 3× sur une vue d’ensemble, détectez les couleurs de fils et exportez une fiche PNG hors ligne."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -2015,7 +2031,9 @@ const messages = {
     "app83": "Medikamenten-Übergabekarte",
     "summary83": "Zweisprachige SOP-Karten mit Makrofotos, .ics-Alarme und QR-Übergabe komplett lokal.",
     "app84": "SnapUrgency · Fristen",
-    "summary84": "Dringlichkeits-Auslöser (Rot/Gelb/Blau), lokaler Code-39-Scanner, .ics-Alarme (VALARM) und 14-Tage-Schredder."
+    "summary84": "Dringlichkeits-Auslöser (Rot/Gelb/Blau), lokaler Code-39-Scanner, .ics-Alarme (VALARM) und 14-Tage-Schredder.",
+    "app85": "PinGuide Lupe",
+    "summary85": "Setze nummerierte Pins per 3×-Lupe auf eine Übersicht, erkenne Kabelfarben und exportiere PNG-Karten samt Rückbau-Checkliste offline."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2239,7 +2257,9 @@ const messages = {
     "app83": "Scheda Farmaci",
     "summary83": "Schede SOP bilingui con foto macro di pillole e siringhe, allarmi .ics e passaggio QR locale.",
     "app84": "SnapUrgency · Scadenze",
-    "summary84": "Scatti di urgenza rosso/ambra/blu, scanner locale Code 39, allarmi .ics VALARM e triturazione automatica a 14 giorni."
+    "summary84": "Scatti di urgenza rosso/ambra/blu, scanner locale Code 39, allarmi .ics VALARM e triturazione automatica a 14 giorni.",
+    "app85": "PinGuide Lente",
+    "summary85": "Aggiungi pin numerati con lente 3× su una foto panoramica, rileva i colori dei cavi ed esporta schede PNG con lista inversa offline."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2463,7 +2483,9 @@ const messages = {
     "app83": "Карточка приёма лекарств",
     "summary83": "Двуязычные карточки SOP с макрофото лекарств, напоминания .ics и QR-передача локально.",
     "app84": "Сроки-карта",
-    "summary84": "Кнопки срочности (красный/жёлтый/синий), локальный сканер Code 39, .ics-будильники и автоудаление через 14 дней."
+    "summary84": "Кнопки срочности (красный/жёлтый/синий), локальный сканер Code 39, .ics-будильники и автоудаление через 14 дней.",
+    "app85": "PinGuide Лупа",
+    "summary85": "Ставьте пронумерованные пины с лупой 3× на общем фото, определяйте цвета проводов и экспортируйте PNG-карту с обратным списком офлайн."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2687,7 +2709,9 @@ const messages = {
     "app83": "İlaç Takip Kartı",
     "summary83": "Hap ve şırınga fotoğraflı çift dilli SOP kartları, .ics alarmlar ve yerel QR devir takibi.",
     "app84": "SnapUrgency · Süreler",
-    "summary84": "Kırmızı/sarı/mavi aciliyet deklanşörleri, yerel Code 39 okuyucu, .ics VALARM dışa aktarma ve 14 günde otomatik imha."
+    "summary84": "Kırmızı/sarı/mavi aciliyet deklanşörleri, yerel Code 39 okuyucu, .ics VALARM dışa aktarma ve 14 günde otomatik imha.",
+    "app85": "PinGuide Büyüteç",
+    "summary85": "Tek genel fotoğrafta 3× büyüteçle numaralı pinler koyup kablo renklerini algılayın, PNG talimat kartı ve ters montaj listesi oluşturun."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2911,7 +2935,9 @@ const messages = {
     "app83": "بطاقة تناوب الدواء",
     "summary83": "بطاقات إرشادية ثنائية اللغة بصور الأدوية ومنبهات .ics ومزامنة QR محلية بالكامل.",
     "app84": "بطاقات المواعيد",
-    "summary84": "أزرار تصوير بالأولوية (أحمر/كهرماني/أزرق)، قارئ Code 39 محلي، منبهات ‎.ics وحذف تلقائي خلال 14 يومًا."
+    "summary84": "أزرار تصوير بالأولوية (أحمر/كهرماني/أزرق)، قارئ Code 39 محلي، منبهات ‎.ics وحذف تلقائي خلال 14 يومًا.",
+    "app85": "عدسة الدبوس",
+    "summary85": "ضع دبابيس مرقّمة بعدسة 3× على صورة شاملة لاكتشاف ألوان الأسلاك تلقائيًا وتصدير بطاقة PNG وقائمة إعادة تركيب عكسية دون اتصال."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -3135,7 +3161,9 @@ const messages = {
     "app83": "दवा रिले कार्ड",
     "summary83": "दवा व सिरिंज फ़ोटो से द्विभाषी SOP कार्ड, .ics अलार्म और ऑफ़लाइन QR रिले — 100% स्थानीय।",
     "app84": "तुरंत बिल कार्ड",
-    "summary84": "लाल/पीला/नीला तात्कालिकता शटर, लोकल Code 39 बिल स्कैनर, .ics अलार्म एक्सपोर्ट और 14-दिन ऑटो-श्रेड सैंडबॉक्स।"
+    "summary84": "लाल/पीला/नीला तात्कालिकता शटर, लोकल Code 39 बिल स्कैनर, .ics अलार्म एक्सपोर्ट और 14-दिन ऑटो-श्रेड सैंडबॉक्स।",
+    "app85": "पिन गाइड लेंस",
+    "summary85": "एक ही ओवरव्यू फ़ोटो पर 3× लूप से नंबर पिन लगाएँ, तार का रंग पहचानें और ऑफ़लाइन PNG निर्देश कार्ड व उलटी रीअसेंबली सूची बनाएँ।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3359,7 +3387,9 @@ const messages = {
     "app83": "ওষুধ রিলে কার্ড",
     "summary83": "ওষুধ ও সিরিঞ্জের ছবিতে দ্বিভাষিক SOP কার্ড, .ics অ্যালার্ম ও অফলাইন QR রিলে।",
     "app84": "জরুরি বিল কার্ড",
-    "summary84": "লাল/হলুদ/নীল জরুরি শাটার, লোকাল Code 39 বিল স্ক্যানার, .ics অ্যালার্ম ও ১৪ দিনের অটো-শ্রেড স্যান্ডবক্স।"
+    "summary84": "লাল/হলুদ/নীল জরুরি শাটার, লোকাল Code 39 বিল স্ক্যানার, .ics অ্যালার্ম ও ১৪ দিনের অটো-শ্রেড স্যান্ডবক্স।",
+    "app85": "পিন গাইড লেন্স",
+    "summary85": "একটি ওভারভিউ ছবিতে 3× লেন্স দিয়ে নম্বর পিন বসিয়ে তারের রঙ শনাক্ত করুন এবং অফলাইনে PNG নির্দেশ কার্ড ও উল্টো জোড়ার তালিকা বানান।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3583,7 +3613,9 @@ const messages = {
     "app83": "Kartu Estafet Obat",
     "summary83": "Kartu SOP dwibahasa dari foto obat & spuit, alarm .ics, dan estafet QR 100% lokal.",
     "app84": "SnapUrgency · Batas",
-    "summary84": "Rana urgensi merah/kuning/biru, pemindai Code 39 lokal, ekspor alarm .ics VALARM, dan penghancur otomatis 14 hari."
+    "summary84": "Rana urgensi merah/kuning/biru, pemindai Code 39 lokal, ekspor alarm .ics VALARM, dan penghancur otomatis 14 hari.",
+    "app85": "PinGuide Lensa",
+    "summary85": "Beri pin bernomor dengan lup 3× pada satu foto menyeluruh, deteksi warna kabel, lalu ekspor kartu PNG dan daftar rakit balik luring."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3807,7 +3839,9 @@ const messages = {
     "app83": "Thẻ Giao Ca Thuốc",
     "summary83": "Thẻ SOP song ngữ từ ảnh thuốc & ống tiêm, báo thức .ics và giao ca QR cục bộ 100%.",
     "app84": "Thẻ hạn gấp",
-    "summary84": "Nút chụp khẩn cấp đỏ/vàng/xanh, quét mã Code 39 tại máy, xuất báo thức .ics và tự hủy sau 14 ngày."
+    "summary84": "Nút chụp khẩn cấp đỏ/vàng/xanh, quét mã Code 39 tại máy, xuất báo thức .ics và tự hủy sau 14 ngày.",
+    "app85": "Kính lúp ghim",
+    "summary85": "Ghim số thứ tự bằng kính lúp 3× trên ảnh toàn cảnh, tự nhận diện màu dây và xuất thẻ hướng dẫn PNG kèm danh sách lắp ngược ngoại tuyến."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -4031,7 +4065,9 @@ const messages = {
     "app83": "การ์ดส่งต่อยา",
     "summary83": "การ์ด SOP สองภาษาจากรูปยาและไซริงค์ นาฬิกาปลุก .ics และ QR ส่งต่อแบบออฟไลน์ 100%.",
     "app84": "การ์ดด่วนกำหนดจ่าย",
-    "summary84": "ปุ่มชัตเตอร์ด่วนแดง/เหลือง/ฟ้า สแกนบาร์โค้ด Code 39 ในเครื่อง ส่งออกนาฬิกาปลุก .ics และย่อยทิ้งอัตโนมัติใน 14 วัน"
+    "summary84": "ปุ่มชัตเตอร์ด่วนแดง/เหลือง/ฟ้า สแกนบาร์โค้ด Code 39 ในเครื่อง ส่งออกนาฬิกาปลุก .ics และย่อยทิ้งอัตโนมัติใน 14 วัน",
+    "app85": "พินไกด์เลนส์",
+    "summary85": "ปักหมุดหมายเลขด้วยแว่นขยาย 3× บนภาพรวมเดียว ตรวจสีสายไฟอัตโนมัติ แล้วส่งออกการ์ดคำสั่ง PNG พร้อมเช็กลิสต์ประกอบย้อนกลับแบบออฟไลน์"
   }
 };
 

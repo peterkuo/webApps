@@ -11,6 +11,7 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const searchTerms = {
+  "pin-guide": "圖釘 母子 雙鏡 指令卡 放大鏡 準星 線色 拆裝 逆序 裝回 電箱 路由器 勘誤 微距 離線 零上傳 图钉 双镜 放大镜 线色 逆序 装回 勘误 pin guide overview macro loupe wire color reverse reassembly wiring card line",
   'snap-urgency': '拍拍急迫卡 急迫 死線 截止 帳單 超商 三段式 條碼 電費 信用卡 停車 效期 藥袋 碎紙 行事曆 鬧鐘 提醒 零上傳 離線 账单 条码 碎纸 日历 闹钟 snap urgency deadline bill barcode code 39 code39 ics valarm calendar alarm shredder sandbox zero upload offline beta 請求書 バーコード 마감 바코드',
   'pill-relay': '藥格 藥丸 針筒 吃藥 鬧鐘 看護 雙語 長輩 防呆 接力 QR pill medication medicine syringe caregiver elderly SOP ICS alarm relay',
   "meter-pair": "抄錶 抄表 雙影帳 双影账 電錶 水錶 瓦斯錶 电表 水表 燃气表 租屋 對帳 对账 房東 房客 0.1 紅字 遮罩 疊影 雙期 圖卡 零OCR 離線 meter pair utility electric water gas landlord tenant reading overlay strip line card offline beta 検針 계량기",
