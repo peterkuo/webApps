@@ -1667,6 +1667,39 @@ export const SHOWCASE = {
       faq: ['我的資產與月支出會上傳到任何伺服器嗎？', '完全不會！1,000 次蒙地卡羅模擬全數在本機瀏覽器完成，設定僅存於你的裝置；分享連結也只將參數編入網址 # 片段，瀏覽器不會將其傳送給伺服器。']
     }
   }
+,
+  'texas-holdem': {
+    en: {
+      headline: 'Casual virtual-chip Texas Hold’em (2–6 players): NL/FL/PL/Short Deck 6+, exact side pots, Lv.1–6 calibrated AI, equity eval, and zero-trust Mental Poker P2P.',
+      problem: [
+        ['Most poker apps push real-money deposits, ads, or unverified server-side shuffling', '100% virtual chips with free one-click rebuy and zero-trust commutative SRA Mental Poker shuffling'],
+        ['Side-pot splits, incomplete raises, and pot odds are hard to practice cleanly offline', 'Exact WSOP rule core, live equity & pot odds eval, 10 classic puzzles, and standalone offline HTML']
+      ],
+      highlights: [
+        'Dynamic 2–6 seat tables (Heads-Up to 6-Max) across No-Limit, Limit, Pot-Limit, and Short Deck 6+',
+        'Duplicate-calibrated Lv.1–6 AI using position ranges, CRN Monte Carlo equity, range weighting, and balanced bluffing',
+        'Mobile 3-tab full-viewport table, fullscreen Pass & Play anti-peek curtain, 18 languages, and QR room sharing'
+      ],
+      scenarios: ['Practicing pot odds, thin value bets, and Short Deck 6+ rankings offline', 'Hosting a 4-character QR room with friends and AI backfill', 'Studying 10 classic decision puzzles and HOLDEM-RECORD v1 hand histories'],
+      keywords: 'Texas Holdem, free casual poker, Short Deck 6+, side pots, pot odds calculator, Mental Poker SRA, offline poker HTML, TaiOne',
+      faq: ['Does Texas Hold’em involve real money or gambling?', 'No. All chips are strictly virtual scoring points with free one-click rebuy when busted. There are no deposits, ads, cash-outs, or gambling links.']
+    },
+    'zh-TW': {
+      headline: '純休閒虛擬籌碼 2–6 人德州撲克：支援無限注／限注／底池限注／短牌 6+、精準多層邊池、Lv.1–6 校準 AI 與 Mental Poker 加密 P2P。',
+      problem: [
+        ['市面撲克 App 充斥廣告、內購儲值，或難以驗證發牌是否公平', '純虛擬籌碼免費補充，線上採用 257-bit SRA 可交換加密，連房主也看不到他家底牌'],
+        ['多層邊池、不足額全下加注與底池賠率難以離線反覆練習', '精確實作 WSOP 規則核心、「◎ 評估」即時顯示勝率與賠率、10 題經典決策題庫與離線單檔 HTML']
+      ],
+      highlights: [
+        '2–6 人動態座位（單挑至 6-Max），涵蓋無限注、限注、底池限注與短牌 6+ 並全鏈路同步',
+        '通過 Duplicate 複式輪換校準的 Lv.1–6 AI（P95 ≤ 0.4ms），零偷窺、結合位置範圍與平衡詐唬',
+        '手機 3 輕分頁滿版牌桌、同機防偷窺遮罩、4 色花色切換、18 語系與獨立 QR 分享'
+      ],
+      scenarios: ['通勤離線練習底池賠率、河牌薄價值下注與短牌 6+ 牌型', '掃描 4 碼房號 QR 與朋友開局並由 AI 補滿空位', '透過 10 題經典決策題與 HOLDEM-RECORD v1 牌譜覆盤'],
+      keywords: '德州撲克, 免費德州撲克, 短牌 6+, 邊池計算, 底池賠率, Mental Poker 加密, 離線撲克 HTML, TaiOne',
+      faq: ['這款德州撲克涉及真錢或儲值嗎？', '完全不會。所有籌碼皆為純虛擬計分，歸零可一鍵免費補充，無廣告、無儲值、無兌換或任何賭博導流。']
+    }
+  }
 };
 
 export const AUTHOR_PICKS = [

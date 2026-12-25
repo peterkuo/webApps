@@ -201,7 +201,9 @@ const messages = {
     "app72": "HIIT Tabata Timer",
     "summary72": "Fullscreen Tabata, HIIT, EMOM, 7-min bodyweight and custom timer with 3-2-1-GO WebAudio cues, Wake Lock, and URL sharing.",
     "app73": "FIRE Planner",
-    "summary73": "100% local Monte Carlo retirement simulator with 1,000 trials, early-crash stress test, P10/P50/P90 fan chart, and Lean/Regular/Fat/Coast FIRE milestones."
+    "summary73": "100% local Monte Carlo retirement simulator with 1,000 trials, early-crash stress test, P10/P50/P90 fan chart, and Lean/Regular/Fat/Coast FIRE milestones.",
+    "app74": "Texas Hold'em",
+    "summary74": "2–6 player Texas Hold’em (NL/FL/PL/Short Deck 6+) with exact side pots, Lv.1–6 AI, live equity eval, 10 puzzles, and zero-trust Mental Poker P2P."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -403,7 +405,9 @@ const messages = {
     "app72": "HIIT 間歇計時",
     "summary72": "免訂閱零廣告全螢幕間歇計時：Tabata、HIIT、EMOM、7 分鐘徒手與自訂課表，黃紅綠大色塊、3-2-1-GO 提示音、防休眠與 URL 分享。",
     "app73": "財務自由模擬器",
-    "summary73": "100% 本機計算的財務自由蒙地卡羅模擬器，1,000 次隨機路徑、股災順序風險測試、P10/P50/P90 扇形曲線與 Lean/Regular/Fat/Coast FIRE 達標對照。"
+    "summary73": "100% 本機計算的財務自由蒙地卡羅模擬器，1,000 次隨機路徑、股災順序風險測試、P10/P50/P90 扇形曲線與 Lean/Regular/Fat/Coast FIRE 達標對照。",
+    "app74": "德州撲克",
+    "summary74": "2–6 人德州撲克（無限注／限注／底池限注／短牌 6+），精準邊池、Lv.1–6 AI、即時勝率評估、10 題經典決策與 Mental Poker 加密 P2P。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -605,7 +609,9 @@ const messages = {
     "app72": "HIIT 间歇计时",
     "summary72": "免订阅零广告全屏间歇计时：Tabata、HIIT、EMOM、7 分钟徒手与自定义课表，黄红绿大色块、3-2-1-GO 提示音、防休眠与 URL 分享。",
     "app73": "财务自由模拟器",
-    "summary73": "100% 本地计算的财务自由蒙特卡洛模拟器，1,000 次随机路径、股灾顺序风险测试、P10/P50/P90 扇形曲线与 Lean/Regular/Fat/Coast FIRE 达标对照。"
+    "summary73": "100% 本地计算的财务自由蒙特卡洛模拟器，1,000 次随机路径、股灾顺序风险测试、P10/P50/P90 扇形曲线与 Lean/Regular/Fat/Coast FIRE 达标对照。",
+    "app74": "德州扑克",
+    "summary74": "2–6 人德州扑克（无限注／限注／底池限注／短牌 6+），精准边池、Lv.1–6 AI、实时胜率评估、10 题经典决策与 Mental Poker 加密 P2P。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -807,7 +813,9 @@ const messages = {
     "app72": "HIIT・タバタタイマー",
     "summary72": "広告なしの全画面インターバルタイマー。Tabata・HIIT・EMOM・7分間ワークアウト・カスタム対応、3-2-1-GO音・スリープ防止・URL共有。",
     "app73": "FIRE シミュレーター",
-    "summary73": "完全ローカルで1,000回のモンテカルロ試算。暴落順序リスク検証、P10/P50/P90推移グラフ、Lean/Regular/Fat/Coast FIRE達成年齢を比較。"
+    "summary73": "完全ローカルで1,000回のモンテカルロ試算。暴落順序リスク検証、P10/P50/P90推移グラフ、Lean/Regular/Fat/Coast FIRE達成年齢を比較。",
+    "app74": "テキサスホールデム",
+    "summary74": "2〜6人テキサスホールデム（NL/FL/PL/ショートデック6+）。サイドポット精算、Lv.1–6 AI、勝率評価、10問パズル、Mental Poker P2P対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1009,7 +1017,9 @@ const messages = {
     "app72": "HIIT 타바타 타이머",
     "summary72": "광고 없는 전체 화면 인터벌 타이머. Tabata·HIIT·EMOM·7분 운동·사용자 지정 루틴, 3-2-1-GO 알림음, 화면 켜짐 유지, URL 공유 지원.",
     "app73": "FIRE 시뮬레이터",
-    "summary73": "100% 로컬 1,000회 몬테카를로 은퇴 시뮬레이터. 초기 하락장 스트레스 테스트, P10/P50/P90 차트, Lean/Regular/Fat/Coast FIRE 목표 비교."
+    "summary73": "100% 로컬 1,000회 몬테카를로 은퇴 시뮬레이터. 초기 하락장 스트레스 테스트, P10/P50/P90 차트, Lean/Regular/Fat/Coast FIRE 목표 비교.",
+    "app74": "텍사스 홀덤",
+    "summary74": "2–6인 텍사스 홀덤(NL/FL/PL/숏덱 6+). 정확한 사이드 팟, Lv.1–6 AI, 실시간 에퀴티 평가, 10개 퍼즐, Mental Poker P2P 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1211,7 +1221,9 @@ const messages = {
     "app72": "Temporizador HIIT y Tabata",
     "summary72": "Temporizador de intervalos a pantalla completa sin anuncios: Tabata, HIIT, EMOM, 7 min y personalizado, con alertas 3-2-1-GO, pantalla activa y enlace para compartir.",
     "app73": "Simulador FIRE",
-    "summary73": "Simulador local de jubilación Monte Carlo con 1.000 pruebas, prueba de caída temprana, gráfico P10/P50/P90 y metas Lean/Regular/Fat/Coast FIRE."
+    "summary73": "Simulador local de jubilación Monte Carlo con 1.000 pruebas, prueba de caída temprana, gráfico P10/P50/P90 y metas Lean/Regular/Fat/Coast FIRE.",
+    "app74": "Texas Hold'em (Póker)",
+    "summary74": "Texas Hold’em de 2–6 jugadores (NL/FL/PL/Short Deck 6+) con botes secundarios exactos, IA Lv.1–6, evaluación de equity, 10 retos y P2P Mental Poker."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1413,7 +1425,9 @@ const messages = {
     "app72": "Timer HIIT e Tabata",
     "summary72": "Timer intervalado em tela cheia sem anúncios: Tabata, HIIT, EMOM, 7 min e personalizado, com alertas 3-2-1-GO, tela ativa e compartilhamento por URL.",
     "app73": "Simulador FIRE",
-    "summary73": "Simulador local de aposentadoria Monte Carlo com 1.000 testes, estresse de queda inicial, gráfico P10/P50/P90 e metas Lean/Regular/Fat/Coast FIRE."
+    "summary73": "Simulador local de aposentadoria Monte Carlo com 1.000 testes, estresse de queda inicial, gráfico P10/P50/P90 e metas Lean/Regular/Fat/Coast FIRE.",
+    "app74": "Texas Hold'em (Pôquer)",
+    "summary74": "Texas Hold’em para 2–6 jogadores (NL/FL/PL/Short Deck 6+) com side pots exatos, IA Lv.1–6, avaliação de equity, 10 desafios e P2P Mental Poker."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1615,7 +1629,9 @@ const messages = {
     "app72": "Minuteur HIIT et Tabata",
     "summary72": "Minuteur fractionné plein écran sans pub : Tabata, HIIT, EMOM, 7 min et personnalisé, avec bips 3-2-1-GO, écran actif et partage par URL.",
     "app73": "Simulateur FIRE",
-    "summary73": "Simulateur local Monte Carlo de retraite (1 000 essais), test de krach précoce, courbe P10/P50/P90 et objectifs Lean/Regular/Fat/Coast FIRE."
+    "summary73": "Simulateur local Monte Carlo de retraite (1 000 essais), test de krach précoce, courbe P10/P50/P90 et objectifs Lean/Regular/Fat/Coast FIRE.",
+    "app74": "Texas Hold'em (Poker)",
+    "summary74": "Texas Hold’em 2–6 joueurs (NL/FL/PL/Short Deck 6+) avec pots secondaires exacts, IA Lv.1–6, évaluation d’équité, 10 défis et P2P Mental Poker."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1817,7 +1833,9 @@ const messages = {
     "app72": "HIIT-Tabata-Timer",
     "summary72": "Werbefreier Vollbild-Intervalltimer für Tabata, HIIT, EMOM, 7-Min-Workout und eigene Pläne mit 3-2-1-GO-Tönen, Wachhalten und URL-Teilen.",
     "app73": "FIRE-Rechner",
-    "summary73": "Lokaler Monte-Carlo-Ruhestandsrechner mit 1.000 Pfaden, Crash-Stresstest, P10/P50/P90-Grafik und Lean/Regular/Fat/Coast-FIRE-Zielen."
+    "summary73": "Lokaler Monte-Carlo-Ruhestandsrechner mit 1.000 Pfaden, Crash-Stresstest, P10/P50/P90-Grafik und Lean/Regular/Fat/Coast-FIRE-Zielen.",
+    "app74": "Texas Hold'em Poker",
+    "summary74": "Texas Hold’em für 2–6 Spieler (NL/FL/PL/Short Deck 6+) mit exakten Side Pots, KI Lv.1–6, Equity-Analyse, 10 Rätseln und Mental Poker P2P."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2019,7 +2037,9 @@ const messages = {
     "app72": "Timer HIIT e Tabata",
     "summary72": "Timer a intervalli a schermo intero senza pubblicità: Tabata, HIIT, EMOM, 7 min e personalizzato, con segnali 3-2-1-GO, schermo attivo e condivisione URL.",
     "app73": "Simulatore FIRE",
-    "summary73": "Simulatore locale Monte Carlo per la pensione: 1.000 prove, stress test di crollo iniziale, grafico P10/P50/P90 e traguardi Lean/Regular/Fat/Coast FIRE."
+    "summary73": "Simulatore locale Monte Carlo per la pensione: 1.000 prove, stress test di crollo iniziale, grafico P10/P50/P90 e traguardi Lean/Regular/Fat/Coast FIRE.",
+    "app74": "Texas Hold'em Poker",
+    "summary74": "Texas Hold’em 2–6 giocatori (NL/FL/PL/Short Deck 6+) con side pot esatti, IA Lv.1–6, valutazione equity, 10 quiz e P2P Mental Poker."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2221,7 +2241,9 @@ const messages = {
     "app72": "Таймер HIIT и Табата",
     "summary72": "Полноэкранный интервальный таймер без рекламы: Табата, HIIT, EMOM, 7 минут и свои планы, сигналы 3-2-1-GO, без сна экрана и обмен ссылкой.",
     "app73": "Калькулятор FIRE",
-    "summary73": "Локальный симулятор FIRE Монте-Карло: 1 000 сценариев, стресс-тест раннего обвала, график P10/P50/P90 и цели Lean/Regular/Fat/Coast."
+    "summary73": "Локальный симулятор FIRE Монте-Карло: 1 000 сценариев, стресс-тест раннего обвала, график P10/P50/P90 и цели Lean/Regular/Fat/Coast.",
+    "app74": "Техасский холдем",
+    "summary74": "Техасский холдем 2–6 игроков (NL/FL/PL/Short Deck 6+): точные побочные банки, ИИ Lv.1–6, оценка эквити, 10 задач и Mental Poker P2P."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2423,7 +2445,9 @@ const messages = {
     "app72": "HIIT ve Tabata Zamanlayıcı",
     "summary72": "Reklamsız tam ekran aralıklı zamanlayıcı: Tabata, HIIT, EMOM, 7 dk ve özel planlar; 3-2-1-GO sesleri, ekran uyanık tutma ve URL paylaşımı.",
     "app73": "FIRE Simülatörü",
-    "summary73": "1.000 denemeli yerel Monte Carlo FIRE emeklilik simülatörü, erken düşüş stres testi, P10/P50/P90 grafiği ve Lean/Regular/Fat/Coast hedefleri."
+    "summary73": "1.000 denemeli yerel Monte Carlo FIRE emeklilik simülatörü, erken düşüş stres testi, P10/P50/P90 grafiği ve Lean/Regular/Fat/Coast hedefleri.",
+    "app74": "Texas Hold'em Poker",
+    "summary74": "2–6 oyunculu Texas Hold’em (NL/FL/PL/Short Deck 6+): kesin yan potlar, YZ Lv.1–6, equity analizi, 10 bulmaca ve Mental Poker P2P."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2625,7 +2649,9 @@ const messages = {
     "app72": "مؤقت HIIT وتاباتا",
     "summary72": "مؤقت تمارين متقطعة بملء الشاشة بدون إعلانات: تاباتا وHIIT وEMOM و7 دقائق ومخصص، مع تنبيهات 3-2-1-GO ومنع إطفاء الشاشة ومشاركة الرابط.",
     "app73": "محاكي FIRE",
-    "summary73": "محاكي تقاعد مونت كارلو محلي بالكامل مع 1,000 تجربة واختبار هبوط مبكر ومنحنى P10/P50/P90 ومقارنة أهداف Lean/Regular/Fat/Coast FIRE."
+    "summary73": "محاكي تقاعد مونت كارلو محلي بالكامل مع 1,000 تجربة واختبار هبوط مبكر ومنحنى P10/P50/P90 ومقارنة أهداف Lean/Regular/Fat/Coast FIRE.",
+    "app74": "تكساس هولدم",
+    "summary74": "تكساس هولدم لـ 2–6 لاعبين (NL/FL/PL/Short Deck 6+) مع حساب دقيق للأوعية الجانبية وذكاء اصطناعي Lv.1–6 وتقييم احتمالات الفوز وP2P مشفّر."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2827,7 +2853,9 @@ const messages = {
     "app72": "HIIT और टैबाटा टाइमर",
     "summary72": "बिना विज्ञापन फुलस्क्रीन इंटरवल टाइमर: टैबाटा, HIIT, EMOM, 7 मिनट और कस्टम प्लान, 3-2-1-GO बीप, स्क्रीन चालू रखने और URL शेयर के साथ।",
     "app73": "FIRE सिम्युलेटर",
-    "summary73": "100% लोकल 1,000-ट्रायल मोंटे कार्लो रिटायरमेंट सिम्युलेटर: शुरुआती गिरावट स्ट्रेस टेस्ट, P10/P50/P90 चार्ट और Lean/Regular/Fat/Coast FIRE लक्ष्य।"
+    "summary73": "100% लोकल 1,000-ट्रायल मोंटे कार्लो रिटायरमेंट सिम्युलेटर: शुरुआती गिरावट स्ट्रेस टेस्ट, P10/P50/P90 चार्ट और Lean/Regular/Fat/Coast FIRE लक्ष्य।",
+    "app74": "टेक्सास होल्डम",
+    "summary74": "2–6 खिलाड़ी टेक्सास होल्डम (NL/FL/PL/Short Deck 6+): सटीक साइड पॉट, Lv.1–6 AI, लाइव इक्विटी मूल्यांकन, 10 पहेलियाँ और Mental Poker P2P।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3029,7 +3057,9 @@ const messages = {
     "app72": "HIIT ও তাবাতা টাইমার",
     "summary72": "বিজ্ঞাপনমুক্ত ফুলস্ক্রিন ইন্টারভ্যাল টাইমার: তাবাতা, HIIT, EMOM, ৭ মিনিট ও কাস্টম রুটিন; 3-2-1-GO সাউন্ড, স্ক্রিন সজাগ রাখা ও URL শেয়ারসহ।",
     "app73": "FIRE সিমুলেটর",
-    "summary73": "100% লোকাল 1,000-ট্রায়াল মন্টে কার্লো অবসর সিমুলেটর: প্রারম্ভিক ধস স্ট্রেস টেস্ট, P10/P50/P90 চার্ট এবং Lean/Regular/Fat/Coast FIRE লক্ষ্য।"
+    "summary73": "100% লোকাল 1,000-ট্রায়াল মন্টে কার্লো অবসর সিমুলেটর: প্রারম্ভিক ধস স্ট্রেস টেস্ট, P10/P50/P90 চার্ট এবং Lean/Regular/Fat/Coast FIRE লক্ষ্য।",
+    "app74": "টেক্সাস হোল্ডেম",
+    "summary74": "২–৬ জন টেক্সাস হোল্ডেম (NL/FL/PL/Short Deck 6+): সঠিক সাইড পট, Lv.1–6 AI, লাইভ ইক্যুইটি মূল্যায়ন, ১০টি ধাঁধা ও Mental Poker P2P।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3231,7 +3261,9 @@ const messages = {
     "app72": "Timer HIIT Tabata",
     "summary72": "Timer interval layar penuh tanpa iklan: Tabata, HIIT, EMOM, 7 menit dan kustom, dengan suara 3-2-1-GO, layar tetap menyala, dan berbagi URL.",
     "app73": "Simulator FIRE",
-    "summary73": "Simulator pensiun Monte Carlo 100% lokal dengan 1.000 uji, uji stres krisis awal, grafik P10/P50/P90, dan target Lean/Regular/Fat/Coast FIRE."
+    "summary73": "Simulator pensiun Monte Carlo 100% lokal dengan 1.000 uji, uji stres krisis awal, grafik P10/P50/P90, dan target Lean/Regular/Fat/Coast FIRE.",
+    "app74": "Texas Hold'em Poker",
+    "summary74": "Texas Hold’em 2–6 pemain (NL/FL/PL/Short Deck 6+) dengan side pot akurat, AI Lv.1–6, evaluasi equity, 10 teka-teki, dan P2P Mental Poker."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3433,7 +3465,9 @@ const messages = {
     "app72": "Hẹn giờ HIIT Tabata",
     "summary72": "Hẹn giờ tập ngắt quãng toàn màn hình không quảng cáo: Tabata, HIIT, EMOM, 7 phút và tùy chỉnh, âm báo 3-2-1-GO, giữ sáng màn hình và chia sẻ URL.",
     "app73": "Mô phỏng FIRE",
-    "summary73": "Mô phỏng nghỉ hưu Monte Carlo 100% cục bộ với 1.000 kịch bản, kiểm tra sụp đổ sớm, biểu đồ P10/P50/P90 và mốc Lean/Regular/Fat/Coast FIRE."
+    "summary73": "Mô phỏng nghỉ hưu Monte Carlo 100% cục bộ với 1.000 kịch bản, kiểm tra sụp đổ sớm, biểu đồ P10/P50/P90 và mốc Lean/Regular/Fat/Coast FIRE.",
+    "app74": "Texas Hold'em (Xì Tố)",
+    "summary74": "Texas Hold’em 2–6 người chơi (NL/FL/PL/Short Deck 6+) với side pot chính xác, AI Lv.1–6, đánh giá equity, 10 bài tập và P2P Mental Poker."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3635,7 +3669,9 @@ const messages = {
     "app72": "ตัวจับเวลา HIIT และ Tabata",
     "summary72": "ตัวจับเวลาแบบช่วงเต็มจอไร้โฆษณา รองรับ Tabata, HIIT, EMOM, 7 นาที และกำหนดเอง พร้อมเสียง 3-2-1-GO กันหน้าจอดับ และแชร์ลิงก์ URL",
     "app73": "เครื่องคำนวณ FIRE",
-    "summary73": "เครื่องคำนวณเกษียณมอนติคาร์โลแบบออฟไลน์ 1,000 รอบ ทดสอบตลาดตกช่วงต้น กราฟ P10/P50/P90 และเทียบเป้า Lean/Regular/Fat/Coast FIRE"
+    "summary73": "เครื่องคำนวณเกษียณมอนติคาร์โลแบบออฟไลน์ 1,000 รอบ ทดสอบตลาดตกช่วงต้น กราฟ P10/P50/P90 และเทียบเป้า Lean/Regular/Fat/Coast FIRE",
+    "app74": "เท็กซัส โฮลเอ็ม",
+    "summary74": "เท็กซัส โฮลเอ็ม 2–6 ผู้เล่น (NL/FL/PL/Short Deck 6+) คำนวณไซด์พอตแม่นยำ AI Lv.1–6 ประเมินโอกาสชนะ โจทย์ 10 ข้อ และ Mental Poker P2P"
   }
 };
 
