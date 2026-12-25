@@ -217,7 +217,9 @@ const messages = {
     "app80": "ParcelBoard",
     "summary80": "100% local parcel desk check-in with irreversible label mosaic, 30-day auto-purge, encrypted shift handoff, and zero-PII pickup reminder cards.",
     "app81": "PulseRead",
-    "summary81": "100% local PWM 7-segment digit repair (0.2s) and machine fault LED pulse oscilloscope (4s) — export ~50KB PNG cards without video."
+    "summary81": "100% local PWM 7-segment digit repair (0.2s) and machine fault LED pulse oscilloscope (4s) — export ~50KB PNG cards without video.",
+    "app82": "MeterPair",
+    "summary82": "Zero-OCR, 100% local dual-period utility meter comparison card generator with previous strip overlay and 0.1 red-digit mask."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -435,7 +437,9 @@ const messages = {
     "app80": "管室速遞哨",
     "summary80": "免買系統的社區管理室救星：掃條碼拍外觀＋一鍵不可逆馬賽克姓名電話、30 天自動焚毀、加密換班交接，秒出零住戶個資 LINE 催領燈號看板。",
     "app81": "機台脈搏與破字修復鏡",
-    "summary81": "100% 本機光學儀器：0.2 秒疊幀修補冰櫃／電子錶 PWM 破字，4 秒免錄影鎖定故障燈畫亮滅方波，秒出 50KB 診斷卡傳 LINE。"
+    "summary81": "100% 本機光學儀器：0.2 秒疊幀修補冰櫃／電子錶 PWM 破字，4 秒免錄影鎖定故障燈畫亮滅方波，秒出 50KB 診斷卡傳 LINE。",
+    "app82": "抄錶雙影帳",
+    "summary82": "刻意不做易錯反光 OCR，疊加上期數字條與台灣電／水／瓦斯錶紅字 0.1 遮罩，一拍輸出零爭議 LINE 雙期對帳圖卡（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -653,7 +657,9 @@ const messages = {
     "app80": "管室速递哨",
     "summary80": "免买系统的社区物业前台助手：扫码拍外观＋一键不可逆马赛克姓名电话、30 天自动销毁、加密换班交接，秒出零隐私催领灯号看板。",
     "app81": "机台脉搏与破字修复镜",
-    "summary81": "100% 本地光学仪器：0.2 秒叠帧修补 PWM 闪烁破字，4 秒免录视频锁定故障灯画亮灭方波，导出 50KB 诊断卡。"
+    "summary81": "100% 本地光学仪器：0.2 秒叠帧修补 PWM 闪烁破字，4 秒免录视频锁定故障灯画亮灭方波，导出 50KB 诊断卡。",
+    "app82": "抄表双影账",
+    "summary82": "刻意不做易错反光 OCR，叠加上期数字条与红字 0.1 遮罩，一拍输出零争议双期对账图卡（Beta）。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -871,7 +877,9 @@ const messages = {
     "app80": "宅配ボード",
     "summary80": "端末内完結の宅配管理ツール。バーコード読取＋不可逆モザイク、30日自動消去、暗号化引継ぎ、個人情報ゼロの受取通知カード出力に対応。",
     "app81": "点滅・欠字診断レンズ",
-    "summary81": "完全ローカルの光学診断ツール。0.2秒でPWM欠字を復元し、4秒で故障LEDの点滅波形を約50KBのPNGカードに出力。"
+    "summary81": "完全ローカルの光学診断ツール。0.2秒でPWM欠字を復元し、4秒で故障LEDの点滅波形を約50KBのPNGカードに出力。",
+    "app82": "検針ペア帳",
+    "summary82": "OCR不要・完全ローカルで前回検針帯と0.1赤枠を重ね、2期比較PNGカードを即生成（Beta）。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1089,7 +1097,9 @@ const messages = {
     "app80": "택배 알림판",
     "summary80": "100% 로컬 택배 접수판. 바코드 스캔·영구 모자이크, 30일 자동 파기, 암호화 인수인계, 개인정보 없는 수령 알림 카드 생성.",
     "app81": "LED 점멸·깨짐 진단기",
-    "summary81": "100% 로컬 광학 진단기. 0.2초 다중 프레임으로 깨진 숫자를 복원하고 4초 LED 점멸 파형을 약 50KB PNG 카드로 저장합니다."
+    "summary81": "100% 로컬 광학 진단기. 0.2초 다중 프레임으로 깨진 숫자를 복원하고 4초 LED 점멸 파형을 약 50KB PNG 카드로 저장합니다.",
+    "app82": "계량기 비교장",
+    "summary82": "OCR 없이 지난번 숫자 띠와 0.1 빨간 소수 마스크를 겹쳐 2기 비교 카드를 즉시 생성합니다(Beta)."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1307,7 +1317,9 @@ const messages = {
     "app80": "Panel de Paquetes",
     "summary80": "Registro local de paquetes sin subidas: mosaico irreversible en etiquetas, borrado automático en 30 días, traspaso cifrado y tarjetas sin datos personales.",
     "app81": "PulseRead Diagnóstico LED",
-    "summary81": "Reparación PWM de dígitos (0,2 s) y osciloscopio de LED (4 s) 100 % local en PNG (~50 KB)."
+    "summary81": "Reparación PWM de dígitos (0,2 s) y osciloscopio de LED (4 s) 100 % local en PNG (~50 KB).",
+    "app82": "MeterPair · Lecturas",
+    "summary82": "Comparador local de medidores sin OCR: superpone la tira anterior y la máscara 0.1 para crear tarjetas PNG (Beta)."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1525,7 +1537,9 @@ const messages = {
     "app80": "Painel de Encomendas",
     "summary80": "Controle local de encomendas sem envios à nuvem: mosaico irreversível na etiqueta, limpeza em 30 dias, troca de turno criptografada e cartões sem dados pessoais.",
     "app81": "PulseRead Diagnóstico LED",
-    "summary81": "Reparo PWM de dígitos (0,2 s) e osciloscópio de LED (4 s) 100% local em PNG (~50 KB)."
+    "summary81": "Reparo PWM de dígitos (0,2 s) e osciloscópio de LED (4 s) 100% local em PNG (~50 KB).",
+    "app82": "MeterPair · Medidores",
+    "summary82": "Comparador local de medidores sem OCR: sobrepõe a leitura anterior e máscara 0.1 para gerar cartão PNG (Beta)."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1743,7 +1757,9 @@ const messages = {
     "app80": "Tableau Colis",
     "summary80": "Suivi local des colis sans envoi cloud : mosaïque irréversible, purge auto à 30 jours, passation chiffrée et fiches de retrait sans données personnelles.",
     "app81": "PulseRead Diagnostic LED",
-    "summary81": "Réparation PWM de chiffres (0,2 s) et oscilloscope LED (4 s) 100 % local en PNG (~50 KB)."
+    "summary81": "Réparation PWM de chiffres (0,2 s) et oscilloscope LED (4 s) 100 % local en PNG (~50 KB).",
+    "app82": "MeterPair · Relevés",
+    "summary82": "Comparateur local de compteurs sans OCR : superpose la bande précédente et le masque 0.1 en carte PNG (Beta)."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1961,7 +1977,9 @@ const messages = {
     "app80": "Paketbrett",
     "summary80": "Lokale Paketannahme ohne Upload: irreversibles Etiketten-Mosaik, 30-Tage-Löschung, verschlüsselte Schichtübergabe und Abholkarten ohne Personendaten.",
     "app81": "PulseRead LED-Diagnose",
-    "summary81": "100 % lokale PWM-Ziffernreparatur (0,2 s) und LED-Pulsmesser (4 s) als ~50-KB-PNG."
+    "summary81": "100 % lokale PWM-Ziffernreparatur (0,2 s) und LED-Pulsmesser (4 s) als ~50-KB-PNG.",
+    "app82": "MeterPair · Zähler",
+    "summary82": "Lokaler Zählervergleich ohne OCR: blendet den Vorstreifen und 0.1-Maske ein und erstellt PNG-Nachweise (Beta)."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -2179,7 +2197,9 @@ const messages = {
     "app80": "Bacheca Pacchi",
     "summary80": "Registro locale pacchi senza upload: mosaico irreversibile sull’etichetta, rimozione dopo 30 giorni, passaggio turno cifrato e schede di ritiro senza dati personali.",
     "app81": "PulseRead Diagnosi LED",
-    "summary81": "Riparazione PWM di cifre (0,2 s) e oscilloscopio LED (4 s) 100% locale in PNG (~50 KB)."
+    "summary81": "Riparazione PWM di cifre (0,2 s) e oscilloscopio LED (4 s) 100% locale in PNG (~50 KB).",
+    "app82": "MeterPair · Letture",
+    "summary82": "Confronto locale contatori senza OCR: sovrappone la striscia precedente e la maschera 0.1 in card PNG (Beta)."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2397,7 +2417,9 @@ const messages = {
     "app80": "Табло посылок",
     "summary80": "Локальный учёт посылок без загрузок: необратимая мозаика, автоудаление через 30 дней, зашифрованная передача смены и карточки без личных данных.",
     "app81": "PulseRead LED-диагностика",
-    "summary81": "Локальное восстановление цифр PWM (0,2 с) и осциллограф мигания LED (4 с) в PNG (~50 КБ)."
+    "summary81": "Локальное восстановление цифр PWM (0,2 с) и осциллограф мигания LED (4 с) в PNG (~50 КБ).",
+    "app82": "Учёт счётчиков",
+    "summary82": "Локальное сравнение счётчиков без OCR: наложение прошлой полосы и маски 0.1 с карточкой PNG (Beta)."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2615,7 +2637,9 @@ const messages = {
     "app80": "Kargo Panosu",
     "summary80": "Yüklemesiz yerel kargo takibi: kalıcı etiket mozaikleme, 30 günde otomatik silme, şifreli vardiya devri ve kişisel verisiz teslim hatırlatma kartı.",
     "app81": "PulseRead LED Tanı",
-    "summary81": "%100 yerel PWM rakam onarımı (0,2 sn) ve LED darbe osiloskopu (4 sn), ~50 KB PNG."
+    "summary81": "%100 yerel PWM rakam onarımı (0,2 sn) ve LED darbe osiloskopu (4 sn), ~50 KB PNG.",
+    "app82": "Sayaç Çifti",
+    "summary82": "OCR olmadan yerel sayaç karşılaştırma: önceki şerit ve 0.1 maske ile PNG kanıt kartı üretir (Beta)."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2833,7 +2857,9 @@ const messages = {
     "app80": "لوحة الطرود",
     "summary80": "لوحة محلية لإدارة الطرود دون رفع: تمويه دائم للبيانات، حذف تلقائي بعد 30 يوماً، تسليم مناوبة مشفّر وبطاقات تذكير بلا بيانات شخصية.",
     "app81": "عدسة نبض وتشخيص الشاشات",
-    "summary81": "أداة بصرية محلية لإصلاح الأرقام المتقطعة (0.2 ث) ورسم موجات وميض LED (4 ث) كصورة PNG خفيفة."
+    "summary81": "أداة بصرية محلية لإصلاح الأرقام المتقطعة (0.2 ث) ورسم موجات وميض LED (4 ث) كصورة PNG خفيفة.",
+    "app82": "مقارنة العدادات",
+    "summary82": "مقارنة محلية للعدادات دون OCR مع تراكب الشريط السابق وقناع 0.1 وتصدير بطاقة PNG (Beta)."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -3051,7 +3077,9 @@ const messages = {
     "app80": "पार्सल बोर्ड",
     "summary80": "100% लोकल पार्सल डेस्क: स्थायी लेबल मोज़ेक, 30-दिन ऑटो-पर्ज, एन्क्रिप्टेड शिफ्ट हैंडऑफ़ और बिना निजी डेटा के पिकअप रिमाइंडर कार्ड।",
     "app81": "पल्सरीड एलईडी जांच",
-    "summary81": "100% लोकल PWM अंक मरम्मत (0.2 सेकंड) और LED पल्स ऑसिलोस्कोप (4 सेकंड), ~50KB PNG।"
+    "summary81": "100% लोकल PWM अंक मरम्मत (0.2 सेकंड) और LED पल्स ऑसिलोस्कोप (4 सेकंड), ~50KB PNG।",
+    "app82": "मीटर जोड़ी",
+    "summary82": "बिना OCR के स्थानीय मीटर तुलना: पिछली पट्टी व 0.1 मास्क के साथ दो-अवधि PNG कार्ड बनाएँ (Beta)."
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -3269,7 +3297,9 @@ const messages = {
     "app80": "পার্সেল বোর্ড",
     "summary80": "১০০% লোকাল পার্সেল ডেস্ক: স্থায়ী লেবেল মোজাইক, ৩০ দিনে স্বয়ংক্রিয় মুছে ফেলা, এনক্রিপ্টেড শিফট হ্যান্ডঅফ ও ব্যক্তিগত তথ্যবিহীন পিকআপ কার্ড।",
     "app81": "পালসরিড এলইডি নির্ণয়",
-    "summary81": "১০০% লোকাল PWM সংখ্যা মেরামত (০.২ সে.) ও LED পালস অসিলোস্কোপ (৪ সে.), ~৫০KB PNG।"
+    "summary81": "১০০% লোকাল PWM সংখ্যা মেরামত (০.২ সে.) ও LED পালস অসিলোস্কোপ (৪ সে.), ~৫০KB PNG।",
+    "app82": "মিটার জোড়া",
+    "summary82": "OCR ছাড়াই স্থানীয় মিটার তুলনা: আগের স্ট্রিপ ও 0.1 মাস্কসহ PNG প্রমাণ কার্ড তৈরি করুন (Beta)."
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3487,7 +3517,9 @@ const messages = {
     "app80": "Papan Paket",
     "summary80": "Papan paket 100% lokal tanpa unggah: mozaik label permanen, hapus otomatis 30 hari, serah terima terenkripsi, dan kartu pengingat tanpa data pribadi.",
     "app81": "PulseRead Diagnostik LED",
-    "summary81": "Perbaikan angka PWM (0,2 dtk) & osiloskop LED (4 dtk) 100% lokal dalam PNG ~50 KB."
+    "summary81": "Perbaikan angka PWM (0,2 dtk) & osiloskop LED (4 dtk) 100% lokal dalam PNG ~50 KB.",
+    "app82": "Catat Meteran",
+    "summary82": "Pembanding meteran lokal tanpa OCR dengan hamparan strip lama dan masker 0.1 menjadi kartu PNG (Beta)."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3705,7 +3737,9 @@ const messages = {
     "app80": "Bảng Bưu Kiện",
     "summary80": "Quản lý bưu kiện cục bộ 100%: làm mờ nhãn vĩnh viễn, tự xóa sau 30 ngày, bàn giao ca mã hóa và thẻ nhắc lấy hàng không lộ thông tin cá nhân.",
     "app81": "PulseRead Chẩn đoán LED",
-    "summary81": "Sửa số PWM (0,2s) & đo xung LED báo lỗi (4s) 100% cục bộ, xuất PNG ~50KB."
+    "summary81": "Sửa số PWM (0,2s) & đo xung LED báo lỗi (4s) 100% cục bộ, xuất PNG ~50KB.",
+    "app82": "So sánh đồng hồ",
+    "summary82": "So sánh đồng hồ cục bộ không OCR: chồng dải số cũ và mặt nạ 0.1 để xuất thẻ PNG (Beta)."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3923,7 +3957,9 @@ const messages = {
     "app80": "บอร์ดพัสดุ",
     "summary80": "บอร์ดรับพัสดุในเครื่อง 100% ไม่อัปโหลด: โมเสกป้ายชื่อถาวร ลบอัตโนมัติใน 30 วัน ส่งต่องานแบบเข้ารหัส และการ์ดแจ้งรับพัสดุไร้ข้อมูลส่วนตัว",
     "app81": "เครื่องอ่านชีพจรและซ่อมเลข LED",
-    "summary81": "ซ่อมเลข PWM (0.2 วิ) และจับจังหวะไฟกระพริบ LED (4 วิ) แบบโลคัล 100% เป็น PNG ~50KB"
+    "summary81": "ซ่อมเลข PWM (0.2 วิ) และจับจังหวะไฟกระพริบ LED (4 วิ) แบบโลคัล 100% เป็น PNG ~50KB",
+    "app82": "เทียบมิเตอร์",
+    "summary82": "เทียบมิเตอร์แบบออฟไลน์ไม่ใช้ OCR ซ้อนแถบครั้งก่อนและหน้ากาก 0.1 ส่งออกการ์ด PNG (Beta)."
   }
 };
 

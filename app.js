@@ -11,6 +11,7 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const searchTerms = {
+  "meter-pair": "抄錶 抄表 雙影帳 双影账 電錶 水錶 瓦斯錶 电表 水表 燃气表 租屋 對帳 对账 房東 房客 0.1 紅字 遮罩 疊影 雙期 圖卡 零OCR 離線 meter pair utility electric water gas landlord tenant reading overlay strip line card offline beta 検針 계량기",
   "pulse-read": "機台 脈搏 破字 修復 七段 顯示器 冰櫃 電子錶 故障燈 閃燈 波形 方波 診斷 頻閃 PWM LED LCD 連閃 診斷卡 LINE 维修 机台 闪烁 故障灯 波形 破字 修复 pulse read pwm repair 7-segment flicker oscilloscope blink fault led square wave diagnostic png",
   "parcel-board": "包裹 管理室 社區 宅配 速遞 催領 看板 馬賽克 零個資 交接 換班 條碼 冷藏 物业 前台 快递 催领 马赛克 零隐私 条码 parcel board mailroom building desk pickup reminder mosaic zero pii line handoff encrypted barcode shelf 宅配 マンション 택배 경비실",
   "same-frame": "相機 拍照 構圖 疊圖 交換 旅遊 取景 合照 相机 拍照 构图 叠图 camera photo framing overlay match background",

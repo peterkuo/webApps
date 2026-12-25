@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#e6eeef"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#cddde1" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#2a5a68"/>
+  <rect x="116" y="128" width="76" height="32" rx="7" fill="#f5f3ec"/>
+  <rect x="116" y="172" width="76" height="32" rx="7" fill="#f5f3ec"/>
+  <rect x="171" y="135" width="14" height="18" rx="3" fill="#c84b31"/>
+  <rect x="171" y="179" width="14" height="18" rx="3" fill="#c84b31"/>
+  <text x="248" y="156" fill="#2a5a68" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · ZERO-OCR METER COMPARISON</text>
+  <text x="248" y="216" fill="#1e3c45" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">MeterPair</text>
+  <text x="96" y="308" fill="#1e3c45" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">抄錶雙影帳</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Previous strip overlay · 0.1 red-digit mask · Dual-period LINE PNG card</text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="#e6eeef"/>
+    <text x="28" y="45" fill="#1e3c45" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Zero upload · Open source · Free · Downloadable offline HTML</text>
+  </g>
+</svg>
