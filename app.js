@@ -75,6 +75,7 @@ const searchTerms = {
   "liars-dice": "吹牛骰 吹牛 骰盅 防作弊 SHA-256 派對 派对 聚會 聚会 喝酒 桌遊 桌游 P2P QR liars dice perudo bluff dice commit reveal ブラフ ライアーズダイス",
   "mancala": "播棋 寶石棋 宝石棋 非洲棋 卡拉棋 6級AI 殘局 残局 名局 P2P mancala kalah oware sowing board game マンカラ 만칼라 ô ăn quan หมากหลุม",
   "quoridor": "步步為營 步步为营 圍牆棋 围墙棋 迷宮棋 迷宫棋 桌遊 桌游 6級AI P2P quoridor wall maze abstract strategy コリドール 쿼리도",
+  "personal-color": "四季個人色彩 個人色彩 色彩診斷 冷暖皮 四季型 春夏秋冬 暖亮 冷柔 暖深 冷豔 色布 金銀 飾品 測驗 色票 卡 零上傳 本機 離線 个人色彩 色彩诊断 冷暖皮 金银 测试 personal color draping undertone spring summer autumn winter gold silver quiz palette card png パーソナルカラー 퍼스널컬러 colorimetría armocromia",
   "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
 

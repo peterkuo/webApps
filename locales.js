@@ -183,7 +183,9 @@ const messages = {
     "app63": "Quoridor",
     "summary63": "Play Quoridor offline with 6 AI levels, tactical wall placement, shortest-path rules, and P2P QR duels.",
     "app64": "Shogi",
-    "summary64": "Play Japanese Chess (Shogi) offline with 6 AI levels, drops & promotions, classic studies, and P2P QR rooms."
+    "summary64": "Play Japanese Chess (Shogi) offline with 6 AI levels, drops & promotions, classic studies, and P2P QR rooms.",
+    "app65": "Personal Color",
+    "summary65": "Private, zero-upload four-season personal color draping with gold/silver check, 5-question quiz, and shareable PNG palette cards."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -367,7 +369,9 @@ const messages = {
     "app63": "步步為營",
     "summary63": "經典抽象桌遊「步步為營」，支援 6 級 AI、築牆封路策略、殘局研究與 QR P2P 線上對決。",
     "app64": "將棋",
-    "summary64": "正統日本將棋，完整支援打入與升變、6 級 AI、名局與詰將棋打譜、擺殘局與 QR P2P 對戰。"
+    "summary64": "正統日本將棋，完整支援打入與升變、6 級 AI、名局與詰將棋打譜、擺殘局與 QR P2P 對戰。",
+    "app65": "四季個人色彩",
+    "summary65": "100% 純本機零上傳四季個人色彩測評：前鏡頭／自拍套框、雙季 PK、金銀飾品對比、5 題測評與 IG/Threads 命定色票卡（Beta）。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -551,7 +555,9 @@ const messages = {
     "app63": "步步为营",
     "summary63": "经典抽象桌游「步步为营」，支持 6 级 AI、筑墙封路策略、残局研究与 QR P2P 线上对决。",
     "app64": "将棋",
-    "summary64": "正统日本将棋，完整支持打入与升变、6 级 AI、名局与诘将棋打谱、摆残局与 QR P2P 对战。"
+    "summary64": "正统日本将棋，完整支持打入与升变、6 级 AI、名局与诘将棋打谱、摆残局与 QR P2P 对战。",
+    "app65": "四季个人色彩",
+    "summary65": "100% 纯本地零上传四季个人色彩测评：前置镜头/自拍套框、双季对比、金银饰品对照、5 题快测与命定色卡导出。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -735,7 +741,9 @@ const messages = {
     "app63": "コリドール",
     "summary63": "6段階AI・壁配置戦略・詰棋・QR P2P対戦に対応したオフラインのコリドール。",
     "app64": "将棋",
-    "summary64": "6段階AI・名局棋譜・詰将棋・QR P2P対戦に対応したオフライン将棋。"
+    "summary64": "6段階AI・名局棋譜・詰将棋・QR P2P対戦に対応したオフライン将棋。",
+    "app65": "パーソナルカラー",
+    "summary65": "端末内完結・送信ゼロのパーソナルカラー診断。四季ドレープ比較、金銀チェック、5問テスト、PNGパレットカード書き出し対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -919,7 +927,9 @@ const messages = {
     "app63": "쿼리도",
     "summary63": "6단계 AI, 벽 배치 전략, QR P2P 대전을 지원하는 오프라인 쿼리도.",
     "app64": "쇼기",
-    "summary64": "6단계 AI, 기보 연구, 쓰메쇼기, QR P2P를 지원하는 오프라인 일본 쇼기."
+    "summary64": "6단계 AI, 기보 연구, 쓰메쇼기, QR P2P를 지원하는 오프라인 일본 쇼기.",
+    "app65": "퍼스널 컬러",
+    "summary65": "업로드 없는 100% 기기 내 퍼스널 컬러 진단: 사계절 드레이프, 골드·실버 비교, 5문항 테스트, PNG 컬러 카드 저장."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1103,7 +1113,9 @@ const messages = {
     "app63": "Quoridor — Juego de caminos",
     "summary63": "Quoridor offline con 6 niveles de IA, estrategia de muros y duelos P2P con QR.",
     "app64": "Shogi",
-    "summary64": "Shogi (ajedrez japonés) offline con 6 niveles de IA, partidas clásicas y P2P QR."
+    "summary64": "Shogi (ajedrez japonés) offline con 6 niveles de IA, partidas clásicas y P2P QR.",
+    "app65": "Colorimetría Personal",
+    "summary65": "Análisis de colorimetría personal de 4 estaciones 100% local sin subidas, con prueba oro/plata, test de 5 preguntas y tarjeta PNG."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1287,7 +1299,9 @@ const messages = {
     "app63": "Quoridor — Jogo de labirinto",
     "summary63": "Quoridor offline com 6 níveis de IA, estratégia de muros e duelos P2P via QR.",
     "app64": "Shogi",
-    "summary64": "Shogi (xadrez japonês) offline com 6 níveis de IA, estudos e salas P2P via QR."
+    "summary64": "Shogi (xadrez japonês) offline com 6 níveis de IA, estudos e salas P2P via QR.",
+    "app65": "Coloração Pessoal",
+    "summary65": "Coloração pessoal das 4 estações 100% local e sem uploads: tecidos, teste ouro/prata, quiz de 5 perguntas e cartão PNG."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1471,7 +1485,9 @@ const messages = {
     "app63": "Quoridor — Jeu de labyrinthe",
     "summary63": "Quoridor hors ligne avec 6 niveaux d’IA, stratégie de barrières et duels P2P QR.",
     "app64": "Shogi",
-    "summary64": "Shogi (échecs japonais) hors ligne avec 6 niveaux d’IA, études et P2P QR."
+    "summary64": "Shogi (échecs japonais) hors ligne avec 6 niveaux d’IA, études et P2P QR.",
+    "app65": "Colorimétrie Personnelle",
+    "summary65": "Colorimétrie personnelle 4 saisons 100 % locale sans envoi : drapés, test or/argent, quiz en 5 questions et carte PNG."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1655,7 +1671,9 @@ const messages = {
     "app63": "Quoridor — Labyrinthspiel",
     "summary63": "Quoridor offline mit 6 KI-Stufen, Wandstrategie und QR-P2P-Duellen.",
     "app64": "Shogi",
-    "summary64": "Shogi (japanisches Schach) offline mit 6 KI-Stufen, Studien und QR-P2P."
+    "summary64": "Shogi (japanisches Schach) offline mit 6 KI-Stufen, Studien und QR-P2P.",
+    "app65": "Farbtypberatung",
+    "summary65": "100 % lokale 4-Jahreszeiten-Farbtypberatung ohne Upload: Tücher, Gold/Silber-Check, 5-Fragen-Test und PNG-Farbkarte."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1839,7 +1857,9 @@ const messages = {
     "app63": "Quoridor — Gioco di percorso",
     "summary63": "Quoridor offline con 6 livelli IA, strategia dei muri e duelli P2P con QR.",
     "app64": "Shogi",
-    "summary64": "Shogi (scacchi giapponesi) offline con 6 livelli IA, studi e stanze P2P QR."
+    "summary64": "Shogi (scacchi giapponesi) offline con 6 livelli IA, studi e stanze P2P QR.",
+    "app65": "Armocromia",
+    "summary65": "Armocromia delle 4 stagioni 100% locale senza caricamenti: drappi, test oro/argento, quiz di 5 domande e card PNG."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2023,7 +2043,9 @@ const messages = {
     "app63": "Коридор",
     "summary63": "Коридор офлайн: 6 уровней ИИ, тактика стен и P2P-дуэли по QR.",
     "app64": "Сёги",
-    "summary64": "Сёги (японские шахматы) офлайн: 6 уровней ИИ, задачи и P2P по QR."
+    "summary64": "Сёги (японские шахматы) офлайн: 6 уровней ИИ, задачи и P2P по QR.",
+    "app65": "Цветотип",
+    "summary65": "Локальный анализ цветотипа 4 сезонов без загрузки фото: драпировка, тест золото/серебро, квиз из 5 вопросов и PNG-карта."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2207,7 +2229,9 @@ const messages = {
     "app63": "Quoridor — Strateji Oyunu",
     "summary63": "6 yapay zeka seviyesi, duvar stratejisi ve QR P2P ile çevrimdışı Quoridor.",
     "app64": "Şogi",
-    "summary64": "6 yapay zeka seviyesi, klasik oyunlar ve QR P2P ile çevrimdışı Şogi."
+    "summary64": "6 yapay zeka seviyesi, klasik oyunlar ve QR P2P ile çevrimdışı Şogi.",
+    "app65": "Kişisel Renk Analizi",
+    "summary65": "Yükleme olmadan %100 cihaz içi 4 mevsim kişisel renk analizi: kumaş çerçeveleri, altın/gümüş testi, 5 soruluk test ve PNG kart."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2391,7 +2415,9 @@ const messages = {
     "app63": "كوريدور",
     "summary63": "لعبة كوريدور دون إنترنت مع 6 مستويات ذكاء اصطناعي ومبارزات P2P عبر QR.",
     "app64": "شوغي",
-    "summary64": "الشوغي (الشطرنج الياباني) دون إنترنت مع 6 مستويات ذكاء اصطناعي وغرف QR P2P."
+    "summary64": "الشوغي (الشطرنج الياباني) دون إنترنت مع 6 مستويات ذكاء اصطناعي وغرف QR P2P.",
+    "app65": "الألوان الشخصية",
+    "summary65": "تحليل الألوان الشخصية للفصول الأربعة محليًا بالكامل دون رفع الصور، مع مقارنة الذهب والفضة واختبار من 5 أسئلة وبطاقة PNG."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2575,7 +2601,9 @@ const messages = {
     "app63": "क्वोरिडोर",
     "summary63": "6 AI स्तर, दीवार रणनीति और QR P2P के साथ ऑफ़लाइन क्वोरिडोर।",
     "app64": "शोगी",
-    "summary64": "6 AI स्तर, क्लासिक स्टडी और QR P2P रूम के साथ ऑफ़लाइन जापानी शोगी।"
+    "summary64": "6 AI स्तर, क्लासिक स्टडी और QR P2P रूम के साथ ऑफ़लाइन जापानी शोगी।",
+    "app65": "पर्सनल कलर",
+    "summary65": "बिना फोटो अपलोड किए 100% लोकल 4-सीज़न पर्सनल कलर जाँच: ड्रेप फ्रेम, गोल्ड/सिल्वर तुलना, 5-प्रश्नों का क्विज़ और PNG कार्ड।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2759,7 +2787,9 @@ const messages = {
     "app63": "কোরিডোর",
     "summary63": "৬ স্তরের AI ও QR P2P ডুয়েলসহ অফলাইন কোরিডোর।",
     "app64": "শোগি",
-    "summary64": "৬ স্তরের AI ও QR P2P রুমসহ অফলাইন জাপানি শোগি।"
+    "summary64": "৬ স্তরের AI ও QR P2P রুমসহ অফলাইন জাপানি শোগি।",
+    "app65": "পার্সোনাল কালার",
+    "summary65": "কোনো ছবি আপলোড ছাড়াই ১০০% লোকাল ৪-সিজন পার্সোনাল কালার পরীক্ষা: ড্রেপ ফ্রেম, গোল্ড/সিলভার যাচাই, ৫ প্রশ্নের কুইজ ও PNG কার্ড।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2943,7 +2973,9 @@ const messages = {
     "app63": "Quoridor — Permainan Papan",
     "summary63": "Quoridor offline dengan 6 level AI, strategi dinding, dan duel P2P QR.",
     "app64": "Shogi",
-    "summary64": "Shogi (catur Jepang) offline dengan 6 level AI, studi klasik, dan P2P QR."
+    "summary64": "Shogi (catur Jepang) offline dengan 6 level AI, studi klasik, dan P2P QR.",
+    "app65": "Warna Personal",
+    "summary65": "Tes warna personal 4 musim 100% lokal tanpa unggah foto: bingkai drape, cek emas/perak, kuis 5 pertanyaan, dan kartu PNG."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3127,7 +3159,9 @@ const messages = {
     "app63": "Quoridor — Cờ mê cung",
     "summary63": "Quoridor ngoại tuyến với 6 cấp AI, chiến thuật dựng tường và đấu P2P QR.",
     "app64": "Cờ Shogi",
-    "summary64": "Cờ Shogi Nhật Bản ngoại tuyến với 6 cấp AI, kỳ phổ kinh điển và P2P QR."
+    "summary64": "Cờ Shogi Nhật Bản ngoại tuyến với 6 cấp AI, kỳ phổ kinh điển và P2P QR.",
+    "app65": "Màu Sắc Cá Nhân",
+    "summary65": "Phân tích màu sắc cá nhân 4 mùa 100% cục bộ không tải ảnh lên: khung vải, so sánh vàng/bạc, trắc nghiệm 5 câu và thẻ PNG."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3311,7 +3345,9 @@ const messages = {
     "app63": "ควอริดอร์",
     "summary63": "Quoridor ออฟไลน์พร้อม AI 6 ระดับ กลยุทธ์วางกำแพง และดวล P2P ผ่าน QR",
     "app64": "โชงิ",
-    "summary64": "โชงิ (หมากรุกญี่ปุ่น) ออฟไลน์พร้อม AI 6 ระดับ ศึกษากระดานคลาสสิก และ P2P QR"
+    "summary64": "โชงิ (หมากรุกญี่ปุ่น) ออฟไลน์พร้อม AI 6 ระดับ ศึกษากระดานคลาสสิก และ P2P QR",
+    "app65": "สีประจำตัว",
+    "summary65": "วิเคราะห์สีประจำตัว 4 ฤดูแบบออฟไลน์ในเครื่อง 100% ไม่อัปโหลดรูป เทียบผ้าสี ทอง/เงิน แบบทดสอบ 5 ข้อ และการ์ด PNG"
   }
 };
 
