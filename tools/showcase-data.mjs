@@ -1602,6 +1602,38 @@ export const SHOWCASE = {
       keywords: '證件排版 A4, 身分證正反面列印, 1:1 實尺寸影印, 證件防盜浮水印, 收據拼頁 PDF, 4x6 大頭照排版, 超商列印, 零上傳, TaiOne',
       faq: ['放入的證件照或收據會上傳到雲端或留在手機快取嗎？', '完全不會！所有排版、浮水印與 PDF 編碼都在本機記憶體完成，重新整理或關閉網頁後照片就會自動清空。']
     }
+  },
+  'word-guess-daily': {
+    en: {
+      headline: 'A clean, ad-free 5-letter English word game with global Daily puzzles, unlimited Practice, and offline play.',
+      problem: [
+        ['Ads, pop-ups, and paywalls interrupt a quick daily word game', 'Zero ads, zero login walls — open and guess your first word in one second'],
+        ['Running out of puzzles after one daily word', 'Switch anytime to unlimited Practice mode with its own stats and streak curve']
+      ],
+      highlights: [
+        'Deterministic global Daily puzzle (with countdown) plus unlimited Practice mode avoiding recent repeats',
+        'Built-in offline dictionary of 2,236 everyday answers and 3,594 valid guesses, accurate duplicate-letter evaluation, and optional Hard Mode',
+        'High-contrast colorblind mode (orange/blue), 30-game SVG streak curve, and spoiler-free emoji grid sharing'
+      ],
+      scenarios: ['A focused 2-minute daily English vocabulary warm-up', 'Commuting or flying offline with unlimited Practice rounds', 'Sharing spoiler-free emoji results with friends without sign-up'],
+      keywords: 'word guess daily, wordle alternative, free 5 letter word game, ad-free word puzzle, offline word game, unlimited practice, TaiOne',
+      faq: ['Does Word Guess Daily work offline and save my streak?', 'Yes. The entire 3,500+ word dictionary runs locally in your browser with zero ads, saves both Daily and Practice streaks on your device, and can be downloaded as a single offline HTML file.']
+    },
+    'zh-TW': {
+      headline: '零廣告、無訂閱牆的經典 5 字母英文猜詞：全球同題每日挑戰 × 無限練習，斷網也能玩。',
+      problem: [
+        ['想輕鬆玩一局猜詞卻滿屏廣告、註冊牆與彈窗', '零廣告、免登入，打開 1 秒就能直接輸入猜詞'],
+        ['每天只玩一題不夠過癮，或想單純練單字手感', '隨時切換「無限練習」模式，獨立保存統計與連勝曲線']
+      ],
+      highlights: [
+        '全球同日同題「每日挑戰」（附下一題倒數）＋避開近期重複題目的「無限練習」雙模式',
+        '內建 2,236 個精選答案詞與 3,594 個有效猜測詞、精準雙階段重複字母判定與可選困難模式',
+        '高對比色盲模式（橘／藍）、近 30 局 SVG 連勝曲線與一鍵複製不劇透彩色方塊 Emoji 戰績'
+      ],
+      scenarios: ['每天通勤 2 分鐘輕鬆暖身練英文單字手感', '搭機或離線時打開無限練習連續闖關', '一鍵複製不劇透 Emoji 戰績分享給朋友挑戰'],
+      keywords: '每日五字猜詞, 猜單字遊戲, Wordle 替代, 免費英文猜詞, 無限練習, 無廣告, 離線單檔, TaiOne',
+      faq: ['離線也能玩並保存連勝紀錄嗎？', '可以！完整 3,500+ 詞庫與雙模式進度全在本機運作，支援加入主畫面與下載單一離線 HTML 檔，完全零廣告零上傳。']
+    }
   }
 };
 

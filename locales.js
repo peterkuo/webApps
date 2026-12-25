@@ -191,7 +191,9 @@ const messages = {
     "app67": "Watermark Shield",
     "summary67": "Add tiled anti-theft watermarks to IDs, passports, and contracts 100% offline with presets, batch ZIP, and EXIF stripping.",
     "app68": "Resume Craft",
-    "summary68": "Clean, zero-watermark A4 ATS resume builder with 3 templates, drag-and-drop sorting, instant PDF print, and JSON backup."
+    "summary68": "Clean, zero-watermark A4 ATS resume builder with 3 templates, drag-and-drop sorting, instant PDF print, and JSON backup.",
+    "app69": "Word Guess Daily",
+    "summary69": "Ad-free 5-letter English word guessing game with Daily puzzle, unlimited Practice, colorblind mode, streak curve, and spoiler-free emoji sharing."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -383,7 +385,9 @@ const messages = {
     "app67": "證件浮水印",
     "summary67": "100% 斷網離線為身分證、護照與合約照片加上滿版斜紋防盜浮水印，支援常用範本、批次 ZIP 與自動清除 EXIF。",
     "app68": "履歷工坊",
-    "summary68": "零浮水印純淨 A4 ATS 履歷產生器：3 套高質感模板、拖曳排序、即時單頁預覽、一鍵輸出 PDF 與 JSON 備份。"
+    "summary68": "零浮水印純淨 A4 ATS 履歷產生器：3 套高質感模板、拖曳排序、即時單頁預覽、一鍵輸出 PDF 與 JSON 備份。",
+    "app69": "每日五字猜詞",
+    "summary69": "零廣告經典 5 字母英文猜詞，支援全球同題每日挑戰、無限練習、色盲高對比模式、連勝曲線與不劇透 Emoji 戰績分享。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -575,7 +579,9 @@ const messages = {
     "app67": "证件水印",
     "summary67": "100% 断网离线为身份证、护照与合同照片添加满版斜纹防盗水印，支持常用模板、批量 ZIP 与自动清除 EXIF。",
     "app68": "简历工坊",
-    "summary68": "零水印纯净 A4 ATS 简历生成器：3 套高质感模板、拖拽排序、实时单页预览、一键导出 PDF 与 JSON 备份。"
+    "summary68": "零水印纯净 A4 ATS 简历生成器：3 套高质感模板、拖拽排序、实时单页预览、一键导出 PDF 与 JSON 备份。",
+    "app69": "每日五字猜词",
+    "summary69": "零广告经典 5 字母英文猜词，支持每日全球同题、无限练习、色盲高对比模式、连胜曲线与不剧透表情战绩分享。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -767,7 +773,9 @@ const messages = {
     "app67": "透かしシールド",
     "summary67": "身分証・パスポート・契約書に100%オフラインで斜め透かしを追加。テンプレート、一括ZIP、EXIF自動削除に対応。",
     "app68": "履歴書メーカー",
-    "summary68": "透かしなし・完全オフラインの A4 ATS 履歴書メーカー。3 テンプレート、並び替え、PDF 出力、JSON バックアップ対応。"
+    "summary68": "透かしなし・完全オフラインの A4 ATS 履歴書メーカー。3 テンプレート、並び替え、PDF 出力、JSON バックアップ対応。",
+    "app69": "毎日5文字クイズ",
+    "summary69": "広告なしの5文字英単語クイズ。毎日の共通問題、無制限練習、色覚配慮モード、連勝グラフ、ネタバレなし共有に対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -959,7 +967,9 @@ const messages = {
     "app67": "워터마크 방패",
     "summary67": "신분증·여권·계약서에 100% 오프라인으로 대각선 워터마크를 추가합니다. 템플릿, 일괄 ZIP, EXIF 자동 제거 지원.",
     "app68": "이력서 만들기",
-    "summary68": "워터마크 없는 오프라인 A4 ATS 이력서 생성기. 3가지 템플릿, 순서 변경, PDF 저장, JSON 백업을 지원합니다."
+    "summary68": "워터마크 없는 오프라인 A4 ATS 이력서 생성기. 3가지 템플릿, 순서 변경, PDF 저장, JSON 백업을 지원합니다.",
+    "app69": "매일 5글자 퀴즈",
+    "summary69": "광고 없는 5글자 영단어 퀴즈. 매일 공통 문제, 무제한 연습, 고대비 색각 모드, 연승 그래프, 스포일러 없는 공유 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1151,7 +1161,9 @@ const messages = {
     "app67": "Escudo de marca de agua",
     "summary67": "Añade marcas de agua antirrobo a DNI, pasaportes y contratos 100% sin conexión con plantillas, ZIP por lotes y sin EXIF.",
     "app68": "Creador de CV",
-    "summary68": "Creador de CV A4 compatible con ATS, sin marca de agua ni registro: 3 plantillas, ordenamiento, PDF y respaldo JSON."
+    "summary68": "Creador de CV A4 compatible con ATS, sin marca de agua ni registro: 3 plantillas, ordenamiento, PDF y respaldo JSON.",
+    "app69": "Palabra Diaria",
+    "summary69": "Juego de adivinar palabras de 5 letras sin anuncios, con reto diario, práctica ilimitada, modo daltónico, racha y resultados sin spoilers."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1343,7 +1355,9 @@ const messages = {
     "app67": "Escudo de marca d’água",
     "summary67": "Adicione marcas d’água antifurto em RG, passaportes e contratos 100% offline com modelos, ZIP em lote e remoção de EXIF.",
     "app68": "Criador de Currículo",
-    "summary68": "Criador de currículo A4 compatível com ATS, sem marca d’água: 3 modelos, reordenação, exportação PDF e backup JSON."
+    "summary68": "Criador de currículo A4 compatível com ATS, sem marca d’água: 3 modelos, reordenação, exportação PDF e backup JSON.",
+    "app69": "Palavra Diária",
+    "summary69": "Jogo de palavras de 5 letras sem anúncios, com desafio diário, prática ilimitada, modo daltônico, gráfico de sequência e compartilhamento sem spoilers."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1535,7 +1549,9 @@ const messages = {
     "app67": "Bouclier filigrane",
     "summary67": "Ajoutez des filigranes antivol aux pièces d’identité, passeports et contrats 100% hors ligne avec modèles, ZIP et sans EXIF.",
     "app68": "Créateur de CV",
-    "summary68": "Créateur de CV A4 compatible ATS sans filigrane : 3 modèles, réorganisation, export PDF instantané et sauvegarde JSON."
+    "summary68": "Créateur de CV A4 compatible ATS sans filigrane : 3 modèles, réorganisation, export PDF instantané et sauvegarde JSON.",
+    "app69": "Mot du Jour",
+    "summary69": "Jeu de mots de 5 lettres sans publicité avec défi quotidien, entraînement illimité, mode daltonien, courbe de série et partage sans spoiler."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1727,7 +1743,9 @@ const messages = {
     "app67": "Wasserzeichen-Schutz",
     "summary67": "Füge Ausweisen, Pässen und Verträgen 100% offline Wasserzeichen hinzu — mit Vorlagen, Stapel-ZIP und EXIF-Entfernung.",
     "app68": "Lebenslauf-Editor",
-    "summary68": "ATS-freundlicher A4-Lebenslauf-Editor ohne Wasserzeichen: 3 Vorlagen, Sortierung, PDF-Druck und JSON-Backup."
+    "summary68": "ATS-freundlicher A4-Lebenslauf-Editor ohne Wasserzeichen: 3 Vorlagen, Sortierung, PDF-Druck und JSON-Backup.",
+    "app69": "Wort des Tages",
+    "summary69": "Werbefreies 5-Buchstaben-Wortratespiel mit Tagesrätsel, unbegrenztem Üben, Farbenblind-Modus, Serienkurve und spoilerfreiem Teilen."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1919,7 +1937,9 @@ const messages = {
     "app67": "Scudo filigrana",
     "summary67": "Aggiungi filigrane antifurto a documenti, passaporti e contratti 100% offline con modelli, ZIP multipli e rimozione EXIF.",
     "app68": "Creatore di CV",
-    "summary68": "Creatore di CV A4 compatibile ATS senza filigrana: 3 modelli, riordino, esportazione PDF e backup JSON."
+    "summary68": "Creatore di CV A4 compatibile ATS senza filigrana: 3 modelli, riordino, esportazione PDF e backup JSON.",
+    "app69": "Parola del Giorno",
+    "summary69": "Gioco di parole da 5 lettere senza pubblicità con sfida quotidiana, pratica illimitata, modalità daltonici, grafico delle serie e condivisione senza spoiler."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -2111,7 +2131,9 @@ const messages = {
     "app67": "Щит водяных знаков",
     "summary67": "Наносите водяные знаки на паспорта, ID и договоры 100% офлайн: шаблоны, пакетный ZIP и удаление EXIF.",
     "app68": "Конструктор резюме",
-    "summary68": "Чистый конструктор резюме A4 для ATS без водяных знаков: 3 шаблона, сортировка, экспорт PDF и резервная копия JSON."
+    "summary68": "Чистый конструктор резюме A4 для ATS без водяных знаков: 3 шаблона, сортировка, экспорт PDF и резервная копия JSON.",
+    "app69": "Слово дня",
+    "summary69": "Игра по угадыванию английских слов из 5 букв без рекламы: слово дня, безлимитная практика, контрастный режим, график серий и обмен без спойлеров."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -2303,7 +2325,9 @@ const messages = {
     "app67": "Filigran Kalkanı",
     "summary67": "Kimlik, pasaport ve sözleşmelere %100 çevrimdışı filigran ekleyin: şablonlar, toplu ZIP ve EXIF temizleme.",
     "app68": "Özgeçmiş Oluşturucu",
-    "summary68": "Filigransız, çevrimdışı A4 ATS özgeçmiş oluşturucu: 3 şablon, sıralama, anında PDF çıktısı ve JSON yedekleme."
+    "summary68": "Filigransız, çevrimdışı A4 ATS özgeçmiş oluşturucu: 3 şablon, sıralama, anında PDF çıktısı ve JSON yedekleme.",
+    "app69": "Günün Kelimesi",
+    "summary69": "Reklamsız 5 harfli İngilizce kelime oyunu: günün kelimesi, sınırsız pratik, renk körü modu, seri grafiği ve spoilersız paylaşım."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -2495,7 +2519,9 @@ const messages = {
     "app67": "درع العلامة المائية",
     "summary67": "أضف علامات مائية للحماية على الهويات والجوازات والعقود 100% دون اتصال مع قوالب وZIP دفعي وحذف EXIF.",
     "app68": "صانع السيرة الذاتية",
-    "summary68": "صانع سيرة ذاتية A4 متوافق مع ATS بدون علامة مائية: 3 قوالب، إعادة ترتيب، تصدير PDF ونسخ احتياطي JSON."
+    "summary68": "صانع سيرة ذاتية A4 متوافق مع ATS بدون علامة مائية: 3 قوالب، إعادة ترتيب، تصدير PDF ونسخ احتياطي JSON.",
+    "app69": "كلمة اليوم",
+    "summary69": "لعبة تخمين كلمات إنجليزية من 5 أحرف بلا إعلانات، مع لغز يومي وتدريب غير محدود ووضع تباين عالٍ ومنحنى انتصارات ومشاركة بلا حرق."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2687,7 +2713,9 @@ const messages = {
     "app67": "वॉटरमार्क शील्ड",
     "summary67": "आईडी, पासपोर्ट और अनुबंधों पर 100% ऑफ़लाइन वॉटरमार्क जोड़ें — टेम्पलेट, बैच ZIP और EXIF हटाने सहित।",
     "app68": "रिज्यूमे निर्माता",
-    "summary68": "वॉटरमार्क-मुक्त A4 ATS रिज्यूमे निर्माता: 3 टेम्पलेट, क्रम बदलना, PDF प्रिंट और JSON बैकअप।"
+    "summary68": "वॉटरमार्क-मुक्त A4 ATS रिज्यूमे निर्माता: 3 टेम्पलेट, क्रम बदलना, PDF प्रिंट और JSON बैकअप।",
+    "app69": "दैनिक शब्द पहेली",
+    "summary69": "विज्ञापन-मुक्त 5-अक्षर अंग्रेज़ी शब्द गेम: दैनिक पहेली, असीमित अभ्यास, हाई-कंट्रास्ट मोड, स्ट्रीक ग्राफ़ और बिना स्पॉइलर शेयरिंग।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2879,7 +2907,9 @@ const messages = {
     "app67": "ওয়াটারমার্ক শিল্ড",
     "summary67": "আইডি, পাসপোর্ট ও চুক্তিতে ১০০% অফলাইনে ওয়াটারমার্ক যোগ করুন — টেমপ্লেট, ব্যাচ ZIP ও EXIF মোছাসহ।",
     "app68": "রিজিউমে নির্মাতা",
-    "summary68": "ওয়াটারমার্ক-মুক্ত A4 ATS রিজিউমে নির্মাতা: ৩টি টেমপ্লেট, সাজানো, PDF প্রিন্ট এবং JSON ব্যাকআপ।"
+    "summary68": "ওয়াটারমার্ক-মুক্ত A4 ATS রিজিউমে নির্মাতা: ৩টি টেমপ্লেট, সাজানো, PDF প্রিন্ট এবং JSON ব্যাকআপ।",
+    "app69": "দৈনিক শব্দ ধাঁধা",
+    "summary69": "বিজ্ঞাপন-মুক্ত ৫-অক্ষরের ইংরেজি শব্দ খেলা: দৈনিক ধাঁধা, সীমাহীন অনুশীলন, উচ্চ-কনট্রাস্ট মোড, স্ট্রিক গ্রাফ ও স্পয়লার-মুক্ত শেয়ার।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -3071,7 +3101,9 @@ const messages = {
     "app67": "Perisai Tanda Air",
     "summary67": "Tambahkan tanda air anti-curi ke KTP, paspor, dan kontrak 100% offline dengan templat, ZIP massal, dan hapus EXIF.",
     "app68": "Pembuat CV",
-    "summary68": "Pembuat CV A4 ramah ATS tanpa tanda air: 3 templat, atur urutan, cetak PDF instan, dan cadangan JSON."
+    "summary68": "Pembuat CV A4 ramah ATS tanpa tanda air: 3 templat, atur urutan, cetak PDF instan, dan cadangan JSON.",
+    "app69": "Tebak Kata Harian",
+    "summary69": "Permainan tebak kata Inggris 5 huruf tanpa iklan dengan tantangan harian, latihan tanpa batas, mode buta warna, grafik rekor, dan berbagi tanpa spoiler."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -3263,7 +3295,9 @@ const messages = {
     "app67": "Khiên đóng dấu ảnh",
     "summary67": "Thêm dấu mờ chống trộm cho CCCD, hộ chiếu và hợp đồng 100% ngoại tuyến với mẫu nhanh, ZIP hàng loạt và xóa EXIF.",
     "app68": "Tạo CV",
-    "summary68": "Công cụ tạo CV A4 chuẩn ATS không đóng dấu: 3 mẫu đẹp, sắp xếp linh hoạt, xuất PDF và sao lưu JSON."
+    "summary68": "Công cụ tạo CV A4 chuẩn ATS không đóng dấu: 3 mẫu đẹp, sắp xếp linh hoạt, xuất PDF và sao lưu JSON.",
+    "app69": "Đoán Từ Hằng Ngày",
+    "summary69": "Trò chơi đoán từ tiếng Anh 5 chữ cái không quảng cáo với thử thách hằng ngày, luyện tập không giới hạn, chế độ mù màu, biểu đồ chuỗi thắng và chia sẻ không lộ đáp án."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -3455,7 +3489,9 @@ const messages = {
     "app67": "โล่ลายน้ำ",
     "summary67": "เพิ่มลายน้ำกันขโมยบนบัตรประชาชน พาสปอร์ต และสัญญาแบบออฟไลน์ 100% พร้อมเทมเพลต ZIP หลายไฟล์ และลบ EXIF",
     "app68": "สร้างเรซูเม่",
-    "summary68": "เครื่องมือสร้างเรซูเม่ A4 รองรับ ATS ไร้ลายน้ำ: 3 เทมเพลต จัดลำดับได้ พิมพ์ PDF และสำรอง JSON"
+    "summary68": "เครื่องมือสร้างเรซูเม่ A4 รองรับ ATS ไร้ลายน้ำ: 3 เทมเพลต จัดลำดับได้ พิมพ์ PDF และสำรอง JSON",
+    "app69": "ทายคำรายวัน",
+    "summary69": "เกมทายคำอังกฤษ 5 ตัวอักษรไร้โฆษณา พร้อมโจทย์รายวัน ฝึกไม่จำกัด โหมดสีคอนทราสต์สูง กราฟชนะต่อเนื่อง และแชร์ผลแบบไม่สปอยล์"
   }
 };
 
