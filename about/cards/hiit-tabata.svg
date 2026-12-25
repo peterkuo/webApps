@@ -1,19 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f5f3ec"/>
-  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fffef9" stroke="#d9d6c9" stroke-width="3"/>
-  <rect x="96" y="108" width="116" height="116" rx="28" fill="#1b221f"/>
-  <g transform="translate(120 132) scale(2.85)" fill="none" stroke-width="2.4" stroke-linecap="round">
-    <path d="M12 3a9 9 0 0 1 7.8 13.5" stroke="#e04538"/>
-    <path d="M16.5 19.8A9 9 0 0 1 3 12" stroke="#22ab5b"/>
-    <path d="M4.2 7.5A9 9 0 0 1 9 3.5" stroke="#f2b01e"/>
-    <line x1="12" y1="12" x2="15.5" y2="7.5" stroke="#f7f5ee" stroke-width="2"/>
-  </g>
-  <text x="248" y="156" fill="#c93b2b" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Fullscreen interval timer · Beta</text>
-  <text x="248" y="216" fill="#1e2421" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">HIIT &amp; Tabata Timer</text>
-  <text x="96" y="308" fill="#1e2421" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">HIIT 間歇計時</text>
-  <text x="96" y="372" fill="#56605a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Tabata, HIIT, EMOM, 7-min bodyweight &amp; custom workouts with 3-2-1-GO cues</text>
+  <rect width="1200" height="630" fill="#f4eae3"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#ebd8cb" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#f4eae3" stroke="#ebd8cb" stroke-width="2"/>
+  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#b44d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 1 7.8 13.5 M16.5 19.8A9 9 0 0 1 3 12 M4.2 7.5A9 9 0 0 1 9 3.5 M12 12l3.5-4.5"/></g>
+  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Fullscreen Tabata, HIIT, EMOM, 7-min bodyweight and custom timer with 3-2-1-GO WebAudio cues, Wake Lock, and URL sharing.</text>
+  <text x="248" y="216" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">HIIT Tabata Timer</text>
+  <text x="96" y="308" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">HIIT 間歇計時</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Fullscreen Tabata, HIIT, EMOM, 7-min bodyweight and custom timer with 3-</text>
   <g transform="translate(96 446)">
-    <rect width="1008" height="72" rx="18" fill="#f5f3ec"/>
-    <text x="28" y="45" fill="#1e2421" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Wake Lock · Shareable URL · Downloadable offline HTML</text>
+    <rect width="1008" height="72" rx="18" fill="#f4eae3"/>
+    <text x="28" y="45" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
   </g>
 </svg>

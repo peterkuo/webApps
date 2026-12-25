@@ -1634,6 +1634,38 @@ export const SHOWCASE = {
       keywords: '每日五字猜詞, 猜單字遊戲, Wordle 替代, 免費英文猜詞, 無限練習, 無廣告, 離線單檔, TaiOne',
       faq: ['離線也能玩並保存連勝紀錄嗎？', '可以！完整 3,500+ 詞庫與雙模式進度全在本機運作，支援加入主畫面與下載單一離線 HTML 檔，完全零廣告零上傳。']
     }
+  },
+  'fire-planner': {
+    en: {
+      headline: '100% private local Monte Carlo retirement planning — 1,000 trials with crash-timing stress tests and Lean/Regular/Fat/Coast FIRE milestones.',
+      problem: [
+        ['Serious retirement simulators lock features behind $100+/yr subscriptions and require uploading household net worth', 'Runs 100% locally in your browser — free, zero sign-up, zero ads, and zero uploads'],
+        ['Simple compound calculators hide sequence-of-returns risk from early bear markets', 'Simulates 1,000 randomized lognormal paths with an optional early-bear (−25%, −15%) stress test right at retirement']
+      ],
+      highlights: [
+        'Interactive HiDPI P10/P25–P75/P50/P90 wealth fan chart with hover/touch age inspection and crisp PNG export',
+        'Side-by-side Lean / Regular / Fat / Coast FIRE targets with progress bars, estimated ages, and hit probabilities',
+        'Multi-currency support (TWD, USD, EUR, JPY), Today\'s $ vs Nominal toggle, copyable percentile table, and #fragment URL sharing'
+      ],
+      scenarios: ['Stress-testing a target retirement age against an early-retirement market downturn', 'Checking whether you have already reached Coast FIRE so compounding takes over', 'Sharing a private scenario link where numbers stay inside the URL #fragment'],
+      keywords: 'FIRE Planner, Monte Carlo retirement simulator, ProjectionLab alternative, free offline FIRE calculator, Coast FIRE, Lean FIRE, Fat FIRE, 4% rule, TaiOne',
+      faq: ['Are my household assets and spending figures uploaded to a server?', 'Never. Every Monte Carlo simulation executes 100% locally in your browser and saves only on your device. Share links store parameters strictly in the URL #fragment, which browsers never send to servers.']
+    },
+    'zh-TW': {
+      headline: '100% 本機隱私的財務自由蒙地卡羅模擬器：1,000 次隨機路徑、初期股災順序風險測試與四大 FIRE 達標對照。',
+      problem: [
+        ['專業退休模擬器動輒年費破百美金，還得把家庭資產明細上傳雲端', '免註冊、零廣告、零上傳，所有家庭財務數字 100% 留在本機瀏覽器'],
+        ['一般複利試算表看不見「剛退休就遇上股災」的致命順序風險', '即時執行 1,000 次對數常態隨機模擬，內建退休初期連續熊市（−25%, −15%）壓力測試']
+      ],
+      highlights: [
+        '互動式 HiDPI P10/P25–P75/P50/P90 資產扇形曲線（支援滑鼠／觸控檢視任一年齡與匯出 PNG 圖表）',
+        '一次比較 Lean / Regular / Fat / Coast 四大 FIRE 目標金額、預估年齡、進度條與達標路徑機率',
+        '支援 TWD/USD/EUR/JPY（萬／億直覺顯示）、實質購買力／名目切換、可複製數據表與 # 片段隱私分享連結'
+      ],
+      scenarios: ['壓力測試預計退休年齡遇到早期熊市時的資產存活機率', '試算目前是否已達成 Coast FIRE、從此不必再硬存也能靠複利退休', '透過網址 # 片段分享試算情境，絕不經過第三方伺服器'],
+      keywords: '財務自由模擬器, FIRE 計算機, 蒙地卡羅模擬, 4%法則, 順序風險, Coast FIRE, Lean FIRE, Fat FIRE, 免費離線退休規劃, TaiOne',
+      faq: ['我的資產與月支出會上傳到任何伺服器嗎？', '完全不會！1,000 次蒙地卡羅模擬全數在本機瀏覽器完成，設定僅存於你的裝置；分享連結也只將參數編入網址 # 片段，瀏覽器不會將其傳送給伺服器。']
+    }
   }
 };
 

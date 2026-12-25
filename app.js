@@ -81,6 +81,7 @@ const searchTerms = {
   "watermark-shield": "浮水印 證件浮水印 防盜 身分證 護照 合約 租屋 簽約 信用卡 入職 批次 ZIP 離線 斷網 零上傳 EXIF 清除 水印 证件水印 防盗 身份证 护照 合同 watermark shield id passport contract anti-theft batch offline exif 透かし 워터마크",
   "word-guess-daily": "每日五字猜詞 五字猜詞 猜詞 猜單字 英文猜詞 無限練習 每日挑戰 色盲 連勝 戰績 離線 無廣告 每日五字猜词 猜词 猜单词 wordle word guess daily 5 letter puzzle practice streak colorblind emoji share offline free",
   "hiit-tabata": "間歇計時 Tabata HIIT EMOM 7分鐘徒手 健身計時 運動計時 倒數 衝刺 休息 防休眠 3-2-1-GO 提示音 離線 零廣告 免訂閱 URL分享 间歇计时 健身计时 运动计时 workout interval timer bodyweight wake lock web audio custom shareable offline ad-free タバタ 타바타 temporizador",
+  "fire-planner": "財務自由 蒙地卡羅 退休 提領率 4%法則 股災 順序風險 實質購買力 通膨 財務規劃 财务自由 蒙特卡洛 退休 提领率 通胀 fire planner projectionlab monte carlo retirement swr 4 percent rule coast lean fat fire sequence of returns ファイア モンテカルロ 資産運用 은퇴 몬테카를로",
   "shogi": "將棋 将棋 日本將棋 日本将棋 詰將棋 诘将棋 棋譜 棋谱 打入 升變 升变 6級AI P2P shogi japanese chess tsumeshogi 将棋 쇼기 cờ tướng nhật โชงิ"
 };
 

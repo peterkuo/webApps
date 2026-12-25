@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>財務自由模擬器｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
+  <meta name="description" content="100% 本機隱私的財務自由蒙地卡羅模擬器：1,000 次隨機路徑、初期股災順序風險測試與四大 FIRE 達標對照。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="keywords" content="財務自由模擬器, FIRE 計算機, 蒙地卡羅模擬, 4%法則, 順序風險, Coast FIRE, Lean FIRE, Fat FIRE, 免費離線退休規劃, TaiOne">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/fire-planner/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/fire-planner/">
+  <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/fire-planner/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://peterkuo.github.io/webApps/about/zh-tw/fire-planner/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/fire-planner/">
+  <meta property="og:title" content="財務自由模擬器｜免費免安裝、無廣告離線網頁工具 — TaiOne">
+  <meta property="og:description" content="100% 本機隱私的財務自由蒙地卡羅模擬器：1,000 次隨機路徑、初期股災順序風險測試與四大 FIRE 達標對照。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/fire-planner.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="財務自由模擬器｜免費免安裝、無廣告離線網頁工具 — TaiOne">
+  <meta name="twitter:description" content="100% 本機隱私的財務自由蒙地卡羅模擬器：1,000 次隨機路徑、初期股災順序風險測試與四大 FIRE 達標對照。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/fire-planner.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"財務自由模擬器","url":"https://peterkuo.github.io/fire-planner/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"100% 本機隱私的財務自由蒙地卡羅模擬器：1,000 次隨機路徑、初期股災順序風險測試與四大 FIRE 達標對照。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/fire-planner.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的資產與月支出會上傳到任何伺服器嗎？","acceptedAnswer":{"@type":"Answer","text":"完全不會！1,000 次蒙地卡羅模擬全數在本機瀏覽器完成，設定僅存於你的裝置；分享連結也只將參數編入網址 # 片段，瀏覽器不會將其傳送給伺服器。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。財務自由模擬器 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
+        <span>TaiOne · webApps</span>
+      </a>
+      <nav class="nav-links" aria-label="導覽">
+        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
+        <a href="https://peterkuo.github.io/webApps/about/fire-planner/" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">計算與數學 · 100% local Monte Carlo retirement simulator with 1,000 trials, early-crash stress test, P10/P50/P90 fan chart, and Lean/Regular/Fat/Coast FIRE milestones. · MIT</p>
+        <h1>財務自由模擬器</h1>
+        <p class="lead">100% 本機隱私的財務自由蒙地卡羅模擬器：1,000 次隨機路徑、初期股災順序風險測試與四大 FIRE 達標對照。</p>
+        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://peterkuo.github.io/fire-planner/?lang=zh-TW">▶ 立即開啟使用</a>
+          <a class="btn btn-secondary" href="https://peterkuo.github.io/fire-planner/offline.html" download="fire-planner.html">⬇ 下載離線單檔 HTML</a>
+        </div>
+      </div>
+      <div class="preview">
+        <img src="../../cards/fire-planner.svg" width="1200" height="630" alt="財務自由模擬器 — 100% 本機計算的財務自由蒙地卡羅模擬器，1,000 次隨機路徑、股災順序風險測試、P10/P50/P90 扇形曲線與 Lean/Regular/Fat/Coast FIRE 達標對照。">
+      </div>
+    </div>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>它解決了什麼問題？</h2>
+        <div class="vs-grid">
+          <div class="vs-card"><p class="vs-old">常見困擾：專業退休模擬器動輒年費破百美金，還得把家庭資產明細上傳雲端</p><p class="vs-new">TaiOne 解法：免註冊、零廣告、零上傳，所有家庭財務數字 100% 留在本機瀏覽器</p></div>
+          <div class="vs-card"><p class="vs-old">常見困擾：一般複利試算表看不見「剛退休就遇上股災」的致命順序風險</p><p class="vs-new">TaiOne 解法：即時執行 1,000 次對數常態隨機模擬，內建退休初期連續熊市（−25%, −15%）壓力測試</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>最大賣點與特色</h2>
+        <div class="cards">
+          <div class="card"><h3>01</h3><p>互動式 HiDPI P10/P25–P75/P50/P90 資產扇形曲線（支援滑鼠／觸控檢視任一年齡與匯出 PNG 圖表）</p></div>
+          <div class="card"><h3>02</h3><p>一次比較 Lean / Regular / Fat / Coast 四大 FIRE 目標金額、預估年齡、進度條與達標路徑機率</p></div>
+          <div class="card"><h3>03</h3><p>支援 TWD/USD/EUR/JPY（萬／億直覺顯示）、實質購買力／名目切換、可複製數據表與 # 片段隱私分享連結</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>最適合這些使用情境</h2>
+        <ul class="scenes">
+          <li>壓力測試預計退休年齡遇到早期熊市時的資產存活機率</li>
+          <li>試算目前是否已達成 Coast FIRE、從此不必再硬存也能靠複利退休</li>
+          <li>透過網址 # 片段分享試算情境，絕不經過第三方伺服器</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>常見問題</h2>
+        <div class="faq">
+          <details open><summary>我的資產與月支出會上傳到任何伺服器嗎？</summary><p>完全不會！1,000 次蒙地卡羅模擬全數在本機瀏覽器完成，設定僅存於你的裝置；分享連結也只將參數編入網址 # 片段，瀏覽器不會將其傳送給伺服器。</p></details>
+          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。財務自由模擬器 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
+          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>你可能也會喜歡</h2>
+        <div class="related">
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/calculator/"><strong>計算機</strong><span>大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。</span></a>
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/mental-math/"><strong>心算挑戰</strong><span>自訂難度，邀朋友挑戰你的分數。</span></a>
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/counter/"><strong>計數器</strong><span>大按鍵，輕輕一按就 +1。</span></a>
+          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/trip-tax/"><strong>旅遊分帳退稅</strong><span>免註冊旅遊分帳與退稅刷卡實價計算機，內建 ¥5,500 湊單雷達、最少轉帳與 LINE 結帳文（Beta）。</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
+      <span><a href="https://github.com/peterkuo/fire-planner">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
+    </div>
+  </footer>
+</body>
+</html>
