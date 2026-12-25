@@ -42,7 +42,7 @@ function directoryTextSize(read, save) {
 // Keys in each group are the current public URL paths, independent of language.
 const directoryGroups = {
   timeTools: ['clock','countdown','timer','focus-clock','stopwatch','simple-stopwatch'],
-  mathTools: ['calculator','mental-math','counter','trip-tax'],
+  mathTools: ['calculator','mental-math','counter','trip-tax','rent-power'],
   typingTools: ['typing-studio','typing-test-zh','typing-test-en'],
   writingTools: ['note-paper','scrolling-text','big-text-board','snap-polish','sign-local','batch-pix'],
   lights: ['night-light','fill-light','lightbox'],

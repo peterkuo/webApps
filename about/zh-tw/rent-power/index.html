@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>RentPower 租屋電費對帳器｜免費免安裝、離線試算台電 6 段累進級距 — TaiOne</title>
+  <meta name="description" content="專為台灣租屋族打造的 3 秒電費溢收診斷與對帳圖卡工具（Beta）：內建台電 2025/10 現行與 2024/04 舊費率、共用總錶模擬、1080×1350 PNG 核對圖卡與 LINE 客氣文案。">
+  <meta name="keywords" content="租屋電費, 台電累進電價, 租屋電費新制, 每度平均電價, 電費對帳, 離線工具, TaiOne">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/rent-power/">
+  <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/rent-power/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/">
+  <meta property="og:title" content="RentPower 租屋電費對帳器｜免費免安裝、離線試算台電 6 段累進級距 — TaiOne">
+  <meta property="og:description" content="專為台灣租屋族打造的 3 秒電費溢收診斷與對帳圖卡工具（Beta）：內建台電 2025/10 現行與 2024/04 舊費率、共用總錶模擬與 1080×1350 PNG 核對圖卡。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/rent-power.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RentPower 租屋電費對帳器｜免費免安裝、離線試算台電 6 段累進級距 — TaiOne">
+  <meta name="twitter:description" content="3 秒拆解台電 6 段累進級距、共用總錶模擬與一鍵匯出 LINE 客氣核對圖卡（Beta）。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/rent-power.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"租屋電費對帳器","url":"https://peterkuo.github.io/rent-power/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW"],"description":"3 秒拆解台電 6 段累進級距與共用總錶模擬，離線產出 LINE 客氣核對圖卡與社群討拍海報（Beta）。","image":"https://peterkuo.github.io/webApps/about/cards/rent-power.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"內建的是哪一版台電電價表？","acceptedAnswer":{"@type":"Answer","text":"預設採用台電 2025/10/01 起現行住宅表燈非時間電價 6 段累進費率（夏月 1.78–8.86、非夏月 1.78–7.03 元/度），並可切換 2024/04 舊費率對照。"}},{"@type":"Question","name":"輸入的電錶度數或帳單會上傳嗎？","acceptedAnswer":{"@type":"Answer","text":"完全不會。所有計算與圖卡繪製都在你的瀏覽器本機完成，設定僅存於 localStorage。"}},{"@type":"Question","name":"整層分租共用一顆總錶也能評估嗎？","acceptedAnswer":{"@type":"Answer","text":"可以！開啟「模擬多間分租共用總錶」（2–8 間套房），即可推算整層總錶平均每度電價。"}}]}</script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/"><span>TaiOne · webApps</span></a>
+      <nav class="nav-links" aria-label="導覽">
+        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
+        <a href="https://peterkuo.github.io/webApps/about/rent-power/" hreflang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <p class="eyebrow">計算與數學 · 3 秒拆解台電 6 段累進級距 · MIT</p>
+        <h1>租屋電費對帳器</h1>
+        <p class="lead">輸入電錶度數，3 秒對照台電 2025/10 現行 6 段累進費率（可切 2024/04 舊費率），支援共用總錶模擬與 1080×1350 LINE 核對圖卡下載（Beta）。</p>
+        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://peterkuo.github.io/rent-power/?lang=zh-TW">▶ 立即開啟使用</a>
+          <a class="btn btn-secondary" href="https://peterkuo.github.io/rent-power/offline.html" download="rent-power.html">⬇ 下載離線單檔 HTML</a>
+        </div>
+      </div>
+      <div class="preview"><img src="../../cards/rent-power.svg" width="1200" height="630" alt="RentPower 台灣租屋電費級距對帳器"></div>
+    </div>
+    <section class="band"><div class="wrap"><h2>它解決了什麼問題？</h2><div class="vs-grid">
+      <div class="vs-card"><p class="vs-old">常見困擾：房東收一度 5.5–7 元，租客算不清台電 6 段累進級距與雙月額度加倍</p><p class="vs-new">TaiOne 解法：自動拆解每段度數與平均電價，支援多間套房共用總錶模擬</p></div>
+      <div class="vs-card"><p class="vs-old">常見困擾：想找房東確認電費，又怕語氣太衝造成租屋關係緊張</p><p class="vs-new">TaiOne 解法：一鍵匯出客氣核對 PNG 圖卡與可微調的 LINE 文案，有理有據好溝通</p></div>
+    </div></div></section>
+    <section><div class="wrap"><h2>最大賣點與特色</h2><div class="cards">
+      <div class="card"><h3>01</h3><p>開箱預設台北夏月情境，即時計算溢收金額與珍奶／雞腿便當換算</p></div>
+      <div class="card"><h3>02</h3><p>內建 2025/10 現行與 2024/04 舊費率切換，以及 2–8 間共用總錶模擬</p></div>
+      <div class="card"><h3>03</h3><p>100% 離線產生 1080×1350「客氣核對」與「Dcard / Threads 討拍」雙風格圖卡</p></div>
+    </div></div></section>
+    <section class="band"><div class="wrap"><h2>常見問題</h2><div class="faq">
+      <details open><summary>內建的是哪一版台電電價表？</summary><p>預設採用台電 2025/10/01 起現行住宅表燈非時間電價 6 段累進費率（夏月 1.78–8.86、非夏月 1.78–7.03 元/度），並可切換 2024/04 舊費率對照。</p></details>
+      <details open><summary>輸入的電錶度數或帳單會上傳嗎？</summary><p>完全不會。所有計算與圖卡繪製都在你的瀏覽器本機完成，設定僅存於 localStorage。</p></details>
+      <details open><summary>整層分租共用一顆總錶也能評估嗎？</summary><p>可以！開啟「模擬多間分租共用總錶」（2–8 間套房），即可推算整層總錶平均每度電價。</p></details>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span><span><a href="https://github.com/peterkuo/rent-power">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span></div></footer>
+</body>
+</html>

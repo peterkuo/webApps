@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#064E3B"/>
+  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#065F46" stroke="#34D399" stroke-opacity="0.5" stroke-width="3"/>
+  <rect x="96" y="108" width="116" height="116" rx="28" fill="#10B981"/>
+  <g transform="translate(120 132) scale(2.85)" fill="#FFFBEB" stroke="#FFFBEB" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></g>
+  <text x="248" y="156" fill="#6EE7B7" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · TAIWAN ELECTRICITY AUDITOR</text>
+  <text x="248" y="216" fill="#FFFFFF" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="800">RentPower</text>
+  <text x="96" y="308" fill="#A7F3D0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="700">台灣租屋電費級距對帳器（Beta）</text>
+  <text x="96" y="372" fill="#ECFDF5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Taipower 6-tier breakdown · Shared meter simulator · 1080×1350 PNG cards</text>
+  <g transform="translate(96 446)">
+    <rect width="1008" height="72" rx="18" fill="#022C22"/>
+    <text x="28" y="45" fill="#ECFDF5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
+  </g>
+</svg>
