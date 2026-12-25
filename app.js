@@ -58,7 +58,8 @@ const searchTerms = {
   "amazons": "亞馬遜棋 亚马逊棋 領地 领地 皇后 射箭 首手交換 首手交换 Pie Rule 殘局 残局 打譜 打谱 名局 圍殺 围杀 10x10 8x8 6x6 P2P amazons game of the amazons territory queen arrow アマゾンズ 아마존스 cờ amazon หมากแอมะซอน",
   "batch-pix": "圖片 壓縮 裁切 浮水印 批次 百張 瘦身 轉檔 打包 ZIP WebP JPEG PNG 蝦皮 IG 貼文 限動 Reels YouTube TinyPNG 離線 零上傳 图片 压缩 裁剪 水印 批量 离线 batch compress resize crop watermark zip local image shrink optimizer 一括圧縮 일괄 압축",
   "undercover-pass": "誰是臥底 臥底 派對 桌遊 一機 傳玩 防偷窺 長按 投票 處決 影帝 限動 IG 夜市 喝酒 谁是卧底 卧底 派对 桌游 一机 防偷窥 投票 undercover pass spy party game pass and play hold to peek boba drinking game mvp poster アンダーカバー ライアー 게임 infiltré maulwurf infiltrato шпион",
-  "rent-power": "租屋 電費 台電 累進 級距 房東 溢收 珍奶 2024 2025 新制 平均電價 分租套房 共用總錶 對帳圖卡 LINE Threads Dcard 租房 电费 房东 阶梯 rentpower rent power taipower electricity bill utility auditor taiwan kwh 賃貸 電気代 전기요금"
+  "rent-power": "租屋 電費 台電 累進 級距 房東 溢收 珍奶 2024 2025 新制 平均電價 分租套房 共用總錶 對帳圖卡 LINE Threads Dcard 租房 电费 房东 阶梯 rentpower rent power taipower electricity bill utility auditor taiwan kwh 賃貸 電気代 전기요금",
+  "ear-wordle": "聽音 猜旋律 音感 絕對音感 相對音感 鋼琴 電鋼琴 每日挑戰 聽力 視唱 練耳 听音 猜旋律 音感 钢琴 电钢琴 练耳 earwordle ear wordle melody pitch piano solfege do re mi c4 wordle ear training music quiz 音当て 耳コピ 멜로디 청음"
 };
 
 function matchesSearch(fields, query) {

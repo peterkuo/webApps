@@ -149,7 +149,9 @@ const messages = {
     "app46": "Undercover Pass",
     "summary46": "One-phone pass-and-play Undercover party game with hold-to-peek cards, timer, and 9:16 MVP posters.",
     "app47": "RentPower",
-    "summary47": "Check Taiwan rental electricity rates against Taipower’s 6-tier progressive tariff and export 1080×1350 PNG cards offline."
+    "summary47": "Check Taiwan rental electricity rates against Taipower’s 6-tier progressive tariff and export 1080×1350 PNG cards offline.",
+    "app48": "EarWordle",
+    "summary48": "Copyright-free daily 5-note melody guessing game with a built-in WebAudio electric piano and spoiler-free sharing."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -299,7 +301,9 @@ const messages = {
     "app46": "誰是臥底",
     "summary46": "一機傳玩防偷窺「誰是臥底」，長按看詞放開即蓋、倒數投票與 9:16 影帝戰報海報。",
     "app47": "租屋電費對帳器",
-    "summary47": "3 秒拆解台電 6 段累進級距與共用總錶模擬，離線產出 LINE 客氣核對圖卡與社群討拍海報（Beta）。"
+    "summary47": "3 秒拆解台電 6 段累進級距與共用總錶模擬，離線產出 LINE 客氣核對圖卡與社群討拍海報（Beta）。",
+    "app48": "EarWordle 聽音猜旋律",
+    "summary48": "無版權每日 5 音符聽音猜旋律，內建 WebAudio 電鋼琴、無限重聽與不劇透 Emoji 戰績分享。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -449,7 +453,9 @@ const messages = {
     "app46": "谁是卧底",
     "summary46": "一机传玩防偷窥“谁是卧底”，长按看词松手即盖、倒计时投票与 9:16 影帝战报海报。",
     "app47": "租房电费对账器",
-    "summary47": "3 秒拆解台电 6 段累进阶梯与共用总表模拟，离线生成核对图卡与文案（Beta）。"
+    "summary47": "3 秒拆解台电 6 段累进阶梯与共用总表模拟，离线生成核对图卡与文案（Beta）。",
+    "app48": "EarWordle 听音猜旋律",
+    "summary48": "无版权每日 5 音符听音猜旋律，内置 WebAudio 电钢琴、无限重听与不剧透 Emoji 战绩分享。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -599,7 +605,9 @@ const messages = {
     "app46": "アンダーカバー人狼",
     "summary46": "スマホ1台で回して遊ぶワードウルフ。長押しで秘密の単語を確認、タイマーと9:16結果ポスター付き。",
     "app47": "賃貸電気代チェッカー",
-    "summary47": "台湾電力の6段階累進料金と共有メーターを即試算し、確認用PNGカードを作成（Beta）。"
+    "summary47": "台湾電力の6段階累進料金と共有メーターを即試算し、確認用PNGカードを作成（Beta）。",
+    "app48": "EarWordle 音当てメロディ",
+    "summary48": "著作権フリーの毎日5音メロディ当てゲーム。内蔵WebAudioエレピ、何度でも聴き直し、ネタバレなしシェア対応。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -749,7 +757,9 @@ const messages = {
     "app46": "라이어 게임",
     "summary46": "휴대폰 하나로 즐기는 라이어 게임. 길게 눌러 단어 확인, 타이머와 9:16 결과 포스터 제공.",
     "app47": "임대 전기요금 계산기",
-    "summary47": "대만전력 6단계 누진요금과 공용 계량기를 즉시 계산하고 확인용 PNG 카드를 저장(Beta)."
+    "summary47": "대만전력 6단계 누진요금과 공용 계량기를 즉시 계산하고 확인용 PNG 카드를 저장(Beta).",
+    "app48": "EarWordle 멜로디 퀴즈",
+    "summary48": "저작권 무료 매일 5음 멜로디 맞히기 게임. 내장 WebAudio 전자피아노, 무한 다시 듣기, 스포 없는 결과 공유."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -899,7 +909,9 @@ const messages = {
     "app46": "El Infiltrado",
     "summary46": "Juego de fiesta El Infiltrado para un solo móvil: mantén para ver tu palabra, temporizador y póster 9:16.",
     "app47": "Auditor de luz",
-    "summary47": "Compara el cobro de luz en Taiwán con las 6 tarifas de Taipower y exporta tarjetas PNG sin conexión (Beta)."
+    "summary47": "Compara el cobro de luz en Taiwán con las 6 tarifas de Taipower y exporta tarjetas PNG sin conexión (Beta).",
+    "app48": "EarWordle Melodía",
+    "summary48": "Juego diario gratuito de adivinar melodías de 5 notas con piano eléctrico WebAudio integrado y resultados sin spoilers."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -1049,7 +1061,9 @@ const messages = {
     "app46": "O Infiltrado",
     "summary46": "Jogo de festa O Infiltrado para um celular: segure para ver a palavra, cronômetro e pôster 9:16.",
     "app47": "Auditor de energia",
-    "summary47": "Compare a conta de luz em Taiwan com as 6 faixas da Taipower e gere cartões PNG offline (Beta)."
+    "summary47": "Compare a conta de luz em Taiwan com as 6 faixas da Taipower e gere cartões PNG offline (Beta).",
+    "app48": "EarWordle Melodia",
+    "summary48": "Jogo diário livre de direitos para adivinhar melodias de 5 notas com piano elétrico WebAudio e compartilhamento sem spoilers."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -1199,7 +1213,9 @@ const messages = {
     "app46": "L'Infiltré",
     "summary46": "Jeu d’ambiance L’Infiltré sur un seul téléphone : maintenez pour voir le mot, minuteur et affiche 9:16.",
     "app47": "Contrôle électricité",
-    "summary47": "Vérifiez le tarif électrique locatif à Taïwan selon les 6 paliers Taipower et exportez une carte PNG (Beta)."
+    "summary47": "Vérifiez le tarif électrique locatif à Taïwan selon les 6 paliers Taipower et exportez une carte PNG (Beta).",
+    "app48": "EarWordle Mélodie",
+    "summary48": "Jeu quotidien libre de droits pour deviner des mélodies de 5 notes avec piano électrique WebAudio et partage sans spoiler."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -1349,7 +1365,9 @@ const messages = {
     "app46": "Der Maulwurf",
     "summary46": "Partyspiel Der Maulwurf für ein Handy: gedrückt halten zum Spicken, Timer und 9:16-Ergebnisposter.",
     "app47": "Stromkosten-Prüfer",
-    "summary47": "Prüfe Strompreise für Mietwohnungen in Taiwan gegen die 6 Taipower-Stufen und exportiere PNG-Karten (Beta)."
+    "summary47": "Prüfe Strompreise für Mietwohnungen in Taiwan gegen die 6 Taipower-Stufen und exportiere PNG-Karten (Beta).",
+    "app48": "EarWordle Melodie",
+    "summary48": "Lizenzfreies tägliches 5-Noten-Melodieratespiel mit integriertem WebAudio-E-Piano und spoilerfreiem Teilen."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -1499,7 +1517,9 @@ const messages = {
     "app46": "L'Infiltrato",
     "summary46": "Gioco di gruppo L’Infiltrato per un solo telefono: tieni premuto per leggere, timer e poster 9:16.",
     "app47": "Verifica bolletta luce",
-    "summary47": "Controlla la tariffa elettrica in affitto a Taiwan rispetto ai 6 scaglioni Taipower ed esporta schede PNG (Beta)."
+    "summary47": "Controlla la tariffa elettrica in affitto a Taiwan rispetto ai 6 scaglioni Taipower ed esporta schede PNG (Beta).",
+    "app48": "EarWordle Melodia",
+    "summary48": "Gioco quotidiano libero da diritti per indovinare melodie di 5 note con piano elettrico WebAudio e condivisione senza spoiler."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -1649,7 +1669,9 @@ const messages = {
     "app46": "Шпион в группе",
     "summary46": "Игра для компании на одном телефоне: удерживайте карту, чтобы увидеть слово, таймер и постер 9:16.",
     "app47": "Проверка счета за свет",
-    "summary47": "Сравнивайте тариф на электричество при аренде на Тайване с 6 ступенями Taipower и сохраняйте PNG-карточки (Beta)."
+    "summary47": "Сравнивайте тариф на электричество при аренде на Тайване с 6 ступенями Taipower и сохраняйте PNG-карточки (Beta).",
+    "app48": "EarWordle Угадай мелодию",
+    "summary48": "Ежедневная игра на угадывание мелодий из 5 нот со встроенным электропианино WebAudio и отправкой без спойлеров."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -1799,7 +1821,9 @@ const messages = {
     "app46": "Ajan Kim",
     "summary46": "Tek telefonla oynanan Ajan Kim parti oyunu: kelimeyi görmek için basılı tut, zamanlayıcı ve 9:16 poster.",
     "app47": "Kira elektrik hesabı",
-    "summary47": "Tayvan kira elektrik ücretini 6 kademeli Taipower tarifesiyle karşılaştırın ve çevrimdışı PNG kartı alın (Beta)."
+    "summary47": "Tayvan kira elektrik ücretini 6 kademeli Taipower tarifesiyle karşılaştırın ve çevrimdışı PNG kartı alın (Beta).",
+    "app48": "EarWordle Melodi",
+    "summary48": "Yerleşik WebAudio elektrik piyanolu, telifsiz günlük 5 notalık melodi tahmin oyunu ve spoilersız paylaşım."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -1949,7 +1973,9 @@ const messages = {
     "app46": "العميل السري",
     "summary46": "لعبة الحفلات العميل السري بهاتف واحد: اضغط مطولًا لرؤية الكلمة مع مؤقت وملصق 9:16 للنتائج.",
     "app47": "مدقق فاتورة الكهرباء",
-    "summary47": "قارن تعرفة الكهرباء للإيجار في تايوان مع شرائح Taipower الست وصدّر بطاقة تحقق PNG دون اتصال (Beta)."
+    "summary47": "قارن تعرفة الكهرباء للإيجار في تايوان مع شرائح Taipower الست وصدّر بطاقة تحقق PNG دون اتصال (Beta).",
+    "app48": "EarWordle خمن اللحن",
+    "summary48": "لعبة يومية مجانية لتخمين لحن من 5 نغمات ببيانو كهربائي WebAudio مدمج ومشاركة النتائج دون حرق."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -2099,7 +2125,9 @@ const messages = {
     "app46": "अंडरकवर गेम",
     "summary46": "एक फ़ोन पर खेलने वाला अंडरकवर पार्टी गेम: शब्द देखने के लिए दबाए रखें, टाइमर और 9:16 पोस्टर।",
     "app47": "किराया बिजली जांचक",
-    "summary47": "ताइवान किराए के बिजली शुल्क की Taipower की 6 स्लैब दरों से तुलना करें और ऑफ़लाइन PNG कार्ड बनाएँ (Beta)।"
+    "summary47": "ताइवान किराए के बिजली शुल्क की Taipower की 6 स्लैब दरों से तुलना करें और ऑफ़लाइन PNG कार्ड बनाएँ (Beta)।",
+    "app48": "EarWordle धुन पहचानो",
+    "summary48": "अंतर्निर्मित WebAudio इलेक्ट्रिक पियानो और स्पॉइलर-रहित शेयरिंग वाला कॉपीराइट-मुक्त दैनिक 5-सुर धुन पहचानने का गेम।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -2249,7 +2277,9 @@ const messages = {
     "app46": "আন্ডারকভার খেলা",
     "summary46": "এক ফোনে খেলার আন্ডারকভার পার্টি গেম: শব্দ দেখতে চেপে ধরুন, টাইমার ও 9:16 পোস্টারসহ।",
     "app47": "ভাড়া বিদ্যুৎ হিসাব",
-    "summary47": "তাইওয়ান ভাড়ার বিদ্যুৎ হারকে Taipower-এর ৬টি ধাপের সাথে তুলনা করে অফলাইনে PNG কার্ড তৈরি করুন (Beta)।"
+    "summary47": "তাইওয়ান ভাড়ার বিদ্যুৎ হারকে Taipower-এর ৬টি ধাপের সাথে তুলনা করে অফলাইনে PNG কার্ড তৈরি করুন (Beta)।",
+    "app48": "EarWordle সুর চেনা",
+    "summary48": "বিল্ট-ইন WebAudio ইলেকট্রিক পিয়ানো ও স্পয়লার-মুক্ত শেয়ারিংসহ কপিরাইট-মুক্ত দৈনিক ৫-সুরের সুর চেনার গেম।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -2399,7 +2429,9 @@ const messages = {
     "app46": "Siapa Penyamar",
     "summary46": "Game pesta Siapa Penyamar satu ponsel: tahan untuk lihat kata, timer, dan poster hasil 9:16.",
     "app47": "Cek Listrik Sewa",
-    "summary47": "Bandingkan tarif listrik sewa Taiwan dengan 6 tingkat Taipower dan ekspor kartu PNG offline (Beta)."
+    "summary47": "Bandingkan tarif listrik sewa Taiwan dengan 6 tingkat Taipower dan ekspor kartu PNG offline (Beta).",
+    "app48": "EarWordle Tebak Melodi",
+    "summary48": "Gim harian bebas hak cipta tebak melodi 5 nada dengan piano listrik WebAudio bawaan dan berbagi skor tanpa spoiler."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -2549,7 +2581,9 @@ const messages = {
     "app46": "Ai là Gián điệp",
     "summary46": "Trò chơi nhóm Ai là Gián điệp trên một điện thoại: nhấn giữ để xem từ, hẹn giờ và áp phích 9:16.",
     "app47": "Kiểm tra tiền điện trọ",
-    "summary47": "So sánh giá điện trọ Đài Loan với 6 bậc lũy tiến Taipower và xuất thẻ PNG ngoại tuyến (Beta)."
+    "summary47": "So sánh giá điện trọ Đài Loan với 6 bậc lũy tiến Taipower và xuất thẻ PNG ngoại tuyến (Beta).",
+    "app48": "EarWordle Đoán Giai Điệu",
+    "summary48": "Trò chơi hằng ngày miễn phí bản quyền đoán giai điệu 5 nốt với đàn điện WebAudio tích hợp và chia sẻ không lộ đáp án."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -2699,7 +2733,9 @@ const messages = {
     "app46": "ใครคือสายลับ",
     "summary46": "เกมปาร์ตี้ใครคือสายลับด้วยมือถือเครื่องเดียว กดค้างเพื่อดูคำ จับเวลา และโปสเตอร์สรุปผล 9:16",
     "app47": "เช็กค่าไฟห้องเช่า",
-    "summary47": "เทียบค่าไฟห้องเช่าไต้หวันกับอัตราขั้นบันได 6 ระดับของ Taipower และสร้างการ์ด PNG ออฟไลน์ (Beta)"
+    "summary47": "เทียบค่าไฟห้องเช่าไต้หวันกับอัตราขั้นบันได 6 ระดับของ Taipower และสร้างการ์ด PNG ออฟไลน์ (Beta)",
+    "app48": "EarWordle ทายทำนอง",
+    "summary48": "เกมทายทำนอง 5 โน้ตรายวันปลอดลิขสิทธิ์ พร้อมเปียโนไฟฟ้า WebAudio ในตัวและแชร์ผลแบบไม่สปอยล์"
   }
 };
 
