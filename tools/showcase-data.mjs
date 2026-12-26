@@ -2038,14 +2038,17 @@ export const AUTHOR_PICKS = [
 ];
 
 export const CATEGORY_LABELS = {
-  timeTools:    { en: 'Time & Timers',             'zh-TW': '時間與計時' },
-  mathTools:    { en: 'Calculators & Math',        'zh-TW': '計算與數學' },
-  typingTools:  { en: 'Typing & Speed Tests',      'zh-TW': '打字與測速' },
-  writingTools: { en: 'Writing & Communication',   'zh-TW': '書寫與溝通' },
-  lights:       { en: 'Lighting & Tracing',        'zh-TW': '燈光與描圖' },
-  measures:     { en: 'Measurement & Navigation',  'zh-TW': '測量與導航' },
-  music:        { en: 'Music Tools',               'zh-TW': '音樂工具' },
-  twoPlayer:    { en: 'Board Games & Duels',       'zh-TW': '棋類與對決' },
-  fun:          { en: 'Fun & Creative',            'zh-TW': '趣味與創意' },
-  other:        { en: 'Utilities',                 'zh-TW': '實用工具' }
+  twoPlayer:    { en: 'Board Games & Duels',          'zh-TW': '棋類與對決' },
+  cardGames:    { en: 'Cards, Mahjong & Solitaire',   'zh-TW': '撲克、麻將與接龍' },
+  partyGames:   { en: 'Party & Icebreakers',          'zh-TW': '聚會與破冰' },
+  puzzles:      { en: 'Puzzles & Daily',              'zh-TW': '益智與每日挑戰' },
+  mathTools:    { en: 'Finance, Tax & Law',           'zh-TW': '理財、報稅與法規' },
+  writingTools: { en: 'PDF, Docs & Writing',          'zh-TW': 'PDF、文件與寫作' },
+  timeTools:    { en: 'Time & Focus',                 'zh-TW': '時間與專注' },
+  typingTools:  { en: 'Typing & Study',               'zh-TW': '打字與學習' },
+  lights:       { en: 'Photo, Camera & Lights',       'zh-TW': '相機、修圖與光學' },
+  measures:     { en: 'Measurement & Shipping',       'zh-TW': '測量、導航與寄件' },
+  music:        { en: 'Music & Rhythm',               'zh-TW': '音樂與節奏' },
+  fun:          { en: 'Everyday & Care',              'zh-TW': '生活與長輩照護' },
+  other:        { en: 'Utilities',                    'zh-TW': '實用工具' }
 };

@@ -260,7 +260,7 @@ function buildAppPage(app, lang, allApps) {
     '@type': 'WebApplication',
     name: c.name,
     url: `${ORIGIN}${app.slug}/`,
-    applicationCategory: app.cat === 'twoPlayer' || app.cat === 'fun' ? 'GameApplication' : 'UtilitiesApplication',
+    applicationCategory: ['twoPlayer','cardGames','partyGames','puzzles'].includes(app.cat) ? 'GameApplication' : 'UtilitiesApplication',
     operatingSystem: 'Any (iOS, Android, Windows, macOS, Linux)',
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
