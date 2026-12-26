@@ -1,5 +1,12 @@
 # webApps 接手紀錄
 
+## 佇列合批同步 20 筆（17 款版號更新＋3 款新上線，2026-12-26，基準 v157 54e9a5f）
+
+- 消化 `webapp-kit/tools/directory-queue.mjs` 全部 20 筆 `pending` 項目，一次合併更新、重建雙語介紹頁與離線檔，僅編版一次（`v157 → v158`），總款數由 266 增至 **269 款**（540 頁雙語介紹頁＋269 張 SVG 卡片＋`sitemap.xml`）。
+- **17 款既有 App 版號／更新日期同步**（保留 `data-created`、`data-region`、`data-beta` 與自訂名稱如 `mental-math`「心算挑戰」不變）：`cycle-private` `v002→v003`、`finger-roulette` `v004→v005`、`pdf-forge` `v002→v003`、`amazons` `v002→v003`、`chess` `v004→v005`、`chess-master` `v004→v005`、`tax-radar` `v001→v002`（保留 `data-region="TW"`）、`clinometer` `v013→v014`、`fill-light` `v018→v019`、`flash-deck` `v003→v004`、`xiangqi-master` `v004→v005`、`find-me` `v016→v017`、`sound-meter` `v014→v015`、`counter` `v013→v014`、`mental-math` `v019→v020`、`quoridor` `v002→v003`、`go-19x19-master` `v002→v003`。
+- **3 款新 App 上架（`v001`）**（補齊 18 語系名稱／簡介、搜尋關鍵字、分類與標籤；非硬地區限定，未加 `data-region`）：`clear-loupe`（`lights`、`Beta`）、`simple-calculator`（`mathTools`、`Beta`）、`safe-lock-check`（`writingTools`、正式版無 `Beta`）。
+- 20 款來源倉庫皆已透過 `gh api` 確認 `public`、Pages `main/` 啟用且最新 deployment SHA 與 `origin/main` 完全一致並為 `success`。本機網路連線 `peterkuo.github.io` 仍逾時（既有環境限制），若 `publish.mjs` 推送後 `sitemap-sync` 維持 `pending`，待網路恢復後於乾淨 `main` 重跑 `node tools/publish.mjs` 補辦即可。
+
 ## R2 升級後已上架 App 版號與更新日期同步（2026-12-25，基準 v139 ccdf751）
 
 - 掃描目前 78 個已上架工具對應的本機 `origin/main`（讀取 `version.js`，無 `version.js` 者讀取 `index.html` 內嵌 `APP_VERSION`），更新日期取自 `origin/main` 最新提交時間。

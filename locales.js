@@ -333,7 +333,13 @@ const messages = {
     "app264": "Iron Wind Chime",
     "summary264": "Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings.",
     "app265": "Chinese Checkers 1v1",
-    "summary265": "Chinese Checkers 1v1 — a calm, minimal offline hexagram strategy game with 6-level AI, Fast-Pace and Anti-Blockade variants, jump-chain animations, study library, endgame setup, and online P2P."
+    "summary265": "Chinese Checkers 1v1 — a calm, minimal offline hexagram strategy game with 6-level AI, Fast-Pace and Anti-Blockade variants, jump-chain animations, study library, endgame setup, and online P2P.",
+    "app266": "Clear Loupe",
+    "summary266": "Zero-mistouch freeze magnifier (2×/4×/6×) with high-contrast reading filters for medicine boxes and expiry dates; never saves photos to your album.",
+    "app267": "Simple Calculator",
+    "summary267": "Extra-large grocery paper-tape calculator with scrollable calculation history, double-confirm AC with Undo, and optional voice readout.",
+    "app268": "Safe Lock Check",
+    "summary268": "Calm 3–5 item safety checklist for leaving home or bedtime: big tap cards with confirmation timestamps, local-only reassuring photos, and midnight auto-reset."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -667,7 +673,13 @@ const messages = {
     "app264": "鐵風鈴短冊",
     "summary264": "南部鐵器風鈴與素雅和紙短冊：WebAudio 即時合成清脆泛音，寫下一句心願隨微風搖曳。",
     "app265": "中國跳棋",
-    "summary265": "121 孔六角星形經典中國跳棋 1v1，支援標準／快節奏長跳、反卡位、6 級 AI、打譜與 P2P 對戰。"
+    "summary265": "121 孔六角星形經典中國跳棋 1v1，支援標準／快節奏長跳、反卡位、6 級 AI、打譜與 P2P 對戰。",
+    "app266": "無誤觸定格放大尺",
+    "summary266": "專為長輩設計的無誤觸定格放大尺：免雙指捏放直切 2×/4×/6×、一鍵穩住手震並支援白紙黑字與黑底黃字高對比，畫面絕不存進相簿。",
+    "app267": "買菜紙帶大字計算機",
+    "summary267": "專為買菜與日常算帳設計的超大字紙帶計算機：上方紙帶保留每筆算式、清除鍵需按兩次並附復原鈕，並可開啟按鍵與結果語音播報。",
+    "app268": "出門睡前巡檢鏡",
+    "summary268": "專為獨居或微健忘長輩設計的出門睡前巡檢鏡：3～5 張大字卡片一按蓋上確認時間、可拍不進相簿的本機定心照，並於午夜自動歸零。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -1001,7 +1013,13 @@ const messages = {
     "app264": "铁风铃短册",
     "summary264": "南部铁器风铃与素雅和纸短册：WebAudio 实时合成清脆泛音，写下一句心愿随微风摇曳。",
     "app265": "中国跳棋",
-    "summary265": "121 孔六角星形经典中国跳棋 1v1，支持标准／快节奏长跳、反卡位、6 级 AI、打谱与 P2P 对战。"
+    "summary265": "121 孔六角星形经典中国跳棋 1v1，支持标准／快节奏长跳、反卡位、6 级 AI、打谱与 P2P 对战。",
+    "app266": "防误触定格放大尺",
+    "summary266": "专为长辈设计的防误触定格放大尺：免双指捏合直切 2×/4×/6×、一键稳住手抖并支持白纸黑字与黑底黄字高对比，画面绝不存进相册。",
+    "app267": "买菜纸带大字计算器",
+    "summary267": "专为买菜与日常算账设计的超大字纸带计算器：上方纸带保留每笔算式、清除键需按两次并附撤销按钮，还可开启按键与结果语音播报。",
+    "app268": "出门睡前巡检镜",
+    "summary268": "专为独居或易忘长辈设计的出门睡前巡检镜：3～5 张大字卡片一按盖上确认时间、可拍不进相册的本机定心照，并于午夜自动归零。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -1335,7 +1353,13 @@ const messages = {
     "app264": "鉄風鈴と短冊",
     "summary264": "南部鉄器の風鈴と和紙の短冊。WebAudioの澄んだ倍音に揺られながら、静かに願いを綴る。",
     "app265": "ダイヤモンドゲーム",
-    "summary265": "121穴六芒星盤の1v1ダイヤモンドゲーム。標準・長距離ジャンプ変則、6段階AI、棋譜学習、P2P対応。"
+    "summary265": "121穴六芒星盤の1v1ダイヤモンドゲーム。標準・長距離ジャンプ変則、6段階AI、棋譜学習、P2P対応。",
+    "app266": "かんたん静止拡大鏡",
+    "summary266": "2×/4×/6×の大ボタン切替・手ぶれ静止・高コントラスト表示（白地黒字／黒地黄字）を備えたシニア向け拡大鏡。写真は端末に保存されません。",
+    "app267": "見やすい紙テープ電卓",
+    "summary267": "買い物や日常計算向けの見やすい紙テープ電卓。履歴が上に残り、ACは2回押し確認＋元に戻す対応、音声読み上げにも対応しています。",
+    "app268": "戸締まり・火の元チェック",
+    "summary268": "ガス・戸締まり・家電・鍵の3〜5項目を大きなカードで時刻付き確認。アルバムに残らない安心写真と深夜自動リセット付き。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1669,7 +1693,13 @@ const messages = {
     "app264": "철 풍경",
     "summary264": "주철 풍경과 한지 소원지. WebAudio 맑은 배음과 부드러운 바람결에 짧은 문장을 띄워보세요.",
     "app265": "중국 체커 (다이아몬드 게임)",
-    "summary265": "121홀 육각별 1v1 중국 체커(다이아몬드 게임). 표준·장거리 점프, 6단계 AI, 기보 학습, P2P 지원."
+    "summary265": "121홀 육각별 1v1 중국 체커(다이아몬드 게임). 표준·장거리 점프, 6단계 AI, 기보 학습, P2P 지원.",
+    "app266": "큰글씨 정지 확대경",
+    "summary266": "2×/4×/6× 큰 버튼 전환, 손떨림 정지 및 고대비 읽기 필터를 갖춘 어르신용 확대경. 사진이 앨범에 저장되지 않습니다.",
+    "app267": "큰 글씨 종이테이프 계산기",
+    "summary267": "장보기와 일상 계산에 알맞은 큰 글씨 종이테이프 계산기. 계산 줄이 위에 남고 AC 이중 확인과 실행 취소를 지원합니다.",
+    "app268": "외출·취침 전 안전 점검",
+    "summary268": "가스·현관문 잠금·가전·열쇠 3~5개 항목을 큰 카드로 시각과 함께 확인. 앨범에 남지 않는 안심 사진과 자정 자동 초기화 지원."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -2003,7 +2033,13 @@ const messages = {
     "app264": "Campana de viento",
     "summary264": "Campanilla de viento japonesa de hierro fundido y papel washi con armónicos WebAudio y brisa suave.",
     "app265": "Damas Chinas 1v1",
-    "summary265": "Damas Chinas 1v1 en tablero hexagonal de 121 hoyos con saltos largos, IA de 6 niveles, estudios y P2P."
+    "summary265": "Damas Chinas 1v1 en tablero hexagonal de 121 hoyos con saltos largos, IA de 6 niveles, estudios y P2P.",
+    "app266": "Lupa fija fácil",
+    "summary266": "Lupa de botón grande (2×/4×/6×) con imagen fija y filtros de alto contraste para leer prospectos y fechas de caducidad sin guardar fotos.",
+    "app267": "Calculadora sencilla",
+    "summary267": "Calculadora de cinta de papel con números grandes, historial visible, botón AC de doble confirmación con deshacer y lectura por voz opcional.",
+    "app268": "Revisión segura del hogar",
+    "summary268": "Lista tranquila de 3–5 pasos antes de salir o dormir con hora exacta de confirmación, fotos locales de tranquilidad y reinicio automático a medianoche."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -2337,7 +2373,13 @@ const messages = {
     "app264": "Sino de vento",
     "summary264": "Sino de vento japonês de ferro fundido e papel washi com harmônicos WebAudio e brisa tranquila.",
     "app265": "Damas Chinesas 1v1",
-    "summary265": "Damas Chinesas 1v1 em tabuleiro de 121 furos com saltos rápidos, IA de 6 níveis, estudos e P2P."
+    "summary265": "Damas Chinesas 1v1 em tabuleiro de 121 furos com saltos rápidos, IA de 6 níveis, estudos e P2P.",
+    "app266": "Lupa fixa fácil",
+    "summary266": "Lupa de botões grandes (2×/4×/6×) com imagem congelada e filtros de alto contraste para ler bulas e validades sem salvar fotos na galeria.",
+    "app267": "Calculadora simples",
+    "summary267": "Calculadora de fita de papel com dígitos grandes, histórico rolável, botão AC com dupla confirmação, desfazer e leitura por voz opcional.",
+    "app268": "Conferência segura de saída",
+    "summary268": "Lista calma de 3–5 itens antes de sair ou dormir com horário de confirmação, fotos locais tranquilizadoras e reinício automático à meia-noite."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -2671,7 +2713,13 @@ const messages = {
     "app264": "Carillon de fer",
     "summary264": "Carillon japonais en fonte et ruban washi avec harmoniques WebAudio et douce brise interactive.",
     "app265": "Dames Chinoises 1v1",
-    "summary265": "Dames Chinoises 1v1 sur plateau étoilé à 121 trous avec sauts longs, IA 6 niveaux, études et P2P."
+    "summary265": "Dames Chinoises 1v1 sur plateau étoilé à 121 trous avec sauts longs, IA 6 niveaux, études et P2P.",
+    "app266": "Loupe fixe simple",
+    "summary266": "Loupe à gros boutons (2×/4×/6×) avec image figée et filtres à fort contraste pour lire notices et dates sans enregistrer de photos.",
+    "app267": "Calculatrice simple",
+    "summary267": "Calculatrice à bande papier grands chiffres avec historique déroulant, bouton AC à double confirmation, annulation et lecture vocale.",
+    "app268": "Vérification avant départ",
+    "summary268": "Liste apaisante de 3 à 5 vérifications avant départ ou coucher avec horodatage, photos locales rassurantes et remise à zéro à minuit."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -3005,7 +3053,13 @@ const messages = {
     "app264": "Eisen-Windspiel",
     "summary264": "Japanisches Gusseisen-Windspiel mit Washi-Papierstreifen, WebAudio-Obertönen und sanfter Brise.",
     "app265": "Sternhalma 1v1",
-    "summary265": "1v1-Sternhalma auf 121-Loch-Brett mit Standard- und Langsprung-Regeln, 6 KI-Stufen, Studien und P2P."
+    "summary265": "1v1-Sternhalma auf 121-Loch-Brett mit Standard- und Langsprung-Regeln, 6 KI-Stufen, Studien und P2P.",
+    "app266": "Einfache Standbild-Lupe",
+    "summary266": "Lupe mit großen Tasten (2×/4×/6×), Standbild und Kontrastfiltern für Beipackzettel und Haltbarkeitsdaten – speichert keine Fotos im Album.",
+    "app267": "Einfacher Rechner",
+    "summary267": "Großer Papierstreifen-Rechner für den Alltag mit scrollbarem Verlauf, doppelt bestätigtem AC, Rückgängig-Taste und optionaler Sprachausgabe.",
+    "app268": "Sicherheits-Check Zuhause",
+    "summary268": "Ruhige 3–5-Punkte-Sicherheitscheckliste vor dem Gehen oder Schlafen mit Uhrzeitstempel, lokalen Beruhigungsfotos und Mitternachts-Reset."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -3339,7 +3393,13 @@ const messages = {
     "app264": "Campana di ferro",
     "summary264": "Campanella a vento giapponese in ghisa e carta washi con armoniche WebAudio e brezza leggera.",
     "app265": "Dama Cinese 1v1",
-    "summary265": "Dama Cinese 1v1 su tavola stellata da 121 fori con salti lunghi, IA a 6 livelli, studi e P2P."
+    "summary265": "Dama Cinese 1v1 su tavola stellata da 121 fori con salti lunghi, IA a 6 livelli, studi e P2P.",
+    "app266": "Lente fissa semplice",
+    "summary266": "Lente a tasti grandi (2×/4×/6×) con fermo immagine e filtri ad alto contrasto per foglietti e scadenze, senza salvare foto in galleria.",
+    "app267": "Calcolatrice semplice",
+    "summary267": "Calcolatrice a rotolo di carta con cifre grandi, cronologia scorrevole, tasto AC a doppia conferma con annulla e voce opzionale.",
+    "app268": "Controllo sicurezza casa",
+    "summary268": "Checklist chiara di 3–5 controlli prima di uscire o dormire con orario esatto, foto locali rassicuranti e azzeramento a mezzanotte."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -3673,7 +3733,13 @@ const messages = {
     "app264": "Чугунный колокольчик",
     "summary264": "Японский чугунный колокольчик фурин с бумажкой васи, живыми обертонами WebAudio и лёгким ветром.",
     "app265": "Китайские шашки 1 на 1",
-    "summary265": "Китайские шашки 1 на 1 на поле из 121 лунки с длинными прыжками, 6 уровнями ИИ, этюдами и P2P."
+    "summary265": "Китайские шашки 1 на 1 на поле из 121 лунки с длинными прыжками, 6 уровнями ИИ, этюдами и P2P.",
+    "app266": "Простая лупа со стоп-кадром",
+    "summary266": "Лупа с крупными кнопками (2×/4×/6×), стоп-кадром и контрастными фильтрами для чтения инструкций и сроков годности без сохранения фото.",
+    "app267": "Простой калькулятор",
+    "summary267": "Крупный калькулятор с бумажной лентой, историей расчётов, двойным подтверждением AC с отменой и голосовой озвучкой.",
+    "app268": "Проверка дома перед сном",
+    "summary268": "Спокойный чек-лист из 3–5 пунктов перед выходом или сном с отметкой времени, локальными фото для спокойствия и сбросом в полночь."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -4007,7 +4073,13 @@ const messages = {
     "app264": "Demir rüzgar çanı",
     "summary264": "Dökme demir Japon rüzgâr çanı ve washi dilek kâğıdı: WebAudio tınıları ve dingin esinti.",
     "app265": "Çin Daması 1v1",
-    "summary265": "121 delikli altıgen yıldız tahtada 1v1 Çin Daması: uzun sıçrama varyantı, 6 seviyeli YZ ve P2P."
+    "summary265": "121 delikli altıgen yıldız tahtada 1v1 Çin Daması: uzun sıçrama varyantı, 6 seviyeli YZ ve P2P.",
+    "app266": "Sabitlemeli kolay büyüteç",
+    "summary266": "İlaç kutuları ve son kullanma tarihleri için 2×/4×/6× sabit görüntülü, yüksek kontrastlı büyük tuşlu büyüteç; albüme fotoğraf kaydetmez.",
+    "app267": "Basit hesap makinesi",
+    "summary267": "Günlük alışveriş için büyük rakamlı kağıt şeritli hesap makinesi: kaydırılabilir geçmiş, çift onaylı AC, geri al ve isteğe bağlı sesli okuma.",
+    "app268": "Ev güvenlik kontrolü",
+    "summary268": "Evden çıkmadan veya yatmadan önce 3–5 maddelik büyük kartlı kontrol listesi: zaman damgası, yerel güven fotoğrafları ve gece yarısı sıfırlama."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -4341,7 +4413,13 @@ const messages = {
     "app264": "جرس الرياح الحديدي",
     "summary264": "جرس رياح ياباني من الحديد المصبوب وورقة واشي بتناغمات WebAudio ونسيم هادئ.",
     "app265": "الداما الصينية 1 ضد 1",
-    "summary265": "الداما الصينية 1 ضد 1 على لوحة نجمية من 121 ثقباً مع القفز السريع و6 مستويات ذكاء اصطناعي وP2P."
+    "summary265": "الداما الصينية 1 ضد 1 على لوحة نجمية من 121 ثقباً مع القفز السريع و6 مستويات ذكاء اصطناعي وP2P.",
+    "app266": "عدسة مكبرة ثابتة سهلة",
+    "summary266": "عدسة مكبرة بأزرار كبيرة (2×/4×/6×) وتثبيت الصورة وفلاتر عالية التباين لقراءة علب الدواء وتواريخ الصلاحية دون حفظ الصور في الألبوم.",
+    "app267": "آلة حاسبة بسيطة",
+    "summary267": "آلة حاسبة بأرقام كبيرة وشريط ورقي قابل للتمرير مع تأكيد مزدوج لزر AC وإمكانية التراجع والقراءة الصوتية الاختيارية.",
+    "app268": "فحص أمان المنزل",
+    "summary268": "قائمة فحص هادئة من 3 إلى 5 بنود قبل الخروج أو النوم بختم وقت التأكيد وصور محلية للاطمئنان وإعادة ضبط تلقائية عند منتصف الليل."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -4675,7 +4753,13 @@ const messages = {
     "app264": "लोहे की विंड चाइम",
     "summary264": "जापानी कास्ट-आयरन विंड चाइम और वाशी पर्ची: WebAudio मधुर झंकार और मंद बयार के साथ।",
     "app265": "चाइनीज़ चेकर्स 1v1",
-    "summary265": "121-होल षट्कोणीय बोर्ड पर 1v1 चाइनीज़ चेकर्स: स्टैंडर्ड व फ़ास्ट-पेस जंप, 6-स्तरीय एआई और P2P।"
+    "summary265": "121-होल षट्कोणीय बोर्ड पर 1v1 चाइनीज़ चेकर्स: स्टैंडर्ड व फ़ास्ट-पेस जंप, 6-स्तरीय एआई और P2P।",
+    "app266": "आसान स्थिर आवर्धक लेंस",
+    "summary266": "दवा के डिब्बे व समाप्ति तिथि पढ़ने के लिए 2×/4×/6× बड़े बटन, स्थिर फ़्रेम और उच्च-कॉन्ट्रास्ट फ़िल्टर वाला आवर्धक लेंस; फ़ोटो एल्बम में सहेजी नहीं जातीं।",
+    "app267": "सरल कैलकुलेटर",
+    "summary267": "दैनिक खरीदारी के लिए बड़े अंकों वाला पेपर-टेप कैलकुलेटर: इतिहास पट्टी, दो-बार पुष्टि वाला AC, पूर्ववत करें और वैकल्पिक आवाज़।",
+    "app268": "घर सुरक्षा जाँच",
+    "summary268": "घर से निकलने या सोने से पहले 3–5 बड़े कार्ड वाली सुरक्षा सूची: सटीक पुष्टि समय, स्थानीय तसल्ली फ़ोटो और आधी रात को स्वतः रीसेट।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -5009,7 +5093,13 @@ const messages = {
     "app264": "লোহার উইন্ড চাইম",
     "summary264": "জাপানি কাস্ট-আয়রন উইন্ড চাইম ও ওয়াশি চিরকুট: WebAudio সুরেলা ধ্বনি ও মৃদু বাতাস।",
     "app265": "চাইনিজ চেকার্স 1v1",
-    "summary265": "১২১ ছিদ্রের তারকা বোর্ডে ১v১ চাইনিজ চেকার্স: ফাস্ট-পেস জাম্প, ৬ স্তরের এআই ও P2P।"
+    "summary265": "১২১ ছিদ্রের তারকা বোর্ডে ১v১ চাইনিজ চেকার্স: ফাস্ট-পেস জাম্প, ৬ স্তরের এআই ও P2P।",
+    "app266": "সহজ স্থির বিবর্ধক কাচ",
+    "summary266": "ওষুধের বাক্স ও মেয়াদ পড়ার জন্য ২×/৪×/৬× বড় বোতাম, স্থির ফ্রেম ও উচ্চ-কনট্রাস্ট ফিল্টারসহ বিবর্ধক কাচ; অ্যালবামে ছবি সংরক্ষিত হয় না।",
+    "app267": "সহজ ক্যালকুলেটর",
+    "summary267": "দৈনন্দিন কেনাকাটার জন্য বড় সংখ্যার পেপার-টেপ ক্যালকুলেটর: হিসাবের ইতিহাস, দুই-ট্যাপ AC নিশ্চিতকরণ, পূর্বাবস্থায় ফেরা ও ভয়েস পাঠ।",
+    "app268": "বাড়ি নিরাপত্তা যাচাই",
+    "summary268": "বের হওয়ার বা ঘুমানোর আগে ৩–৫টি বড় কার্ডের নিরাপত্তা তালিকা: নিশ্চিতকরণের সময়, স্থানীয় ছবি এবং মধ্যরাতে স্বয়ংক্রিয় রিসেট।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -5343,7 +5433,13 @@ const messages = {
     "app264": "Lonceng angin besi",
     "summary264": "Lonceng angin besi cor Jepang dan kertas washi dengan harmonik WebAudio serta semilir angin tenang.",
     "app265": "Dam Cina 1v1",
-    "summary265": "Dam Cina 1v1 di papan bintang 121 lubang dengan lompatan jauh, AI 6 tingkat, studi, dan P2P."
+    "summary265": "Dam Cina 1v1 di papan bintang 121 lubang dengan lompatan jauh, AI 6 tingkat, studi, dan P2P.",
+    "app266": "Kaca pembesar jeda mudah",
+    "summary266": "Kaca pembesar tombol besar (2×/4×/6×) dengan jeda anti-goyang dan filter kontras tinggi untuk membaca label obat tanpa menyimpan foto.",
+    "app267": "Kalkulator Sederhana",
+    "summary267": "Kalkulator pita kertas berangka besar dengan riwayat gulir, konfirmasi ganda AC plus urungkan, dan pembacaan suara opsional.",
+    "app268": "Cek aman sebelum pergi",
+    "summary268": "Daftar periksa aman 3–5 kartu besar sebelum pergi atau tidur dengan stempel waktu konfirmasi, foto lokal penenang, dan reset tengah malam."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -5677,7 +5773,13 @@ const messages = {
     "app264": "Chuông gió sắt",
     "summary264": "Chuông gió gang đúc Nhật Bản và thẻ giấy washi với hòa âm WebAudio thanh trong theo làn gió nhẹ.",
     "app265": "Cờ Nhảy Trung Quốc 1v1",
-    "summary265": "Cờ nhảy Trung Quốc 1v1 bàn sao 121 lỗ với nhảy nhanh tầm xa, AI 6 cấp, học thế cờ và P2P."
+    "summary265": "Cờ nhảy Trung Quốc 1v1 bàn sao 121 lỗ với nhảy nhanh tầm xa, AI 6 cấp, học thế cờ và P2P.",
+    "app266": "Kính lúp giữ hình dễ dùng",
+    "summary266": "Kính lúp nút lớn (2×/4×/6×) có giữ hình chống rung và bộ lọc tương phản cao để đọc vỏ thuốc, hạn dùng; không lưu ảnh vào thư viện.",
+    "app267": "Máy tính chữ lớn",
+    "summary267": "Máy tính băng giấy chữ lớn cho đi chợ: giữ nguyên lịch sử phép tính, nút AC nhấn hai lần kèm hoàn tác và tùy chọn đọc giọng nói.",
+    "app268": "Kiểm tra an toàn nhà",
+    "summary268": "Danh sách kiểm tra an toàn 3–5 thẻ lớn trước khi ra ngoài hoặc đi ngủ có dấu giờ xác nhận, ảnh yên tâm lưu cục bộ và tự đặt lại lúc nửa đêm."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -6011,7 +6113,13 @@ const messages = {
     "app264": "กระดิ่งลมเหล็ก",
     "summary264": "กระดิ่งลมเหล็กหล่อญี่ปุ่นกับกระดาษวาชิ เสียงกังวานใสจาก WebAudio พลิ้วไหวตามสายลมอ่อนๆ",
     "app265": "หมากกระโดดจีน 1v1",
-    "summary265": "หมากกระโดดจีน 1v1 กระดานดาว 121 หลุม ครบกฎกระโดดยาว กันกั๊ก AI 6 ระดับ ศึกษาเกม และ P2P"
+    "summary265": "หมากกระโดดจีน 1v1 กระดานดาว 121 หลุม ครบกฎกระโดดยาว กันกั๊ก AI 6 ระดับ ศึกษาเกม และ P2P",
+    "app266": "แว่นขยายหยุดภาพใช้ง่าย",
+    "summary266": "แว่นขยายปุ่มใหญ่ (2×/4×/6×) หยุดภาพกันมือสั่นพร้อมฟิลเตอร์คอนทราสต์สูงสำหรับอ่านฉลากยาและวันหมดอายุ โดยไม่บันทึกรูปลงอัลบั้ม",
+    "app267": "เครื่องคิดเลขตัวใหญ่",
+    "summary267": "เครื่องคิดเลขกระดาษบันทึกตัวใหญ่สำหรับจ่ายตลาด แสดงประวัติย้อนหลัง ปุ่ม AC กดซ้ำสองครั้งพร้อมเลิกทำ และเลือกเปิดเสียงอ่านได้",
+    "app268": "เช็กความปลอดภัยก่อนนอน",
+    "summary268": "เช็กลิสต์ความปลอดภัย 3–5 การ์ดใหญ่ก่อนออกบ้านหรือเข้านอน พร้อมเวลายืนยัน รูปถ่ายอุ่นใจเก็บเฉพาะในเครื่อง และรีเซ็ตอัตโนมัติหลังเที่ยงคืน"
   }
 };
 

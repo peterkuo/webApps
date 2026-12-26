@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 266 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 269 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -292,6 +292,9 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Ultimate Tic-Tac-Toe](https://peterkuo.github.io/ultimate-ttt/) | [ultimate-ttt](https://github.com/peterkuo/ultimate-ttt) |
 | [Iron Wind Chime](https://peterkuo.github.io/wind-chime/) | [wind-chime](https://github.com/peterkuo/wind-chime) |
 | [Chinese Checkers 1v1](https://peterkuo.github.io/chinese-checkers/) | [chinese-checkers](https://github.com/peterkuo/chinese-checkers) |
+| [Clear Loupe](https://peterkuo.github.io/clear-loupe/) | [clear-loupe](https://github.com/peterkuo/clear-loupe) |
+| [Simple Calculator](https://peterkuo.github.io/simple-calculator/) | [simple-calculator](https://github.com/peterkuo/simple-calculator) |
+| [Safe Lock Check](https://peterkuo.github.io/safe-lock-check/) | [safe-lock-check](https://github.com/peterkuo/safe-lock-check) |
 
 ## Development
 
