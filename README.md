@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 298 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 303 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -324,6 +324,11 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [UK Notice to Quit Generator](https://peterkuo.github.io/uk-section21-notice/) | [uk-section21-notice](https://github.com/peterkuo/uk-section21-notice) |
 | [UK IR35 Rate Comparison](https://peterkuo.github.io/uk-ir35-rate/) | [uk-ir35-rate](https://github.com/peterkuo/uk-ir35-rate) |
 | [UK Student Loan Write-Off](https://peterkuo.github.io/uk-student-loan/) | [uk-student-loan](https://github.com/peterkuo/uk-student-loan) |
+| [Royal Mail Size and Rate Finder (UK)](https://peterkuo.github.io/uk-royalmail-size/) | [uk-royalmail-size](https://github.com/peterkuo/uk-royalmail-size) |
+| [UK State Pension NI Top-Up Calc](https://peterkuo.github.io/uk-state-pension-ni/) | [uk-state-pension-ni](https://github.com/peterkuo/uk-state-pension-ni) |
+| [UK £20k ISA and LISA Allowance](https://peterkuo.github.io/uk-isa-split/) | [uk-isa-split](https://github.com/peterkuo/uk-isa-split) |
+| [Korea Card 25% Optimizer (KR)](https://peterkuo.github.io/kr-card-25/) | [kr-card-25](https://github.com/peterkuo/kr-card-25) |
+| [Korea Net Salary Calculator (KR)](https://peterkuo.github.io/kr-salary-net/) | [kr-salary-net](https://github.com/peterkuo/kr-salary-net) |
 
 ## Development
 
