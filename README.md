@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 293 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 298 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -319,6 +319,11 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Steuerklasse III/V vs IV/IV (DE)](https://peterkuo.github.io/de-steuerklasse/) | [de-steuerklasse](https://github.com/peterkuo/de-steuerklasse) |
 | [WG Broadcast Fee Splitter (DE)](https://peterkuo.github.io/de-rundfunk-check/) | [de-rundfunk-check](https://github.com/peterkuo/de-rundfunk-check) |
 | [Post and DHL Porto Finder (DE)](https://peterkuo.github.io/de-pfand-porto/) | [de-pfand-porto](https://github.com/peterkuo/de-pfand-porto) |
+| [UK £100k Tax Trap and Childcare](https://peterkuo.github.io/uk-100k-trap/) | [uk-100k-trap](https://github.com/peterkuo/uk-100k-trap) |
+| [UK Stamp Duty (SDLT · LBTT · LTT)](https://peterkuo.github.io/uk-sdlt-calc/) | [uk-sdlt-calc](https://github.com/peterkuo/uk-sdlt-calc) |
+| [UK Notice to Quit Generator](https://peterkuo.github.io/uk-section21-notice/) | [uk-section21-notice](https://github.com/peterkuo/uk-section21-notice) |
+| [UK IR35 Rate Comparison](https://peterkuo.github.io/uk-ir35-rate/) | [uk-ir35-rate](https://github.com/peterkuo/uk-ir35-rate) |
+| [UK Student Loan Write-Off](https://peterkuo.github.io/uk-student-loan/) | [uk-student-loan](https://github.com/peterkuo/uk-student-loan) |
 
 ## Development
 
