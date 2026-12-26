@@ -218,6 +218,8 @@ function directoryView(container, prefix, defaultMode) {
     row.addEventListener('auxclick',visit);
   }
 
+  const bucket = item => item.row.classList?.contains('region-deprioritized') ? 'otherRegions' : item.category;
+
   function filter() {
     const counts = new Map();
     let total = 0;
@@ -225,7 +227,8 @@ function directoryView(container, prefix, defaultMode) {
       item.row.hidden = !visible(item,labels[item.category]);
       if (!item.row.hidden) {
         total++;
-        counts.set(item.category,(counts.get(item.category)||0)+1);
+        const key = bucket(item);
+        counts.set(key,(counts.get(key)||0)+1);
       }
     }
     for (const [key,h] of headings) {
@@ -246,7 +249,14 @@ function directoryView(container, prefix, defaultMode) {
     const format = new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric',
       hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
     function compare(a,b) {
-      if (mode === 'category') return order.indexOf(a.category)-order.indexOf(b.category) || Number(!!a.row.classList?.contains('region-deprioritized'))-Number(!!b.row.classList?.contains('region-deprioritized'));
+      if (mode === 'category') {
+        const ka = bucket(a), kb = bucket(b);
+        const ia = ka === 'otherRegions' ? order.length : order.indexOf(ka);
+        const ib = kb === 'otherRegions' ? order.length : order.indexOf(kb);
+        if (ia !== ib) return ia - ib;
+        if (ka === 'otherRegions') return (a.region || '').localeCompare(b.region || '');
+        return 0;
+      }
       if (mode === 'byName') return collator.compare(a.name(),b.name());
       if (mode === 'favorites') return Number(favorites.has(b.id))-Number(favorites.has(a.id));
       if (mode === 'recent') return (visits.get(b.id)||0)-(visits.get(a.id)||0);
@@ -256,11 +266,11 @@ function directoryView(container, prefix, defaultMode) {
     const fragment = document.createDocumentFragment();
     headings.clear();
     for (const item of [...items].sort(compare)) {
-      const key = item.category;
+      const key = bucket(item);
       if (mode === 'category' && !headings.has(key)) {
         const h = document.createElement('h2');
         h.className = 'group';
-        h.append(labels[key],document.createElement('span'));
+        h.append(labels[key] || labels.other,document.createElement('span'));
         headings.set(key,h);
         fragment.append(h);
       }

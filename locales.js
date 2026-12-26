@@ -13570,3 +13570,59 @@ for (const [code,labels] of Object.entries({
     "fun": "ชีวิตประจำวันและการดูแล"
   }
 })) Object.assign(messages[code],labels);
+for (const [code,labels] of Object.entries({
+  "en": {
+    "otherRegions": "Other Regions"
+  },
+  "zh-TW": {
+    "otherRegions": "其他國家專用"
+  },
+  "zh-CN": {
+    "otherRegions": "其他国家专用"
+  },
+  "ja": {
+    "otherRegions": "他地域専用ツール"
+  },
+  "ko": {
+    "otherRegions": "다른 국가 전용"
+  },
+  "es": {
+    "otherRegions": "Otras regiones"
+  },
+  "pt": {
+    "otherRegions": "Outras regiões"
+  },
+  "fr": {
+    "otherRegions": "Autres régions"
+  },
+  "de": {
+    "otherRegions": "Andere Regionen"
+  },
+  "it": {
+    "otherRegions": "Altre regioni"
+  },
+  "ru": {
+    "otherRegions": "Другие регионы"
+  },
+  "tr": {
+    "otherRegions": "Diğer Bölgeler"
+  },
+  "ar": {
+    "otherRegions": "مناطق أخرى"
+  },
+  "hi": {
+    "otherRegions": "अन्य क्षेत्र"
+  },
+  "bn": {
+    "otherRegions": "অন্যান্য অঞ্চল"
+  },
+  "id": {
+    "otherRegions": "Wilayah Lain"
+  },
+  "vi": {
+    "otherRegions": "Khu vực khác"
+  },
+  "th": {
+    "otherRegions": "สำหรับประเทศอื่น"
+  }
+})) Object.assign(messages[code],labels);
