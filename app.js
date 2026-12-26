@@ -273,7 +273,8 @@ const searchTerms = {
   "tripeaks-solitaire": "tripeaks solitaire TriPeaks Solitaire Classic 三峰接龍 三峰接龙 トライピークス 트라이픽스 솔리테어 TriPeaks Solitaire TriPeaks-Solitär Solitario TriPeaks TriPeaks Solitaire Classic — clear all three peaks by chaining cards ±1 rank (with A↔K wrap). Guaranteed winning deals, daily QR race, Open ",
   "twenty-four": "twenty four 24 Point Card Game 二十四點 二十四点 24ゲーム（トランプ計算） 24점 카드 게임 Jeu des 24 Points 24-Punkte-Kartenspiel Juego del 24 24 Point Card Game — combine 4 playing cards with + − × ÷ to make 24 using exact rational fraction math. Lv.1–6 grading and VS AI timed race",
   "ultimate-ttt": "ultimate ttt Ultimate Tic-Tac-Toe 終極井字棋 终极井字棋 スーパー○×ゲーム 얼티밋 틱택토 Morpion ultime Ultimatives Tic-Tac-Toe Tres en raya definitivo Ultimate Tic-Tac-Toe — a calm, offline 9×9 nested Tic-Tac-Toe game with 6-level Bitboard PVS AI, move evaluation, classic study, endgame set",
-  "wind-chime": "wind chime Iron Wind Chime 鐵風鈴短冊 铁风铃短册 鉄風鈴と短冊 철 풍경 Carillon de fer Eisen-Windspiel Campana de viento beta 試作 Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings."
+  "wind-chime": "wind chime Iron Wind Chime 鐵風鈴短冊 铁风铃短册 鉄風鈴と短冊 철 풍경 Carillon de fer Eisen-Windspiel Campana de viento beta 試作 Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings.",
+  "chinese-checkers": "chinese checkers Chinese Checkers 1v1 中國跳棋 中国跳棋 ダイヤモンドゲーム 중국 체커 (다이아몬드 게임) Dames Chinoises 1v1 Sternhalma 1v1 Damas Chinas 1v1 Chinese Checkers 1v1 — a calm, minimal offline hexagram strategy game with 6-level AI, Fast-Pace and Anti-Blockade variants, jump-chain anim"
 };
 
 function matchesSearch(fields, query) {

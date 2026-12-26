@@ -331,7 +331,9 @@ const messages = {
     "app263": "Ultimate Tic-Tac-Toe",
     "summary263": "Ultimate Tic-Tac-Toe — a calm, offline 9×9 nested Tic-Tac-Toe game with 6-level Bitboard PVS AI, move evaluation, classic study, endgame setup, and P2P rooms.",
     "app264": "Iron Wind Chime",
-    "summary264": "Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings."
+    "summary264": "Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings.",
+    "app265": "Chinese Checkers 1v1",
+    "summary265": "Chinese Checkers 1v1 — a calm, minimal offline hexagram strategy game with 6-level AI, Fast-Pace and Anti-Blockade variants, jump-chain animations, study library, endgame setup, and online P2P."
   },
   "zh-TW": {
     "androidDevices": "Android 手機和平板",
@@ -663,7 +665,9 @@ const messages = {
     "app263": "終極井字棋",
     "summary263": "終極井字棋 — 免費、無廣告、可下載離線使用的瀏覽器工具。",
     "app264": "鐵風鈴短冊",
-    "summary264": "鐵風鈴短冊 — 免費、無廣告、可下載離線使用的瀏覽器工具。"
+    "summary264": "鐵風鈴短冊 — 免費、無廣告、可下載離線使用的瀏覽器工具。",
+    "app265": "中國跳棋",
+    "summary265": "中國跳棋 — 免費、無廣告、可下載離線使用的瀏覽器工具。"
   },
   "zh-CN": {
     "androidDevices": "Android 手机和平板",
@@ -995,7 +999,9 @@ const messages = {
     "app263": "终极井字棋",
     "summary263": "终极井字棋 — 免费、无广告、可下载离线使用的浏览器工具。",
     "app264": "铁风铃短册",
-    "summary264": "铁风铃短册 — 免费、无广告、可下载离线使用的浏览器工具。"
+    "summary264": "铁风铃短册 — 免费、无广告、可下载离线使用的浏览器工具。",
+    "app265": "中国跳棋",
+    "summary265": "中国跳棋 — 免费、无广告、可下载离线使用的浏览器工具。"
   },
   "ja": {
     "androidDevices": "Android スマートフォンとタブレット",
@@ -1327,7 +1333,9 @@ const messages = {
     "app263": "スーパー○×ゲーム",
     "summary263": "スーパー○×ゲーム — 無料・広告なし・オフライン対応のブラウザツール。",
     "app264": "鉄風鈴と短冊",
-    "summary264": "鉄風鈴と短冊 — 無料・広告なし・オフライン対応のブラウザツール。"
+    "summary264": "鉄風鈴と短冊 — 無料・広告なし・オフライン対応のブラウザツール。",
+    "app265": "ダイヤモンドゲーム",
+    "summary265": "ダイヤモンドゲーム — 無料・広告なし・オフライン対応のブラウザツール。"
   },
   "ko": {
     "androidDevices": "Android 스마트폰 및 태블릿",
@@ -1659,7 +1667,9 @@ const messages = {
     "app263": "얼티밋 틱택토",
     "summary263": "얼티밋 틱택토 — 무료, 광고 없음, 오프라인 지원 웹 도구.",
     "app264": "철 풍경",
-    "summary264": "철 풍경 — 무료, 광고 없음, 오프라인 지원 웹 도구."
+    "summary264": "철 풍경 — 무료, 광고 없음, 오프라인 지원 웹 도구.",
+    "app265": "중국 체커 (다이아몬드 게임)",
+    "summary265": "중국 체커 (다이아몬드 게임) — 무료, 광고 없음, 오프라인 지원 웹 도구."
   },
   "es": {
     "androidDevices": "Teléfonos y tabletas Android",
@@ -1991,7 +2001,9 @@ const messages = {
     "app263": "Tres en raya definitivo",
     "summary263": "Tres en raya definitivo — Herramienta web gratuita, sin anuncios y utilizable sin conexión.",
     "app264": "Campana de viento",
-    "summary264": "Campana de viento — Herramienta web gratuita, sin anuncios y utilizable sin conexión."
+    "summary264": "Campana de viento — Herramienta web gratuita, sin anuncios y utilizable sin conexión.",
+    "app265": "Damas Chinas 1v1",
+    "summary265": "Damas Chinas 1v1 — Herramienta web gratuita, sin anuncios y utilizable sin conexión."
   },
   "pt": {
     "androidDevices": "Celulares e tablets Android",
@@ -2323,7 +2335,9 @@ const messages = {
     "app263": "Jogo da Velha Supremo",
     "summary263": "Jogo da Velha Supremo — Ferramenta web gratuita, sem anúncios e utilizável offline.",
     "app264": "Sino de vento",
-    "summary264": "Sino de vento — Ferramenta web gratuita, sem anúncios e utilizável offline."
+    "summary264": "Sino de vento — Ferramenta web gratuita, sem anúncios e utilizável offline.",
+    "app265": "Damas Chinesas 1v1",
+    "summary265": "Damas Chinesas 1v1 — Ferramenta web gratuita, sem anúncios e utilizável offline."
   },
   "fr": {
     "androidDevices": "Téléphones et tablettes Android",
@@ -2655,7 +2669,9 @@ const messages = {
     "app263": "Morpion ultime",
     "summary263": "Morpion ultime — Outil web gratuit, sans publicité et utilizable hors ligne.",
     "app264": "Carillon de fer",
-    "summary264": "Carillon de fer — Outil web gratuit, sans publicité et utilizable hors ligne."
+    "summary264": "Carillon de fer — Outil web gratuit, sans publicité et utilizable hors ligne.",
+    "app265": "Dames Chinoises 1v1",
+    "summary265": "Dames Chinoises 1v1 — Outil web gratuit, sans publicité et utilizable hors ligne."
   },
   "de": {
     "androidDevices": "Android-Smartphones und -Tablets",
@@ -2987,7 +3003,9 @@ const messages = {
     "app263": "Ultimatives Tic-Tac-Toe",
     "summary263": "Ultimatives Tic-Tac-Toe — Kostenloses, werbefreies und offline nutzbares Browser-Tool.",
     "app264": "Eisen-Windspiel",
-    "summary264": "Eisen-Windspiel — Kostenloses, werbefreies und offline nutzbares Browser-Tool."
+    "summary264": "Eisen-Windspiel — Kostenloses, werbefreies und offline nutzbares Browser-Tool.",
+    "app265": "Sternhalma 1v1",
+    "summary265": "Sternhalma 1v1 — Kostenloses, werbefreies und offline nutzbares Browser-Tool."
   },
   "it": {
     "androidDevices": "Telefoni e tablet Android",
@@ -3319,7 +3337,9 @@ const messages = {
     "app263": "Tris definitivo",
     "summary263": "Tris definitivo — Strumento web gratuito, senza pubblicità e utilizzabile offline.",
     "app264": "Campana di ferro",
-    "summary264": "Campana di ferro — Strumento web gratuito, senza pubblicità e utilizzabile offline."
+    "summary264": "Campana di ferro — Strumento web gratuito, senza pubblicità e utilizzabile offline.",
+    "app265": "Dama Cinese 1v1",
+    "summary265": "Dama Cinese 1v1 — Strumento web gratuito, senza pubblicità e utilizzabile offline."
   },
   "ru": {
     "androidDevices": "Телефоны и планшеты Android",
@@ -3651,7 +3671,9 @@ const messages = {
     "app263": "Супер крестики-нолики",
     "summary263": "Супер крестики-нолики — Бесплатный веб-инструмент без рекламы с поддержкой офлайн.",
     "app264": "Чугунный колокольчик",
-    "summary264": "Чугунный колокольчик — Бесплатный веб-инструмент без рекламы с поддержкой офлайн."
+    "summary264": "Чугунный колокольчик — Бесплатный веб-инструмент без рекламы с поддержкой офлайн.",
+    "app265": "Китайские шашки 1 на 1",
+    "summary265": "Китайские шашки 1 на 1 — Бесплатный веб-инструмент без рекламы с поддержкой офлайн."
   },
   "tr": {
     "androidDevices": "Android telefonlar ve tabletler",
@@ -3983,7 +4005,9 @@ const messages = {
     "app263": "Üstün XOX",
     "summary263": "Üstün XOX — Ücretsiz, reklamsız ve çevrimdışı çalışabilen tarayıcı aracı.",
     "app264": "Demir rüzgar çanı",
-    "summary264": "Demir rüzgar çanı — Ücretsiz, reklamsız ve çevrimdışı çalışabilen tarayıcı aracı."
+    "summary264": "Demir rüzgar çanı — Ücretsiz, reklamsız ve çevrimdışı çalışabilen tarayıcı aracı.",
+    "app265": "Çin Daması 1v1",
+    "summary265": "Çin Daması 1v1 — Ücretsiz, reklamsız ve çevrimdışı çalışabilen tarayıcı aracı."
   },
   "ar": {
     "androidDevices": "هواتف Android وأجهزته اللوحية",
@@ -4315,7 +4339,9 @@ const messages = {
     "app263": "إكس أو الفائقة",
     "summary263": "إكس أو الفائقة — أداة متصفح مجانية، بلا إعلانات، وتعمل دون إنترنت.",
     "app264": "جرس الرياح الحديدي",
-    "summary264": "جرس الرياح الحديدي — أداة متصفح مجانية، بلا إعلانات، وتعمل دون إنترنت."
+    "summary264": "جرس الرياح الحديدي — أداة متصفح مجانية، بلا إعلانات، وتعمل دون إنترنت.",
+    "app265": "الداما الصينية 1 ضد 1",
+    "summary265": "الداما الصينية 1 ضد 1 — أداة متصفح مجانية، بلا إعلانات، وتعمل دون إنترنت."
   },
   "hi": {
     "androidDevices": "Android फ़ोन और टैबलेट",
@@ -4647,7 +4673,9 @@ const messages = {
     "app263": "अल्टीमेट टिक-टैक-टो",
     "summary263": "अल्टीमेट टिक-टैक-टो — निःशुल्क, विज्ञापन-मुक्त और ऑफ़लाइन चलने वाला ब्राउज़र टूल।",
     "app264": "लोहे की विंड चाइम",
-    "summary264": "लोहे की विंड चाइम — निःशुल्क, विज्ञापन-मुक्त और ऑफ़लाइन चलने वाला ब्राउज़र टूल।"
+    "summary264": "लोहे की विंड चाइम — निःशुल्क, विज्ञापन-मुक्त और ऑफ़लाइन चलने वाला ब्राउज़र टूल।",
+    "app265": "चाइनीज़ चेकर्स 1v1",
+    "summary265": "चाइनीज़ चेकर्स 1v1 — निःशुल्क, विज्ञापन-मुक्त और ऑफ़लाइन चलने वाला ब्राउज़र टूल।"
   },
   "bn": {
     "androidDevices": "Android ফোন ও ট্যাবলেট",
@@ -4979,7 +5007,9 @@ const messages = {
     "app263": "আল্টিমেট টিক-ট্যাক-টো",
     "summary263": "আল্টিমেট টিক-ট্যাক-টো — বিনামূল্যে, বিজ্ঞাপনমুক্ত ও অফলাইনে চলার মতো ব্রাউজার টুল।",
     "app264": "লোহার উইন্ড চাইম",
-    "summary264": "লোহার উইন্ড চাইম — বিনামূল্যে, বিজ্ঞাপনমুক্ত ও অফলাইনে চলার মতো ব্রাউজার টুল।"
+    "summary264": "লোহার উইন্ড চাইম — বিনামূল্যে, বিজ্ঞাপনমুক্ত ও অফলাইনে চলার মতো ব্রাউজার টুল।",
+    "app265": "চাইনিজ চেকার্স 1v1",
+    "summary265": "চাইনিজ চেকার্স 1v1 — বিনামূল্যে, বিজ্ঞাপনমুক্ত ও অফলাইনে চলার মতো ব্রাউজার টুল।"
   },
   "id": {
     "androidDevices": "Ponsel dan tablet Android",
@@ -5311,7 +5341,9 @@ const messages = {
     "app263": "Tic-Tac-Toe Pamungkas",
     "summary263": "Tic-Tac-Toe Pamungkas — Alat peramban gratis, bebas iklan, dan bisa digunakan offline.",
     "app264": "Lonceng angin besi",
-    "summary264": "Lonceng angin besi — Alat peramban gratis, bebas iklan, dan bisa digunakan offline."
+    "summary264": "Lonceng angin besi — Alat peramban gratis, bebas iklan, dan bisa digunakan offline.",
+    "app265": "Dam Cina 1v1",
+    "summary265": "Dam Cina 1v1 — Alat peramban gratis, bebas iklan, dan bisa digunakan offline."
   },
   "vi": {
     "androidDevices": "Điện thoại và máy tính bảng Android",
@@ -5643,7 +5675,9 @@ const messages = {
     "app263": "Cờ Caro Tối Thượng",
     "summary263": "Cờ Caro Tối Thượng — Công cụ trình duyệt miễn phí, không quảng cáo và dùng ngoại tuyến.",
     "app264": "Chuông gió sắt",
-    "summary264": "Chuông gió sắt — Công cụ trình duyệt miễn phí, không quảng cáo và dùng ngoại tuyến."
+    "summary264": "Chuông gió sắt — Công cụ trình duyệt miễn phí, không quảng cáo và dùng ngoại tuyến.",
+    "app265": "Cờ Nhảy Trung Quốc 1v1",
+    "summary265": "Cờ Nhảy Trung Quốc 1v1 — Công cụ trình duyệt miễn phí, không quảng cáo và dùng ngoại tuyến."
   },
   "th": {
     "androidDevices": "โทรศัพท์และแท็บเล็ต Android",
@@ -5975,7 +6009,9 @@ const messages = {
     "app263": "โอเอกซ์ขั้นสุดยอด",
     "summary263": "โอเอกซ์ขั้นสุดยอด — เครื่องมือบนเว็บฟรี ไม่มีโฆษณา และใช้งานแบบออฟไลน์ได้",
     "app264": "กระดิ่งลมเหล็ก",
-    "summary264": "กระดิ่งลมเหล็ก — เครื่องมือบนเว็บฟรี ไม่มีโฆษณา และใช้งานแบบออฟไลน์ได้"
+    "summary264": "กระดิ่งลมเหล็ก — เครื่องมือบนเว็บฟรี ไม่มีโฆษณา และใช้งานแบบออฟไลน์ได้",
+    "app265": "หมากกระโดดจีน 1v1",
+    "summary265": "หมากกระโดดจีน 1v1 — เครื่องมือบนเว็บฟรี ไม่มีโฆษณา และใช้งานแบบออฟไลน์ได้"
   }
 };
 
