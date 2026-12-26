@@ -247,7 +247,7 @@ inspect.onclick = async () => {
     if (!entries.length) return;
     const isZh = () => /^zh-(TW|HK|MO|Hant)/i.test(document.documentElement.lang);
     const guideHref = slug => (isZh() ? './about/zh-tw/' : './about/') + slug + '/';
-    const picksSlugs = ['typing-studio','xiangqi-master','note-paper','mental-math','big-text-board','find-me','dice'];
+    const picksSlugs = ['typing-studio','xiangqi-master','chess-master','note-paper','mental-math','big-text-board','find-me','dice'];
     const bySlug = new Map();
     const links = [];
     for (const entry of entries) {

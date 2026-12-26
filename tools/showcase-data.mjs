@@ -2006,6 +2006,11 @@ export const AUTHOR_PICKS = [
     'zh-TW': '內建 3000+ ELO 神經網路特級大師引擎，搭飛機斷網也能跟頂尖棋力對弈與覆盤。'
   },
   {
+    slug: 'chess-master',
+    en: '3400+ ELO Stockfish NNUE WebAssembly chess engine — full grandmaster play and analysis offline.',
+    'zh-TW': '內建 3400+ ELO Stockfish NNUE 神經網路引擎，免伺服器離線享受人類天花板西洋棋對弈與覆盤。'
+  },
+  {
     slug: 'note-paper',
     en: 'Opens straight to a calm blank sketchpad — with a clever hidden eraser waiting to be found.',
     'zh-TW': '一秒展開的純淨手寫便箋，還藏著一個等你親手發現的巧思橡皮擦。'

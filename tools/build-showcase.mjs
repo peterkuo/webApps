@@ -499,7 +499,7 @@ function buildHubPage(lang, allApps, directoryGroups) {
     <section class="picks-box" aria-labelledby="picks-title">
       <div class="picks-head">
         <h2 id="picks-title">★ ${isZh ? '作者精選推薦（TaiOne’s Picks）' : 'TaiOne’s Picks — Start Here'}</h2>
-        <span style="font-size:.88rem;color:var(--muted)">${isZh ? '第一次來？先玩這 7 款最代表性的作品' : 'New here? Try these 7 favorites first'}</span>
+        <span style="font-size:.88rem;color:var(--muted)">${isZh ? `第一次來？先玩這 ${AUTHOR_PICKS.length} 款最代表性的作品` : `New here? Try these ${AUTHOR_PICKS.length} favorites first`}</span>
       </div>
       <div class="picks-grid">${picksHtml}</div>
     </section>
