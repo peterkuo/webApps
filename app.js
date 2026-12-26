@@ -396,8 +396,8 @@ function readInitialRegion() {
 }
 let activeRegion = readInitialRegion();
 
-const TAGS = ["picks","board","master-ai","mahjong","cards","puzzle","party","pdf","photo","study","time","music","finance","law","measure","care","utility"];
-const TAG_ICONS = {"picks":"★","board":"♟","master-ai":"🏆","mahjong":"🀄","cards":"🃏","puzzle":"🎮","party":"🎉","pdf":"📄","photo":"📷","study":"⌨️","time":"⏱","music":"🎵","finance":"💰","law":"🏠","measure":"📏","care":"🩺","utility":"🧰"};
+const TAGS = ["picks","board","master-ai","mahjong","cards","puzzle","party","pdf","photo","study","time","music","finance","law","measure","care","utility","regional"];
+const TAG_ICONS = {"picks":"★","board":"♟","master-ai":"🏆","mahjong":"🀄","cards":"🃏","puzzle":"🎮","party":"🎉","pdf":"📄","photo":"📷","study":"⌨️","time":"⏱","music":"🎵","finance":"💰","law":"🏠","measure":"📏","care":"🩺","utility":"🧰","regional":"🌏"};
 const TAG_NAMES = {
   "en": {
     "label": "Tags",
@@ -418,7 +418,8 @@ const TAG_NAMES = {
     "law": "Rent & Work Law",
     "measure": "Measure & Ship",
     "care": "Health & Senior",
-    "utility": "Everyday"
+    "utility": "Everyday",
+    "regional": "Regional"
   },
   "zh-TW": {
     "label": "功能標籤",
@@ -439,7 +440,8 @@ const TAG_NAMES = {
     "law": "租屋與職場法規",
     "measure": "測量與寄件",
     "care": "健康與長輩照護",
-    "utility": "日常實用"
+    "utility": "日常實用",
+    "regional": "各國專用"
   },
   "zh-CN": {
     "label": "功能标签",
@@ -460,7 +462,8 @@ const TAG_NAMES = {
     "law": "租房与职场法规",
     "measure": "测量与寄件",
     "care": "健康与长辈照护",
-    "utility": "日常实用"
+    "utility": "日常实用",
+    "regional": "各国专用"
   },
   "ja": {
     "label": "タグ",
@@ -481,7 +484,8 @@ const TAG_NAMES = {
     "law": "賃貸・労務法規",
     "measure": "計測・送料",
     "care": "健康・シニア",
-    "utility": "日常ツール"
+    "utility": "日常ツール",
+    "regional": "国別専用"
   },
   "ko": {
     "label": "태그",
@@ -502,7 +506,8 @@ const TAG_NAMES = {
     "law": "임대·노무 법규",
     "measure": "측정·배송",
     "care": "건강·시니어",
-    "utility": "일상 도구"
+    "utility": "일상 도구",
+    "regional": "국가별 전용"
   },
   "es": {
     "label": "Etiquetas",
@@ -523,7 +528,8 @@ const TAG_NAMES = {
     "law": "Alquiler y trabajo",
     "measure": "Medición y envío",
     "care": "Salud y mayores",
-    "utility": "Cotidiano"
+    "utility": "Cotidiano",
+    "regional": "Por país"
   },
   "pt": {
     "label": "Tags",
@@ -544,7 +550,8 @@ const TAG_NAMES = {
     "law": "Aluguel e trabalho",
     "measure": "Medição e frete",
     "care": "Saúde e idosos",
-    "utility": "Dia a dia"
+    "utility": "Dia a dia",
+    "regional": "Por país"
   },
   "fr": {
     "label": "Tags",
@@ -565,7 +572,8 @@ const TAG_NAMES = {
     "law": "Loyer & travail",
     "measure": "Mesure & colis",
     "care": "Santé & seniors",
-    "utility": "Quotidien"
+    "utility": "Quotidien",
+    "regional": "Par pays"
   },
   "de": {
     "label": "Tags",
@@ -586,7 +594,8 @@ const TAG_NAMES = {
     "law": "Miete & Arbeitsrecht",
     "measure": "Messen & Porto",
     "care": "Gesundheit & Pflege",
-    "utility": "Alltag"
+    "utility": "Alltag",
+    "regional": "Länderspezifisch"
   },
   "it": {
     "label": "Tag",
@@ -607,7 +616,8 @@ const TAG_NAMES = {
     "law": "Affitto e lavoro",
     "measure": "Misure e spedizioni",
     "care": "Salute e anziani",
-    "utility": "Quotidiano"
+    "utility": "Quotidiano",
+    "regional": "Per paese"
   },
   "ru": {
     "label": "Теги",
@@ -628,7 +638,8 @@ const TAG_NAMES = {
     "law": "Аренда и труд",
     "measure": "Замеры и почта",
     "care": "Здоровье и забота",
-    "utility": "Повседневные"
+    "utility": "Повседневные",
+    "regional": "По странам"
   },
   "tr": {
     "label": "Etiketler",
@@ -649,7 +660,8 @@ const TAG_NAMES = {
     "law": "Kira ve İş Hukuku",
     "measure": "Ölçüm ve Kargo",
     "care": "Sağlık ve Yaşlı",
-    "utility": "Günlük"
+    "utility": "Günlük",
+    "regional": "Ülkeye Özel"
   },
   "ar": {
     "label": "الوسوم",
@@ -670,7 +682,8 @@ const TAG_NAMES = {
     "law": "إيجار وعمل",
     "measure": "قياس وشحن",
     "care": "صحة ورعاية",
-    "utility": "يومية"
+    "utility": "يومية",
+    "regional": "حسب الدولة"
   },
   "hi": {
     "label": "टैग",
@@ -691,7 +704,8 @@ const TAG_NAMES = {
     "law": "किराया व श्रम कानून",
     "measure": "माप व शिपिंग",
     "care": "स्वास्थ्य व देखभाल",
-    "utility": "दैनिक"
+    "utility": "दैनिक",
+    "regional": "देश-विशिष्ट"
   },
   "bn": {
     "label": "ট্যাগ",
@@ -712,7 +726,8 @@ const TAG_NAMES = {
     "law": "ভাড়া ও শ্রম আইন",
     "measure": "পরিমাপ ও শিপ",
     "care": "স্বাস্থ্য ও যত্ন",
-    "utility": "দৈনন্দিন"
+    "utility": "দৈনন্দিন",
+    "regional": "দেশভিত্তিক"
   },
   "id": {
     "label": "Tag",
@@ -733,7 +748,8 @@ const TAG_NAMES = {
     "law": "Sewa & Kerja",
     "measure": "Ukur & Ongkir",
     "care": "Kesehatan & Lansia",
-    "utility": "Harian"
+    "utility": "Harian",
+    "regional": "Khusus Negara"
   },
   "vi": {
     "label": "Thẻ",
@@ -754,7 +770,8 @@ const TAG_NAMES = {
     "law": "Thuê nhà & Lao động",
     "measure": "Đo & Cước gửi",
     "care": "Sức khỏe & Người già",
-    "utility": "Hàng ngày"
+    "utility": "Hàng ngày",
+    "regional": "Theo quốc gia"
   },
   "th": {
     "label": "แท็ก",
@@ -775,7 +792,8 @@ const TAG_NAMES = {
     "law": "เช่าบ้านและแรงงาน",
     "measure": "วัดขนาดและค่าส่ง",
     "care": "สุขภาพและผู้สูงอายุ",
-    "utility": "ทั่วไป"
+    "utility": "ทั่วไป",
+    "regional": "เฉพาะประเทศ"
   }
 };
 
@@ -802,15 +820,16 @@ const CAT_FALLBACK = {
   mathTools:'finance', writingTools:'pdf', timeTools:'time', typingTools:'study',
   lights:'photo', measures:'measure', music:'music', fun:'care', other:'utility'
 };
-function computeTags(slug) {
+function computeTags(slug, region) {
   const out = [];
   if (TAG_SETS.picks.has(slug)) out.push('picks');
   if (TAG_SETS.board.has(slug)) out.push('board');
   if (slug.endsWith('-master')) out.push('master-ai');
   for (const tag of TAGS) {
-    if (tag === 'picks' || tag === 'board' || tag === 'master-ai') continue;
+    if (tag === 'picks' || tag === 'board' || tag === 'master-ai' || tag === 'regional') continue;
     if (TAG_SETS[tag]?.has(slug)) out.push(tag);
   }
+  if (region) out.push('regional');
   if (!out.length) out.push(CAT_FALLBACK[directoryCategory(slug)] || 'utility');
   return out;
 }
@@ -851,7 +870,7 @@ for (const link of document.links) selectableLink(link);
 const entryTags = new Map();
 for (const entry of entries) {
   const slug = new URL(entry.href).pathname.split('/')[1];
-  entryTags.set(entry, computeTags(slug));
+  entryTags.set(entry, computeTags(slug, (entry.dataset.region || '').toUpperCase()));
 }
 const tagBar = document.createElement('div');
 tagBar.id = 'tagBar';
@@ -874,9 +893,22 @@ for (const tag of TAGS) {
   btn.className = tag === 'picks' ? 'tag-pill tag-pill-picks' : 'tag-pill';
   btn.dataset.tag = tag;
   btn.onclick = () => {
-    if (activeTags.has(tag)) activeTags.delete(tag);
-    else activeTags.add(tag);
+    if (activeTags.has(tag)) {
+      activeTags.delete(tag);
+      if (tag === 'regional') {
+        activeRegion = '';
+        if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+          const url = new URL(location.href);
+          url.searchParams.delete('region');
+          if (/region=/i.test(url.hash)) url.hash = '';
+          history.replaceState(null, '', url);
+        }
+      }
+    } else {
+      activeTags.add(tag);
+    }
     syncTagURL();
+    syncRegionUI();
     syncTagUI();
     filter();
   };
@@ -902,7 +934,39 @@ tagClearBtn.onclick = () => {
   filter();
 };
 tagBar.append(tagClearBtn);
-document.querySelector('.tools')?.after(tagBar);
+
+// Expandable country sub-bar (only visible when 'regional' tag or ?region= is active).
+const regionSubBar = document.createElement('div');
+regionSubBar.id = 'regionSubBar';
+regionSubBar.className = 'region-sub-bar';
+regionSubBar.hidden = true;
+const regionSubButtons = new Map();
+function makeRegionSubPill(code) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'region-pill';
+  btn.dataset.region = code;
+  btn.onclick = () => {
+    activeRegion = activeRegion === code ? '' : code;
+    if (activeRegion) activeTags.add('regional');
+    if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+      const url = new URL(location.href);
+      if (activeRegion) url.searchParams.set('region', activeRegion);
+      else url.searchParams.delete('region');
+      if (/region=/i.test(url.hash)) url.hash = '';
+      history.replaceState(null, '', url);
+    }
+    syncTagURL();
+    syncRegionUI();
+    syncTagUI();
+    filter();
+  };
+  regionSubBar.append(btn);
+  regionSubButtons.set(code, btn);
+}
+makeRegionSubPill('');
+for (const code of REGIONS) makeRegionSubPill(code);
+document.querySelector('.tools')?.after(tagBar, regionSubBar);
 
 function syncTagUI() {
   const lang = document.documentElement.lang || 'en';
@@ -933,6 +997,28 @@ function syncTagUI() {
 
 function syncRegionUI() {
   const lang = document.documentElement.lang || 'en';
+  const labels = REGION_NAMES[lang] || REGION_NAMES.en;
+  const showSub = activeTags.has('regional') || !!activeRegion;
+  regionSubBar.hidden = !showSub;
+  if (showSub) {
+    const counts = Object.fromEntries(REGIONS.map(r => [r, 0]));
+    let totalReg = 0;
+    for (const entry of entries) {
+      const r = (entry.dataset.region || '').toUpperCase();
+      if (!r || !Object.hasOwn(counts, r)) continue;
+      const tags = entryTags.get(entry) || [];
+      let ok = true;
+      for (const t of activeTags) if (!tags.includes(t)) { ok = false; break; }
+      if (!ok) continue;
+      counts[r]++;
+      totalReg++;
+    }
+    for (const [code, btn] of regionSubButtons) {
+      btn.setAttribute('aria-pressed', String(activeRegion === code));
+      if (!code) btn.innerHTML = `${labels.all} <small>${totalReg}</small>`;
+      else btn.innerHTML = `${REGION_FLAGS[code]} ${labels[code]} <small>${counts[code]}</small>`;
+    }
+  }
   const preferred = LANG_PREFERRED_REGIONS[lang] || [];
   for (const entry of entries) {
     const r = (entry.dataset.region || '').toUpperCase();

@@ -219,7 +219,8 @@ function directoryView(container, prefix, defaultMode) {
   }
 
   const regionOrder = ['JP','US','DE','GB','KR','TW','FR','CA'];
-  const bucket = item => item.row.classList?.contains('region-deprioritized') && item.region ? 'region_' + item.region : item.category;
+  const langRegions = {'zh-TW':['TW'], ja:['JP'], ko:['KR'], de:['DE'], fr:['FR','CA'], en:['US','GB','CA']};
+  const bucket = item => item.region ? 'region_' + item.region : item.category;
 
   function filter() {
     const counts = new Map();
@@ -249,9 +250,11 @@ function directoryView(container, prefix, defaultMode) {
     const collator = new Intl.Collator(lang,{numeric:true,sensitivity:'base'});
     const format = new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric',
       hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    const pref = langRegions[lang] || [];
+    const sortedRegions = [...pref, ...regionOrder.filter(r => !pref.includes(r))];
     function compare(a,b) {
       if (mode === 'category') {
-        const rank = k => k.startsWith('region_') ? order.length + (regionOrder.indexOf(k.slice(7)) + 1 || 99) : order.indexOf(k);
+        const rank = k => k.startsWith('region_') ? order.length + (sortedRegions.indexOf(k.slice(7)) + 1 || 99) : order.indexOf(k);
         return rank(bucket(a)) - rank(bucket(b));
       }
       if (mode === 'byName') return collator.compare(a.name(),b.name());

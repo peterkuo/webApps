@@ -253,6 +253,11 @@ dialog .info{margin-bottom:8px}
 .tag-pill.is-empty{opacity:.48}
 .tag-clear{min-height:30px;padding:4px 10px;border-radius:999px;border:1px dashed #a8bfb3;background:transparent;color:var(--green);font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap}
 .tag-clear:hover{background:#e5f1eb;border-color:var(--green)}
+.region-sub-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:-4px 0 12px;padding:7px 10px;border-radius:12px;background:#eef4f0;border:1px solid #cfe0d6;border-inline-start:3px solid var(--green);font-size:13px}
+.region-pill{min-height:28px;padding:3px 10px;border-radius:999px;border:1px solid #c4d6cb;background:#fff;color:#233b33;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.region-pill:hover{border-color:var(--green);color:var(--green)}
+.region-pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.region-pill small{opacity:.78;font-size:.86em;font-variant-numeric:tabular-nums}
 .entry .tag-chips{grid-area:4/2/5/-1;display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
 .entry .tag-chip{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;background:#edf3ef;color:#3d5c50;font-size:11.5px;font-weight:600;line-height:1.45;white-space:nowrap}
 @media(max-width:440px){
