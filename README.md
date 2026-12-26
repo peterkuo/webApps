@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 275 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 282 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -301,6 +301,13 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [DIN 5008 Cancellation](https://peterkuo.github.io/de-kuendigung/) | [de-kuendigung](https://github.com/peterkuo/de-kuendigung) |
 | [Nebenkosten-Prüfer (DE)](https://peterkuo.github.io/de-nebenkosten-check/) | [de-nebenkosten-check](https://github.com/peterkuo/de-nebenkosten-check) |
 | [UK261 Flight Claim Letter](https://peterkuo.github.io/uk-flight-uk261/) | [uk-flight-uk261](https://github.com/peterkuo/uk-flight-uk261) |
+| [France Lease Notice (FR)](https://peterkuo.github.io/fr-preavis-lettre/) | [fr-preavis-lettre](https://github.com/peterkuo/fr-preavis-lettre) |
+| [Taiwan ROC Year and School Age](https://peterkuo.github.io/tw-roc-date/) | [tw-roc-date](https://github.com/peterkuo/tw-roc-date) |
+| [French Severance Calc (FR)](https://peterkuo.github.io/fr-rupture-conv/) | [fr-rupture-conv](https://github.com/peterkuo/fr-rupture-conv) |
+| [Canada PR and Citizenship Days](https://peterkuo.github.io/ca-pr-citizenship/) | [ca-pr-citizenship](https://github.com/peterkuo/ca-pr-citizenship) |
+| [Japan Income Wall Calculator](https://peterkuo.github.io/jp-income-wall/) | [jp-income-wall](https://github.com/peterkuo/jp-income-wall) |
+| [Furusato Cap and 5-City (JP)](https://peterkuo.github.io/jp-furusato/) | [jp-furusato](https://github.com/peterkuo/jp-furusato) |
+| [JP Post and Mercari Shipping](https://peterkuo.github.io/jp-post-size/) | [jp-post-size](https://github.com/peterkuo/jp-post-size) |
 
 ## Development
 
