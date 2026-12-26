@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 269 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 275 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -295,6 +295,12 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Clear Loupe](https://peterkuo.github.io/clear-loupe/) | [clear-loupe](https://github.com/peterkuo/clear-loupe) |
 | [Simple Calculator](https://peterkuo.github.io/simple-calculator/) | [simple-calculator](https://github.com/peterkuo/simple-calculator) |
 | [Safe Lock Check](https://peterkuo.github.io/safe-lock-check/) | [safe-lock-check](https://github.com/peterkuo/safe-lock-check) |
+| [IRS 183-Day & Visa Clock](https://peterkuo.github.io/us-183-test/) | [us-183-test](https://github.com/peterkuo/us-183-test) |
+| [Social Security Breakeven](https://peterkuo.github.io/us-ss-breakeven/) | [us-ss-breakeven](https://github.com/peterkuo/us-ss-breakeven) |
+| [SEPA GiroCode (DE)](https://peterkuo.github.io/de-sepa-qr/) | [de-sepa-qr](https://github.com/peterkuo/de-sepa-qr) |
+| [DIN 5008 Cancellation](https://peterkuo.github.io/de-kuendigung/) | [de-kuendigung](https://github.com/peterkuo/de-kuendigung) |
+| [Nebenkosten-Prüfer (DE)](https://peterkuo.github.io/de-nebenkosten-check/) | [de-nebenkosten-check](https://github.com/peterkuo/de-nebenkosten-check) |
+| [UK261 Flight Claim Letter](https://peterkuo.github.io/uk-flight-uk261/) | [uk-flight-uk261](https://github.com/peterkuo/uk-flight-uk261) |
 
 ## Development
 
