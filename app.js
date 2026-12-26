@@ -527,56 +527,27 @@ tagClearBtn.className = 'tag-clear';
 tagClearBtn.hidden = true;
 tagClearBtn.onclick = () => {
   activeTags.clear();
+  activeRegion = '';
   syncTagURL();
+  if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+    const url = new URL(location.href);
+    url.searchParams.delete('region');
+    if (/region=/i.test(url.hash)) url.hash = '';
+    history.replaceState(null, '', url);
+  }
+  syncRegionUI();
   syncTagUI();
   filter();
 };
 tagBar.append(tagClearBtn);
-
-// Build 8-country regional directory filter bar (JP/US/DE/GB/KR/TW/FR/CA).
-const regionCounts = Object.fromEntries(REGIONS.map(r => [r, 0]));
-for (const entry of entries) {
-  const r = (entry.dataset.region || '').toUpperCase();
-  if (r && Object.hasOwn(regionCounts, r)) regionCounts[r]++;
-}
-const regionBar = document.createElement('div');
-regionBar.id = 'regionBar';
-regionBar.className = 'region-bar';
-const regionLabelEl = document.createElement('span');
-regionLabelEl.className = 'region-label';
-regionBar.append(regionLabelEl);
-const regionButtons = new Map();
-function makeRegionPill(code) {
-  const btn = document.createElement('button');
-  btn.type = 'button';
-  btn.className = 'region-pill';
-  btn.dataset.region = code;
-  btn.onclick = () => {
-    activeRegion = activeRegion === code ? '' : code;
-    if (location.protocol !== 'file:') {
-      const url = new URL(location.href);
-      if (activeRegion) url.searchParams.set('region', activeRegion);
-      else url.searchParams.delete('region');
-      if (/region=/i.test(url.hash)) url.hash = '';
-      history.replaceState(null, '', url);
-    }
-    syncRegionUI();
-    syncTagUI();
-    filter();
-  };
-  regionBar.append(btn);
-  regionButtons.set(code, btn);
-}
-makeRegionPill('');
-for (const code of REGIONS) makeRegionPill(code);
-document.querySelector('.tools')?.after(tagBar, regionBar);
+document.querySelector('.tools')?.after(tagBar);
 
 function syncTagUI() {
   const lang = document.documentElement.lang || 'en';
   const labels = TAG_NAMES[lang] || TAG_NAMES.en;
   tagLabelEl.textContent = labels.label;
   tagClearBtn.textContent = '× ' + labels.clear;
-  tagClearBtn.hidden = activeTags.size === 0;
+  tagClearBtn.hidden = activeTags.size === 0 && !activeRegion;
   const counts = Object.fromEntries(TAGS.map(t => [t, 0]));
   for (const entry of entries) {
     const r = (entry.dataset.region || '').toUpperCase();
@@ -600,17 +571,6 @@ function syncTagUI() {
 
 function syncRegionUI() {
   const lang = document.documentElement.lang || 'en';
-  const labels = REGION_NAMES[lang] || REGION_NAMES.en;
-  regionLabelEl.textContent = labels.label;
-  for (const [code, btn] of regionButtons) {
-    btn.setAttribute('aria-pressed', String(activeRegion === code));
-    if (!code) {
-      btn.textContent = labels.all;
-    } else {
-      const count = regionCounts[code] || 0;
-      btn.innerHTML = `${REGION_FLAGS[code]} ${labels[code]} <small>${count}</small>`;
-    }
-  }
   const preferred = LANG_PREFERRED_REGIONS[lang] || [];
   for (const entry of entries) {
     const r = (entry.dataset.region || '').toUpperCase();
