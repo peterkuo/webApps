@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 303 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 321 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -329,6 +329,24 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [UK £20k ISA and LISA Allowance](https://peterkuo.github.io/uk-isa-split/) | [uk-isa-split](https://github.com/peterkuo/uk-isa-split) |
 | [Korea Card 25% Optimizer (KR)](https://peterkuo.github.io/kr-card-25/) | [kr-card-25](https://github.com/peterkuo/kr-card-25) |
 | [Korea Net Salary Calculator (KR)](https://peterkuo.github.io/kr-salary-net/) | [kr-salary-net](https://github.com/peterkuo/kr-salary-net) |
+| [JP Noshi and Etiquette Guide](https://peterkuo.github.io/jp-noshi-guide/) | [jp-noshi-guide](https://github.com/peterkuo/jp-noshi-guide) |
+| [Korea Brokerage Fee Cap (KR)](https://peterkuo.github.io/kr-brokerage-fee/) | [kr-brokerage-fee](https://github.com/peterkuo/kr-brokerage-fee) |
+| [Korea Jeonse Safety Guard (KR)](https://peterkuo.github.io/kr-jeonse-guard/) | [kr-jeonse-guard](https://github.com/peterkuo/kr-jeonse-guard) |
+| [Korea Severance and Holiday Pay (KR)](https://peterkuo.github.io/kr-severance-calc/) | [kr-severance-calc](https://github.com/peterkuo/kr-severance-calc) |
+| [Korea Jeonse-Wolse Converter (KR)](https://peterkuo.github.io/kr-wolse-convert/) | [kr-wolse-convert](https://github.com/peterkuo/kr-wolse-convert) |
+| [Taiwan Labor Law Pay Audit (TW)](https://peterkuo.github.io/tw-labor-audit/) | [tw-labor-audit](https://github.com/peterkuo/tw-labor-audit) |
+| [Taiwan Legal Letter 20x10 (TW)](https://peterkuo.github.io/tw-legal-letter/) | [tw-legal-letter](https://github.com/peterkuo/tw-legal-letter) |
+| [UK Deposit Cap Auditor (GB)](https://peterkuo.github.io/uk-deposit-check/) | [uk-deposit-check](https://github.com/peterkuo/uk-deposit-check) |
+| [US 1099 Quarterly Tax Splitter](https://peterkuo.github.io/us-1099-tax/) | [us-1099-tax](https://github.com/peterkuo/us-1099-tax) |
+| [US 50-State Deposit Return Law](https://peterkuo.github.io/us-deposit-law/) | [us-deposit-law](https://github.com/peterkuo/us-deposit-law) |
+| [US Hospital Bill 501(r) Shield](https://peterkuo.github.io/us-medbill-shield/) | [us-medbill-shield](https://github.com/peterkuo/us-medbill-shield) |
+| [US FLSA and State Overtime Audit](https://peterkuo.github.io/us-ot-audit/) | [us-ot-audit](https://github.com/peterkuo/us-ot-audit) |
+| [US W-2 vs 1099 True Rate Calc](https://peterkuo.github.io/us-w2-vs-1099/) | [us-w2-vs-1099](https://github.com/peterkuo/us-w2-vs-1099) |
+| [Korea Annual Leave Calc (KR)](https://peterkuo.github.io/kr-annual-leave/) | [kr-annual-leave](https://github.com/peterkuo/kr-annual-leave) |
+| [Korea Man-Nai and Legal Age Slider (KR)](https://peterkuo.github.io/kr-age-man/) | [kr-age-man](https://github.com/peterkuo/kr-age-man) |
+| [Korea Parcel Rate Finder (KR)](https://peterkuo.github.io/kr-delivery-box/) | [kr-delivery-box](https://github.com/peterkuo/kr-delivery-box) |
+| [Korea 10-Year Gift Tax Calc (KR)](https://peterkuo.github.io/kr-gift-tax/) | [kr-gift-tax](https://github.com/peterkuo/kr-gift-tax) |
+| [Bill Split](https://peterkuo.github.io/bill-split/) | [bill-split](https://github.com/peterkuo/bill-split) |
 
 ## Development
 
