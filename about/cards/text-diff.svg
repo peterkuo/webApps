@@ -3,10 +3,10 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#eadfc5" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#f5efe0" stroke="#eadfc5" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#a8741a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></g>
-  <text x="248" y="156" fill="#a8741a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · 字句抓漏（text-diff）— 專為非工程師設計的純本機、零上傳中文合約與文件差異比對工具，紅綠螢光標出字句增刪，自動抽出金額、日期與百分比異動。</text>
+  <text x="248" y="156" fill="#a8741a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Local, zero-upload document diff tool for contracts and drafts: highlights wording changes and extracts amount, date, and percentage edits.</text>
   <text x="248" y="216" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Text Diff</text>
   <text x="96" y="308" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">字句抓漏</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">字句抓漏（text-diff）— 專為非工程師設計的純本機、零上傳中文合約與文件差異比對工具，紅綠螢光標出字句增刪，自動抽出金額、日期與百分比異</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Local, zero-upload document diff tool for contracts and drafts: highligh</text>
   <g transform="translate(96 446)">
     <rect width="1008" height="72" rx="18" fill="#f5efe0"/>
     <text x="28" y="45" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
