@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 282 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 287 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -308,6 +308,11 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Japan Income Wall Calculator](https://peterkuo.github.io/jp-income-wall/) | [jp-income-wall](https://github.com/peterkuo/jp-income-wall) |
 | [Furusato Cap and 5-City (JP)](https://peterkuo.github.io/jp-furusato/) | [jp-furusato](https://github.com/peterkuo/jp-furusato) |
 | [JP Post and Mercari Shipping](https://peterkuo.github.io/jp-post-size/) | [jp-post-size](https://github.com/peterkuo/jp-post-size) |
+| [Japan Wareki, School and Yakudoshi Ruler](https://peterkuo.github.io/jp-wareki-lens/) | [jp-wareki-lens](https://github.com/peterkuo/jp-wareki-lens) |
+| [Japan Medical Cap and Tax Log](https://peterkuo.github.io/jp-med-cap/) | [jp-med-cap](https://github.com/peterkuo/jp-med-cap) |
+| [IRS Mileage Log (US)](https://peterkuo.github.io/us-mileage-log/) | [us-mileage-log](https://github.com/peterkuo/us-mileage-log) |
+| [US DIM Weight Checker](https://peterkuo.github.io/us-ship-box/) | [us-ship-box](https://github.com/peterkuo/us-ship-box) |
+| [§19 Rechner (DE)](https://peterkuo.github.io/de-kleinunternehmer/) | [de-kleinunternehmer](https://github.com/peterkuo/de-kleinunternehmer) |
 
 ## Development
 
