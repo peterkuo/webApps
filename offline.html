@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="author" content="TaiOne">
   <meta name="theme-color" content="#f3f6f3">
-  <meta name="description" content="Little tools. Better everyday life. Free, ad-free, offline-ready, open-source browser tools. Search 269 web apps for phones, tablets and desktops.">
+  <meta name="description" content="Little tools. Better everyday life. Free, ad-free, offline-ready, open-source browser tools. Search 321 web apps for phones, tablets and desktops.">
   <title>App directory</title>
   <meta name="apple-mobile-web-app-title" content="App directory">
   <meta name="application-name" content="App directory">
@@ -28,12 +28,12 @@ button,a,select{cursor:pointer;-webkit-tap-highlight-color:transparent}
 a[href]{-webkit-user-select:text;user-select:text;-webkit-user-drag:none}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid #138970;outline-offset:2px}
-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
 .heading,.tools,button,label,form,.info,#offline{display:flex;align-items:center;gap:10px}
 .brand-hero{display:grid;gap:5px;min-width:0;flex:1 1 280px}
-.hero-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px}
+.hero-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px}
 .brand-mark{flex:none;align-self:center}
-.header-actions{display:flex;align-items:center;gap:8px;flex:none;margin-inline-start:auto}
+.header-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;flex:none;margin-inline-start:auto}
 .release{font-size:12px;color:var(--muted);white-space:nowrap}
 select,button,label,#offline{min-height:46px;border:1px solid #d3dfd8;border-radius:13px;background:#fff;padding:8px 14px;font-weight:600;font-size:14px;justify-content:center}
 select{width:min(37vw,160px);padding:7px}
@@ -282,25 +282,23 @@ dialog .info{margin-bottom:8px}
       <div class="brand-hero">
         <div class="hero-top">
           <svg class="brand-mark" width="26" height="26" viewBox="0 0 20 20" fill="#136957" aria-hidden="true"><rect width="8" height="8" rx="2"/><rect x="12" y="12" width="8" height="8" rx="2"/><rect y="12" width="8" height="8" rx="2"/><circle cx="16" cy="4" r="4" fill="#dc8b3f"/></svg>
-          <p class="hero-tagline" data-text="heroTagline">Little tools. Better everyday life.</p>
+          <h1 class="hero-tagline" data-text="heroTagline">Little tools. Better everyday life.</h1>
+          <output id="total">321</output>
           <small class="release" dir="ltr"><span id="version"></span> by TaiOne</small>
         </div>
         <p class="hero-spirit" data-text="heroSpirit">Crafted with <span class="ttt">T</span>hought + <span class="ttt">T</span>ime + <span class="ttt">T</span>oken.</p>
         <p class="hero-meta" data-text="heroMeta">No install · Ad-free · Open source · Free · Downloadable for offline use</p>
       </div>
       <div class="header-actions">
+        <div class="text-size" dir="ltr">
+          <button id="smallerText" type="button">A−</button>
+          <button id="defaultText" type="button">A</button>
+          <button id="largerText" type="button">A+</button>
+        </div>
         <select id="language" aria-label="Language"></select>
         <button id="help" aria-label="Help" aria-haspopup="dialog">?</button>
       </div>
     </header>
-    <div class="heading">
-      <div class="heading-title"><h1 data-text="directory">App directory</h1><output id="total">269</output></div>
-      <div class="text-size" dir="ltr">
-        <button id="smallerText" type="button">A−</button>
-        <button id="defaultText" type="button">A</button>
-        <button id="largerText" type="button">A+</button>
-      </div>
-    </div>
     <div class="tools">
       <label>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
