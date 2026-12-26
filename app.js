@@ -396,33 +396,34 @@ function readInitialRegion() {
 }
 let activeRegion = readInitialRegion();
 
-const TAGS = ['board','master-ai','cards','pdf','photo','party','study','time','finance','utility','music','puzzle'];
+const TAGS = ['picks','board','master-ai','cards','pdf','photo','party','study','time','finance','utility','music','puzzle'];
 const TAG_ICONS = {
-  board:'♟', 'master-ai':'🏆', cards:'🃏', pdf:'📄', photo:'📷', party:'🎉',
+  picks:'★', board:'♟', 'master-ai':'🏆', cards:'🃏', pdf:'📄', photo:'📷', party:'🎉',
   study:'⌨️', time:'⏱', finance:'💰', utility:'📏', music:'🎵', puzzle:'🎮'
 };
 const TAG_NAMES = {
-  en:     {label:'Tags', clear:'Clear', board:'Board Games', 'master-ai':'Master AI', cards:'Cards & Mahjong', pdf:'PDF & Docs', photo:'Photo & Camera', party:'Party', study:'Typing & Study', time:'Time & Focus', finance:'Money & Math', utility:'Utility', music:'Music', puzzle:'Puzzle & Daily'},
-  'zh-TW':{label:'功能標籤', clear:'清除', board:'棋類', 'master-ai':'人類天花板 AI', cards:'撲克與麻將', pdf:'PDF 與文件', photo:'相機與修圖', party:'聚會破冰', study:'打字與學習', time:'時間與專注', finance:'算帳與財務', utility:'測量與實用', music:'音樂與節奏', puzzle:'益智與每日'},
-  'zh-CN':{label:'功能标签', clear:'清除', board:'棋类', 'master-ai':'人类天花板 AI', cards:'扑克与麻将', pdf:'PDF 与文档', photo:'相机与修图', party:'聚会破冰', study:'打字与学习', time:'时间与专注', finance:'算账与财务', utility:'测量与实用', music:'音乐与节奏', puzzle:'益智与每日'},
-  ja:     {label:'タグ', clear:'クリア', board:'ボードゲーム', 'master-ai':'最強AI', cards:'トランプ・麻雀', pdf:'PDF・書類', photo:'カメラ・画像', party:'パーティー', study:'学習・タイピング', time:'時間・集中', finance:'お金・計算', utility:'計測・実用', music:'音楽・リズム', puzzle:'パズル・毎日'},
-  ko:     {label:'태그', clear:'초기화', board:'보드게임', 'master-ai':'최강 AI', cards:'카드·마작', pdf:'PDF·문서', photo:'카메라·사진', party:'파티', study:'타이핑·학습', time:'시간·집중', finance:'금융·계산', utility:'측정·도구', music:'음악·리듬', puzzle:'퍼즐·데일리'},
-  es:     {label:'Etiquetas', clear:'Limpiar', board:'Juegos de mesa', 'master-ai':'IA Maestra', cards:'Cartas y Mahjong', pdf:'PDF y Docs', photo:'Foto y Cámara', party:'Fiesta', study:'Estudio', time:'Tiempo y Enfoque', finance:'Finanzas', utility:'Utilidad', music:'Música', puzzle:'Puzles'},
-  pt:     {label:'Tags', clear:'Limpar', board:'Tabuleiro', 'master-ai':'IA Mestra', cards:'Cartas e Mahjong', pdf:'PDF e Docs', photo:'Foto e Câmera', party:'Festa', study:'Estudo', time:'Tempo e Foco', finance:'Finanças', utility:'Utilitários', music:'Música', puzzle:'Quebra-cabeças'},
-  fr:     {label:'Tags', clear:'Effacer', board:'Jeux de plateau', 'master-ai':'IA Maître', cards:'Cartes & Mahjong', pdf:'PDF & Docs', photo:'Photo & Caméra', party:'Soirée', study:'Étude', time:'Temps & Focus', finance:'Finances', utility:'Utilitaires', music:'Musique', puzzle:'Casse-tête'},
-  de:     {label:'Tags', clear:'Zurücksetzen', board:'Brettspiele', 'master-ai':'Meister-KI', cards:'Karten & Mahjong', pdf:'PDF & Docs', photo:'Foto & Kamera', party:'Party', study:'Lernen', time:'Zeit & Fokus', finance:'Finanzen', utility:'Werkzeuge', music:'Musik', puzzle:'Rätsel'},
-  it:     {label:'Tag', clear:'Pulisci', board:'Giochi da tavolo', 'master-ai':'IA Maestro', cards:'Carte e Mahjong', pdf:'PDF e Docs', photo:'Foto e Camera', party:'Festa', study:'Studio', time:'Tempo e Focus', finance:'Finanza', utility:'Utilità', music:'Musica', puzzle:'Rompicapo'},
-  ru:     {label:'Теги', clear:'Сброс', board:'Настольные', 'master-ai':'Мастер ИИ', cards:'Карты и Маджонг', pdf:'PDF и Доки', photo:'Фото', party:'Вечеринка', study:'Учёба', time:'Время и Фокус', finance:'Финансы', utility:'Утилиты', music:'Музыка', puzzle:'Головоломки'},
-  tr:     {label:'Etiketler', clear:'Temizle', board:'Masa Oyunları', 'master-ai':'Usta YZ', cards:'Kart & Mahjong', pdf:'PDF & Belge', photo:'Fotoğraf', party:'Parti', study:'Eğitim', time:'Zaman & Odak', finance:'Finans', utility:'Araçlar', music:'Müzik', puzzle:'Bulmaca'},
-  ar:     {label:'الوسوم', clear:'مسح', board:'ألعاب الطاولة', 'master-ai':'ذكاء فائق', cards:'ورق وماجونغ', pdf:'PDF ومستندات', photo:'تصوير وصور', party:'حفلات', study:'تعلم وكتابة', time:'وقت وتركيز', finance:'مال وحساب', utility:'أدوات', music:'موسيقى', puzzle:'ألغاز'},
-  hi:     {label:'टैग', clear:'साफ़ करें', board:'बोर्ड गेम', 'master-ai':'मास्टर AI', cards:'कार्ड व माहजोंग', pdf:'PDF व दस्तावेज़', photo:'कैमरा व फ़ोटो', party:'पार्टी', study:'अध्ययन', time:'समय व फ़ोकस', finance:'वित्त', utility:'उपयोगिता', music:'संगीत', puzzle:'पहेली'},
-  bn:     {label:'ট্যাগ', clear:'মুছুন', board:'বোর্ড গেম', 'master-ai':'মাস্টার AI', cards:'কার্ড ও মাহজং', pdf:'PDF ও ডক্স', photo:'ক্যামেরা ও ছবি', party:'পার্টি', study:'পড়াশোনা', time:'সময় ও ফোকাস', finance:'অর্থ ও হিসাব', utility:'টুলস', music:'সংগীত', puzzle:'পাজল'},
-  id:     {label:'Tag', clear:'Hapus', board:'Papan', 'master-ai':'AI Master', cards:'Kartu & Mahjong', pdf:'PDF & Dok', photo:'Foto & Kamera', party:'Pesta', study:'Belajar', time:'Waktu & Fokus', finance:'Keuangan', utility:'Utilitas', music:'Musik', puzzle:'Teka-teki'},
-  vi:     {label:'Thẻ', clear:'Xóa', board:'Cờ bàn', 'master-ai':'AI Đại sư', cards:'Bài & Mạt chược', pdf:'PDF & Tài liệu', photo:'Ảnh & Camera', party:'Tiệc tùng', study:'Học tập', time:'Thời gian', finance:'Tài chính', utility:'Tiện ích', music:'Âm nhạc', puzzle:'Giải đố'},
-  th:     {label:'แท็ก', clear:'ล้าง', board:'เกมกระดาน', 'master-ai':'AI ระดับเซียน', cards:'ไพ่และไพ่นกกระจอก', pdf:'PDF และเอกสาร', photo:'กล้องและภาพ', party:'ปาร์ตี้', study:'การเรียน', time:'เวลาและโฟกัส', finance:'การเงิน', utility:'เครื่องมือ', music:'ดนตรี', puzzle:'ปริศนา'}
+  en:     {label:'Tags', clear:'Clear', picks:'TaiOne’s Picks', board:'Board Games', 'master-ai':'Master AI', cards:'Cards & Mahjong', pdf:'PDF & Docs', photo:'Photo & Camera', party:'Party', study:'Typing & Study', time:'Time & Focus', finance:'Money & Math', utility:'Utility', music:'Music', puzzle:'Puzzle & Daily'},
+  'zh-TW':{label:'功能標籤', clear:'清除', picks:'作者推薦', board:'棋類', 'master-ai':'人類天花板 AI', cards:'撲克與麻將', pdf:'PDF 與文件', photo:'相機與修圖', party:'聚會破冰', study:'打字與學習', time:'時間與專注', finance:'算帳與財務', utility:'測量與實用', music:'音樂與節奏', puzzle:'益智與每日'},
+  'zh-CN':{label:'功能标签', clear:'清除', picks:'作者推荐', board:'棋类', 'master-ai':'人类天花板 AI', cards:'扑克与麻将', pdf:'PDF 与文档', photo:'相机与修图', party:'聚会破冰', study:'打字与学习', time:'时间与专注', finance:'算账与财务', utility:'测量与实用', music:'音乐与节奏', puzzle:'益智与每日'},
+  ja:     {label:'タグ', clear:'クリア', picks:'作者おすすめ', board:'ボードゲーム', 'master-ai':'最強AI', cards:'トランプ・麻雀', pdf:'PDF・書類', photo:'カメラ・画像', party:'パーティー', study:'学習・タイピング', time:'時間・集中', finance:'お金・計算', utility:'計測・実用', music:'音楽・リズム', puzzle:'パズル・毎日'},
+  ko:     {label:'태그', clear:'초기화', picks:'제작자 추천', board:'보드게임', 'master-ai':'최강 AI', cards:'카드·마작', pdf:'PDF·문서', photo:'카메라·사진', party:'파티', study:'타이핑·학습', time:'시간·집중', finance:'금융·계산', utility:'측정·도구', music:'음악·리듬', puzzle:'퍼즐·데일리'},
+  es:     {label:'Etiquetas', clear:'Limpiar', picks:'Selección del autor', board:'Juegos de mesa', 'master-ai':'IA Maestra', cards:'Cartas y Mahjong', pdf:'PDF y Docs', photo:'Foto y Cámara', party:'Fiesta', study:'Estudio', time:'Tiempo y Enfoque', finance:'Finanzas', utility:'Utilidad', music:'Música', puzzle:'Puzles'},
+  pt:     {label:'Tags', clear:'Limpar', picks:'Escolhas do autor', board:'Tabuleiro', 'master-ai':'IA Mestra', cards:'Cartas e Mahjong', pdf:'PDF e Docs', photo:'Foto e Câmera', party:'Festa', study:'Estudo', time:'Tempo e Foco', finance:'Finanças', utility:'Utilitários', music:'Música', puzzle:'Quebra-cabeças'},
+  fr:     {label:'Tags', clear:'Effacer', picks:'Choix de l’auteur', board:'Jeux de plateau', 'master-ai':'IA Maître', cards:'Cartes & Mahjong', pdf:'PDF & Docs', photo:'Photo & Caméra', party:'Soirée', study:'Étude', time:'Temps & Focus', finance:'Finances', utility:'Utilitaires', music:'Musique', puzzle:'Casse-tête'},
+  de:     {label:'Tags', clear:'Zurücksetzen', picks:'Autoren-Tipps', board:'Brettspiele', 'master-ai':'Meister-KI', cards:'Karten & Mahjong', pdf:'PDF & Docs', photo:'Foto & Kamera', party:'Party', study:'Lernen', time:'Zeit & Fokus', finance:'Finanzen', utility:'Werkzeuge', music:'Musik', puzzle:'Rätsel'},
+  it:     {label:'Tag', clear:'Pulisci', picks:'Scelti dall’autore', board:'Giochi da tavolo', 'master-ai':'IA Maestro', cards:'Carte e Mahjong', pdf:'PDF e Docs', photo:'Foto e Camera', party:'Festa', study:'Studio', time:'Tempo e Focus', finance:'Finanza', utility:'Utilità', music:'Musica', puzzle:'Rompicapo'},
+  ru:     {label:'Теги', clear:'Сброс', picks:'Выбор автора', board:'Настольные', 'master-ai':'Мастер ИИ', cards:'Карты и Маджонг', pdf:'PDF и Доки', photo:'Фото', party:'Вечеринка', study:'Учёба', time:'Время и Фокус', finance:'Финансы', utility:'Утилиты', music:'Музыка', puzzle:'Головоломки'},
+  tr:     {label:'Etiketler', clear:'Temizle', picks:'Yazarın Seçimi', board:'Masa Oyunları', 'master-ai':'Usta YZ', cards:'Kart & Mahjong', pdf:'PDF & Belge', photo:'Fotoğraf', party:'Parti', study:'Eğitim', time:'Zaman & Odak', finance:'Finans', utility:'Araçlar', music:'Müzik', puzzle:'Bulmaca'},
+  ar:     {label:'الوسوم', clear:'مسح', picks:'مختارات المؤلف', board:'ألعاب الطاولة', 'master-ai':'ذكاء فائق', cards:'ورق وماجونغ', pdf:'PDF ومستندات', photo:'تصوير وصور', party:'حفلات', study:'تعلم وكتابة', time:'وقت وتركيز', finance:'مال وحساب', utility:'أدوات', music:'موسيقى', puzzle:'ألغاز'},
+  hi:     {label:'टैग', clear:'साफ़ करें', picks:'लेखक की पसंद', board:'बोर्ड गेम', 'master-ai':'मास्टर AI', cards:'कार्ड व माहजोंग', pdf:'PDF व दस्तावेज़', photo:'कैमरा व फ़ोटो', party:'पार्टी', study:'अध्ययन', time:'समय व फ़ोकस', finance:'वित्त', utility:'उपयोगिता', music:'संगीत', puzzle:'पहेली'},
+  bn:     {label:'ট্যাগ', clear:'মুছুন', picks:'লেখকের পছন্দ', board:'বোর্ড গেম', 'master-ai':'মাস্টার AI', cards:'কার্ড ও মাহজং', pdf:'PDF ও ডক্স', photo:'ক্যামেরা ও ছবি', party:'পার্টি', study:'পড়াশোনা', time:'সময় ও ফোকাস', finance:'অর্থ ও হিসাব', utility:'টুলস', music:'সংগীত', puzzle:'পাজল'},
+  id:     {label:'Tag', clear:'Hapus', picks:'Pilihan Penulis', board:'Papan', 'master-ai':'AI Master', cards:'Kartu & Mahjong', pdf:'PDF & Dok', photo:'Foto & Kamera', party:'Pesta', study:'Belajar', time:'Waktu & Fokus', finance:'Keuangan', utility:'Utilitas', music:'Musik', puzzle:'Teka-teki'},
+  vi:     {label:'Thẻ', clear:'Xóa', picks:'Tác giả khuyên dùng', board:'Cờ bàn', 'master-ai':'AI Đại sư', cards:'Bài & Mạt chược', pdf:'PDF & Tài liệu', photo:'Ảnh & Camera', party:'Tiệc tùng', study:'Học tập', time:'Thời gian', finance:'Tài chính', utility:'Tiện ích', music:'Âm nhạc', puzzle:'Giải đố'},
+  th:     {label:'แท็ก', clear:'ล้าง', picks:'ผู้เขียนแนะนำ', board:'เกมกระดาน', 'master-ai':'AI ระดับเซียน', cards:'ไพ่และไพ่นกกระจอก', pdf:'PDF และเอกสาร', photo:'กล้องและภาพ', party:'ปาร์ตี้', study:'การเรียน', time:'เวลาและโฟกัส', finance:'การเงิน', utility:'เครื่องมือ', music:'ดนตรี', puzzle:'ปริศนา'}
 };
 
 const TAG_SETS = {
+  picks: new Set(['typing-studio','xiangqi-master','chess-master','note-paper','mental-math','big-text-board','find-me','dice']),
   board: new Set(['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','amazons','checkers','dark-chess','go-19x19','go-19x19-master','go-9x9','go-9x9-master','mancala','quoridor','shogi','shogi-master','backgammon','backgammon-master','dots-and-boxes','hive','nine-mens-morris','hex','hex-master','quarto','stratego','ultimate-ttt','chess-clock']),
   cards: new Set(['taiwan-mahjong','riichi-mahjong','hongkong-mahjong','mcr-mahjong','sichuan-mahjong','big-two','texas-holdem','omaha','pick-red','chinese-poker','belote','canasta','cheat','daifugo','durak','five-card-draw','five-card-stud','oh-hell','old-maid','pyramid-solitaire','blackjack','bridge','color-wild','crazy-eights','cribbage','dou-dizhu','euchre','freecell','gin-rummy','hearts','ninety-nine','rummy-500','sevens','skat','solitaire','spades','spider-solitaire','teen-patti','ten-and-half','tractor','tripeaks-solitaire','twenty-four','chip-tray']),
   pdf: new Set(['pdf-forge','sign-local','print-sheet','doc-cam','quick-quote','resume-craft','jp-rirekisho','text-diff','watermark-shield','labor-receipt','desk-stand','list-match','zh-convert','parcel-board','spot-report','remote-guide','sos-card','off-duty-slip','owe-you-one','emboss-label','snap-urgency','de-kuendigung','de-nebenkosten-check','uk-flight-uk261','fr-preavis-lettre','de-kleinunternehmer','de-mietminderung','uk-section21-notice','tw-legal-letter','uk-deposit-check','us-deposit-law','us-medbill-shield']),
@@ -441,10 +442,11 @@ const CAT_FALLBACK = {
 };
 function computeTags(slug) {
   const out = [];
+  if (TAG_SETS.picks.has(slug)) out.push('picks');
   if (TAG_SETS.board.has(slug)) out.push('board');
   if (slug.endsWith('-master')) out.push('master-ai');
   for (const tag of TAGS) {
-    if (tag === 'board' || tag === 'master-ai') continue;
+    if (tag === 'picks' || tag === 'board' || tag === 'master-ai') continue;
     if (TAG_SETS[tag]?.has(slug)) out.push(tag);
   }
   if (!out.length) out.push(CAT_FALLBACK[directoryCategory(slug)] || 'utility');
@@ -507,7 +509,7 @@ function syncTagURL() {
 for (const tag of TAGS) {
   const btn = document.createElement('button');
   btn.type = 'button';
-  btn.className = 'tag-pill';
+  btn.className = tag === 'picks' ? 'tag-pill tag-pill-picks' : 'tag-pill';
   btn.dataset.tag = tag;
   btn.onclick = () => {
     if (activeTags.has(tag)) activeTags.delete(tag);

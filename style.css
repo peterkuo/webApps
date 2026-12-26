@@ -247,6 +247,9 @@ dialog .info{margin-bottom:8px}
 .tag-pill,.region-pill{min-height:30px;padding:4px 10px;border-radius:999px;border:1px solid #ccd8cf;background:#fff;color:#233b33;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
 .tag-pill:hover,.region-pill:hover{border-color:var(--green);color:var(--green)}
 .tag-pill[aria-pressed="true"],.region-pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.tag-pill-picks{background:#fdf8ec;border-color:#dfd0a8;color:#7a5410}
+.tag-pill-picks:hover{border-color:#b47d1e;color:#7a5410}
+.tag-pill-picks[aria-pressed="true"]{background:#a8741a;border-color:#a8741a;color:#fff}
 .tag-pill small,.region-pill small{opacity:.78;font-size:.86em;font-variant-numeric:tabular-nums}
 .tag-pill.is-empty{opacity:.48}
 .tag-clear{min-height:30px;padding:4px 10px;border-radius:999px;border:1px dashed #a8bfb3;background:transparent;color:var(--green);font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap}
