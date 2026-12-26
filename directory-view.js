@@ -246,7 +246,7 @@ function directoryView(container, prefix, defaultMode) {
     const format = new Intl.DateTimeFormat(lang,{year:'numeric',month:'short',day:'numeric',
       hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
     function compare(a,b) {
-      if (mode === 'category') return order.indexOf(a.category)-order.indexOf(b.category);
+      if (mode === 'category') return order.indexOf(a.category)-order.indexOf(b.category) || Number(!!a.row.classList?.contains('region-deprioritized'))-Number(!!b.row.classList?.contains('region-deprioritized'));
       if (mode === 'byName') return collator.compare(a.name(),b.name());
       if (mode === 'favorites') return Number(favorites.has(b.id))-Number(favorites.has(a.id));
       if (mode === 'recent') return (visits.get(b.id)||0)-(visits.get(a.id)||0);

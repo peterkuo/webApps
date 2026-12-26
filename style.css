@@ -258,6 +258,6 @@ dialog .info{margin-bottom:8px}
 @media(max-width:440px){
   .entry .tag-chips{grid-column:1/-1;padding-inline-start:2px}
 }
-.listing.region-deprioritized{order:2;opacity:.88}
+.listing.region-deprioritized{opacity:.88}
 
 .beta-badge{display:inline-block;margin-inline-start:6px;padding:1px 6px;border-radius:999px;font-size:.68em;font-weight:600;letter-spacing:.03em;vertical-align:middle;background:#f4efe6;color:#7a5a26;border:1px solid #e1d4be}
