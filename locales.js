@@ -13626,3 +13626,185 @@ for (const [code,labels] of Object.entries({
     "otherRegions": "สำหรับประเทศอื่น"
   }
 })) Object.assign(messages[code],labels);
+for (const [code,labels] of Object.entries({
+  "en": {
+    "region_JP": "🇯🇵 Japan Only",
+    "region_US": "🇺🇸 USA Only",
+    "region_DE": "🇩🇪 Germany Only",
+    "region_GB": "🇬🇧 UK Only",
+    "region_KR": "🇰🇷 Korea Only",
+    "region_TW": "🇹🇼 Taiwan Only",
+    "region_FR": "🇫🇷 France Only",
+    "region_CA": "🇨🇦 Canada Only"
+  },
+  "zh-TW": {
+    "region_JP": "🇯🇵 日本專用",
+    "region_US": "🇺🇸 美國專用",
+    "region_DE": "🇩🇪 德國專用",
+    "region_GB": "🇬🇧 英國專用",
+    "region_KR": "🇰🇷 韓國專用",
+    "region_TW": "🇹🇼 台灣專用",
+    "region_FR": "🇫🇷 法國專用",
+    "region_CA": "🇨🇦 加拿大專用"
+  },
+  "zh-CN": {
+    "region_JP": "🇯🇵 日本专用",
+    "region_US": "🇺🇸 美国专用",
+    "region_DE": "🇩🇪 德国专用",
+    "region_GB": "🇬🇧 英国专用",
+    "region_KR": "🇰🇷 韩国专用",
+    "region_TW": "🇹🇼 台湾专用",
+    "region_FR": "🇫🇷 法国专用",
+    "region_CA": "🇨🇦 加拿大专用"
+  },
+  "ja": {
+    "region_JP": "🇯🇵 日本専用",
+    "region_US": "🇺🇸 米国専用",
+    "region_DE": "🇩🇪 ドイツ専用",
+    "region_GB": "🇬🇧 英国専用",
+    "region_KR": "🇰🇷 韓国専用",
+    "region_TW": "🇹🇼 台湾専用",
+    "region_FR": "🇫🇷 フランス専用",
+    "region_CA": "🇨🇦 カナダ専用"
+  },
+  "ko": {
+    "region_JP": "🇯🇵 일본 전용",
+    "region_US": "🇺🇸 미국 전용",
+    "region_DE": "🇩🇪 독일 전용",
+    "region_GB": "🇬🇧 영국 전용",
+    "region_KR": "🇰🇷 한국 전용",
+    "region_TW": "🇹🇼 대만 전용",
+    "region_FR": "🇫🇷 프랑스 전용",
+    "region_CA": "🇨🇦 캐나다 전용"
+  },
+  "es": {
+    "region_JP": "🇯🇵 Solo Japón",
+    "region_US": "🇺🇸 Solo EE.UU.",
+    "region_DE": "🇩🇪 Solo Alemania",
+    "region_GB": "🇬🇧 Solo Reino Unido",
+    "region_KR": "🇰🇷 Solo Corea",
+    "region_TW": "🇹🇼 Solo Taiwán",
+    "region_FR": "🇫🇷 Solo Francia",
+    "region_CA": "🇨🇦 Solo Canadá"
+  },
+  "pt": {
+    "region_JP": "🇯🇵 Só Japão",
+    "region_US": "🇺🇸 Só EUA",
+    "region_DE": "🇩🇪 Só Alemanha",
+    "region_GB": "🇬🇧 Só Reino Unido",
+    "region_KR": "🇰🇷 Só Coreia",
+    "region_TW": "🇹🇼 Só Taiwan",
+    "region_FR": "🇫🇷 Só França",
+    "region_CA": "🇨🇦 Só Canadá"
+  },
+  "fr": {
+    "region_JP": "🇯🇵 Japon uniquement",
+    "region_US": "🇺🇸 États-Unis uniquement",
+    "region_DE": "🇩🇪 Allemagne uniquement",
+    "region_GB": "🇬🇧 Royaume-Uni uniquement",
+    "region_KR": "🇰🇷 Corée uniquement",
+    "region_TW": "🇹🇼 Taïwan uniquement",
+    "region_FR": "🇫🇷 France uniquement",
+    "region_CA": "🇨🇦 Canada uniquement"
+  },
+  "de": {
+    "region_JP": "🇯🇵 Nur Japan",
+    "region_US": "🇺🇸 Nur USA",
+    "region_DE": "🇩🇪 Nur Deutschland",
+    "region_GB": "🇬🇧 Nur UK",
+    "region_KR": "🇰🇷 Nur Korea",
+    "region_TW": "🇹🇼 Nur Taiwan",
+    "region_FR": "🇫🇷 Nur Frankreich",
+    "region_CA": "🇨🇦 Nur Kanada"
+  },
+  "it": {
+    "region_JP": "🇯🇵 Solo Giappone",
+    "region_US": "🇺🇸 Solo USA",
+    "region_DE": "🇩🇪 Solo Germania",
+    "region_GB": "🇬🇧 Solo UK",
+    "region_KR": "🇰🇷 Solo Corea",
+    "region_TW": "🇹🇼 Solo Taiwan",
+    "region_FR": "🇫🇷 Solo Francia",
+    "region_CA": "🇨🇦 Solo Canada"
+  },
+  "ru": {
+    "region_JP": "🇯🇵 Только Япония",
+    "region_US": "🇺🇸 Только США",
+    "region_DE": "🇩🇪 Только Германия",
+    "region_GB": "🇬🇧 Только Великобритания",
+    "region_KR": "🇰🇷 Только Корея",
+    "region_TW": "🇹🇼 Только Тайвань",
+    "region_FR": "🇫🇷 Только Франция",
+    "region_CA": "🇨🇦 Только Канада"
+  },
+  "tr": {
+    "region_JP": "🇯🇵 Yalnızca Japonya",
+    "region_US": "🇺🇸 Yalnızca ABD",
+    "region_DE": "🇩🇪 Yalnızca Almanya",
+    "region_GB": "🇬🇧 Yalnızca Birleşik Krallık",
+    "region_KR": "🇰🇷 Yalnızca Kore",
+    "region_TW": "🇹🇼 Yalnızca Tayvan",
+    "region_FR": "🇫🇷 Yalnızca Fransa",
+    "region_CA": "🇨🇦 Yalnızca Kanada"
+  },
+  "ar": {
+    "region_JP": "🇯🇵 خاص باليابان",
+    "region_US": "🇺🇸 خاص بأمريكا",
+    "region_DE": "🇩🇪 خاص بألمانيا",
+    "region_GB": "🇬🇧 خاص ببريطانيا",
+    "region_KR": "🇰🇷 خاص بكوريا",
+    "region_TW": "🇹🇼 خاص بتايوان",
+    "region_FR": "🇫🇷 خاص بفرنسا",
+    "region_CA": "🇨🇦 خاص بكندا"
+  },
+  "hi": {
+    "region_JP": "🇯🇵 केवल जापान",
+    "region_US": "🇺🇸 केवल अमेरिका",
+    "region_DE": "🇩🇪 केवल जर्मनी",
+    "region_GB": "🇬🇧 केवल यूके",
+    "region_KR": "🇰🇷 केवल कोरिया",
+    "region_TW": "🇹🇼 केवल ताइवान",
+    "region_FR": "🇫🇷 केवल फ़्रांस",
+    "region_CA": "🇨🇦 केवल कनाडा"
+  },
+  "bn": {
+    "region_JP": "🇯🇵 শুধু জাপান",
+    "region_US": "🇺🇸 শুধু যুক্তরাষ্ট্র",
+    "region_DE": "🇩🇪 শুধু জার্মানি",
+    "region_GB": "🇬🇧 শুধু যুক্তরাজ্য",
+    "region_KR": "🇰🇷 শুধু কোরিয়া",
+    "region_TW": "🇹🇼 শুধু তাইওয়ান",
+    "region_FR": "🇫🇷 শুধু ফ্রান্স",
+    "region_CA": "🇨🇦 শুধু কানাডা"
+  },
+  "id": {
+    "region_JP": "🇯🇵 Khusus Jepang",
+    "region_US": "🇺🇸 Khusus AS",
+    "region_DE": "🇩🇪 Khusus Jerman",
+    "region_GB": "🇬🇧 Khusus Inggris",
+    "region_KR": "🇰🇷 Khusus Korea",
+    "region_TW": "🇹🇼 Khusus Taiwan",
+    "region_FR": "🇫🇷 Khusus Prancis",
+    "region_CA": "🇨🇦 Khusus Kanada"
+  },
+  "vi": {
+    "region_JP": "🇯🇵 Riêng Nhật Bản",
+    "region_US": "🇺🇸 Riêng Hoa Kỳ",
+    "region_DE": "🇩🇪 Riêng Đức",
+    "region_GB": "🇬🇧 Riêng Anh",
+    "region_KR": "🇰🇷 Riêng Hàn Quốc",
+    "region_TW": "🇹🇼 Riêng Đài Loan",
+    "region_FR": "🇫🇷 Riêng Pháp",
+    "region_CA": "🇨🇦 Riêng Canada"
+  },
+  "th": {
+    "region_JP": "🇯🇵 เฉพาะญี่ปุ่น",
+    "region_US": "🇺🇸 เฉพาะสหรัฐฯ",
+    "region_DE": "🇩🇪 เฉพาะเยอรมนี",
+    "region_GB": "🇬🇧 เฉพาะสหราชอาณาจักร",
+    "region_KR": "🇰🇷 เฉพาะเกาหลีใต้",
+    "region_TW": "🇹🇼 เฉพาะไต้หวัน",
+    "region_FR": "🇫🇷 เฉพาะฝรั่งเศส",
+    "region_CA": "🇨🇦 เฉพาะแคนาดา"
+  }
+})) Object.assign(messages[code],labels);

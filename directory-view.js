@@ -218,7 +218,8 @@ function directoryView(container, prefix, defaultMode) {
     row.addEventListener('auxclick',visit);
   }
 
-  const bucket = item => item.row.classList?.contains('region-deprioritized') ? 'otherRegions' : item.category;
+  const regionOrder = ['JP','US','DE','GB','KR','TW','FR','CA'];
+  const bucket = item => item.row.classList?.contains('region-deprioritized') && item.region ? 'region_' + item.region : item.category;
 
   function filter() {
     const counts = new Map();
@@ -250,12 +251,8 @@ function directoryView(container, prefix, defaultMode) {
       hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
     function compare(a,b) {
       if (mode === 'category') {
-        const ka = bucket(a), kb = bucket(b);
-        const ia = ka === 'otherRegions' ? order.length : order.indexOf(ka);
-        const ib = kb === 'otherRegions' ? order.length : order.indexOf(kb);
-        if (ia !== ib) return ia - ib;
-        if (ka === 'otherRegions') return (a.region || '').localeCompare(b.region || '');
-        return 0;
+        const rank = k => k.startsWith('region_') ? order.length + (regionOrder.indexOf(k.slice(7)) + 1 || 99) : order.indexOf(k);
+        return rank(bucket(a)) - rank(bucket(b));
       }
       if (mode === 'byName') return collator.compare(a.name(),b.name());
       if (mode === 'favorites') return Number(favorites.has(b.id))-Number(favorites.has(a.id));
