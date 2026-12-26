@@ -968,6 +968,79 @@ makeRegionSubPill('');
 for (const code of REGIONS) makeRegionSubPill(code);
 document.querySelector('.tools')?.after(tagBar, regionSubBar);
 
+// Device preference badges (only for tools with clear hardware/screen preference) & compact filter.
+const DEVICE_SETS = {
+  mobile: new Set(['same-frame','doc-cam','clinometer','sound-meter','find-me','sun-compass','finger-roulette','dice','liars-dice','tilt-charades','undercover-pass','hot-word','blackbox-bomb','split-clash','fill-light','night-light','clear-loupe','freeze-glass','neg-loupe','camera-lucida','booth-caliper','pulse-read','meter-pair','pin-guide','handsfree-log','pocket-omr','tax-radar','big-text-board','face-to-face','scrolling-text','sos-card','screen-ruler','equal-tape','delay-mirror']),
+  desktop: new Set(['typing-studio','typing-test-zh','typing-test-en']),
+  large: new Set(['go-19x19','go-19x19-master','xiangqi-master','chess-master','shogi-master','othello-master','gomoku-master','hex-master','backgammon-master','lightbox','note-paper','pdf-forge','print-sheet','sign-local','resume-craft','jp-rirekisho','tw-legal-letter','batch-pix','snap-polish','text-diff','fire-planner','mortgage-lab'])
+};
+const deviceOf = slug => DEVICE_SETS.desktop.has(slug) ? 'desktop' : DEVICE_SETS.mobile.has(slug) ? 'mobile' : DEVICE_SETS.large.has(slug) ? 'large' : '';
+const DEVICE_LABELS = {
+  en:     {aria:'Filter by device', all:'All devices', phone:'📱 Phone-friendly', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Phone-only', mobile:'📱 Best on phone', desktop:'⌨️ Keyboard / PC', large:'🖥️ Tablet / PC better'},
+  'zh-TW':{aria:'依裝置篩選', all:'全裝置', phone:'📱 手機好用', tablet:'🖥️ 平板／電腦', mobileOnly:'📱 手機專屬', mobile:'📱 最適合手機', desktop:'⌨️ 建議電腦', large:'🖥️ 平板／電腦更佳'},
+  'zh-CN':{aria:'按设备筛选', all:'全设备', phone:'📱 手机好用', tablet:'🖥️ 平板／电脑', mobileOnly:'📱 手机专属', mobile:'📱 最适合手机', desktop:'⌨️ 建议电脑', large:'🖥️ 平板／电脑更佳'},
+  ja:     {aria:'端末で絞り込み', all:'全端末', phone:'📱 スマホ向け', tablet:'🖥️ タブレット・PC', mobileOnly:'📱 スマホ専用', mobile:'📱 スマホ最適', desktop:'⌨️ PCキーボード推奨', large:'🖥️ 大画面推奨'},
+  ko:     {aria:'기기별 필터', all:'모든 기기', phone:'📱 모바일 추천', tablet:'🖥️ 태블릿·PC', mobileOnly:'📱 모바일 전용', mobile:'📱 모바일 최적', desktop:'⌨️ PC 키보드 권장', large:'🖥️ 큰 화면 권장'},
+  es:     {aria:'Filtrar por dispositivo', all:'Todos los dispositivos', phone:'📱 Para móvil', tablet:'🖥️ Tablet y PC', mobileOnly:'📱 Solo móvil', mobile:'📱 Mejor en móvil', desktop:'⌨️ Teclado / PC', large:'🖥️ Mejor en tablet/PC'},
+  pt:     {aria:'Filtrar por dispositivo', all:'Todos os dispositivos', phone:'📱 Para celular', tablet:'🖥️ Tablet e PC', mobileOnly:'📱 Só celular', mobile:'📱 Melhor no celular', desktop:'⌨️ Teclado / PC', large:'🖥️ Melhor em tablet/PC'},
+  fr:     {aria:'Filtrer par appareil', all:'Tous appareils', phone:'📱 Mobile OK', tablet:'🖥️ Tablette & PC', mobileOnly:'📱 Mobile uniquement', mobile:'📱 Idéal sur mobile', desktop:'⌨️ Clavier / PC', large:'🖥️ Mieux sur grand écran'},
+  de:     {aria:'Nach Gerät filtern', all:'Alle Geräte', phone:'📱 Mobil-freundlich', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Nur Smartphone', mobile:'📱 Ideal am Handy', desktop:'⌨️ Tastatur / PC', large:'🖥️ Besser am Tablet/PC'},
+  it:     {aria:'Filtra per dispositivo', all:'Tutti i dispositivi', phone:'📱 Da telefono', tablet:'🖥️ Tablet e PC', mobileOnly:'📱 Solo telefono', mobile:'📱 Meglio su telefono', desktop:'⌨️ Tastiera / PC', large:'🖥️ Meglio su tablet/PC'},
+  ru:     {aria:'Фильтр по устройству', all:'Все устройства', phone:'📱 Для телефона', tablet:'🖥️ Планшет и ПК', mobileOnly:'📱 Только телефон', mobile:'📱 Лучше на телефоне', desktop:'⌨️ Клавиатура / ПК', large:'🖥️ Лучше на большом экране'},
+  tr:     {aria:'Cihaza göre filtrele', all:'Tüm cihazlar', phone:'📱 Mobil uyumlu', tablet:'🖥️ Tablet ve PC', mobileOnly:'📱 Yalnızca mobil', mobile:'📱 Telefonda en iyi', desktop:'⌨️ Klavye / PC', large:'🖥️ Büyük ekranda daha iyi'},
+  ar:     {aria:'تصفية حسب الجهاز', all:'كل الأجهزة', phone:'📱 مناسب للهاتف', tablet:'🖥️ لوحي وكمبيوتر', mobileOnly:'📱 للهاتف فقط', mobile:'📱 الأفضل للهاتف', desktop:'⌨️ لوحة مفاتيح / كمبيوتر', large:'🖥️ أفضل على شاشة كبيرة'},
+  hi:     {aria:'डिवाइस फ़िल्टर', all:'सभी डिवाइस', phone:'📱 फ़ोन के अनुकूल', tablet:'🖥️ टैबलेट और PC', mobileOnly:'📱 केवल फ़ोन', mobile:'📱 फ़ोन पर श्रेष्ठ', desktop:'⌨️ कीबोर्ड / PC', large:'🖥️ बड़ी स्क्रीन बेहतर'},
+  bn:     {aria:'ডিভাইস ফিল্টার', all:'সব ডিভাইস', phone:'📱 ফোনের উপযোগী', tablet:'🖥️ ট্যাবলেট ও PC', mobileOnly:'📱 শুধু ফোন', mobile:'📱 ফোনে সেরা', desktop:'⌨️ কীবোর্ড / PC', large:'🖥️ বড় স্ক্রিনে ভালো'},
+  id:     {aria:'Filter perangkat', all:'Semua perangkat', phone:'📱 Ramah ponsel', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Khusus ponsel', mobile:'📱 Terbaik di ponsel', desktop:'⌨️ Keyboard / PC', large:'🖥️ Lebih baik di layar besar'},
+  vi:     {aria:'Lọc theo thiết bị', all:'Mọi thiết bị', phone:'📱 Dùng tốt trên ĐT', tablet:'🖥️ Máy tính bảng & PC', mobileOnly:'📱 Chuyên cho ĐT', mobile:'📱 Tốt nhất trên ĐT', desktop:'⌨️ Bàn phím / PC', large:'🖥️ Đẹp hơn trên màn lớn'},
+  th:     {aria:'กรองตามอุปกรณ์', all:'ทุกอุปกรณ์', phone:'📱 ใช้ดีบนมือถือ', tablet:'🖥️ แท็บเล็ตและคอม', mobileOnly:'📱 เฉพาะมือถือ', mobile:'📱 เหมาะกับมือถือ', desktop:'⌨️ แนะนำคีย์บอร์ด/คอม', large:'🖥️ จอใหญ่สะดวกกว่า'}
+};
+const DEVICE_MODES = ['all','phone','tablet','mobileOnly'];
+function readInitialDevice() {
+  if (typeof location === 'undefined') return 'all';
+  const search = location.search || '';
+  const raw = typeof URLSearchParams === 'function'
+    ? new URLSearchParams(search).get('device')
+    : (search.match(/(?:^\?|&)device=([A-Za-z]+)(?:&|$)/i) || [])[1];
+  return DEVICE_MODES.includes(raw) ? raw : 'all';
+}
+let activeDevice = readInitialDevice();
+const deviceMatches = dev => {
+  if (activeDevice === 'phone') return dev !== 'desktop';
+  if (activeDevice === 'tablet') return dev !== 'mobile';
+  if (activeDevice === 'mobileOnly') return dev === 'mobile';
+  return true;
+};
+let deviceSelect;
+const orderingBox = document.querySelector('.ordering');
+if (orderingBox && typeof document.createElement === 'function') {
+  deviceSelect = document.createElement('select');
+  deviceSelect.id = 'deviceFilter';
+  for (const m of DEVICE_MODES) deviceSelect.add(new Option('', m));
+  deviceSelect.value = activeDevice;
+  deviceSelect.onchange = () => {
+    activeDevice = deviceSelect.value;
+    if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+      const url = new URL(location.href);
+      if (activeDevice !== 'all') url.searchParams.set('device', activeDevice);
+      else url.searchParams.delete('device');
+      history.replaceState(null, '', url);
+    }
+    syncRegionUI();
+    syncTagUI();
+    filter();
+  };
+  orderingBox.prepend(deviceSelect);
+}
+function syncDeviceUI() {
+  if (!deviceSelect) return;
+  const lang = document.documentElement.lang || 'en';
+  const labels = DEVICE_LABELS[lang] || DEVICE_LABELS.en;
+  deviceSelect.setAttribute('aria-label', labels.aria);
+  for (const opt of deviceSelect.options) opt.textContent = labels[opt.value] || opt.value;
+  deviceSelect.value = activeDevice;
+}
+
 function syncTagUI() {
   const lang = document.documentElement.lang || 'en';
   const labels = TAG_NAMES[lang] || TAG_NAMES.en;
@@ -978,6 +1051,8 @@ function syncTagUI() {
   for (const entry of entries) {
     const r = (entry.dataset.region || '').toUpperCase();
     if (activeRegion && r !== activeRegion) continue;
+    const slug = new URL(entry.href).pathname.split('/')[1];
+    if (!deviceMatches(deviceOf(slug))) continue;
     const tags = entryTags.get(entry) || [];
     let matchesActive = true;
     for (const active of activeTags) {
@@ -1038,13 +1113,15 @@ view.setItems(entries.map((entry,i) => {
   const name = () => entry.querySelector('strong').textContent;
   const id = new URL(entry.href).pathname.split('/')[1];
   const region = (entry.dataset.region || '').toUpperCase();
+  const device = deviceOf(id);
   const tags = entryTags.get(entry) || [];
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry,copyButton(entry));
-  return {row,star,id,region,tags,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
+  return {row,star,id,region,device,tags,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
   if (activeRegion && item.region !== activeRegion) return false;
+  if (!deviceMatches(item.device)) return false;
   for (const t of activeTags) if (!item.tags.includes(t)) return false;
   const lang = document.documentElement.lang || 'en';
   const tNames = TAG_NAMES[lang] || TAG_NAMES.en;
@@ -1145,6 +1222,7 @@ function translate() {
         nameWrap.append(chips);
       }
       const tLabels = TAG_NAMES[code] || TAG_NAMES.en;
+      const dLabels = DEVICE_LABELS[code] || DEVICE_LABELS.en;
       chips.textContent = '';
       for (const tag of tags.slice(0, 3)) {
         const chip = document.createElement('span');
@@ -1152,8 +1230,16 @@ function translate() {
         chip.textContent = tLabels[tag] || tag;
         chips.append(chip);
       }
+      const dev = deviceOf(slug);
+      if (dev && dLabels[dev]) {
+        const dChip = document.createElement('span');
+        dChip.className = 'tag-chip device-chip';
+        dChip.textContent = dLabels[dev];
+        chips.append(dChip);
+      }
     }
   }
+  syncDeviceUI();
   syncRegionUI();
   syncTagUI();
   view.translate(code,t);
