@@ -254,12 +254,21 @@ dialog .info{margin-bottom:8px}
 .release{white-space:nowrap;flex:none}
 #version{color:#294438}
 .region-badge{display:inline-block;margin-inline-start:6px;padding:1px 6px;border-radius:999px;font-size:.72em;font-weight:700;letter-spacing:.04em;vertical-align:middle;background:#e6efe9;color:#1b5a49;border:1px solid #c7ddd1}
-.region-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 12px;padding:8px 10px;border-radius:14px;background:#f2f5f1;border:1px solid #d9e2da;font-size:13px}
-.region-label{font-weight:700;color:#2e4a40;margin-inline-end:2px;white-space:nowrap}
-.region-pill{min-height:30px;padding:4px 10px;border-radius:999px;border:1px solid #ccd8cf;background:#fff;color:#233b33;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
-.region-pill:hover{border-color:var(--green);color:var(--green)}
-.region-pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
-.region-pill small{opacity:.78;font-size:.86em;font-variant-numeric:tabular-nums}
+.tag-bar,.region-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 10px;padding:8px 10px;border-radius:14px;background:#f2f5f1;border:1px solid #d9e2da;font-size:13px}
+.region-bar{margin-bottom:12px}
+.tag-label,.region-label{font-weight:700;color:#2e4a40;margin-inline-end:2px;white-space:nowrap}
+.tag-pill,.region-pill{min-height:30px;padding:4px 10px;border-radius:999px;border:1px solid #ccd8cf;background:#fff;color:#233b33;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.tag-pill:hover,.region-pill:hover{border-color:var(--green);color:var(--green)}
+.tag-pill[aria-pressed="true"],.region-pill[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.tag-pill small,.region-pill small{opacity:.78;font-size:.86em;font-variant-numeric:tabular-nums}
+.tag-pill.is-empty{opacity:.48}
+.tag-clear{min-height:30px;padding:4px 10px;border-radius:999px;border:1px dashed #a8bfb3;background:transparent;color:var(--green);font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap}
+.tag-clear:hover{background:#e5f1eb;border-color:var(--green)}
+.entry .tag-chips{grid-area:4/2/5/-1;display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.entry .tag-chip{display:inline-flex;align-items:center;padding:1px 7px;border-radius:999px;background:#edf3ef;color:#3d5c50;font-size:11.5px;font-weight:600;line-height:1.45;white-space:nowrap}
+@media(max-width:440px){
+  .entry .tag-chips{grid-column:1/-1;padding-inline-start:2px}
+}
 .listing.region-deprioritized{order:2;opacity:.88}
 
 .beta-badge{display:inline-block;margin-inline-start:6px;padding:1px 6px;border-radius:999px;font-size:.68em;font-weight:600;letter-spacing:.03em;vertical-align:middle;background:#f4efe6;color:#7a5a26;border:1px solid #e1d4be}
@@ -13923,6 +13932,73 @@ function readInitialRegion() {
 }
 let activeRegion = readInitialRegion();
 
+const TAGS = ['board','master-ai','cards','pdf','photo','party','study','time','finance','utility','music','puzzle'];
+const TAG_ICONS = {
+  board:'♟', 'master-ai':'🏆', cards:'🃏', pdf:'📄', photo:'📷', party:'🎉',
+  study:'⌨️', time:'⏱', finance:'💰', utility:'📏', music:'🎵', puzzle:'🎮'
+};
+const TAG_NAMES = {
+  en:     {label:'Tags', clear:'Clear', board:'Board Games', 'master-ai':'Master AI', cards:'Cards & Mahjong', pdf:'PDF & Docs', photo:'Photo & Camera', party:'Party', study:'Typing & Study', time:'Time & Focus', finance:'Money & Math', utility:'Utility', music:'Music', puzzle:'Puzzle & Daily'},
+  'zh-TW':{label:'功能標籤', clear:'清除', board:'棋類', 'master-ai':'人類天花板 AI', cards:'撲克與麻將', pdf:'PDF 與文件', photo:'相機與修圖', party:'聚會破冰', study:'打字與學習', time:'時間與專注', finance:'算帳與財務', utility:'測量與實用', music:'音樂與節奏', puzzle:'益智與每日'},
+  'zh-CN':{label:'功能标签', clear:'清除', board:'棋类', 'master-ai':'人类天花板 AI', cards:'扑克与麻将', pdf:'PDF 与文档', photo:'相机与修图', party:'聚会破冰', study:'打字与学习', time:'时间与专注', finance:'算账与财务', utility:'测量与实用', music:'音乐与节奏', puzzle:'益智与每日'},
+  ja:     {label:'タグ', clear:'クリア', board:'ボードゲーム', 'master-ai':'最強AI', cards:'トランプ・麻雀', pdf:'PDF・書類', photo:'カメラ・画像', party:'パーティー', study:'学習・タイピング', time:'時間・集中', finance:'お金・計算', utility:'計測・実用', music:'音楽・リズム', puzzle:'パズル・毎日'},
+  ko:     {label:'태그', clear:'초기화', board:'보드게임', 'master-ai':'최강 AI', cards:'카드·마작', pdf:'PDF·문서', photo:'카메라·사진', party:'파티', study:'타이핑·학습', time:'시간·집중', finance:'금융·계산', utility:'측정·도구', music:'음악·리듬', puzzle:'퍼즐·데일리'},
+  es:     {label:'Etiquetas', clear:'Limpiar', board:'Juegos de mesa', 'master-ai':'IA Maestra', cards:'Cartas y Mahjong', pdf:'PDF y Docs', photo:'Foto y Cámara', party:'Fiesta', study:'Estudio', time:'Tiempo y Enfoque', finance:'Finanzas', utility:'Utilidad', music:'Música', puzzle:'Puzles'},
+  pt:     {label:'Tags', clear:'Limpar', board:'Tabuleiro', 'master-ai':'IA Mestra', cards:'Cartas e Mahjong', pdf:'PDF e Docs', photo:'Foto e Câmera', party:'Festa', study:'Estudo', time:'Tempo e Foco', finance:'Finanças', utility:'Utilitários', music:'Música', puzzle:'Quebra-cabeças'},
+  fr:     {label:'Tags', clear:'Effacer', board:'Jeux de plateau', 'master-ai':'IA Maître', cards:'Cartes & Mahjong', pdf:'PDF & Docs', photo:'Photo & Caméra', party:'Soirée', study:'Étude', time:'Temps & Focus', finance:'Finances', utility:'Utilitaires', music:'Musique', puzzle:'Casse-tête'},
+  de:     {label:'Tags', clear:'Zurücksetzen', board:'Brettspiele', 'master-ai':'Meister-KI', cards:'Karten & Mahjong', pdf:'PDF & Docs', photo:'Foto & Kamera', party:'Party', study:'Lernen', time:'Zeit & Fokus', finance:'Finanzen', utility:'Werkzeuge', music:'Musik', puzzle:'Rätsel'},
+  it:     {label:'Tag', clear:'Pulisci', board:'Giochi da tavolo', 'master-ai':'IA Maestro', cards:'Carte e Mahjong', pdf:'PDF e Docs', photo:'Foto e Camera', party:'Festa', study:'Studio', time:'Tempo e Focus', finance:'Finanza', utility:'Utilità', music:'Musica', puzzle:'Rompicapo'},
+  ru:     {label:'Теги', clear:'Сброс', board:'Настольные', 'master-ai':'Мастер ИИ', cards:'Карты и Маджонг', pdf:'PDF и Доки', photo:'Фото', party:'Вечеринка', study:'Учёба', time:'Время и Фокус', finance:'Финансы', utility:'Утилиты', music:'Музыка', puzzle:'Головоломки'},
+  tr:     {label:'Etiketler', clear:'Temizle', board:'Masa Oyunları', 'master-ai':'Usta YZ', cards:'Kart & Mahjong', pdf:'PDF & Belge', photo:'Fotoğraf', party:'Parti', study:'Eğitim', time:'Zaman & Odak', finance:'Finans', utility:'Araçlar', music:'Müzik', puzzle:'Bulmaca'},
+  ar:     {label:'الوسوم', clear:'مسح', board:'ألعاب الطاولة', 'master-ai':'ذكاء فائق', cards:'ورق وماجونغ', pdf:'PDF ومستندات', photo:'تصوير وصور', party:'حفلات', study:'تعلم وكتابة', time:'وقت وتركيز', finance:'مال وحساب', utility:'أدوات', music:'موسيقى', puzzle:'ألغاز'},
+  hi:     {label:'टैग', clear:'साफ़ करें', board:'बोर्ड गेम', 'master-ai':'मास्टर AI', cards:'कार्ड व माहजोंग', pdf:'PDF व दस्तावेज़', photo:'कैमरा व फ़ोटो', party:'पार्टी', study:'अध्ययन', time:'समय व फ़ोकस', finance:'वित्त', utility:'उपयोगिता', music:'संगीत', puzzle:'पहेली'},
+  bn:     {label:'ট্যাগ', clear:'মুছুন', board:'বোর্ড গেম', 'master-ai':'মাস্টার AI', cards:'কার্ড ও মাহজং', pdf:'PDF ও ডক্স', photo:'ক্যামেরা ও ছবি', party:'পার্টি', study:'পড়াশোনা', time:'সময় ও ফোকাস', finance:'অর্থ ও হিসাব', utility:'টুলস', music:'সংগীত', puzzle:'পাজল'},
+  id:     {label:'Tag', clear:'Hapus', board:'Papan', 'master-ai':'AI Master', cards:'Kartu & Mahjong', pdf:'PDF & Dok', photo:'Foto & Kamera', party:'Pesta', study:'Belajar', time:'Waktu & Fokus', finance:'Keuangan', utility:'Utilitas', music:'Musik', puzzle:'Teka-teki'},
+  vi:     {label:'Thẻ', clear:'Xóa', board:'Cờ bàn', 'master-ai':'AI Đại sư', cards:'Bài & Mạt chược', pdf:'PDF & Tài liệu', photo:'Ảnh & Camera', party:'Tiệc tùng', study:'Học tập', time:'Thời gian', finance:'Tài chính', utility:'Tiện ích', music:'Âm nhạc', puzzle:'Giải đố'},
+  th:     {label:'แท็ก', clear:'ล้าง', board:'เกมกระดาน', 'master-ai':'AI ระดับเซียน', cards:'ไพ่และไพ่นกกระจอก', pdf:'PDF และเอกสาร', photo:'กล้องและภาพ', party:'ปาร์ตี้', study:'การเรียน', time:'เวลาและโฟกัส', finance:'การเงิน', utility:'เครื่องมือ', music:'ดนตรี', puzzle:'ปริศนา'}
+};
+
+const TAG_SETS = {
+  board: new Set(['xiangqi','xiangqi-master','chess','chess-master','othello','othello-master','gomoku','gomoku-master','connect-four','battleship','amazons','checkers','dark-chess','go-19x19','go-19x19-master','go-9x9','go-9x9-master','mancala','quoridor','shogi','shogi-master','backgammon','backgammon-master','dots-and-boxes','hive','nine-mens-morris','hex','hex-master','quarto','stratego','ultimate-ttt','chess-clock']),
+  cards: new Set(['taiwan-mahjong','riichi-mahjong','hongkong-mahjong','mcr-mahjong','sichuan-mahjong','big-two','texas-holdem','omaha','pick-red','chinese-poker','belote','canasta','cheat','daifugo','durak','five-card-draw','five-card-stud','oh-hell','old-maid','pyramid-solitaire','blackjack','bridge','color-wild','crazy-eights','cribbage','dou-dizhu','euchre','freecell','gin-rummy','hearts','ninety-nine','rummy-500','sevens','skat','solitaire','spades','spider-solitaire','teen-patti','ten-and-half','tractor','tripeaks-solitaire','twenty-four','chip-tray']),
+  pdf: new Set(['pdf-forge','sign-local','print-sheet','doc-cam','quick-quote','resume-craft','jp-rirekisho','text-diff','watermark-shield','labor-receipt','desk-stand','list-match','zh-convert','parcel-board','spot-report','remote-guide','sos-card','off-duty-slip','owe-you-one','emboss-label','snap-urgency']),
+  photo: new Set(['same-frame','doc-cam','snap-polish','batch-pix','film-carousel','id-photo-crop','watermark-shield','print-sheet','fill-light','lightbox','chat-blur','pixel-peel','sky-swatch','delay-mirror','swatch-fan','freeze-glass','neg-loupe','camera-lucida','personal-color','handsfree-log','clapperboard','booth-caliper','pin-guide','meter-pair','pulse-read']),
+  party: new Set(['rock-paper-scissors','liars-dice','dice','drinks','lucky-top','stage-draw','sync-check','undercover-pass','finger-roulette','scrolling-text','tilt-charades','high-low-stage','blackbox-bomb','blind-arrow','stand-up-crowd','stage-buzzer','flip-score','bingo-cage','quiz-buzzer','split-clash','code-defuse','doodle-relay','hot-word','secret-ballot','blind-ten','chip-tray','stage-cue','big-text-board','face-to-face']),
+  study: new Set(['typing-studio','typing-test-zh','typing-test-en','flash-deck','mask-study','mental-math','dictation-box','pocket-omr','world-words','letter-shards','prism-letter','zh-convert','one-verse','column-math','times-grid','frac-slice','balance-beam','time-dial','angle-bench','net-fold','voxel-view','recorder-board','sight-read','ear-wordle','auto-echo','teleprompter','atelier-notes','nature-heuristics','schulte-chain','brain-pulse','mental-bullets','reframe-ask','serendipity-log','note-paper','twenty-four']),
+  time: new Set(['clock','countdown','timer','focus-clock','stopwatch','simple-stopwatch','hiit-tabata','cycle-private','pill-relay','snap-urgency','dot-year','life-dial','time-dial','incense-timer','sand-glass','day-clock','chess-clock','sound-nest','night-light','breath-halo','finish-together','blind-tempo','blind-ten','warm-cup','ink-stone','sand-frame','wind-chime','off-duty-slip','stage-cue']),
+  finance: new Set(['calculator','trip-tax','rent-power','fire-planner','mortgage-lab','tax-radar','labor-receipt','cart-split','jp-invoice-calc','us-plan-showdown','change-tray','quick-quote','jp-rent-audit','jp-taikyo-check','counter','meter-pair','snap-urgency','list-match','owe-you-one','chip-tray']),
+  utility: new Set(['find-me','clinometer','sound-meter','booth-caliper','pulse-read','meter-pair','pin-guide','align-dial','still-here','screen-ruler','angle-bench','volvelle','pocket-tape','sun-compass','screw-mat','equal-tape','qr-maker','sos-card','pill-relay','bp-logbook','cycle-private','big-text-board','face-to-face','note-paper','scrolling-text','remote-guide','parcel-board','spot-report','shelf-pick','desk-stand','wash-label','pan-scale','recipe-scale','finish-together','lock-check','filter-tag','screen-check','night-light','offline-answering','handsfree-log','emboss-label','secret-scale','life-dial','door-note','pdf-forge','sign-local','print-sheet','text-diff','calculator','counter']),
+  music: new Set(['tempo','tuner','ear-wordle','sound-nest','sight-read','blind-tempo','pocket-radio','tone-wheel','pocket-kalimba','auto-echo','beat-echo','echo-ring','music-strip','wind-chime','recorder-board','pitch-snipe']),
+  puzzle: new Set(['sudoku-zen','chroma-daily','word-guess-daily','beam-daily','fold-clap','daily-cut','brim-drop','orbit-golf','last-sliver','dodge-99','make-ten','block-zen','one-stroke','ray-mirror','table-mines','sand-sort','slide-wood','schulte-chain','still-here','align-dial','ear-wordle','echo-ring','pitch-snipe','twenty-four','freecell','solitaire','spider-solitaire','pyramid-solitaire','tripeaks-solitaire','iching-coins','mental-math','brain-pulse','pixel-peel','letter-shards','net-fold','voxel-view'])
+};
+const CAT_FALLBACK = {
+  timeTools:'time', mathTools:'finance', typingTools:'study', writingTools:'utility',
+  lights:'photo', measures:'utility', music:'music', twoPlayer:'board', fun:'puzzle', other:'utility'
+};
+function computeTags(slug) {
+  const out = [];
+  if (TAG_SETS.board.has(slug)) out.push('board');
+  if (slug.endsWith('-master')) out.push('master-ai');
+  for (const tag of TAGS) {
+    if (tag === 'board' || tag === 'master-ai') continue;
+    if (TAG_SETS[tag]?.has(slug)) out.push(tag);
+  }
+  if (!out.length) out.push(CAT_FALLBACK[directoryCategory(slug)] || 'utility');
+  return out;
+}
+
+function readInitialTags() {
+  if (typeof location === 'undefined') return new Set();
+  const search = location.search || '';
+  const fromQuery = typeof URLSearchParams === 'function'
+    ? new URLSearchParams(search).get('tag')
+    : (search.match(/(?:^\?|&)tag=([^&]+)/i) || [])[1];
+  const fromHash = ((location.hash || '').match(/(?:^|[#&])tag=([^&]+)/i) || [])[1];
+  const raw = decodeURIComponent(fromQuery || fromHash || '');
+  return new Set(raw.split(',').map(s => s.trim().toLowerCase()).filter(t => TAGS.includes(t)));
+}
+let activeTags = readInitialTags();
+
 const query = el('query');
 // Keep the whole native link for keyboard, context menu and new-tab actions.
 const entries = [...document.querySelectorAll('a.entry')];
@@ -13942,6 +14018,54 @@ entries.forEach((entry,i)=>{
   guardLinkGesture(entry);
 });
 for (const link of document.links) selectableLink(link);
+
+// Build 12-core multi-tag filter bar (supports multi-tag intersection & ?tag=a,b).
+const entryTags = new Map();
+for (const entry of entries) {
+  const slug = new URL(entry.href).pathname.split('/')[1];
+  entryTags.set(entry, computeTags(slug));
+}
+const tagBar = document.createElement('div');
+tagBar.id = 'tagBar';
+tagBar.className = 'tag-bar';
+const tagLabelEl = document.createElement('span');
+tagLabelEl.className = 'tag-label';
+tagBar.append(tagLabelEl);
+const tagButtons = new Map();
+function syncTagURL() {
+  if (typeof location === 'undefined' || location.protocol === 'file:') return;
+  const url = new URL(location.href);
+  if (activeTags.size) url.searchParams.set('tag', [...activeTags].join(','));
+  else url.searchParams.delete('tag');
+  if (/tag=/i.test(url.hash)) url.hash = '';
+  history.replaceState(null, '', url);
+}
+for (const tag of TAGS) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'tag-pill';
+  btn.dataset.tag = tag;
+  btn.onclick = () => {
+    if (activeTags.has(tag)) activeTags.delete(tag);
+    else activeTags.add(tag);
+    syncTagURL();
+    syncTagUI();
+    filter();
+  };
+  tagBar.append(btn);
+  tagButtons.set(tag, btn);
+}
+const tagClearBtn = document.createElement('button');
+tagClearBtn.type = 'button';
+tagClearBtn.className = 'tag-clear';
+tagClearBtn.hidden = true;
+tagClearBtn.onclick = () => {
+  activeTags.clear();
+  syncTagURL();
+  syncTagUI();
+  filter();
+};
+tagBar.append(tagClearBtn);
 
 // Build 8-country regional directory filter bar (JP/US/DE/GB/KR/TW/FR/CA).
 const regionCounts = Object.fromEntries(REGIONS.map(r => [r, 0]));
@@ -13971,6 +14095,7 @@ function makeRegionPill(code) {
       history.replaceState(null, '', url);
     }
     syncRegionUI();
+    syncTagUI();
     filter();
   };
   regionBar.append(btn);
@@ -13978,7 +14103,34 @@ function makeRegionPill(code) {
 }
 makeRegionPill('');
 for (const code of REGIONS) makeRegionPill(code);
-document.querySelector('.tools')?.after(regionBar);
+document.querySelector('.tools')?.after(tagBar, regionBar);
+
+function syncTagUI() {
+  const lang = document.documentElement.lang || 'en';
+  const labels = TAG_NAMES[lang] || TAG_NAMES.en;
+  tagLabelEl.textContent = labels.label;
+  tagClearBtn.textContent = '× ' + labels.clear;
+  tagClearBtn.hidden = activeTags.size === 0;
+  const counts = Object.fromEntries(TAGS.map(t => [t, 0]));
+  for (const entry of entries) {
+    const r = (entry.dataset.region || '').toUpperCase();
+    if (activeRegion && r !== activeRegion) continue;
+    const tags = entryTags.get(entry) || [];
+    let matchesActive = true;
+    for (const active of activeTags) {
+      if (!tags.includes(active)) { matchesActive = false; break; }
+    }
+    if (!matchesActive) continue;
+    for (const tag of tags) counts[tag]++;
+  }
+  for (const [tag, btn] of tagButtons) {
+    const on = activeTags.has(tag);
+    const count = counts[tag] || 0;
+    btn.setAttribute('aria-pressed', String(on));
+    btn.classList.toggle('is-empty', !on && count === 0);
+    btn.innerHTML = `${TAG_ICONS[tag]} ${labels[tag]} <small>${count}</small>`;
+  }
+}
 
 function syncRegionUI() {
   const lang = document.documentElement.lang || 'en';
@@ -14012,21 +14164,33 @@ view.setItems(entries.map((entry,i) => {
   const name = () => entry.querySelector('strong').textContent;
   const id = new URL(entry.href).pathname.split('/')[1];
   const region = (entry.dataset.region || '').toUpperCase();
+  const tags = entryTags.get(entry) || [];
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry,copyButton(entry));
-  return {row,star,id,region,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
+  return {row,star,id,region,tags,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
   if (activeRegion && item.region !== activeRegion) return false;
-  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, BETA_SLUGS.has(item.id) ? 'beta' : '', group, searchTerms[item.id],
+  for (const t of activeTags) if (!item.tags.includes(t)) return false;
+  const lang = document.documentElement.lang || 'en';
+  const tNames = TAG_NAMES[lang] || TAG_NAMES.en;
+  const tagWords = item.tags.map(t => t + ' ' + (tNames[t] || '') + ' ' + (TAG_NAMES.en[t] || '')).join(' ');
+  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, tagWords, BETA_SLUGS.has(item.id) ? 'beta' : '', group, searchTerms[item.id],
     item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
     item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
 });
 
 window.addEventListener('hashchange', () => {
-  const next = readInitialRegion();
-  if (next !== activeRegion) { activeRegion = next; syncRegionUI(); filter(); }
+  let changed = false;
+  const nextRegion = readInitialRegion();
+  if (nextRegion !== activeRegion) { activeRegion = nextRegion; changed = true; }
+  const nextTags = readInitialTags();
+  if (nextTags.size !== activeTags.size || [...nextTags].some(t => !activeTags.has(t))) {
+    activeTags = nextTags;
+    changed = true;
+  }
+  if (changed) { syncRegionUI(); syncTagUI(); filter(); }
 });
 
 function filter() {
@@ -14096,8 +14260,28 @@ function translate() {
       }
       beta.textContent = 'Beta';
     }
+    const nameWrap = entry.querySelector('.name');
+    const tags = entryTags.get(entry) || [];
+    if (nameWrap && tags.length) {
+      let chips = nameWrap.querySelector('.tag-chips');
+      if (!chips) {
+        chips = document.createElement('span');
+        chips.className = 'tag-chips';
+        chips.setAttribute('aria-hidden', 'true');
+        nameWrap.append(chips);
+      }
+      const tLabels = TAG_NAMES[code] || TAG_NAMES.en;
+      chips.textContent = '';
+      for (const tag of tags.slice(0, 3)) {
+        const chip = document.createElement('span');
+        chip.className = 'tag-chip';
+        chip.textContent = tLabels[tag] || tag;
+        chips.append(chip);
+      }
+    }
   }
   syncRegionUI();
+  syncTagUI();
   view.translate(code,t);
   filter();
 }
