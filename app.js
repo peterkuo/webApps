@@ -370,19 +370,33 @@ function copyButton(entry) {
 }
 
 
-const BETA_SLUGS = new Set(["align-dial","angle-bench","atelier-notes","balance-beam","beam-daily","bingo-cage","blackbox-bomb","blind-arrow","blind-tempo","blind-ten","block-zen","brain-pulse","breath-halo","brim-drop","camera-lucida","cart-split","change-tray","chess-clock","clear-loupe","daifugo","daily-cut","delay-mirror","desk-stand","dictation-box","doodle-relay","door-note","dot-year","emboss-label","face-to-face","film-carousel","finish-together","flash-deck","flip-score","freeze-glass","handsfree-log","high-low-stage","iching-coins","ink-stone","jp-rent-audit","jp-rirekisho","jp-taikyo-check","labor-receipt","letter-shards","life-dial","list-match","lock-check","make-ten","mask-study","mental-bullets","music-strip","nature-heuristics","net-fold","off-duty-slip","offline-answering","one-stroke","one-verse","owe-you-one","pan-scale","pdf-forge","personal-color","pitch-snipe","pixel-peel","pocket-kalimba","pocket-omr","pocket-radio","pocket-tape","prism-letter","pulse-read","ray-mirror","reframe-ask","rent-power","resume-craft","sand-frame","sand-glass","sand-sort","schulte-chain","screen-check","screen-ruler","screw-mat","secret-scale","serendipity-log","simple-calculator","snap-urgency","sos-card","spot-report","stage-buzzer","stand-up-crowd","still-here","swatch-fan","table-mines","teleprompter","tilt-charades","time-dial","tone-wheel","trip-tax","volvelle","voxel-view","warm-cup","wash-label","wind-chime","word-guess-daily","world-words","zh-convert"]);
-const REGIONS = ['JP','US','DE','GB','KR','TW','FR','CA'];
-const REGION_FLAGS = {JP:'🇯🇵',US:'🇺🇸',DE:'🇩🇪',GB:'🇬🇧',KR:'🇰🇷',TW:'🇹🇼',FR:'🇫🇷',CA:'🇨🇦'};
+const isBetaEntry = entry => Boolean(entry?.querySelector?.('[data-beta]'));
+const REGIONS = ['TW','JP','US','DE','GB','KR','FR','CA','AU','SG','HK','NL','CH','ES','IT','NZ','BR','ID'];
 const REGION_NAMES = {
-  en:     {label:'Regional', all:'All', JP:'Japan', US:'USA', DE:'Germany', GB:'UK', KR:'Korea', TW:'Taiwan', FR:'France', CA:'Canada'},
-  'zh-TW':{label:'各國特化', all:'全部', JP:'日本', US:'美國', DE:'德國', GB:'英國', KR:'韓國', TW:'台灣', FR:'法國', CA:'加拿大'},
-  'zh-CN':{label:'各国特化', all:'全部', JP:'日本', US:'美国', DE:'德国', GB:'英国', KR:'韩国', TW:'台湾', FR:'法国', CA:'加拿大'},
-  ja:     {label:'地域特化', all:'すべて', JP:'日本', US:'米国', DE:'ドイツ', GB:'英国', KR:'韓国', TW:'台湾', FR:'フランス', CA:'カナダ'},
-  ko:     {label:'지역 특화', all:'전체', JP:'일본', US:'미국', DE:'독일', GB:'영국', KR:'한국', TW:'대만', FR:'프랑스', CA:'캐나다'},
-  de:     {label:'Regional', all:'Alle', JP:'Japan', US:'USA', DE:'Deutschland', GB:'UK', KR:'Korea', TW:'Taiwan', FR:'Frankreich', CA:'Kanada'},
-  fr:     {label:'Régional', all:'Tous', JP:'Japon', US:'USA', DE:'Allemagne', GB:'R.-U.', KR:'Corée', TW:'Taïwan', FR:'France', CA:'Canada'}
+  en:     {label:'Regional', all:'All', TW:'Taiwan', JP:'Japan', US:'USA', DE:'Germany', GB:'UK', KR:'Korea', FR:'France', CA:'Canada', AU:'Australia', SG:'Singapore', HK:'Hong Kong', NL:'Netherlands', CH:'Switzerland', ES:'Spain', IT:'Italy', NZ:'New Zealand', BR:'Brazil', ID:'Indonesia'},
+  'zh-TW':{label:'各國特化', all:'全部', TW:'台灣', JP:'日本', US:'美國', DE:'德國', GB:'英國', KR:'韓國', FR:'法國', CA:'加拿大', AU:'澳洲', SG:'新加坡', HK:'香港', NL:'荷蘭', CH:'瑞士', ES:'西班牙', IT:'義大利', NZ:'紐西蘭', BR:'巴西', ID:'印尼'},
+  'zh-CN':{label:'各国特化', all:'全部', TW:'台湾', JP:'日本', US:'美国', DE:'德国', GB:'英国', KR:'韩国', FR:'法国', CA:'加拿大', AU:'澳大利亚', SG:'新加坡', HK:'香港', NL:'荷兰', CH:'瑞士', ES:'西班牙', IT:'意大利', NZ:'新西兰', BR:'巴西', ID:'印度尼西亚'},
+  ja:     {label:'地域特化', all:'すべて', TW:'台湾', JP:'日本', US:'米国', DE:'ドイツ', GB:'英国', KR:'韓国', FR:'フランス', CA:'カナダ', AU:'豪州', SG:'シンガポール', HK:'香港', NL:'オランダ', CH:'スイス', ES:'スペイン', IT:'イタリア', NZ:'NZ', BR:'ブラジル', ID:'インドネシア'},
+  ko:     {label:'지역 특화', all:'전체', TW:'대만', JP:'일본', US:'미국', DE:'독일', GB:'영국', KR:'한국', FR:'프랑스', CA:'캐나다', AU:'호주', SG:'싱가포르', HK:'홍콩', NL:'네덜란드', CH:'스위스', ES:'스페인', IT:'이탈리아', NZ:'뉴질랜드', BR:'브라질', ID:'인도네시아'},
+  es:     {label:'Regional', all:'Todos', TW:'Taiwán', JP:'Japón', US:'EE. UU.', DE:'Alemania', GB:'R. U.', KR:'Corea', FR:'Francia', CA:'Canadá', AU:'Australia', SG:'Singapur', HK:'Hong Kong', NL:'Países Bajos', CH:'Suiza', ES:'España', IT:'Italia', NZ:'N. Zelanda', BR:'Brasil', ID:'Indonesia'},
+  pt:     {label:'Regional', all:'Todos', TW:'Taiwan', JP:'Japão', US:'EUA', DE:'Alemanha', GB:'R. U.', KR:'Coreia', FR:'França', CA:'Canadá', AU:'Austrália', SG:'Singapura', HK:'Hong Kong', NL:'Holanda', CH:'Suíça', ES:'Espanha', IT:'Itália', NZ:'N. Zelândia', BR:'Brasil', ID:'Indonésia'},
+  fr:     {label:'Régional', all:'Tous', TW:'Taïwan', JP:'Japon', US:'USA', DE:'Allemagne', GB:'R.-U.', KR:'Corée', FR:'France', CA:'Canada', AU:'Australie', SG:'Singapour', HK:'Hong Kong', NL:'Pays-Bas', CH:'Suisse', ES:'Espagne', IT:'Italie', NZ:'N.-Zélande', BR:'Brésil', ID:'Indonésie'},
+  de:     {label:'Regional', all:'Alle', TW:'Taiwan', JP:'Japan', US:'USA', DE:'Deutschland', GB:'UK', KR:'Korea', FR:'Frankreich', CA:'Kanada', AU:'Australien', SG:'Singapur', HK:'Hongkong', NL:'Niederlande', CH:'Schweiz', ES:'Spanien', IT:'Italien', NZ:'Neuseeland', BR:'Brasilien', ID:'Indonesien'},
+  it:     {label:'Regionale', all:'Tutti', TW:'Taiwan', JP:'Giappone', US:'USA', DE:'Germania', GB:'Regno Unito', KR:'Corea', FR:'Francia', CA:'Canada', AU:'Australia', SG:'Singapore', HK:'Hong Kong', NL:'Paesi Bassi', CH:'Svizzera', ES:'Spagna', IT:'Italia', NZ:'N. Zelanda', BR:'Brasile', ID:'Indonesia'},
+  ru:     {label:'Регионы', all:'Все', TW:'Тайвань', JP:'Япония', US:'США', DE:'Германия', GB:'Великобритания', KR:'Корея', FR:'Франция', CA:'Канада', AU:'Австралия', SG:'Сингапур', HK:'Гонконг', NL:'Нидерланды', CH:'Швейцария', ES:'Испания', IT:'Италия', NZ:'Н. Зеландия', BR:'Бразилия', ID:'Индонезия'},
+  tr:     {label:'Bölgesel', all:'Tümü', TW:'Tayvan', JP:'Japonya', US:'ABD', DE:'Almanya', GB:'BK', KR:'Kore', FR:'Fransa', CA:'Kanada', AU:'Avustralya', SG:'Singapur', HK:'Hong Kong', NL:'Hollanda', CH:'İsviçre', ES:'İspanya', IT:'İtalya', NZ:'Y. Zelanda', BR:'Brezilya', ID:'Endonezya'},
+  ar:     {label:'إقليمي', all:'الكل', TW:'تايوان', JP:'اليابان', US:'أمريكا', DE:'ألمانيا', GB:'بريطانيا', KR:'كوريا', FR:'فرنسا', CA:'كندا', AU:'أستراليا', SG:'سنغافورة', HK:'هونغ كونغ', NL:'هولندا', CH:'سويسرا', ES:'إسبانيا', IT:'إيطاليا', NZ:'نيوزيلندا', BR:'البرازيل', ID:'إندونيسيا'},
+  hi:     {label:'क्षेत्रीय', all:'सभी', TW:'ताइवान', JP:'जापान', US:'अमेरिका', DE:'जर्मनी', GB:'यूके', KR:'कोरिया', FR:'फ़्रांस', CA:'कनाडा', AU:'ऑस्ट्रेलिया', SG:'सिंगापुर', HK:'हांगकांग', NL:'नीदरलैंड', CH:'स्विट्ज़रलैंड', ES:'स्पेन', IT:'इटली', NZ:'न्यूज़ीलैंड', BR:'ब्राज़ील', ID:'इंडोनेशिया'},
+  bn:     {label:'আঞ্চলিক', all:'সব', TW:'তাইওয়ান', JP:'জাপান', US:'যুক্তরাষ্ট্র', DE:'জার্মানি', GB:'যুক্তরাজ্য', KR:'কোরিয়া', FR:'ফ্রান্স', CA:'কানাডা', AU:'অস্ট্রেলিয়া', SG:'সিঙ্গাপুর', HK:'হংকং', NL:'নেদারল্যান্ডস', CH:'সুইজারল্যান্ড', ES:'স্পেন', IT:'ইতালি', NZ:'নিউজিল্যান্ড', BR:'ব্রাজিল', ID:'ইন্দোনেশিয়া'},
+  id:     {label:'Regional', all:'Semua', TW:'Taiwan', JP:'Jepang', US:'AS', DE:'Jerman', GB:'Inggris', KR:'Korea', FR:'Prancis', CA:'Kanada', AU:'Australia', SG:'Singapura', HK:'Hong Kong', NL:'Belanda', CH:'Swiss', ES:'Spanyol', IT:'Italia', NZ:'Selandia Baru', BR:'Brasil', ID:'Indonesia'},
+  vi:     {label:'Khu vực', all:'Tất cả', TW:'Đài Loan', JP:'Nhật Bản', US:'Mỹ', DE:'Đức', GB:'Anh', KR:'Hàn Quốc', FR:'Pháp', CA:'Canada', AU:'Úc', SG:'Singapore', HK:'Hồng Kông', NL:'Hà Lan', CH:'Thụy Sĩ', ES:'Tây Ban Nha', IT:'Ý', NZ:'New Zealand', BR:'Brazil', ID:'Indonesia'},
+  th:     {label:'เฉพาะประเทศ', all:'ทั้งหมด', TW:'ไต้หวัน', JP:'ญี่ปุ่น', US:'สหรัฐฯ', DE:'เยอรมนี', GB:'สหราชอาณาจักร', KR:'เกาหลีใต้', FR:'ฝรั่งเศส', CA:'แคนาดา', AU:'ออสเตรเลีย', SG:'สิงคโปร์', HK:'ฮ่องกง', NL:'เนเธอร์แลนด์', CH:'สวิตเซอร์แลนด์', ES:'สเปน', IT:'อิตาลี', NZ:'นิวซีแลนด์', BR:'บราซิล', ID:'อินโดนีเซีย'}
 };
-const LANG_PREFERRED_REGIONS = {'zh-TW':['TW'], ja:['JP'], ko:['KR'], de:['DE'], fr:['FR','CA'], en:['US','GB','CA']};
+const LANG_PREFERRED_REGIONS = {
+  'zh-TW':['TW','HK'], 'zh-CN':['HK','SG','TW'], ja:['JP'], ko:['KR'],
+  de:['DE','CH'], fr:['FR','CH','CA'], es:['ES'], it:['IT','CH'],
+  pt:['BR'], id:['ID'], en:['US','GB','CA','AU','NZ','SG']
+};
 
 function readInitialRegion() {
   if (typeof location === 'undefined') return '';
@@ -396,8 +410,35 @@ function readInitialRegion() {
 }
 let activeRegion = readInitialRegion();
 
-const TAGS = ["picks","board","master-ai","mahjong","cards","puzzle","party","pdf","photo","study","time","music","finance","law","measure","care","utility","regional"];
-const TAG_ICONS = {"picks":"★","board":"♟","master-ai":"🏆","mahjong":"🀄","cards":"🃏","puzzle":"🎮","party":"🎉","pdf":"📄","photo":"📷","study":"⌨️","time":"⏱","music":"🎵","finance":"💰","law":"🏠","measure":"📏","care":"🩺","utility":"🧰","regional":"🌏"};
+const TAGS = ["board","master-ai","mahjong","cards","puzzle","party","pdf","photo","study","time","music","finance","law","measure","care","utility","regional"];
+
+const FEATURED_GROUPS = [
+  { key: 'board', slugs: ['xiangqi-master','chess-master','go-19x19-master','shogi-master','othello-master','gomoku-master','dark-chess','battleship'] },
+  { key: 'cards', slugs: ['taiwan-mahjong','riichi-mahjong','hongkong-mahjong','big-two','texas-holdem','dou-dizhu'] },
+  { key: 'daily', slugs: ['note-paper','clock','timer','calculator','focus-clock','countdown','big-text-board','print-sheet','same-frame','fill-light','find-me','dice'] },
+  { key: 'craft', slugs: ['typing-studio','mental-math','sound-meter','tuner'] }
+];
+
+const FEATURED_I18N = {
+  en:     { title:'Featured stable releases', jump:'Explore all {n}', explore:'Explore all tools', hideBeta:'Stable only', regionalSummary:'Regional tools ({n} · {c} regions)', lanes:{ board:'Board & Grandmaster AI', cards:'Mahjong & Card Classics', daily:'Everyday Essentials', craft:'Study, Measure & Music' } },
+  'zh-TW':{ title:'精選正式版代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'僅看正式版', regionalSummary:'各國特化工具（{n} 款 · {c} 國）', lanes:{ board:'棋類大師旗艦', cards:'麻將與撲克代表', daily:'高頻精品日常工具', craft:'學習・測量・音樂' } },
+  'zh-CN':{ title:'精选正式版代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'仅看正式版', regionalSummary:'各国特化工具（{n} 款 · {c} 国）', lanes:{ board:'棋类大师旗舰', cards:'麻将与扑克代表', daily:'高频精品日常工具', craft:'学习・测量・音乐' } },
+  ja:     { title:'厳選・正式版コレクション', jump:'全 {n} 件を見る', explore:'すべてのツール', hideBeta:'正式版のみ', regionalSummary:'地域特化ツール（{n} 件・{c} 地域）', lanes:{ board:'ボードゲーム＆最強AI', cards:'麻雀＆トランプ定番', daily:'毎日の定番ツール', craft:'学習・計測・音楽' } },
+  ko:     { title:'엄선된 정식 버전', jump:'전체 {n}개 보기', explore:'전체 도구 탐색', hideBeta:'정식 버전만', regionalSummary:'지역 특화 도구 ({n}개 · {c}개국)', lanes:{ board:'보드게임 & 마스터 AI', cards:'마작 & 카드 대표작', daily:'일상 필수 도구', craft:'학습·측정·음악' } },
+  es:     { title:'Destacados estables', jump:'Ver las {n} apps', explore:'Explorar todas', hideBeta:'Solo estables', regionalSummary:'Herramientas regionales ({n} · {c} países)', lanes:{ board:'Juegos de mesa e IA', cards:'Mahjong y cartas', daily:'Esenciales diarios', craft:'Estudio, medida y música' } },
+  pt:     { title:'Destaques estáveis', jump:'Explorar {n} apps', explore:'Explorar tudo', hideBeta:'Só estáveis', regionalSummary:'Ferramentas regionais ({n} · {c} países)', lanes:{ board:'Tabuleiro e IA Mestre', cards:'Mahjong e cartas', daily:'Essenciais do dia', craft:'Estudo, medida e música' } },
+  fr:     { title:'Sélection stable', jump:'Voir les {n} outils', explore:'Tout explorer', hideBeta:'Stables uniquement', regionalSummary:'Outils régionaux ({n} · {c} pays)', lanes:{ board:'Jeux de plateau & IA', cards:'Mahjong & cartes', daily:'Essentiels quotidiens', craft:'Étude, mesure & musique' } },
+  de:     { title:'Ausgewählte Vollversionen', jump:'Alle {n} ansehen', explore:'Alle Tools entdecken', hideBeta:'Nur stabil', regionalSummary:'Regionale Tools ({n} · {c} Länder)', lanes:{ board:'Brettspiele & Meister-KI', cards:'Mahjong & Karten', daily:'Alltags-Klassiker', craft:'Lernen, Messen & Musik' } },
+  it:     { title:'Selezionati stabili', jump:'Esplora tutti ({n})', explore:'Esplora tutti', hideBeta:'Solo stabili', regionalSummary:'Strumenti regionali ({n} · {c} paesi)', lanes:{ board:'Giochi da tavolo e IA', cards:'Mahjong e carte', daily:'Essenziali quotidiani', craft:'Studio, misura e musica' } },
+  ru:     { title:'Избранные стабильные', jump:'Все {n} инстр.', explore:'Все инструменты', hideBeta:'Без Beta', regionalSummary:'Региональные ({n} · {c} стран)', lanes:{ board:'Настольные и ИИ', cards:'Маджонг и карты', daily:'На каждый день', craft:'Учёба, замеры и музыка' } },
+  tr:     { title:'Öne çıkan kararlı sürümler', jump:'Tüm {n} araç', explore:'Tüm araçları keşfet', hideBeta:'Yalnızca kararlı', regionalSummary:'Bölgesel araçlar ({n} · {c} ülke)', lanes:{ board:'Masa oyunları ve YZ', cards:'Mahjong ve kartlar', daily:'Günlük temel araçlar', craft:'Çalışma, ölçüm ve müzik' } },
+  ar:     { title:'إصدارات مستقرة مختارة', jump:'استكشف الكل ({n})', explore:'استكشف جميع الأدوات', hideBeta:'المستقرة فقط', regionalSummary:'أدوات إقليمية ({n} · {c} دولة)', lanes:{ board:'ألعاب الطاولة والذكاء', cards:'ماجونغ وورق', daily:'أساسيات يومية', craft:'دراسة وقياس وموسيقى' } },
+  hi:     { title:'चुनिंदा स्थिर संस्करण', jump:'सभी {n} देखें', explore:'सभी टूल देखें', hideBeta:'केवल स्थिर', regionalSummary:'क्षेत्रीय टूल ({n} · {c} देश)', lanes:{ board:'बोर्ड गेम और AI', cards:'माहजोंग और कार्ड', daily:'दैनिक आवश्यक टूल', craft:'अध्ययन, माप और संगीत' } },
+  bn:     { title:'নির্বাচিত স্থিতিশীল সংস্করণ', jump:'সব {n}টি দেখুন', explore:'সব টুল দেখুন', hideBeta:'শুধু স্থিতিশীল', regionalSummary:'আঞ্চলিক টুল ({n}টি · {c} দেশ)', lanes:{ board:'বোর্ড গেম ও AI', cards:'মাহজং ও তাস', daily:'দৈনন্দিন প্রয়োজনীয়', craft:'পড়াশোনা, পরিমাপ ও সংগীত' } },
+  id:     { title:'Pilihan versi stabil', jump:'Lihat semua {n}', explore:'Jelajahi semua alat', hideBeta:'Stabil saja', regionalSummary:'Alat regional ({n} · {c} negara)', lanes:{ board:'Papan & AI Master', cards:'Mahjong & kartu', daily:'Alat harian utama', craft:'Belajar, ukur & musik' } },
+  vi:     { title:'Bản chính thức nổi bật', jump:'Xem tất cả {n}', explore:'Khám phá tất cả', hideBeta:'Chỉ bản chính thức', regionalSummary:'Công cụ theo khu vực ({n} · {c} quốc gia)', lanes:{ board:'Cờ bàn & AI Đại sư', cards:'Mạt chược & bài', daily:'Tiện ích hằng ngày', craft:'Học tập, đo đạc & nhạc' } },
+  th:     { title:'รุ่นเสถียรคัดสรร', jump:'ดูทั้งหมด {n} รายการ', explore:'สำรวจเครื่องมือทั้งหมด', hideBeta:'เฉพาะรุ่นเสถียร', regionalSummary:'เครื่องมือเฉพาะประเทศ ({n} · {c} ประเทศ)', lanes:{ board:'เกมกระดานและ AI ระดับเซียน', cards:'ไพ่นกกระจอกและไพ่', daily:'เครื่องมือประจำวัน', craft:'การเรียน วัดขนาด และดนตรี' } }
+};
 const TAG_NAMES = {
   "en": {
     "label": "Tags",
@@ -822,11 +863,10 @@ const CAT_FALLBACK = {
 };
 function computeTags(slug, region) {
   const out = [];
-  if (TAG_SETS.picks.has(slug)) out.push('picks');
   if (TAG_SETS.board.has(slug)) out.push('board');
   if (slug.endsWith('-master')) out.push('master-ai');
   for (const tag of TAGS) {
-    if (tag === 'picks' || tag === 'board' || tag === 'master-ai' || tag === 'regional') continue;
+    if (tag === 'board' || tag === 'master-ai' || tag === 'regional') continue;
     if (TAG_SETS[tag]?.has(slug)) out.push(tag);
   }
   if (region) out.push('regional');
@@ -866,12 +906,122 @@ entries.forEach((entry,i)=>{
 });
 for (const link of document.links) selectableLink(link);
 
-// Build 12-core multi-tag filter bar (supports multi-tag intersection & ?tag=a,b).
+// Build Featured Official Showcase + Explore bar + compact tag filter bar.
 const entryTags = new Map();
+const entryBySlug = new Map();
 for (const entry of entries) {
   const slug = new URL(entry.href).pathname.split('/')[1];
+  entryBySlug.set(slug, entry);
   entryTags.set(entry, computeTags(slug, (entry.dataset.region || '').toUpperCase()));
 }
+
+const hideBetaKey = 'webApps.view.hideBeta';
+let hideBeta = false;
+try { hideBeta = localStorage.getItem(hideBetaKey) === '1'; } catch {}
+
+const featuredSection = document.createElement('section');
+featuredSection.id = 'featured';
+featuredSection.className = 'featured-section';
+const featuredHead = document.createElement('div');
+featuredHead.className = 'featured-head';
+const featuredTitle = document.createElement('h2');
+featuredTitle.id = 'featuredTitle';
+const featuredCount = document.createElement('span');
+featuredCount.className = 'featured-count';
+const featuredTitleWrap = document.createElement('div');
+featuredTitleWrap.className = 'featured-title-wrap';
+featuredTitleWrap.append(featuredTitle, featuredCount);
+const featuredJump = document.createElement('button');
+featuredJump.type = 'button';
+featuredJump.id = 'featuredJump';
+featuredJump.className = 'featured-jump';
+featuredJump.onclick = () => {
+  document.getElementById('exploreAll')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+};
+featuredHead.append(featuredTitleWrap, featuredJump);
+featuredSection.append(featuredHead);
+
+const featuredCards = [];
+const featuredLaneHeadings = new Map();
+for (const group of FEATURED_GROUPS) {
+  const validSlugs = group.slugs.filter(slug => {
+    const origin = entryBySlug.get(slug);
+    return origin && !isBetaEntry(origin);
+  });
+  if (!validSlugs.length) continue;
+  const lane = document.createElement('div');
+  lane.className = 'featured-lane';
+  const laneHeading = document.createElement('h3');
+  laneHeading.className = 'featured-lane-title';
+  const laneLabel = document.createElement('span');
+  const laneNum = document.createElement('small');
+  laneNum.textContent = String(validSlugs.length);
+  laneHeading.append(laneLabel, laneNum);
+  featuredLaneHeadings.set(group.key, laneLabel);
+  const grid = document.createElement('div');
+  grid.className = 'featured-grid';
+  for (const slug of validSlugs) {
+    const origin = entryBySlug.get(slug);
+    const tone = [...origin.classList].find(c => c !== 'entry') || 'forest';
+    const card = document.createElement('a');
+    card.className = 'featured-card ' + tone;
+    card.setAttribute('href', origin.href);
+    card.dataset.slug = slug;
+    const tile = origin.querySelector('.tile')?.cloneNode(true);
+    const body = document.createElement('span');
+    body.className = 'featured-body';
+    const strong = document.createElement('strong');
+    const small = document.createElement('small');
+    body.append(strong, small);
+    const ver = document.createElement('code');
+    ver.dir = 'ltr';
+    ver.textContent = origin.querySelector('code')?.textContent || '';
+    const arrow = origin.querySelector('.arrow')?.cloneNode(true);
+    if (tile) card.append(tile);
+    card.append(body, ver);
+    if (arrow) card.append(arrow);
+    selectableLink(card);
+    guardLinkGesture(card);
+    const record = event => {
+      if (event.defaultPrevented || event.button > 1) return;
+      view.recordVisit(slug);
+    };
+    card.addEventListener('click', record);
+    card.addEventListener('auxclick', record);
+    grid.append(card);
+    featuredCards.push({ slug, origin, card, strong, small, ver });
+  }
+  lane.append(laneHeading, grid);
+  featuredSection.append(lane);
+}
+featuredCount.textContent = String(featuredCards.length);
+
+const exploreBar = document.createElement('div');
+exploreBar.id = 'exploreAll';
+exploreBar.className = 'explore-bar';
+const exploreLeft = document.createElement('div');
+exploreLeft.className = 'explore-title-wrap';
+const exploreTitle = document.createElement('h2');
+exploreTitle.id = 'exploreTitle';
+const exploreCount = document.createElement('span');
+exploreCount.id = 'exploreCount';
+exploreCount.className = 'explore-count';
+exploreLeft.append(exploreTitle, exploreCount);
+const hideBetaBtn = document.createElement('button');
+hideBetaBtn.type = 'button';
+hideBetaBtn.id = 'hideBetaToggle';
+hideBetaBtn.className = 'stable-toggle';
+hideBetaBtn.setAttribute('aria-pressed', String(hideBeta));
+hideBetaBtn.onclick = () => {
+  hideBeta = !hideBeta;
+  hideBetaBtn.setAttribute('aria-pressed', String(hideBeta));
+  try { localStorage.setItem(hideBetaKey, hideBeta ? '1' : '0'); } catch {}
+  syncRegionUI();
+  syncTagUI();
+  filter();
+};
+exploreBar.append(exploreLeft, hideBetaBtn);
+
 const tagBar = document.createElement('div');
 tagBar.id = 'tagBar';
 tagBar.className = 'tag-bar';
@@ -890,7 +1040,7 @@ function syncTagURL() {
 for (const tag of TAGS) {
   const btn = document.createElement('button');
   btn.type = 'button';
-  btn.className = tag === 'picks' ? 'tag-pill tag-pill-picks' : 'tag-pill';
+  btn.className = 'tag-pill';
   btn.dataset.tag = tag;
   btn.onclick = () => {
     if (activeTags.has(tag)) {
@@ -966,7 +1116,7 @@ function makeRegionSubPill(code) {
 }
 makeRegionSubPill('');
 for (const code of REGIONS) makeRegionSubPill(code);
-document.querySelector('.tools')?.after(tagBar, regionSubBar);
+document.querySelector('.tools')?.after(featuredSection, exploreBar, tagBar, regionSubBar);
 
 // Device preference badges (only for tools with clear hardware/screen preference) & compact filter.
 const DEVICE_SETS = {
@@ -976,24 +1126,24 @@ const DEVICE_SETS = {
 };
 const deviceOf = slug => DEVICE_SETS.desktop.has(slug) ? 'desktop' : DEVICE_SETS.mobile.has(slug) ? 'mobile' : DEVICE_SETS.large.has(slug) ? 'large' : '';
 const DEVICE_LABELS = {
-  en:     {aria:'Filter by device', all:'All devices', phone:'📱 Phone-friendly', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Phone-only', mobile:'📱 Best on phone', desktop:'⌨️ Keyboard / PC', large:'🖥️ Tablet / PC better'},
-  'zh-TW':{aria:'依裝置篩選', all:'全裝置', phone:'📱 手機好用', tablet:'🖥️ 平板／電腦', mobileOnly:'📱 手機專屬', mobile:'📱 最適合手機', desktop:'⌨️ 建議電腦', large:'🖥️ 平板／電腦更佳'},
-  'zh-CN':{aria:'按设备筛选', all:'全设备', phone:'📱 手机好用', tablet:'🖥️ 平板／电脑', mobileOnly:'📱 手机专属', mobile:'📱 最适合手机', desktop:'⌨️ 建议电脑', large:'🖥️ 平板／电脑更佳'},
-  ja:     {aria:'端末で絞り込み', all:'全端末', phone:'📱 スマホ向け', tablet:'🖥️ タブレット・PC', mobileOnly:'📱 スマホ専用', mobile:'📱 スマホ最適', desktop:'⌨️ PCキーボード推奨', large:'🖥️ 大画面推奨'},
-  ko:     {aria:'기기별 필터', all:'모든 기기', phone:'📱 모바일 추천', tablet:'🖥️ 태블릿·PC', mobileOnly:'📱 모바일 전용', mobile:'📱 모바일 최적', desktop:'⌨️ PC 키보드 권장', large:'🖥️ 큰 화면 권장'},
-  es:     {aria:'Filtrar por dispositivo', all:'Todos los dispositivos', phone:'📱 Para móvil', tablet:'🖥️ Tablet y PC', mobileOnly:'📱 Solo móvil', mobile:'📱 Mejor en móvil', desktop:'⌨️ Teclado / PC', large:'🖥️ Mejor en tablet/PC'},
-  pt:     {aria:'Filtrar por dispositivo', all:'Todos os dispositivos', phone:'📱 Para celular', tablet:'🖥️ Tablet e PC', mobileOnly:'📱 Só celular', mobile:'📱 Melhor no celular', desktop:'⌨️ Teclado / PC', large:'🖥️ Melhor em tablet/PC'},
-  fr:     {aria:'Filtrer par appareil', all:'Tous appareils', phone:'📱 Mobile OK', tablet:'🖥️ Tablette & PC', mobileOnly:'📱 Mobile uniquement', mobile:'📱 Idéal sur mobile', desktop:'⌨️ Clavier / PC', large:'🖥️ Mieux sur grand écran'},
-  de:     {aria:'Nach Gerät filtern', all:'Alle Geräte', phone:'📱 Mobil-freundlich', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Nur Smartphone', mobile:'📱 Ideal am Handy', desktop:'⌨️ Tastatur / PC', large:'🖥️ Besser am Tablet/PC'},
-  it:     {aria:'Filtra per dispositivo', all:'Tutti i dispositivi', phone:'📱 Da telefono', tablet:'🖥️ Tablet e PC', mobileOnly:'📱 Solo telefono', mobile:'📱 Meglio su telefono', desktop:'⌨️ Tastiera / PC', large:'🖥️ Meglio su tablet/PC'},
-  ru:     {aria:'Фильтр по устройству', all:'Все устройства', phone:'📱 Для телефона', tablet:'🖥️ Планшет и ПК', mobileOnly:'📱 Только телефон', mobile:'📱 Лучше на телефоне', desktop:'⌨️ Клавиатура / ПК', large:'🖥️ Лучше на большом экране'},
-  tr:     {aria:'Cihaza göre filtrele', all:'Tüm cihazlar', phone:'📱 Mobil uyumlu', tablet:'🖥️ Tablet ve PC', mobileOnly:'📱 Yalnızca mobil', mobile:'📱 Telefonda en iyi', desktop:'⌨️ Klavye / PC', large:'🖥️ Büyük ekranda daha iyi'},
-  ar:     {aria:'تصفية حسب الجهاز', all:'كل الأجهزة', phone:'📱 مناسب للهاتف', tablet:'🖥️ لوحي وكمبيوتر', mobileOnly:'📱 للهاتف فقط', mobile:'📱 الأفضل للهاتف', desktop:'⌨️ لوحة مفاتيح / كمبيوتر', large:'🖥️ أفضل على شاشة كبيرة'},
-  hi:     {aria:'डिवाइस फ़िल्टर', all:'सभी डिवाइस', phone:'📱 फ़ोन के अनुकूल', tablet:'🖥️ टैबलेट और PC', mobileOnly:'📱 केवल फ़ोन', mobile:'📱 फ़ोन पर श्रेष्ठ', desktop:'⌨️ कीबोर्ड / PC', large:'🖥️ बड़ी स्क्रीन बेहतर'},
-  bn:     {aria:'ডিভাইস ফিল্টার', all:'সব ডিভাইস', phone:'📱 ফোনের উপযোগী', tablet:'🖥️ ট্যাবলেট ও PC', mobileOnly:'📱 শুধু ফোন', mobile:'📱 ফোনে সেরা', desktop:'⌨️ কীবোর্ড / PC', large:'🖥️ বড় স্ক্রিনে ভালো'},
-  id:     {aria:'Filter perangkat', all:'Semua perangkat', phone:'📱 Ramah ponsel', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Khusus ponsel', mobile:'📱 Terbaik di ponsel', desktop:'⌨️ Keyboard / PC', large:'🖥️ Lebih baik di layar besar'},
-  vi:     {aria:'Lọc theo thiết bị', all:'Mọi thiết bị', phone:'📱 Dùng tốt trên ĐT', tablet:'🖥️ Máy tính bảng & PC', mobileOnly:'📱 Chuyên cho ĐT', mobile:'📱 Tốt nhất trên ĐT', desktop:'⌨️ Bàn phím / PC', large:'🖥️ Đẹp hơn trên màn lớn'},
-  th:     {aria:'กรองตามอุปกรณ์', all:'ทุกอุปกรณ์', phone:'📱 ใช้ดีบนมือถือ', tablet:'🖥️ แท็บเล็ตและคอม', mobileOnly:'📱 เฉพาะมือถือ', mobile:'📱 เหมาะกับมือถือ', desktop:'⌨️ แนะนำคีย์บอร์ด/คอม', large:'🖥️ จอใหญ่สะดวกกว่า'}
+  en:     {aria:'Filter by device', all:'All devices', phone:'Phone-friendly', tablet:'Tablet & PC', mobileOnly:'Phone-only', mobile:'Best on phone', desktop:'Keyboard / PC', large:'Tablet / PC better'},
+  'zh-TW':{aria:'依裝置篩選', all:'全裝置', phone:'手機好用', tablet:'平板／電腦', mobileOnly:'手機專屬', mobile:'最適合手機', desktop:'建議電腦', large:'平板／電腦更佳'},
+  'zh-CN':{aria:'按设备筛选', all:'全设备', phone:'手机好用', tablet:'平板／电脑', mobileOnly:'手机专属', mobile:'最适合手机', desktop:'建议电脑', large:'平板／电脑更佳'},
+  ja:     {aria:'端末で絞り込み', all:'全端末', phone:'スマホ向け', tablet:'タブレット・PC', mobileOnly:'スマホ専用', mobile:'スマホ最適', desktop:'PCキーボード推奨', large:'大画面推奨'},
+  ko:     {aria:'기기별 필터', all:'모든 기기', phone:'모바일 추천', tablet:'태블릿·PC', mobileOnly:'모바일 전용', mobile:'모바일 최적', desktop:'PC 키보드 권장', large:'큰 화면 권장'},
+  es:     {aria:'Filtrar por dispositivo', all:'Todos los dispositivos', phone:'Para móvil', tablet:'Tablet y PC', mobileOnly:'Solo móvil', mobile:'Mejor en móvil', desktop:'Teclado / PC', large:'Mejor en tablet/PC'},
+  pt:     {aria:'Filtrar por dispositivo', all:'Todos os dispositivos', phone:'Para celular', tablet:'Tablet e PC', mobileOnly:'Só celular', mobile:'Melhor no celular', desktop:'Teclado / PC', large:'Melhor em tablet/PC'},
+  fr:     {aria:'Filtrer par appareil', all:'Tous appareils', phone:'Mobile OK', tablet:'Tablette & PC', mobileOnly:'Mobile uniquement', mobile:'Idéal sur mobile', desktop:'Clavier / PC', large:'Mieux sur grand écran'},
+  de:     {aria:'Nach Gerät filtern', all:'Alle Geräte', phone:'Mobil-freundlich', tablet:'Tablet & PC', mobileOnly:'Nur Smartphone', mobile:'Ideal am Handy', desktop:'Tastatur / PC', large:'Besser am Tablet/PC'},
+  it:     {aria:'Filtra per dispositivo', all:'Tutti i dispositivi', phone:'Da telefono', tablet:'Tablet e PC', mobileOnly:'Solo telefono', mobile:'Meglio su telefono', desktop:'Tastiera / PC', large:'Meglio su tablet/PC'},
+  ru:     {aria:'Фильтр по устройству', all:'Все устройства', phone:'Для телефона', tablet:'Планшет и ПК', mobileOnly:'Только телефон', mobile:'Лучше на телефоне', desktop:'Клавиатура / ПК', large:'Лучше на большом экране'},
+  tr:     {aria:'Cihaza göre filtrele', all:'Tüm cihazlar', phone:'Mobil uyumlu', tablet:'Tablet ve PC', mobileOnly:'Yalnızca mobil', mobile:'Telefonda en iyi', desktop:'Klavye / PC', large:'Büyük ekranda daha iyi'},
+  ar:     {aria:'تصفية حسب الجهاز', all:'كل الأجهزة', phone:'مناسب للهاتف', tablet:'لوحي وكمبيوتر', mobileOnly:'للهاتف فقط', mobile:'الأفضل للهاتف', desktop:'لوحة مفاتيح / كمبيوتر', large:'أفضل على شاشة كبيرة'},
+  hi:     {aria:'डिवाइस फ़िल्टर', all:'सभी डिवाइस', phone:'फ़ोन के अनुकूल', tablet:'टैबलेट और PC', mobileOnly:'केवल फ़ोन', mobile:'फ़ोन पर श्रेष्ठ', desktop:'कीबोर्ड / PC', large:'बड़ी स्क्रीन बेहतर'},
+  bn:     {aria:'ডিভাইস ফিল্টার', all:'সব ডিভাইস', phone:'ফোনের উপযোগী', tablet:'ট্যাবলেট ও PC', mobileOnly:'শুধু ফোন', mobile:'ফোনে সেরা', desktop:'কীবোর্ড / PC', large:'বড় স্ক্রিনে ভালো'},
+  id:     {aria:'Filter perangkat', all:'Semua perangkat', phone:'Ramah ponsel', tablet:'Tablet & PC', mobileOnly:'Khusus ponsel', mobile:'Terbaik di ponsel', desktop:'Keyboard / PC', large:'Lebih baik di layar besar'},
+  vi:     {aria:'Lọc theo thiết bị', all:'Mọi thiết bị', phone:'Dùng tốt trên ĐT', tablet:'Máy tính bảng & PC', mobileOnly:'Chuyên cho ĐT', mobile:'Tốt nhất trên ĐT', desktop:'Bàn phím / PC', large:'Đẹp hơn trên màn lớn'},
+  th:     {aria:'กรองตามอุปกรณ์', all:'ทุกอุปกรณ์', phone:'ใช้ดีบนมือถือ', tablet:'แท็บเล็ตและคอม', mobileOnly:'เฉพาะมือถือ', mobile:'เหมาะกับมือถือ', desktop:'แนะนำคีย์บอร์ด/คอม', large:'จอใหญ่สะดวกกว่า'}
 };
 const DEVICE_MODES = ['all','phone','tablet','mobileOnly'];
 function readInitialDevice() {
@@ -1049,6 +1199,7 @@ function syncTagUI() {
   tagClearBtn.hidden = activeTags.size === 0 && !activeRegion;
   const counts = Object.fromEntries(TAGS.map(t => [t, 0]));
   for (const entry of entries) {
+    if (hideBeta && isBetaEntry(entry)) continue;
     const r = (entry.dataset.region || '').toUpperCase();
     if (activeRegion && r !== activeRegion) continue;
     const slug = new URL(entry.href).pathname.split('/')[1];
@@ -1066,7 +1217,7 @@ function syncTagUI() {
     const count = counts[tag] || 0;
     btn.setAttribute('aria-pressed', String(on));
     btn.classList.toggle('is-empty', !on && count === 0);
-    btn.innerHTML = `${TAG_ICONS[tag]} ${labels[tag]} <small>${count}</small>`;
+    btn.innerHTML = `${labels[tag]} <small>${count}</small>`;
   }
 }
 
@@ -1075,12 +1226,16 @@ function syncRegionUI() {
   const labels = REGION_NAMES[lang] || REGION_NAMES.en;
   const showSub = activeTags.has('regional') || !!activeRegion;
   regionSubBar.hidden = !showSub;
+  const preferred = LANG_PREFERRED_REGIONS[lang] || [];
   if (showSub) {
     const counts = Object.fromEntries(REGIONS.map(r => [r, 0]));
     let totalReg = 0;
     for (const entry of entries) {
+      if (hideBeta && isBetaEntry(entry)) continue;
       const r = (entry.dataset.region || '').toUpperCase();
       if (!r || !Object.hasOwn(counts, r)) continue;
+      const slug = new URL(entry.href).pathname.split('/')[1];
+      if (!deviceMatches(deviceOf(slug))) continue;
       const tags = entryTags.get(entry) || [];
       let ok = true;
       for (const t of activeTags) if (!tags.includes(t)) { ok = false; break; }
@@ -1088,13 +1243,21 @@ function syncRegionUI() {
       counts[r]++;
       totalReg++;
     }
-    for (const [code, btn] of regionSubButtons) {
+    const orderedCodes = ['', ...preferred.filter(r => REGIONS.includes(r)), ...REGIONS.filter(r => !preferred.includes(r))];
+    for (const code of orderedCodes) {
+      const btn = regionSubButtons.get(code);
+      if (!btn) continue;
+      regionSubBar.append(btn);
       btn.setAttribute('aria-pressed', String(activeRegion === code));
-      if (!code) btn.innerHTML = `${labels.all} <small>${totalReg}</small>`;
-      else btn.innerHTML = `${REGION_FLAGS[code]} ${labels[code]} <small>${counts[code]}</small>`;
+      if (!code) {
+        btn.hidden = false;
+        btn.innerHTML = `${labels.all} <small>${totalReg}</small>`;
+      } else {
+        btn.hidden = counts[code] === 0 && activeRegion !== code;
+        btn.innerHTML = `<span class="region-code" dir="ltr">${code}</span> ${labels[code] || code} <small>${counts[code]}</small>`;
+      }
     }
   }
-  const preferred = LANG_PREFERRED_REGIONS[lang] || [];
   for (const entry of entries) {
     const r = (entry.dataset.region || '').toUpperCase();
     const row = entry.parentElement;
@@ -1102,7 +1265,25 @@ function syncRegionUI() {
   }
 }
 
-const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
+const view = directoryView(document.querySelector('nav'),'webApps.view.','category',{
+  shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
+  regionalSummary: (n, c, code) => {
+    const fi = FEATURED_I18N[code] || FEATURED_I18N.en;
+    return fi.regionalSummary.replace('{n}', n).replace('{c}', c);
+  },
+  regionHeading: (regionCode, code) => {
+    const labels = REGION_NAMES[code] || REGION_NAMES.en;
+    return `${regionCode} · ${labels[regionCode] || regionCode}`;
+  },
+  onModeChange: () => syncFeaturedVisibility()
+});
+
+function syncFeaturedVisibility() {
+  const browsingDefault = view.getMode() === 'category' && !query.value.trim() &&
+    activeTags.size === 0 && !activeRegion && activeDevice === 'all' && !hideBeta;
+  featuredSection.hidden = !browsingDefault || featuredCards.length === 0;
+}
+
 view.setItems(entries.map((entry,i) => {
   const row = document.createElement('div');
   row.className = 'listing';
@@ -1115,18 +1296,20 @@ view.setItems(entries.map((entry,i) => {
   const region = (entry.dataset.region || '').toUpperCase();
   const device = deviceOf(id);
   const tags = entryTags.get(entry) || [];
+  const beta = isBetaEntry(entry);
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry,copyButton(entry));
-  return {row,star,id,region,device,tags,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
+  return {row,star,id,region,device,tags,beta,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
+  if (hideBeta && item.beta) return false;
   if (activeRegion && item.region !== activeRegion) return false;
   if (!deviceMatches(item.device)) return false;
   for (const t of activeTags) if (!item.tags.includes(t)) return false;
   const lang = document.documentElement.lang || 'en';
   const tNames = TAG_NAMES[lang] || TAG_NAMES.en;
   const tagWords = item.tags.map(t => t + ' ' + (tNames[t] || '') + ' ' + (TAG_NAMES.en[t] || '')).join(' ');
-  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, tagWords, BETA_SLUGS.has(item.id) ? 'beta' : '', group, searchTerms[item.id],
+  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, tagWords, item.beta ? 'beta' : '', group, searchTerms[item.id],
     item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
     item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
@@ -1147,8 +1330,10 @@ window.addEventListener('hashchange', () => {
 function filter() {
   const total = view.filter();
   el('total').textContent = total;
+  exploreCount.textContent = String(total);
   el('empty').hidden = !!total;
   el('reset').hidden = !query.value;
+  syncFeaturedVisibility();
 }
 query.oninput = filter;
 el('reset').onclick = () => { query.value=''; filter(); query.focus(); };
@@ -1157,6 +1342,7 @@ window.addEventListener('pageshow',filter);
 function translate() {
   const code = choice || detectLanguage(navigator.languages, navigator.language);
   const t = messages[code];
+  const fi = FEATURED_I18N[code] || FEATURED_I18N.en;
   document.documentElement.lang = code;
   updateInstallName(code);
   document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
@@ -1181,6 +1367,11 @@ function translate() {
       }
     }
   }
+  featuredTitle.textContent = fi.title;
+  featuredJump.textContent = fi.jump.replace('{n}', entries.length) + ' ↓';
+  exploreTitle.textContent = fi.explore;
+  hideBetaBtn.textContent = fi.hideBeta;
+  for (const [key, labelEl] of featuredLaneHeadings) labelEl.textContent = fi.lanes[key] || key;
   for (const entry of entries) {
     const button=entry.parentNode.querySelector('.copy');
     button.title=t.copyLink;
@@ -1199,8 +1390,7 @@ function translate() {
       }
       badge.textContent = region;
     }
-    const slug = new URL(entry.href).pathname.split('/')[1];
-    if (BETA_SLUGS.has(slug)) {
+    if (isBetaEntry(entry)) {
       const strong = entry.querySelector('strong');
       let beta = strong.querySelector('.beta-badge');
       if (!beta) {
@@ -1211,6 +1401,7 @@ function translate() {
       }
       beta.textContent = 'Beta';
     }
+    const slug = new URL(entry.href).pathname.split('/')[1];
     const nameWrap = entry.querySelector('.name');
     const tags = entryTags.get(entry) || [];
     if (nameWrap && tags.length) {
@@ -1238,6 +1429,13 @@ function translate() {
         chips.append(dChip);
       }
     }
+  }
+  for (const item of featuredCards) {
+    const titleKey = item.origin.querySelector('strong')?.dataset.text;
+    const sumKey = item.origin.querySelector('small')?.dataset.text;
+    item.strong.textContent = (titleKey && t[titleKey]) || item.origin.querySelector('strong')?.textContent || item.slug;
+    item.small.textContent = (sumKey && t[sumKey]) || item.origin.querySelector('small')?.textContent || '';
+    item.card.setAttribute('href', directoryURL(item.origin.href, code));
   }
   syncDeviceUI();
   syncRegionUI();

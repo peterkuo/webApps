@@ -281,6 +281,59 @@ dialog .info{margin-bottom:8px}
 .listing.region-deprioritized{opacity:.88}
 
 .beta-badge{display:inline-block;margin-inline-start:6px;padding:1px 6px;border-radius:999px;font-size:.68em;font-weight:600;letter-spacing:.03em;vertical-align:middle;background:#f4efe6;color:#7a5a26;border:1px solid #e1d4be}
+
+/* Performance for 580+ listings while keeping native Ctrl+F and offline support */
+.listing{content-visibility:auto;contain-intrinsic-size:auto 92px}
+
+/* Featured Official Showcase (30 curated stable apps) */
+.featured-section{margin:4px 0 22px;padding:16px 18px 18px;border-radius:18px;background:#fafcfa;border:1px solid var(--line)}
+.featured-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.featured-title-wrap,.explore-title-wrap{display:flex;align-items:center;gap:8px;min-width:0}
+.featured-head h2,.explore-bar h2{font-size:clamp(17px,2.2vw,20px);font-weight:750;color:#14362c;letter-spacing:-.015em;line-height:1.3}
+.featured-count,.explore-count{border-radius:999px;padding:2px 9px;font-size:12.5px;font-weight:700;color:var(--green);background:#dceee4;font-variant-numeric:tabular-nums;white-space:nowrap}
+.featured-jump{min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid #c7ddd1;background:#fff;color:var(--green);font-size:13px;font-weight:600;white-space:nowrap}
+.featured-jump:hover{background:#edf6f1;border-color:var(--green)}
+.featured-lane{margin-top:14px}
+.featured-lane:first-of-type{margin-top:0}
+.featured-lane-title{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:13.5px;font-weight:700;color:#3d5c50;letter-spacing:.01em}
+.featured-lane-title small{font-size:12px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.featured-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:start;gap:4px 10px;padding:12px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;min-width:0;transition:border-color .15s,background-color .15s}
+.featured-card .tile{grid-row:1/3;grid-column:1;width:38px;height:38px;border-radius:11px;padding:8px;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none;align-self:center}
+.featured-card .featured-body{grid-column:2;grid-row:1/3;display:grid;gap:3px;min-width:0}
+.featured-card strong{font-size:min(var(--name-size),17px);line-height:1.3;color:#14362c;overflow-wrap:anywhere}
+.featured-card small{font-size:min(var(--detail-size),13px);line-height:1.42;color:#4a6158;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.featured-card code{grid-column:3;grid-row:2;font:500 11.5px/1.2 ui-monospace,Consolas,monospace;color:#6c8279;align-self:end;justify-self:end}
+.featured-card .arrow{grid-column:3;grid-row:1;width:15px;height:15px;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;justify-self:end;opacity:.75}
+.featured-card:active{background:#f2faf6}
+@media(hover:hover){.featured-card:hover{border-color:#7fa898;background:#f2faf6}.featured-card:hover .arrow{opacity:1}}
+
+/* Explore all bar & Stable-only toggle */
+.explore-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:6px 0 10px;padding:2px 2px 0;scroll-margin-top:16px}
+.stable-toggle{min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid #c7ddd1;background:#fff;color:#27443b;font-size:13px;font-weight:600;white-space:nowrap}
+.stable-toggle:hover{border-color:var(--green);color:var(--green)}
+.stable-toggle[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+
+/* Region code chip & collapsible bottom regional drawer */
+.region-code{font:700 11px/1 ui-monospace,Consolas,monospace;letter-spacing:.04em;opacity:.85}
+.regional-drawer{grid-column:1/-1;margin-top:14px}
+.regional-toggle{width:100%;justify-content:flex-start;gap:10px;min-height:48px;padding:10px 14px;border-radius:14px;background:#eef4f0;border:1px solid #cfe0d6;color:#1b4d3e;font-size:15px;font-weight:700;text-align:start}
+.regional-toggle:hover{background:#e4efe9;border-color:var(--green)}
+.regional-chevron{display:inline-block;transition:transform .16s;font-size:14px;line-height:1}
+.regional-toggle[aria-expanded="true"] .regional-chevron{transform:rotate(90deg)}
+.regional-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 14px;padding-top:10px}
+@media(min-width:900px){.regional-panel{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+@media(max-width:899px){
+  .featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .featured-section{padding:12px 12px 14px;margin-bottom:16px}
+  .featured-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+  .featured-card{flex:0 0 min(76vw,258px);scroll-snap-align:start}
+  .tag-bar{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .tag-bar::-webkit-scrollbar{display:none}
+}
 </style>
 </head>
 <body>
@@ -923,7 +976,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/spot-report/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app86">Spot Report</strong><small data-text="summary86">Spot Report — snap a photo, mark issues with pen, arrow, text or mosaic, stamp time and location, and send fast.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app86">Spot Report</strong><small data-text="summary86">Spot Report — snap a photo, mark issues with pen, arrow, text or mosaic, stamp time and location, and send fast.</small></span>
         <time hidden data-created="2026-12-25T07:02:51.000Z" datetime="2026-12-25T07:02:51.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -937,42 +990,42 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/align-dial/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app88">Align Dial</strong><small data-text="summary88">Align Dial — precision daily visual alignment test with a damped camera-lens dial. Calibrate center, horizon, spacing, kerning, and balance.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app88">Align Dial</strong><small data-text="summary88">Align Dial — precision daily visual alignment test with a damped camera-lens dial. Calibrate center, horizon, spacing, kerning, and balance.</small></span>
         <time hidden data-created="2026-12-25T07:57:30.000Z" datetime="2026-12-25T07:57:30.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/desk-stand/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app89">Desk Stand</strong><small data-text="summary89">Minimalist A4 foldable tent-card generator for temporary parking phone signs and guest Wi-Fi QR codes. 100% local, zero watermark.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app89">Desk Stand</strong><small data-text="summary89">Minimalist A4 foldable tent-card generator for temporary parking phone signs and guest Wi-Fi QR codes. 100% local, zero watermark.</small></span>
         <time hidden data-created="2026-12-25T07:56:27.000Z" datetime="2026-12-25T07:56:27.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/dot-year/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app90">Dot Year</strong><small data-text="summary90">Dot Year — a calm, 100% offline 365-day dot matrix journal. Tap once a day in 3 seconds, keep your notes private on-device, back up as JSON, and export an annual PNG poster.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app90">Dot Year</strong><small data-text="summary90">Dot Year — a calm, 100% offline 365-day dot matrix journal. Tap once a day in 3 seconds, keep your notes private on-device, back up as JSON, and export an annual PNG poster.</small></span>
         <time hidden data-created="2026-12-25T08:29:53.000Z" datetime="2026-12-25T08:29:53.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/brain-pulse/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app91">Brain Pulse</strong><small data-text="summary91">Brain Pulse — a quiet 60-second daily focus + alertness check combining Chimp memory, reaction speed, and arrow inhibition. Runs offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app91">Brain Pulse</strong><small data-text="summary91">Brain Pulse — a quiet 60-second daily focus + alertness check combining Chimp memory, reaction speed, and arrow inhibition. Runs offline.</small></span>
         <time hidden data-created="2026-12-25T08:31:29.000Z" datetime="2026-12-25T08:31:29.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/wash-label/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app92">Can I Dry It?</strong><small data-text="summary92">這件能烘嗎？— 衣服洗標符號極速翻譯與防烘壞提醒圖卡生成器。零相機辨識、100% 本機離線使用。Can I Dry It? Instant laundry care tag translator and 1080px reminder card generator.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app92">Can I Dry It?</strong><small data-text="summary92">這件能烘嗎？— 衣服洗標符號極速翻譯與防烘壞提醒圖卡生成器。零相機辨識、100% 本機離線使用。Can I Dry It? Instant laundry care tag translator and 1080px reminder card generator.</small></span>
         <time hidden data-created="2026-12-25T08:34:33.000Z" datetime="2026-12-25T08:34:33.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/tilt-charades/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app93">Tilt Charades</strong><small data-text="summary93">Tilt Charades — offline forehead tilt guessing game with 180+ prompts, 4 acting modes, custom decks, and dual-zone touch fallback.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app93">Tilt Charades</strong><small data-text="summary93">Tilt Charades — offline forehead tilt guessing game with 180+ prompts, 4 acting modes, custom decks, and dual-zone touch fallback.</small></span>
         <time hidden data-created="2026-12-25T08:33:02.000Z" datetime="2026-12-25T08:33:02.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -993,56 +1046,56 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/life-dial/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app96">Life Dial</strong><small data-text="summary96">Pass-and-play blind estimation ratchet dial trivia game. 2–8 players, 88 timeless real-world specs, WebAudio mechanical ticks, custom question paste, offline-ready.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app96">Life Dial</strong><small data-text="summary96">Pass-and-play blind estimation ratchet dial trivia game. 2–8 players, 88 timeless real-world specs, WebAudio mechanical ticks, custom question paste, offline-ready.</small></span>
         <time hidden data-created="2026-12-25T08:36:26.000Z" datetime="2026-12-25T08:36:26.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/make-ten/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app97">Make 10 Grid</strong><small data-text="summary97">Make 10 Grid (湊十消除) — Minimalist offline number grid puzzle. Drag a rectangle or chain adjacent digits summing to 10. Daily seed, 120s timed PB curve, and endless zen mode.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app97">Make 10 Grid</strong><small data-text="summary97">Make 10 Grid (湊十消除) — Minimalist offline number grid puzzle. Drag a rectangle or chain adjacent digits summing to 10. Daily seed, 120s timed PB curve, and endless zen mode.</small></span>
         <time hidden data-created="2026-12-25T08:38:54.000Z" datetime="2026-12-25T08:38:54.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/block-zen/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app98">Block Zen</strong><small data-text="summary98">Block Zen — a calm offline 9×9 wooden block puzzle with daily seeds, combo clears, and auto-save.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app98">Block Zen</strong><small data-text="summary98">Block Zen — a calm offline 9×9 wooden block puzzle with daily seeds, combo clears, and auto-save.</small></span>
         <time hidden data-created="2026-12-25T08:40:38.000Z" datetime="2026-12-25T08:40:38.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/one-stroke/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app99">One-Stroke Path</strong><small data-text="summary99">A calm ink-on-paper grid puzzle. Fill every open tile in a single continuous stroke without lifting or repeating.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app99">One-Stroke Path</strong><small data-text="summary99">A calm ink-on-paper grid puzzle. Fill every open tile in a single continuous stroke without lifting or repeating.</small></span>
         <time hidden data-created="2026-12-25T09:15:13.000Z" datetime="2026-12-25T09:15:13.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/ray-mirror/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app100">Ray Mirror</strong><small data-text="summary100">Ray Mirror — a quiet architectural optical puzzle. Rotate 45° mirrors to guide soft warm light to its receivers. Daily 3 + Endless, offline-ready.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app100">Ray Mirror</strong><small data-text="summary100">Ray Mirror — a quiet architectural optical puzzle. Rotate 45° mirrors to guide soft warm light to its receivers. Daily 3 + Endless, offline-ready.</small></span>
         <time hidden data-created="2026-12-25T09:18:24.000Z" datetime="2026-12-25T09:18:24.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/high-low-stage/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app101">High-Low Stage</strong><small data-text="summary101">High-Low Stage — zero-phone stage card game for crowd elimination and double-or-nothing prize ladders. Pure static offline tool.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app101">High-Low Stage</strong><small data-text="summary101">High-Low Stage — zero-phone stage card game for crowd elimination and double-or-nothing prize ladders. Pure static offline tool.</small></span>
         <time hidden data-created="2026-12-25T09:15:51.000Z" datetime="2026-12-25T09:15:51.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/table-mines/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app102">Table Mines</strong><small data-text="summary102">Minimal tabletop flip-tile mine game for one phone laid flat. 3-second setup, blame cards, shield saves, radar scan, tension heartbeat, offline-ready.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app102">Table Mines</strong><small data-text="summary102">Minimal tabletop flip-tile mine game for one phone laid flat. 3-second setup, blame cards, shield saves, radar scan, tension heartbeat, offline-ready.</small></span>
         <time hidden data-created="2026-12-25T09:17:19.000Z" datetime="2026-12-25T09:17:19.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/sand-sort/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app103">Sand Sort</strong><small data-text="summary103">Sand Sort — a calm, ad-free frosted glass mineral layer sorting puzzle with 6–8 tubes, unlimited undo, and daily seeded levels.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app103">Sand Sort</strong><small data-text="summary103">Sand Sort — a calm, ad-free frosted glass mineral layer sorting puzzle with 6–8 tubes, unlimited undo, and daily seeded levels.</small></span>
         <time hidden data-created="2026-12-25T09:18:06.000Z" datetime="2026-12-25T09:18:06.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1056,35 +1109,35 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/blackbox-bomb/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app105">Blackbox Bomb</strong><small data-text="summary105">Blackbox Bomb — offline pass-the-phone party game with a hidden fuse, escalating heartbeat ticks, 140+ prompts per language, and custom decks.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app105">Blackbox Bomb</strong><small data-text="summary105">Blackbox Bomb — offline pass-the-phone party game with a hidden fuse, escalating heartbeat ticks, 140+ prompts per language, and custom decks.</small></span>
         <time hidden data-created="2026-12-25T09:21:54.000Z" datetime="2026-12-25T09:21:54.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/schulte-chain/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app106">Schulte Chain</strong><small data-text="summary106">Schulte Chain — a minimalist offline Schulte table and 60-second endless number chain trainer with millisecond precision and PB history curve.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app106">Schulte Chain</strong><small data-text="summary106">Schulte Chain — a minimalist offline Schulte table and 60-second endless number chain trainer with millisecond precision and PB history curve.</small></span>
         <time hidden data-created="2026-12-25T09:22:47.000Z" datetime="2026-12-25T09:22:47.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/blind-tempo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app107">Blind Tempo</strong><small data-text="summary107">Blind Tempo — Offline blind-timing and silent-rhythm party instrument with thermal-tape millisecond error plots. Zero ads, zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app107">Blind Tempo</strong><small data-text="summary107">Blind Tempo — Offline blind-timing and silent-rhythm party instrument with thermal-tape millisecond error plots. Zero ads, zero uploads.</small></span>
         <time hidden data-created="2026-12-25T09:22:56.000Z" datetime="2026-12-25T09:22:56.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/labor-receipt/" data-region="TW">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app108">Labor Receipt</strong><small data-text="summary108">零上傳勞報單 — 台灣個人接案、講師、臨時工專用 100% 本機零上傳勞務報酬單生成器。自動試算二代健保 2.11% 與預扣所得稅，支援防盜浮水印證件合成、手寫簽名板與 A4 PNG／PDF 匯出。</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app108">Labor Receipt</strong><small data-text="summary108">零上傳勞報單 — 台灣個人接案、講師、臨時工專用 100% 本機零上傳勞務報酬單生成器。自動試算二代健保 2.11% 與預扣所得稅，支援防盜浮水印證件合成、手寫簽名板與 A4 PNG／PDF 匯出。</small></span>
         <time hidden data-created="2026-12-25T09:26:26.000Z" datetime="2026-12-25T09:26:26.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/secret-scale/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app109">Secret Scale</strong><small data-text="summary109">Secret Scale — offline 1–100 cooperative bluff-and-order party game for one phone. 90 curated prompts, hold to peek, release to hide, sequential reveal with WebAudio tones, and shareable result card.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app109">Secret Scale</strong><small data-text="summary109">Secret Scale — offline 1–100 cooperative bluff-and-order party game for one phone. 90 curated prompts, hold to peek, release to hide, sequential reveal with WebAudio tones, and shareable result card.</small></span>
         <time hidden data-created="2026-12-25T09:56:00.000Z" datetime="2026-12-25T09:56:00.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1098,91 +1151,91 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/blind-arrow/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app111">Blind Arrow</strong><small data-text="summary111">Blind Arrow — Set your phone flat at the center of the table, swipe blindly from the hub to point, release to vanish, then reveal clustered arrows and mirror shield ricochets. 100% offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app111">Blind Arrow</strong><small data-text="summary111">Blind Arrow — Set your phone flat at the center of the table, swipe blindly from the hub to point, release to vanish, then reveal clustered arrows and mirror shield ricochets. 100% offline.</small></span>
         <time hidden data-created="2026-12-25T09:59:33.000Z" datetime="2026-12-25T09:59:33.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/stand-up-crowd/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app112">Stand Up Crowd</strong><small data-text="summary112">Stand Up Crowd — zero-network, projector-ready oversized cue cards for 5-minute crowd icebreakers with 112+ zero-awkwardness prompts.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app112">Stand Up Crowd</strong><small data-text="summary112">Stand Up Crowd — zero-network, projector-ready oversized cue cards for 5-minute crowd icebreakers with 112+ zero-awkwardness prompts.</small></span>
         <time hidden data-created="2026-12-25T10:01:37.000Z" datetime="2026-12-25T10:01:37.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/still-here/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app113">Still Here?</strong><small data-text="summary113">哪張還在？— 二手商品、韓星小卡、盲盒出清的一鍵標記圖與清單生成器。100% 本機處理、零上傳、可離線使用。</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app113">Still Here?</strong><small data-text="summary113">哪張還在？— 二手商品、韓星小卡、盲盒出清的一鍵標記圖與清單生成器。100% 本機處理、零上傳、可離線使用。</small></span>
         <time hidden data-created="2026-12-25T08:38:46.000Z" datetime="2026-12-25T08:38:46.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/stage-buzzer/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app114">Stage Buzzer</strong><small data-text="summary114">Stage Buzzer — zero-ad offline quiz buzzer console with 2–4 team lockout, Stroop color-word challenge, and pure WebAudio stage soundboard.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app114">Stage Buzzer</strong><small data-text="summary114">Stage Buzzer — zero-ad offline quiz buzzer console with 2–4 team lockout, Stroop color-word challenge, and pure WebAudio stage soundboard.</small></span>
         <time hidden data-created="2026-12-25T07:51:09.000Z" datetime="2026-12-25T07:51:09.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/list-match/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app115">List Match</strong><small data-text="summary115">名單對帳器 (List Match) — 純本機、零上傳的兩份名單自動清洗與對帳工具，專治台灣團購主、福委、總務與班長的接龍／匯款對帳痛點。</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app115">List Match</strong><small data-text="summary115">名單對帳器 (List Match) — 純本機、零上傳的兩份名單自動清洗與對帳工具，專治台灣團購主、福委、總務與班長的接龍／匯款對帳痛點。</small></span>
         <time hidden data-created="2026-12-25T08:37:30.000Z" datetime="2026-12-25T08:37:30.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/cart-split/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app116">Cart Split</strong><small data-text="summary116">拆單算券機 — 網購大檔多張滿額折價券與免運門檻最佳拆單組合計算器，純前端離線零上傳。Cart Split optimizer for coupon thresholds and free shipping.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app116">Cart Split</strong><small data-text="summary116">拆單算券機 — 網購大檔多張滿額折價券與免運門檻最佳拆單組合計算器，純前端離線零上傳。Cart Split optimizer for coupon thresholds and free shipping.</small></span>
         <time hidden data-created="2026-12-25T07:44:54.000Z" datetime="2026-12-25T07:44:54.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/world-words/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app117">World Words</strong><small data-text="summary117">Quiet, untranslatable words from around the world — one paper card at a time. Works offline with zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app117">World Words</strong><small data-text="summary117">Quiet, untranslatable words from around the world — one paper card at a time. Works offline with zero uploads.</small></span>
         <time hidden data-created="2026-12-25T14:38:46.000Z" datetime="2026-12-25T14:38:46.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/net-fold/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app118">Net Fold Workshop</strong><small data-text="summary118">Explore all 11 valid cube nets, 4 overlap traps, cuboid + triangular prism with live 2D-to-3D folding, opposite-face coloring, and instant offline A4 printable PDF export.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app118">Net Fold Workshop</strong><small data-text="summary118">Explore all 11 valid cube nets, 4 overlap traps, cuboid + triangular prism with live 2D-to-3D folding, opposite-face coloring, and instant offline A4 printable PDF export.</small></span>
         <time hidden data-created="2026-12-25T10:40:10.000Z" datetime="2026-12-25T10:40:10.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/pocket-radio/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app119">Pocket Radio</strong><small data-text="summary119">Pocket Radio — a minimal vintage FM radio. Turn the dial through analog static to tune a warm chord and reveal a note hidden in the URL hash.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app119">Pocket Radio</strong><small data-text="summary119">Pocket Radio — a minimal vintage FM radio. Turn the dial through analog static to tune a warm chord and reveal a note hidden in the URL hash.</small></span>
         <time hidden data-created="2026-12-25T10:40:00.000Z" datetime="2026-12-25T10:40:00.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/dictation-box/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app120">Dictation Box</strong><small data-text="summary120">Dictation Box — offline bilingual dictation prompter for Chinese and English spelling tests with slow double reading, Tianzige grids, mistake notebook and link sharing.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app120">Dictation Box</strong><small data-text="summary120">Dictation Box — offline bilingual dictation prompter for Chinese and English spelling tests with slow double reading, Tianzige grids, mistake notebook and link sharing.</small></span>
         <time hidden data-created="2026-12-25T10:45:23.000Z" datetime="2026-12-25T10:45:23.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/screen-ruler/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app121">Screen Ruler</strong><small data-text="summary121">Precision on-screen ruler and real-size gauge for cm/mm, 1/16 inch fractions, ring sizes, M2–M10 screws and thread pitch, common batteries, and watch diameters. Calibrate with a standard card. Offline, zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app121">Screen Ruler</strong><small data-text="summary121">Precision on-screen ruler and real-size gauge for cm/mm, 1/16 inch fractions, ring sizes, M2–M10 screws and thread pitch, common batteries, and watch diameters. Calibrate with a standard card. Offline, zero uploads.</small></span>
         <time hidden data-created="2026-12-25T07:24:32.000Z" datetime="2026-12-25T07:24:32.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/pixel-peel/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app122">Pixel Peel</strong><small data-text="summary122">像素剝離（Pixel Peel）— 投影大螢幕與聚會專用色塊漸顯猜詞大戰，100% 離線零廣告，支援自訂內部梗題庫、懸疑加速節拍與隊伍搶答計分。</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app122">Pixel Peel</strong><small data-text="summary122">像素剝離（Pixel Peel）— 投影大螢幕與聚會專用色塊漸顯猜詞大戰，100% 離線零廣告，支援自訂內部梗題庫、懸疑加速節拍與隊伍搶答計分。</small></span>
         <time hidden data-created="2026-12-25T10:46:02.000Z" datetime="2026-12-25T10:46:02.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/letter-shards/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app123">Letter Shards</strong><small data-text="summary123">Attested excerpts from historical private letters and classical Chinese chidu — one laid-paper card at a time. Works offline with zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app123">Letter Shards</strong><small data-text="summary123">Attested excerpts from historical private letters and classical Chinese chidu — one laid-paper card at a time. Works offline with zero uploads.</small></span>
         <time hidden data-created="2026-12-25T15:37:36.000Z" datetime="2026-12-25T15:37:36.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1196,14 +1249,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/flip-score/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app125">Flip Score</strong><small data-text="summary125">Flip Score — a tactile split-flap offline scoreboard for badminton, table tennis, volleyball, and basketball.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app125">Flip Score</strong><small data-text="summary125">Flip Score — a tactile split-flap offline scoreboard for badminton, table tennis, volleyball, and basketball.</small></span>
         <time hidden data-created="2026-12-25T07:22:30.000Z" datetime="2026-12-25T07:22:30.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/atelier-notes/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app126">Atelier Notes</strong><small data-text="summary126">1,000 verified studio notes, letters, and working reflections from painters, photographers, architects, musicians, filmmakers, writers, designers, and craftspeople on one quiet sketchbook card. Offline-ready with zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app126">Atelier Notes</strong><small data-text="summary126">1,000 verified studio notes, letters, and working reflections from painters, photographers, architects, musicians, filmmakers, writers, designers, and craftspeople on one quiet sketchbook card. Offline-ready with zero uploads.</small></span>
         <time hidden data-created="2026-12-25T16:27:40.000Z" datetime="2026-12-25T16:27:40.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1217,7 +1270,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/time-dial/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app128">Time Dial</strong><small data-text="summary128">Time Dial — an interactive gear-coupled analog clock and 60-base elapsed time bar for learning to tell time offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app128">Time Dial</strong><small data-text="summary128">Time Dial — an interactive gear-coupled analog clock and 60-base elapsed time bar for learning to tell time offline.</small></span>
         <time hidden data-created="2026-12-25T10:21:43.000Z" datetime="2026-12-25T10:21:43.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1231,14 +1284,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/angle-bench/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app130">Angle Bench</strong><small data-text="summary130">Angle Bench — a translucent acrylic protractor for measuring, drawing, and sharing angles offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app130">Angle Bench</strong><small data-text="summary130">Angle Bench — a translucent acrylic protractor for measuring, drawing, and sharing angles offline.</small></span>
         <time hidden data-created="2026-12-25T10:46:42.000Z" datetime="2026-12-25T10:46:42.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/warm-cup/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app131">Warm Cup</strong><small data-text="summary131">Warm Cup — send a quiet warm cup and a short note inside a private URL link. Hold for 2.5 seconds to feel the warmth and reveal the message.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app131">Warm Cup</strong><small data-text="summary131">Warm Cup — send a quiet warm cup and a short note inside a private URL link. Hold for 2.5 seconds to feel the warmth and reveal the message.</small></span>
         <time hidden data-created="2026-12-25T11:39:25.000Z" datetime="2026-12-25T11:39:25.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1252,21 +1305,21 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/offline-answering/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app133">Offline Answering</strong><small data-text="summary133">Offline Answering — a quiet, zero-retention answering machine that runs 100% locally in your browser. Dial a number in your heart, type or watch a live mic waveform without recording, and hang up to erase everything.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app133">Offline Answering</strong><small data-text="summary133">Offline Answering — a quiet, zero-retention answering machine that runs 100% locally in your browser. Dial a number in your heart, type or watch a live mic waveform without recording, and hang up to erase everything.</small></span>
         <time hidden data-created="2026-12-25T11:41:12.000Z" datetime="2026-12-25T11:41:12.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/prism-letter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app134">Prism Letter</strong><small data-text="summary134">A quiet optical stationery card: write 1–3 hidden lines into a URL hash and let the reader tilt or glide a soft prism beam across cotton paper to reveal them.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app134">Prism Letter</strong><small data-text="summary134">A quiet optical stationery card: write 1–3 hidden lines into a URL hash and let the reader tilt or glide a soft prism beam across cotton paper to reveal them.</small></span>
         <time hidden data-created="2026-12-25T11:42:47.000Z" datetime="2026-12-25T11:42:47.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/nature-heuristics/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app135">Nature Heuristics</strong><small data-text="summary135">Evolutionary biology, low-energy natural strategies, and complex systems laws on one minimal mineral-paper card. Offline-ready with zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app135">Nature Heuristics</strong><small data-text="summary135">Evolutionary biology, low-energy natural strategies, and complex systems laws on one minimal mineral-paper card. Offline-ready with zero uploads.</small></span>
         <time hidden data-created="2026-12-25T16:12:11.000Z" datetime="2026-12-25T16:12:11.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1280,91 +1333,91 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/balance-beam/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app137">Brass Balance</strong><small data-text="summary137">Brass Balance — a tactile offline brass-and-wood balance scale that builds algebraic equality intuition for learners aged 7–12.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app137">Brass Balance</strong><small data-text="summary137">Brass Balance — a tactile offline brass-and-wood balance scale that builds algebraic equality intuition for learners aged 7–12.</small></span>
         <time hidden data-created="2026-12-25T11:03:15.000Z" datetime="2026-12-25T11:03:15.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/daily-cut/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app138">Daily Cut</strong><small data-text="summary138">Daily Cut — slice a quiet geometric shape in one stroke and reveal the exact area split.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app138">Daily Cut</strong><small data-text="summary138">Daily Cut — slice a quiet geometric shape in one stroke and reveal the exact area split.</small></span>
         <time hidden data-created="2026-12-25T12:17:38.000Z" datetime="2026-12-25T12:17:38.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/off-duty-slip/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app139">Off-Duty Slip</strong><small data-text="summary139">A quiet vintage thermal receipt printer for letting go of unfinished tasks or saving small everyday proofs. No streaks, zero uploads, works offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app139">Off-Duty Slip</strong><small data-text="summary139">A quiet vintage thermal receipt printer for letting go of unfinished tasks or saving small everyday proofs. No streaks, zero uploads, works offline.</small></span>
         <time hidden data-created="2026-12-25T12:18:12.000Z" datetime="2026-12-25T12:18:12.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/chess-clock/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app140">Chess Clock</strong><small data-text="summary140">Chess Clock — a tactile tabletop mechanical chess clock with Fischer increment, Go byo-yomi, 180° face-to-face mode, synthesized click sound, and Wake Lock. Offline-ready, zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app140">Chess Clock</strong><small data-text="summary140">Chess Clock — a tactile tabletop mechanical chess clock with Fischer increment, Go byo-yomi, 180° face-to-face mode, synthesized click sound, and Wake Lock. Offline-ready, zero uploads.</small></span>
         <time hidden data-created="2026-12-25T07:23:36.000Z" datetime="2026-12-25T07:23:36.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/zh-convert/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app141">Chinese Converter</strong><small data-text="summary141">Chinese Converter — 100% offline Simplified and Traditional Chinese converter with Taiwan phrasing, one-to-many disambiguation, diff highlighting, and SRT subtitle support.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app141">Chinese Converter</strong><small data-text="summary141">Chinese Converter — 100% offline Simplified and Traditional Chinese converter with Taiwan phrasing, one-to-many disambiguation, diff highlighting, and SRT subtitle support.</small></span>
         <time hidden data-created="2026-12-25T12:25:21.000Z" datetime="2026-12-25T12:25:21.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/delay-mirror/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app142">Delay Mirror</strong><small data-text="summary142">Delay Mirror — a private, offline camera mirror with 3, 5, or 10 second delay, frame scrubbing, flip, and zoom. Zero uploads, stored only in memory.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app142">Delay Mirror</strong><small data-text="summary142">Delay Mirror — a private, offline camera mirror with 3, 5, or 10 second delay, frame scrubbing, flip, and zoom. Zero uploads, stored only in memory.</small></span>
         <time hidden data-created="2026-12-25T07:33:09.000Z" datetime="2026-12-25T07:33:09.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/emboss-label/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app143">Emboss Label</strong><small data-text="summary143">Classic rotary embossing vinyl label maker. Spin the wheel or type, press to emboss, cut, and export transparent PNG or A4 print sheets offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app143">Emboss Label</strong><small data-text="summary143">Classic rotary embossing vinyl label maker. Spin the wheel or type, press to emboss, cut, and export transparent PNG or A4 print sheets offline.</small></span>
         <time hidden data-created="2026-12-25T07:34:08.000Z" datetime="2026-12-25T07:34:08.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/voxel-view/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app144">Voxel View</strong><small data-text="summary144">5×5×5 wooden block projections</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app144">Voxel View</strong><small data-text="summary144">5×5×5 wooden block projections</small></span>
         <time hidden data-created="2026-12-25T10:54:44.000Z" datetime="2026-12-25T10:54:44.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/tone-wheel/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app145">Tone Wheel</strong><small data-text="summary145">Precision flywheel audio frequency tuner for room sweeps, headphone balance, speaker water eject, and tuning forks.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app145">Tone Wheel</strong><small data-text="summary145">Precision flywheel audio frequency tuner for room sweeps, headphone balance, speaker water eject, and tuning forks.</small></span>
         <time hidden data-created="2026-12-25T07:33:43.000Z" datetime="2026-12-25T07:33:43.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/teleprompter/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app146">Teleprompter</strong><small data-text="summary146">Teleprompter — a minimal, high-contrast offline teleprompter with smooth scrolling, eyeline focus guide, mirror flip, and remote/foot-pedal shortcuts. Scripts stay strictly local.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app146">Teleprompter</strong><small data-text="summary146">Teleprompter — a minimal, high-contrast offline teleprompter with smooth scrolling, eyeline focus guide, mirror flip, and remote/foot-pedal shortcuts. Scripts stay strictly local.</small></span>
         <time hidden data-created="2026-12-25T07:45:06.000Z" datetime="2026-12-25T07:45:06.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/pan-scale/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app147">Pan Scale</strong><small data-text="summary147">True-scale translucent baking pan and pizza area overlay converter. Drag or switch pan sizes to scale recipes instantly offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app147">Pan Scale</strong><small data-text="summary147">True-scale translucent baking pan and pizza area overlay converter. Drag or switch pan sizes to scale recipes instantly offline.</small></span>
         <time hidden data-created="2026-12-25T07:41:56.000Z" datetime="2026-12-25T07:41:56.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/volvelle/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app148">Volvelle</strong><small data-text="summary148">Volvelle — a tactile paper-and-brass rotary slide rule for offline travel FX, shoe + clothing sizes, temperature, and baking conversions.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app148">Volvelle</strong><small data-text="summary148">Volvelle — a tactile paper-and-brass rotary slide rule for offline travel FX, shoe + clothing sizes, temperature, and baking conversions.</small></span>
         <time hidden data-created="2026-12-25T07:43:10.000Z" datetime="2026-12-25T07:43:10.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/serendipity-log/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app149">Serendipity Log</strong><small data-text="summary149">1000 verified scientific accidents, cosmic origins, and quiet historical turning points — one archival index card at a time. Works offline with zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app149">Serendipity Log</strong><small data-text="summary149">1000 verified scientific accidents, cosmic origins, and quiet historical turning points — one archival index card at a time. Works offline with zero uploads.</small></span>
         <time hidden data-created="2026-12-25T15:33:54.000Z" datetime="2026-12-25T15:33:54.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1378,21 +1431,21 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/pocket-tape/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app151">Pocket Tape</strong><small data-text="summary151">Pocket Tape — a Braun-inspired offline cassette voice memo recorder with physical tape reels, timestamp marks, variable speed playback, and local WAV/WebM export. Zero upload.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app151">Pocket Tape</strong><small data-text="summary151">Pocket Tape — a Braun-inspired offline cassette voice memo recorder with physical tape reels, timestamp marks, variable speed playback, and local WAV/WebM export. Zero upload.</small></span>
         <time hidden data-created="2026-12-25T07:51:11.000Z" datetime="2026-12-25T07:51:11.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/swatch-fan/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app152">Swatch Fan</strong><small data-text="summary152">Tactile offline matte swatch fan with paper friction audio, WCAG contrast comparison, optional camera reference picker, and minimal PNG palette card export.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app152">Swatch Fan</strong><small data-text="summary152">Tactile offline matte swatch fan with paper friction audio, WCAG contrast comparison, optional camera reference picker, and minimal PNG palette card export.</small></span>
         <time hidden data-created="2026-12-25T07:54:46.000Z" datetime="2026-12-25T07:54:46.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/screen-check/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app153">Screen Check</strong><small data-text="summary153">Screen Check — a minimalist offline display inspection lightboard for dead pixels, backlight bleed, 256-step grayscale, checkerboard contrast, and geometry grid.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app153">Screen Check</strong><small data-text="summary153">Screen Check — a minimalist offline display inspection lightboard for dead pixels, backlight bleed, 256-step grayscale, checkerboard contrast, and geometry grid.</small></span>
         <time hidden data-created="2026-12-25T07:59:31.000Z" datetime="2026-12-25T07:59:31.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1406,14 +1459,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/iching-coins/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app155">I Ching Coins</strong><small data-text="summary155">Minimalist rice-paper three-coin hexagram caster. Classical Zhouyi text only, no interpretation. 100% offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app155">I Ching Coins</strong><small data-text="summary155">Minimalist rice-paper three-coin hexagram caster. Classical Zhouyi text only, no interpretation. 100% offline.</small></span>
         <time hidden data-created="2026-12-25T08:01:34.000Z" datetime="2026-12-25T08:01:34.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/sand-glass/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app156">Hourglass</strong><small data-text="summary156">A minimalist physical glass hourglass. Flip to restart, tilt to shift flow and sand slope, with subtle sand audio and zero countdown anxiety.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app156">Hourglass</strong><small data-text="summary156">A minimalist physical glass hourglass. Flip to restart, tilt to shift flow and sand slope, with subtle sand audio and zero countdown anxiety.</small></span>
         <time hidden data-created="2026-12-25T08:06:16.000Z" datetime="2026-12-25T08:06:16.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1434,21 +1487,21 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/breath-halo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app159">Breath Halo</strong><small data-text="summary159">Breath Halo — a minimalist geometric breathing pacer with matte concentric light halos, 4-7-8 sleep, box breathing, 5.5s resonance, custom rhythms, and gentle synthesized ambient cues. Offline and private.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app159">Breath Halo</strong><small data-text="summary159">Breath Halo — a minimalist geometric breathing pacer with matte concentric light halos, 4-7-8 sleep, box breathing, 5.5s resonance, custom rhythms, and gentle synthesized ambient cues. Offline and private.</small></span>
         <time hidden data-created="2026-12-25T08:11:24.000Z" datetime="2026-12-25T08:11:24.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/bingo-cage/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app160">Bingo Cage</strong><small data-text="summary160">Bingo Cage — an offline dual-mode brass rotary bingo cage and personal 5×5 bingo card with red ink stamps and automatic line detection.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app160">Bingo Cage</strong><small data-text="summary160">Bingo Cage — an offline dual-mode brass rotary bingo cage and personal 5×5 bingo card with red ink stamps and automatic line detection.</small></span>
         <time hidden data-created="2026-12-25T08:14:48.000Z" datetime="2026-12-25T08:14:48.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/mental-bullets/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app161">Mental Bullets</strong><small data-text="summary161">1,000 sharp cross-disciplinary mental models, system paradoxes, and cognitive biases — one crisp index card at a time. Works offline with zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app161">Mental Bullets</strong><small data-text="summary161">1,000 sharp cross-disciplinary mental models, system paradoxes, and cognitive biases — one crisp index card at a time. Works offline with zero uploads.</small></span>
         <time hidden data-created="2026-12-25T14:42:09.000Z" datetime="2026-12-25T14:42:09.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1462,14 +1515,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/pocket-kalimba/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app163">Pocket Kalimba</strong><small data-text="summary163">Pocket Kalimba — a walnut 17-key C-major thumb piano synthesized in real time with Web Audio. Multi-touch, glissando, numbered/letter labels, and 3 guided melodies. Fully offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app163">Pocket Kalimba</strong><small data-text="summary163">Pocket Kalimba — a walnut 17-key C-major thumb piano synthesized in real time with Web Audio. Multi-touch, glissando, numbered/letter labels, and 3 guided melodies. Fully offline.</small></span>
         <time hidden data-created="2026-12-25T08:21:03.000Z" datetime="2026-12-25T08:21:03.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/sand-frame/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app164">Sand Frame</strong><small data-text="summary164">Sand Frame — a calm offline liquid sand art frame. Flip to let fine bubbles cradle layered natural sands into a unique mountain landscape.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app164">Sand Frame</strong><small data-text="summary164">Sand Frame — a calm offline liquid sand art frame. Flip to let fine bubbles cradle layered natural sands into a unique mountain landscape.</small></span>
         <time hidden data-created="2026-12-25T08:25:00.000Z" datetime="2026-12-25T08:25:00.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1483,28 +1536,28 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/finish-together/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app166">Finish Together</strong><small data-text="summary166">Finish Together — backward kitchen timer that tells you when to start each dish so everything hits the table hot at once. Works offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app166">Finish Together</strong><small data-text="summary166">Finish Together — backward kitchen timer that tells you when to start each dish so everything hits the table hot at once. Works offline.</small></span>
         <time hidden data-created="2026-12-25T08:29:46.000Z" datetime="2026-12-25T08:29:46.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/face-to-face/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app167">Face to Face</strong><small data-text="summary167">Face to Face — an offline 180-degree dual-sided slate and bargaining calculator for restaurants, travel, and across-the-table chats.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app167">Face to Face</strong><small data-text="summary167">Face to Face — an offline 180-degree dual-sided slate and bargaining calculator for restaurants, travel, and across-the-table chats.</small></span>
         <time hidden data-created="2026-12-25T08:35:18.000Z" datetime="2026-12-25T08:35:18.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry forest" href="https://peterkuo.github.io/screw-mat/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app168">Screw Mat</strong><small data-text="summary168">Screw Mat — an offline magnetic screw memory mat with photo plate storage and LIFO reverse reassembly guidance. 100% local, zero upload.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app168">Screw Mat</strong><small data-text="summary168">Screw Mat — an offline magnetic screw memory mat with photo plate storage and LIFO reverse reassembly guidance. 100% local, zero upload.</small></span>
         <time hidden data-created="2026-12-25T08:36:31.000Z" datetime="2026-12-25T08:36:31.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/change-tray/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app169">Change Tray</strong><small data-text="summary169">Change Tray — an offline dark-leather cash tray for market stalls. Enter the total, tap bills and coins received, and see exact visual change at a glance.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app169">Change Tray</strong><small data-text="summary169">Change Tray — an offline dark-leather cash tray for market stalls. Enter the total, tap bills and coins received, and see exact visual change at a glance.</small></span>
         <time hidden data-created="2026-12-25T08:40:41.000Z" datetime="2026-12-25T08:40:41.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1518,14 +1571,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/one-verse/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app171">One Verse</strong><small data-text="summary171">1060 public-domain slices of Tang poetry, Song ci, Yuan qu, Shijing, Chuci, Han-Wei-Six Dynasties verse, Zhuangzi, Shishuo Xinyu, classical haiku, and waka on a warm xuan-paper card. Zero commentary, offline-ready, zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app171">One Verse</strong><small data-text="summary171">1060 public-domain slices of Tang poetry, Song ci, Yuan qu, Shijing, Chuci, Han-Wei-Six Dynasties verse, Zhuangzi, Shishuo Xinyu, classical haiku, and waka on a warm xuan-paper card. Zero commentary, offline-ready, zero uploads.</small></span>
         <time hidden data-created="2026-12-25T14:59:28.000Z" datetime="2026-12-25T14:59:28.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/lock-check/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app172">Lock Check</strong><small data-text="summary172">Lock Check — a tactile mechanical toggle switch board for peace of mind before leaving home. Crisp synthesized click, exact timestamp, daily auto-reset, 100% offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app172">Lock Check</strong><small data-text="summary172">Lock Check — a tactile mechanical toggle switch board for peace of mind before leaving home. Crisp synthesized click, exact timestamp, daily auto-reset, 100% offline.</small></span>
         <time hidden data-created="2026-12-25T08:47:06.000Z" datetime="2026-12-25T08:47:06.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1539,7 +1592,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/freeze-glass/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app174">Freeze Glass</strong><small data-text="summary174">Hold your camera near medicine bags, expiry dates, or tiny chip markings. Stay steady for half a second and Freeze Glass automatically picks the sharpest frame using Laplacian focus estimation, then lets you bring the screen back to a comfortable distance to pinch-zoom and read.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app174">Freeze Glass</strong><small data-text="summary174">Hold your camera near medicine bags, expiry dates, or tiny chip markings. Stay steady for half a second and Freeze Glass automatically picks the sharpest frame using Laplacian focus estimation, then lets you bring the screen back to a comfortable distance to pinch-zoom and read.</small></span>
         <time hidden data-created="2026-12-25T08:53:24.000Z" datetime="2026-12-25T08:53:24.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1574,7 +1627,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/camera-lucida/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app179">Camera Lucida</strong><small data-text="summary179">Camera Lucida — an offline digital tracing mirror overlaying photos and Sobel edge outlines onto your live rear camera or paper backdrop. Zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app179">Camera Lucida</strong><small data-text="summary179">Camera Lucida — an offline digital tracing mirror overlaying photos and Sobel edge outlines onto your live rear camera or paper backdrop. Zero uploads.</small></span>
         <time hidden data-created="2026-12-25T09:05:44.000Z" datetime="2026-12-25T09:05:44.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1588,7 +1641,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/reframe-ask/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app181">Reframe Ask</strong><small data-text="summary181">No answers, no lectures — 1,000 sharp questions paired with psychology and decision frameworks on one quiet index card. Offline-ready with zero uploads.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app181">Reframe Ask</strong><small data-text="summary181">No answers, no lectures — 1,000 sharp questions paired with psychology and decision frameworks on one quiet index card. Offline-ready with zero uploads.</small></span>
         <time hidden data-created="2026-12-25T15:58:42.000Z" datetime="2026-12-25T15:58:42.000Z"></time>
         <code dir="ltr">v002</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1630,7 +1683,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/blind-ten/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app187">Blind Ten</strong><small data-text="summary187">Blind Ten — Hear 4 tempo beats, watch the clock fade to black at 2s, and stop at exactly 10.000s. Share your ghost bar via URL to challenge friends.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app187">Blind Ten</strong><small data-text="summary187">Blind Ten — Hear 4 tempo beats, watch the clock fade to black at 2s, and stop at exactly 10.000s. Share your ghost bar via URL to challenge friends.</small></span>
         <time hidden data-created="2026-12-25T17:08:01.000Z" datetime="2026-12-25T17:08:01.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1658,7 +1711,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/daifugo/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app191">Daifugo President</strong><small data-text="summary191">Daifugo President — 3–4 player climbing card game (Daifugo / President / Tycoon) with Revolution, 8-Cut, Spade-3 Return, Shibari suit lock, Class Exchange, Miyako-ochi, Lv.1–6 AI, Card Tracker, 10 puzzles, zero-trust Mental Poker P2P, and offline HTML.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app191">Daifugo President</strong><small data-text="summary191">Daifugo President — 3–4 player climbing card game (Daifugo / President / Tycoon) with Revolution, 8-Cut, Spade-3 Return, Shibari suit lock, Class Exchange, Miyako-ochi, Lv.1–6 AI, Card Tracker, 10 puzzles, zero-trust Mental Poker P2P, and offline HTML.</small></span>
         <time hidden data-created="2026-12-25T17:13:50.000Z" datetime="2026-12-25T17:13:50.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1721,7 +1774,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/handsfree-log/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app200">HandsfreeLog</strong><small data-text="summary200">HandsfreeLog — 100% local overhead auto-capture camera for counting cash, receipts, and handover items with zero button presses. Export timestamped contact sheets and original ZIP archives.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app200">HandsfreeLog</strong><small data-text="summary200">HandsfreeLog — 100% local overhead auto-capture camera for counting cash, receipts, and handover items with zero button presses. Export timestamped contact sheets and original ZIP archives.</small></span>
         <time hidden data-created="2026-12-25T18:03:01.000Z" datetime="2026-12-25T18:03:01.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1742,21 +1795,21 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/jp-rent-audit/" data-region="JP">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app203">Japan Rent Audit</strong><small data-text="summary203">Japan Rent Audit — offline-first itemized audit of Japanese rental move-in quotes and polite Japanese negotiation email generator.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app203">Japan Rent Audit</strong><small data-text="summary203">Japan Rent Audit — offline-first itemized audit of Japanese rental move-in quotes and polite Japanese negotiation email generator.</small></span>
         <time hidden data-created="2026-12-25T18:43:09.000Z" datetime="2026-12-25T18:43:09.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/jp-rirekisho/" data-region="JP">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app204">JIS Resume (Japan)</strong><small data-text="summary204">Offline zero-upload Japanese JIS A4/B5 resume builder with automatic Western-to-Wareki education timeline calculator, local 30x40mm photo cropper, and clean PDF print.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app204">JIS Resume (Japan)</strong><small data-text="summary204">Offline zero-upload Japanese JIS A4/B5 resume builder with automatic Western-to-Wareki education timeline calculator, local 30x40mm photo cropper, and clean PDF print.</small></span>
         <time hidden data-created="2026-12-25T18:44:36.000Z" datetime="2026-12-25T18:44:36.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/jp-taikyo-check/" data-region="JP">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app205">Japan Move-Out Check</strong><small data-text="summary205">Japan Move-Out Check (JP) — Offline calculator for fair tenant vs landlord repair split under MLIT 6-year depreciation guidelines.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app205">Japan Move-Out Check</strong><small data-text="summary205">Japan Move-Out Check (JP) — Offline calculator for fair tenant vs landlord repair split under MLIT 6-year depreciation guidelines.</small></span>
         <time hidden data-created="2026-12-25T18:46:05.000Z" datetime="2026-12-25T18:46:05.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1784,14 +1837,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/pitch-snipe/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app209">Pitch Snipe</strong><small data-text="summary209">Pitch Snipe — Hear a target tone, slide a continuous virtual guitar string to match it by ear, then hear the acoustic beat frequency vanish to 0 cents.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app209">Pitch Snipe</strong><small data-text="summary209">Pitch Snipe — Hear a target tone, slide a continuous virtual guitar string to match it by ear, then hear the acoustic beat frequency vanish to 0 cents.</small></span>
         <time hidden data-created="2026-12-25T18:51:58.000Z" datetime="2026-12-25T18:51:58.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/pocket-omr/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
-        <span class="name" data-version-file><strong data-text="app210">PocketOMR</strong><small data-text="summary210">Local AR answer-strip grader</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app210">PocketOMR</strong><small data-text="summary210">Local AR answer-strip grader</small></span>
         <time hidden data-created="2026-12-25T18:53:23.000Z" datetime="2026-12-25T18:53:23.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1805,7 +1858,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/beam-daily/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z M9 9h.1 M15 9h.1 M12 12h.1 M9 15h.1 M15 15h.1"/></svg>
-        <span class="name" data-version-file><strong data-text="app212">Beam Daily</strong><small data-text="summary212">Beam Daily — Place mirrors and beam-splitting prisms to mix RGB light into target gems. Daily puzzle and custom URL builder.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app212">Beam Daily</strong><small data-text="summary212">Beam Daily — Place mirrors and beam-splitting prisms to mix RGB light into target gems. Daily puzzle and custom URL builder.</small></span>
         <time hidden data-created="2026-12-25T07:29:00.000Z" datetime="2026-12-25T07:36:13.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1826,7 +1879,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/brim-drop/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z M9 9h.1 M15 9h.1 M12 12h.1 M9 15h.1 M15 15h.1"/></svg>
-        <span class="name" data-version-file><strong data-text="app215">BRIM — Water Tension Game</strong><small data-text="summary215">BRIM — Hold to drop water, cancel waves in the trough, push surface tension to 99.8%, and pass the brim cup URL to friends.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app215">BRIM — Water Tension Game</strong><small data-text="summary215">BRIM — Hold to drop water, cancel waves in the trough, push surface tension to 99.8%, and pass the brim cup URL to friends.</small></span>
         <time hidden data-created="2026-12-25T07:28:58.000Z" datetime="2026-12-25T07:34:50.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1868,14 +1921,14 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/doodle-relay/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z M9 9h.1 M15 9h.1 M12 12h.1 M9 15h.1 M15 15h.1"/></svg>
-        <span class="name" data-version-file><strong data-text="app221">Doodle Relay — 10-Stroke Drawing Game</strong><small data-text="summary221">Doodle Relay — Draw any prompt in at most 10 strokes; pack the animated 2x replay into a tiny URL hash for friends to guess and counter-draw.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app221">Doodle Relay — 10-Stroke Drawing Game</strong><small data-text="summary221">Doodle Relay — Draw any prompt in at most 10 strokes; pack the animated 2x replay into a tiny URL hash for friends to guess and counter-draw.</small></span>
         <time hidden data-created="2026-12-25T07:44:24.000Z" datetime="2026-12-25T07:49:40.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/door-note/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
-        <span class="name" data-version-file><strong data-text="app222">Door Note</strong><small data-text="summary222">Door Note — leave a quiet 1–3 sentence note under someone</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app222">Door Note</strong><small data-text="summary222">Door Note — leave a quiet 1–3 sentence note under someone</small></span>
         <time hidden data-created="2026-12-25T09:31:55.000Z" datetime="2026-12-25T09:31:55.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1952,7 +2005,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry rust" href="https://peterkuo.github.io/ink-stone/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z M9 9h.1 M15 9h.1 M12 12h.1 M9 15h.1 M15 15h.1"/></svg>
-        <span class="name" data-version-file><strong data-text="app233">Ink Stone</strong><small data-text="summary233">Ink Stone — a quiet, wordless Duanxi inkstone for tactile water dripping and ink grinding, offline and private.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app233">Ink Stone</strong><small data-text="summary233">Ink Stone — a quiet, wordless Duanxi inkstone for tactile water dripping and ink grinding, offline and private.</small></span>
         <time hidden data-created="2026-12-25T11:42:14.000Z" datetime="2026-12-25T11:42:14.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -1973,7 +2026,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/music-strip/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13 M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6 M18 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></svg>
-        <span class="name" data-version-file><strong data-text="app236">Music Strip</strong><small data-text="summary236">Music Strip — a quiet hand-cranked punched paper music box with Web Audio brass comb chimes and shareable URL links.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app236">Music Strip</strong><small data-text="summary236">Music Strip — a quiet hand-cranked punched paper music box with Web Audio brass comb chimes and shareable URL links.</small></span>
         <time hidden data-created="2026-12-25T10:38:00.000Z" datetime="2026-12-25T10:38:00.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -2001,7 +2054,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry blue" href="https://peterkuo.github.io/owe-you-one/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12q2 0 2 2v16q0 2-2 2H6q-2 0-2-2V4q0-2 2-2 M8 6h8v2H8z M8 12h.1m3.9 0h.1m3.9 0h.1 M8 15h.1m3.9 0h.1m3.9 0v3 M8 18h.1m3.9 0h.1"/></svg>
-        <span class="name" data-version-file><strong data-text="app240">Owe You One</strong><small data-text="summary240">Owe You One — a playful vintage IOU slip. Pick a gentle preset, stamp your personal seal, share via URL hash, and let them tear off the claim stub offline.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app240">Owe You One</strong><small data-text="summary240">Owe You One — a playful vintage IOU slip. Pick a gentle preset, stamp your personal seal, share via URL hash, and let them tear off the claim stub offline.</small></span>
         <time hidden data-created="2026-12-25T10:47:56.000Z" datetime="2026-12-25T10:49:11.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -2078,7 +2131,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry gold" href="https://peterkuo.github.io/sos-card/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13q0 2 2 2h13q2 0 2-2v-7 M9 15l1-4 9-9 3 3-9 9-4 1 M17 4l3 3"/></svg>
-        <span class="name" data-version-file><strong data-text="app251">Emergency and Home Card</strong><small data-text="summary251">Emergency and Home Card — 100% offline senior medical ID, 9:19.5 lock screen generator, 300dpi foldable wallet card, and large-print taxi drop-off landmark card.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app251">Emergency and Home Card</strong><small data-text="summary251">Emergency and Home Card — 100% offline senior medical ID, 9:19.5 lock screen generator, 300dpi foldable wallet card, and large-print taxi drop-off landmark card.</small></span>
         <time hidden data-created="2026-12-25T07:53:10.000Z" datetime="2026-12-25T19:41:08.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -2169,7 +2222,7 @@ dialog .info{margin-bottom:8px}
       </a>
       <a class="entry violet" href="https://peterkuo.github.io/wind-chime/">
         <svg class="tile" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13 M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6 M18 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></svg>
-        <span class="name" data-version-file><strong data-text="app264">Iron Wind Chime</strong><small data-text="summary264">Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings.</small></span>
+        <span class="name" data-version-file data-beta><strong data-text="app264">Iron Wind Chime</strong><small data-text="summary264">Iron Wind Chime — a cast-iron furin and plain washi slip with WebAudio harmonics, gentle physics, and private URL-hash greetings.</small></span>
         <time hidden data-created="2026-12-25T09:43:55.000Z" datetime="2026-12-25T09:56:35.000Z"></time>
         <code dir="ltr">v001</code>
         <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
@@ -2608,7 +2661,7 @@ SOFTWARE.</pre></details>
     </footer>
   </dialog>
 <script>
-const RELEASE = 'v177';
+const RELEASE = 'v178';
 </script>
 <script>
 'use strict';
@@ -16627,7 +16680,7 @@ function selectableLink(link) {
   });
 }
 
-function directoryView(container, prefix, defaultMode) {
+function directoryView(container, prefix, defaultMode, options = {}) {
   const sort = document.getElementById('sort');
   const direction = document.getElementById('direction');
   const modes = ['category','modified','created','byName','recent','favorites'];
@@ -16643,10 +16696,19 @@ function directoryView(container, prefix, defaultMode) {
   let mode = modes.includes(saved) ? saved : defaultMode;
   let ascending = read('ascending') === 'true';
   let items = [], labels, lang, visible;
+  let regionalExpanded = false;
+  let regionalToggle = null;
+  let regionalPanel = null;
   const favorites = new Set();
   const visits = new Map();
   const headings = new Map();
   for (const key of modes) sort.add(new Option('',key));
+
+  function recordVisit(id) {
+    const now = Date.now();
+    visits.set(id, now);
+    save('visit.'+id, String(now));
+  }
 
   function decorate(item) {
     const {id,row,star} = item;
@@ -16670,17 +16732,41 @@ function directoryView(container, prefix, defaultMode) {
     };
     function visit(event) {
       if (event.defaultPrevented || !event.target.closest('a') || event.button > 1) return;
-      const now = Date.now();
-      visits.set(id, now);
-      save('visit.'+id, String(now));
+      recordVisit(id);
     }
     row.addEventListener('click',visit);
     row.addEventListener('auxclick',visit);
   }
 
-  const regionOrder = ['JP','US','DE','GB','KR','TW','FR','CA'];
-  const langRegions = {'zh-TW':['TW'], ja:['JP'], ko:['KR'], de:['DE'], fr:['FR','CA'], en:['US','GB','CA']};
+  const regionOrder = ['JP','US','DE','GB','KR','TW','FR','CA','AU','SG','HK','NL','CH','ES','IT','NZ','BR','ID'];
+  const langRegions = {
+    'zh-TW':['TW','HK'], 'zh-CN':['HK','SG','TW'], ja:['JP'], ko:['KR'],
+    de:['DE','CH'], fr:['FR','CH','CA'], es:['ES'], it:['IT','CH'],
+    pt:['BR'], id:['ID'], en:['US','GB','CA','AU','NZ','SG']
+  };
   const bucket = item => item.region ? 'region_' + item.region : item.category;
+
+  function syncRegionalDrawer(counts) {
+    if (!regionalToggle || !regionalPanel) return;
+    let regTotal = 0, regCountries = 0;
+    for (const [key, count] of counts) {
+      if (key.startsWith('region_') && count > 0) {
+        regTotal += count;
+        regCountries++;
+      }
+    }
+    const drawer = regionalToggle.parentElement;
+    drawer.hidden = regTotal === 0;
+    if (regTotal === 0) return;
+    const autoExpand = Boolean(options.shouldExpandRegional?.());
+    const open = autoExpand || regionalExpanded;
+    regionalToggle.setAttribute('aria-expanded', String(open));
+    regionalPanel.hidden = !open;
+    const summaryText = options.regionalSummary
+      ? options.regionalSummary(regTotal, regCountries, lang)
+      : `Regional (${regTotal})`;
+    regionalToggle.querySelector('.regional-toggle-text').textContent = summaryText;
+  }
 
   function filter() {
     const counts = new Map();
@@ -16697,6 +16783,7 @@ function directoryView(container, prefix, defaultMode) {
       h.hidden = !counts.has(key);
       h.lastChild.textContent = counts.get(key) || 0;
     }
+    syncRegionalDrawer(counts);
     return total;
   }
 
@@ -16725,21 +16812,47 @@ function directoryView(container, prefix, defaultMode) {
     }
     const fragment = document.createDocumentFragment();
     headings.clear();
+    regionalToggle = null;
+    regionalPanel = null;
+    let regionalDrawer = null;
     for (const item of [...items].sort(compare)) {
       const key = bucket(item);
+      const isRegional = mode === 'category' && key.startsWith('region_');
+      let target = fragment;
+      if (isRegional) {
+        if (!regionalDrawer) {
+          regionalDrawer = document.createElement('div');
+          regionalDrawer.className = 'regional-drawer';
+          regionalToggle = document.createElement('button');
+          regionalToggle.type = 'button';
+          regionalToggle.id = 'regionalToggle';
+          regionalToggle.className = 'regional-toggle';
+          regionalToggle.innerHTML = '<span class="regional-chevron" aria-hidden="true">▸</span><span class="regional-toggle-text"></span>';
+          regionalPanel = document.createElement('div');
+          regionalPanel.className = 'regional-panel';
+          regionalToggle.onclick = () => {
+            regionalExpanded = !regionalExpanded;
+            filter();
+          };
+          regionalDrawer.append(regionalToggle, regionalPanel);
+        }
+        target = regionalPanel;
+      }
       if (mode === 'category' && !headings.has(key)) {
         const h = document.createElement('h2');
         h.className = 'group';
-        h.append(labels[key] || labels.other,document.createElement('span'));
+        const headingLabel = labels[key] || (key.startsWith('region_') && options.regionHeading?.(key.slice(7), lang)) || labels.other;
+        h.append(headingLabel,document.createElement('span'));
         headings.set(key,h);
-        fragment.append(h);
+        target.append(h);
       }
       item.star.setAttribute('aria-label',labels.star+' · '+item.name());
       const stamp = dated ? item[mode] : mode==='recent' ? visits.get(item.id) : 0;
       item.date.hidden = !stamp;
       item.date.textContent = stamp ? format.format(stamp) : '';
-      fragment.append(item.row);
+      target.append(item.row);
     }
+    if (regionalDrawer) fragment.append(regionalDrawer);
     container.replaceChildren(fragment);
     filter();
   }
@@ -16748,6 +16861,7 @@ function directoryView(container, prefix, defaultMode) {
     mode = sort.value;
     save('mode',mode);
     render();
+    options.onModeChange?.(mode);
   };
   direction.onclick = () => {
     ascending = !ascending;
@@ -16772,7 +16886,9 @@ function directoryView(container, prefix, defaultMode) {
       for (const option of sort.options) option.textContent = t[option.value];
       render();
     },
-    filter
+    filter,
+    getMode: () => mode,
+    recordVisit
   };
 }
 </script>
@@ -17149,19 +17265,33 @@ function copyButton(entry) {
 }
 
 
-const BETA_SLUGS = new Set(["align-dial","angle-bench","atelier-notes","balance-beam","beam-daily","bingo-cage","blackbox-bomb","blind-arrow","blind-tempo","blind-ten","block-zen","brain-pulse","breath-halo","brim-drop","camera-lucida","cart-split","change-tray","chess-clock","clear-loupe","daifugo","daily-cut","delay-mirror","desk-stand","dictation-box","doodle-relay","door-note","dot-year","emboss-label","face-to-face","film-carousel","finish-together","flash-deck","flip-score","freeze-glass","handsfree-log","high-low-stage","iching-coins","ink-stone","jp-rent-audit","jp-rirekisho","jp-taikyo-check","labor-receipt","letter-shards","life-dial","list-match","lock-check","make-ten","mask-study","mental-bullets","music-strip","nature-heuristics","net-fold","off-duty-slip","offline-answering","one-stroke","one-verse","owe-you-one","pan-scale","pdf-forge","personal-color","pitch-snipe","pixel-peel","pocket-kalimba","pocket-omr","pocket-radio","pocket-tape","prism-letter","pulse-read","ray-mirror","reframe-ask","rent-power","resume-craft","sand-frame","sand-glass","sand-sort","schulte-chain","screen-check","screen-ruler","screw-mat","secret-scale","serendipity-log","simple-calculator","snap-urgency","sos-card","spot-report","stage-buzzer","stand-up-crowd","still-here","swatch-fan","table-mines","teleprompter","tilt-charades","time-dial","tone-wheel","trip-tax","volvelle","voxel-view","warm-cup","wash-label","wind-chime","word-guess-daily","world-words","zh-convert"]);
-const REGIONS = ['JP','US','DE','GB','KR','TW','FR','CA'];
-const REGION_FLAGS = {JP:'🇯🇵',US:'🇺🇸',DE:'🇩🇪',GB:'🇬🇧',KR:'🇰🇷',TW:'🇹🇼',FR:'🇫🇷',CA:'🇨🇦'};
+const isBetaEntry = entry => Boolean(entry?.querySelector?.('[data-beta]'));
+const REGIONS = ['TW','JP','US','DE','GB','KR','FR','CA','AU','SG','HK','NL','CH','ES','IT','NZ','BR','ID'];
 const REGION_NAMES = {
-  en:     {label:'Regional', all:'All', JP:'Japan', US:'USA', DE:'Germany', GB:'UK', KR:'Korea', TW:'Taiwan', FR:'France', CA:'Canada'},
-  'zh-TW':{label:'各國特化', all:'全部', JP:'日本', US:'美國', DE:'德國', GB:'英國', KR:'韓國', TW:'台灣', FR:'法國', CA:'加拿大'},
-  'zh-CN':{label:'各国特化', all:'全部', JP:'日本', US:'美国', DE:'德国', GB:'英国', KR:'韩国', TW:'台湾', FR:'法国', CA:'加拿大'},
-  ja:     {label:'地域特化', all:'すべて', JP:'日本', US:'米国', DE:'ドイツ', GB:'英国', KR:'韓国', TW:'台湾', FR:'フランス', CA:'カナダ'},
-  ko:     {label:'지역 특화', all:'전체', JP:'일본', US:'미국', DE:'독일', GB:'영국', KR:'한국', TW:'대만', FR:'프랑스', CA:'캐나다'},
-  de:     {label:'Regional', all:'Alle', JP:'Japan', US:'USA', DE:'Deutschland', GB:'UK', KR:'Korea', TW:'Taiwan', FR:'Frankreich', CA:'Kanada'},
-  fr:     {label:'Régional', all:'Tous', JP:'Japon', US:'USA', DE:'Allemagne', GB:'R.-U.', KR:'Corée', TW:'Taïwan', FR:'France', CA:'Canada'}
+  en:     {label:'Regional', all:'All', TW:'Taiwan', JP:'Japan', US:'USA', DE:'Germany', GB:'UK', KR:'Korea', FR:'France', CA:'Canada', AU:'Australia', SG:'Singapore', HK:'Hong Kong', NL:'Netherlands', CH:'Switzerland', ES:'Spain', IT:'Italy', NZ:'New Zealand', BR:'Brazil', ID:'Indonesia'},
+  'zh-TW':{label:'各國特化', all:'全部', TW:'台灣', JP:'日本', US:'美國', DE:'德國', GB:'英國', KR:'韓國', FR:'法國', CA:'加拿大', AU:'澳洲', SG:'新加坡', HK:'香港', NL:'荷蘭', CH:'瑞士', ES:'西班牙', IT:'義大利', NZ:'紐西蘭', BR:'巴西', ID:'印尼'},
+  'zh-CN':{label:'各国特化', all:'全部', TW:'台湾', JP:'日本', US:'美国', DE:'德国', GB:'英国', KR:'韩国', FR:'法国', CA:'加拿大', AU:'澳大利亚', SG:'新加坡', HK:'香港', NL:'荷兰', CH:'瑞士', ES:'西班牙', IT:'意大利', NZ:'新西兰', BR:'巴西', ID:'印度尼西亚'},
+  ja:     {label:'地域特化', all:'すべて', TW:'台湾', JP:'日本', US:'米国', DE:'ドイツ', GB:'英国', KR:'韓国', FR:'フランス', CA:'カナダ', AU:'豪州', SG:'シンガポール', HK:'香港', NL:'オランダ', CH:'スイス', ES:'スペイン', IT:'イタリア', NZ:'NZ', BR:'ブラジル', ID:'インドネシア'},
+  ko:     {label:'지역 특화', all:'전체', TW:'대만', JP:'일본', US:'미국', DE:'독일', GB:'영국', KR:'한국', FR:'프랑스', CA:'캐나다', AU:'호주', SG:'싱가포르', HK:'홍콩', NL:'네덜란드', CH:'스위스', ES:'스페인', IT:'이탈리아', NZ:'뉴질랜드', BR:'브라질', ID:'인도네시아'},
+  es:     {label:'Regional', all:'Todos', TW:'Taiwán', JP:'Japón', US:'EE. UU.', DE:'Alemania', GB:'R. U.', KR:'Corea', FR:'Francia', CA:'Canadá', AU:'Australia', SG:'Singapur', HK:'Hong Kong', NL:'Países Bajos', CH:'Suiza', ES:'España', IT:'Italia', NZ:'N. Zelanda', BR:'Brasil', ID:'Indonesia'},
+  pt:     {label:'Regional', all:'Todos', TW:'Taiwan', JP:'Japão', US:'EUA', DE:'Alemanha', GB:'R. U.', KR:'Coreia', FR:'França', CA:'Canadá', AU:'Austrália', SG:'Singapura', HK:'Hong Kong', NL:'Holanda', CH:'Suíça', ES:'Espanha', IT:'Itália', NZ:'N. Zelândia', BR:'Brasil', ID:'Indonésia'},
+  fr:     {label:'Régional', all:'Tous', TW:'Taïwan', JP:'Japon', US:'USA', DE:'Allemagne', GB:'R.-U.', KR:'Corée', FR:'France', CA:'Canada', AU:'Australie', SG:'Singapour', HK:'Hong Kong', NL:'Pays-Bas', CH:'Suisse', ES:'Espagne', IT:'Italie', NZ:'N.-Zélande', BR:'Brésil', ID:'Indonésie'},
+  de:     {label:'Regional', all:'Alle', TW:'Taiwan', JP:'Japan', US:'USA', DE:'Deutschland', GB:'UK', KR:'Korea', FR:'Frankreich', CA:'Kanada', AU:'Australien', SG:'Singapur', HK:'Hongkong', NL:'Niederlande', CH:'Schweiz', ES:'Spanien', IT:'Italien', NZ:'Neuseeland', BR:'Brasilien', ID:'Indonesien'},
+  it:     {label:'Regionale', all:'Tutti', TW:'Taiwan', JP:'Giappone', US:'USA', DE:'Germania', GB:'Regno Unito', KR:'Corea', FR:'Francia', CA:'Canada', AU:'Australia', SG:'Singapore', HK:'Hong Kong', NL:'Paesi Bassi', CH:'Svizzera', ES:'Spagna', IT:'Italia', NZ:'N. Zelanda', BR:'Brasile', ID:'Indonesia'},
+  ru:     {label:'Регионы', all:'Все', TW:'Тайвань', JP:'Япония', US:'США', DE:'Германия', GB:'Великобритания', KR:'Корея', FR:'Франция', CA:'Канада', AU:'Австралия', SG:'Сингапур', HK:'Гонконг', NL:'Нидерланды', CH:'Швейцария', ES:'Испания', IT:'Италия', NZ:'Н. Зеландия', BR:'Бразилия', ID:'Индонезия'},
+  tr:     {label:'Bölgesel', all:'Tümü', TW:'Tayvan', JP:'Japonya', US:'ABD', DE:'Almanya', GB:'BK', KR:'Kore', FR:'Fransa', CA:'Kanada', AU:'Avustralya', SG:'Singapur', HK:'Hong Kong', NL:'Hollanda', CH:'İsviçre', ES:'İspanya', IT:'İtalya', NZ:'Y. Zelanda', BR:'Brezilya', ID:'Endonezya'},
+  ar:     {label:'إقليمي', all:'الكل', TW:'تايوان', JP:'اليابان', US:'أمريكا', DE:'ألمانيا', GB:'بريطانيا', KR:'كوريا', FR:'فرنسا', CA:'كندا', AU:'أستراليا', SG:'سنغافورة', HK:'هونغ كونغ', NL:'هولندا', CH:'سويسرا', ES:'إسبانيا', IT:'إيطاليا', NZ:'نيوزيلندا', BR:'البرازيل', ID:'إندونيسيا'},
+  hi:     {label:'क्षेत्रीय', all:'सभी', TW:'ताइवान', JP:'जापान', US:'अमेरिका', DE:'जर्मनी', GB:'यूके', KR:'कोरिया', FR:'फ़्रांस', CA:'कनाडा', AU:'ऑस्ट्रेलिया', SG:'सिंगापुर', HK:'हांगकांग', NL:'नीदरलैंड', CH:'स्विट्ज़रलैंड', ES:'स्पेन', IT:'इटली', NZ:'न्यूज़ीलैंड', BR:'ब्राज़ील', ID:'इंडोनेशिया'},
+  bn:     {label:'আঞ্চলিক', all:'সব', TW:'তাইওয়ান', JP:'জাপান', US:'যুক্তরাষ্ট্র', DE:'জার্মানি', GB:'যুক্তরাজ্য', KR:'কোরিয়া', FR:'ফ্রান্স', CA:'কানাডা', AU:'অস্ট্রেলিয়া', SG:'সিঙ্গাপুর', HK:'হংকং', NL:'নেদারল্যান্ডস', CH:'সুইজারল্যান্ড', ES:'স্পেন', IT:'ইতালি', NZ:'নিউজিল্যান্ড', BR:'ব্রাজিল', ID:'ইন্দোনেশিয়া'},
+  id:     {label:'Regional', all:'Semua', TW:'Taiwan', JP:'Jepang', US:'AS', DE:'Jerman', GB:'Inggris', KR:'Korea', FR:'Prancis', CA:'Kanada', AU:'Australia', SG:'Singapura', HK:'Hong Kong', NL:'Belanda', CH:'Swiss', ES:'Spanyol', IT:'Italia', NZ:'Selandia Baru', BR:'Brasil', ID:'Indonesia'},
+  vi:     {label:'Khu vực', all:'Tất cả', TW:'Đài Loan', JP:'Nhật Bản', US:'Mỹ', DE:'Đức', GB:'Anh', KR:'Hàn Quốc', FR:'Pháp', CA:'Canada', AU:'Úc', SG:'Singapore', HK:'Hồng Kông', NL:'Hà Lan', CH:'Thụy Sĩ', ES:'Tây Ban Nha', IT:'Ý', NZ:'New Zealand', BR:'Brazil', ID:'Indonesia'},
+  th:     {label:'เฉพาะประเทศ', all:'ทั้งหมด', TW:'ไต้หวัน', JP:'ญี่ปุ่น', US:'สหรัฐฯ', DE:'เยอรมนี', GB:'สหราชอาณาจักร', KR:'เกาหลีใต้', FR:'ฝรั่งเศส', CA:'แคนาดา', AU:'ออสเตรเลีย', SG:'สิงคโปร์', HK:'ฮ่องกง', NL:'เนเธอร์แลนด์', CH:'สวิตเซอร์แลนด์', ES:'สเปน', IT:'อิตาลี', NZ:'นิวซีแลนด์', BR:'บราซิล', ID:'อินโดนีเซีย'}
 };
-const LANG_PREFERRED_REGIONS = {'zh-TW':['TW'], ja:['JP'], ko:['KR'], de:['DE'], fr:['FR','CA'], en:['US','GB','CA']};
+const LANG_PREFERRED_REGIONS = {
+  'zh-TW':['TW','HK'], 'zh-CN':['HK','SG','TW'], ja:['JP'], ko:['KR'],
+  de:['DE','CH'], fr:['FR','CH','CA'], es:['ES'], it:['IT','CH'],
+  pt:['BR'], id:['ID'], en:['US','GB','CA','AU','NZ','SG']
+};
 
 function readInitialRegion() {
   if (typeof location === 'undefined') return '';
@@ -17175,8 +17305,35 @@ function readInitialRegion() {
 }
 let activeRegion = readInitialRegion();
 
-const TAGS = ["picks","board","master-ai","mahjong","cards","puzzle","party","pdf","photo","study","time","music","finance","law","measure","care","utility","regional"];
-const TAG_ICONS = {"picks":"★","board":"♟","master-ai":"🏆","mahjong":"🀄","cards":"🃏","puzzle":"🎮","party":"🎉","pdf":"📄","photo":"📷","study":"⌨️","time":"⏱","music":"🎵","finance":"💰","law":"🏠","measure":"📏","care":"🩺","utility":"🧰","regional":"🌏"};
+const TAGS = ["board","master-ai","mahjong","cards","puzzle","party","pdf","photo","study","time","music","finance","law","measure","care","utility","regional"];
+
+const FEATURED_GROUPS = [
+  { key: 'board', slugs: ['xiangqi-master','chess-master','go-19x19-master','shogi-master','othello-master','gomoku-master','dark-chess','battleship'] },
+  { key: 'cards', slugs: ['taiwan-mahjong','riichi-mahjong','hongkong-mahjong','big-two','texas-holdem','dou-dizhu'] },
+  { key: 'daily', slugs: ['note-paper','clock','timer','calculator','focus-clock','countdown','big-text-board','print-sheet','same-frame','fill-light','find-me','dice'] },
+  { key: 'craft', slugs: ['typing-studio','mental-math','sound-meter','tuner'] }
+];
+
+const FEATURED_I18N = {
+  en:     { title:'Featured stable releases', jump:'Explore all {n}', explore:'Explore all tools', hideBeta:'Stable only', regionalSummary:'Regional tools ({n} · {c} regions)', lanes:{ board:'Board & Grandmaster AI', cards:'Mahjong & Card Classics', daily:'Everyday Essentials', craft:'Study, Measure & Music' } },
+  'zh-TW':{ title:'精選正式版代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'僅看正式版', regionalSummary:'各國特化工具（{n} 款 · {c} 國）', lanes:{ board:'棋類大師旗艦', cards:'麻將與撲克代表', daily:'高頻精品日常工具', craft:'學習・測量・音樂' } },
+  'zh-CN':{ title:'精选正式版代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'仅看正式版', regionalSummary:'各国特化工具（{n} 款 · {c} 国）', lanes:{ board:'棋类大师旗舰', cards:'麻将与扑克代表', daily:'高频精品日常工具', craft:'学习・测量・音乐' } },
+  ja:     { title:'厳選・正式版コレクション', jump:'全 {n} 件を見る', explore:'すべてのツール', hideBeta:'正式版のみ', regionalSummary:'地域特化ツール（{n} 件・{c} 地域）', lanes:{ board:'ボードゲーム＆最強AI', cards:'麻雀＆トランプ定番', daily:'毎日の定番ツール', craft:'学習・計測・音楽' } },
+  ko:     { title:'엄선된 정식 버전', jump:'전체 {n}개 보기', explore:'전체 도구 탐색', hideBeta:'정식 버전만', regionalSummary:'지역 특화 도구 ({n}개 · {c}개국)', lanes:{ board:'보드게임 & 마스터 AI', cards:'마작 & 카드 대표작', daily:'일상 필수 도구', craft:'학습·측정·음악' } },
+  es:     { title:'Destacados estables', jump:'Ver las {n} apps', explore:'Explorar todas', hideBeta:'Solo estables', regionalSummary:'Herramientas regionales ({n} · {c} países)', lanes:{ board:'Juegos de mesa e IA', cards:'Mahjong y cartas', daily:'Esenciales diarios', craft:'Estudio, medida y música' } },
+  pt:     { title:'Destaques estáveis', jump:'Explorar {n} apps', explore:'Explorar tudo', hideBeta:'Só estáveis', regionalSummary:'Ferramentas regionais ({n} · {c} países)', lanes:{ board:'Tabuleiro e IA Mestre', cards:'Mahjong e cartas', daily:'Essenciais do dia', craft:'Estudo, medida e música' } },
+  fr:     { title:'Sélection stable', jump:'Voir les {n} outils', explore:'Tout explorer', hideBeta:'Stables uniquement', regionalSummary:'Outils régionaux ({n} · {c} pays)', lanes:{ board:'Jeux de plateau & IA', cards:'Mahjong & cartes', daily:'Essentiels quotidiens', craft:'Étude, mesure & musique' } },
+  de:     { title:'Ausgewählte Vollversionen', jump:'Alle {n} ansehen', explore:'Alle Tools entdecken', hideBeta:'Nur stabil', regionalSummary:'Regionale Tools ({n} · {c} Länder)', lanes:{ board:'Brettspiele & Meister-KI', cards:'Mahjong & Karten', daily:'Alltags-Klassiker', craft:'Lernen, Messen & Musik' } },
+  it:     { title:'Selezionati stabili', jump:'Esplora tutti ({n})', explore:'Esplora tutti', hideBeta:'Solo stabili', regionalSummary:'Strumenti regionali ({n} · {c} paesi)', lanes:{ board:'Giochi da tavolo e IA', cards:'Mahjong e carte', daily:'Essenziali quotidiani', craft:'Studio, misura e musica' } },
+  ru:     { title:'Избранные стабильные', jump:'Все {n} инстр.', explore:'Все инструменты', hideBeta:'Без Beta', regionalSummary:'Региональные ({n} · {c} стран)', lanes:{ board:'Настольные и ИИ', cards:'Маджонг и карты', daily:'На каждый день', craft:'Учёба, замеры и музыка' } },
+  tr:     { title:'Öne çıkan kararlı sürümler', jump:'Tüm {n} araç', explore:'Tüm araçları keşfet', hideBeta:'Yalnızca kararlı', regionalSummary:'Bölgesel araçlar ({n} · {c} ülke)', lanes:{ board:'Masa oyunları ve YZ', cards:'Mahjong ve kartlar', daily:'Günlük temel araçlar', craft:'Çalışma, ölçüm ve müzik' } },
+  ar:     { title:'إصدارات مستقرة مختارة', jump:'استكشف الكل ({n})', explore:'استكشف جميع الأدوات', hideBeta:'المستقرة فقط', regionalSummary:'أدوات إقليمية ({n} · {c} دولة)', lanes:{ board:'ألعاب الطاولة والذكاء', cards:'ماجونغ وورق', daily:'أساسيات يومية', craft:'دراسة وقياس وموسيقى' } },
+  hi:     { title:'चुनिंदा स्थिर संस्करण', jump:'सभी {n} देखें', explore:'सभी टूल देखें', hideBeta:'केवल स्थिर', regionalSummary:'क्षेत्रीय टूल ({n} · {c} देश)', lanes:{ board:'बोर्ड गेम और AI', cards:'माहजोंग और कार्ड', daily:'दैनिक आवश्यक टूल', craft:'अध्ययन, माप और संगीत' } },
+  bn:     { title:'নির্বাচিত স্থিতিশীল সংস্করণ', jump:'সব {n}টি দেখুন', explore:'সব টুল দেখুন', hideBeta:'শুধু স্থিতিশীল', regionalSummary:'আঞ্চলিক টুল ({n}টি · {c} দেশ)', lanes:{ board:'বোর্ড গেম ও AI', cards:'মাহজং ও তাস', daily:'দৈনন্দিন প্রয়োজনীয়', craft:'পড়াশোনা, পরিমাপ ও সংগীত' } },
+  id:     { title:'Pilihan versi stabil', jump:'Lihat semua {n}', explore:'Jelajahi semua alat', hideBeta:'Stabil saja', regionalSummary:'Alat regional ({n} · {c} negara)', lanes:{ board:'Papan & AI Master', cards:'Mahjong & kartu', daily:'Alat harian utama', craft:'Belajar, ukur & musik' } },
+  vi:     { title:'Bản chính thức nổi bật', jump:'Xem tất cả {n}', explore:'Khám phá tất cả', hideBeta:'Chỉ bản chính thức', regionalSummary:'Công cụ theo khu vực ({n} · {c} quốc gia)', lanes:{ board:'Cờ bàn & AI Đại sư', cards:'Mạt chược & bài', daily:'Tiện ích hằng ngày', craft:'Học tập, đo đạc & nhạc' } },
+  th:     { title:'รุ่นเสถียรคัดสรร', jump:'ดูทั้งหมด {n} รายการ', explore:'สำรวจเครื่องมือทั้งหมด', hideBeta:'เฉพาะรุ่นเสถียร', regionalSummary:'เครื่องมือเฉพาะประเทศ ({n} · {c} ประเทศ)', lanes:{ board:'เกมกระดานและ AI ระดับเซียน', cards:'ไพ่นกกระจอกและไพ่', daily:'เครื่องมือประจำวัน', craft:'การเรียน วัดขนาด และดนตรี' } }
+};
 const TAG_NAMES = {
   "en": {
     "label": "Tags",
@@ -17601,11 +17758,10 @@ const CAT_FALLBACK = {
 };
 function computeTags(slug, region) {
   const out = [];
-  if (TAG_SETS.picks.has(slug)) out.push('picks');
   if (TAG_SETS.board.has(slug)) out.push('board');
   if (slug.endsWith('-master')) out.push('master-ai');
   for (const tag of TAGS) {
-    if (tag === 'picks' || tag === 'board' || tag === 'master-ai' || tag === 'regional') continue;
+    if (tag === 'board' || tag === 'master-ai' || tag === 'regional') continue;
     if (TAG_SETS[tag]?.has(slug)) out.push(tag);
   }
   if (region) out.push('regional');
@@ -17645,12 +17801,122 @@ entries.forEach((entry,i)=>{
 });
 for (const link of document.links) selectableLink(link);
 
-// Build 12-core multi-tag filter bar (supports multi-tag intersection & ?tag=a,b).
+// Build Featured Official Showcase + Explore bar + compact tag filter bar.
 const entryTags = new Map();
+const entryBySlug = new Map();
 for (const entry of entries) {
   const slug = new URL(entry.href).pathname.split('/')[1];
+  entryBySlug.set(slug, entry);
   entryTags.set(entry, computeTags(slug, (entry.dataset.region || '').toUpperCase()));
 }
+
+const hideBetaKey = 'webApps.view.hideBeta';
+let hideBeta = false;
+try { hideBeta = localStorage.getItem(hideBetaKey) === '1'; } catch {}
+
+const featuredSection = document.createElement('section');
+featuredSection.id = 'featured';
+featuredSection.className = 'featured-section';
+const featuredHead = document.createElement('div');
+featuredHead.className = 'featured-head';
+const featuredTitle = document.createElement('h2');
+featuredTitle.id = 'featuredTitle';
+const featuredCount = document.createElement('span');
+featuredCount.className = 'featured-count';
+const featuredTitleWrap = document.createElement('div');
+featuredTitleWrap.className = 'featured-title-wrap';
+featuredTitleWrap.append(featuredTitle, featuredCount);
+const featuredJump = document.createElement('button');
+featuredJump.type = 'button';
+featuredJump.id = 'featuredJump';
+featuredJump.className = 'featured-jump';
+featuredJump.onclick = () => {
+  document.getElementById('exploreAll')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+};
+featuredHead.append(featuredTitleWrap, featuredJump);
+featuredSection.append(featuredHead);
+
+const featuredCards = [];
+const featuredLaneHeadings = new Map();
+for (const group of FEATURED_GROUPS) {
+  const validSlugs = group.slugs.filter(slug => {
+    const origin = entryBySlug.get(slug);
+    return origin && !isBetaEntry(origin);
+  });
+  if (!validSlugs.length) continue;
+  const lane = document.createElement('div');
+  lane.className = 'featured-lane';
+  const laneHeading = document.createElement('h3');
+  laneHeading.className = 'featured-lane-title';
+  const laneLabel = document.createElement('span');
+  const laneNum = document.createElement('small');
+  laneNum.textContent = String(validSlugs.length);
+  laneHeading.append(laneLabel, laneNum);
+  featuredLaneHeadings.set(group.key, laneLabel);
+  const grid = document.createElement('div');
+  grid.className = 'featured-grid';
+  for (const slug of validSlugs) {
+    const origin = entryBySlug.get(slug);
+    const tone = [...origin.classList].find(c => c !== 'entry') || 'forest';
+    const card = document.createElement('a');
+    card.className = 'featured-card ' + tone;
+    card.setAttribute('href', origin.href);
+    card.dataset.slug = slug;
+    const tile = origin.querySelector('.tile')?.cloneNode(true);
+    const body = document.createElement('span');
+    body.className = 'featured-body';
+    const strong = document.createElement('strong');
+    const small = document.createElement('small');
+    body.append(strong, small);
+    const ver = document.createElement('code');
+    ver.dir = 'ltr';
+    ver.textContent = origin.querySelector('code')?.textContent || '';
+    const arrow = origin.querySelector('.arrow')?.cloneNode(true);
+    if (tile) card.append(tile);
+    card.append(body, ver);
+    if (arrow) card.append(arrow);
+    selectableLink(card);
+    guardLinkGesture(card);
+    const record = event => {
+      if (event.defaultPrevented || event.button > 1) return;
+      view.recordVisit(slug);
+    };
+    card.addEventListener('click', record);
+    card.addEventListener('auxclick', record);
+    grid.append(card);
+    featuredCards.push({ slug, origin, card, strong, small, ver });
+  }
+  lane.append(laneHeading, grid);
+  featuredSection.append(lane);
+}
+featuredCount.textContent = String(featuredCards.length);
+
+const exploreBar = document.createElement('div');
+exploreBar.id = 'exploreAll';
+exploreBar.className = 'explore-bar';
+const exploreLeft = document.createElement('div');
+exploreLeft.className = 'explore-title-wrap';
+const exploreTitle = document.createElement('h2');
+exploreTitle.id = 'exploreTitle';
+const exploreCount = document.createElement('span');
+exploreCount.id = 'exploreCount';
+exploreCount.className = 'explore-count';
+exploreLeft.append(exploreTitle, exploreCount);
+const hideBetaBtn = document.createElement('button');
+hideBetaBtn.type = 'button';
+hideBetaBtn.id = 'hideBetaToggle';
+hideBetaBtn.className = 'stable-toggle';
+hideBetaBtn.setAttribute('aria-pressed', String(hideBeta));
+hideBetaBtn.onclick = () => {
+  hideBeta = !hideBeta;
+  hideBetaBtn.setAttribute('aria-pressed', String(hideBeta));
+  try { localStorage.setItem(hideBetaKey, hideBeta ? '1' : '0'); } catch {}
+  syncRegionUI();
+  syncTagUI();
+  filter();
+};
+exploreBar.append(exploreLeft, hideBetaBtn);
+
 const tagBar = document.createElement('div');
 tagBar.id = 'tagBar';
 tagBar.className = 'tag-bar';
@@ -17669,7 +17935,7 @@ function syncTagURL() {
 for (const tag of TAGS) {
   const btn = document.createElement('button');
   btn.type = 'button';
-  btn.className = tag === 'picks' ? 'tag-pill tag-pill-picks' : 'tag-pill';
+  btn.className = 'tag-pill';
   btn.dataset.tag = tag;
   btn.onclick = () => {
     if (activeTags.has(tag)) {
@@ -17745,7 +18011,7 @@ function makeRegionSubPill(code) {
 }
 makeRegionSubPill('');
 for (const code of REGIONS) makeRegionSubPill(code);
-document.querySelector('.tools')?.after(tagBar, regionSubBar);
+document.querySelector('.tools')?.after(featuredSection, exploreBar, tagBar, regionSubBar);
 
 // Device preference badges (only for tools with clear hardware/screen preference) & compact filter.
 const DEVICE_SETS = {
@@ -17755,24 +18021,24 @@ const DEVICE_SETS = {
 };
 const deviceOf = slug => DEVICE_SETS.desktop.has(slug) ? 'desktop' : DEVICE_SETS.mobile.has(slug) ? 'mobile' : DEVICE_SETS.large.has(slug) ? 'large' : '';
 const DEVICE_LABELS = {
-  en:     {aria:'Filter by device', all:'All devices', phone:'📱 Phone-friendly', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Phone-only', mobile:'📱 Best on phone', desktop:'⌨️ Keyboard / PC', large:'🖥️ Tablet / PC better'},
-  'zh-TW':{aria:'依裝置篩選', all:'全裝置', phone:'📱 手機好用', tablet:'🖥️ 平板／電腦', mobileOnly:'📱 手機專屬', mobile:'📱 最適合手機', desktop:'⌨️ 建議電腦', large:'🖥️ 平板／電腦更佳'},
-  'zh-CN':{aria:'按设备筛选', all:'全设备', phone:'📱 手机好用', tablet:'🖥️ 平板／电脑', mobileOnly:'📱 手机专属', mobile:'📱 最适合手机', desktop:'⌨️ 建议电脑', large:'🖥️ 平板／电脑更佳'},
-  ja:     {aria:'端末で絞り込み', all:'全端末', phone:'📱 スマホ向け', tablet:'🖥️ タブレット・PC', mobileOnly:'📱 スマホ専用', mobile:'📱 スマホ最適', desktop:'⌨️ PCキーボード推奨', large:'🖥️ 大画面推奨'},
-  ko:     {aria:'기기별 필터', all:'모든 기기', phone:'📱 모바일 추천', tablet:'🖥️ 태블릿·PC', mobileOnly:'📱 모바일 전용', mobile:'📱 모바일 최적', desktop:'⌨️ PC 키보드 권장', large:'🖥️ 큰 화면 권장'},
-  es:     {aria:'Filtrar por dispositivo', all:'Todos los dispositivos', phone:'📱 Para móvil', tablet:'🖥️ Tablet y PC', mobileOnly:'📱 Solo móvil', mobile:'📱 Mejor en móvil', desktop:'⌨️ Teclado / PC', large:'🖥️ Mejor en tablet/PC'},
-  pt:     {aria:'Filtrar por dispositivo', all:'Todos os dispositivos', phone:'📱 Para celular', tablet:'🖥️ Tablet e PC', mobileOnly:'📱 Só celular', mobile:'📱 Melhor no celular', desktop:'⌨️ Teclado / PC', large:'🖥️ Melhor em tablet/PC'},
-  fr:     {aria:'Filtrer par appareil', all:'Tous appareils', phone:'📱 Mobile OK', tablet:'🖥️ Tablette & PC', mobileOnly:'📱 Mobile uniquement', mobile:'📱 Idéal sur mobile', desktop:'⌨️ Clavier / PC', large:'🖥️ Mieux sur grand écran'},
-  de:     {aria:'Nach Gerät filtern', all:'Alle Geräte', phone:'📱 Mobil-freundlich', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Nur Smartphone', mobile:'📱 Ideal am Handy', desktop:'⌨️ Tastatur / PC', large:'🖥️ Besser am Tablet/PC'},
-  it:     {aria:'Filtra per dispositivo', all:'Tutti i dispositivi', phone:'📱 Da telefono', tablet:'🖥️ Tablet e PC', mobileOnly:'📱 Solo telefono', mobile:'📱 Meglio su telefono', desktop:'⌨️ Tastiera / PC', large:'🖥️ Meglio su tablet/PC'},
-  ru:     {aria:'Фильтр по устройству', all:'Все устройства', phone:'📱 Для телефона', tablet:'🖥️ Планшет и ПК', mobileOnly:'📱 Только телефон', mobile:'📱 Лучше на телефоне', desktop:'⌨️ Клавиатура / ПК', large:'🖥️ Лучше на большом экране'},
-  tr:     {aria:'Cihaza göre filtrele', all:'Tüm cihazlar', phone:'📱 Mobil uyumlu', tablet:'🖥️ Tablet ve PC', mobileOnly:'📱 Yalnızca mobil', mobile:'📱 Telefonda en iyi', desktop:'⌨️ Klavye / PC', large:'🖥️ Büyük ekranda daha iyi'},
-  ar:     {aria:'تصفية حسب الجهاز', all:'كل الأجهزة', phone:'📱 مناسب للهاتف', tablet:'🖥️ لوحي وكمبيوتر', mobileOnly:'📱 للهاتف فقط', mobile:'📱 الأفضل للهاتف', desktop:'⌨️ لوحة مفاتيح / كمبيوتر', large:'🖥️ أفضل على شاشة كبيرة'},
-  hi:     {aria:'डिवाइस फ़िल्टर', all:'सभी डिवाइस', phone:'📱 फ़ोन के अनुकूल', tablet:'🖥️ टैबलेट और PC', mobileOnly:'📱 केवल फ़ोन', mobile:'📱 फ़ोन पर श्रेष्ठ', desktop:'⌨️ कीबोर्ड / PC', large:'🖥️ बड़ी स्क्रीन बेहतर'},
-  bn:     {aria:'ডিভাইস ফিল্টার', all:'সব ডিভাইস', phone:'📱 ফোনের উপযোগী', tablet:'🖥️ ট্যাবলেট ও PC', mobileOnly:'📱 শুধু ফোন', mobile:'📱 ফোনে সেরা', desktop:'⌨️ কীবোর্ড / PC', large:'🖥️ বড় স্ক্রিনে ভালো'},
-  id:     {aria:'Filter perangkat', all:'Semua perangkat', phone:'📱 Ramah ponsel', tablet:'🖥️ Tablet & PC', mobileOnly:'📱 Khusus ponsel', mobile:'📱 Terbaik di ponsel', desktop:'⌨️ Keyboard / PC', large:'🖥️ Lebih baik di layar besar'},
-  vi:     {aria:'Lọc theo thiết bị', all:'Mọi thiết bị', phone:'📱 Dùng tốt trên ĐT', tablet:'🖥️ Máy tính bảng & PC', mobileOnly:'📱 Chuyên cho ĐT', mobile:'📱 Tốt nhất trên ĐT', desktop:'⌨️ Bàn phím / PC', large:'🖥️ Đẹp hơn trên màn lớn'},
-  th:     {aria:'กรองตามอุปกรณ์', all:'ทุกอุปกรณ์', phone:'📱 ใช้ดีบนมือถือ', tablet:'🖥️ แท็บเล็ตและคอม', mobileOnly:'📱 เฉพาะมือถือ', mobile:'📱 เหมาะกับมือถือ', desktop:'⌨️ แนะนำคีย์บอร์ด/คอม', large:'🖥️ จอใหญ่สะดวกกว่า'}
+  en:     {aria:'Filter by device', all:'All devices', phone:'Phone-friendly', tablet:'Tablet & PC', mobileOnly:'Phone-only', mobile:'Best on phone', desktop:'Keyboard / PC', large:'Tablet / PC better'},
+  'zh-TW':{aria:'依裝置篩選', all:'全裝置', phone:'手機好用', tablet:'平板／電腦', mobileOnly:'手機專屬', mobile:'最適合手機', desktop:'建議電腦', large:'平板／電腦更佳'},
+  'zh-CN':{aria:'按设备筛选', all:'全设备', phone:'手机好用', tablet:'平板／电脑', mobileOnly:'手机专属', mobile:'最适合手机', desktop:'建议电脑', large:'平板／电脑更佳'},
+  ja:     {aria:'端末で絞り込み', all:'全端末', phone:'スマホ向け', tablet:'タブレット・PC', mobileOnly:'スマホ専用', mobile:'スマホ最適', desktop:'PCキーボード推奨', large:'大画面推奨'},
+  ko:     {aria:'기기별 필터', all:'모든 기기', phone:'모바일 추천', tablet:'태블릿·PC', mobileOnly:'모바일 전용', mobile:'모바일 최적', desktop:'PC 키보드 권장', large:'큰 화면 권장'},
+  es:     {aria:'Filtrar por dispositivo', all:'Todos los dispositivos', phone:'Para móvil', tablet:'Tablet y PC', mobileOnly:'Solo móvil', mobile:'Mejor en móvil', desktop:'Teclado / PC', large:'Mejor en tablet/PC'},
+  pt:     {aria:'Filtrar por dispositivo', all:'Todos os dispositivos', phone:'Para celular', tablet:'Tablet e PC', mobileOnly:'Só celular', mobile:'Melhor no celular', desktop:'Teclado / PC', large:'Melhor em tablet/PC'},
+  fr:     {aria:'Filtrer par appareil', all:'Tous appareils', phone:'Mobile OK', tablet:'Tablette & PC', mobileOnly:'Mobile uniquement', mobile:'Idéal sur mobile', desktop:'Clavier / PC', large:'Mieux sur grand écran'},
+  de:     {aria:'Nach Gerät filtern', all:'Alle Geräte', phone:'Mobil-freundlich', tablet:'Tablet & PC', mobileOnly:'Nur Smartphone', mobile:'Ideal am Handy', desktop:'Tastatur / PC', large:'Besser am Tablet/PC'},
+  it:     {aria:'Filtra per dispositivo', all:'Tutti i dispositivi', phone:'Da telefono', tablet:'Tablet e PC', mobileOnly:'Solo telefono', mobile:'Meglio su telefono', desktop:'Tastiera / PC', large:'Meglio su tablet/PC'},
+  ru:     {aria:'Фильтр по устройству', all:'Все устройства', phone:'Для телефона', tablet:'Планшет и ПК', mobileOnly:'Только телефон', mobile:'Лучше на телефоне', desktop:'Клавиатура / ПК', large:'Лучше на большом экране'},
+  tr:     {aria:'Cihaza göre filtrele', all:'Tüm cihazlar', phone:'Mobil uyumlu', tablet:'Tablet ve PC', mobileOnly:'Yalnızca mobil', mobile:'Telefonda en iyi', desktop:'Klavye / PC', large:'Büyük ekranda daha iyi'},
+  ar:     {aria:'تصفية حسب الجهاز', all:'كل الأجهزة', phone:'مناسب للهاتف', tablet:'لوحي وكمبيوتر', mobileOnly:'للهاتف فقط', mobile:'الأفضل للهاتف', desktop:'لوحة مفاتيح / كمبيوتر', large:'أفضل على شاشة كبيرة'},
+  hi:     {aria:'डिवाइस फ़िल्टर', all:'सभी डिवाइस', phone:'फ़ोन के अनुकूल', tablet:'टैबलेट और PC', mobileOnly:'केवल फ़ोन', mobile:'फ़ोन पर श्रेष्ठ', desktop:'कीबोर्ड / PC', large:'बड़ी स्क्रीन बेहतर'},
+  bn:     {aria:'ডিভাইস ফিল্টার', all:'সব ডিভাইস', phone:'ফোনের উপযোগী', tablet:'ট্যাবলেট ও PC', mobileOnly:'শুধু ফোন', mobile:'ফোনে সেরা', desktop:'কীবোর্ড / PC', large:'বড় স্ক্রিনে ভালো'},
+  id:     {aria:'Filter perangkat', all:'Semua perangkat', phone:'Ramah ponsel', tablet:'Tablet & PC', mobileOnly:'Khusus ponsel', mobile:'Terbaik di ponsel', desktop:'Keyboard / PC', large:'Lebih baik di layar besar'},
+  vi:     {aria:'Lọc theo thiết bị', all:'Mọi thiết bị', phone:'Dùng tốt trên ĐT', tablet:'Máy tính bảng & PC', mobileOnly:'Chuyên cho ĐT', mobile:'Tốt nhất trên ĐT', desktop:'Bàn phím / PC', large:'Đẹp hơn trên màn lớn'},
+  th:     {aria:'กรองตามอุปกรณ์', all:'ทุกอุปกรณ์', phone:'ใช้ดีบนมือถือ', tablet:'แท็บเล็ตและคอม', mobileOnly:'เฉพาะมือถือ', mobile:'เหมาะกับมือถือ', desktop:'แนะนำคีย์บอร์ด/คอม', large:'จอใหญ่สะดวกกว่า'}
 };
 const DEVICE_MODES = ['all','phone','tablet','mobileOnly'];
 function readInitialDevice() {
@@ -17828,6 +18094,7 @@ function syncTagUI() {
   tagClearBtn.hidden = activeTags.size === 0 && !activeRegion;
   const counts = Object.fromEntries(TAGS.map(t => [t, 0]));
   for (const entry of entries) {
+    if (hideBeta && isBetaEntry(entry)) continue;
     const r = (entry.dataset.region || '').toUpperCase();
     if (activeRegion && r !== activeRegion) continue;
     const slug = new URL(entry.href).pathname.split('/')[1];
@@ -17845,7 +18112,7 @@ function syncTagUI() {
     const count = counts[tag] || 0;
     btn.setAttribute('aria-pressed', String(on));
     btn.classList.toggle('is-empty', !on && count === 0);
-    btn.innerHTML = `${TAG_ICONS[tag]} ${labels[tag]} <small>${count}</small>`;
+    btn.innerHTML = `${labels[tag]} <small>${count}</small>`;
   }
 }
 
@@ -17854,12 +18121,16 @@ function syncRegionUI() {
   const labels = REGION_NAMES[lang] || REGION_NAMES.en;
   const showSub = activeTags.has('regional') || !!activeRegion;
   regionSubBar.hidden = !showSub;
+  const preferred = LANG_PREFERRED_REGIONS[lang] || [];
   if (showSub) {
     const counts = Object.fromEntries(REGIONS.map(r => [r, 0]));
     let totalReg = 0;
     for (const entry of entries) {
+      if (hideBeta && isBetaEntry(entry)) continue;
       const r = (entry.dataset.region || '').toUpperCase();
       if (!r || !Object.hasOwn(counts, r)) continue;
+      const slug = new URL(entry.href).pathname.split('/')[1];
+      if (!deviceMatches(deviceOf(slug))) continue;
       const tags = entryTags.get(entry) || [];
       let ok = true;
       for (const t of activeTags) if (!tags.includes(t)) { ok = false; break; }
@@ -17867,13 +18138,21 @@ function syncRegionUI() {
       counts[r]++;
       totalReg++;
     }
-    for (const [code, btn] of regionSubButtons) {
+    const orderedCodes = ['', ...preferred.filter(r => REGIONS.includes(r)), ...REGIONS.filter(r => !preferred.includes(r))];
+    for (const code of orderedCodes) {
+      const btn = regionSubButtons.get(code);
+      if (!btn) continue;
+      regionSubBar.append(btn);
       btn.setAttribute('aria-pressed', String(activeRegion === code));
-      if (!code) btn.innerHTML = `${labels.all} <small>${totalReg}</small>`;
-      else btn.innerHTML = `${REGION_FLAGS[code]} ${labels[code]} <small>${counts[code]}</small>`;
+      if (!code) {
+        btn.hidden = false;
+        btn.innerHTML = `${labels.all} <small>${totalReg}</small>`;
+      } else {
+        btn.hidden = counts[code] === 0 && activeRegion !== code;
+        btn.innerHTML = `<span class="region-code" dir="ltr">${code}</span> ${labels[code] || code} <small>${counts[code]}</small>`;
+      }
     }
   }
-  const preferred = LANG_PREFERRED_REGIONS[lang] || [];
   for (const entry of entries) {
     const r = (entry.dataset.region || '').toUpperCase();
     const row = entry.parentElement;
@@ -17881,7 +18160,25 @@ function syncRegionUI() {
   }
 }
 
-const view = directoryView(document.querySelector('nav'),'webApps.view.','category');
+const view = directoryView(document.querySelector('nav'),'webApps.view.','category',{
+  shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
+  regionalSummary: (n, c, code) => {
+    const fi = FEATURED_I18N[code] || FEATURED_I18N.en;
+    return fi.regionalSummary.replace('{n}', n).replace('{c}', c);
+  },
+  regionHeading: (regionCode, code) => {
+    const labels = REGION_NAMES[code] || REGION_NAMES.en;
+    return `${regionCode} · ${labels[regionCode] || regionCode}`;
+  },
+  onModeChange: () => syncFeaturedVisibility()
+});
+
+function syncFeaturedVisibility() {
+  const browsingDefault = view.getMode() === 'category' && !query.value.trim() &&
+    activeTags.size === 0 && !activeRegion && activeDevice === 'all' && !hideBeta;
+  featuredSection.hidden = !browsingDefault || featuredCards.length === 0;
+}
+
 view.setItems(entries.map((entry,i) => {
   const row = document.createElement('div');
   row.className = 'listing';
@@ -17894,18 +18191,20 @@ view.setItems(entries.map((entry,i) => {
   const region = (entry.dataset.region || '').toUpperCase();
   const device = deviceOf(id);
   const tags = entryTags.get(entry) || [];
+  const beta = isBetaEntry(entry);
   // Keep names in the document for the initial translation, before grouping.
   entry.before(row);
   row.append(star,entry,copyButton(entry));
-  return {row,star,id,region,device,tags,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
+  return {row,star,id,region,device,tags,beta,date,name,entry,i,created:Date.parse(date.dataset.created),modified:Date.parse(date.dateTime)};
 }), (item,group) => {
+  if (hideBeta && item.beta) return false;
   if (activeRegion && item.region !== activeRegion) return false;
   if (!deviceMatches(item.device)) return false;
   for (const t of activeTags) if (!item.tags.includes(t)) return false;
   const lang = document.documentElement.lang || 'en';
   const tNames = TAG_NAMES[lang] || TAG_NAMES.en;
   const tagWords = item.tags.map(t => t + ' ' + (tNames[t] || '') + ' ' + (TAG_NAMES.en[t] || '')).join(' ');
-  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, tagWords, BETA_SLUGS.has(item.id) ? 'beta' : '', group, searchTerms[item.id],
+  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, tagWords, item.beta ? 'beta' : '', group, searchTerms[item.id],
     item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
     item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
@@ -17926,8 +18225,10 @@ window.addEventListener('hashchange', () => {
 function filter() {
   const total = view.filter();
   el('total').textContent = total;
+  exploreCount.textContent = String(total);
   el('empty').hidden = !!total;
   el('reset').hidden = !query.value;
+  syncFeaturedVisibility();
 }
 query.oninput = filter;
 el('reset').onclick = () => { query.value=''; filter(); query.focus(); };
@@ -17936,6 +18237,7 @@ window.addEventListener('pageshow',filter);
 function translate() {
   const code = choice || detectLanguage(navigator.languages, navigator.language);
   const t = messages[code];
+  const fi = FEATURED_I18N[code] || FEATURED_I18N.en;
   document.documentElement.lang = code;
   updateInstallName(code);
   document.documentElement.dir = code === 'ar' ? 'rtl' : 'ltr';
@@ -17960,6 +18262,11 @@ function translate() {
       }
     }
   }
+  featuredTitle.textContent = fi.title;
+  featuredJump.textContent = fi.jump.replace('{n}', entries.length) + ' ↓';
+  exploreTitle.textContent = fi.explore;
+  hideBetaBtn.textContent = fi.hideBeta;
+  for (const [key, labelEl] of featuredLaneHeadings) labelEl.textContent = fi.lanes[key] || key;
   for (const entry of entries) {
     const button=entry.parentNode.querySelector('.copy');
     button.title=t.copyLink;
@@ -17978,8 +18285,7 @@ function translate() {
       }
       badge.textContent = region;
     }
-    const slug = new URL(entry.href).pathname.split('/')[1];
-    if (BETA_SLUGS.has(slug)) {
+    if (isBetaEntry(entry)) {
       const strong = entry.querySelector('strong');
       let beta = strong.querySelector('.beta-badge');
       if (!beta) {
@@ -17990,6 +18296,7 @@ function translate() {
       }
       beta.textContent = 'Beta';
     }
+    const slug = new URL(entry.href).pathname.split('/')[1];
     const nameWrap = entry.querySelector('.name');
     const tags = entryTags.get(entry) || [];
     if (nameWrap && tags.length) {
@@ -18017,6 +18324,13 @@ function translate() {
         chips.append(dChip);
       }
     }
+  }
+  for (const item of featuredCards) {
+    const titleKey = item.origin.querySelector('strong')?.dataset.text;
+    const sumKey = item.origin.querySelector('small')?.dataset.text;
+    item.strong.textContent = (titleKey && t[titleKey]) || item.origin.querySelector('strong')?.textContent || item.slug;
+    item.small.textContent = (sumKey && t[sumKey]) || item.origin.querySelector('small')?.textContent || '';
+    item.card.setAttribute('href', directoryURL(item.origin.href, code));
   }
   syncDeviceUI();
   syncRegionUI();

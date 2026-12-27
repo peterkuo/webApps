@@ -1,5 +1,21 @@
 # webApps 接手紀錄
 
+## 精選正式版置頂門面與 580 款導覽架構升級（2026-12-27，v178，基準 v177 d90e0e6）
+
+- **開工查核**：核對共用規範 `b451caf814f6`、`git status` 乾淨基準 `d90e0e6`（321 款，262 通用＋59 地區限定）。本輪未處理 `directory-queue.mjs` 待合批佇列（背景 `gh-publisher` 持續投遞中），待發布告一段落再一次 `flush` 合批。
+- **精選正式版置頂區（`#featured`）**：由 `app.js` 從靜態唯一 `<a class="entry">` 動態投影 30 款雙源非 Beta 代表作（棋類大師旗艦 8 款、麻將與撲克代表 6 款、高頻精品日常工具 12 款、學習／測量／音樂 4 款），不複製靜態 `<a class="entry">`，對 `listing-sync.mjs`、`directory-queue.mjs`、`offline.mjs`、`verify.mjs` 與 `site.js` 查版 100% 零破壞。桌機 3 欄、平板 2 欄、手機 4 軌橫滑（scroll-snap），開始搜尋／篩選／切換排序時自動收合讓位。
+- **580 款導覽與效能**：
+  - 統一 `Beta` 單一來源：將原 `app.js` `BETA_SLUGS` 與 `index.html` `data-beta` 聯集（126 款）補齊回寫至 `index.html` `data-beta`，移除 `app.js` 重複硬編碼清單；新增「僅看正式版（`#hideBetaToggle`）」一鍵開關（本機記憶 `webApps.view.hideBeta`，321 → 195 款）。
+  - `.listing` 套用 `content-visibility: auto; contain-intrinsic-size: auto 92px`，保留原生 `Ctrl+F` 與單檔離線可用。
+  - 標籤列去 emoji 與重複 `picks` 膠囊、手機單行橫滑；`REGIONS` 與 `REGION_NAMES` 擴充至 **18 國 × 18 語系**（預設隱藏 0 款未來國家、合批後自動亮起）；底部各國特化改為預設收合抽屜（`#regionalToggle`），搜尋或點地區篩選時自動展開。
+- **驗收結果（本機未提交、未發布）**：
+  - `node tools/offline.mjs` 已重建 `offline.html`。
+  - `node --test tools/verify.mjs`：**40/40 PASS**。
+  - `webapp-kit/tools/stability-lint.mjs webApps`：**0 error, 0 warn**。
+  - `webapp-kit/tools/stability-smoke.mjs webApps`：**6/6 gates PASS**。
+  - 無頭 Edge CDP 專項驗收（桌機 `1280×800`、手機 `390×844` `zh-TW`/`de`/`ar` RTL、搜尋收合精選、隱藏 Beta、地區抽屜與 TW 優先子列、`file://` `offline.html`）：**12/12 PASS**，0 runtime exception、0 水平溢位。
+- **待實機與下一步**：iPhone/Android 實機觸控橫滑手感待確認；待使用者預覽確認後再決定是否 `git & gh` 發布 `v178`。
+
 ## 佇列合批同步 20 筆（17 款版號更新＋3 款新上線，2026-12-26，基準 v157 54e9a5f）
 
 - 消化 `webapp-kit/tools/directory-queue.mjs` 全部 20 筆 `pending` 項目，一次合併更新、重建雙語介紹頁與離線檔，僅編版一次（`v157 → v158`），總款數由 266 增至 **269 款**（540 頁雙語介紹頁＋269 張 SVG 卡片＋`sitemap.xml`）。

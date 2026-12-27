@@ -167,7 +167,7 @@ function selectableLink(link) {
   });
 }
 
-function directoryView(container, prefix, defaultMode) {
+function directoryView(container, prefix, defaultMode, options = {}) {
   const sort = document.getElementById('sort');
   const direction = document.getElementById('direction');
   const modes = ['category','modified','created','byName','recent','favorites'];
@@ -183,10 +183,19 @@ function directoryView(container, prefix, defaultMode) {
   let mode = modes.includes(saved) ? saved : defaultMode;
   let ascending = read('ascending') === 'true';
   let items = [], labels, lang, visible;
+  let regionalExpanded = false;
+  let regionalToggle = null;
+  let regionalPanel = null;
   const favorites = new Set();
   const visits = new Map();
   const headings = new Map();
   for (const key of modes) sort.add(new Option('',key));
+
+  function recordVisit(id) {
+    const now = Date.now();
+    visits.set(id, now);
+    save('visit.'+id, String(now));
+  }
 
   function decorate(item) {
     const {id,row,star} = item;
@@ -210,17 +219,41 @@ function directoryView(container, prefix, defaultMode) {
     };
     function visit(event) {
       if (event.defaultPrevented || !event.target.closest('a') || event.button > 1) return;
-      const now = Date.now();
-      visits.set(id, now);
-      save('visit.'+id, String(now));
+      recordVisit(id);
     }
     row.addEventListener('click',visit);
     row.addEventListener('auxclick',visit);
   }
 
-  const regionOrder = ['JP','US','DE','GB','KR','TW','FR','CA'];
-  const langRegions = {'zh-TW':['TW'], ja:['JP'], ko:['KR'], de:['DE'], fr:['FR','CA'], en:['US','GB','CA']};
+  const regionOrder = ['JP','US','DE','GB','KR','TW','FR','CA','AU','SG','HK','NL','CH','ES','IT','NZ','BR','ID'];
+  const langRegions = {
+    'zh-TW':['TW','HK'], 'zh-CN':['HK','SG','TW'], ja:['JP'], ko:['KR'],
+    de:['DE','CH'], fr:['FR','CH','CA'], es:['ES'], it:['IT','CH'],
+    pt:['BR'], id:['ID'], en:['US','GB','CA','AU','NZ','SG']
+  };
   const bucket = item => item.region ? 'region_' + item.region : item.category;
+
+  function syncRegionalDrawer(counts) {
+    if (!regionalToggle || !regionalPanel) return;
+    let regTotal = 0, regCountries = 0;
+    for (const [key, count] of counts) {
+      if (key.startsWith('region_') && count > 0) {
+        regTotal += count;
+        regCountries++;
+      }
+    }
+    const drawer = regionalToggle.parentElement;
+    drawer.hidden = regTotal === 0;
+    if (regTotal === 0) return;
+    const autoExpand = Boolean(options.shouldExpandRegional?.());
+    const open = autoExpand || regionalExpanded;
+    regionalToggle.setAttribute('aria-expanded', String(open));
+    regionalPanel.hidden = !open;
+    const summaryText = options.regionalSummary
+      ? options.regionalSummary(regTotal, regCountries, lang)
+      : `Regional (${regTotal})`;
+    regionalToggle.querySelector('.regional-toggle-text').textContent = summaryText;
+  }
 
   function filter() {
     const counts = new Map();
@@ -237,6 +270,7 @@ function directoryView(container, prefix, defaultMode) {
       h.hidden = !counts.has(key);
       h.lastChild.textContent = counts.get(key) || 0;
     }
+    syncRegionalDrawer(counts);
     return total;
   }
 
@@ -265,21 +299,47 @@ function directoryView(container, prefix, defaultMode) {
     }
     const fragment = document.createDocumentFragment();
     headings.clear();
+    regionalToggle = null;
+    regionalPanel = null;
+    let regionalDrawer = null;
     for (const item of [...items].sort(compare)) {
       const key = bucket(item);
+      const isRegional = mode === 'category' && key.startsWith('region_');
+      let target = fragment;
+      if (isRegional) {
+        if (!regionalDrawer) {
+          regionalDrawer = document.createElement('div');
+          regionalDrawer.className = 'regional-drawer';
+          regionalToggle = document.createElement('button');
+          regionalToggle.type = 'button';
+          regionalToggle.id = 'regionalToggle';
+          regionalToggle.className = 'regional-toggle';
+          regionalToggle.innerHTML = '<span class="regional-chevron" aria-hidden="true">▸</span><span class="regional-toggle-text"></span>';
+          regionalPanel = document.createElement('div');
+          regionalPanel.className = 'regional-panel';
+          regionalToggle.onclick = () => {
+            regionalExpanded = !regionalExpanded;
+            filter();
+          };
+          regionalDrawer.append(regionalToggle, regionalPanel);
+        }
+        target = regionalPanel;
+      }
       if (mode === 'category' && !headings.has(key)) {
         const h = document.createElement('h2');
         h.className = 'group';
-        h.append(labels[key] || labels.other,document.createElement('span'));
+        const headingLabel = labels[key] || (key.startsWith('region_') && options.regionHeading?.(key.slice(7), lang)) || labels.other;
+        h.append(headingLabel,document.createElement('span'));
         headings.set(key,h);
-        fragment.append(h);
+        target.append(h);
       }
       item.star.setAttribute('aria-label',labels.star+' · '+item.name());
       const stamp = dated ? item[mode] : mode==='recent' ? visits.get(item.id) : 0;
       item.date.hidden = !stamp;
       item.date.textContent = stamp ? format.format(stamp) : '';
-      fragment.append(item.row);
+      target.append(item.row);
     }
+    if (regionalDrawer) fragment.append(regionalDrawer);
     container.replaceChildren(fragment);
     filter();
   }
@@ -288,6 +348,7 @@ function directoryView(container, prefix, defaultMode) {
     mode = sort.value;
     save('mode',mode);
     render();
+    options.onModeChange?.(mode);
   };
   direction.onclick = () => {
     ascending = !ascending;
@@ -312,6 +373,8 @@ function directoryView(container, prefix, defaultMode) {
       for (const option of sort.options) option.textContent = t[option.value];
       render();
     },
-    filter
+    filter,
+    getMode: () => mode,
+    recordVisit
   };
 }
