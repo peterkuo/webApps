@@ -1504,9 +1504,69 @@ function syncRegionUI() {
   }
 }
 
+const BY_TAG_LABEL = {
+  en:'By tag (cross-listed)', 'zh-TW':'依標籤分組（跨區）', 'zh-CN':'按标签分组（跨区）',
+  ja:'タグ別（重複表示）', ko:'태그별 (중복 표시)', es:'Por etiqueta (cruzado)',
+  pt:'Por tag (cruzado)', fr:'Par étiquette (croisé)', de:'Nach Tag (bereichsübergreifend)',
+  it:'Per tag (incrociato)', ru:'По тегам (перекрёстно)', tr:'Etikete göre (çapraz)',
+  ar:'حسب الوسم (متقاطع)', hi:'टैग के अनुसार (क्रॉस)', bn:'ট্যাগ অনুযায়ী (ক্রস)',
+  id:'Per tag (lintas kategori)', vi:'Theo thẻ (chéo nhóm)', th:'ตามแท็ก (แสดงข้ามหมวด)'
+};
+const MORE_RELATED_LABEL = {
+  en:'+ {n} more related →', 'zh-TW':'＋ 另有 {n} 款相關 →', 'zh-CN':'＋ 另有 {n} 款相关 →',
+  ja:'＋ 関連ツール 他 {n} 件 →', ko:'＋ 관련 앱 {n}개 더보기 →', es:'+ {n} más relacionados →',
+  pt:'+ {n} mais relacionados →', fr:'+ {n} autres liés →', de:'+ {n} weitere passende →',
+  it:'+ altri {n} correlati →', ru:'+ ещё {n} по теме →', tr:'+ {n} ilgili daha →',
+  ar:'+ {n} أدوات ذات صلة →', hi:'+ {n} और संबंधित →', bn:'+ আরও {n}টি সম্পর্কিত →',
+  id:'+ {n} terkait lainnya →', vi:'+ {n} công cụ liên quan →', th:'+ อีก {n} รายการที่เกี่ยวข้อง →'
+};
+const CAT_TO_TAG = {
+  twoPlayer:'board', cardGames:'cards', partyGames:'party', puzzles:'puzzle',
+  mathTools:'finance', writingTools:'pdf', timeTools:'time', typingTools:'study',
+  lights:'photo', measures:'measure', music:'music', fun:'care'
+};
+
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category',{
   shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
   isSearching: () => Boolean(query.value.trim()),
+  tagOrder: TAGS.filter(t => t !== 'regional'),
+  tagHeading: (tag, code) => (TAG_NAMES[code] || TAG_NAMES.en)[tag] || tag,
+  modeLabel: (m, code) => m === 'byTag' ? (BY_TAG_LABEL[code] || BY_TAG_LABEL.en) : m,
+  categoryMore: (catKey, visibleItems, code) => {
+    if (query.value.trim() || activeRegion) return null;
+    const tag = CAT_TO_TAG[catKey];
+    if (!tag || activeTags.has(tag)) return null;
+    let extra = 0;
+    for (const item of visibleItems) {
+      if (!item.region && item.category !== catKey && item.tags.includes(tag)) extra++;
+    }
+    if (!extra) return null;
+    const tpl = MORE_RELATED_LABEL[code] || MORE_RELATED_LABEL.en;
+    return { count: extra, label: tpl.replace('{n}', extra) };
+  },
+  onSelectCategoryTag: catKey => {
+    const tag = CAT_TO_TAG[catKey];
+    if (!tag) return;
+    activeTags.clear();
+    activeTags.add(tag);
+    activeRegion = '';
+    if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+      const url = new URL(location.href);
+      url.searchParams.delete('region');
+      if (/region=/i.test(url.hash)) url.hash = '';
+      history.replaceState(null, '', url);
+    }
+    syncTagURL();
+    syncRegionUI();
+    syncTagUI();
+    filter();
+    document.getElementById('exploreAll')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  },
+  bindClone: (copy, item) => {
+    const btn = copy.querySelector('.copy');
+    const orig = item.row.querySelector('.copy');
+    if (btn && orig) btn.onclick = () => orig.click();
+  },
   regionalSummary: (n, c, code) => {
     const fi = FEATURED_I18N[code] || FEATURED_I18N.en;
     return fi.regionalSummary.replace('{n}', n).replace('{c}', c);

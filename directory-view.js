@@ -170,7 +170,7 @@ function selectableLink(link) {
 function directoryView(container, prefix, defaultMode, options = {}) {
   const sort = document.getElementById('sort');
   const direction = document.getElementById('direction');
-  const modes = ['category','modified','created','byName','recent','favorites'];
+  const modes = ['category','byTag','modified','created','byName','recent','favorites'];
   const order = Object.keys(directoryGroups);
   const read = key => {
     try { return localStorage.getItem(prefix + key); } catch { return null; }
@@ -190,6 +190,8 @@ function directoryView(container, prefix, defaultMode, options = {}) {
   let regionalCountry = read('regionalCountry') || '';
   let lastSearching = false;
   const regionalButtons = new Map();
+  const groupMoreButtons = new Map();
+  const extraRows = new Map();
   const favorites = new Set();
   const visits = new Map();
   const headings = new Map();
@@ -216,6 +218,13 @@ function directoryView(container, prefix, defaultMode, options = {}) {
       save('star.'+id,on?'1':'0');
       star.textContent = on ? '★' : '☆';
       star.setAttribute('aria-pressed',String(on));
+      for (const extra of extraRows.get(id) || []) {
+        const s = extra.querySelector('.star');
+        if (s) {
+          s.textContent = on ? '★' : '☆';
+          s.setAttribute('aria-pressed',String(on));
+        }
+      }
       if (mode === 'favorites') {
         render();
         star.focus({preventScroll:true});
@@ -336,21 +345,97 @@ function directoryView(container, prefix, defaultMode, options = {}) {
 
   function filter() {
     const counts = new Map();
+    const visibleItems = [];
     let total = 0;
+    const tagOrder = options.tagOrder || [];
     for (const item of items) {
-      item.row.hidden = !visible(item,labels[item.category]);
-      if (!item.row.hidden) {
+      const show = visible(item,labels[item.category]);
+      item.row.hidden = !show;
+      for (const extra of extraRows.get(item.id) || []) extra.hidden = !show;
+      if (show) {
         total++;
-        const key = bucket(item);
-        counts.set(key,(counts.get(key)||0)+1);
+        visibleItems.push(item);
+        if (mode === 'byTag') {
+          if (item.region) {
+            const rk = 'region_' + item.region;
+            counts.set(rk,(counts.get(rk)||0)+1);
+          } else {
+            for (const tag of item.tags || []) {
+              if (tagOrder.includes(tag)) {
+                const tk = 'tag_' + tag;
+                counts.set(tk,(counts.get(tk)||0)+1);
+              }
+            }
+          }
+        } else {
+          const key = bucket(item);
+          counts.set(key,(counts.get(key)||0)+1);
+        }
       }
     }
     for (const [key,h] of headings) {
       h.hidden = !counts.has(key);
-      h.lastChild.textContent = counts.get(key) || 0;
+      const countEl = h.querySelector('.group-count') || h.lastChild;
+      countEl.textContent = counts.get(key) || 0;
+      const moreBtn = groupMoreButtons.get(key);
+      if (moreBtn) {
+        const info = mode === 'category' ? options.categoryMore?.(key, visibleItems, lang) : null;
+        moreBtn.hidden = !info || !info.count;
+        if (info && info.count) moreBtn.textContent = info.label;
+      }
     }
     syncRegionalDrawer(counts);
     return total;
+  }
+
+  function cloneRow(item) {
+    const copy = item.row.cloneNode(true);
+    copy.classList.add('listing-clone');
+    const starBtn = copy.querySelector('.star');
+    if (starBtn) starBtn.onclick = () => item.star.click();
+    const entryLink = copy.querySelector('a.entry');
+    if (entryLink) {
+      for (const node of entryLink.querySelectorAll('[id]')) node.removeAttribute('id');
+      entryLink.removeAttribute('aria-labelledby');
+      entryLink.removeAttribute('aria-describedby');
+      selectableLink(entryLink);
+      guardLinkGesture(entryLink);
+    }
+    function visit(event) {
+      if (event.defaultPrevented || !event.target.closest('a') || event.button > 1) return;
+      recordVisit(item.id);
+    }
+    copy.addEventListener('click',visit);
+    copy.addEventListener('auxclick',visit);
+    options.bindClone?.(copy, item);
+    let list = extraRows.get(item.id);
+    if (!list) { list = []; extraRows.set(item.id, list); }
+    list.push(copy);
+    return copy;
+  }
+
+  function ensureRegionalDrawer() {
+    if (regionalToggle && regionalPanel) return regionalToggle.parentElement;
+    const regionalDrawer = document.createElement('div');
+    regionalDrawer.className = 'regional-drawer';
+    regionalToggle = document.createElement('button');
+    regionalToggle.type = 'button';
+    regionalToggle.id = 'regionalToggle';
+    regionalToggle.className = 'regional-toggle';
+    regionalToggle.innerHTML = '<span class="regional-chevron" aria-hidden="true">▸</span><span class="regional-toggle-text"></span>';
+    regionalPanel = document.createElement('div');
+    regionalPanel.className = 'regional-panel';
+    regionalPicker = document.createElement('div');
+    regionalPicker.id = 'regionalPicker';
+    regionalPicker.className = 'regional-picker';
+    regionalPicker.setAttribute('role', 'group');
+    regionalPanel.append(regionalPicker);
+    regionalToggle.onclick = () => {
+      regionalExpanded = !regionalExpanded;
+      filter();
+    };
+    regionalDrawer.append(regionalToggle, regionalPanel);
+    return regionalDrawer;
   }
 
   function render() {
@@ -378,43 +463,98 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     }
     const fragment = document.createDocumentFragment();
     headings.clear();
+    groupMoreButtons.clear();
+    extraRows.clear();
     regionalToggle = null;
     regionalPanel = null;
     regionalPicker = null;
     let regionalDrawer = null;
+
+    if (mode === 'byTag') {
+      const tagOrder = options.tagOrder || [];
+      const tagBuckets = new Map(tagOrder.map(t => [t, []]));
+      const regionalItems = [];
+      for (const item of items) {
+        item.star.setAttribute('aria-label',labels.star+' · '+item.name());
+        item.date.hidden = true;
+        item.date.textContent = '';
+        if (item.region) {
+          regionalItems.push(item);
+        } else {
+          for (const tag of item.tags || []) {
+            if (tagBuckets.has(tag)) tagBuckets.get(tag).push(item);
+          }
+        }
+      }
+      const placed = new Set();
+      for (const [tag, list] of tagBuckets) {
+        if (!list.length) continue;
+        const key = 'tag_' + tag;
+        const h = document.createElement('h2');
+        h.className = 'group';
+        const cnt = document.createElement('span');
+        cnt.className = 'group-count';
+        const headingLabel = options.tagHeading?.(tag, lang) || tag;
+        h.append(headingLabel, cnt);
+        headings.set(key, h);
+        fragment.append(h);
+        for (const item of list) {
+          if (!placed.has(item.id)) {
+            placed.add(item.id);
+            fragment.append(item.row);
+          } else {
+            fragment.append(cloneRow(item));
+          }
+        }
+      }
+      if (regionalItems.length) {
+        regionalItems.sort((a,b) => (sortedRegions.indexOf(a.region) + 1 || 99) - (sortedRegions.indexOf(b.region) + 1 || 99));
+        regionalDrawer = ensureRegionalDrawer();
+        for (const item of regionalItems) {
+          const key = 'region_' + item.region;
+          if (!headings.has(key)) {
+            const h = document.createElement('h2');
+            h.className = 'group';
+            const cnt = document.createElement('span');
+            cnt.className = 'group-count';
+            const headingLabel = labels[key] || options.regionHeading?.(item.region, lang) || item.region;
+            h.append(headingLabel, cnt);
+            headings.set(key, h);
+            regionalPanel.append(h);
+          }
+          regionalPanel.append(item.row);
+        }
+        fragment.append(regionalDrawer);
+      }
+      container.replaceChildren(fragment);
+      filter();
+      return;
+    }
+
     for (const item of [...items].sort(compare)) {
       const key = bucket(item);
       const isRegional = mode === 'category' && key.startsWith('region_');
       let target = fragment;
       if (isRegional) {
-        if (!regionalDrawer) {
-          regionalDrawer = document.createElement('div');
-          regionalDrawer.className = 'regional-drawer';
-          regionalToggle = document.createElement('button');
-          regionalToggle.type = 'button';
-          regionalToggle.id = 'regionalToggle';
-          regionalToggle.className = 'regional-toggle';
-          regionalToggle.innerHTML = '<span class="regional-chevron" aria-hidden="true">▸</span><span class="regional-toggle-text"></span>';
-          regionalPanel = document.createElement('div');
-          regionalPanel.className = 'regional-panel';
-          regionalPicker = document.createElement('div');
-          regionalPicker.id = 'regionalPicker';
-          regionalPicker.className = 'regional-picker';
-          regionalPicker.setAttribute('role', 'group');
-          regionalPanel.append(regionalPicker);
-          regionalToggle.onclick = () => {
-            regionalExpanded = !regionalExpanded;
-            filter();
-          };
-          regionalDrawer.append(regionalToggle, regionalPanel);
-        }
+        if (!regionalDrawer) regionalDrawer = ensureRegionalDrawer();
         target = regionalPanel;
       }
       if (mode === 'category' && !headings.has(key)) {
         const h = document.createElement('h2');
         h.className = 'group';
+        const cnt = document.createElement('span');
+        cnt.className = 'group-count';
         const headingLabel = labels[key] || (key.startsWith('region_') && options.regionHeading?.(key.slice(7), lang)) || labels.other;
-        h.append(headingLabel,document.createElement('span'));
+        h.append(headingLabel, cnt);
+        if (!isRegional && options.onSelectCategoryTag) {
+          const moreBtn = document.createElement('button');
+          moreBtn.type = 'button';
+          moreBtn.className = 'group-more';
+          moreBtn.hidden = true;
+          moreBtn.onclick = () => options.onSelectCategoryTag(key);
+          h.append(moreBtn);
+          groupMoreButtons.set(key, moreBtn);
+        }
         headings.set(key,h);
         target.append(h);
       }
@@ -455,7 +595,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
       labelSizes(t);
       lang = code;
       sort.setAttribute('aria-label',t.sortBy);
-      for (const option of sort.options) option.textContent = t[option.value];
+      for (const option of sort.options) option.textContent = t[option.value] || options.modeLabel?.(option.value, code) || option.value;
       render();
     },
     filter,
