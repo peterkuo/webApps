@@ -186,6 +186,10 @@ function directoryView(container, prefix, defaultMode, options = {}) {
   let regionalExpanded = false;
   let regionalToggle = null;
   let regionalPanel = null;
+  let regionalPicker = null;
+  let regionalCountry = read('regionalCountry') || '';
+  let lastSearching = false;
+  const regionalButtons = new Map();
   const favorites = new Set();
   const visits = new Map();
   const headings = new Map();
@@ -235,11 +239,15 @@ function directoryView(container, prefix, defaultMode, options = {}) {
 
   function syncRegionalDrawer(counts) {
     if (!regionalToggle || !regionalPanel) return;
-    let regTotal = 0, regCountries = 0;
-    for (const [key, count] of counts) {
-      if (key.startsWith('region_') && count > 0) {
-        regTotal += count;
-        regCountries++;
+    let regTotal = 0;
+    const pref = langRegions[lang] || [];
+    const sortedRegions = [...pref, ...regionOrder.filter(r => !pref.includes(r))];
+    const availableRegions = [];
+    for (const r of sortedRegions) {
+      const c = counts.get('region_' + r) || 0;
+      if (c > 0) {
+        regTotal += c;
+        availableRegions.push(r);
       }
     }
     const drawer = regionalToggle.parentElement;
@@ -250,9 +258,80 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     regionalToggle.setAttribute('aria-expanded', String(open));
     regionalPanel.hidden = !open;
     const summaryText = options.regionalSummary
-      ? options.regionalSummary(regTotal, regCountries, lang)
+      ? options.regionalSummary(regTotal, availableRegions.length, lang)
       : `Regional (${regTotal})`;
     regionalToggle.querySelector('.regional-toggle-text').textContent = summaryText;
+
+    const searching = Boolean(options.isSearching?.());
+    if (searching && !lastSearching) {
+      regionalCountry = '*';
+    } else if (!searching && lastSearching && regionalCountry === '*') {
+      regionalCountry = read('regionalCountry') || '';
+    }
+    lastSearching = searching;
+
+    let effective = availableRegions[0];
+    if (availableRegions.length > 1) {
+      if (regionalCountry === '*') effective = '*';
+      else if (availableRegions.includes(regionalCountry)) effective = regionalCountry;
+      else effective = availableRegions[0];
+    }
+
+    if (regionalPicker) {
+      regionalPicker.hidden = availableRegions.length <= 1;
+      if (!regionalPicker.hidden) {
+        regionalPicker.textContent = '';
+        for (const r of availableRegions) {
+          let btn = regionalButtons.get(r);
+          if (!btn) {
+            btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'regional-country-btn';
+            btn.dataset.region = r;
+            btn.onclick = () => {
+              regionalCountry = r;
+              save('regionalCountry', r);
+              filter();
+            };
+            regionalButtons.set(r, btn);
+          }
+          const name = options.regionLabel ? options.regionLabel(r, lang) : r;
+          const cnt = counts.get('region_' + r) || 0;
+          btn.setAttribute('aria-pressed', String(effective === r));
+          btn.innerHTML = `<span class="region-code" dir="ltr">${r}</span> ${name} <small>${cnt}</small>`;
+          regionalPicker.append(btn);
+        }
+        let allBtn = regionalButtons.get('*');
+        if (!allBtn) {
+          allBtn = document.createElement('button');
+          allBtn.type = 'button';
+          allBtn.className = 'regional-country-btn regional-country-all';
+          allBtn.dataset.region = '*';
+          allBtn.onclick = () => {
+            regionalCountry = '*';
+            save('regionalCountry', '*');
+            filter();
+          };
+          regionalButtons.set('*', allBtn);
+        }
+        const allLabel = options.regionAllLabel ? options.regionAllLabel(lang) : 'All';
+        allBtn.setAttribute('aria-pressed', String(effective === '*'));
+        allBtn.innerHTML = `${allLabel} <small>${regTotal}</small>`;
+        regionalPicker.append(allBtn);
+      }
+    }
+
+    if (effective !== '*') {
+      const activeKey = 'region_' + effective;
+      for (const [key, h] of headings) {
+        if (key.startsWith('region_') && key !== activeKey) h.hidden = true;
+      }
+      for (const item of items) {
+        if (!item.row.hidden && item.region && item.region !== effective) {
+          item.row.hidden = true;
+        }
+      }
+    }
   }
 
   function filter() {
@@ -301,6 +380,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     headings.clear();
     regionalToggle = null;
     regionalPanel = null;
+    regionalPicker = null;
     let regionalDrawer = null;
     for (const item of [...items].sort(compare)) {
       const key = bucket(item);
@@ -317,6 +397,11 @@ function directoryView(container, prefix, defaultMode, options = {}) {
           regionalToggle.innerHTML = '<span class="regional-chevron" aria-hidden="true">▸</span><span class="regional-toggle-text"></span>';
           regionalPanel = document.createElement('div');
           regionalPanel.className = 'regional-panel';
+          regionalPicker = document.createElement('div');
+          regionalPicker.id = 'regionalPicker';
+          regionalPicker.className = 'regional-picker';
+          regionalPicker.setAttribute('role', 'group');
+          regionalPanel.append(regionalPicker);
           regionalToggle.onclick = () => {
             regionalExpanded = !regionalExpanded;
             filter();

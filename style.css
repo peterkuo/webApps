@@ -309,6 +309,12 @@ dialog .info{margin-bottom:8px}
 .regional-chevron{display:inline-block;transition:transform .16s;font-size:14px;line-height:1}
 .regional-toggle[aria-expanded="true"] .regional-chevron{transform:rotate(90deg)}
 .regional-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 14px;padding-top:10px}
+.regional-picker{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 10px;border-radius:12px;background:#f4f8f5;border:1px solid #d5e3db}
+.regional-country-btn{min-height:32px;padding:4px 10px;border-radius:999px;border:1px solid #c4d6cb;background:#fff;color:#233b33;font:600 12.5px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:4px}
+.regional-country-btn:hover{border-color:var(--green);color:var(--green)}
+.regional-country-btn[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.regional-country-btn small{opacity:.78;font-size:.86em;font-variant-numeric:tabular-nums}
+.regional-country-all{border-style:dashed}
 @media(min-width:900px){.regional-panel{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 @media(max-width:899px){

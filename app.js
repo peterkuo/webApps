@@ -1506,9 +1506,18 @@ function syncRegionUI() {
 
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category',{
   shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
+  isSearching: () => Boolean(query.value.trim()),
   regionalSummary: (n, c, code) => {
     const fi = FEATURED_I18N[code] || FEATURED_I18N.en;
     return fi.regionalSummary.replace('{n}', n).replace('{c}', c);
+  },
+  regionLabel: (regionCode, code) => {
+    const labels = REGION_NAMES[code] || REGION_NAMES.en;
+    return labels[regionCode] || regionCode;
+  },
+  regionAllLabel: code => {
+    const labels = REGION_NAMES[code] || REGION_NAMES.en;
+    return labels.all || 'All';
   },
   regionHeading: (regionCode, code) => {
     const labels = REGION_NAMES[code] || REGION_NAMES.en;
