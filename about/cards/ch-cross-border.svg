@@ -3,10 +3,10 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#d2e2f0" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#e5eef6" stroke="#d2e2f0" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#2563a6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></g>
-  <text x="248" y="156" fill="#2563a6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Offline Grenzgänger cross-border commuter self-check for Switzerland (DE 4.5%/60d, FR 40%, IT 20km/25%) and 25%/50% EU social security rules.</text>
+  <text x="248" y="156" fill="#2563a6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Commuting to Switzerland from DE, FR, or IT? Check cross-border tax and remote-work limits.</text>
   <text x="248" y="216" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">CH Cross-Border Permit &amp; Tax</text>
   <text x="96" y="308" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">瑞士跨境通勤 Grenzgänger 自檢</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Offline Grenzgänger cross-border commuter self-check for Switzerland (DE</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Commuting to Switzerland from DE, FR, or IT? Check cross-border tax and </text>
   <g transform="translate(96 446)">
     <rect width="1008" height="72" rx="18" fill="#e5eef6"/>
     <text x="28" y="45" fill="#1d4368" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>

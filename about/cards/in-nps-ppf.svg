@@ -3,10 +3,10 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#dfd6f0" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#eeeaf6" stroke="#dfd6f0" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#6244a8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></g>
-  <text x="248" y="156" fill="#6244a8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Offline India retirement comparator pitting 15-year EEE PPF (7.1%) against NPS tax benefits, employer 80CCD(2), and 60/40 exit rules.</text>
+  <text x="248" y="156" fill="#6244a8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Compare India's tax-exempt PPF against NPS retirement benefits, employer matches, and exit rules.</text>
   <text x="248" y="216" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">IN PPF vs NPS Tax Calc</text>
   <text x="96" y="308" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">印度 PPF vs NPS 退休節稅比較</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Offline India retirement comparator pitting 15-year EEE PPF (7.1%) again</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Compare India's tax-exempt PPF against NPS retirement benefits, employer</text>
   <g transform="translate(96 446)">
     <rect width="1008" height="72" rx="18" fill="#eeeaf6"/>
     <text x="28" y="45" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>

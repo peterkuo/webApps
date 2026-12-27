@@ -3,10 +3,10 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#d3dde6" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#e6ebf0" stroke="#d3dde6" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#2d4b66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></g>
-  <text x="248" y="156" fill="#2d4b66" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Generate cryptographic passwords and Diceware passphrases offline with real-time entropy and crack-time estimates.</text>
+  <text x="248" y="156" fill="#2d4b66" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Generate strong random passwords or memorable word passphrases with live crack-time estimates.</text>
   <text x="248" y="216" fill="#1d2d3d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Pass Forge</text>
   <text x="96" y="308" fill="#1d2d3d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">強密碼產生器</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Generate cryptographic passwords and Diceware passphrases offline with r</text>
+  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Generate strong random passwords or memorable word passphrases with live</text>
   <g transform="translate(96 446)">
     <rect width="1008" height="72" rx="18" fill="#e6ebf0"/>
     <text x="28" y="45" fill="#1d2d3d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
