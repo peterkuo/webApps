@@ -585,7 +585,8 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [India Tax Regime: New vs Old](https://peterkuo.github.io/in-tax-regime/) | [in-tax-regime](https://github.com/peterkuo/in-tax-regime) |
 | [Thai Buddhist Year BE–CE (Thailand)](https://peterkuo.github.io/th-buddhist-year/) | [th-buddhist-year](https://github.com/peterkuo/th-buddhist-year) |
 | [VN BHXH Lump-Sum Calc (Vietnam)](https://peterkuo.github.io/vn-bhxh-lump/) | [vn-bhxh-lump](https://github.com/peterkuo/vn-bhxh-lump) |
-| [VN Gross to Net Salary (Vietnam)](https://peterkuo.github.io/vn-gross-net/) | [vn-gross-net](https://github.com/peterkuo/vn-gross-net) |
+| [VN Gross to Net Salary (Vietnam)](https://peterkuo.github.io/vn-gross-net/)
+- [Regex Lab](https://peterkuo.github.io/regex-lab/) | [vn-gross-net](https://github.com/peterkuo/vn-gross-net) |
 
 ## Development
 

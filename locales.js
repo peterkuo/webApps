@@ -22452,3 +22452,77 @@ for (const [code, labels] of Object.entries({
     "summary559": "เครื่องคำนวณเงินเดือน Gross ↔ Net ในเวียดนามแบบออฟไลน์ พร้อมเพดานประกันสังคม 8%, ประกันสุขภาพ 1.5%, ว่างงาน 1%, ลดหย่อนครอบครัว และภาษี 7 ขั้น"
   }
 })) Object.assign(messages[code], labels);
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app560": "Regex Lab",
+    "summary560": "Offline real-time regex debugger with live group highlighting, plain-language breakdown, replace preview, and cheat sheet."
+  },
+  "zh-TW": {
+    "app560": "正規表達式除錯器",
+    "summary560": "離線即時正規表達式除錯器，支援群組即時高亮、白話語法拆解、取代預覽、常用範本與速查表。"
+  },
+  "zh-CN": {
+    "app560": "正则表达式调试器",
+    "summary560": "离线实时正则表达式调试器，支持分组实时高亮、白话语法拆解、替换预览、常用模板与速查表。"
+  },
+  "ja": {
+    "app560": "正規表現デバッガー",
+    "summary560": "オフライン対応のリアルタイム正規表現デバッガー。グループ強調、やさしい構文解説、置換プレビュー、早見表付き。"
+  },
+  "ko": {
+    "app560": "정규식 디버거",
+    "summary560": "오프라인 실시간 정규식 디버거. 캡처 그룹 강조, 쉬운 구문 풀이, 치환 미리보기, 템플릿과 치트시트를 제공합니다."
+  },
+  "es": {
+    "app560": "Laboratorio Regex",
+    "summary560": "Depurador de expresiones regulares en tiempo real sin conexión con resaltado de grupos, explicación clara, vista previa de reemplazo y guía."
+  },
+  "pt": {
+    "app560": "Laboratório Regex",
+    "summary560": "Depurador de regex em tempo real offline com destaque de grupos, explicação simples, prévia de substituição e guia rápido."
+  },
+  "fr": {
+    "app560": "Atelier Regex",
+    "summary560": "Débogueur d’expressions régulières hors ligne en temps réel avec surlignage des groupes, explication claire, aperçu de remplacement et mémento."
+  },
+  "de": {
+    "app560": "Regex-Werkstatt",
+    "summary560": "Offline-Regex-Debugger in Echtzeit mit Gruppen-Hervorhebung, verständlicher Erklärung, Ersetzen-Vorschau und Spickzettel."
+  },
+  "it": {
+    "app560": "Laboratorio Regex",
+    "summary560": "Debugger regex offline in tempo reale con evidenziazione gruppi, spiegazione chiara, anteprima sostituzione e guida rapida."
+  },
+  "ru": {
+    "app560": "Отладчик Regex",
+    "summary560": "Офлайн-отладчик регулярных выражений в реальном времени с подсветкой групп, понятным разбором, предпросмотром замены и шпаргалкой."
+  },
+  "tr": {
+    "app560": "Regex Laboratuvarı",
+    "summary560": "Çevrimdışı gerçek zamanlı regex hata ayıklayıcı: grup vurgulama, sade sözdizimi açıklaması, değiştirme önizlemesi ve kılavuz."
+  },
+  "ar": {
+    "app560": "مختبر التعبيرات النمطية",
+    "summary560": "مصحح تعبيرات نمطية فوري دون اتصال مع تمييز المجموعات وشرح مبسط ومعاينة الاستبدال ودليل سريع."
+  },
+  "hi": {
+    "app560": "रेगेक्स प्रयोगशाला",
+    "summary560": "ऑफ़लाइन रियल-टाइम रेगेक्स डीबगर: लाइव ग्रुप हाइलाइटिंग, सरल व्याख्या, रिप्लेस प्रीव्यू और चीट शीट।"
+  },
+  "bn": {
+    "app560": "রেজেক্স পরীক্ষাগার",
+    "summary560": "অফলাইন রিয়েল-টাইম রেজেক্স ডিবাগার: লাইভ গ্রুপ হাইলাইট, সহজ ব্যাখ্যা, রিপ্লেস প্রিভিউ এবং চিট শিট।"
+  },
+  "id": {
+    "app560": "Laboratorium Regex",
+    "summary560": "Debugger regex real-time offline dengan sorotan grup langsung, penjelasan mudah, pratinjau penggantian, dan panduan ringkas."
+  },
+  "vi": {
+    "app560": "Phòng thử Regex",
+    "summary560": "Trình gỡ lỗi Regex ngoại tuyến theo thời gian thực với tô sáng nhóm, giải thích dễ hiểu, xem trước thay thế và bảng tra nhanh."
+  },
+  "th": {
+    "app560": "ตัวทดสอบ Regex",
+    "summary560": "ตัวทดสอบ Regex ออฟไลน์แบบเรียลไทม์ พร้อมไฮไลต์กลุ่ม อธิบายไวยากรณ์เข้าใจง่าย พรีวิวการแทนที่ และตารางสรุป"
+  }
+})) Object.assign(messages[code], labels);
