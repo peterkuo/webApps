@@ -650,7 +650,49 @@ function readInitialRegion() {
 }
 let activeRegion = readInitialRegion();
 
-const TAGS = ["board","master-ai","mahjong","cards","puzzle","party","pdf","photo","study","time","music","finance","law","measure","care","utility","regional"];
+const AUDIENCES = ['elders','kids','students','work','creators'];
+const AUDIENCE_SETS = {
+  elders: new Set(['big-text-board','face-to-face','remote-guide','day-clock','bp-logbook','bp-log','pill-relay','sos-card','safe-lock-check','lock-check','clear-loupe','freeze-glass','simple-calculator','simple-stopwatch','sudoku-zen','xiangqi','dark-chess','taiwan-mahjong']),
+  kids: new Set(['mental-math','times-grid','column-math','frac-slice','time-dial','balance-beam','net-fold','voxel-view','angle-bench','recorder-board','dictation-box','typing-studio','origami-fold-guide','lightbox','note-paper','drinks','dice','lucky-top','flipbook-anim']),
+  students: new Set(['flash-deck','mask-study','focus-clock','sound-nest','typing-studio','kana-drill','auto-echo','citation-forge','graph-calc','mind-map','pocket-omr','dictation-box']),
+  work: new Set(['pdf-forge','sign-local','watermark-shield','resume-craft','print-sheet','doc-cam','text-diff','list-match','teleprompter','quick-quote','labor-receipt','kanban-board','world-meet','table-to-csv']),
+  creators: new Set(['same-frame','fill-light','snap-polish','batch-pix','film-carousel','id-photo-crop','stitch-long','palette-extract','neg-loupe','camera-lucida','clapperboard','thumbnail-composer','svg-trace','svg-trace-vector'])
+};
+const AUDIENCE_ALL = new Set(Object.values(AUDIENCE_SETS).flatMap(s => [...s]));
+const AUDIENCE_NAMES = {
+  en:     {all:'All groups', elders:'Seniors', kids:'Kids & Family', students:'Students', work:'Work & Office', creators:'Photo & Creators'},
+  'zh-TW':{all:'全部族群', elders:'長輩友善', kids:'小孩與親子', students:'學生與考生', work:'職場與上班族', creators:'攝影與創作者'},
+  'zh-CN':{all:'全部人群', elders:'长辈友好', kids:'儿童与亲子', students:'学生与备考', work:'职场与办公', creators:'摄影与创作者'},
+  ja:     {all:'すべて', elders:'シニア向け', kids:'子ども・親子', students:'学生・受験', work:'仕事・オフィス', creators:'写真・クリエイター'},
+  ko:     {all:'전체 대상', elders:'어르신 친화', kids:'어린이·가족', students:'학생·수험생', work:'직장·업무', creators:'사진·크리에이터'},
+  es:     {all:'Todos', elders:'Mayores', kids:'Niños y familia', students:'Estudiantes', work:'Oficina', creators:'Foto y creadores'},
+  pt:     {all:'Todos', elders:'Idosos', kids:'Crianças', students:'Estudantes', work:'Trabalho', creators:'Foto e criadores'},
+  fr:     {all:'Tous', elders:'Seniors', kids:'Enfants & famille', students:'Étudiants', work:'Bureau', creators:'Photo & créateurs'},
+  de:     {all:'Alle', elders:'Senioren', kids:'Kinder & Familie', students:'Studierende', work:'Büro & Job', creators:'Foto & Kreative'},
+  it:     {all:'Tutti', elders:'Anziani', kids:'Bambini', students:'Studenti', work:'Ufficio', creators:'Foto e creatori'},
+  ru:     {all:'Все группы', elders:'Для пожилых', kids:'Детям и семье', students:'Студентам', work:'Для работы', creators:'Фото и авторам'},
+  tr:     {all:'Tüm gruplar', elders:'Yaşlı dostu', kids:'Çocuk ve aile', students:'Öğrenciler', work:'İş ve ofis', creators:'Fotoğraf ve üretim'},
+  ar:     {all:'كل الفئات', elders:'كبار السن', kids:'الأطفال والأسرة', students:'الطلاب', work:'العمل والمكتب', creators:'التصوير والمبدعون'},
+  hi:     {all:'सभी वर्ग', elders:'वरिष्ठजन', kids:'बच्चे और परिवार', students:'छात्र', work:'ऑफ़िस व काम', creators:'फ़ोटो व क्रिएटर'},
+  bn:     {all:'সব দল', elders:'বয়স্ক বান্ধব', kids:'শিশু ও পরিবার', students:'শিক্ষার্থী', work:'অফিস ও কাজ', creators:'ফটো ও ক্রিয়েটর'},
+  id:     {all:'Semua', elders:'Lansia', kids:'Anak & keluarga', students:'Pelajar', work:'Kerja & kantor', creators:'Foto & kreator'},
+  vi:     {all:'Mọi nhóm', elders:'Người lớn tuổi', kids:'Trẻ em & gia đình', students:'Học sinh', work:'Công sở', creators:'Ảnh & sáng tạo'},
+  th:     {all:'ทุกกลุ่ม', elders:'ผู้สูงอายุ', kids:'เด็กและครอบครัว', students:'นักเรียนนักศึกษา', work:'คนทำงาน', creators:'ถ่ายภาพและครีเอเตอร์'}
+};
+function readInitialAudience() {
+  if (typeof location === 'undefined') return '';
+  const search = location.search || '';
+  const fromQuery = typeof URLSearchParams === 'function'
+    ? new URLSearchParams(search).get('audience')
+    : (search.match(/(?:^\?|&)audience=([a-z]+)(?:&|$)/i) || [])[1];
+  const fromHash = ((location.hash || '').match(/(?:^|[#&])audience=([a-z]+)(?:&|$)/i) || [])[1];
+  const raw = (fromQuery || fromHash || '').toLowerCase();
+  return AUDIENCES.includes(raw) ? raw : '';
+}
+let activeAudience = readInitialAudience();
+
+
+const TAGS = ["board","master-ai","mahjong","cards","puzzle","party","calm","quotes","pdf","photo","study","time","music","finance","law","measure","care","utility","audience","regional"];
 
 const FEATURED_GROUPS = [
   { key: 'board', slugs: ['xiangqi-master','chess-master','go-19x19-master','shogi-master','othello-master','gomoku-master','dark-chess','battleship'] },
@@ -1078,7 +1120,12 @@ const TAG_NAMES = {
   }
 };
 
+// TAG_NAMES_EXTRA_PATCH
+for (const [c, m] of Object.entries({"en":{"calm":"Calm & Relax","quotes":"Quotes & Notes","audience":"By Audience"},"zh-TW":{"calm":"療癒舒壓","quotes":"語錄小語","audience":"族群專區"},"zh-CN":{"calm":"治愈解压","quotes":"语录小语","audience":"人群专区"},"ja":{"calm":"癒やし","quotes":"名言・小語","audience":"対象別"},"ko":{"calm":"힐링・휴식","quotes":"명언・한마디","audience":"대상별"},"es":{"calm":"Calma","quotes":"Frases","audience":"Por público"},"pt":{"calm":"Calma","quotes":"Frases","audience":"Por público"},"fr":{"calm":"Détente","quotes":"Citations","audience":"Par public"},"de":{"calm":"Entspannung","quotes":"Zitate","audience":"Zielgruppen"},"it":{"calm":"Relax","quotes":"Citazioni","audience":"Per pubblico"},"ru":{"calm":"Антистресс","quotes":"Цитаты","audience":"Для кого"},"tr":{"calm":"Rahatlama","quotes":"Sözler","audience":"Kitleye göre"},"ar":{"calm":"هدوء واسترخاء","quotes":"اقتباسات","audience":"حسب الفئة"},"hi":{"calm":"शांति","quotes":"सुविचार","audience":"वर्ग अनुसार"},"bn":{"calm":"শান্তি","quotes":"উক্তি","audience":"গোষ্ঠী অনুযায়ী"},"id":{"calm":"Relaksasi","quotes":"Kutipan","audience":"Untuk siapa"},"vi":{"calm":"Thư giãn","quotes":"Trích dẫn","audience":"Theo đối tượng"},"th":{"calm":"ผ่อนคลาย","quotes":"คำคม","audience":"ตามกลุ่มผู้ใช้"}})) Object.assign(TAG_NAMES[c], m);
+
 const TAG_SETS = {
+  calm: new Set(['sound-nest','breath-halo','breath-pacer','incense-timer','sand-glass','sand-frame','ink-stone','wind-chime','warm-cup','pocket-radio','sky-swatch','music-strip','offline-answering','night-light','drinks','talisman-maker','ink-calligraphy','mood-pixels','dot-year','stretch-flow']),
+  quotes: new Set(['one-verse','world-words','letter-shards','atelier-notes','serendipity-log','mental-bullets','reframe-ask','nature-heuristics','lucky-top','door-note','prism-letter','off-duty-slip','owe-you-one','iching-coins']),
   picks: new Set(["typing-studio","xiangqi-master","chess-master","note-paper","mental-math","big-text-board","find-me","dice"]),
   board: new Set(["xiangqi","xiangqi-master","chess","chess-master","othello","othello-master","gomoku","gomoku-master","connect-four","battleship","amazons","checkers","dark-chess","go-19x19","go-19x19-master","go-9x9","go-9x9-master","mancala","quoridor","shogi","shogi-master","backgammon","backgammon-master","dots-and-boxes","hive","nine-mens-morris","hex","hex-master","quarto","stratego","ultimate-ttt","chinese-checkers","chess-clock"]),
   mahjong: new Set(["taiwan-mahjong","riichi-mahjong","hongkong-mahjong","mcr-mahjong","sichuan-mahjong"]),
@@ -1099,16 +1146,17 @@ const TAG_SETS = {
 const CAT_FALLBACK = {
   twoPlayer:'board', cardGames:'cards', partyGames:'party', puzzles:'puzzle',
   mathTools:'finance', writingTools:'pdf', timeTools:'time', typingTools:'study',
-  lights:'photo', measures:'measure', music:'music', fun:'care', other:'utility'
+  lights:'photo', measures:'measure', music:'music', fun:'care', calm:'calm', quotes:'quotes', other:'utility'
 };
 function computeTags(slug, region) {
   const out = [];
   if (TAG_SETS.board.has(slug)) out.push('board');
   if (slug.endsWith('-master')) out.push('master-ai');
   for (const tag of TAGS) {
-    if (tag === 'board' || tag === 'master-ai' || tag === 'regional') continue;
+    if (tag === 'board' || tag === 'master-ai' || tag === 'regional' || tag === 'audience') continue;
     if (TAG_SETS[tag]?.has(slug)) out.push(tag);
   }
+  if (AUDIENCE_ALL.has(slug)) out.push('audience');
   if (region) out.push('regional');
   if (!out.length) out.push(CAT_FALLBACK[directoryCategory(slug)] || 'utility');
   return out;
@@ -1256,6 +1304,7 @@ hideBetaBtn.onclick = () => {
   hideBeta = !hideBeta;
   hideBetaBtn.setAttribute('aria-pressed', String(hideBeta));
   try { localStorage.setItem(hideBetaKey, hideBeta ? '1' : '0'); } catch {}
+  syncAudienceUI();
   syncRegionUI();
   syncTagUI();
   filter();
@@ -1294,10 +1343,20 @@ for (const tag of TAGS) {
           history.replaceState(null, '', url);
         }
       }
+      if (tag === 'audience') {
+        activeAudience = '';
+        if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+          const url = new URL(location.href);
+          url.searchParams.delete('audience');
+          if (/audience=/i.test(url.hash)) url.hash = '';
+          history.replaceState(null, '', url);
+        }
+      }
     } else {
       activeTags.add(tag);
     }
     syncTagURL();
+    syncAudienceUI();
     syncRegionUI();
     syncTagUI();
     filter();
@@ -1312,13 +1371,17 @@ tagClearBtn.hidden = true;
 tagClearBtn.onclick = () => {
   activeTags.clear();
   activeRegion = '';
+  activeAudience = '';
   syncTagURL();
   if (typeof location !== 'undefined' && location.protocol !== 'file:') {
     const url = new URL(location.href);
     url.searchParams.delete('region');
-    if (/region=/i.test(url.hash)) url.hash = '';
+    url.searchParams.delete('audience');
+    if (/(?:region|audience)=/i.test(url.hash)) url.hash = '';
     history.replaceState(null, '', url);
   }
+  syncAudienceUI();
+  syncAudienceUI();
   syncRegionUI();
   syncTagUI();
   filter();
@@ -1347,6 +1410,7 @@ function makeRegionSubPill(code) {
       history.replaceState(null, '', url);
     }
     syncTagURL();
+    syncAudienceUI();
     syncRegionUI();
     syncTagUI();
     filter();
@@ -1356,7 +1420,42 @@ function makeRegionSubPill(code) {
 }
 makeRegionSubPill('');
 for (const code of REGIONS) makeRegionSubPill(code);
-document.querySelector('.tools')?.after(featuredSection, exploreBar, tagBar, regionSubBar);
+
+// Expandable audience sub-bar (visible when 'audience' tag or ?audience= is active).
+const audienceSubBar = document.createElement('div');
+audienceSubBar.id = 'audienceSubBar';
+audienceSubBar.className = 'region-sub-bar audience-sub-bar';
+audienceSubBar.hidden = true;
+const audienceSubButtons = new Map();
+function makeAudienceSubPill(aud) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'region-pill';
+  btn.dataset.audience = aud;
+  btn.onclick = () => {
+    activeAudience = activeAudience === aud ? '' : aud;
+    if (activeAudience) activeTags.add('audience');
+    if (typeof location !== 'undefined' && location.protocol !== 'file:') {
+      const url = new URL(location.href);
+      if (activeAudience) url.searchParams.set('audience', activeAudience);
+      else url.searchParams.delete('audience');
+      if (/audience=/i.test(url.hash)) url.hash = '';
+      history.replaceState(null, '', url);
+    }
+    syncTagURL();
+    syncAudienceUI();
+    syncAudienceUI();
+    syncRegionUI();
+    syncTagUI();
+    filter();
+  };
+  audienceSubBar.append(btn);
+  audienceSubButtons.set(aud, btn);
+}
+makeAudienceSubPill('');
+for (const aud of AUDIENCES) makeAudienceSubPill(aud);
+
+document.querySelector('.tools')?.after(featuredSection, exploreBar, tagBar, audienceSubBar, regionSubBar);
 
 // Device preference badges (only for tools with clear hardware/screen preference) & compact filter.
 const DEVICE_SETS = {
@@ -1416,6 +1515,7 @@ if (orderingBox && typeof document.createElement === 'function') {
       else url.searchParams.delete('device');
       history.replaceState(null, '', url);
     }
+    syncAudienceUI();
     syncRegionUI();
     syncTagUI();
     filter();
@@ -1436,13 +1536,14 @@ function syncTagUI() {
   const labels = TAG_NAMES[lang] || TAG_NAMES.en;
   tagLabelEl.textContent = labels.label;
   tagClearBtn.textContent = '× ' + labels.clear;
-  tagClearBtn.hidden = activeTags.size === 0 && !activeRegion;
+  tagClearBtn.hidden = activeTags.size === 0 && !activeRegion && !activeAudience;
   const counts = Object.fromEntries(TAGS.map(t => [t, 0]));
   for (const entry of entries) {
     if (hideBeta && isBetaEntry(entry)) continue;
     const r = (entry.dataset.region || '').toUpperCase();
     if (activeRegion && r !== activeRegion) continue;
     const slug = new URL(entry.href).pathname.split('/')[1];
+    if (activeAudience && !AUDIENCE_SETS[activeAudience]?.has(slug)) continue;
     if (!deviceMatches(deviceOf(slug))) continue;
     const tags = entryTags.get(entry) || [];
     let matchesActive = true;
@@ -1458,6 +1559,36 @@ function syncTagUI() {
     btn.setAttribute('aria-pressed', String(on));
     btn.classList.toggle('is-empty', !on && count === 0);
     btn.innerHTML = `${labels[tag]} <small>${count}</small>`;
+  }
+}
+
+
+function syncAudienceUI() {
+  const lang = document.documentElement.lang || 'en';
+  const labels = AUDIENCE_NAMES[lang] || AUDIENCE_NAMES.en;
+  const showSub = activeTags.has('audience') || !!activeAudience;
+  audienceSubBar.hidden = !showSub;
+  if (!showSub) return;
+  const counts = Object.fromEntries(AUDIENCES.map(a => [a, 0]));
+  let totalAud = 0;
+  for (const entry of entries) {
+    if (hideBeta && isBetaEntry(entry)) continue;
+    const slug = new URL(entry.href).pathname.split('/')[1];
+    if (!AUDIENCE_ALL.has(slug)) continue;
+    if (!deviceMatches(deviceOf(slug))) continue;
+    const tags = entryTags.get(entry) || [];
+    let ok = true;
+    for (const t of activeTags) if (t !== 'audience' && !tags.includes(t)) { ok = false; break; }
+    if (!ok) continue;
+    totalAud++;
+    for (const a of AUDIENCES) if (AUDIENCE_SETS[a].has(slug)) counts[a]++;
+  }
+  for (const code of ['', ...AUDIENCES]) {
+    const btn = audienceSubButtons.get(code);
+    if (!btn) continue;
+    btn.setAttribute('aria-pressed', String(activeAudience === code));
+    if (!code) btn.innerHTML = `${labels.all} <small>${totalAud}</small>`;
+    else btn.innerHTML = `${labels[code] || code} <small>${counts[code]}</small>`;
   }
 }
 
@@ -1524,13 +1655,13 @@ const MORE_RELATED_LABEL = {
 const CAT_TO_TAG = {
   twoPlayer:'board', cardGames:'cards', partyGames:'party', puzzles:'puzzle',
   mathTools:'finance', writingTools:'pdf', timeTools:'time', typingTools:'study',
-  lights:'photo', measures:'measure', music:'music', fun:'care'
+  lights:'photo', measures:'measure', music:'music', fun:'care', calm:'calm', quotes:'quotes'
 };
 
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category',{
   shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
   isSearching: () => Boolean(query.value.trim()),
-  tagOrder: TAGS.filter(t => t !== 'regional'),
+  tagOrder: TAGS.filter(t => t !== 'regional' && t !== 'audience'),
   tagHeading: (tag, code) => (TAG_NAMES[code] || TAG_NAMES.en)[tag] || tag,
   modeLabel: (m, code) => m === 'byTag' ? (BY_TAG_LABEL[code] || BY_TAG_LABEL.en) : m,
   categoryMore: (catKey, visibleItems, code) => {
@@ -1558,6 +1689,7 @@ const view = directoryView(document.querySelector('nav'),'webApps.view.','catego
       history.replaceState(null, '', url);
     }
     syncTagURL();
+    syncAudienceUI();
     syncRegionUI();
     syncTagUI();
     filter();
@@ -1589,7 +1721,7 @@ const view = directoryView(document.querySelector('nav'),'webApps.view.','catego
 
 function syncFeaturedVisibility() {
   const browsingDefault = view.getMode() === 'category' && !query.value.trim() &&
-    activeTags.size === 0 && !activeRegion && activeDevice === 'all' && !hideBeta;
+    activeTags.size === 0 && !activeRegion && !activeAudience && activeDevice === 'all' && !hideBeta;
   featuredSection.hidden = !browsingDefault || featuredCards.length === 0;
 }
 
@@ -1613,6 +1745,7 @@ view.setItems(entries.map((entry,i) => {
 }), (item,group) => {
   if (hideBeta && item.beta) return false;
   if (activeRegion && item.region !== activeRegion) return false;
+  if (activeAudience && !AUDIENCE_SETS[activeAudience]?.has(item.id)) return false;
   if (!deviceMatches(item.device)) return false;
   for (const t of activeTags) if (!item.tags.includes(t)) return false;
   const lang = document.documentElement.lang || 'en';
@@ -1628,12 +1761,14 @@ window.addEventListener('hashchange', () => {
   let changed = false;
   const nextRegion = readInitialRegion();
   if (nextRegion !== activeRegion) { activeRegion = nextRegion; changed = true; }
+  const nextAud = readInitialAudience();
+  if (nextAud !== activeAudience) { activeAudience = nextAud; changed = true; }
   const nextTags = readInitialTags();
   if (nextTags.size !== activeTags.size || [...nextTags].some(t => !activeTags.has(t))) {
     activeTags = nextTags;
     changed = true;
   }
-  if (changed) { syncRegionUI(); syncTagUI(); filter(); }
+  if (changed) { syncAudienceUI(); syncRegionUI(); syncTagUI(); filter(); }
 });
 
 function filter() {
@@ -1724,7 +1859,7 @@ function translate() {
       const tLabels = TAG_NAMES[code] || TAG_NAMES.en;
       const dLabels = DEVICE_LABELS[code] || DEVICE_LABELS.en;
       chips.textContent = '';
-      for (const tag of tags.slice(0, 3)) {
+      for (const tag of tags.filter(t => t !== 'audience').slice(0, 3)) {
         const chip = document.createElement('span');
         chip.className = 'tag-chip';
         chip.textContent = tLabels[tag] || tag;
@@ -1747,6 +1882,7 @@ function translate() {
     item.card.setAttribute('href', directoryURL(item.origin.href, code));
   }
   syncDeviceUI();
+  syncAudienceUI();
   syncRegionUI();
   syncTagUI();
   view.translate(code,t);
