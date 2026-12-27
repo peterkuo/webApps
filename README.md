@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 321 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 560 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -347,6 +347,245 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Korea Parcel Rate Finder (KR)](https://peterkuo.github.io/kr-delivery-box/) | [kr-delivery-box](https://github.com/peterkuo/kr-delivery-box) |
 | [Korea 10-Year Gift Tax Calc (KR)](https://peterkuo.github.io/kr-gift-tax/) | [kr-gift-tax](https://github.com/peterkuo/kr-gift-tax) |
 | [Bill Split](https://peterkuo.github.io/bill-split/) | [bill-split](https://github.com/peterkuo/bill-split) |
+| [Talisman Maker](https://peterkuo.github.io/talisman-maker/) | [talisman-maker](https://github.com/peterkuo/talisman-maker) |
+| [Taiwan Vehicle Tax Pro-Rata Calc (TW)](https://peterkuo.github.io/tw-car-tax/) | [tw-car-tax](https://github.com/peterkuo/tw-car-tax) |
+| [Taiwan Home Closing Cost](https://peterkuo.github.io/tw-house-closing/) | [tw-house-closing](https://github.com/peterkuo/tw-house-closing) |
+| [Taiwan Tax & Dividend Optimizer](https://peterkuo.github.io/tw-income-tax/) | [tw-income-tax](https://github.com/peterkuo/tw-income-tax) |
+| [Taiwan NHI Dependent Optimizer (Taiwan)](https://peterkuo.github.io/tw-nhi-family/) | [tw-nhi-family](https://github.com/peterkuo/tw-nhi-family) |
+| [TW Post & CVS Shipping Radar (Taiwan)](https://peterkuo.github.io/tw-post-calc/) | [tw-post-calc](https://github.com/peterkuo/tw-post-calc) |
+| [Taiwan Red & White Envelopes (TW)](https://peterkuo.github.io/tw-red-envelope/) | [tw-red-envelope](https://github.com/peterkuo/tw-red-envelope) |
+| [TW Traffic Claim Sheet (Taiwan)](https://peterkuo.github.io/tw-traffic-settle/) | [tw-traffic-settle](https://github.com/peterkuo/tw-traffic-settle) |
+| [URSSAF Micro Calc (FR)](https://peterkuo.github.io/fr-auto-entrepreneur/) | [fr-auto-entrepreneur](https://github.com/peterkuo/fr-auto-entrepreneur) |
+| [France Gross-to-Net Salary](https://peterkuo.github.io/fr-brut-net/) | [fr-brut-net](https://github.com/peterkuo/fr-brut-net) |
+| [French Sworn Statement (FR)](https://peterkuo.github.io/fr-cerfa-attestation/) | [fr-cerfa-attestation](https://github.com/peterkuo/fr-cerfa-attestation) |
+| [France Post & Relay Size Finder](https://peterkuo.github.io/fr-colissimo-size/) | [fr-colissimo-size](https://github.com/peterkuo/fr-colissimo-size) |
+| [France Deposit 10% Penalty](https://peterkuo.github.io/fr-depot-garantie/) | [fr-depot-garantie](https://github.com/peterkuo/fr-depot-garantie) |
+| [France Commute Mileage vs 10%](https://peterkuo.github.io/fr-frais-km/) | [fr-frais-km](https://github.com/peterkuo/fr-frais-km) |
+| [France Notary Fees](https://peterkuo.github.io/fr-frais-notaire/) | [fr-frais-notaire](https://github.com/peterkuo/fr-frais-notaire) |
+| [France Tax Shares (Quotient Familial)](https://peterkuo.github.io/fr-quotient-familial/) | [fr-quotient-familial](https://github.com/peterkuo/fr-quotient-familial) |
+| [Film LUT Lab](https://peterkuo.github.io/film-lut-lab/) | [film-lut-lab](https://github.com/peterkuo/film-lut-lab) |
+| [Pass Forge](https://peterkuo.github.io/pass-forge/) | [pass-forge](https://github.com/peterkuo/pass-forge) |
+| [Unit Price PK](https://peterkuo.github.io/unit-price-pk/) | [unit-price-pk](https://github.com/peterkuo/unit-price-pk) |
+| [Canada CCB & RRSP Estimator](https://peterkuo.github.io/ca-ccb-check/) | [ca-ccb-check](https://github.com/peterkuo/ca-ccb-check) |
+| [CPP & OAS Clawback (Canada)](https://peterkuo.github.io/ca-cpp-oas/) | [ca-cpp-oas](https://github.com/peterkuo/ca-cpp-oas) |
+| [Canada GST PST HST Calc](https://peterkuo.github.io/ca-gst-hst/) | [ca-gst-hst](https://github.com/peterkuo/ca-gst-hst) |
+| [Canada Land Transfer Tax](https://peterkuo.github.io/ca-land-transfer/) | [ca-land-transfer](https://github.com/peterkuo/ca-land-transfer) |
+| [Canada Post Flat Rate Finder (Canada)](https://peterkuo.github.io/ca-post-box/) | [ca-post-box](https://github.com/peterkuo/ca-post-box) |
+| [Canada Paycheck & CPP-EI Max (CA)](https://peterkuo.github.io/ca-prov-tax/) | [ca-prov-tax](https://github.com/peterkuo/ca-prov-tax) |
+| [Canada Rent Cap Check](https://peterkuo.github.io/ca-rent-increase/) | [ca-rent-increase](https://github.com/peterkuo/ca-rent-increase) |
+| [Canada RRSP · TFSA · FHSA](https://peterkuo.github.io/ca-rrsp-tfsa/) | [ca-rrsp-tfsa](https://github.com/peterkuo/ca-rrsp-tfsa) |
+| [T2125 Home Office (Canada)](https://peterkuo.github.io/ca-t2125-home/) | [ca-t2125-home](https://github.com/peterkuo/ca-t2125-home) |
+| [Block Puzzle](https://peterkuo.github.io/block-blast-zen/) | [block-blast-zen](https://github.com/peterkuo/block-blast-zen) |
+| [Buy vs Rent Calc](https://peterkuo.github.io/buy-vs-rent/) | [buy-vs-rent](https://github.com/peterkuo/buy-vs-rent) |
+| [Collage Grid](https://peterkuo.github.io/collage-grid/) | [collage-grid](https://github.com/peterkuo/collage-grid) |
+| [Compound Lab](https://peterkuo.github.io/compound-lab/) | [compound-lab](https://github.com/peterkuo/compound-lab) |
+| [Device Mockup](https://peterkuo.github.io/device-mockup/) | [device-mockup](https://github.com/peterkuo/device-mockup) |
+| [Dead Pixel Test](https://peterkuo.github.io/dead-pixel/) | [dead-pixel](https://github.com/peterkuo/dead-pixel) |
+| [Discount Stacker](https://peterkuo.github.io/discount-stack/) | [discount-stack](https://github.com/peterkuo/discount-stack) |
+| [EXIF Stripper](https://peterkuo.github.io/exif-stripper/) | [exif-stripper](https://github.com/peterkuo/exif-stripper) |
+| [Fasting Clock](https://peterkuo.github.io/fasting-clock/) | [fasting-clock](https://github.com/peterkuo/fasting-clock) |
+| [Audio Speed](https://peterkuo.github.io/audio-speed/) | [audio-speed](https://github.com/peterkuo/audio-speed) |
+| [Heads Up Charades](https://peterkuo.github.io/charades-headband/) | [charades-headband](https://github.com/peterkuo/charades-headband) |
+| [Ink Calligraphy](https://peterkuo.github.io/ink-calligraphy/) | [ink-calligraphy](https://github.com/peterkuo/ink-calligraphy) |
+| [JSON Forge](https://peterkuo.github.io/json-forge/) | [json-forge](https://github.com/peterkuo/json-forge) |
+| [Ledger Lite](https://peterkuo.github.io/ledger-lite/) | [ledger-lite](https://github.com/peterkuo/ledger-lite) |
+| [MBTI Quick](https://peterkuo.github.io/mbti-test/) | [mbti-test](https://github.com/peterkuo/mbti-test) |
+| [Cam & Mic Check](https://peterkuo.github.io/mic-cam-check/) | [mic-cam-check](https://github.com/peterkuo/mic-cam-check) |
+| [Mind Map](https://peterkuo.github.io/mind-map/) | [mind-map](https://github.com/peterkuo/mind-map) |
+| [Mood Pixels](https://peterkuo.github.io/mood-pixels/) | [mood-pixels](https://github.com/peterkuo/mood-pixels) |
+| [Nonogram](https://peterkuo.github.io/nonogram-picross/) | [nonogram-picross](https://github.com/peterkuo/nonogram-picross) |
+| [Pet Safe Foods](https://peterkuo.github.io/pet-toxic-check/) | [pet-toxic-check](https://github.com/peterkuo/pet-toxic-check) |
+| [Pixel Art Pad](https://peterkuo.github.io/pixel-sprite-pad/) | [pixel-sprite-pad](https://github.com/peterkuo/pixel-sprite-pad) |
+| [QR Studio](https://peterkuo.github.io/qr-studio/) | [qr-studio](https://github.com/peterkuo/qr-studio) |
+| [Redact Pen](https://peterkuo.github.io/redaction-pen/) | [redaction-pen](https://github.com/peterkuo/redaction-pen) |
+| [Ring Cut](https://peterkuo.github.io/ring-cut/) | [ring-cut](https://github.com/peterkuo/ring-cut) |
+| [Breath Pacer](https://peterkuo.github.io/breath-pacer/) | [breath-pacer](https://github.com/peterkuo/breath-pacer) |
+| [Carousel Maker](https://peterkuo.github.io/carousel-maker/) | [carousel-maker](https://github.com/peterkuo/carousel-maker) |
+| [Guitar Chords](https://peterkuo.github.io/chord-guitar/) | [chord-guitar](https://github.com/peterkuo/chord-guitar) |
+| [Citation Forge](https://peterkuo.github.io/citation-forge/) | [citation-forge](https://github.com/peterkuo/citation-forge) |
+| [Flow Chart](https://peterkuo.github.io/flow-chart/) | [flow-chart](https://github.com/peterkuo/flow-chart) |
+| [Before & After Studio](https://peterkuo.github.io/before-after-wipe/) | [before-after-wipe](https://github.com/peterkuo/before-after-wipe) |
+| [Caffeine Half-Life](https://peterkuo.github.io/caffeine-half/) | [caffeine-half](https://github.com/peterkuo/caffeine-half) |
+| [Coffee Brew](https://peterkuo.github.io/coffee-brew/) | [coffee-brew](https://github.com/peterkuo/coffee-brew) |
+| [File Locker](https://peterkuo.github.io/file-locker/) | [file-locker](https://github.com/peterkuo/file-locker) |
+| [Flipbook Studio](https://peterkuo.github.io/flipbook-anim/) | [flipbook-anim](https://github.com/peterkuo/flipbook-anim) |
+| [Free Board](https://peterkuo.github.io/free-board/) | [free-board](https://github.com/peterkuo/free-board) |
+| [Gamepad Check](https://peterkuo.github.io/gamepad-check/) | [gamepad-check](https://github.com/peterkuo/gamepad-check) |
+| [Graph Calc](https://peterkuo.github.io/graph-calc/) | [graph-calc](https://github.com/peterkuo/graph-calc) |
+| [Gym Log](https://peterkuo.github.io/gym-log/) | [gym-log](https://github.com/peterkuo/gym-log) |
+| [Habit Grid](https://peterkuo.github.io/habit-grid/) | [habit-grid](https://github.com/peterkuo/habit-grid) |
+| [BP Log](https://peterkuo.github.io/bp-log/) | [bp-log](https://github.com/peterkuo/bp-log) |
+| [Kana Drill](https://peterkuo.github.io/kana-drill/) | [kana-drill](https://github.com/peterkuo/kana-drill) |
+| [Kanban Board](https://peterkuo.github.io/kanban-board/) | [kanban-board](https://github.com/peterkuo/kanban-board) |
+| [Oven & AirFryer Conv](https://peterkuo.github.io/oven-convert/) | [oven-convert](https://github.com/peterkuo/oven-convert) |
+| [Palette Studio](https://peterkuo.github.io/palette-extract/) | [palette-extract](https://github.com/peterkuo/palette-extract) |
+| [Batch Renamer](https://peterkuo.github.io/batch-renamer/) | [batch-renamer](https://github.com/peterkuo/batch-renamer) |
+| [FX Pocket Cheat](https://peterkuo.github.io/fx-pocket-cheat/) | [fx-pocket-cheat](https://github.com/peterkuo/fx-pocket-cheat) |
+| [Gap Checker](https://peterkuo.github.io/gap-checker/) | [gap-checker](https://github.com/peterkuo/gap-checker) |
+| [Grid Splitter](https://peterkuo.github.io/photo-grid-split/) | [photo-grid-split](https://github.com/peterkuo/photo-grid-split) |
+| [Sketch Board](https://peterkuo.github.io/sketch-whiteboard/) | [sketch-whiteboard](https://github.com/peterkuo/sketch-whiteboard) |
+| [Skincare Routine](https://peterkuo.github.io/skincare-routine/) | [skincare-routine](https://github.com/peterkuo/skincare-routine) |
+| [Sleep Cycle Calc](https://peterkuo.github.io/sleep-cycle/) | [sleep-cycle](https://github.com/peterkuo/sleep-cycle) |
+| [Klondike Solitaire](https://peterkuo.github.io/solitaire-klondike/) | [solitaire-klondike](https://github.com/peterkuo/solitaire-klondike) |
+| [SQL Sandbox](https://peterkuo.github.io/sql-sandbox/) | [sql-sandbox](https://github.com/peterkuo/sql-sandbox) |
+| [Step Beat](https://peterkuo.github.io/step-beat/) | [step-beat](https://github.com/peterkuo/step-beat) |
+| [Stretch Flow](https://peterkuo.github.io/stretch-flow/) | [stretch-flow](https://github.com/peterkuo/stretch-flow) |
+| [Sub Radar](https://peterkuo.github.io/sub-radar/) | [sub-radar](https://github.com/peterkuo/sub-radar) |
+| [Tarot Spread](https://peterkuo.github.io/tarot-spread/) | [tarot-spread](https://github.com/peterkuo/tarot-spread) |
+| [TDEE & Macro](https://peterkuo.github.io/tdee-macro/) | [tdee-macro](https://github.com/peterkuo/tdee-macro) |
+| [Thumbnail Composer](https://peterkuo.github.io/thumbnail-composer/) | [thumbnail-composer](https://github.com/peterkuo/thumbnail-composer) |
+| [Trial Countdown](https://peterkuo.github.io/trial-countdown/) | [trial-countdown](https://github.com/peterkuo/trial-countdown) |
+| [Turn Timer](https://peterkuo.github.io/turn-timer/) | [turn-timer](https://github.com/peterkuo/turn-timer) |
+| [Water Sort](https://peterkuo.github.io/water-sort-zen/) | [water-sort-zen](https://github.com/peterkuo/water-sort-zen) |
+| [Weight Trend](https://peterkuo.github.io/weight-trend/) | [weight-trend](https://github.com/peterkuo/weight-trend) |
+| [World Meet](https://peterkuo.github.io/world-meet/) | [world-meet](https://github.com/peterkuo/world-meet) |
+| [Audio Trimmer](https://peterkuo.github.io/audio-trim/) | [audio-trim](https://github.com/peterkuo/audio-trim) |
+| [Chord Flow](https://peterkuo.github.io/chord-flow/) | [chord-flow](https://github.com/peterkuo/chord-flow) |
+| [Cron Craft](https://peterkuo.github.io/cron-craft/) | [cron-craft](https://github.com/peterkuo/cron-craft) |
+| [CSV Table Join](https://peterkuo.github.io/csv-join/) | [csv-join](https://github.com/peterkuo/csv-join) |
+| [Favicon Packager](https://peterkuo.github.io/favicon-forge/) | [favicon-forge](https://github.com/peterkuo/favicon-forge) |
+| [Hash Verifier](https://peterkuo.github.io/hash-verify/) | [hash-verify](https://github.com/peterkuo/hash-verify) |
+| [Hearing Hz Test](https://peterkuo.github.io/hearing-hz/) | [hearing-hz](https://github.com/peterkuo/hearing-hz) |
+| [ICS Builder](https://peterkuo.github.io/ics-builder/) | [ics-builder](https://github.com/peterkuo/ics-builder) |
+| [Image KB Fit](https://peterkuo.github.io/img-kb-fit/) | [img-kb-fit](https://github.com/peterkuo/img-kb-fit) |
+| [Laundry Symbols](https://peterkuo.github.io/laundry-care/) | [laundry-care](https://github.com/peterkuo/laundry-care) |
+| [Lead Sheet](https://peterkuo.github.io/lead-sheet/) | [lead-sheet](https://github.com/peterkuo/lead-sheet) |
+| [Leave Time](https://peterkuo.github.io/leave-time/) | [leave-time](https://github.com/peterkuo/leave-time) |
+| [Log Lens](https://peterkuo.github.io/log-lens/) | [log-lens](https://github.com/peterkuo/log-lens) |
+| [Mahjong Solitaire](https://peterkuo.github.io/mahjong-solitaire/) | [mahjong-solitaire](https://github.com/peterkuo/mahjong-solitaire) |
+| [MD Studio](https://peterkuo.github.io/md-studio/) | [md-studio](https://github.com/peterkuo/md-studio) |
+| [Meme & Subtitle](https://peterkuo.github.io/meme-caption/) | [meme-caption](https://github.com/peterkuo/meme-caption) |
+| [Minesweeper Pro](https://peterkuo.github.io/minesweeper-pro/) | [minesweeper-pro](https://github.com/peterkuo/minesweeper-pro) |
+| [Origami Guide](https://peterkuo.github.io/origami-fold-guide/) | [origami-fold-guide](https://github.com/peterkuo/origami-fold-guide) |
+| [ParkPin](https://peterkuo.github.io/park-pin/) | [park-pin](https://github.com/peterkuo/park-pin) |
+| [PDF to CBZ](https://peterkuo.github.io/pdf-to-cbz/) | [pdf-to-cbz](https://github.com/peterkuo/pdf-to-cbz) |
+| [Barbell Plate Calc](https://peterkuo.github.io/plate-calc/) | [plate-calc](https://github.com/peterkuo/plate-calc) |
+| [PlugVoltage](https://peterkuo.github.io/plug-voltage/) | [plug-voltage](https://github.com/peterkuo/plug-voltage) |
+| [Pod Recorder](https://peterkuo.github.io/pod-recorder/) | [pod-recorder](https://github.com/peterkuo/pod-recorder) |
+| [Polyrhythm Lab](https://peterkuo.github.io/polyrhythm-lab/) | [polyrhythm-lab](https://github.com/peterkuo/polyrhythm-lab) |
+| [Recipe Scaler](https://peterkuo.github.io/recipe-scaler/) | [recipe-scaler](https://github.com/peterkuo/recipe-scaler) |
+| [Room Floorplan](https://peterkuo.github.io/room-floorplan/) | [room-floorplan](https://github.com/peterkuo/room-floorplan) |
+| [SRT Studio](https://peterkuo.github.io/srt-studio/) | [srt-studio](https://github.com/peterkuo/srt-studio) |
+| [Long Screenshot Stitcher](https://peterkuo.github.io/stitch-long/) | [stitch-long](https://github.com/peterkuo/stitch-long) |
+| [SVG Vectorizer](https://peterkuo.github.io/svg-trace/) | [svg-trace](https://github.com/peterkuo/svg-trace) |
+| [Vector Tracer](https://peterkuo.github.io/svg-trace-vector/) | [svg-trace-vector](https://github.com/peterkuo/svg-trace-vector) |
+| [Table to CSV](https://peterkuo.github.io/table-to-csv/) | [table-to-csv](https://github.com/peterkuo/table-to-csv) |
+| [Text Cleaner](https://peterkuo.github.io/text-cleaner/) | [text-cleaner](https://github.com/peterkuo/text-cleaner) |
+| [Time Tracker](https://peterkuo.github.io/time-tracker/) | [time-tracker](https://github.com/peterkuo/time-tracker) |
+| [Offline TOTP Lab](https://peterkuo.github.io/totp-lab/) | [totp-lab](https://github.com/peterkuo/totp-lab) |
+| [Australia Post Size & Rate](https://peterkuo.github.io/au-auspost-size/) | [au-auspost-size](https://github.com/peterkuo/au-auspost-size) |
+| [AU Rental Bond & Notice](https://peterkuo.github.io/au-bond-notice/) | [au-bond-notice](https://github.com/peterkuo/au-bond-notice) |
+| [AU HECS-HELP Repayment](https://peterkuo.github.io/au-hecs-help/) | [au-hecs-help](https://github.com/peterkuo/au-hecs-help) |
+| [AU Annual Leave & Loading](https://peterkuo.github.io/au-leave-loading/) | [au-leave-loading](https://github.com/peterkuo/au-leave-loading) |
+| [AU Medicare Levy & MLS (Australia)](https://peterkuo.github.io/au-medicare-mls/) | [au-medicare-mls](https://github.com/peterkuo/au-medicare-mls) |
+| [AU ABN GST & BAS Prep (Australia)](https://peterkuo.github.io/au-abn-bas/) | [au-abn-bas](https://github.com/peterkuo/au-abn-bas) |
+| [AU Negative Gearing & CGT (Australia)](https://peterkuo.github.io/au-negative-gear/) | [au-negative-gear](https://github.com/peterkuo/au-negative-gear) |
+| [AU Redundancy & ETP Calc (Australia)](https://peterkuo.github.io/au-redundancy-pay/) | [au-redundancy-pay](https://github.com/peterkuo/au-redundancy-pay) |
+| [AU Stamp Duty & FHOG (Australia)](https://peterkuo.github.io/au-stamp-duty/) | [au-stamp-duty](https://github.com/peterkuo/au-stamp-duty) |
+| [AU Super & Div 293 Calc](https://peterkuo.github.io/au-super-tax/) | [au-super-tax](https://github.com/peterkuo/au-super-tax) |
+| [SG BSD & ABSD Stamp Duty (Singapore)](https://peterkuo.github.io/sg-absd-stamp/) | [sg-absd-stamp](https://github.com/peterkuo/sg-absd-stamp) |
+| [SG HDB Grant, MSR & TDSR](https://peterkuo.github.io/sg-bto-grant/) | [sg-bto-grant](https://github.com/peterkuo/sg-bto-grant) |
+| [SG GST 9% & ++ Bill Calc](https://peterkuo.github.io/sg-cdc-gst/) | [sg-cdc-gst](https://github.com/peterkuo/sg-cdc-gst) |
+| [SG COE & PARF Depreciation](https://peterkuo.github.io/sg-coe-parf/) | [sg-coe-parf](https://github.com/peterkuo/sg-coe-parf) |
+| [SG EP COMPASS Checker](https://peterkuo.github.io/sg-compass-check/) | [sg-compass-check](https://github.com/peterkuo/sg-compass-check) |
+| [SG CPF Split & Ceiling (Singapore)](https://peterkuo.github.io/sg-cpf-split/) | [sg-cpf-split](https://github.com/peterkuo/sg-cpf-split) |
+| [SG IRAS Income Tax Calc (Singapore)](https://peterkuo.github.io/sg-income-tax/) | [sg-income-tax](https://github.com/peterkuo/sg-income-tax) |
+| [SG MOM Notice & Proration (Singapore)](https://peterkuo.github.io/sg-mom-notice/) | [sg-mom-notice](https://github.com/peterkuo/sg-mom-notice) |
+| [SingPost Size & Rate Calc (Singapore)](https://peterkuo.github.io/sg-singpost-size/) | [sg-singpost-size](https://github.com/peterkuo/sg-singpost-size) |
+| [SG Tenancy Stamp & Deposit](https://peterkuo.github.io/sg-tenancy-stamp/) | [sg-tenancy-stamp](https://github.com/peterkuo/sg-tenancy-stamp) |
+| [HK Profits Tax vs PA](https://peterkuo.github.io/hk-freelance-tax/) | [hk-freelance-tax](https://github.com/peterkuo/hk-freelance-tax) |
+| [HK Rates & Gov Rent Calc](https://peterkuo.github.io/hk-gov-rates/) | [hk-gov-rates](https://github.com/peterkuo/hk-gov-rates) |
+| [Hongkong Post Local Rate (HK)](https://peterkuo.github.io/hk-hkpost-calc/) | [hk-hkpost-calc](https://github.com/peterkuo/hk-hkpost-calc) |
+| [HK Mortgage LTV & MIP (Hong Kong)](https://peterkuo.github.io/hk-mortgage-stress/) | [hk-mortgage-stress](https://github.com/peterkuo/hk-mortgage-stress) |
+| [HK MPF & Offset Abolition](https://peterkuo.github.io/hk-mpf-offset/) | [hk-mpf-offset](https://github.com/peterkuo/hk-mpf-offset) |
+| [HK PRH & HOS Eligibility](https://peterkuo.github.io/hk-public-housing/) | [hk-public-housing](https://github.com/peterkuo/hk-public-housing) |
+| [HK Salaries Tax & Deductions](https://peterkuo.github.io/hk-salary-tax/) | [hk-salary-tax](https://github.com/peterkuo/hk-salary-tax) |
+| [HK 713 ADW & Final Pay](https://peterkuo.github.io/hk-severance-pay/) | [hk-severance-pay](https://github.com/peterkuo/hk-severance-pay) |
+| [HK Property & Lease Stamp Duty](https://peterkuo.github.io/hk-stamp-duty/) | [hk-stamp-duty](https://github.com/peterkuo/hk-stamp-duty) |
+| [HK Tenancy Fixed-Break Check](https://peterkuo.github.io/hk-tenancy-guard/) | [hk-tenancy-guard](https://github.com/peterkuo/hk-tenancy-guard) |
+| [NL 30% Ruling Net Calc](https://peterkuo.github.io/nl-30-ruling/) | [nl-30-ruling](https://github.com/peterkuo/nl-30-ruling) |
+| [NL Box 3 Wealth Tax Calc](https://peterkuo.github.io/nl-box3-tax/) | [nl-box3-tax](https://github.com/peterkuo/nl-box3-tax) |
+| [NL Bruto-Netto Salary (Netherlands)](https://peterkuo.github.io/nl-bruto-netto/) | [nl-bruto-netto](https://github.com/peterkuo/nl-bruto-netto) |
+| [NL Eigen Risico Break-Even](https://peterkuo.github.io/nl-eigen-risico/) | [nl-eigen-risico](https://github.com/peterkuo/nl-eigen-risico) |
+| [NL WWS Rent Points Check](https://peterkuo.github.io/nl-huurprijs/) | [nl-huurprijs](https://github.com/peterkuo/nl-huurprijs) |
+| [NL Max Mortgage & NHG (Netherlands)](https://peterkuo.github.io/nl-hypotheek-max/) | [nl-hypotheek-max](https://github.com/peterkuo/nl-hypotheek-max) |
+| [PostNL Size & Postage (NL)](https://peterkuo.github.io/nl-postnl-size/) | [nl-postnl-size](https://github.com/peterkuo/nl-postnl-size) |
+| [NL Toeslagen Estimator (Netherlands)](https://peterkuo.github.io/nl-toeslagen-check/) | [nl-toeslagen-check](https://github.com/peterkuo/nl-toeslagen-check) |
+| [NL Severance Pay (Netherlands)](https://peterkuo.github.io/nl-transitie-pay/) | [nl-transitie-pay](https://github.com/peterkuo/nl-transitie-pay) |
+| [NL ZZP Tax & KOR Check](https://peterkuo.github.io/nl-zzp-tax/) | [nl-zzp-tax](https://github.com/peterkuo/nl-zzp-tax) |
+| [CH Cross-Border Permit & Tax](https://peterkuo.github.io/ch-cross-border/) | [ch-cross-border](https://github.com/peterkuo/ch-cross-border) |
+| [Swiss Mortgage Affordability (CH)](https://peterkuo.github.io/ch-hypothek-trag/) | [ch-hypothek-trag](https://github.com/peterkuo/ch-hypothek-trag) |
+| [CH KVG Deductible Optimizer (Switzerland)](https://peterkuo.github.io/ch-krankenkasse/) | [ch-krankenkasse](https://github.com/peterkuo/ch-krankenkasse) |
+| [CH Notice & Lease Dates](https://peterkuo.github.io/ch-kuendigung/) | [ch-kuendigung](https://github.com/peterkuo/ch-kuendigung) |
+| [CH Brutto-Netto Salary (Switzerland)](https://peterkuo.github.io/ch-lohn-netto/) | [ch-lohn-netto](https://github.com/peterkuo/ch-lohn-netto) |
+| [CH MWST & VAT Calculator (Switzerland)](https://peterkuo.github.io/ch-mwst-check/) | [ch-mwst-check](https://github.com/peterkuo/ch-mwst-check) |
+| [Swiss Pillar 3a Tax & Stagger](https://peterkuo.github.io/ch-pillar-3a/) | [ch-pillar-3a](https://github.com/peterkuo/ch-pillar-3a) |
+| [Swiss Post Size & Rate (CH)](https://peterkuo.github.io/ch-post-paket/) | [ch-post-paket](https://github.com/peterkuo/ch-post-paket) |
+| [CH Quellensteuer Estimator](https://peterkuo.github.io/ch-quellensteuer/) | [ch-quellensteuer](https://github.com/peterkuo/ch-quellensteuer) |
+| [CH Rent Reference Rate](https://peterkuo.github.io/ch-rent-ref/) | [ch-rent-ref](https://github.com/peterkuo/ch-rent-ref) |
+| [ES Rent Fianza & IRAV Cap (Spain)](https://peterkuo.github.io/es-alquiler-fianza/) | [es-alquiler-fianza](https://github.com/peterkuo/es-alquiler-fianza) |
+| [ES Autónomo Quota & IRPF (Spain)](https://peterkuo.github.io/es-autonomo-fee/) | [es-autonomo-fee](https://github.com/peterkuo/es-autonomo-fee) |
+| [Spain Sick Leave Pay (ES)](https://peterkuo.github.io/es-baja-medica/) | [es-baja-medica](https://github.com/peterkuo/es-baja-medica) |
+| [ES Beckham Law vs IRPF](https://peterkuo.github.io/es-beckham-law/) | [es-beckham-law](https://github.com/peterkuo/es-beckham-law) |
+| [Correos Size & Rate Calc (Spain)](https://peterkuo.github.io/es-correos-size/) | [es-correos-size](https://github.com/peterkuo/es-correos-size) |
+| [Finiquito & Severance (Spain)](https://peterkuo.github.io/es-finiquito/) | [es-finiquito](https://github.com/peterkuo/es-finiquito) |
+| [ES Bruto a Neto IRPF](https://peterkuo.github.io/es-irpf-neto/) | [es-irpf-neto](https://github.com/peterkuo/es-irpf-neto) |
+| [ES Property Tax ITP·AJD (Spain)](https://peterkuo.github.io/es-itp-buy/) | [es-itp-buy](https://github.com/peterkuo/es-itp-buy) |
+| [ES Quarterly IVA & M130 (Spain)](https://peterkuo.github.io/es-iva-trimestre/) | [es-iva-trimestre](https://github.com/peterkuo/es-iva-trimestre) |
+| [ES Paro Unemployment Calc (Spain)](https://peterkuo.github.io/es-paro-check/) | [es-paro-check](https://github.com/peterkuo/es-paro-check) |
+| [Italy Rental Notice & Deposit (IT)](https://peterkuo.github.io/it-affitto-notice/) | [it-affitto-notice](https://github.com/peterkuo/it-affitto-notice) |
+| [Cedolare Secca vs IRPEF (Italy)](https://peterkuo.github.io/it-cedolare-secca/) | [it-cedolare-secca](https://github.com/peterkuo/it-cedolare-secca) |
+| [IT Regime Forfettario Calc](https://peterkuo.github.io/it-forfettario/) | [it-forfettario](https://github.com/peterkuo/it-forfettario) |
+| [Italy IMU Property Tax Calc](https://peterkuo.github.io/it-imu-calc/) | [it-imu-calc](https://github.com/peterkuo/it-imu-calc) |
+| [IT NASpI Unemployment](https://peterkuo.github.io/it-naspi-calc/) | [it-naspi-calc](https://github.com/peterkuo/it-naspi-calc) |
+| [Poste Italiane Size & Rate (Italy)](https://peterkuo.github.io/it-poste-size/) | [it-poste-size](https://github.com/peterkuo/it-poste-size) |
+| [IT Prima Casa Buying Tax (Italy)](https://peterkuo.github.io/it-prima-casa/) | [it-prima-casa](https://github.com/peterkuo/it-prima-casa) |
+| [Italy RAL to Net Salary](https://peterkuo.github.io/it-ral-netto/) | [it-ral-netto](https://github.com/peterkuo/it-ral-netto) |
+| [IT Impatriati Tax Regime (Italy)](https://peterkuo.github.io/it-rientro-cervelli/) | [it-rientro-cervelli](https://github.com/peterkuo/it-rientro-cervelli) |
+| [Italy TFR & Pension Fund](https://peterkuo.github.io/it-tfr-calc/) | [it-tfr-calc](https://github.com/peterkuo/it-tfr-calc) |
+| [NZ Bright-line Tax Check (New Zealand)](https://peterkuo.github.io/nz-brightline-tax/) | [nz-brightline-tax](https://github.com/peterkuo/nz-brightline-tax) |
+| [NZ First Home & DTI Check](https://peterkuo.github.io/nz-first-home/) | [nz-first-home](https://github.com/peterkuo/nz-first-home) |
+| [NZ GST 15% & Prov Tax](https://peterkuo.github.io/nz-gst-provisional/) | [nz-gst-provisional](https://github.com/peterkuo/nz-gst-provisional) |
+| [NZ Healthy Homes & Notice](https://peterkuo.github.io/nz-healthy-homes/) | [nz-healthy-homes](https://github.com/peterkuo/nz-healthy-homes) |
+| [NZ Holiday & Leave Payout](https://peterkuo.github.io/nz-holiday-pay/) | [nz-holiday-pay](https://github.com/peterkuo/nz-holiday-pay) |
+| [NZ Post Size & RD Rate](https://peterkuo.github.io/nz-nzpost-size/) | [nz-nzpost-size](https://github.com/peterkuo/nz-nzpost-size) |
+| [NZ PAYE & KiwiSaver Calc](https://peterkuo.github.io/nz-paye-kiwi/) | [nz-paye-kiwi](https://github.com/peterkuo/nz-paye-kiwi) |
+| [NZ Rental Bond & Increase](https://peterkuo.github.io/nz-rental-bond/) | [nz-rental-bond](https://github.com/peterkuo/nz-rental-bond) |
+| [NZ Superannuation Rates (New Zealand)](https://peterkuo.github.io/nz-super-pension/) | [nz-super-pension](https://github.com/peterkuo/nz-super-pension) |
+| [NZ Working for Families](https://peterkuo.github.io/nz-working-families/) | [nz-working-families](https://github.com/peterkuo/nz-working-families) |
+| [BR Rent Reajuste & Fine](https://peterkuo.github.io/br-aluguel-igpm/) | [br-aluguel-igpm](https://github.com/peterkuo/br-aluguel-igpm) |
+| [BR CLT vs PJ Comparison (Brazil)](https://peterkuo.github.io/br-clt-vs-pj/) | [br-clt-vs-pj](https://github.com/peterkuo/br-clt-vs-pj) |
+| [Correios Box & Vol Weight (Brazil)](https://peterkuo.github.io/br-correios-size/) | [br-correios-size](https://github.com/peterkuo/br-correios-size) |
+| [BR 13th Salary Calculator (Brazil)](https://peterkuo.github.io/br-decimo-terceiro/) | [br-decimo-terceiro](https://github.com/peterkuo/br-decimo-terceiro) |
+| [Brazil Vacation & Abono Calc](https://peterkuo.github.io/br-ferias-calc/) | [br-ferias-calc](https://github.com/peterkuo/br-ferias-calc) |
+| [Brazil FGTS & Saque-Aniversário](https://peterkuo.github.io/br-fgts-saque/) | [br-fgts-saque](https://github.com/peterkuo/br-fgts-saque) |
+| [BR INSS & IRRF Net Salary (Brazil)](https://peterkuo.github.io/br-inss-irrf/) | [br-inss-irrf](https://github.com/peterkuo/br-inss-irrf) |
+| [Brazil Property ITBI & Deed](https://peterkuo.github.io/br-itbi-buy/) | [br-itbi-buy](https://github.com/peterkuo/br-itbi-buy) |
+| [BR MEI DAS & Limit Check](https://peterkuo.github.io/br-mei-das/) | [br-mei-das](https://github.com/peterkuo/br-mei-das) |
+| [Brazil CLT Severance (Rescisão)](https://peterkuo.github.io/br-rescisao/) | [br-rescisao](https://github.com/peterkuo/br-rescisao) |
+| [Indonesia Property Tax (BPHTB & PPh)](https://peterkuo.github.io/id-bphtb-buy/) | [id-bphtb-buy](https://github.com/peterkuo/id-bphtb-buy) |
+| [Indonesia BPJS & Net Salary Calc](https://peterkuo.github.io/id-bpjs-net/) | [id-bpjs-net](https://github.com/peterkuo/id-bpjs-net) |
+| [ID 183-Day Tax & KITAS (Indonesia)](https://peterkuo.github.io/id-kitas-183/) | [id-kitas-183](https://github.com/peterkuo/id-kitas-183) |
+| [ID Lembur Overtime (1⁄173)](https://peterkuo.github.io/id-lembur-calc/) | [id-lembur-calc](https://github.com/peterkuo/id-lembur-calc) |
+| [Indonesia Severance & UPMK Calc](https://peterkuo.github.io/id-pesangon/) | [id-pesangon](https://github.com/peterkuo/id-pesangon) |
+| [Indonesia Courier Vol Weight](https://peterkuo.github.io/id-jne-vol/) | [id-jne-vol](https://github.com/peterkuo/id-jne-vol) |
+| [ID PPh 21 TER Tax Calc](https://peterkuo.github.io/id-pph21-ter/) | [id-pph21-ter](https://github.com/peterkuo/id-pph21-ter) |
+| [Indonesia PPN 11%–12% VAT Calc](https://peterkuo.github.io/id-ppn-calc/) | [id-ppn-calc](https://github.com/peterkuo/id-ppn-calc) |
+| [Indonesia THR & TER Tax Calculator](https://peterkuo.github.io/id-thr-calc/) | [id-thr-calc](https://github.com/peterkuo/id-thr-calc) |
+| [ID UMKM 0.5% Final Tax](https://peterkuo.github.io/id-umkm-tax/) | [id-umkm-tax](https://github.com/peterkuo/id-umkm-tax) |
+| [IN STCG & LTCG Tax Calc (India)](https://peterkuo.github.io/in-capital-gains/) | [in-capital-gains](https://github.com/peterkuo/in-capital-gains) |
+| [IN CTC to In-Hand Salary (India)](https://peterkuo.github.io/in-ctc-inhand/) | [in-ctc-inhand](https://github.com/peterkuo/in-ctc-inhand) |
+| [IN Gratuity & EPF Calc](https://peterkuo.github.io/in-gratuity-epf/) | [in-gratuity-epf](https://github.com/peterkuo/in-gratuity-epf) |
+| [India GST Split (CGST·SGST·IGST)](https://peterkuo.github.io/in-gst-invoice/) | [in-gst-invoice](https://github.com/peterkuo/in-gst-invoice) |
+| [IN HRA Exemption Calc](https://peterkuo.github.io/in-hra-exempt/) | [in-hra-exempt](https://github.com/peterkuo/in-hra-exempt) |
+| [India Post Speed Post Rate](https://peterkuo.github.io/in-indiapost-size/) | [in-indiapost-size](https://github.com/peterkuo/in-indiapost-size) |
+| [IN PPF vs NPS Tax Calc](https://peterkuo.github.io/in-nps-ppf/) | [in-nps-ppf](https://github.com/peterkuo/in-nps-ppf) |
+| [IN 11-Month Rent Check (India)](https://peterkuo.github.io/in-rent-agreement/) | [in-rent-agreement](https://github.com/peterkuo/in-rent-agreement) |
+| [IN State Stamp Duty Calc (India)](https://peterkuo.github.io/in-stamp-duty/) | [in-stamp-duty](https://github.com/peterkuo/in-stamp-duty) |
+| [India Tax Regime: New vs Old](https://peterkuo.github.io/in-tax-regime/) | [in-tax-regime](https://github.com/peterkuo/in-tax-regime) |
+| [Thai Buddhist Year BE–CE (Thailand)](https://peterkuo.github.io/th-buddhist-year/) | [th-buddhist-year](https://github.com/peterkuo/th-buddhist-year) |
+| [VN BHXH Lump-Sum Calc (Vietnam)](https://peterkuo.github.io/vn-bhxh-lump/) | [vn-bhxh-lump](https://github.com/peterkuo/vn-bhxh-lump) |
+| [VN Gross to Net Salary (Vietnam)](https://peterkuo.github.io/vn-gross-net/) | [vn-gross-net](https://github.com/peterkuo/vn-gross-net) |
 
 ## Development
 

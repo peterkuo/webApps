@@ -63,11 +63,11 @@ test('one portable file with same version and full license', () => {
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
-test('321 public destinations are unique and equally accessible offline', () => {
+test('560 public destinations are unique and equally accessible offline', () => {
   const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+"(?:\s+data-region="[A-Z]{2}")?\s+href="([^"]+)"(?:\s+data-region="[A-Z]{2}")?>/g)].map(m=>m[1]);
   const links=paths('index.html');
-  assert.equal(links.length,321);
-  assert.equal(new Set(links).size,321);
+  assert.equal(links.length,560);
+  assert.equal(new Set(links).size,560);
   for (const link of links) assert.ok(read('README.md').includes('('+link+')'), link);
   for (const url of links) assert.match(url,/^https:\/\/peterkuo\.github\.io\/[\w-]+\/$/);
   assert.deepEqual(paths('offline.html'),links);
@@ -621,8 +621,9 @@ test('task search matches common queries and keeps URL search', () => {
   assert.equal(t.app19,'心算挑戰');
   for (const query of ['心算挑戰','心算練習','自訂難度']) assert.deepEqual(find(query),['mental-math']);
   assert.deepEqual(find('防背題'),['typing-test-zh','typing-test-en']);
-  for (const [query,id] of [['六下','timer'],['橡皮擦','note-paper'],['拼接','scrolling-text'],
+  for (const [query,id] of [['六下','timer'],['橡皮擦','note-paper'],['多機拼接','scrolling-text'],
     ['重聽長輩','big-text-board'],['大按鍵 +1','counter']]) assert.deepEqual(find(query),[id]);
+  assert.deepEqual(find('拼接'),['scrolling-text','stitch-long']);
   assert.equal(t.app18,'極簡碼表');
   assert.equal(t.summary18,'兩個大按鍵，計時就這麼簡單。');
   for(const q of ['極簡碼表','極簡碼錶','簡易碼錶','簡易碼表','兩個大按鍵']) assert.deepEqual(find(q),['simple-stopwatch']);

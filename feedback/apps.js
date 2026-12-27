@@ -687,5 +687,3797 @@ window.FEEDBACK_APPS = [
     "zh-CN": "图钉母子双镜",
     "ja": "ピン拡大ガイド",
     "ko": "핀 확대 가이드"
+  },
+  {
+    "slug": "spot-report",
+    "en": "Spot Report",
+    "zh-TW": "現場回報",
+    "zh-CN": "现场回报",
+    "ja": "現場レポート",
+    "ko": "현장 리포트"
+  },
+  {
+    "slug": "shelf-pick",
+    "en": "ShelfPick",
+    "zh-TW": "貨架補貨條",
+    "zh-CN": "货架补货条",
+    "ja": "棚スキャン補充表",
+    "ko": "진열대 보충표"
+  },
+  {
+    "slug": "align-dial",
+    "en": "Align Dial",
+    "zh-TW": "Align Dial 視覺精度日測",
+    "zh-CN": "Align Dial 视觉精度日测",
+    "ja": "Align Dial 視覚精度テスト",
+    "ko": "Align Dial 시각 정밀도"
+  },
+  {
+    "slug": "desk-stand",
+    "en": "Desk Stand",
+    "zh-TW": "極簡立牌印製",
+    "zh-CN": "极简立牌印制",
+    "ja": "卓上スタンド印刷",
+    "ko": "탁상 스탠드 인쇄"
+  },
+  {
+    "slug": "dot-year",
+    "en": "Dot Year",
+    "zh-TW": "一格一記 365 點陣牆",
+    "zh-CN": "一格一记 365 点阵墙",
+    "ja": "ドットイヤー 365",
+    "ko": "도트 이어 365"
+  },
+  {
+    "slug": "brain-pulse",
+    "en": "Brain Pulse",
+    "zh-TW": "60 秒專注體溫計",
+    "zh-CN": "60 秒专注体温计",
+    "ja": "60秒集中度チェック",
+    "ko": "60초 집중도 체크"
+  },
+  {
+    "slug": "wash-label",
+    "en": "Can I Dry It?",
+    "zh-TW": "這件能烘嗎？",
+    "zh-CN": "这件能烘吗？",
+    "ja": "これ乾燥機OK？",
+    "ko": "건조기 돌려도 될까?"
+  },
+  {
+    "slug": "tilt-charades",
+    "en": "Tilt Charades",
+    "zh-TW": "歪頭有戲",
+    "zh-CN": "歪头有戏",
+    "ja": "おでこでジェスチャー",
+    "ko": "이마 맞추기"
+  },
+  {
+    "slug": "remote-guide",
+    "en": "Grandma's Remote Guide",
+    "zh-TW": "阿嬤的遙控器",
+    "zh-CN": "奶奶的遥控器",
+    "ja": "おばあちゃんのリモコン図解",
+    "ko": "할머니 리모컨 안내 카드"
+  },
+  {
+    "slug": "sight-read",
+    "en": "Sight Read",
+    "zh-TW": "靜心視譜",
+    "zh-CN": "静心视谱",
+    "ja": "譜読み練習",
+    "ko": "악보 읽기"
+  },
+  {
+    "slug": "life-dial",
+    "en": "Life Dial",
+    "zh-TW": "生活神算",
+    "zh-CN": "生活神算",
+    "ja": "暮らしの目盛り",
+    "ko": "생활 눈금 퀴즈"
+  },
+  {
+    "slug": "make-ten",
+    "en": "Make 10 Grid",
+    "zh-TW": "湊十消除",
+    "zh-CN": "凑十消除",
+    "ja": "メイク10グリッド",
+    "ko": "텐 메이킹 그리드"
+  },
+  {
+    "slug": "block-zen",
+    "en": "Block Zen",
+    "zh-TW": "原木無重力方塊",
+    "zh-CN": "原木无重力方块",
+    "ja": "ウッドブロック禅",
+    "ko": "우드 블록 젠"
+  },
+  {
+    "slug": "one-stroke",
+    "en": "One-Stroke Path",
+    "zh-TW": "一筆清場",
+    "zh-CN": "一笔清场",
+    "ja": "一筆パズル",
+    "ko": "한붓그리기"
+  },
+  {
+    "slug": "ray-mirror",
+    "en": "Ray Mirror",
+    "zh-TW": "極簡光束",
+    "zh-CN": "极简光束",
+    "ja": "レイミラー",
+    "ko": "레이 미러"
+  },
+  {
+    "slug": "high-low-stage",
+    "en": "High-Low Stage",
+    "zh-TW": "高低翻倍局",
+    "zh-CN": "高低翻倍局",
+    "ja": "ハイ＆ロー",
+    "ko": "하이로우 스테이지"
+  },
+  {
+    "slug": "table-mines",
+    "en": "Table Mines",
+    "zh-TW": "黑金掃雷",
+    "zh-CN": "黑金扫雷",
+    "ja": "テーブル地雷ゲーム",
+    "ko": "테이블 지뢰"
+  },
+  {
+    "slug": "sand-sort",
+    "en": "Sand Sort",
+    "zh-TW": "無印磨砂色層歸位",
+    "zh-CN": "磨砂色层归位",
+    "ja": "すりガラス砂ソート",
+    "ko": "간유리 모래 정렬"
+  },
+  {
+    "slug": "slide-wood",
+    "en": "Slide Wood",
+    "zh-TW": "木質滑塊出庫",
+    "zh-CN": "木质滑块出库",
+    "ja": "木製スライドパズル",
+    "ko": "우드 슬라이드"
+  },
+  {
+    "slug": "blackbox-bomb",
+    "en": "Blackbox Bomb",
+    "zh-TW": "黑盒子定時炸彈",
+    "zh-CN": "黑盒子定时炸弹",
+    "ja": "シークレット時限爆弾",
+    "ko": "시크릿 시한폭탄"
+  },
+  {
+    "slug": "schulte-chain",
+    "en": "Schulte Chain",
+    "zh-TW": "舒爾特方格與無限接龍",
+    "zh-CN": "舒尔特方格与无限接龙",
+    "ja": "シュルテ表・無限チェーン",
+    "ko": "슐테 테이블 체인"
+  },
+  {
+    "slug": "blind-tempo",
+    "en": "Blind Tempo",
+    "zh-TW": "盲時紙帶",
+    "zh-CN": "盲时纸带",
+    "ja": "ブラインド・テンポ",
+    "ko": "블라인드 템포"
+  },
+  {
+    "slug": "labor-receipt",
+    "en": "Labor Receipt",
+    "zh-TW": "零上傳勞報單",
+    "zh-CN": "零上传劳务报酬单",
+    "ja": "報酬領収書作成",
+    "ko": "노무보수 영수증"
+  },
+  {
+    "slug": "secret-scale",
+    "en": "Secret Scale",
+    "zh-TW": "秘密刻度",
+    "zh-CN": "秘密刻度",
+    "ja": "ひみつの目盛り",
+    "ko": "비밀 눈금"
+  },
+  {
+    "slug": "chat-blur",
+    "en": "Chat Blur Stitch",
+    "zh-TW": "對話打碼拼長圖",
+    "zh-CN": "对话打码拼长图",
+    "ja": "トークぼかし結合",
+    "ko": "채팅 모자이크 이어붙이기"
+  },
+  {
+    "slug": "blind-arrow",
+    "en": "Blind Arrow",
+    "zh-TW": "暗箭難防",
+    "zh-CN": "暗箭难防",
+    "ja": "ブラインド・アロー",
+    "ko": "블라인드 애로우"
+  },
+  {
+    "slug": "stand-up-crowd",
+    "en": "Stand Up Crowd",
+    "zh-TW": "全場站起來",
+    "zh-CN": "全场站起来",
+    "ja": "みんなで起立",
+    "ko": "다 같이 일어서"
+  },
+  {
+    "slug": "still-here",
+    "en": "Still Here?",
+    "zh-TW": "哪張還在？",
+    "zh-CN": "哪张还在？",
+    "ja": "どれが残ってる？",
+    "ko": "뭐가 남았나요?"
+  },
+  {
+    "slug": "stage-buzzer",
+    "en": "Stage Buzzer",
+    "zh-TW": "綜藝搶答控場台",
+    "zh-CN": "综艺抢答控场台",
+    "ja": "早押しブザー",
+    "ko": "퀴즈 부저"
+  },
+  {
+    "slug": "list-match",
+    "en": "List Match",
+    "zh-TW": "名單對帳器",
+    "zh-CN": "名单对账器",
+    "ja": "リスト照合",
+    "ko": "명단 대조기"
+  },
+  {
+    "slug": "cart-split",
+    "en": "Cart Split",
+    "zh-TW": "拆單算券機",
+    "zh-CN": "拆单算券机",
+    "ja": "注文分割クーポン計算",
+    "ko": "주문 분할 쿠폰 계산기"
+  },
+  {
+    "slug": "world-words",
+    "en": "World Words",
+    "zh-TW": "世界微光詞",
+    "zh-CN": "世界微光词",
+    "ja": "世界の微光のことば",
+    "ko": "세계의 미광 단어"
+  },
+  {
+    "slug": "net-fold",
+    "en": "Net Fold Workshop",
+    "zh-TW": "展開圖折紙工坊",
+    "zh-CN": "展开图折纸工坊",
+    "ja": "展開図おりがみ工房",
+    "ko": "전개도 접기 공방"
+  },
+  {
+    "slug": "pocket-radio",
+    "en": "Pocket Radio",
+    "zh-TW": "掌心老收音機",
+    "zh-CN": "掌心老收音机",
+    "ja": "ポケットラジオ",
+    "ko": "포켓 라디오"
+  },
+  {
+    "slug": "dictation-box",
+    "en": "Dictation Box",
+    "zh-TW": "國英聽寫考官",
+    "zh-CN": "国英听写考官",
+    "ja": "書き取りテスト",
+    "ko": "받아쓰기 시험기"
+  },
+  {
+    "slug": "screen-ruler",
+    "en": "Screen Ruler",
+    "zh-TW": "貼屏尺寸比對尺",
+    "zh-CN": "贴屏尺寸比对尺",
+    "ja": "画面定規",
+    "ko": "화면 자"
+  },
+  {
+    "slug": "pixel-peel",
+    "en": "Pixel Peel",
+    "zh-TW": "像素剝離",
+    "zh-CN": "像素剥离",
+    "ja": "ピクセルピール",
+    "ko": "픽셀 필"
+  },
+  {
+    "slug": "letter-shards",
+    "en": "Letter Shards",
+    "zh-TW": "書信斷片",
+    "zh-CN": "书信断片",
+    "ja": "書簡の断片",
+    "ko": "서간의 조각들"
+  },
+  {
+    "slug": "column-math",
+    "en": "Column Math Pad",
+    "zh-TW": "直式位值算術墊",
+    "zh-CN": "竖式位值算术垫",
+    "ja": "筆算ノート",
+    "ko": "세로셈 공책"
+  },
+  {
+    "slug": "flip-score",
+    "en": "Flip Score",
+    "zh-TW": "翻頁計分牌",
+    "zh-CN": "翻页计分牌",
+    "ja": "フリップスコアボード",
+    "ko": "플립 점수판"
+  },
+  {
+    "slug": "atelier-notes",
+    "en": "Atelier Notes",
+    "zh-TW": "畫室手記",
+    "zh-CN": "画室手记",
+    "ja": "アトリエ手記",
+    "ko": "아틀리에 수기"
+  },
+  {
+    "slug": "times-grid",
+    "en": "Times Grid",
+    "zh-TW": "九九乘法點陣盤",
+    "zh-CN": "九九乘法点阵盘",
+    "ja": "九九ドット盤",
+    "ko": "구구단 점판"
+  },
+  {
+    "slug": "time-dial",
+    "en": "Time Dial",
+    "zh-TW": "撥撥認時鐘",
+    "zh-CN": "拨拨认时钟",
+    "ja": "とけいのれんしゅう",
+    "ko": "시계 읽기 연습"
+  },
+  {
+    "slug": "recorder-board",
+    "en": "Soprano Recorder Chart",
+    "zh-TW": "高音直笛指法板",
+    "zh-CN": "高音竖笛指法板",
+    "ja": "ソプラノリコーダー運指表",
+    "ko": "소프라노 리코더 운지표"
+  },
+  {
+    "slug": "angle-bench",
+    "en": "Angle Bench",
+    "zh-TW": "壓克力幾何量角台",
+    "zh-CN": "亚克力几何量角台",
+    "ja": "分度器ベンチ",
+    "ko": "각도기 벤치"
+  },
+  {
+    "slug": "warm-cup",
+    "en": "Warm Cup",
+    "zh-TW": "溫著一杯茶",
+    "zh-CN": "温着一杯茶",
+    "ja": "あたたかい一杯",
+    "ko": "따뜻한 한 잔"
+  },
+  {
+    "slug": "frac-slice",
+    "en": "Fraction Slice",
+    "zh-TW": "分數磁吸切分盤",
+    "zh-CN": "分数磁吸切分盘",
+    "ja": "分数マグネット盤",
+    "ko": "분수 자석 원판"
+  },
+  {
+    "slug": "offline-answering",
+    "en": "Offline Answering",
+    "zh-TW": "離線答錄機",
+    "zh-CN": "离线答录机",
+    "ja": "オフライン留守電",
+    "ko": "오프라인 자동응답기"
+  },
+  {
+    "slug": "prism-letter",
+    "en": "Prism Letter",
+    "zh-TW": "借一道光",
+    "zh-CN": "借一道光",
+    "ja": "光の便箋",
+    "ko": "빛의 편지"
+  },
+  {
+    "slug": "nature-heuristics",
+    "en": "Nature Heuristics",
+    "zh-TW": "自然演算法",
+    "zh-CN": "自然算法",
+    "ja": "自然のアルゴリズム",
+    "ko": "자연의 알고리즘"
+  },
+  {
+    "slug": "sky-swatch",
+    "en": "Sky Swatch",
+    "zh-TW": "此刻窗外色票",
+    "zh-CN": "此刻窗外色卡",
+    "ja": "窓辺の空スウォッチ",
+    "ko": "창밖 하늘 색표"
+  },
+  {
+    "slug": "balance-beam",
+    "en": "Brass Balance",
+    "zh-TW": "黃銅天平代數",
+    "zh-CN": "黄铜天平代数",
+    "ja": "真鍮てんびん代数",
+    "ko": "황동 저울 대수"
+  },
+  {
+    "slug": "daily-cut",
+    "en": "Daily Cut",
+    "zh-TW": "一刀兩半",
+    "zh-CN": "一刀两半",
+    "ja": "ひと太刀",
+    "ko": "한 칼 나누기"
+  },
+  {
+    "slug": "off-duty-slip",
+    "en": "Off-Duty Slip",
+    "zh-TW": "今日免責單",
+    "zh-CN": "今日免责单",
+    "ja": "今日のお休み票",
+    "ko": "오늘의 면제표"
+  },
+  {
+    "slug": "chess-clock",
+    "en": "Chess Clock",
+    "zh-TW": "雙人棋鐘",
+    "zh-CN": "双人棋钟",
+    "ja": "対局時計",
+    "ko": "대국 시계"
+  },
+  {
+    "slug": "zh-convert",
+    "en": "Chinese Converter",
+    "zh-TW": "簡繁轉換",
+    "zh-CN": "简繁转换",
+    "ja": "簡体・繁体変換",
+    "ko": "간체·번체 변환"
+  },
+  {
+    "slug": "delay-mirror",
+    "en": "Delay Mirror",
+    "zh-TW": "延遲鏡子",
+    "zh-CN": "延迟镜子",
+    "ja": "ディレイミラー",
+    "ko": "지연 거울"
+  },
+  {
+    "slug": "emboss-label",
+    "en": "Emboss Label",
+    "zh-TW": "輪轉凸字標籤機",
+    "zh-CN": "轮转凸字标签机",
+    "ja": "エンボスラベルメーカー",
+    "ko": "엠보싱 라벨기"
+  },
+  {
+    "slug": "voxel-view",
+    "en": "Voxel View",
+    "zh-TW": "積木三視圖",
+    "zh-CN": "积木三视图",
+    "ja": "つみき三面図",
+    "ko": "쌓기나무 투상도"
+  },
+  {
+    "slug": "tone-wheel",
+    "en": "Tone Wheel",
+    "zh-TW": "飛輪掃頻調諧器",
+    "zh-CN": "飞轮扫频调谐器",
+    "ja": "フライホイール発振器",
+    "ko": "플라이휠 톤 튜너"
+  },
+  {
+    "slug": "teleprompter",
+    "en": "Teleprompter",
+    "zh-TW": "簡報提詞機",
+    "zh-CN": "演示提词器",
+    "ja": "プロンプター",
+    "ko": "프롬프터"
+  },
+  {
+    "slug": "pan-scale",
+    "en": "Pan Scale",
+    "zh-TW": "烤模尺寸疊合盤",
+    "zh-CN": "烤模尺寸叠合盘",
+    "ja": "型サイズ比較",
+    "ko": "팬 크기 비교"
+  },
+  {
+    "slug": "volvelle",
+    "en": "Volvelle",
+    "zh-TW": "圓盤滑尺換算盤",
+    "zh-CN": "圆盘滑尺换算盘",
+    "ja": "円盤計算尺",
+    "ko": "원형 계산자"
+  },
+  {
+    "slug": "serendipity-log",
+    "en": "Serendipity Log",
+    "zh-TW": "岔路誌",
+    "zh-CN": "岔路志",
+    "ja": "寄り道記録帖",
+    "ko": "우연의 기록"
+  },
+  {
+    "slug": "incense-timer",
+    "en": "Incense Timer",
+    "zh-TW": "一炷香",
+    "zh-CN": "一炷香",
+    "ja": "お香タイマー",
+    "ko": "향 타이머"
+  },
+  {
+    "slug": "pocket-tape",
+    "en": "Pocket Tape",
+    "zh-TW": "百靈磁帶錄音機",
+    "zh-CN": "百灵磁带录音机",
+    "ja": "ポケットテープ録音機",
+    "ko": "포켓 테이프 녹음기"
+  },
+  {
+    "slug": "swatch-fan",
+    "en": "Swatch Fan",
+    "zh-TW": "扇形色票卡",
+    "zh-CN": "扇形色票卡",
+    "ja": "扇形カラーチップ",
+    "ko": "부채꼴 컬러 스와치"
+  },
+  {
+    "slug": "screen-check",
+    "en": "Screen Check",
+    "zh-TW": "螢幕檢驗燈板",
+    "zh-CN": "屏幕检验灯板",
+    "ja": "画面チェック灯板",
+    "ko": "화면 점검 라이트"
+  },
+  {
+    "slug": "jp-invoice-calc",
+    "en": "Japan Withholding + Invoice Calc",
+    "zh-TW": "日本源泉10.21%與發票試算",
+    "zh-CN": "日本源泉10.21%与发票计算器",
+    "ja": "源泉10.21%＆インボイス速算",
+    "ko": "일본 원천징수 10.21%・인보이스 계산기"
+  },
+  {
+    "slug": "iching-coins",
+    "en": "I Ching Coins",
+    "zh-TW": "龜殼六爻原文",
+    "zh-CN": "龟壳六爻原文",
+    "ja": "六爻古銭・周易原文",
+    "ko": "육효 동전 주역 원문"
+  },
+  {
+    "slug": "sand-glass",
+    "en": "Hourglass",
+    "zh-TW": "實體沙漏",
+    "zh-CN": "实体沙漏",
+    "ja": "砂時計",
+    "ko": "모래시계"
+  },
+  {
+    "slug": "us-plan-showdown",
+    "en": "US Health Plan Showdown",
+    "zh-TW": "美國健保 HDHP+HSA vs PPO 試算",
+    "zh-CN": "美国医保 HDHP+HSA vs PPO 对比",
+    "ja": "米国医療保険 HDHP+HSA vs PPO 比較",
+    "ko": "미국 건강보험 HDHP+HSA vs PPO 비교"
+  },
+  {
+    "slug": "stage-cue",
+    "en": "Stage Cue",
+    "zh-TW": "演講提示燈牌",
+    "zh-CN": "演讲提示灯牌",
+    "ja": "ステージキュー",
+    "ko": "무대 신호등"
+  },
+  {
+    "slug": "breath-halo",
+    "en": "Breath Halo",
+    "zh-TW": "呼吸節奏光暈",
+    "zh-CN": "呼吸节奏光晕",
+    "ja": "呼吸ガイド",
+    "ko": "호흡 가이드"
+  },
+  {
+    "slug": "bingo-cage",
+    "en": "Bingo Cage",
+    "zh-TW": "搖獎籠賓果",
+    "zh-CN": "摇奖笼宾果",
+    "ja": "ビンゴケージ",
+    "ko": "빙고 케이지"
+  },
+  {
+    "slug": "mental-bullets",
+    "en": "Mental Bullets",
+    "zh-TW": "思維子彈",
+    "zh-CN": "思维子弹",
+    "ja": "思考の弾丸",
+    "ko": "사고의 탄환"
+  },
+  {
+    "slug": "quiz-buzzer",
+    "en": "Quiz Buzzer",
+    "zh-TW": "四區實體搶答鈴",
+    "zh-CN": "四区实体抢答铃",
+    "ja": "早押しブザー",
+    "ko": "퀴즈 부저"
+  },
+  {
+    "slug": "pocket-kalimba",
+    "en": "Pocket Kalimba",
+    "zh-TW": "口袋拇指琴",
+    "zh-CN": "口袋拇指琴",
+    "ja": "ポケットカリンバ",
+    "ko": "포켓 칼림바"
+  },
+  {
+    "slug": "sand-frame",
+    "en": "Sand Frame",
+    "zh-TW": "液態流沙畫框",
+    "zh-CN": "液态流沙画框",
+    "ja": "流砂アートフレーム",
+    "ko": "모래 그림 액자"
+  },
+  {
+    "slug": "sun-compass",
+    "en": "Sun Compass",
+    "zh-TW": "看房採光羅盤",
+    "zh-CN": "看房采光罗盘",
+    "ja": "日照コンパス",
+    "ko": "채광 나침반"
+  },
+  {
+    "slug": "finish-together",
+    "en": "Finish Together",
+    "zh-TW": "同步廚房計時器",
+    "zh-CN": "同步厨房计时器",
+    "ja": "同時仕上げタイマー",
+    "ko": "동시 완성 타이머"
+  },
+  {
+    "slug": "face-to-face",
+    "en": "Face to Face",
+    "zh-TW": "雙面溝通石板",
+    "zh-CN": "双面沟通石板",
+    "ja": "対面ボード",
+    "ko": "대면 보드"
+  },
+  {
+    "slug": "screw-mat",
+    "en": "Screw Mat",
+    "zh-TW": "拆機螺絲記憶墊",
+    "zh-CN": "拆机螺丝记忆垫",
+    "ja": "ネジ記憶マット",
+    "ko": "나사 기억 매트"
+  },
+  {
+    "slug": "change-tray",
+    "en": "Change Tray",
+    "zh-TW": "擺攤找零托盤",
+    "zh-CN": "摆摊找零托盘",
+    "ja": "お釣りトレイ",
+    "ko": "거스름돈 트레이"
+  },
+  {
+    "slug": "auto-echo",
+    "en": "Auto Echo",
+    "zh-TW": "自動跟讀復讀機",
+    "zh-CN": "自动跟读复读机",
+    "ja": "自動復唱機",
+    "ko": "자동 따라말하기"
+  },
+  {
+    "slug": "one-verse",
+    "en": "One Verse",
+    "zh-TW": "一句古詩",
+    "zh-CN": "一句古诗",
+    "ja": "一句の古詩",
+    "ko": "한 구절 고시"
+  },
+  {
+    "slug": "lock-check",
+    "en": "Lock Check",
+    "zh-TW": "出門咔噠板",
+    "zh-CN": "出门咔哒板",
+    "ja": "外出スイッチ板",
+    "ko": "외출 스위치판"
+  },
+  {
+    "slug": "equal-tape",
+    "en": "Equal Tape",
+    "zh-TW": "捲尺等距打孔尺",
+    "zh-CN": "卷尺等距打孔尺",
+    "ja": "等間隔テープ定規",
+    "ko": "등간격 줄자"
+  },
+  {
+    "slug": "freeze-glass",
+    "en": "Freeze Glass",
+    "zh-TW": "穩定定格閱讀鏡",
+    "zh-CN": "稳定定格阅读镜",
+    "ja": "静止ルーペ",
+    "ko": "정지 돋보기"
+  },
+  {
+    "slug": "clapperboard",
+    "en": "Clapperboard",
+    "zh-TW": "電影場記板",
+    "zh-CN": "电影场记板",
+    "ja": "カチンコ",
+    "ko": "클래퍼보드"
+  },
+  {
+    "slug": "neg-loupe",
+    "en": "Negative Loupe",
+    "zh-TW": "底片正像觀片鏡",
+    "zh-CN": "底片正像观片镜",
+    "ja": "ネガルーペ",
+    "ko": "네거티브 루페"
+  },
+  {
+    "slug": "chip-tray",
+    "en": "Chip Tray",
+    "zh-TW": "桌上公用籌碼盒",
+    "zh-CN": "桌上公用筹码盒",
+    "ja": "チップトレイ",
+    "ko": "칩 트레이"
+  },
+  {
+    "slug": "recipe-scale",
+    "en": "Recipe Scale",
+    "zh-TW": "倍數食譜卡",
+    "zh-CN": "倍数食谱卡",
+    "ja": "レシピ倍率カード",
+    "ko": "레시피 배율 카드"
+  },
+  {
+    "slug": "camera-lucida",
+    "en": "Camera Lucida",
+    "zh-TW": "光學描圖鏡",
+    "zh-CN": "光学描图镜",
+    "ja": "光学描図鏡",
+    "ko": "광학 스케치 미러"
+  },
+  {
+    "slug": "filter-tag",
+    "en": "Filter Tag",
+    "zh-TW": "耗材褪色貼",
+    "zh-CN": "耗材褪色贴",
+    "ja": "消耗品ラベル",
+    "ko": "소모품 교체 스티커"
+  },
+  {
+    "slug": "reframe-ask",
+    "en": "Reframe Ask",
+    "zh-TW": "換個問法",
+    "zh-CN": "换个问法",
+    "ja": "問いの角度",
+    "ko": "질문 바꾸기"
+  },
+  {
+    "slug": "qr-maker",
+    "en": "QR Maker",
+    "zh-TW": "QR Code 產生器",
+    "zh-CN": "QR 码生成器",
+    "ja": "QRコード作成",
+    "ko": "QR 코드 생성기"
+  },
+  {
+    "slug": "backgammon",
+    "en": "Backgammon",
+    "zh-TW": "雙陸棋",
+    "zh-CN": "双陆棋",
+    "ja": "バックギャモン",
+    "ko": "백개먼"
+  },
+  {
+    "slug": "backgammon-master",
+    "en": "Backgammon Master",
+    "zh-TW": "雙陸棋特級大師",
+    "zh-CN": "双陆棋特级大师",
+    "ja": "バックギャモンマスター",
+    "ko": "백개먼 마스터"
+  },
+  {
+    "slug": "beat-echo",
+    "en": "Beat Echo",
+    "zh-TW": "雙指節奏回聲機",
+    "zh-CN": "双指节奏回声机",
+    "ja": "ビートエコー ドラム練習",
+    "ko": "비트 에코 리듬 드럼"
+  },
+  {
+    "slug": "belote",
+    "en": "Belote + Coinche Classic",
+    "zh-TW": "貝洛特撲克（法式 32 張）",
+    "zh-CN": "贝洛特扑克（法式 32 张）",
+    "ja": "ベロート＆コワンシュ",
+    "ko": "벨로트 + 코앵슈"
+  },
+  {
+    "slug": "blind-ten",
+    "en": "Blind Ten",
+    "zh-TW": "盲數十秒",
+    "zh-CN": "盲数十秒",
+    "ja": "ブラインド10秒",
+    "ko": "블라인드 10초"
+  },
+  {
+    "slug": "bp-logbook",
+    "en": "BP Logbook",
+    "zh-TW": "血壓大字簿",
+    "zh-CN": "血压大字簿",
+    "ja": "血圧大文字ノート",
+    "ko": "큰 글씨 혈압 수첩"
+  },
+  {
+    "slug": "canasta",
+    "en": "Canasta Classic",
+    "zh-TW": "卡納斯塔",
+    "zh-CN": "卡纳斯塔",
+    "ja": "カナスタ",
+    "ko": "카나스타"
+  },
+  {
+    "slug": "cheat",
+    "en": "Cheat Bluff Poker",
+    "zh-TW": "吹牛撲克",
+    "zh-CN": "吹牛扑克",
+    "ja": "ダウト トランプ",
+    "ko": "치트 블러프 포커"
+  },
+  {
+    "slug": "daifugo",
+    "en": "Daifugo President",
+    "zh-TW": "大富豪／總統",
+    "zh-CN": "大富豪／总统",
+    "ja": "大富豪（大貧民）",
+    "ko": "대부호 (프레지던트)"
+  },
+  {
+    "slug": "day-clock",
+    "en": "Day Clock",
+    "zh-TW": "日夜桌邊日曆鐘",
+    "zh-CN": "日夜桌边日历钟",
+    "ja": "昼夜がわかる卓上日めくり時計",
+    "ko": "주야 구분 탁상 달력 시계"
+  },
+  {
+    "slug": "dodge-99",
+    "en": "Dodge 99",
+    "zh-TW": "極限閃避 99",
+    "zh-CN": "极限闪避 99",
+    "ja": "ドッジ 99",
+    "ko": "닷지 99"
+  },
+  {
+    "slug": "dots-and-boxes",
+    "en": "Dots and Boxes",
+    "zh-TW": "點格棋",
+    "zh-CN": "点格棋",
+    "ja": "ドット＆ボックス",
+    "ko": "도트 앤 박스"
+  },
+  {
+    "slug": "durak",
+    "en": "Durak Card Game",
+    "zh-TW": "杜拉克攻防撲克",
+    "zh-CN": "杜拉克攻防扑克",
+    "ja": "ドゥラーク",
+    "ko": "두라크 카드 게임"
+  },
+  {
+    "slug": "five-card-draw",
+    "en": "Five-Card Draw Poker",
+    "zh-TW": "五張換牌撲克",
+    "zh-CN": "五张换牌扑克",
+    "ja": "ファイブカード・ドロー",
+    "ko": "파이브 카드 드로우"
+  },
+  {
+    "slug": "five-card-stud",
+    "en": "Five-Card Stud Poker",
+    "zh-TW": "五張梭哈",
+    "zh-CN": "五张梭哈",
+    "ja": "ファイブカード・スタッド",
+    "ko": "파이브 카드 스터드"
+  },
+  {
+    "slug": "go-9x9",
+    "en": "9×9 Go",
+    "zh-TW": "9×9 圍棋",
+    "zh-CN": "9×9 围棋",
+    "ja": "9路囲碁",
+    "ko": "9×9 바둑"
+  },
+  {
+    "slug": "go-9x9-master",
+    "en": "9×9 Go Master",
+    "zh-TW": "9×9 圍棋大師",
+    "zh-CN": "9×9 围棋大师",
+    "ja": "9路囲碁マスター",
+    "ko": "9×9 바둑 마스터"
+  },
+  {
+    "slug": "handsfree-log",
+    "en": "HandsfreeLog",
+    "zh-TW": "免動手點交拍",
+    "zh-CN": "免动手点交拍",
+    "ja": "ハンズフリー検品カメラ",
+    "ko": "핸즈프리 인수인계 카메라"
+  },
+  {
+    "slug": "hive",
+    "en": "Hive",
+    "zh-TW": "昆蟲棋",
+    "zh-CN": "昆虫棋",
+    "ja": "ハイヴ",
+    "ko": "하이브"
+  },
+  {
+    "slug": "hongkong-mahjong",
+    "en": "Hong Kong Mahjong",
+    "zh-TW": "香港／廣東麻將",
+    "zh-CN": "香港／广东麻将",
+    "ja": "香港麻雀",
+    "ko": "홍콩 마작"
+  },
+  {
+    "slug": "jp-rent-audit",
+    "en": "Japan Rent Audit",
+    "zh-TW": "日本租屋初期費用檢查",
+    "zh-CN": "日本租房初期费用核查",
+    "ja": "賃貸初期費用監査機",
+    "ko": "일본 월세 초기비용 점검"
+  },
+  {
+    "slug": "jp-rirekisho",
+    "en": "JIS Resume (Japan)",
+    "zh-TW": "日本履歷表 (JIS)",
+    "zh-CN": "日本简历 (JIS)",
+    "ja": "JIS 履歴書作成",
+    "ko": "일본 이력서 (JIS)"
+  },
+  {
+    "slug": "jp-taikyo-check",
+    "en": "Japan Move-Out Check",
+    "zh-TW": "日本退租原狀回復折舊試算",
+    "zh-CN": "日本退租原状恢复折旧测算",
+    "ja": "退去原状回復チェッカー",
+    "ko": "일본 퇴거 원상회복 감가상각 계산기"
+  },
+  {
+    "slug": "nine-mens-morris",
+    "en": "Nine Men's Morris",
+    "zh-TW": "九子直棋",
+    "zh-CN": "九子直棋",
+    "ja": "ナイン・メンズ・モリス",
+    "ko": "나인 멘스 모리스"
+  },
+  {
+    "slug": "oh-hell",
+    "en": "Oh Hell Classic",
+    "zh-TW": "哦！地獄",
+    "zh-CN": "哦！地狱",
+    "ja": "オー・ヘル",
+    "ko": "오 헬"
+  },
+  {
+    "slug": "old-maid",
+    "en": "Old Maid Classic",
+    "zh-TW": "抽鬼牌",
+    "zh-CN": "抽鬼牌",
+    "ja": "ババ抜き",
+    "ko": "도둑잡기"
+  },
+  {
+    "slug": "pitch-snipe",
+    "en": "Pitch Snipe",
+    "zh-TW": "吉他弦盲調音對決",
+    "zh-CN": "吉他弦盲调音对决",
+    "ja": "弦音スナイプ",
+    "ko": "기타 줄 블라인드 조율"
+  },
+  {
+    "slug": "pocket-omr",
+    "en": "PocketOMR",
+    "zh-TW": "口袋閱卷雷達",
+    "zh-CN": "口袋阅卷雷达",
+    "ja": "ポケット採点OMR",
+    "ko": "포켓 채점 OMR"
+  },
+  {
+    "slug": "pyramid-solitaire",
+    "en": "Pyramid Solitaire Classic",
+    "zh-TW": "金字塔接龍",
+    "zh-CN": "金字塔接龙",
+    "ja": "ピラミッドソリティア",
+    "ko": "피라미드 솔리테어"
+  },
+  {
+    "slug": "beam-daily",
+    "en": "Beam Daily",
+    "zh-TW": "折光每日",
+    "zh-CN": "折光每日",
+    "ja": "ビームデイリー",
+    "ko": "빔 데일리"
+  },
+  {
+    "slug": "blackjack",
+    "en": "Blackjack",
+    "zh-TW": "二十一點",
+    "zh-CN": "二十一点",
+    "ja": "ブラックジャック",
+    "ko": "블랙잭"
+  },
+  {
+    "slug": "bridge",
+    "en": "Contract Bridge",
+    "zh-TW": "合約橋牌",
+    "zh-CN": "合约桥牌",
+    "ja": "コントラクトブリッジ",
+    "ko": "컨트랙트 브리지"
+  },
+  {
+    "slug": "brim-drop",
+    "en": "BRIM — Water Tension Game",
+    "zh-TW": "極限張力 BRIM",
+    "zh-CN": "极限张力 BRIM",
+    "ja": "極限張力 BRIM",
+    "ko": "극한 장력 BRIM"
+  },
+  {
+    "slug": "code-defuse",
+    "en": "Code Defuse",
+    "zh-TW": "零連線拆彈",
+    "zh-CN": "零连线拆弹",
+    "ja": "オフライン爆弾解除",
+    "ko": "오프라인 폭탄 해체"
+  },
+  {
+    "slug": "color-wild",
+    "en": "Color Wild Cards",
+    "zh-TW": "狂野色牌",
+    "zh-CN": "狂野色牌",
+    "ja": "カラーワイルド",
+    "ko": "컬러 와일드"
+  },
+  {
+    "slug": "crazy-eights",
+    "en": "Crazy Eights Classic",
+    "zh-TW": "瘋狂八點",
+    "zh-CN": "疯狂八点",
+    "ja": "クレイジーエイト",
+    "ko": "크레이지 에잇"
+  },
+  {
+    "slug": "cribbage",
+    "en": "Cribbage Classic",
+    "zh-TW": "克里比奇",
+    "zh-CN": "克里比奇",
+    "ja": "クリベッジ",
+    "ko": "크리비지"
+  },
+  {
+    "slug": "doc-cam",
+    "en": "Doc Camera",
+    "zh-TW": "文件相機",
+    "zh-CN": "文档相机",
+    "ja": "書類カメラ",
+    "ko": "문서 카메라"
+  },
+  {
+    "slug": "doodle-relay",
+    "en": "Doodle Relay — 10-Stroke Drawing Game",
+    "zh-TW": "限筆畫縮時你畫我猜",
+    "zh-CN": "限笔画延时你画我猜",
+    "ja": "10ストロークお絵描きリレー",
+    "ko": "10획 타임랩스 그림 릴레이"
+  },
+  {
+    "slug": "door-note",
+    "en": "Door Note",
+    "zh-TW": "門縫時光信",
+    "zh-CN": "门缝时光信",
+    "ja": "ドアメモ",
+    "ko": "문틈 편지"
+  },
+  {
+    "slug": "dou-dizhu",
+    "en": "Dou Dizhu Classic",
+    "zh-TW": "鬥地主",
+    "zh-CN": "斗地主",
+    "ja": "闘地主",
+    "ko": "투지주"
+  },
+  {
+    "slug": "echo-ring",
+    "en": "ECHO RING",
+    "zh-TW": "迴響之環",
+    "zh-CN": "回响之环",
+    "ja": "エコーリング",
+    "ko": "에코 링"
+  },
+  {
+    "slug": "euchre",
+    "en": "Euchre Classic",
+    "zh-TW": "尤克牌",
+    "zh-CN": "尤克牌",
+    "ja": "ユーカー",
+    "ko": "유커"
+  },
+  {
+    "slug": "fold-clap",
+    "en": "FOLD CLAP — Paper Fold Puzzle",
+    "zh-TW": "FOLD 摺紙 — 對摺拍殺益智",
+    "zh-CN": "FOLD 折纸 — 对折拍杀益智",
+    "ja": "FOLD CLAP — 折り紙パズル",
+    "ko": "FOLD CLAP — 종이접기 퍼즐"
+  },
+  {
+    "slug": "freecell",
+    "en": "FreeCell Solitaire",
+    "zh-TW": "新接龍",
+    "zh-CN": "空当接龙",
+    "ja": "フリーセル",
+    "ko": "프리셀"
+  },
+  {
+    "slug": "gin-rummy",
+    "en": "Gin Rummy Classic",
+    "zh-TW": "金拉米",
+    "zh-CN": "金拉米",
+    "ja": "ジン・ラミー",
+    "ko": "진 러미"
+  },
+  {
+    "slug": "hearts",
+    "en": "Hearts Classic",
+    "zh-TW": "拱豬・傷心小棧",
+    "zh-CN": "拱猪・红心大战",
+    "ja": "ハーツ",
+    "ko": "하츠"
+  },
+  {
+    "slug": "hex",
+    "en": "Hex",
+    "zh-TW": "六貫棋",
+    "zh-CN": "六贯棋",
+    "ja": "ヘックス",
+    "ko": "헥스"
+  },
+  {
+    "slug": "hex-master",
+    "en": "Hex Master",
+    "zh-TW": "六貫棋大師",
+    "zh-CN": "六贯棋大师",
+    "ja": "ヘックスマスター",
+    "ko": "헥스 마스터"
+  },
+  {
+    "slug": "hot-word",
+    "en": "Hot Word",
+    "zh-TW": "傳話炸彈",
+    "zh-CN": "传话炸弹",
+    "ja": "ホットワード爆弾",
+    "ko": "폭탄 말하기"
+  },
+  {
+    "slug": "ink-stone",
+    "en": "Ink Stone",
+    "zh-TW": "端溪研墨",
+    "zh-CN": "端溪研墨",
+    "ja": "端渓磨墨",
+    "ko": "단계 벼루"
+  },
+  {
+    "slug": "last-sliver",
+    "en": "Last Sliver",
+    "zh-TW": "斷崖一刀",
+    "zh-CN": "断崖一刀",
+    "ja": "ラスト・スライバー",
+    "ko": "라스트 슬라이버"
+  },
+  {
+    "slug": "mcr-mahjong",
+    "en": "Guobiao Mahjong (MCR 81-Fan)",
+    "zh-TW": "國標麻將（81番競技）",
+    "zh-CN": "国标麻将（81番竞技）",
+    "ja": "国標麻雀（81役競技）",
+    "ko": "국표 마작 (81역 경기)"
+  },
+  {
+    "slug": "music-strip",
+    "en": "Music Strip",
+    "zh-TW": "手搖紙帶音樂盒",
+    "zh-CN": "手摇纸带音乐盒",
+    "ja": "手回しオルゴール",
+    "ko": "종이 오르골"
+  },
+  {
+    "slug": "ninety-nine",
+    "en": "Ninety-Nine Card Game",
+    "zh-TW": "九九撲克",
+    "zh-CN": "九九扑克",
+    "ja": "ナインティナイン",
+    "ko": "나인티나인 카드"
+  },
+  {
+    "slug": "omaha",
+    "en": "Omaha Poker",
+    "zh-TW": "奧馬哈撲克",
+    "zh-CN": "奥马哈扑克",
+    "ja": "オマハポーカー",
+    "ko": "오마하 포커"
+  },
+  {
+    "slug": "orbit-golf",
+    "en": "Orbit Golf",
+    "zh-TW": "微軌道引力高爾夫",
+    "zh-CN": "微轨道引力高尔夫",
+    "ja": "オービット・ゴルフ",
+    "ko": "오빗 골프"
+  },
+  {
+    "slug": "owe-you-one",
+    "en": "Owe You One",
+    "zh-TW": "欠你一次",
+    "zh-CN": "欠你一次",
+    "ja": "貸し一枚",
+    "ko": "한 번 신세"
+  },
+  {
+    "slug": "quarto",
+    "en": "Quarto · 4×4 Strategy",
+    "zh-TW": "Quarto 四屬性棋",
+    "zh-CN": "Quarto 四属性棋",
+    "ja": "クアルト (Quarto)",
+    "ko": "콰르토 (Quarto)"
+  },
+  {
+    "slug": "quick-quote",
+    "en": "Quick Quote",
+    "zh-TW": "報價請款單",
+    "zh-CN": "报价请款单",
+    "ja": "かんたん見積書",
+    "ko": "간편 견적서"
+  },
+  {
+    "slug": "riichi-mahjong",
+    "en": "Japanese Riichi Mahjong",
+    "zh-TW": "日本立直麻將",
+    "zh-CN": "日本立直麻将",
+    "ja": "立直麻雀（リーチ麻雀）",
+    "ko": "일본 리치 마작"
+  },
+  {
+    "slug": "rummy-500",
+    "en": "Rummy 500 Classic",
+    "zh-TW": "拉米 500",
+    "zh-CN": "拉米 500",
+    "ja": "ラミー 500",
+    "ko": "러미 500"
+  },
+  {
+    "slug": "secret-ballot",
+    "en": "Secret Ballot",
+    "zh-TW": "匿名投票",
+    "zh-CN": "匿名投票",
+    "ja": "無記名投票",
+    "ko": "비밀투표"
+  },
+  {
+    "slug": "sevens",
+    "en": "Sevens Classic",
+    "zh-TW": "排七",
+    "zh-CN": "排七",
+    "ja": "七並べ",
+    "ko": "세븐스 (7놓기)"
+  },
+  {
+    "slug": "shogi-master",
+    "en": "Shogi Master",
+    "zh-TW": "將棋大師",
+    "zh-CN": "将棋大师",
+    "ja": "将棋マスター",
+    "ko": "쇼기 마스터"
+  },
+  {
+    "slug": "sichuan-mahjong",
+    "en": "Sichuan Bloody Battle Mahjong",
+    "zh-TW": "四川血戰到底麻將",
+    "zh-CN": "四川血战到底麻将",
+    "ja": "四川血戦到底麻雀",
+    "ko": "사천 혈전도저 마작"
+  },
+  {
+    "slug": "skat",
+    "en": "Skat Classic",
+    "zh-TW": "斯卡特",
+    "zh-CN": "斯卡特",
+    "ja": "スカート",
+    "ko": "스카트"
+  },
+  {
+    "slug": "solitaire",
+    "en": "Klondike Solitaire",
+    "zh-TW": "經典接龍",
+    "zh-CN": "经典接龙",
+    "ja": "クロンダイク",
+    "ko": "솔리테어"
+  },
+  {
+    "slug": "sos-card",
+    "en": "Emergency and Home Card",
+    "zh-TW": "急診鎖屏與回家地標卡",
+    "zh-CN": "急诊锁屏与回家地标卡",
+    "ja": "緊急医療・帰宅カード",
+    "ko": "응급 의료·귀가 카드"
+  },
+  {
+    "slug": "spades",
+    "en": "Spades Classic",
+    "zh-TW": "黑桃王",
+    "zh-CN": "黑桃王",
+    "ja": "スペード",
+    "ko": "스페이드"
+  },
+  {
+    "slug": "spider-solitaire",
+    "en": "Spider Solitaire Classic",
+    "zh-TW": "連環新接龍",
+    "zh-CN": "蜘蛛纸牌",
+    "ja": "スパイダーソリティア",
+    "ko": "스파이더 솔리테어"
+  },
+  {
+    "slug": "split-clash",
+    "en": "Split Clash",
+    "zh-TW": "雙人桌角搶按",
+    "zh-CN": "双人桌角抢按",
+    "ja": "スプリットクラッシュ",
+    "ko": "스플릿 클래시"
+  },
+  {
+    "slug": "stratego",
+    "en": "Stratego · Tactical Board Game",
+    "zh-TW": "陸軍棋 Stratego",
+    "zh-CN": "陆军棋 Stratego",
+    "ja": "ストラテゴ",
+    "ko": "스트라테고"
+  },
+  {
+    "slug": "taiwan-mahjong",
+    "en": "Taiwan 16-Tile Mahjong",
+    "zh-TW": "台灣 16 張麻將",
+    "zh-CN": "台湾 16 张麻将",
+    "ja": "台湾16枚麻雀",
+    "ko": "대만 16장 마작"
+  },
+  {
+    "slug": "teen-patti",
+    "en": "Teen Patti Classic",
+    "zh-TW": "印度三張牌・炸金花",
+    "zh-CN": "印度三张牌・炸金花",
+    "ja": "ティーンパッティ三枚ポーカー",
+    "ko": "틴파티 3장 포커"
+  },
+  {
+    "slug": "ten-and-half",
+    "en": "Ten and a Half Classic",
+    "zh-TW": "十點半",
+    "zh-CN": "十点半",
+    "ja": "十点半 (テン・アンド・ハーフ)",
+    "ko": "텐 앤 하프 (십점반)"
+  },
+  {
+    "slug": "text-diff",
+    "en": "Text Diff",
+    "zh-TW": "字句抓漏",
+    "zh-CN": "字句比对",
+    "ja": "文章比較",
+    "ko": "텍스트 비교"
+  },
+  {
+    "slug": "tractor",
+    "en": "Tractor 80-Points",
+    "zh-TW": "升級拖拉機",
+    "zh-CN": "升级拖拉机",
+    "ja": "トラクター80分",
+    "ko": "트랙터 80점"
+  },
+  {
+    "slug": "tripeaks-solitaire",
+    "en": "TriPeaks Solitaire Classic",
+    "zh-TW": "三峰接龍",
+    "zh-CN": "三峰接龙",
+    "ja": "トライピークス",
+    "ko": "트라이픽스 솔리테어"
+  },
+  {
+    "slug": "twenty-four",
+    "en": "24 Point Card Game",
+    "zh-TW": "二十四點",
+    "zh-CN": "二十四点",
+    "ja": "24ゲーム（トランプ計算）",
+    "ko": "24점 카드 게임"
+  },
+  {
+    "slug": "ultimate-ttt",
+    "en": "Ultimate Tic-Tac-Toe",
+    "zh-TW": "終極井字棋",
+    "zh-CN": "终极井字棋",
+    "ja": "スーパー○×ゲーム",
+    "ko": "얼티밋 틱택토"
+  },
+  {
+    "slug": "wind-chime",
+    "en": "Iron Wind Chime",
+    "zh-TW": "鐵風鈴短冊",
+    "zh-CN": "铁风铃短册",
+    "ja": "鉄風鈴と短冊",
+    "ko": "철 풍경"
+  },
+  {
+    "slug": "chinese-checkers",
+    "en": "Chinese Checkers 1v1",
+    "zh-TW": "中國跳棋",
+    "zh-CN": "中国跳棋",
+    "ja": "ダイヤモンドゲーム",
+    "ko": "중국 체커 (다이아몬드 게임)"
+  },
+  {
+    "slug": "clear-loupe",
+    "en": "Clear Loupe",
+    "zh-TW": "無誤觸定格放大尺",
+    "zh-CN": "防误触定格放大尺",
+    "ja": "かんたん静止拡大鏡",
+    "ko": "큰글씨 정지 확대경"
+  },
+  {
+    "slug": "simple-calculator",
+    "en": "Simple Calculator",
+    "zh-TW": "買菜紙帶大字計算機",
+    "zh-CN": "买菜纸带大字计算器",
+    "ja": "見やすい紙テープ電卓",
+    "ko": "큰 글씨 종이테이프 계산기"
+  },
+  {
+    "slug": "safe-lock-check",
+    "en": "Safe Lock Check",
+    "zh-TW": "出門睡前巡檢鏡",
+    "zh-CN": "出门睡前巡检镜",
+    "ja": "戸締まり・火の元チェック",
+    "ko": "외출·취침 전 안전 점검"
+  },
+  {
+    "slug": "us-183-test",
+    "en": "IRS 183-Day and Visa Clock",
+    "zh-TW": "美國 183 天稅務居民與簽證時鐘",
+    "zh-CN": "美国 183 天税务居民与签证时钟",
+    "ja": "米国183日税務居住者・ビザ計算",
+    "ko": "미국 183일 세무 거주자·비자 시계"
+  },
+  {
+    "slug": "us-ss-breakeven",
+    "en": "Social Security Breakeven",
+    "zh-TW": "美國社安金領取年齡損益試算",
+    "zh-CN": "美国社安金领取年龄损益测算",
+    "ja": "米国社会保障年金 損益分岐計算",
+    "ko": "미국 사회보장연금 손익분기 계산"
+  },
+  {
+    "slug": "de-sepa-qr",
+    "en": "SEPA GiroCode (DE)",
+    "zh-TW": "德國 SEPA GiroCode 轉帳 QR",
+    "zh-CN": "德国 SEPA GiroCode 转账 QR",
+    "ja": "ドイツ SEPA GiroCode QR 作成",
+    "ko": "독일 SEPA GiroCode 송금 QR"
+  },
+  {
+    "slug": "de-kuendigung",
+    "en": "DIN 5008 Cancellation",
+    "zh-TW": "德國 DIN 5008 解約信產生器",
+    "zh-CN": "德国 DIN 5008 解约信生成器",
+    "ja": "ドイツ DIN 5008 解約書作成",
+    "ko": "독일 DIN 5008 해지 통지서"
+  },
+  {
+    "slug": "de-nebenkosten-check",
+    "en": "Nebenkosten-Prüfer (DE)",
+    "zh-TW": "德國租屋雜費帳單檢查器",
+    "zh-CN": "德国租房杂费账单核查器",
+    "ja": "ドイツ管理費精算チェッカー",
+    "ko": "독일 관리비 정산 점검기"
+  },
+  {
+    "slug": "uk-flight-uk261",
+    "en": "UK261 Flight Claim Letter",
+    "zh-TW": "英國 UK261 航班延誤索賠信",
+    "zh-CN": "英国 UK261 航班延误索赔信",
+    "ja": "英国UK261 航空便遅延補償レター",
+    "ko": "영국 UK261 항공편 지연 보상 청구서"
+  },
+  {
+    "slug": "fr-preavis-lettre",
+    "en": "France Lease Notice (FR)",
+    "zh-TW": "法國租約解約通知信（FR）",
+    "zh-CN": "法国租约解约通知信（FR）",
+    "ja": "フランス賃貸解約通知書（FR）",
+    "ko": "프랑스 임대차 해지 통지서 (FR)"
+  },
+  {
+    "slug": "tw-roc-date",
+    "en": "Taiwan ROC Year and School Age",
+    "zh-TW": "台灣民國年與學齡換算",
+    "zh-CN": "台湾民国年与学龄换算",
+    "ja": "台湾 民国年・学年換算スライダー",
+    "ko": "대만 민국 연도·학령 변환기"
+  },
+  {
+    "slug": "fr-rupture-conv",
+    "en": "French Severance Calc (FR)",
+    "zh-TW": "法國合意解約資遣費試算（FR）",
+    "zh-CN": "法国合意解约遣散费测算（FR）",
+    "ja": "フランス合意退職金計算（FR）",
+    "ko": "프랑스 합의 퇴직금 계산기 (FR)"
+  },
+  {
+    "slug": "ca-pr-citizenship",
+    "en": "Canada PR and Citizenship Days",
+    "zh-TW": "加拿大楓葉卡與入籍天數",
+    "zh-CN": "加拿大枫叶卡与入籍天数",
+    "ja": "カナダ永住権・市民権 滞在日数",
+    "ko": "캐나다 영주권·시민권 체류일 계산"
+  },
+  {
+    "slug": "jp-income-wall",
+    "en": "Japan Income Wall Calculator",
+    "zh-TW": "日本年收之壁試算（JP）",
+    "zh-CN": "日本年收入之壁测算（JP）",
+    "ja": "年収の壁 手取りレーダー（JP）",
+    "ko": "일본 연소득의 벽 실수령 계산기"
+  },
+  {
+    "slug": "jp-furusato",
+    "en": "Furusato Cap and 5-City (JP)",
+    "zh-TW": "日本故鄉納稅上限與 5 自治體",
+    "zh-CN": "日本故乡纳税上限与 5 自治体",
+    "ja": "ふるさと納税 上限＆5自治体管理",
+    "ko": "일본 고향납세 한도·5지자체 관리"
+  },
+  {
+    "slug": "jp-post-size",
+    "en": "JP Post and Mercari Shipping",
+    "zh-TW": "日本郵局與 Mercari 運費速查",
+    "zh-CN": "日本邮局与 Mercari 运费速查",
+    "ja": "日本郵便・メルカリ最安送料判定",
+    "ko": "일본 우체국·메르카리 최저 배송비"
+  },
+  {
+    "slug": "jp-wareki-lens",
+    "en": "Japan Wareki, School and Yakudoshi Ruler",
+    "zh-TW": "日本和曆、學齡與厄年對照尺",
+    "zh-CN": "日本和历、学龄与厄年对照尺",
+    "ja": "和暦・卒業年・厄年 早見ルーラー",
+    "ko": "일본 연호·학령·액년 대조 자"
+  },
+  {
+    "slug": "jp-med-cap",
+    "en": "Japan Medical Cap and Tax Log",
+    "zh-TW": "日本高額療養費上限與醫療帳本",
+    "zh-CN": "日本高额疗养费上限与医疗账本",
+    "ja": "高額療養費上限＆医療費控除ログ",
+    "ko": "일본 고액요양비 상한·의료비 장부"
+  },
+  {
+    "slug": "us-mileage-log",
+    "en": "IRS Mileage Log (US)",
+    "zh-TW": "美國 IRS 零定位里程報稅帳本",
+    "zh-CN": "美国 IRS 零定位里程报税账本",
+    "ja": "米国IRS 走行距離控除ログ（GPS不要）",
+    "ko": "미국 IRS 무추적 주행거리 세금 장부"
+  },
+  {
+    "slug": "us-ship-box",
+    "en": "US DIM Weight Checker",
+    "zh-TW": "美國包裹材積重與 USPS 均一箱",
+    "zh-CN": "美国包裹体积重与 USPS 均一箱",
+    "ja": "米国容積重量＆USPS定額箱チェッカー",
+    "ko": "미국 배송 부피무게·USPS 정액박스"
+  },
+  {
+    "slug": "de-kleinunternehmer",
+    "en": "§19 Rechner (DE)",
+    "zh-TW": "德國 §19 小規模免稅與發票（DE）",
+    "zh-CN": "德国 §19 小规模免税与发票（DE）",
+    "ja": "ドイツ §19 小規模事業者計算＆請求書",
+    "ko": "독일 §19 소규모 면세·청구서 (DE)"
+  },
+  {
+    "slug": "de-minijob-midijob",
+    "en": "Minijob and Midijob Net Calc (DE)",
+    "zh-TW": "德國 Minijob 與 Midijob 實領試算",
+    "zh-CN": "德国 Minijob 与 Midijob 实领测算",
+    "ja": "ドイツ Minijob・Midijob 手取り計算",
+    "ko": "독일 Minijob·Midijob 실수령 계산기"
+  },
+  {
+    "slug": "de-elterngeld",
+    "en": "Elterngeld Basis vs Plus (DE)",
+    "zh-TW": "德國育兒津貼 Elterngeld 比較",
+    "zh-CN": "德国育儿津贴 Elterngeld 对比",
+    "ja": "ドイツ育児手当 Elterngeld 比較",
+    "ko": "독일 육아수당 Elterngeld 비교"
+  },
+  {
+    "slug": "de-mietminderung",
+    "en": "Rent Defect Notice (DE)",
+    "zh-TW": "德國租屋瑕疵與減租通知信",
+    "zh-CN": "德国租房瑕疵与减租通知信",
+    "ja": "ドイツ賃貸瑕疵・家賃減額通知書",
+    "ko": "독일 임대 하자·월세 감액 통지서"
+  },
+  {
+    "slug": "de-steuerklasse",
+    "en": "Steuerklasse III/V vs IV/IV (DE)",
+    "zh-TW": "德國夫妻稅級 III/V 與 IV/IV 試算",
+    "zh-CN": "德国夫妻税级 III/V 与 IV/IV 测算",
+    "ja": "ドイツ夫婦税クラス III/V・IV/IV 比較",
+    "ko": "독일 부부 세금등급 III/V vs IV/IV"
+  },
+  {
+    "slug": "de-rundfunk-check",
+    "en": "WG Broadcast Fee Splitter (DE)",
+    "zh-TW": "德國合租廣電費分攤與減免",
+    "zh-CN": "德国合租广电费分摊与减免",
+    "ja": "ドイツWG放送受信料 割り勘＆免除",
+    "ko": "독일 WG 방송수신료 분담·면제 확인"
+  },
+  {
+    "slug": "de-pfand-porto",
+    "en": "Post and DHL Porto Finder (DE)",
+    "zh-TW": "德國郵政與 DHL 運費尺規",
+    "zh-CN": "德国邮政与 DHL 运费尺规",
+    "ja": "ドイツ郵便・DHL 最安送料検索",
+    "ko": "독일 우체국·DHL 배송비 조회"
+  },
+  {
+    "slug": "uk-100k-trap",
+    "en": "UK £100k Tax Trap and Childcare",
+    "zh-TW": "英國 £100k 稅務陷阱與托育補助",
+    "zh-CN": "英国 £100k 税务陷阱与托育补助",
+    "ja": "英国 £100k 税の罠＆保育補助計算",
+    "ko": "영국 £100k 세금 함정·보육 보조 계산"
+  },
+  {
+    "slug": "uk-sdlt-calc",
+    "en": "UK Stamp Duty (SDLT · LBTT · LTT)",
+    "zh-TW": "英國房產印花稅試算（SDLT/LBTT/LTT）",
+    "zh-CN": "英国房产印花税测算（SDLT/LBTT/LTT）",
+    "ja": "英国不動産印紙税（SDLT/LBTT/LTT）",
+    "ko": "영국 부동산 인지세 (SDLT/LBTT/LTT)"
+  },
+  {
+    "slug": "uk-section21-notice",
+    "en": "UK Notice to Quit Generator",
+    "zh-TW": "英國退租通知信與房東合規檢查",
+    "zh-CN": "英国退租通知信与房东合规核查",
+    "ja": "英国賃貸解約通知＆法令チェック",
+    "ko": "영국 퇴거 통지서·집주인 법규 점검"
+  },
+  {
+    "slug": "uk-ir35-rate",
+    "en": "UK IR35 Rate Comparison",
+    "zh-TW": "英國 IR35 承攬日薪實領比較",
+    "zh-CN": "英国 IR35 承揽日薪实领对比",
+    "ja": "英国 IR35 日給手取り比較",
+    "ko": "영국 IR35 계약직 일당 실수령 비교"
+  },
+  {
+    "slug": "uk-student-loan",
+    "en": "UK Student Loan Write-Off",
+    "zh-TW": "英國學貸免除與提前還款模擬",
+    "zh-CN": "英国学贷免除与提前还款模拟",
+    "ja": "英国学生ローン免除シミュレーター",
+    "ko": "영국 학자금 대출 탕감 시뮬레이터"
+  },
+  {
+    "slug": "uk-royalmail-size",
+    "en": "Royal Mail Size and Rate Finder (UK)",
+    "zh-TW": "英國皇家郵政尺寸與郵資速查",
+    "zh-CN": "英国皇家邮政尺寸与邮资速查",
+    "ja": "英国ロイヤルメール郵便サイズ・料金",
+    "ko": "영국 로열메일 우편 규격·요금 조회"
+  },
+  {
+    "slug": "uk-state-pension-ni",
+    "en": "UK State Pension NI Top-Up Calc",
+    "zh-TW": "英國國民保險 NI 補繳回本試算",
+    "zh-CN": "英国国民保险 NI 补缴回本测算",
+    "ja": "英国国民年金 NI 追納回収計算",
+    "ko": "영국 국민연금 NI 추가납부 회수 계산"
+  },
+  {
+    "slug": "uk-isa-split",
+    "en": "UK £20k ISA and LISA Allowance",
+    "zh-TW": "英國 £20k ISA 與 LISA 額度規劃",
+    "zh-CN": "英国 £20k ISA 与 LISA 额度规划",
+    "ja": "英国 £20k ISA・LISA 非課税枠配分",
+    "ko": "영국 £20k ISA·LISA 비과세 한도 배분"
+  },
+  {
+    "slug": "kr-card-25",
+    "en": "Korea Card 25% Optimizer (KR)",
+    "zh-TW": "韓國年末清算刷卡 25% 門檻試算",
+    "zh-CN": "韩国年末清算刷卡 25% 门槛测算",
+    "ja": "韓国年末調整カード 25% 最適化",
+    "ko": "연말정산 카드 25% 황금비율 계산기"
+  },
+  {
+    "slug": "kr-salary-net",
+    "en": "Korea Net Salary Calculator (KR)",
+    "zh-TW": "韓國薪資實領與四大保險試算",
+    "zh-CN": "韩国薪资实领与四大保险测算",
+    "ja": "韓国給与手取り・4大保険計算機",
+    "ko": "한국 연봉 실수령액·4대보험 계산기"
+  },
+  {
+    "slug": "jp-noshi-guide",
+    "en": "JP Noshi and Etiquette Guide",
+    "zh-TW": "日本紅白包與熨斗袋禮儀（JP）",
+    "zh-CN": "日本红白包与熨斗袋礼仪（JP）",
+    "ja": "ご祝儀・香典 熨斗袋ガイド（JP）",
+    "ko": "일본 축의금·부의금 노시 가이드 (JP)"
+  },
+  {
+    "slug": "kr-brokerage-fee",
+    "en": "Korea Brokerage Fee Cap (KR)",
+    "zh-TW": "韓國不動產仲介費上限試算（KR）",
+    "zh-CN": "韩国房产中介费上限测算（KR）",
+    "ja": "韓国 不動産仲介手数料上限（KR）",
+    "ko": "부동산 중개보수(복비) 상한 계산기"
+  },
+  {
+    "slug": "kr-jeonse-guard",
+    "en": "Korea Jeonse Safety Guard (KR)",
+    "zh-TW": "韓國全租房押金安全檢查（KR）",
+    "zh-CN": "韩国全租房押金安全核查（KR）",
+    "ja": "韓国 チョンセ保証金安全診断（KR）",
+    "ko": "전월세 깡통전세 안전점검 (KR)"
+  },
+  {
+    "slug": "kr-severance-calc",
+    "en": "Korea Severance and Holiday Pay (KR)",
+    "zh-TW": "韓國退職金與週休津貼試算（KR）",
+    "zh-CN": "韩国退职金与周休津贴测算（KR）",
+    "ja": "韓国 退職金・週休手当計算（KR）",
+    "ko": "퇴직금·주휴수당 검산기 (KR)"
+  },
+  {
+    "slug": "kr-wolse-convert",
+    "en": "Korea Jeonse-Wolse Converter (KR)",
+    "zh-TW": "韓國全租／月租法定換算（KR）",
+    "zh-CN": "韩国全租／月租法定换算（KR）",
+    "ja": "韓国 チョンセ・ウォルセ換算（KR）",
+    "ko": "전월세 전환율·대출 비교 계산기 (KR)"
+  },
+  {
+    "slug": "tw-labor-audit",
+    "en": "Taiwan Labor Law Pay Audit (TW)",
+    "zh-TW": "台灣勞基法加班費與資遣費試算",
+    "zh-CN": "台湾劳基法加班费与资遣费测算",
+    "ja": "台湾 労働基準法 残業・有給計算（TW）",
+    "ko": "대만 근로기준법 연장수당·퇴직금 (TW)"
+  },
+  {
+    "slug": "tw-legal-letter",
+    "en": "Taiwan Legal Letter 20x10 (TW)",
+    "zh-TW": "台灣郵局存證信函產生器（20×10）",
+    "zh-CN": "台湾邮局存证信函生成器（20×10）",
+    "ja": "台湾 郵政内容証明（存證信函）20×10",
+    "ko": "대만 우체국 내용증명 (20×10 격자)"
+  },
+  {
+    "slug": "uk-deposit-check",
+    "en": "UK Deposit Cap Auditor (GB)",
+    "zh-TW": "英國租屋押金上限與保護檢查（GB）",
+    "zh-CN": "英国租房押金上限与保护核查（GB）",
+    "ja": "英国 賃貸敷金上限チェッカー（GB）",
+    "ko": "영국 임대 보증금 상한 점검기 (GB)"
+  },
+  {
+    "slug": "us-1099-tax",
+    "en": "US 1099 Quarterly Tax Splitter",
+    "zh-TW": "美國 1099 季度預繳稅試算（US）",
+    "zh-CN": "美国 1099 季度预缴税测算（US）",
+    "ja": "米国 1099 四半期予定納税計算（US）",
+    "ko": "미국 1099 분기별 추정세 계산기 (US)"
+  },
+  {
+    "slug": "us-deposit-law",
+    "en": "US 50-State Deposit Return Law",
+    "zh-TW": "美國 50 州押金退還法規與催討信",
+    "zh-CN": "美国 50 州押金退还法规与催讨信",
+    "ja": "米国50州 敷金返還期限＆請求書（US）",
+    "ko": "미국 50개 주 보증금 반환 법령·청구서"
+  },
+  {
+    "slug": "us-medbill-shield",
+    "en": "US Hospital Bill 501(r) Shield",
+    "zh-TW": "美國醫院帳單 501(r) 減免與申訴信",
+    "zh-CN": "美国医院账单 501(r) 减免与申诉信",
+    "ja": "米国病院請求書 501(r) 減免＆異議（US）",
+    "ko": "미국 병원비 501(r) 감면·이의신청 (US)"
+  },
+  {
+    "slug": "us-ot-audit",
+    "en": "US FLSA and State Overtime Audit",
+    "zh-TW": "美國 FLSA 與各州加班費稽核（US）",
+    "zh-CN": "美国 FLSA 与各州加班费核查（US）",
+    "ja": "米国 FLSA・州別残業代監査（US）",
+    "ko": "미국 FLSA·주별 초과근무 감사 (US)"
+  },
+  {
+    "slug": "us-w2-vs-1099",
+    "en": "US W-2 vs 1099 True Rate Calc",
+    "zh-TW": "美國 W-2 與 1099 真實時薪換算",
+    "zh-CN": "美国 W-2 与 1099 真实时薪换算",
+    "ja": "米国 W-2 対 1099 実質時給換算（US）",
+    "ko": "미국 W-2 vs 1099 실질 시급 환산 (US)"
+  },
+  {
+    "slug": "kr-annual-leave",
+    "en": "Korea Annual Leave Calc (KR)",
+    "zh-TW": "韓國年假天數與未休津貼試算（KR）",
+    "zh-CN": "韩国年假天数与未休津贴测算（KR）",
+    "ja": "韓国 年次有給＆未消化手当計算（KR）",
+    "ko": "연차 일수·미사용 수당 계산기 (KR)"
+  },
+  {
+    "slug": "kr-age-man",
+    "en": "Korea Man-Nai and Legal Age Slider (KR)",
+    "zh-TW": "韓國滿歲、年歲與傳統歲數對照（KR）",
+    "zh-CN": "韩国满岁、年岁与传统岁数对照（KR）",
+    "ja": "韓国 満年齢・年年齢・数え年（KR）",
+    "ko": "만 나이·연 나이·띠 슬라이더 (KR)"
+  },
+  {
+    "slug": "kr-delivery-box",
+    "en": "Korea Parcel Rate Finder (KR)",
+    "zh-TW": "韓國超商半價與郵局快遞比價（KR）",
+    "zh-CN": "韩国便利店半价与邮局快递比价（KR）",
+    "ja": "韓国 宅配便最安料金比較（KR）",
+    "ko": "편의점 반값·우체국 택배 요금 비교"
+  },
+  {
+    "slug": "kr-gift-tax",
+    "en": "Korea 10-Year Gift Tax Calc (KR)",
+    "zh-TW": "韓國 10 年贈與稅免稅額試算（KR）",
+    "zh-CN": "韩国 10 年赠与税免税额测算（KR）",
+    "ja": "韓国 10年贈与税非課税枠計算（KR）",
+    "ko": "증여세 10년 공제·세액 계산기 (KR)"
+  },
+  {
+    "slug": "bill-split",
+    "en": "Bill Split",
+    "zh-TW": "聚餐拆帳神器",
+    "zh-CN": "聚餐分账神器",
+    "ja": "スマート割り勘",
+    "ko": "모임 더치페이 정산기"
+  },
+  {
+    "slug": "talisman-maker",
+    "en": "Talisman Maker",
+    "zh-TW": "符籙產生器",
+    "zh-CN": "符箓生成器",
+    "ja": "お札メーカー",
+    "ko": "부적 만들기"
+  },
+  {
+    "slug": "tw-car-tax",
+    "en": "Taiwan Vehicle Tax Pro-Rata Calc (TW)",
+    "zh-TW": "台灣牌照稅燃料費過戶折算",
+    "zh-CN": "台湾牌照税燃料费过户折算",
+    "ja": "台湾 自動車税・燃料費 日割り計算",
+    "ko": "대만 자동차세·연료비 일할 계산기"
+  },
+  {
+    "slug": "tw-house-closing",
+    "en": "Taiwan Home Closing Cost",
+    "zh-TW": "台灣買房交屋總帳",
+    "zh-CN": "台湾买房交屋总账",
+    "ja": "台湾住宅購入諸費用",
+    "ko": "대만 주택 매입 부대비용"
+  },
+  {
+    "slug": "tw-income-tax",
+    "en": "Taiwan Tax & Dividend Optimizer",
+    "zh-TW": "台灣綜所稅股利 8.5% vs 28% 試算",
+    "zh-CN": "台湾综所税股利 8.5% vs 28% 试算",
+    "ja": "台湾所得税・配当8.5%vs28%試算",
+    "ko": "대만 소득세·배당 8.5% vs 28% 계산기"
+  },
+  {
+    "slug": "tw-nhi-family",
+    "en": "Taiwan NHI Dependent Optimizer (Taiwan)",
+    "zh-TW": "健保眷屬依附試算（台灣）",
+    "zh-CN": "台湾健保家属依附试算（台湾）",
+    "ja": "台湾健保 扶養家族最適化試算（台湾）",
+    "ko": "대만 건보 피부양자 최적화 계산기 (대만)"
+  },
+  {
+    "slug": "tw-post-calc",
+    "en": "TW Post & CVS Shipping Radar (Taiwan)",
+    "zh-TW": "郵局＋超商最省寄件雷達（台灣）",
+    "zh-CN": "台湾邮局超商最省寄件雷达",
+    "ja": "台湾郵便・コンビニ最安発送比較",
+    "ko": "대만 우체국·편의점 최저가 택배"
+  },
+  {
+    "slug": "tw-red-envelope",
+    "en": "Taiwan Red & White Envelopes (TW)",
+    "zh-TW": "台灣紅白包行情＆禮袋（TW）",
+    "zh-CN": "台湾红白包行情与礼袋（TW）",
+    "ja": "台湾のご祝儀・香典相場と袋書き（TW）",
+    "ko": "대만 축의금·부의금 시세 및 봉투 표기 (TW)"
+  },
+  {
+    "slug": "tw-traffic-settle",
+    "en": "TW Traffic Claim Sheet (Taiwan)",
+    "zh-TW": "車禍和解理賠明細（台灣）",
+    "zh-CN": "车祸和解理赔明细（台湾）",
+    "ja": "交通事故示談明細書（台湾）",
+    "ko": "교통사고 합의 청구 명세서 (대만)"
+  },
+  {
+    "slug": "fr-auto-entrepreneur",
+    "en": "URSSAF Micro Calc (FR)",
+    "zh-TW": "法國微企 URSSAF 試算 (FR)",
+    "zh-CN": "法国微企 URSSAF 测算 (FR)",
+    "ja": "フランス個人事業 URSSAF 計算 (FR)",
+    "ko": "프랑스 소상공인 URSSAF 계산기 (FR)"
+  },
+  {
+    "slug": "fr-brut-net",
+    "en": "France Gross-to-Net Salary",
+    "zh-TW": "法國稅前稅後薪資試算",
+    "zh-CN": "法国税前税后薪资计算",
+    "ja": "フランス給与手取り計算",
+    "ko": "프랑스 세전·세후 급여 계산기"
+  },
+  {
+    "slug": "fr-cerfa-attestation",
+    "en": "French Sworn Statement (FR)",
+    "zh-TW": "法國榮譽聲明書產生器",
+    "zh-CN": "法国荣誉声明书生成器",
+    "ja": "フランス宣誓供述書作成",
+    "ko": "프랑스 명예 진술서 작성기"
+  },
+  {
+    "slug": "fr-colissimo-size",
+    "en": "France Post & Relay Size Finder",
+    "zh-TW": "法國郵政包裹尺寸試算 (FR)",
+    "zh-CN": "法国邮政包裹尺寸计算 (FR)",
+    "ja": "フランス郵便・宅配サイズ計算 (FR)",
+    "ko": "프랑스 우편·택배 크기 계산기 (FR)"
+  },
+  {
+    "slug": "fr-depot-garantie",
+    "en": "France Deposit 10% Penalty",
+    "zh-TW": "法國租屋押金遲還10%罰金與催告信",
+    "zh-CN": "法国租房押金迟还10%罚金与催告信",
+    "ja": "フランス敷金返還期限・10%遅延罰計算",
+    "ko": "프랑스 보증금 반환·10% 연체료 계산기"
+  },
+  {
+    "slug": "fr-frais-km",
+    "en": "France Commute Mileage vs 10%",
+    "zh-TW": "法國通勤里程扣除試算（實報 vs 10%）",
+    "zh-CN": "法国通勤里程扣除计算（实报 vs 10%）",
+    "ja": "フランス通勤費控除比較（実費 vs 10%）",
+    "ko": "프랑스 출퇴근 거리 공제 비교 (실비 vs 10%)"
+  },
+  {
+    "slug": "fr-frais-notaire",
+    "en": "France Notary Fees",
+    "zh-TW": "法國公證人費用試算",
+    "zh-CN": "法国公证费计算器",
+    "ja": "フランス不動産公証費用",
+    "ko": "프랑스 부동산 공증비"
+  },
+  {
+    "slug": "fr-quotient-familial",
+    "en": "France Tax Shares (Quotient Familial)",
+    "zh-TW": "法國家庭商數所得稅試算",
+    "zh-CN": "法国家庭商数所得税试算",
+    "ja": "フランス世帯係数所得税計算",
+    "ko": "프랑스 가족계수 소득세 계산기"
+  },
+  {
+    "slug": "film-lut-lab",
+    "en": "Film LUT Lab",
+    "zh-TW": "底片濾鏡實驗室",
+    "zh-CN": "胶片滤镜实验室",
+    "ja": "フィルム LUT ラボ",
+    "ko": "필름 LUT 랩"
+  },
+  {
+    "slug": "pass-forge",
+    "en": "Pass Forge",
+    "zh-TW": "強密碼產生器",
+    "zh-CN": "强密码生成器",
+    "ja": "パスワード生成",
+    "ko": "비밀번호 생성기"
+  },
+  {
+    "slug": "unit-price-pk",
+    "en": "Unit Price PK",
+    "zh-TW": "單價比價神機",
+    "zh-CN": "单价比价神器",
+    "ja": "単価比較ツール",
+    "ko": "단가 비교 계산기"
+  },
+  {
+    "slug": "ca-ccb-check",
+    "en": "Canada CCB & RRSP Estimator",
+    "zh-TW": "加拿大兒童福利金與 RRSP 試算",
+    "zh-CN": "加拿大儿童福利金与 RRSP 试算",
+    "ja": "カナダ児童手当・RRSP 試算",
+    "ko": "캐나다 아동수당·RRSP 계산기"
+  },
+  {
+    "slug": "ca-cpp-oas",
+    "en": "CPP & OAS Clawback (Canada)",
+    "zh-TW": "加拿大 CPP 與 OAS 扣減試算",
+    "zh-CN": "加拿大 CPP 与 OAS 扣减试算",
+    "ja": "カナダ CPP・OAS 減額試算",
+    "ko": "캐나다 CPP·OAS 환수 계산기"
+  },
+  {
+    "slug": "ca-gst-hst",
+    "en": "Canada GST PST HST Calc",
+    "zh-TW": "加拿大消費稅試算 (GST HST)",
+    "zh-CN": "加拿大消费税计算器 (GST HST)",
+    "ja": "カナダ消費税計算 (GST PST HST)",
+    "ko": "캐나다 소비세 계산기 (GST HST)"
+  },
+  {
+    "slug": "ca-land-transfer",
+    "en": "Canada Land Transfer Tax",
+    "zh-TW": "加拿大房屋過戶稅 (CA)",
+    "zh-CN": "加拿大房产过户税 (CA)",
+    "ja": "カナダ不動産譲渡税 (CA)",
+    "ko": "캐나다 부동산 취득세 (CA)"
+  },
+  {
+    "slug": "ca-post-box",
+    "en": "Canada Post Flat Rate Finder (Canada)",
+    "zh-TW": "加拿大郵政均一價箱試算（加拿大）",
+    "zh-CN": "加拿大邮政均一价箱测算（加拿大）",
+    "ja": "カナダ郵便 定額ボックス判定（カナダ）",
+    "ko": "캐나다 포스트 정액 박스 계산기 (캐나다)"
+  },
+  {
+    "slug": "ca-prov-tax",
+    "en": "Canada Paycheck & CPP-EI Max (CA)",
+    "zh-TW": "加拿大薪資與 CPP-EI 封頂試算 (CA)",
+    "zh-CN": "加拿大工资与 CPP-EI 封顶计算 (CA)",
+    "ja": "カナダ給与・CPP-EI上限計算 (CA)",
+    "ko": "캐나다 급여·CPP-EI 상한 계산기 (CA)"
+  },
+  {
+    "slug": "ca-rent-increase",
+    "en": "Canada Rent Cap Check",
+    "zh-TW": "加拿大租金漲幅檢核",
+    "zh-CN": "加拿大租金涨幅核查",
+    "ja": "カナダ家賃値上げ上限確認",
+    "ko": "캐나다 임대료 인상 상한 확인"
+  },
+  {
+    "slug": "ca-rrsp-tfsa",
+    "en": "Canada RRSP · TFSA · FHSA",
+    "zh-TW": "加拿大 RRSP · TFSA · FHSA 節稅試算",
+    "zh-CN": "加拿大 RRSP · TFSA · FHSA 节税试算",
+    "ja": "カナダ RRSP · TFSA · FHSA 節税計算",
+    "ko": "캐나다 RRSP · TFSA · FHSA 절세 계산기"
+  },
+  {
+    "slug": "ca-t2125-home",
+    "en": "T2125 Home Office (Canada)",
+    "zh-TW": "加拿大 T2125 居家辦公分攤",
+    "zh-CN": "加拿大 T2125 居家办公分摊",
+    "ja": "カナダ T2125 在宅経費計算",
+    "ko": "캐나다 T2125 재택경비 계산기"
+  },
+  {
+    "slug": "block-blast-zen",
+    "en": "Block Puzzle",
+    "zh-TW": "方塊消除拼圖",
+    "zh-CN": "方块消除拼图",
+    "ja": "ブロックパズル",
+    "ko": "블록 퍼즐"
+  },
+  {
+    "slug": "buy-vs-rent",
+    "en": "Buy vs Rent Calc",
+    "zh-TW": "買房 vs 租房精算師",
+    "zh-CN": "买房 vs 租房精算师",
+    "ja": "購入・賃貸 比較計算",
+    "ko": "매매 vs 전월세 계산기"
+  },
+  {
+    "slug": "collage-grid",
+    "en": "Collage Grid",
+    "zh-TW": "相片拼圖",
+    "zh-CN": "照片拼图",
+    "ja": "写真コラージュ",
+    "ko": "사진 콜라주"
+  },
+  {
+    "slug": "compound-lab",
+    "en": "Compound Lab",
+    "zh-TW": "複利定期定額圖表",
+    "zh-CN": "复利定投图表",
+    "ja": "複利・積立シミュレーター",
+    "ko": "복리 적립 계산기"
+  },
+  {
+    "slug": "device-mockup",
+    "en": "Device Mockup",
+    "zh-TW": "樣機套殼產生器",
+    "zh-CN": "样机套壳生成器",
+    "ja": "モックアップ作成",
+    "ko": "디바이스 목업"
+  },
+  {
+    "slug": "dead-pixel",
+    "en": "Dead Pixel Test",
+    "zh-TW": "螢幕壞點檢測器",
+    "zh-CN": "屏幕坏点检测器",
+    "ja": "ドット抜けチェッカー",
+    "ko": "불량화소 테스트"
+  },
+  {
+    "slug": "discount-stack",
+    "en": "Discount Stacker",
+    "zh-TW": "疊加折扣試算",
+    "zh-CN": "叠加折扣计算",
+    "ja": "割引重ね計算",
+    "ko": "중복 할인 계산기"
+  },
+  {
+    "slug": "exif-stripper",
+    "en": "EXIF Stripper",
+    "zh-TW": "照片隱私抹除器",
+    "zh-CN": "照片隐私清除器",
+    "ja": "EXIF情報削除ツール",
+    "ko": "사진 EXIF 제거기"
+  },
+  {
+    "slug": "fasting-clock",
+    "en": "Fasting Clock",
+    "zh-TW": "168 斷食計時",
+    "zh-CN": "168 断食计时",
+    "ja": "断食タイマー",
+    "ko": "단식 타이머"
+  },
+  {
+    "slug": "audio-speed",
+    "en": "Audio Speed",
+    "zh-TW": "變速變調練歌機",
+    "zh-CN": "变速变调练歌机",
+    "ja": "音楽速度チェンジャー",
+    "ko": "음악 속도 조절기"
+  },
+  {
+    "slug": "charades-headband",
+    "en": "Heads Up Charades",
+    "zh-TW": "頭頂比手畫腳",
+    "zh-CN": "头顶比划猜词",
+    "ja": "おでこジェスチャー",
+    "ko": "이마 제스처 퀴즈"
+  },
+  {
+    "slug": "ink-calligraphy",
+    "en": "Ink Calligraphy",
+    "zh-TW": "水墨字帖",
+    "zh-CN": "水墨字帖",
+    "ja": "毛筆書道",
+    "ko": "붓글씨 서예"
+  },
+  {
+    "slug": "json-forge",
+    "en": "JSON Forge",
+    "zh-TW": "JSON 格式化工具",
+    "zh-CN": "JSON 格式化工具",
+    "ja": "JSON 整形・変換",
+    "ko": "JSON 포맷터·변환기"
+  },
+  {
+    "slug": "ledger-lite",
+    "en": "Ledger Lite",
+    "zh-TW": "極簡記帳本",
+    "zh-CN": "极简记账本",
+    "ja": "シンプル家計簿",
+    "ko": "간단 가계부"
+  },
+  {
+    "slug": "mbti-test",
+    "en": "MBTI Quick",
+    "zh-TW": "16型人格測驗",
+    "zh-CN": "16型人格测试",
+    "ja": "16タイプ性格診断",
+    "ko": "16유형 성격 테스트"
+  },
+  {
+    "slug": "mic-cam-check",
+    "en": "Cam & Mic Check",
+    "zh-TW": "鏡頭麥克風快測",
+    "zh-CN": "摄像头麦克风快测",
+    "ja": "カメラ・マイク確認",
+    "ko": "카메라·마이크 확인"
+  },
+  {
+    "slug": "mind-map",
+    "en": "Mind Map",
+    "zh-TW": "極速心智圖",
+    "zh-CN": "极速思维导图",
+    "ja": "マインドマップ",
+    "ko": "마인드맵"
+  },
+  {
+    "slug": "mood-pixels",
+    "en": "Mood Pixels",
+    "zh-TW": "每日情緒像素格",
+    "zh-CN": "每日情绪像素格",
+    "ja": "気分ピクセル",
+    "ko": "기분 픽셀"
+  },
+  {
+    "slug": "nonogram-picross",
+    "en": "Nonogram",
+    "zh-TW": "數織邏輯繪圖",
+    "zh-CN": "数织逻辑绘图",
+    "ja": "イラストロジック",
+    "ko": "노노그램"
+  },
+  {
+    "slug": "pet-toxic-check",
+    "en": "Pet Safe Foods",
+    "zh-TW": "貓狗飲食禁忌",
+    "zh-CN": "猫狗饮食禁忌",
+    "ja": "犬猫の危険食材",
+    "ko": "반려동물 금기 음식"
+  },
+  {
+    "slug": "pixel-sprite-pad",
+    "en": "Pixel Art Pad",
+    "zh-TW": "像素畫工坊",
+    "zh-CN": "像素画工坊",
+    "ja": "ドット絵パッド",
+    "ko": "픽셀 아트 패드"
+  },
+  {
+    "slug": "qr-studio",
+    "en": "QR Studio",
+    "zh-TW": "QR Code 工廠",
+    "zh-CN": "QR 码工坊",
+    "ja": "QRコードスタジオ",
+    "ko": "QR 코드 스튜디오"
+  },
+  {
+    "slug": "redaction-pen",
+    "en": "Redact Pen",
+    "zh-TW": "截圖打碼筆",
+    "zh-CN": "截图打码笔",
+    "ja": "スクショ黒塗りペン",
+    "ko": "캡처 가리기 펜"
+  },
+  {
+    "slug": "ring-cut",
+    "en": "Ring Cut",
+    "zh-TW": "鈴聲剪輯",
+    "zh-CN": "铃声剪辑",
+    "ja": "着信音カッター",
+    "ko": "벨소리 자르기"
+  },
+  {
+    "slug": "breath-pacer",
+    "en": "Breath Pacer",
+    "zh-TW": "呼吸引導",
+    "zh-CN": "呼吸引导",
+    "ja": "呼吸ガイド",
+    "ko": "호흡 가이드"
+  },
+  {
+    "slug": "carousel-maker",
+    "en": "Carousel Maker",
+    "zh-TW": "滑動簡報拼圖",
+    "zh-CN": "滑动简报拼图",
+    "ja": "カルーセル作成",
+    "ko": "캐러셀 메이커"
+  },
+  {
+    "slug": "chord-guitar",
+    "en": "Guitar Chords",
+    "zh-TW": "吉他和弦大辭典",
+    "zh-CN": "吉他和弦大词典",
+    "ja": "ギターコード辞典",
+    "ko": "기타 코드 사전"
+  },
+  {
+    "slug": "citation-forge",
+    "en": "Citation Forge",
+    "zh-TW": "文獻引用產生器",
+    "zh-CN": "文献引用生成器",
+    "ja": "参考文献フォーマッター",
+    "ko": "참고문헌 생성기"
+  },
+  {
+    "slug": "flow-chart",
+    "en": "Flow Chart",
+    "zh-TW": "流程圖繪製器",
+    "zh-CN": "流程图绘制器",
+    "ja": "フローチャート",
+    "ko": "순서도"
+  },
+  {
+    "slug": "before-after-wipe",
+    "en": "Before & After Studio",
+    "zh-TW": "修圖前後對比圖",
+    "zh-CN": "修图前后对比图",
+    "ja": "ビフォーアフター比較",
+    "ko": "보정 전후 비교"
+  },
+  {
+    "slug": "caffeine-half",
+    "en": "Caffeine Half-Life",
+    "zh-TW": "咖啡因半衰期代謝儀",
+    "zh-CN": "咖啡因半衰期代谢仪",
+    "ja": "カフェイン半減期",
+    "ko": "카페인 반감기"
+  },
+  {
+    "slug": "coffee-brew",
+    "en": "Coffee Brew",
+    "zh-TW": "手沖咖啡",
+    "zh-CN": "手冲咖啡",
+    "ja": "ハンドドリップ",
+    "ko": "핸드드립 커피"
+  },
+  {
+    "slug": "file-locker",
+    "en": "File Locker",
+    "zh-TW": "檔案加密鎖",
+    "zh-CN": "文件加密锁",
+    "ja": "ファイル暗号化ロック",
+    "ko": "파일 암호화 잠금"
+  },
+  {
+    "slug": "flipbook-anim",
+    "en": "Flipbook Studio",
+    "zh-TW": "手繪翻頁動畫本",
+    "zh-CN": "手绘翻页动画本",
+    "ja": "パラパラ漫画スタジオ",
+    "ko": "플립북 스튜디오"
+  },
+  {
+    "slug": "free-board",
+    "en": "Free Board",
+    "zh-TW": "無限畫布白板",
+    "zh-CN": "无限画布白板",
+    "ja": "フリーボード",
+    "ko": "무한 화이트보드"
+  },
+  {
+    "slug": "gamepad-check",
+    "en": "Gamepad Check",
+    "zh-TW": "手把飄移檢測",
+    "zh-CN": "手柄漂移检测",
+    "ja": "ゲームパッド診断",
+    "ko": "게임패드 진단"
+  },
+  {
+    "slug": "graph-calc",
+    "en": "Graph Calc",
+    "zh-TW": "函數繪圖機",
+    "zh-CN": "函数绘图仪",
+    "ja": "関数グラフ電卓",
+    "ko": "함수 그래프 계산기"
+  },
+  {
+    "slug": "gym-log",
+    "en": "Gym Log",
+    "zh-TW": "重訓紀錄",
+    "zh-CN": "力量训练记录",
+    "ja": "筋トレ記録",
+    "ko": "헬스 기록"
+  },
+  {
+    "slug": "habit-grid",
+    "en": "Habit Grid",
+    "zh-TW": "習慣熱力圖",
+    "zh-CN": "习惯热力图",
+    "ja": "習慣ヒートマップ",
+    "ko": "습관 히트맵"
+  },
+  {
+    "slug": "bp-log",
+    "en": "BP Log",
+    "zh-TW": "血壓與心率手帳",
+    "zh-CN": "血压与心率手账",
+    "ja": "血圧・心拍手帳",
+    "ko": "혈압·심박 수첩"
+  },
+  {
+    "slug": "kana-drill",
+    "en": "Kana Drill",
+    "zh-TW": "五十音速記練字",
+    "zh-CN": "五十音速记练字",
+    "ja": "かなドリル",
+    "ko": "가나 쓰기 연습"
+  },
+  {
+    "slug": "kanban-board",
+    "en": "Kanban Board",
+    "zh-TW": "極簡看板",
+    "zh-CN": "极简看板",
+    "ja": "カンバンボード",
+    "ko": "칸반 보드"
+  },
+  {
+    "slug": "oven-convert",
+    "en": "Oven & AirFryer Conv",
+    "zh-TW": "烤箱氣炸鍋溫時換算器",
+    "zh-CN": "烤箱空气炸锅温时换算器",
+    "ja": "オーブン・ノンフライヤー換算",
+    "ko": "오븐·에어프라이어 변환기"
+  },
+  {
+    "slug": "palette-extract",
+    "en": "Palette Studio",
+    "zh-TW": "圖片取色配色盤",
+    "zh-CN": "图片取色配色盘",
+    "ja": "配色パレット工房",
+    "ko": "팔레트 스튜디오"
+  },
+  {
+    "slug": "batch-renamer",
+    "en": "Batch Renamer",
+    "zh-TW": "批次改檔名",
+    "zh-CN": "批量重命名",
+    "ja": "一括リネーム",
+    "ko": "일괄 이름 변경"
+  },
+  {
+    "slug": "fx-pocket-cheat",
+    "en": "FX Pocket Cheat",
+    "zh-TW": "出國血拚匯率速查卡",
+    "zh-CN": "出国购物汇率速查卡",
+    "ja": "旅行レート早見カード",
+    "ko": "해외쇼핑 환율 요약카드"
+  },
+  {
+    "slug": "gap-checker",
+    "en": "Gap Checker",
+    "zh-TW": "檔案缺號檢查器",
+    "zh-CN": "文件缺号检查器",
+    "ja": "連番抜けチェッカー",
+    "ko": "파일 누락 번호 검사기"
+  },
+  {
+    "slug": "photo-grid-split",
+    "en": "Grid Splitter",
+    "zh-TW": "九宮格切圖",
+    "zh-CN": "九宫格切图",
+    "ja": "グリッド分割",
+    "ko": "그리드 분할"
+  },
+  {
+    "slug": "sketch-whiteboard",
+    "en": "Sketch Board",
+    "zh-TW": "手繪白板",
+    "zh-CN": "手绘白板",
+    "ja": "手描きホワイトボード",
+    "ko": "스케치 보드"
+  },
+  {
+    "slug": "skincare-routine",
+    "en": "Skincare Routine",
+    "zh-TW": "早晚護膚順序",
+    "zh-CN": "早晚护肤顺序",
+    "ja": "スキンケア手順",
+    "ko": "스킨케어 루틴"
+  },
+  {
+    "slug": "sleep-cycle",
+    "en": "Sleep Cycle Calc",
+    "zh-TW": "睡眠週期算盤",
+    "zh-CN": "睡眠周期计算器",
+    "ja": "睡眠サイクル計算",
+    "ko": "수면 주기 계산기"
+  },
+  {
+    "slug": "solitaire-klondike",
+    "en": "Klondike Solitaire",
+    "zh-TW": "經典接龍",
+    "zh-CN": "经典纸牌接龙",
+    "ja": "クロンダイク・ソリティア",
+    "ko": "클론다이크 솔리테어"
+  },
+  {
+    "slug": "sql-sandbox",
+    "en": "SQL Sandbox",
+    "zh-TW": "SQL 練功房",
+    "zh-CN": "SQL 练习室",
+    "ja": "SQL 練習場",
+    "ko": "SQL 연습실"
+  },
+  {
+    "slug": "step-beat",
+    "en": "Step Beat",
+    "zh-TW": "步進鼓機",
+    "zh-CN": "步进鼓机",
+    "ja": "ステップビート",
+    "ko": "스텝 비트"
+  },
+  {
+    "slug": "stretch-flow",
+    "en": "Stretch Flow",
+    "zh-TW": "伸展拉筋引導",
+    "zh-CN": "伸展拉伸引导",
+    "ja": "ストレッチガイド",
+    "ko": "스트레칭 가이드"
+  },
+  {
+    "slug": "sub-radar",
+    "en": "Sub Radar",
+    "zh-TW": "訂閱制支出雷達",
+    "zh-CN": "订阅支出雷达",
+    "ja": "サブスク管理レーダー",
+    "ko": "구독 지출 레이더"
+  },
+  {
+    "slug": "tarot-spread",
+    "en": "Tarot Spread",
+    "zh-TW": "塔羅牌占卜",
+    "zh-CN": "塔罗牌占卜",
+    "ja": "タロット占い",
+    "ko": "타로 스프레드"
+  },
+  {
+    "slug": "tdee-macro",
+    "en": "TDEE & Macro",
+    "zh-TW": "TDEE 與三大營養素算盤",
+    "zh-CN": "TDEE 与三大营养素计算器",
+    "ja": "TDEE・PFCバランス計算",
+    "ko": "TDEE·탄단지 계산기"
+  },
+  {
+    "slug": "thumbnail-composer",
+    "en": "Thumbnail Composer",
+    "zh-TW": "封面縮圖排版器",
+    "zh-CN": "封面缩略图排版器",
+    "ja": "サムネイル作成ツール",
+    "ko": "썸네일 컴포저"
+  },
+  {
+    "slug": "trial-countdown",
+    "en": "Trial Countdown",
+    "zh-TW": "試用取消倒數",
+    "zh-CN": "试用取消倒数",
+    "ja": "無料体験 解約カウントダウン",
+    "ko": "무료체험 해지 디데이"
+  },
+  {
+    "slug": "turn-timer",
+    "en": "Turn Timer",
+    "zh-TW": "輪流計時器",
+    "zh-CN": "轮流计时器",
+    "ja": "順番タイマー",
+    "ko": "차례 타이머"
+  },
+  {
+    "slug": "water-sort-zen",
+    "en": "Water Sort",
+    "zh-TW": "倒水顏色分類",
+    "zh-CN": "倒水颜色分类",
+    "ja": "ウォーターソート",
+    "ko": "워터 소트"
+  },
+  {
+    "slug": "weight-trend",
+    "en": "Weight Trend",
+    "zh-TW": "體重移動平均趨勢",
+    "zh-CN": "体重移动平均趋势",
+    "ja": "体重トレンド平均",
+    "ko": "체중 이동평균 추세"
+  },
+  {
+    "slug": "world-meet",
+    "en": "World Meet",
+    "zh-TW": "跨時區會議規劃",
+    "zh-CN": "跨时区会议规划",
+    "ja": "時差会議プランナー",
+    "ko": "세계 시차 회의 플래너"
+  },
+  {
+    "slug": "audio-trim",
+    "en": "Audio Trimmer",
+    "zh-TW": "音訊波形剪輯器",
+    "zh-CN": "音频波形剪辑器",
+    "ja": "音声波形トリマー",
+    "ko": "오디오 파형 자르기"
+  },
+  {
+    "slug": "chord-flow",
+    "en": "Chord Flow",
+    "zh-TW": "和弦進行",
+    "zh-CN": "和弦进行",
+    "ja": "コード進行",
+    "ko": "코드 진행"
+  },
+  {
+    "slug": "cron-craft",
+    "en": "Cron Craft",
+    "zh-TW": "Cron 排程翻譯",
+    "zh-CN": "Cron 表达式翻译",
+    "ja": "Cron 翻訳ツール",
+    "ko": "Cron 해석기"
+  },
+  {
+    "slug": "csv-join",
+    "en": "CSV Table Join",
+    "zh-TW": "CSV 雙表合併",
+    "zh-CN": "CSV 双表合并",
+    "ja": "CSV テーブル結合",
+    "ko": "CSV 표 병합"
+  },
+  {
+    "slug": "favicon-forge",
+    "en": "Favicon Packager",
+    "zh-TW": "網站圖示產生器",
+    "zh-CN": "网站图标生成器",
+    "ja": "ファビコン作成",
+    "ko": "파비콘 생성기"
+  },
+  {
+    "slug": "hash-verify",
+    "en": "Hash Verifier",
+    "zh-TW": "雜湊驗證器",
+    "zh-CN": "哈希校验器",
+    "ja": "ハッシュ検証",
+    "ko": "해시 검증기"
+  },
+  {
+    "slug": "hearing-hz",
+    "en": "Hearing Hz Test",
+    "zh-TW": "聽力頻率與耳齡測試",
+    "zh-CN": "听力频率与耳龄测试",
+    "ja": "聴力周波数・耳年齢テスト",
+    "ko": "청력 주파수·귀 나이 테스트"
+  },
+  {
+    "slug": "ics-builder",
+    "en": "ICS Builder",
+    "zh-TW": "行事曆邀請檔產生器",
+    "zh-CN": "日历邀请文件生成器",
+    "ja": "カレンダー招待(.ics)作成",
+    "ko": "캘린더 초대(.ics) 생성기"
+  },
+  {
+    "slug": "img-kb-fit",
+    "en": "Image KB Fit",
+    "zh-TW": "圖片壓縮限容量",
+    "zh-CN": "图片压缩限容量",
+    "ja": "画像サイズ指定圧縮",
+    "ko": "이미지 용량 맞춤 압축"
+  },
+  {
+    "slug": "laundry-care",
+    "en": "Laundry Symbols",
+    "zh-TW": "洗標速查表",
+    "zh-CN": "洗标速查表",
+    "ja": "洗濯表示ガイド",
+    "ko": "세탁 기호 안내"
+  },
+  {
+    "slug": "lead-sheet",
+    "en": "Lead Sheet",
+    "zh-TW": "和弦簡譜排版器",
+    "zh-CN": "和弦简谱排版器",
+    "ja": "コード譜メーカー",
+    "ko": "코드 악보 편집기"
+  },
+  {
+    "slug": "leave-time",
+    "en": "Leave Time",
+    "zh-TW": "倒推出門時間",
+    "zh-CN": "倒推出门时间",
+    "ja": "出発時刻逆算",
+    "ko": "출발 시간 계산기"
+  },
+  {
+    "slug": "log-lens",
+    "en": "Log Lens",
+    "zh-TW": "日誌透鏡",
+    "zh-CN": "日志透镜",
+    "ja": "ログレンズ",
+    "ko": "로그 렌즈"
+  },
+  {
+    "slug": "mahjong-solitaire",
+    "en": "Mahjong Solitaire",
+    "zh-TW": "麻將連連看",
+    "zh-CN": "麻将连连看",
+    "ja": "麻雀ソリティア",
+    "ko": "마작 솔리테어"
+  },
+  {
+    "slug": "md-studio",
+    "en": "MD Studio",
+    "zh-TW": "MD 雙欄編輯器",
+    "zh-CN": "MD 双栏编辑器",
+    "ja": "MD エディタ",
+    "ko": "MD 편집기"
+  },
+  {
+    "slug": "meme-caption",
+    "en": "Meme & Subtitle",
+    "zh-TW": "迷因台詞拼圖",
+    "zh-CN": "迷因台词拼图",
+    "ja": "ミーム・映画字幕",
+    "ko": "밈・자막 합치기"
+  },
+  {
+    "slug": "minesweeper-pro",
+    "en": "Minesweeper Pro",
+    "zh-TW": "踩地雷無猜版",
+    "zh-CN": "扫雷无猜版",
+    "ja": "マインスイーパー（推測なし）",
+    "ko": "지뢰찾기 논리판"
+  },
+  {
+    "slug": "origami-fold-guide",
+    "en": "Origami Guide",
+    "zh-TW": "摺紙指南",
+    "zh-CN": "折纸指南",
+    "ja": "折り紙ガイド",
+    "ko": "종이접기 가이드"
+  },
+  {
+    "slug": "park-pin",
+    "en": "ParkPin",
+    "zh-TW": "停車位記憶卡",
+    "zh-CN": "停车位记忆卡",
+    "ja": "駐車メモ",
+    "ko": "주차 메모"
+  },
+  {
+    "slug": "pdf-to-cbz",
+    "en": "PDF to CBZ",
+    "zh-TW": "PDF 轉 CBZ",
+    "zh-CN": "PDF 转 CBZ",
+    "ja": "PDF→CBZ変換",
+    "ko": "PDF CBZ 변환"
+  },
+  {
+    "slug": "plate-calc",
+    "en": "Barbell Plate Calc",
+    "zh-TW": "槓鈴配重計算機",
+    "zh-CN": "杠铃配重计算器",
+    "ja": "バーベルプレート計算",
+    "ko": "바벨 원판 계산기"
+  },
+  {
+    "slug": "plug-voltage",
+    "en": "PlugVoltage",
+    "zh-TW": "各國插頭電壓查",
+    "zh-CN": "各国插头电压查",
+    "ja": "世界のプラグ・電圧",
+    "ko": "해외 콘센트·전압"
+  },
+  {
+    "slug": "pod-recorder",
+    "en": "Pod Recorder",
+    "zh-TW": "純淨播客錄音室",
+    "zh-CN": "纯净播客录音室",
+    "ja": "ポッドキャスト録音",
+    "ko": "팟캐스트 녹음기"
+  },
+  {
+    "slug": "polyrhythm-lab",
+    "en": "Polyrhythm Lab",
+    "zh-TW": "複節奏訓練機",
+    "zh-CN": "复节奏训练机",
+    "ja": "ポリリズム練習機",
+    "ko": "폴리리듬 트레이너"
+  },
+  {
+    "slug": "recipe-scaler",
+    "en": "Recipe Scaler",
+    "zh-TW": "食譜份量換算器",
+    "zh-CN": "食谱分量换算器",
+    "ja": "レシピ分量計算機",
+    "ko": "레시피 계량 변환기"
+  },
+  {
+    "slug": "room-floorplan",
+    "en": "Room Floorplan",
+    "zh-TW": "平面圖擺設",
+    "zh-CN": "平面图摆放",
+    "ja": "間取りプラン",
+    "ko": "평면도 배치"
+  },
+  {
+    "slug": "srt-studio",
+    "en": "SRT Studio",
+    "zh-TW": "字幕校準器",
+    "zh-CN": "字幕校准器",
+    "ja": "字幕シンク調整",
+    "ko": "자막 싱크 편집기"
+  },
+  {
+    "slug": "stitch-long",
+    "en": "Long Screenshot Stitcher",
+    "zh-TW": "長截圖無縫拼接",
+    "zh-CN": "长截图无缝拼接",
+    "ja": "縦長スクショ結合",
+    "ko": "긴 스크린샷 이어붙이기"
+  },
+  {
+    "slug": "svg-trace",
+    "en": "SVG Vectorizer",
+    "zh-TW": "向量描圖器",
+    "zh-CN": "矢量描图器",
+    "ja": "SVGベクター変換",
+    "ko": "SVG 벡터 변환"
+  },
+  {
+    "slug": "svg-trace-vector",
+    "en": "Vector Tracer",
+    "zh-TW": "向量追蹤器",
+    "zh-CN": "矢量追踪器",
+    "ja": "ベクタートレーサー",
+    "ko": "벡터 트레이서"
+  },
+  {
+    "slug": "table-to-csv",
+    "en": "Table to CSV",
+    "zh-TW": "萬用表格轉 CSV",
+    "zh-CN": "万能表格转 CSV",
+    "ja": "表データ CSV 変換",
+    "ko": "표 CSV 변환기"
+  },
+  {
+    "slug": "text-cleaner",
+    "en": "Text Cleaner",
+    "zh-TW": "文字清潔器",
+    "zh-CN": "文字清洁器",
+    "ja": "テキスト整形",
+    "ko": "텍스트 정리기"
+  },
+  {
+    "slug": "time-tracker",
+    "en": "Time Tracker",
+    "zh-TW": "工時紀錄器",
+    "zh-CN": "工时记录器",
+    "ja": "工数タイマー",
+    "ko": "업무 시간 기록기"
+  },
+  {
+    "slug": "totp-lab",
+    "en": "Offline TOTP Lab",
+    "zh-TW": "離線 2FA 驗證碼測試器",
+    "zh-CN": "离线 2FA 验证码测试器",
+    "ja": "オフライン2FA認証コード",
+    "ko": "오프라인 2FA 코드 생성기"
+  },
+  {
+    "slug": "au-auspost-size",
+    "en": "Australia Post Size & Rate",
+    "zh-TW": "澳洲郵政尺寸與運費試算",
+    "zh-CN": "澳大利亚邮政尺寸与运费计算",
+    "ja": "オーストラリア郵便 サイズ・料金計算",
+    "ko": "호주 우체국 규격·요금 계산기"
+  },
+  {
+    "slug": "au-bond-notice",
+    "en": "AU Rental Bond & Notice",
+    "zh-TW": "澳洲租屋押金與退租期",
+    "zh-CN": "澳洲租房押金与退租期",
+    "ja": "オーストラリア賃貸敷金・解約通知",
+    "ko": "호주 임대 보증금·퇴거 통지"
+  },
+  {
+    "slug": "au-hecs-help",
+    "en": "AU HECS-HELP Repayment",
+    "zh-TW": "澳洲 HECS-HELP 學貸還款",
+    "zh-CN": "澳洲 HECS-HELP 学贷还款",
+    "ja": "豪州 HECS-HELP 学資ローン返済",
+    "ko": "호주 HECS-HELP 학자금 상환"
+  },
+  {
+    "slug": "au-leave-loading",
+    "en": "AU Annual Leave & Loading",
+    "zh-TW": "澳洲年假與 17.5% Leave Loading 試算",
+    "zh-CN": "澳大利亚年假与 17.5% 假期津贴试算",
+    "ja": "オーストラリア有給休暇・17.5%加算計算",
+    "ko": "호주 연차 및 17.5% 휴가 수당 계산기"
+  },
+  {
+    "slug": "au-medicare-mls",
+    "en": "AU Medicare Levy & MLS (Australia)",
+    "zh-TW": "澳洲 Medicare Levy 與 MLS 試算",
+    "zh-CN": "澳洲 Medicare Levy 与 MLS 试算",
+    "ja": "豪州メディケア税・MLS計算",
+    "ko": "호주 메디케어 세금·MLS 계산기"
+  },
+  {
+    "slug": "au-abn-bas",
+    "en": "AU ABN GST & BAS Prep (Australia)",
+    "zh-TW": "澳洲 ABN 自僱 GST 與 BAS",
+    "zh-CN": "澳洲 ABN 自雇 GST 与 BAS",
+    "ja": "豪州 ABN GST・BAS 試算",
+    "ko": "호주 ABN GST·BAS 계산기"
+  },
+  {
+    "slug": "au-negative-gear",
+    "en": "AU Negative Gearing & CGT (Australia)",
+    "zh-TW": "澳洲房產負扣稅與 CGT 折扣",
+    "zh-CN": "澳洲房产负扣税与 CGT 折扣",
+    "ja": "豪州ネガティブギアリング・CGT計算",
+    "ko": "호주 네거티브 기어링·CGT 계산기"
+  },
+  {
+    "slug": "au-redundancy-pay",
+    "en": "AU Redundancy & ETP Calc (Australia)",
+    "zh-TW": "澳洲 Fair Work 資遣費試算",
+    "zh-CN": "澳大利亚 Fair Work 遣散费计算器",
+    "ja": "オーストラリア解雇手当・ETP試算",
+    "ko": "호주 퇴직·정리해고 수당 계산기"
+  },
+  {
+    "slug": "au-stamp-duty",
+    "en": "AU Stamp Duty & FHOG (Australia)",
+    "zh-TW": "澳洲各州印花稅與首購優惠",
+    "zh-CN": "澳洲各州印花税与首购优惠",
+    "ja": "豪州印紙税・初回購入特典計算",
+    "ko": "호주 인지세·첫 주택 혜택 계산기"
+  },
+  {
+    "slug": "au-super-tax",
+    "en": "AU Super & Div 293 Calc",
+    "zh-TW": "澳洲 Super 與 Div 293 試算",
+    "zh-CN": "澳洲养老金与 Div 293 计算器",
+    "ja": "豪州スーパー・Div293試算",
+    "ko": "호주 슈퍼·Div 293 계산기"
+  },
+  {
+    "slug": "sg-absd-stamp",
+    "en": "SG BSD & ABSD Stamp Duty (Singapore)",
+    "zh-TW": "新加坡 BSD 與 ABSD 印花稅",
+    "zh-CN": "新加坡 BSD 与 ABSD 印花税",
+    "ja": "シンガポール印紙税 BSD・ABSD 計算",
+    "ko": "싱가포르 부동산 인지세 (BSD·ABSD)"
+  },
+  {
+    "slug": "sg-bto-grant",
+    "en": "SG HDB Grant, MSR & TDSR",
+    "zh-TW": "新加坡組屋津貼與房貸限額",
+    "zh-CN": "新加坡组屋津贴与房贷限额",
+    "ja": "シンガポールHDB補助金・MSR・TDSR試算",
+    "ko": "싱가포르 HDB 보조금·대출 한도 계산"
+  },
+  {
+    "slug": "sg-cdc-gst",
+    "en": "SG GST 9% & ++ Bill Calc",
+    "zh-TW": "新加坡 GST 9% 與帳單服務費拆算",
+    "zh-CN": "新加坡 GST 9% 与账单服务费拆算",
+    "ja": "シンガポール GST 9%・++割り勘",
+    "ko": "싱가포르 GST 9% 및 ++ 더치페이"
+  },
+  {
+    "slug": "sg-coe-parf",
+    "en": "SG COE & PARF Depreciation",
+    "zh-TW": "新加坡擁車 COE 與 PARF 拆解",
+    "zh-CN": "新加坡拥车 COE 与 PARF 拆解",
+    "ja": "シンガポールCOE・PARF減価計算",
+    "ko": "싱가포르 COE·PARF 감가 계산기"
+  },
+  {
+    "slug": "sg-compass-check",
+    "en": "SG EP COMPASS Checker",
+    "zh-TW": "新加坡 EP COMPASS 40 分自檢",
+    "zh-CN": "新加坡 EP COMPASS 40 分自检",
+    "ja": "シンガポール EP COMPASS 診断",
+    "ko": "싱가포르 EP COMPASS 자가진단"
+  },
+  {
+    "slug": "sg-cpf-split",
+    "en": "SG CPF Split & Ceiling (Singapore)",
+    "zh-TW": "新加坡 CPF 繳納與帳戶拆分",
+    "zh-CN": "新加坡 CPF 缴纳与账户拆分",
+    "ja": "シンガポール CPF 積立・配分計算",
+    "ko": "싱가포르 CPF 납입·계좌 배분 계산기"
+  },
+  {
+    "slug": "sg-income-tax",
+    "en": "SG IRAS Income Tax Calc (Singapore)",
+    "zh-TW": "新加坡 IRAS 個人所得稅試算",
+    "zh-CN": "新加坡 IRAS 个人所得税试算",
+    "ja": "シンガポール IRAS 所得税計算",
+    "ko": "싱가포르 IRAS 소득세 계산기"
+  },
+  {
+    "slug": "sg-mom-notice",
+    "en": "SG MOM Notice & Proration (Singapore)",
+    "zh-TW": "新加坡離職通知與薪資折算 (SG)",
+    "zh-CN": "新加坡离职通知与薪资折算 (SG)",
+    "ja": "シンガポール退職通知・日割給与 (SG)",
+    "ko": "싱가포르 퇴직 통지·일할 급여 (SG)"
+  },
+  {
+    "slug": "sg-singpost-size",
+    "en": "SingPost Size & Rate Calc (Singapore)",
+    "zh-TW": "新加坡郵政尺寸與郵資試算",
+    "zh-CN": "新加坡邮政尺寸与邮资试算",
+    "ja": "シンガポール郵便・料金計算",
+    "ko": "싱가포르 우편 요금 계산기"
+  },
+  {
+    "slug": "sg-tenancy-stamp",
+    "en": "SG Tenancy Stamp & Deposit",
+    "zh-TW": "新加坡租約印花稅與退租檢核",
+    "zh-CN": "新加坡租约印花税与退租检核",
+    "ja": "シンガポール賃貸印紙税・敷金確認",
+    "ko": "싱가포르 임대 인지세·보증금 체크"
+  },
+  {
+    "slug": "hk-freelance-tax",
+    "en": "HK Profits Tax vs PA",
+    "zh-TW": "香港自僱利得稅 vs 個人入息課稅",
+    "zh-CN": "香港自雇利得税 vs 个人入息课税",
+    "ja": "香港フリーランス事業税 vs 個人課税",
+    "ko": "홍콩 프리랜서 사업세 vs 개인과세"
+  },
+  {
+    "slug": "hk-gov-rates",
+    "en": "HK Rates & Gov Rent Calc",
+    "zh-TW": "香港差餉與地租試算",
+    "zh-CN": "香港差饷与地租试算",
+    "ja": "香港 差餉・地租計算",
+    "ko": "홍콩 차향·지조 계산기"
+  },
+  {
+    "slug": "hk-hkpost-calc",
+    "en": "Hongkong Post Local Rate (HK)",
+    "zh-TW": "香港郵政本地郵費與易寄取",
+    "zh-CN": "香港邮政本地邮费与易寄取",
+    "ja": "香港ポスト国内郵便・EC-Get計算",
+    "ko": "홍콩 우체국 국내 요금 계산기"
+  },
+  {
+    "slug": "hk-mortgage-stress",
+    "en": "HK Mortgage LTV & MIP (Hong Kong)",
+    "zh-TW": "香港按揭成數與按保保費",
+    "zh-CN": "香港按揭成数与按保保费",
+    "ja": "香港住宅ローンLTV・保険料試算",
+    "ko": "홍콩 모기지 LTV·보험료 계산기"
+  },
+  {
+    "slug": "hk-mpf-offset",
+    "en": "HK MPF & Offset Abolition",
+    "zh-TW": "香港強積金與取消對沖計算",
+    "zh-CN": "香港强积金与取消对冲计算",
+    "ja": "香港MPF・相殺廃止計算",
+    "ko": "홍콩 MPF·상계 폐지 계산기"
+  },
+  {
+    "slug": "hk-public-housing",
+    "en": "HK PRH & HOS Eligibility",
+    "zh-TW": "香港公屋與居屋入息資產自檢",
+    "zh-CN": "香港公屋与居屋入息资产自检",
+    "ja": "香港 公営住宅・居屋 資格チェック",
+    "ko": "홍콩 공공임대·분양주택 자격 계산기"
+  },
+  {
+    "slug": "hk-salary-tax",
+    "en": "HK Salaries Tax & Deductions",
+    "zh-TW": "香港薪俸稅雙軌與扣稅三寶",
+    "zh-CN": "香港薪俸税双轨与扣税三宝",
+    "ja": "香港給与税・控除計算",
+    "ko": "홍콩 급여세·공제 계산기"
+  },
+  {
+    "slug": "hk-severance-pay",
+    "en": "HK 713 ADW & Final Pay",
+    "zh-TW": "香港 713 平均日薪與離職結算",
+    "zh-CN": "香港 713 平均日薪与离职结算",
+    "ja": "香港713平均日給・退職精算",
+    "ko": "홍콩 713 평균일당·퇴직 정산"
+  },
+  {
+    "slug": "hk-stamp-duty",
+    "en": "HK Property & Lease Stamp Duty",
+    "zh-TW": "香港買樓與租約印花稅",
+    "zh-CN": "香港买房与租约印花税",
+    "ja": "香港不動産・賃貸印紙税計算",
+    "ko": "홍콩 부동산·임대 인지세 계산기"
+  },
+  {
+    "slug": "hk-tenancy-guard",
+    "en": "HK Tenancy Fixed-Break Check",
+    "zh-TW": "香港租約生約死約與雜費分攤",
+    "zh-CN": "香港租约死约生约与杂费分摊",
+    "ja": "香港賃貸 死約・生約・費用チェック",
+    "ko": "홍콩 임대 약정·보증금 계산기"
+  },
+  {
+    "slug": "nl-30-ruling",
+    "en": "NL 30% Ruling Net Calc",
+    "zh-TW": "荷蘭 30% 外派減稅試算",
+    "zh-CN": "荷兰 30% 外派减税试算",
+    "ja": "オランダ 30%ルーリング手取り計算",
+    "ko": "네덜란드 30% 룰링 실수령 계산기"
+  },
+  {
+    "slug": "nl-box3-tax",
+    "en": "NL Box 3 Wealth Tax Calc",
+    "zh-TW": "荷蘭 Box 3 資產稅試算",
+    "zh-CN": "荷兰 Box 3 资产税试算",
+    "ja": "オランダ Box 3 資産税試算",
+    "ko": "네덜란드 Box 3 자산세 계산기"
+  },
+  {
+    "slug": "nl-bruto-netto",
+    "en": "NL Bruto-Netto Salary (Netherlands)",
+    "zh-TW": "荷蘭 Bruto→Netto 薪資實領",
+    "zh-CN": "荷兰 Bruto→Netto 薪资实领",
+    "ja": "オランダ手取り給与計算 (NL)",
+    "ko": "네덜란드 세후 급여 계산기 (NL)"
+  },
+  {
+    "slug": "nl-eigen-risico",
+    "en": "NL Eigen Risico Break-Even",
+    "zh-TW": "荷蘭健保自付額損益試算",
+    "zh-CN": "荷兰医保自付额损益试算",
+    "ja": "オランダ医療費自己負担損益計算",
+    "ko": "네덜란드 건강보험 자기부담금 손익 계산기"
+  },
+  {
+    "slug": "nl-huurprijs",
+    "en": "NL WWS Rent Points Check",
+    "zh-TW": "荷蘭 WWS 租屋打分制上限自檢",
+    "zh-CN": "荷兰 WWS 租房积分上限自检",
+    "ja": "オランダ家賃上限WWSポイント試算",
+    "ko": "네덜란드 임대료 상한(WWS) 점수 계산기"
+  },
+  {
+    "slug": "nl-hypotheek-max",
+    "en": "NL Max Mortgage & NHG (Netherlands)",
+    "zh-TW": "荷蘭房貸上限與 NHG 估算",
+    "zh-CN": "荷兰房贷上限与 NHG 估算",
+    "ja": "オランダ住宅ローン上限・NHG計算",
+    "ko": "네덜란드 주택담보대출·NHG 계산기"
+  },
+  {
+    "slug": "nl-postnl-size",
+    "en": "PostNL Size & Postage (NL)",
+    "zh-TW": "荷蘭 PostNL 尺寸與郵資試算",
+    "zh-CN": "荷兰 PostNL 尺寸与邮资试算",
+    "ja": "オランダ PostNL サイズ・郵便料金",
+    "ko": "네덜란드 PostNL 규격·우편요금"
+  },
+  {
+    "slug": "nl-toeslagen-check",
+    "en": "NL Toeslagen Estimator (Netherlands)",
+    "zh-TW": "荷蘭租屋醫療補貼試算 (NL)",
+    "zh-CN": "荷兰租房医保补贴试算 (NL)",
+    "ja": "オランダ家賃・医療手当試算 (NL)",
+    "ko": "네덜란드 주거·의료 수당 계산기 (NL)"
+  },
+  {
+    "slug": "nl-transitie-pay",
+    "en": "NL Severance Pay (Netherlands)",
+    "zh-TW": "荷蘭法定解僱補償金試算",
+    "zh-CN": "荷兰法定解雇补偿金试算",
+    "ja": "オランダ法定退職金計算",
+    "ko": "네덜란드 법정 퇴직금 계산기"
+  },
+  {
+    "slug": "nl-zzp-tax",
+    "en": "NL ZZP Tax & KOR Check",
+    "zh-TW": "荷蘭 ZZP 自僱稅務與 KOR",
+    "zh-CN": "荷兰 ZZP 自雇税务与 KOR",
+    "ja": "オランダ個人事業税・KOR計算",
+    "ko": "네덜란드 프리랜서(ZZP) 세금·KOR"
+  },
+  {
+    "slug": "ch-cross-border",
+    "en": "CH Cross-Border Permit & Tax",
+    "zh-TW": "瑞士跨境通勤 Grenzgänger 自檢",
+    "zh-CN": "瑞士跨境通勤自检 (CH)",
+    "ja": "スイス越境通勤 G許可証・税制チェック",
+    "ko": "스위스 국경 통근 G비자·세금 자가진단"
+  },
+  {
+    "slug": "ch-hypothek-trag",
+    "en": "Swiss Mortgage Affordability (CH)",
+    "zh-TW": "瑞士房貸負擔能力 (CH)",
+    "zh-CN": "瑞士房贷负担能力 (CH)",
+    "ja": "スイス住宅ローン返済負担率 (CH)",
+    "ko": "스위스 주택담보대출 상환능력 (CH)"
+  },
+  {
+    "slug": "ch-krankenkasse",
+    "en": "CH KVG Deductible Optimizer (Switzerland)",
+    "zh-TW": "瑞士 KVG 健保自付額試算（CH）",
+    "zh-CN": "瑞士 KVG 医保免赔额测算（CH）",
+    "ja": "スイス健康保険KVG免責額計算（CH）",
+    "ko": "스위스 KVG 건강보험 공제액 계산기"
+  },
+  {
+    "slug": "ch-kuendigung",
+    "en": "CH Notice & Lease Dates",
+    "zh-TW": "瑞士勞動與租約解約日曆",
+    "zh-CN": "瑞士劳动与租约解约日历",
+    "ja": "スイス退職・賃貸解約日カレンダー",
+    "ko": "스위스 퇴직·임대 해지 달력"
+  },
+  {
+    "slug": "ch-lohn-netto",
+    "en": "CH Brutto-Netto Salary (Switzerland)",
+    "zh-TW": "瑞士 Brutto→Netto 薪資拆算",
+    "zh-CN": "瑞士 Brutto→Netto 薪资拆算",
+    "ja": "スイス給与手取り計算 (CH)",
+    "ko": "스위스 급여 실수령 계산기 (CH)"
+  },
+  {
+    "slug": "ch-mwst-check",
+    "en": "CH MWST & VAT Calculator (Switzerland)",
+    "zh-TW": "瑞士 MWST 增值稅拆算",
+    "zh-CN": "瑞士 MWST 增值税拆算",
+    "ja": "スイス MWST 付加価値税計算",
+    "ko": "스위스 MWST 부가가치세 계산기"
+  },
+  {
+    "slug": "ch-pillar-3a",
+    "en": "Swiss Pillar 3a Tax & Stagger",
+    "zh-TW": "瑞士 Pillar 3a 節稅與分年提領",
+    "zh-CN": "瑞士 Pillar 3a 节税与分年提取",
+    "ja": "スイス3a年金・節税・分割受取計算",
+    "ko": "스위스 3a 연금 절세·분할인출 계산기"
+  },
+  {
+    "slug": "ch-post-paket",
+    "en": "Swiss Post Size & Rate (CH)",
+    "zh-TW": "瑞士郵政信件包裹運費 (CH)",
+    "zh-CN": "瑞士邮政信件包裹运费 (CH)",
+    "ja": "スイス郵便 料金・サイズ計算 (CH)",
+    "ko": "스위스 우체국 요금·규격 계산기 (CH)"
+  },
+  {
+    "slug": "ch-quellensteuer",
+    "en": "CH Quellensteuer Estimator",
+    "zh-TW": "瑞士預扣稅與報稅門檻試算",
+    "zh-CN": "瑞士预扣税与报税门槛试算",
+    "ja": "スイス源泉徴収税・申告基準試算",
+    "ko": "스위스 원천세·신고 기준 계산기"
+  },
+  {
+    "slug": "ch-rent-ref",
+    "en": "CH Rent Reference Rate",
+    "zh-TW": "瑞士租屋參考利率試算 (CH)",
+    "zh-CN": "瑞士租房参考利率试算 (CH)",
+    "ja": "スイス家賃基準金利計算 (CH)",
+    "ko": "스위스 임대 기준금리 계산기 (CH)"
+  },
+  {
+    "slug": "es-alquiler-fianza",
+    "en": "ES Rent Fianza & IRAV Cap (Spain)",
+    "zh-TW": "西班牙租屋押金與漲租上限試算",
+    "zh-CN": "西班牙租房押金与涨租上限计算",
+    "ja": "スペイン賃貸敷金・IRAV上限計算",
+    "ko": "스페인 임대 보증금·IRAV 상한 계산기"
+  },
+  {
+    "slug": "es-autonomo-fee",
+    "en": "ES Autónomo Quota & IRPF (Spain)",
+    "zh-TW": "西班牙 Autónomo 自僱社保費",
+    "zh-CN": "西班牙 Autónomo 自雇社保费",
+    "ja": "スペイン Autónomo 社保・IRPF試算",
+    "ko": "스페인 자영업(Autónomo) 사회보험·IRPF"
+  },
+  {
+    "slug": "es-baja-medica",
+    "en": "Spain Sick Leave Pay (ES)",
+    "zh-TW": "西班牙病假薪資折算 (ES)",
+    "zh-CN": "西班牙病假薪资折算 (ES)",
+    "ja": "スペイン病休給与計算 (ES)",
+    "ko": "스페인 병가 급여 계산기 (ES)"
+  },
+  {
+    "slug": "es-beckham-law",
+    "en": "ES Beckham Law vs IRPF",
+    "zh-TW": "西班牙貝克漢法案試算",
+    "zh-CN": "西班牙贝克汉姆法案试算",
+    "ja": "スペイン・ベッカム法税額比較",
+    "ko": "스페인 베컴법 vs IRPF 계산기"
+  },
+  {
+    "slug": "es-correos-size",
+    "en": "Correos Size & Rate Calc (Spain)",
+    "zh-TW": "西班牙 Correos 郵資尺寸試算",
+    "zh-CN": "西班牙 Correos 邮资尺寸试算",
+    "ja": "スペインCorreos送料・サイズ計算",
+    "ko": "스페인 Correos 요금·규격 계산기"
+  },
+  {
+    "slug": "es-finiquito",
+    "en": "Finiquito & Severance (Spain)",
+    "zh-TW": "西班牙離職結算 Finiquito",
+    "zh-CN": "西班牙离职结算 Finiquito",
+    "ja": "スペイン退職精算・解雇補償",
+    "ko": "스페인 퇴직 정산 계산기"
+  },
+  {
+    "slug": "es-irpf-neto",
+    "en": "ES Bruto a Neto IRPF",
+    "zh-TW": "西班牙年薪 Bruto→Neto",
+    "zh-CN": "西班牙年薪 Bruto→Neto 试算",
+    "ja": "スペイン手取り給与・IRPF計算",
+    "ko": "스페인 연봉 실수령액 IRPF 계산기"
+  },
+  {
+    "slug": "es-itp-buy",
+    "en": "ES Property Tax ITP·AJD (Spain)",
+    "zh-TW": "西班牙各自治區購屋稅 ITP·AJD",
+    "zh-CN": "西班牙各自治区购房税 ITP·AJD",
+    "ja": "スペイン不動産取得税 ITP·AJD",
+    "ko": "스페인 주택 취득세 ITP·AJD"
+  },
+  {
+    "slug": "es-iva-trimestre",
+    "en": "ES Quarterly IVA & M130 (Spain)",
+    "zh-TW": "西班牙季度 IVA 與 Modelo 130",
+    "zh-CN": "西班牙季度 IVA 与 Modelo 130",
+    "ja": "スペイン四半期IVA・Modelo 130",
+    "ko": "스페인 분기 IVA·Modelo 130"
+  },
+  {
+    "slug": "es-paro-check",
+    "en": "ES Paro Unemployment Calc (Spain)",
+    "zh-TW": "西班牙失業補助 Paro 試算",
+    "zh-CN": "西班牙失业补助 Paro 试算",
+    "ja": "スペイン失業給付 Paro 試算",
+    "ko": "스페인 실업급여 Paro 계산기"
+  },
+  {
+    "slug": "it-affitto-notice",
+    "en": "Italy Rental Notice & Deposit (IT)",
+    "zh-TW": "義大利租約解約通知期檢核",
+    "zh-CN": "意大利租约解约通知期核算",
+    "ja": "イタリア賃貸解約・敷金計算 (IT)",
+    "ko": "이탈리아 임대 해지·보증금 계산기"
+  },
+  {
+    "slug": "it-cedolare-secca",
+    "en": "Cedolare Secca vs IRPEF (Italy)",
+    "zh-TW": "義大利租屋平稅 vs IRPEF",
+    "zh-CN": "意大利租房平税 vs IRPEF",
+    "ja": "イタリア賃貸平税 vs IRPEF",
+    "ko": "이탈리아 임대 분리과세 vs IRPEF"
+  },
+  {
+    "slug": "it-forfettario",
+    "en": "IT Regime Forfettario Calc",
+    "zh-TW": "義大利 Forfettario 簡易稅制",
+    "zh-CN": "意大利 Forfettario 简易税制",
+    "ja": "イタリア Forfettario 税制試算",
+    "ko": "이탈리아 Forfettario 세금 계산기"
+  },
+  {
+    "slug": "it-imu-calc",
+    "en": "Italy IMU Property Tax Calc",
+    "zh-TW": "義大利房產稅 IMU 試算",
+    "zh-CN": "意大利房产税 IMU 试算",
+    "ja": "イタリア不動産税 IMU 試算",
+    "ko": "이탈리아 부동산세 IMU 계산기"
+  },
+  {
+    "slug": "it-naspi-calc",
+    "en": "IT NASpI Unemployment",
+    "zh-TW": "義大利 NASpI 失業補助試算",
+    "zh-CN": "意大利 NASpI 失业补助试算",
+    "ja": "イタリア NASpI 失業手当計算",
+    "ko": "이탈리아 NASpI 실업급여 계산기"
+  },
+  {
+    "slug": "it-poste-size",
+    "en": "Poste Italiane Size & Rate (Italy)",
+    "zh-TW": "義大利郵政尺寸與運費試算",
+    "zh-CN": "意大利邮政尺寸与运费试算",
+    "ja": "イタリア郵便サイズ・料金計算",
+    "ko": "이탈리아 우체국 규격·요금 계산기"
+  },
+  {
+    "slug": "it-prima-casa",
+    "en": "IT Prima Casa Buying Tax (Italy)",
+    "zh-TW": "義大利首購與二屋稅費試算",
+    "zh-CN": "意大利首购与二套房税费试算",
+    "ja": "イタリア住宅購入税試算 (Prima Casa)",
+    "ko": "이탈리아 주택 구매세 계산기"
+  },
+  {
+    "slug": "it-ral-netto",
+    "en": "Italy RAL to Net Salary",
+    "zh-TW": "義大利 RAL→Netto 薪資實領",
+    "zh-CN": "意大利 RAL→Netto 税后工资",
+    "ja": "イタリア手取り給与計算 (RAL→Netto)",
+    "ko": "이탈리아 실수령액 계산기 (RAL)"
+  },
+  {
+    "slug": "it-rientro-cervelli",
+    "en": "IT Impatriati Tax Regime (Italy)",
+    "zh-TW": "義大利海歸人才減稅試算",
+    "zh-CN": "意大利海归人才减税试算",
+    "ja": "イタリア帰国者減税試算",
+    "ko": "이탈리아 귀국 인재 감세 계산기"
+  },
+  {
+    "slug": "it-tfr-calc",
+    "en": "Italy TFR & Pension Fund",
+    "zh-TW": "義大利離職金 TFR 試算",
+    "zh-CN": "意大利离职金 TFR 试算",
+    "ja": "イタリア退職金 TFR 試算",
+    "ko": "이탈리아 퇴직금 TFR 계산기"
+  },
+  {
+    "slug": "nz-brightline-tax",
+    "en": "NZ Bright-line Tax Check (New Zealand)",
+    "zh-TW": "紐西蘭房產 Bright-line 稅檢核",
+    "zh-CN": "新西兰房产 Bright-line 税核验",
+    "ja": "NZ不動産ブライトライン税判定",
+    "ko": "뉴질랜드 부동산 브라이트라인 세금 확인"
+  },
+  {
+    "slug": "nz-first-home",
+    "en": "NZ First Home & DTI Check",
+    "zh-TW": "紐西蘭首購 KiwiSaver 與 DTI",
+    "zh-CN": "新西兰首购 KiwiSaver 与 DTI",
+    "ja": "NZ 初回住宅購入・DTI試算",
+    "ko": "뉴질랜드 첫 주택·DTI 계산기"
+  },
+  {
+    "slug": "nz-gst-provisional",
+    "en": "NZ GST 15% & Prov Tax",
+    "zh-TW": "紐西蘭 GST 15% 與預繳稅",
+    "zh-CN": "新西兰 GST 15% 与预缴税",
+    "ja": "NZ GST 15%・予定納税計算",
+    "ko": "뉴질랜드 GST 15%·예납세 계산기"
+  },
+  {
+    "slug": "nz-healthy-homes",
+    "en": "NZ Healthy Homes & Notice",
+    "zh-TW": "紐西蘭租屋合規與通知期",
+    "zh-CN": "新西兰租房合规与通知期",
+    "ja": "NZ賃貸基準・退去通知チェッカー",
+    "ko": "뉴질랜드 임대기준·퇴거통지 계산기"
+  },
+  {
+    "slug": "nz-holiday-pay",
+    "en": "NZ Holiday & Leave Payout",
+    "zh-TW": "紐西蘭年假與 8% Holiday Pay",
+    "zh-CN": "新西兰年假与 8% 假期薪资",
+    "ja": "NZ 年次有給・8%休日手当計算",
+    "ko": "뉴질랜드 연차·8% 휴가수당 계산기"
+  },
+  {
+    "slug": "nz-nzpost-size",
+    "en": "NZ Post Size & RD Rate",
+    "zh-TW": "紐西蘭郵政尺寸與鄉村費率",
+    "zh-CN": "新西兰邮政尺寸与乡村费率",
+    "ja": "NZポストサイズ・地方配達料計算",
+    "ko": "뉴질랜드 우편 규격·시골 추가요금"
+  },
+  {
+    "slug": "nz-paye-kiwi",
+    "en": "NZ PAYE & KiwiSaver Calc",
+    "zh-TW": "紐西蘭 PAYE 與 KiwiSaver 實領 (NZ)",
+    "zh-CN": "新西兰 PAYE 与 KiwiSaver 实领 (NZ)",
+    "ja": "NZ PAYE・KiwiSaver 手取り計算",
+    "ko": "뉴질랜드 PAYE · 키위세이버 실수령 (NZ)"
+  },
+  {
+    "slug": "nz-rental-bond",
+    "en": "NZ Rental Bond & Increase",
+    "zh-TW": "紐西蘭租屋押金與漲租核對",
+    "zh-CN": "新西兰租房押金与涨租核对",
+    "ja": "NZ 家賃ボンド・値上げ確認",
+    "ko": "뉴질랜드 보증금·임대료 인상 계산기"
+  },
+  {
+    "slug": "nz-super-pension",
+    "en": "NZ Superannuation Rates (New Zealand)",
+    "zh-TW": "紐西蘭 NZ Super 65 歲退休金",
+    "zh-CN": "新西兰 NZ Super 65 岁养老金",
+    "ja": "ニュージーランド年金（NZ Super）",
+    "ko": "뉴질랜드 연금 (NZ Super)"
+  },
+  {
+    "slug": "nz-working-families",
+    "en": "NZ Working for Families",
+    "zh-TW": "紐西蘭家庭補助試算",
+    "zh-CN": "新西兰家庭补贴试算",
+    "ja": "NZ家族税額控除試算",
+    "ko": "뉴질랜드 가족수당 계산기"
+  },
+  {
+    "slug": "br-aluguel-igpm",
+    "en": "BR Rent Reajuste & Fine",
+    "zh-TW": "巴西租屋調漲與違約金",
+    "zh-CN": "巴西租房调涨与违约金",
+    "ja": "ブラジル家賃改定・違約金",
+    "ko": "브라질 임대료 인상·위약금"
+  },
+  {
+    "slug": "br-clt-vs-pj",
+    "en": "BR CLT vs PJ Comparison (Brazil)",
+    "zh-TW": "巴西 CLT vs PJ 稅後實領比較",
+    "zh-CN": "巴西 CLT vs PJ 税后实领比较",
+    "ja": "ブラジル CLT vs PJ 手取り比較",
+    "ko": "브라질 CLT vs PJ 실수령 비교"
+  },
+  {
+    "slug": "br-correios-size",
+    "en": "Correios Box & Vol Weight (Brazil)",
+    "zh-TW": "巴西 Correios 體積重與超規",
+    "zh-CN": "巴西 Correios 体积重与超规",
+    "ja": "ブラジル Correios 容積重量・サイズ規定",
+    "ko": "브라질 Correios 부피무게·규격 계산기"
+  },
+  {
+    "slug": "br-decimo-terceiro",
+    "en": "BR 13th Salary Calculator (Brazil)",
+    "zh-TW": "巴西 13 薪上下期淨額",
+    "zh-CN": "巴西 13 薪上下期净额",
+    "ja": "ブラジル13カ月目賞与計算",
+    "ko": "브라질 13번째 급여 계산기"
+  },
+  {
+    "slug": "br-ferias-calc",
+    "en": "Brazil Vacation & Abono Calc",
+    "zh-TW": "巴西特休假與賣假試算",
+    "zh-CN": "巴西带薪年假与卖假计算",
+    "ja": "ブラジル有給・買上げ計算",
+    "ko": "브라질 연차·수당 계산기"
+  },
+  {
+    "slug": "br-fgts-saque",
+    "en": "Brazil FGTS & Saque-Aniversário",
+    "zh-TW": "巴西 FGTS 與生日提領階梯",
+    "zh-CN": "巴西 FGTS 与生日提领阶梯",
+    "ja": "ブラジル FGTS 誕生日引出計算",
+    "ko": "브라질 FGTS 생일 인출 계산기"
+  },
+  {
+    "slug": "br-inss-irrf",
+    "en": "BR INSS & IRRF Net Salary (Brazil)",
+    "zh-TW": "巴西 INSS 與 IRRF 實領試算",
+    "zh-CN": "巴西 INSS 与 IRRF 实领计算",
+    "ja": "ブラジル INSS・IRRF 手取り計算",
+    "ko": "브라질 INSS·IRRF 실수령액 계산기"
+  },
+  {
+    "slug": "br-itbi-buy",
+    "en": "Brazil Property ITBI & Deed",
+    "zh-TW": "巴西買房 ITBI 與公證登記費",
+    "zh-CN": "巴西购房 ITBI 与公证登记费",
+    "ja": "ブラジル不動産ITBI・登記費用計算",
+    "ko": "브라질 부동산 ITBI·등기 비용 계산기"
+  },
+  {
+    "slug": "br-mei-das",
+    "en": "BR MEI DAS & Limit Check",
+    "zh-TW": "巴西 MEI 微型創業與 DAS",
+    "zh-CN": "巴西 MEI 个体户与 DAS 计算",
+    "ja": "ブラジル MEI 上限・DAS 計算",
+    "ko": "브라질 MEI 한도·DAS 계산기"
+  },
+  {
+    "slug": "br-rescisao",
+    "en": "Brazil CLT Severance (Rescisão)",
+    "zh-TW": "巴西離職結算試算（Rescisão）",
+    "zh-CN": "巴西离职结算试算（Rescisão）",
+    "ja": "ブラジル退職精算計算（Rescisão）",
+    "ko": "브라질 퇴직 정산 계산기 (Rescisão)"
+  },
+  {
+    "slug": "id-bphtb-buy",
+    "en": "Indonesia Property Tax (BPHTB & PPh)",
+    "zh-TW": "印尼買房 BPHTB 與 PPh 過戶稅",
+    "zh-CN": "印尼买房 BPHTB 与 PPh 过户税",
+    "ja": "インドネシア不動産取得税・譲渡税 (BPHTB・PPh)",
+    "ko": "인도네시아 부동산 이전세 (BPHTB·PPh)"
+  },
+  {
+    "slug": "id-bpjs-net",
+    "en": "Indonesia BPJS & Net Salary Calc",
+    "zh-TW": "印尼 BPJS 社保與實領拆算",
+    "zh-CN": "印尼 BPJS 社保与实领拆算",
+    "ja": "インドネシア BPJS 社会保険・手取り計算",
+    "ko": "인도네시아 BPJS 사회보험·실수령 계산"
+  },
+  {
+    "slug": "id-kitas-183",
+    "en": "ID 183-Day Tax & KITAS (Indonesia)",
+    "zh-TW": "印尼 183 天稅務居民與 KITAS",
+    "zh-CN": "印尼 183 天税务居民与 KITAS",
+    "ja": "インドネシア 183日税務居住・KITAS",
+    "ko": "인도네시아 183일 세무거주·KITAS"
+  },
+  {
+    "slug": "id-lembur-calc",
+    "en": "ID Lembur Overtime (1⁄173)",
+    "zh-TW": "印尼法定加班費 1⁄173 試算",
+    "zh-CN": "印尼法定加班费 1⁄173 试算",
+    "ja": "インドネシア残業代計算 (1⁄173)",
+    "ko": "인도네시아 연장근로수당 계산기 (1⁄173)"
+  },
+  {
+    "slug": "id-pesangon",
+    "en": "Indonesia Severance & UPMK Calc",
+    "zh-TW": "印尼勞動法離職補償試算",
+    "zh-CN": "印尼劳动法离职补偿试算",
+    "ja": "インドネシア退職金・解雇補償計算",
+    "ko": "인도네시아 퇴직·해고보상금 계산기"
+  },
+  {
+    "slug": "id-jne-vol",
+    "en": "Indonesia Courier Vol Weight",
+    "zh-TW": "印尼國內包裹體積重試算",
+    "zh-CN": "印尼国内包裹体积重试算",
+    "ja": "インドネシア宅配容積重量計算",
+    "ko": "인도네시아 택배 부피무게 계산기"
+  },
+  {
+    "slug": "id-pph21-ter",
+    "en": "ID PPh 21 TER Tax Calc",
+    "zh-TW": "印尼 PPh 21 TER 新制月稅",
+    "zh-CN": "印尼 PPh 21 TER 新制月税",
+    "ja": "インドネシア PPh 21 TER 税計算",
+    "ko": "인도네시아 PPh 21 TER 세금 계산기"
+  },
+  {
+    "slug": "id-ppn-calc",
+    "en": "Indonesia PPN 11%–12% VAT Calc",
+    "zh-TW": "印尼 PPN 11%–12% 增值稅試算",
+    "zh-CN": "印尼 PPN 11%–12% 增值税试算",
+    "ja": "インドネシア PPN 11%–12% 付加価値税計算",
+    "ko": "인도네시아 PPN 11%–12% 부가세 계산기"
+  },
+  {
+    "slug": "id-thr-calc",
+    "en": "Indonesia THR & TER Tax Calculator",
+    "zh-TW": "印尼節日津貼 THR 與稅負試算",
+    "zh-CN": "印尼节日津贴 THR 与税负试算",
+    "ja": "インドネシア THR手当・TER税金計算",
+    "ko": "인도네시아 THR 수당·TER 세금 계산기"
+  },
+  {
+    "slug": "id-umkm-tax",
+    "en": "ID UMKM 0.5% Final Tax",
+    "zh-TW": "印尼 UMKM 0.5% 最終所得稅",
+    "zh-CN": "印尼 UMKM 0.5% 最终所得税",
+    "ja": "インドネシア UMKM 0.5% 最終所得税",
+    "ko": "인도네시아 UMKM 0.5% 최종소득세"
+  },
+  {
+    "slug": "in-capital-gains",
+    "en": "IN STCG & LTCG Tax Calc (India)",
+    "zh-TW": "印度股票與房產資本利得稅",
+    "zh-CN": "印度股票与房产资本利得税",
+    "ja": "インド株式・不動産キャピタルゲイン税計算",
+    "ko": "인도 주식·부동산 양도소득세 계산기"
+  },
+  {
+    "slug": "in-ctc-inhand",
+    "en": "IN CTC to In-Hand Salary (India)",
+    "zh-TW": "印度薪資 CTC→每月實領拆解",
+    "zh-CN": "印度薪资 CTC→每月实领拆解",
+    "ja": "インドCTC手取り給与計算",
+    "ko": "인도 CTC 실수령액 계산기"
+  },
+  {
+    "slug": "in-gratuity-epf",
+    "en": "IN Gratuity & EPF Calc",
+    "zh-TW": "印度 Gratuity 與 EPF 試算",
+    "zh-CN": "印度 Gratuity 与 EPF 计算",
+    "ja": "インド Gratuity・EPF計算",
+    "ko": "인도 퇴직금(Gratuity)·EPF 계산"
+  },
+  {
+    "slug": "in-gst-invoice",
+    "en": "India GST Split (CGST·SGST·IGST)",
+    "zh-TW": "印度 GST 州內跨州拆算",
+    "zh-CN": "印度 GST 州内跨州拆算",
+    "ja": "インドGST 州内・州外計算",
+    "ko": "인도 GST 세금 분할 계산기"
+  },
+  {
+    "slug": "in-hra-exempt",
+    "en": "IN HRA Exemption Calc",
+    "zh-TW": "印度 HRA 房租津貼免稅額",
+    "zh-CN": "印度 HRA 房租津贴免税额",
+    "ja": "インド HRA 家賃非課税枠計算",
+    "ko": "인도 HRA 월세 비과세 계산기"
+  },
+  {
+    "slug": "in-indiapost-size",
+    "en": "India Post Speed Post Rate",
+    "zh-TW": "印度郵政 Speed Post 運費試算",
+    "zh-CN": "印度邮政 Speed Post 运费估算",
+    "ja": "インド郵便 Speed Post 料金計算",
+    "ko": "인도 우체국 Speed Post 요금 계산기"
+  },
+  {
+    "slug": "in-nps-ppf",
+    "en": "IN PPF vs NPS Tax Calc",
+    "zh-TW": "印度 PPF vs NPS 退休節稅比較",
+    "zh-CN": "印度 PPF vs NPS 退休节税比较",
+    "ja": "インド PPF vs NPS 節税比較",
+    "ko": "인도 PPF vs NPS 절세 계산기"
+  },
+  {
+    "slug": "in-rent-agreement",
+    "en": "IN 11-Month Rent Check (India)",
+    "zh-TW": "印度 11 個月租約與押金清單",
+    "zh-CN": "印度 11 个月租约与押金清单",
+    "ja": "インド11ヶ月賃貸・敷金チェック",
+    "ko": "인도 11개월 임대·보증금 체크"
+  },
+  {
+    "slug": "in-stamp-duty",
+    "en": "IN State Stamp Duty Calc (India)",
+    "zh-TW": "印度各邦房產印花稅試算",
+    "zh-CN": "印度各邦房产印花税计算",
+    "ja": "インド不動産印紙税計算",
+    "ko": "인도 부동산 인지세 계산기"
+  },
+  {
+    "slug": "in-tax-regime",
+    "en": "India Tax Regime: New vs Old",
+    "zh-TW": "印度新舊所得稅比較",
+    "zh-CN": "印度新旧所得税对比",
+    "ja": "インド新旧所得税比較",
+    "ko": "인도 신구 소득세 비교"
+  },
+  {
+    "slug": "th-buddhist-year",
+    "en": "Thai Buddhist Year BE–CE (Thailand)",
+    "zh-TW": "泰國佛曆西曆換算",
+    "zh-CN": "泰国佛历公历换算",
+    "ja": "タイ仏暦・西暦変換（BE・CE）",
+    "ko": "태국 불기·서기 변환기 (BE·CE)"
+  },
+  {
+    "slug": "vn-bhxh-lump",
+    "en": "VN BHXH Lump-Sum Calc (Vietnam)",
+    "zh-TW": "越南一次領回社保試算（越南）",
+    "zh-CN": "越南一次性社保领取计算（越南）",
+    "ja": "ベトナム社会保険一時金計算（ベトナム）",
+    "ko": "베트남 사회보험 일시금 계산 (베트남)"
+  },
+  {
+    "slug": "vn-gross-net",
+    "en": "VN Gross to Net Salary (Vietnam)",
+    "zh-TW": "越南薪資 Gross↔Net 試算",
+    "zh-CN": "越南薪资 Gross↔Net 试算",
+    "ja": "ベトナム給与手取り計算 (Gross↔Net)",
+    "ko": "베트남 급여 실수령액 계산기 (VN)"
   }
 ];

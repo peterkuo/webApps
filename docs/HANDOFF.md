@@ -1,5 +1,18 @@
 # webApps 接手紀錄
 
+## 佇列合批消化 316 筆（239 款新上架＋77 款版號同步，2026-12-27，v179，基準 v178 e6f4535）
+
+- **開工查核**：確認 `webApps` 工作區乾淨（`e6f4535 release: v178`）且 `directory-queue.mjs list` 共有 316 筆 `pending`（77 筆已收錄 App 更新＋239 筆全新 App）。經盤點全部 316 筆遠端 `origin/main` 與 GitHub Pages 皆已上線且版本吻合（239/239 新 App 與 77/77 既有 App 實機頁面全數就緒）。
+- **合批內容（321 → 560 款，完整保留 `v178` `#featured` 30 款精選置頂區結構）**：
+  - **77 款既有 App 同步**：同步更新 `index.html` 公開版號與 `origin/main` 提交時間，完整保留 `data-created`、`data-region`、`data-beta`、自訂名稱與 `#featured` 投影來源。
+  - **239 款新 App 上架**：補齊 `index.html` 靜態列（含 `talisman-maker` `v003` 正式版與其餘 238 款 `data-beta` 標記）、`locales.js` 全 18 語系名稱與簡介（4,302 筆）、`directory-view.js` 12 類分組、`app.js` `searchTerms` / `TAG_SETS` / `DEVICE_SETS`、`README.md` 與 `feedback/apps.js`（560 款）。
+  - **擴充 21 國 × 18 語系**：在 `v178` 既有 18 國基礎上補齊 `IN`（印度 10 款）、`TH`（泰國 1 款）、`VN`（越南 2 款），合計 196 款地區限定工具橫跨 21 國（`TW, HK, JP, US, DE, GB, KR, FR, CA, AU, SG, NL, CH, ES, IT, NZ, BR, ID, IN, TH, VN`）。
+  - **雙語介紹頁與離線建置**：`node tools/build-showcase.mjs` 產出 560 款共 **1,122 頁雙語介紹頁**、560 張 SVG 圖卡與 `sitemap.xml`；`node tools/offline.mjs` 重建 `offline.html`。
+- **驗收結果**：
+  - `node --test tools/verify.mjs`：**40/40 PASS**。
+  - `webapp-kit/tools/stability-smoke.mjs webApps`：**8/8 gates PASS**。
+  - 無頭 Edge CDP 實機 DOM 驗收（`?lang=zh-TW`）：`#total = 560`、`#featured = 30` 張卡正常顯示、點選 `#hideBetaToggle` 切換至 `197` 款正式版並收合 `#featured`、點選 `regional` 標籤展開 **21 國共 196 款**且 `0` runtime exceptions。
+
 ## 精選正式版置頂門面與 580 款導覽架構升級（2026-12-27，v178，基準 v177 d90e0e6）
 
 - **開工查核**：核對共用規範 `b451caf814f6`、`git status` 乾淨基準 `d90e0e6`（321 款，262 通用＋59 地區限定）。本輪未處理 `directory-queue.mjs` 待合批佇列（背景 `gh-publisher` 持續投遞中），待發布告一段落再一次 `flush` 合批。
