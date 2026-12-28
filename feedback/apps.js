@@ -4983,5 +4983,541 @@ window.FEEDBACK_APPS = [
     "zh-CN": "行李打包清单",
     "ja": "持ち物リスト",
     "ko": "짐 싸기 체크리스트"
+  },
+  {
+    "slug": "rebalance-calc",
+    "en": "Portfolio Rebalancer",
+    "zh-TW": "投資組合再平衡器",
+    "zh-CN": "投资组合再平衡器",
+    "ja": "ポートフォリオ再配分",
+    "ko": "포트폴리오 리밸런싱"
+  },
+  {
+    "slug": "my-ea-ot-leave",
+    "en": "MY EA 1955 OT & Leave (Malaysia)",
+    "zh-TW": "馬來西亞 EA 1955 加班與年假",
+    "zh-CN": "马来西亚 EA 1955 加班与年假",
+    "ja": "マレーシア EA 1955 残業・有給計算",
+    "ko": "말레이시아 EA 1955 연장근로·연차"
+  },
+  {
+    "slug": "my-roadtax-calc",
+    "en": "MY Road Tax & NCD Calc (Malaysia)",
+    "zh-TW": "馬來西亞路稅與車險 NCD",
+    "zh-CN": "马来西亚路税与车险 NCD",
+    "ja": "マレーシア自動車税・NCD計算",
+    "ko": "말레이시아 자동차세·NCD 계산기"
+  },
+  {
+    "slug": "my-stamp-rpgt",
+    "en": "MY Stamp Duty & RPGT (Malaysia)",
+    "zh-TW": "馬來西亞買房印花稅與 RPGT",
+    "zh-CN": "马来西亚买房印花税与 RPGT",
+    "ja": "マレーシア不動産印紙税・RPGT",
+    "ko": "말레이시아 부동산 인지세·RPGT"
+  },
+  {
+    "slug": "my-poslaju-size",
+    "en": "Pos Laju Size & Vol Calc (MY)",
+    "zh-TW": "馬來西亞 Pos Laju 尺寸運費",
+    "zh-CN": "马来西亚 Pos Laju 体积运费",
+    "ja": "マレーシア Pos Laju 容積・送料",
+    "ko": "말레이시아 Pos Laju 부피·배송비"
+  },
+  {
+    "slug": "my-sst-invoice",
+    "en": "MY SST 8% & 6% Invoice (Malaysia)",
+    "zh-TW": "馬來西亞 SST 8%·6% 發票拆算",
+    "zh-CN": "马来西亚 SST 8%·6% 发票拆算",
+    "ja": "マレーシア SST 8%·6% 請求書計算",
+    "ko": "말레이시아 SST 8%·6% 인보이스 계산기"
+  },
+  {
+    "slug": "my-dsr-loan",
+    "en": "MY Mortgage DSR & Limit (Malaysia)",
+    "zh-TW": "馬來西亞房貸 DSR 與額度",
+    "zh-CN": "马来西亚房贷 DSR 与额度",
+    "ja": "マレーシア住宅ローンDSR・限度額",
+    "ko": "말레이시아 주담대 DSR·한도 계산"
+  },
+  {
+    "slug": "ie-paye-usc",
+    "en": "IE PAYE, USC & PRSI Calc",
+    "zh-TW": "愛爾蘭 PAYE 與 USC 實領計算機",
+    "zh-CN": "爱尔兰 PAYE 与 USC 实发计算器",
+    "ja": "アイルランド PAYE・USC 手取り計算",
+    "ko": "아일랜드 PAYE·USC 실수령 계산기"
+  },
+  {
+    "slug": "ph-13th-separation",
+    "en": "PH 13th Month & Separation (Philippines)",
+    "zh-TW": "菲律賓 13 薪與離職補償",
+    "zh-CN": "菲律宾 13 薪与离职补偿",
+    "ja": "フィリピン 13ヶ月給与・退職補償計算",
+    "ko": "필리핀 13개월 급여·퇴직금 계산기"
+  },
+  {
+    "slug": "ph-bir-8pct",
+    "en": "PH BIR 8% vs Graduated Tax",
+    "zh-TW": "菲律賓 BIR 8% 平稅比較",
+    "zh-CN": "菲律宾 BIR 8% 平税对比",
+    "ja": "フィリピン BIR 8% 税率比較",
+    "ko": "필리핀 BIR 8% 세금 비교"
+  },
+  {
+    "slug": "ph-cgt-dst",
+    "en": "PH Property CGT & DST",
+    "zh-TW": "菲律賓買賣房 CGT 與 DST",
+    "zh-CN": "菲律宾买卖房 CGT 与 DST",
+    "ja": "フィリピン不動産 CGT・DST 計算",
+    "ko": "필리핀 부동산 CGT·DST 계산기"
+  },
+  {
+    "slug": "ph-ot-nightdiff",
+    "en": "PH Overtime & Holiday Pay (Philippines)",
+    "zh-TW": "菲律賓加班與假日薪資試算（PH）",
+    "zh-CN": "菲律宾加班与假日薪资计算（PH）",
+    "ja": "フィリピン残業・休日手当計算（PH）",
+    "ko": "필리핀 초과근무·휴일수당 계산기（PH）"
+  },
+  {
+    "slug": "ph-pagibig-loan",
+    "en": "PH Pag-IBIG Loan & MP2 (Philippines)",
+    "zh-TW": "菲律賓 Pag-IBIG 房貸與 MP2",
+    "zh-CN": "菲律宾 Pag-IBIG 房贷与 MP2",
+    "ja": "フィリピンPag-IBIG住宅ローン・MP2",
+    "ko": "필리핀 Pag-IBIG 주택담보대출·MP2"
+  },
+  {
+    "slug": "ph-post-size",
+    "en": "PH Parcel Vol Weight & Pouch Calc (Philippines)",
+    "zh-TW": "菲律賓國內包裹體積重試算（PH）",
+    "zh-CN": "菲律宾国内包裹体积重计算（PH）",
+    "ja": "フィリピン国内小包・容積重量計算（PH）",
+    "ko": "필리핀 국내 택배 부피무게·파우치 계산"
+  },
+  {
+    "slug": "ph-train-net",
+    "en": "PH TRAIN Net Salary Calc (Philippines)",
+    "zh-TW": "菲律賓 TRAIN 稅與實領薪資",
+    "zh-CN": "菲律宾 TRAIN 税与实领工资",
+    "ja": "フィリピン TRAIN 税・手取り給与計算",
+    "ko": "필리핀 TRAIN 세금·실수령액 계산기"
+  },
+  {
+    "slug": "ie-anpost-size",
+    "en": "An Post Size & Rate Calc (Ireland)",
+    "zh-TW": "愛爾蘭 An Post 尺寸郵資",
+    "zh-CN": "爱尔兰 An Post 尺寸资费",
+    "ja": "アイルランド An Post サイズ・料金計算",
+    "ko": "아일랜드 An Post 규격·요금 계산기"
+  },
+  {
+    "slug": "ie-cgt-exit",
+    "en": "IE CGT 33% vs ETF Exit Tax",
+    "zh-TW": "愛爾蘭 CGT 33% vs ETF 41% 稅負試算",
+    "zh-CN": "爱尔兰 CGT 33% vs ETF 41% 税负计算",
+    "ja": "アイルランド CGT 33% vs ETF 41% 税金比較",
+    "ko": "아일랜드 CGT 33% vs ETF 41% 세금 비교"
+  },
+  {
+    "slug": "ie-rtb-rent",
+    "en": "IE RTB Rent & Notice Calc (Ireland)",
+    "zh-TW": "愛爾蘭 RPZ 漲租與 RTB 通知期",
+    "zh-CN": "爱尔兰 RPZ 涨租与 RTB 通知期",
+    "ja": "アイルランドRTB家賃上限・退去通知",
+    "ko": "아일랜드 RTB 임대료·해지 통지 계산기"
+  },
+  {
+    "slug": "se-isk-skatt",
+    "en": "Sweden ISK Tax Calculator",
+    "zh-TW": "瑞典 ISK 投資帳戶標準稅試算",
+    "zh-CN": "瑞典 ISK 投资账户标准税试算",
+    "ja": "スウェーデン ISK 投資口座税計算",
+    "ko": "스웨덴 ISK 투자계좌 세금 계산기"
+  },
+  {
+    "slug": "se-semester-pay",
+    "en": "Sweden Vacation & 12% Pay",
+    "zh-TW": "瑞典年假與 12% 假期薪資",
+    "zh-CN": "瑞典年假与 12% 假期工资",
+    "ja": "スウェーデン有給・12%休暇手当",
+    "ko": "스웨덴 연차·12% 휴가수당"
+  },
+  {
+    "slug": "se-uppsagning",
+    "en": "SE LAS Notice & Lease Date (Sweden)",
+    "zh-TW": "瑞典 LAS 解僱期與退租日曆（瑞典）",
+    "zh-CN": "瑞典 LAS 解雇期与退租日历（瑞典）",
+    "ja": "スウェーデン LAS 解雇通知・退去日計算（スウェーデン）",
+    "ko": "스웨덴 LAS 해고·임대 해지일 계산기 (스웨덴)"
+  },
+  {
+    "slug": "no-formuesskatt",
+    "en": "Norway Wealth Tax (Formuesskatt)",
+    "zh-TW": "挪威財富稅 Formuesskatt",
+    "zh-CN": "挪威财富税 Formuesskatt",
+    "ja": "ノルウェー富裕税 (Formuesskatt)",
+    "ko": "노르웨이 부유세 (Formuesskatt)"
+  },
+  {
+    "slug": "no-oppsigelse",
+    "en": "NO Notice Period & Deposit (Norway)",
+    "zh-TW": "挪威解約通知期與押金規則",
+    "zh-CN": "挪威解约通知期与押金规则",
+    "ja": "ノルウェー解約通知期間・敷金上限",
+    "ko": "노르웨이 해지 통보·보증금 계산기"
+  },
+  {
+    "slug": "no-posten-size",
+    "en": "Posten NO Size & Rate (Norway)",
+    "zh-TW": "挪威 Posten 信件與包裹運費",
+    "zh-CN": "挪威 Posten 信件与包裹运费",
+    "ja": "ノルウェー Posten 郵便・小包料金",
+    "ko": "노르웨이 Posten 우편·소포 요금"
+  },
+  {
+    "slug": "no-skatt-netto",
+    "en": "NO Net Salary & Trinnskatt (Norway)",
+    "zh-TW": "挪威 Trinnskatt 薪資實領（挪威）",
+    "zh-CN": "挪威 Trinnskatt 薪资实领（挪威）",
+    "ja": "ノルウェー手取り・段階税計算 (NO)",
+    "ko": "노르웨이 실수령액·누진세 계산기 (NO)"
+  },
+  {
+    "slug": "no-sykepenger",
+    "en": "NO Sykepenger & 6G Cap",
+    "zh-TW": "挪威病假給付與 6G 上限",
+    "zh-CN": "挪威病假津贴与 6G 上限",
+    "ja": "ノルウェー傷病手当 6G 上限",
+    "ko": "노르웨이 병가수당 6G 상한"
+  },
+  {
+    "slug": "pl-ikze-ike",
+    "en": "PL IKE vs IKZE Tax Calc (Poland)",
+    "zh-TW": "波蘭 IKE 與 IKZE 退休稅務試算",
+    "zh-CN": "波兰 IKE 与 IKZE 退休税务试算",
+    "ja": "ポーランド IKE・IKZE 退職税計算",
+    "ko": "폴란드 IKE·IKZE 은퇴 세금 계산기"
+  },
+  {
+    "slug": "pl-inpost-size",
+    "en": "InPost Paczkomat Size Calc (PL)",
+    "zh-TW": "波蘭 InPost Paczkomat 尺寸",
+    "zh-CN": "波兰 InPost Paczkomat 尺寸",
+    "ja": "ポーランド InPost 宅配ロッカーサイズ",
+    "ko": "폴란드 InPost 택배함 크기 계산기"
+  },
+  {
+    "slug": "pl-vat-split",
+    "en": "PL VAT 23% & MPP (Poland)",
+    "zh-TW": "波蘭 VAT 與 Split Payment",
+    "zh-CN": "波兰 VAT 与 Split Payment",
+    "ja": "ポーランドVAT・MPP計算",
+    "ko": "폴란드 VAT·분할납부(MPP)"
+  },
+  {
+    "slug": "pl-l4-chorobowe",
+    "en": "PL Sick Leave L4 Pay Calc (Poland)",
+    "zh-TW": "波蘭病假 L4 給付試算（波蘭）",
+    "zh-CN": "波兰病假 L4 津贴计算（波兰）",
+    "ja": "ポーランド病欠 L4 給付計算（ポーランド）",
+    "ko": "폴란드 병가 L4 급여 계산기（폴란드）"
+  },
+  {
+    "slug": "pl-wypowiedzenie",
+    "en": "PL Notice & Ekwiwalent (Poland)",
+    "zh-TW": "波蘭解約通知期與年假折現",
+    "zh-CN": "波兰解约通知期与年假折现",
+    "ja": "ポーランド解約予告・有給精算",
+    "ko": "폴란드 해지 통지·연차 수당"
+  },
+  {
+    "slug": "at-familienbonus",
+    "en": "Austria Familienbonus Plus",
+    "zh-TW": "奧地利 Familienbonus Plus",
+    "zh-CN": "奥地利 Familienbonus Plus",
+    "ja": "オーストリア家族税額控除",
+    "ko": "오스트리아 가족보너스 세액공제"
+  },
+  {
+    "slug": "at-miet-kaution",
+    "en": "AT Rent Kaution & MRG (Austria)",
+    "zh-TW": "奧地利租屋押金與 MRG 試算",
+    "zh-CN": "奥地利租房押金与 MRG 测算",
+    "ja": "オーストリア賃貸敷金・MRG点検",
+    "ko": "오스트리아 임대 보증금·MRG 점검"
+  },
+  {
+    "slug": "pl-zus-ulga",
+    "en": "PL B2B ZUS Relief Ladder (Poland)",
+    "zh-TW": "波蘭新創 B2B ZUS 優惠階梯",
+    "zh-CN": "波兰新创 B2B ZUS 优惠阶梯",
+    "ja": "ポーランドB2B ZUS減免予測",
+    "ko": "폴란드 B2B ZUS 감면 계산기"
+  },
+  {
+    "slug": "be-bpost-size",
+    "en": "bpost Size & Postage (BE)",
+    "zh-TW": "比利時 bpost 尺寸郵資",
+    "zh-CN": "比利时 bpost 尺寸邮资",
+    "ja": "ベルギー bpost 郵便料金・サイズ",
+    "ko": "벨기에 bpost 규격·요금"
+  },
+  {
+    "slug": "be-huur-index",
+    "en": "BE Rent Indexation (Belgium)",
+    "zh-TW": "比利時租屋指數調漲試算",
+    "zh-CN": "比利时租房指数调涨计算器",
+    "ja": "ベルギー家賃インデクセーション計算",
+    "ko": "벨기에 임대료 지수 인상 계산기"
+  },
+  {
+    "slug": "be-btw-freelance",
+    "en": "BE Freelancer BTW & RSZ (Belgium)",
+    "zh-TW": "比利時自僱 BTW 與季度社保",
+    "zh-CN": "比利时自雇 BTW 与季度社保",
+    "ja": "ベルギー個人事業主 BTW・社会保険料",
+    "ko": "벨기에 프리랜서 BTW·분기 사회보장"
+  },
+  {
+    "slug": "se-vab-sjuklon",
+    "en": "Sweden Sick Pay & VAB",
+    "zh-TW": "瑞典病假扣減與 VAB 給付",
+    "zh-CN": "瑞典病假扣减与 VAB 津贴",
+    "ja": "スウェーデン傷病手当・VAB計算",
+    "ko": "스웨덴 병가·VAB 급여 계산기"
+  },
+  {
+    "slug": "pt-arrendamento",
+    "en": "PT Rent Update & Tax (Portugal)",
+    "zh-TW": "葡萄牙租屋漲幅與房東稅",
+    "zh-CN": "葡萄牙租房涨幅与房东税",
+    "ja": "ポルトガル家賃改定・大家税計算",
+    "ko": "포르투갈 임대료 인상·임대소득세"
+  },
+  {
+    "slug": "pt-ctt-size",
+    "en": "CTT Portugal Size & Rate (PT)",
+    "zh-TW": "葡萄牙 CTT 郵政尺寸運費",
+    "zh-CN": "葡萄牙 CTT 邮政尺寸运费",
+    "ja": "ポルトガル CTT 郵便サイズ・料金",
+    "ko": "포르투갈 CTT 우편 규격·요금"
+  },
+  {
+    "slug": "pt-irs-netto",
+    "en": "PT 14-Month Net & IRS (Portugal)",
+    "zh-TW": "葡萄牙 14 薪與 IRS Jovem 實領",
+    "zh-CN": "葡萄牙 14 薪与 IRS Jovem 实领",
+    "ja": "ポルトガル14ヶ月給与・IRS計算",
+    "ko": "포르투갈 14개월 실수령·IRS 계산기"
+  },
+  {
+    "slug": "pt-imi-calc",
+    "en": "PT IMI Property Tax Calc (Portugal)",
+    "zh-TW": "葡萄牙房產稅 IMI 試算",
+    "zh-CN": "葡萄牙房产税 IMI 试算",
+    "ja": "ポルトガル固定資産税 IMI 計算",
+    "ko": "포르투갈 부동산세 IMI 계산기"
+  },
+  {
+    "slug": "pt-recibos-verdes",
+    "en": "PT Recibos Verdes Calc (Portugal)",
+    "zh-TW": "葡萄牙自由業者 Recibos Verdes",
+    "zh-CN": "葡萄牙自由职业者 Recibos Verdes",
+    "ja": "ポルトガル個人事業主税計算 (PT)",
+    "ko": "포르투갈 프리랜서 세금 계산기"
+  },
+  {
+    "slug": "dk-bolig-skat",
+    "en": "DK Deed Duty & Property Tax",
+    "zh-TW": "丹麥買房登記費與房產稅",
+    "zh-CN": "丹麦买房登记费与房产税",
+    "ja": "デンマーク不動産登記税・固定資産税",
+    "ko": "덴마크 주택 등기세·보유세"
+  },
+  {
+    "slug": "dk-feriepenge",
+    "en": "DK Feriepenge Calculator (Denmark)",
+    "zh-TW": "丹麥新假期法 12.5% 試算",
+    "zh-CN": "丹麦新假期法 12.5% 试算",
+    "ja": "デンマーク有給手当 12.5% 計算",
+    "ko": "덴마크 휴가수당 12.5% 계산기"
+  },
+  {
+    "slug": "dk-forskerordning",
+    "en": "DK Expat Tax 32.84% (Denmark)",
+    "zh-TW": "丹麥外籍專家 32.84% 平稅（丹麥）",
+    "zh-CN": "丹麦外籍专家 32.84% 平税（丹麦）",
+    "ja": "デンマーク研究者税制 32.84%（デンマーク）",
+    "ko": "덴마크 외국인 32.84% 단일세（덴마크）"
+  },
+  {
+    "slug": "dk-leje-depositum",
+    "en": "DK Rent Depositum Check (Denmark)",
+    "zh-TW": "丹麥租屋押金上限與退租清單 (丹麥)",
+    "zh-CN": "丹麦租房押金上限与退租清单 (丹麦)",
+    "ja": "デンマーク賃貸敷金・退去チェック (デンマーク)",
+    "ko": "덴마크 임대 보증금·퇴거 체크 (덴마크)"
+  },
+  {
+    "slug": "dk-opsigelse",
+    "en": "DK Job & Rent Notice (Denmark)",
+    "zh-TW": "丹麥白領解約與退租期 (DK)",
+    "zh-CN": "丹麦白领解约与退租期 (DK)",
+    "ja": "デンマーク解約・退去通知 (DK)",
+    "ko": "덴마크 해고·임대 해지 통보 (DK)"
+  },
+  {
+    "slug": "mx-finiquito",
+    "en": "MX Finiquito & Liquidación (Mexico)",
+    "zh-TW": "墨西哥 Finiquito 與資遣費試算 (MX)",
+    "zh-CN": "墨西哥 Finiquito 与遣散费计算 (MX)",
+    "ja": "メキシコ退職金・解雇手当計算 (MX)",
+    "ko": "멕시코 퇴직금·해고수당 계산기 (MX)"
+  },
+  {
+    "slug": "mx-resico-tax",
+    "en": "MX RESICO 1–2.5% vs PFAE (Mexico)",
+    "zh-TW": "墨西哥 RESICO 1–2.5% 稅比較",
+    "zh-CN": "墨西哥 RESICO 1–2.5% 税比较",
+    "ja": "メキシコ RESICO 1–2.5%・PFAE税比較",
+    "ko": "멕시코 RESICO 1–2.5% vs PFAE 세금 비교"
+  },
+  {
+    "slug": "pt-mais-valias",
+    "en": "PT Property Mais-Valias (Portugal)",
+    "zh-TW": "葡萄牙賣房資本利得稅",
+    "zh-CN": "葡萄牙卖房资本利得税",
+    "ja": "ポルトガル不動産譲渡税試算",
+    "ko": "포르투갈 부동산 양도소득세"
+  },
+  {
+    "slug": "mx-envio-vol",
+    "en": "MX Parcel Vol Weight Calc (Mexico)",
+    "zh-TW": "墨西哥國內快遞體積重試算 (MX)",
+    "zh-CN": "墨西哥国内快递体积重试算 (MX)",
+    "ja": "メキシコ国内宅配 容積重量計算 (MX)",
+    "ko": "멕시코 국내 택배 부피무게 계산기 (MX)"
+  },
+  {
+    "slug": "mx-infonavit-pts",
+    "en": "MX Infonavit & Mortgage",
+    "zh-TW": "墨西哥 Infonavit 公積金與房貸",
+    "zh-CN": "墨西哥 Infonavit 公积金与房贷",
+    "ja": "メキシコ Infonavit・住宅ローン",
+    "ko": "멕시코 Infonavit 주택기금·모기지"
+  },
+  {
+    "slug": "mx-ptu-calc",
+    "en": "MX PTU Profit Sharing (Mexico)",
+    "zh-TW": "墨西哥法定員工分紅 PTU",
+    "zh-CN": "墨西哥法定员工分红 PTU",
+    "ja": "メキシコ法定利益配分 PTU",
+    "ko": "멕시코 법정 이익배분 PTU"
+  },
+  {
+    "slug": "ae-ejari-chiller",
+    "en": "Dubai Rent & Ejari Costs (UAE)",
+    "zh-TW": "杜拜租屋總成本與支票拆算（阿聯酋）",
+    "zh-CN": "迪拜租房总成本与支票拆分（阿联酋）",
+    "ja": "ドバイ賃貸・Ejari費用計算（UAE）",
+    "ko": "두바이 임대·Ejari 비용 계산기 (UAE)"
+  },
+  {
+    "slug": "ae-epg-size",
+    "en": "Emirates Post Size & Rate (UAE)",
+    "zh-TW": "阿聯酋郵政重量與體積重 (AE)",
+    "zh-CN": "阿联酋邮政重量与体积重 (AE)",
+    "ja": "UAEエミレーツポスト容積重量・料金 (AE)",
+    "ko": "UAE 에미레이트 포스트 부피무게·요금 (AE)"
+  },
+  {
+    "slug": "ae-golden-visa",
+    "en": "UAE Golden Visa Checker (UAE)",
+    "zh-TW": "阿聯酋 10 年黃金簽證資格自檢",
+    "zh-CN": "阿联酋 10 年黄金签证资格自检",
+    "ja": "UAE 10年ゴールデンビザ診断（アラブ首長国連邦）",
+    "ko": "UAE 10년 골든비자 자격 진단 (아랍에미리트)"
+  },
+  {
+    "slug": "ae-iloe-salary",
+    "en": "UAE Salary Split & ILOE (UAE)",
+    "zh-TW": "阿聯酋薪資結構與 ILOE 失業險",
+    "zh-CN": "阿联酋薪资结构与 ILOE 失业险",
+    "ja": "UAE 給与内訳・ILOE 失業保険計算",
+    "ko": "UAE 급여 구성·ILOE 실업보험 계산"
+  },
+  {
+    "slug": "ae-ot-leave",
+    "en": "UAE Overtime & Leave Pay (UAE)",
+    "zh-TW": "阿聯酋加班費與年假試算 (阿聯酋)",
+    "zh-CN": "阿联酋加班费与年假计算器 (阿联酋)",
+    "ja": "UAE残業代・年次有給休暇計算 (UAE)",
+    "ko": "UAE 초과근무·연차수당 계산기 (UAE)"
+  },
+  {
+    "slug": "ae-rera-rent",
+    "en": "Dubai RERA Rent Cap Calc (UAE)",
+    "zh-TW": "杜拜 RERA 漲租上限與 Ejari (阿聯)",
+    "zh-CN": "迪拜 RERA 涨租上限与 Ejari (阿联酋)",
+    "ja": "ドバイ RERA 家賃上限・Ejari計算 (UAE)",
+    "ko": "두바이 RERA 임대료 상한 계산기 (UAE)"
+  },
+  {
+    "slug": "mx-uma-convert",
+    "en": "Mexico UMA & Minimum Wage Converter",
+    "zh-TW": "墨西哥 UMA 與最低工資換算",
+    "zh-CN": "墨西哥 UMA 与最低工资换算",
+    "ja": "メキシコ UMA・最低賃金換算",
+    "ko": "멕시코 UMA·최저임금 계산기"
+  },
+  {
+    "slug": "sa-ejar-rent",
+    "en": "Saudi Ejar Rent & Fees (SA)",
+    "zh-TW": "沙烏地 Ejar 租約總成本檢核 (SA)",
+    "zh-CN": "沙特 Ejar 租约总成本核验 (SA)",
+    "ja": "サウジ Ejar 家賃・仲介料試算 (SA)",
+    "ko": "사우디 Ejar 임대료·수수료 계산기 (SA)"
+  },
+  {
+    "slug": "sa-eosb-calc",
+    "en": "Saudi EOSB Gratuity Calc (Saudi Arabia)",
+    "zh-TW": "沙烏地離職金試算 (沙烏地阿拉伯)",
+    "zh-CN": "沙特离职金试算 (沙特阿拉伯)",
+    "ja": "サウジ退職金計算 (サウジアラビア)",
+    "ko": "사우디 퇴직금 계산기 (사우디아라비아)"
+  },
+  {
+    "slug": "sa-gosi-salary",
+    "en": "Saudi GOSI & Salary Split (KSA)",
+    "zh-TW": "沙烏地 GOSI 社保薪資拆算",
+    "zh-CN": "沙特 GOSI 社保薪资拆算",
+    "ja": "サウジ GOSI 社会保険・給与内訳",
+    "ko": "사우디 GOSI 사회보험·급여 계산기"
+  },
+  {
+    "slug": "sa-hijri-date",
+    "en": "Saudi Hijri & Gregorian",
+    "zh-TW": "沙烏地伊斯蘭曆與西曆換算",
+    "zh-CN": "沙特伊斯兰历与公历换算",
+    "ja": "サウジ・ヒジュラ暦＆西暦換算",
+    "ko": "사우디 이슬람력·양력 변환기"
+  },
+  {
+    "slug": "sa-ot-leave",
+    "en": "Saudi OT 150% & Leave Pay (SA)",
+    "zh-TW": "沙烏地 150% 加班與年假折現 (SA)",
+    "zh-CN": "沙特 150% 加班与年假折现 (SA)",
+    "ja": "サウジ残業150%・年休精算 (SA)",
+    "ko": "사우디 초과근무 150%·연차 정산 (SA)"
+  },
+  {
+    "slug": "sa-zakat-cit",
+    "en": "Saudi Zakat vs CIT & WHT",
+    "zh-TW": "沙烏地 Zakat 2.5% vs CIT 20% 試算（SA）",
+    "zh-CN": "沙特 Zakat 2.5% 与 CIT 20% 试算（SA）",
+    "ja": "サウジ Zakat 2.5%・CIT 20% 試算（SA）",
+    "ko": "사우디 자카트 2.5%·법인세 20% 계산기 (SA)"
   }
 ];

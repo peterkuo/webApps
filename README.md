@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 624 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 691 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -650,6 +650,73 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [PL UoP Brutto-Netto Calc (Poland)](https://peterkuo.github.io/pl-pit-netto/) | [pl-pit-netto](https://github.com/peterkuo/pl-pit-netto) |
 | [Sweden Net Salary & Tax](https://peterkuo.github.io/se-lone-netto/) | [se-lone-netto](https://github.com/peterkuo/se-lone-netto) |
 | [PackList](https://peterkuo.github.io/pack-list/) | [pack-list](https://github.com/peterkuo/pack-list) |
+| [Portfolio Rebalancer](https://peterkuo.github.io/rebalance-calc/) | [rebalance-calc](https://github.com/peterkuo/rebalance-calc) |
+| [MY EA 1955 OT & Leave (Malaysia)](https://peterkuo.github.io/my-ea-ot-leave/) | [my-ea-ot-leave](https://github.com/peterkuo/my-ea-ot-leave) |
+| [MY Road Tax & NCD Calc (Malaysia)](https://peterkuo.github.io/my-roadtax-calc/) | [my-roadtax-calc](https://github.com/peterkuo/my-roadtax-calc) |
+| [MY Stamp Duty & RPGT (Malaysia)](https://peterkuo.github.io/my-stamp-rpgt/) | [my-stamp-rpgt](https://github.com/peterkuo/my-stamp-rpgt) |
+| [Pos Laju Size & Vol Calc (MY)](https://peterkuo.github.io/my-poslaju-size/) | [my-poslaju-size](https://github.com/peterkuo/my-poslaju-size) |
+| [MY SST 8% & 6% Invoice (Malaysia)](https://peterkuo.github.io/my-sst-invoice/) | [my-sst-invoice](https://github.com/peterkuo/my-sst-invoice) |
+| [MY Mortgage DSR & Limit (Malaysia)](https://peterkuo.github.io/my-dsr-loan/) | [my-dsr-loan](https://github.com/peterkuo/my-dsr-loan) |
+| [IE PAYE, USC & PRSI Calc](https://peterkuo.github.io/ie-paye-usc/) | [ie-paye-usc](https://github.com/peterkuo/ie-paye-usc) |
+| [PH 13th Month & Separation (Philippines)](https://peterkuo.github.io/ph-13th-separation/) | [ph-13th-separation](https://github.com/peterkuo/ph-13th-separation) |
+| [PH BIR 8% vs Graduated Tax](https://peterkuo.github.io/ph-bir-8pct/) | [ph-bir-8pct](https://github.com/peterkuo/ph-bir-8pct) |
+| [PH Property CGT & DST](https://peterkuo.github.io/ph-cgt-dst/) | [ph-cgt-dst](https://github.com/peterkuo/ph-cgt-dst) |
+| [PH Overtime & Holiday Pay (Philippines)](https://peterkuo.github.io/ph-ot-nightdiff/) | [ph-ot-nightdiff](https://github.com/peterkuo/ph-ot-nightdiff) |
+| [PH Pag-IBIG Loan & MP2 (Philippines)](https://peterkuo.github.io/ph-pagibig-loan/) | [ph-pagibig-loan](https://github.com/peterkuo/ph-pagibig-loan) |
+| [PH Parcel Vol Weight & Pouch Calc (Philippines)](https://peterkuo.github.io/ph-post-size/) | [ph-post-size](https://github.com/peterkuo/ph-post-size) |
+| [PH TRAIN Net Salary Calc (Philippines)](https://peterkuo.github.io/ph-train-net/) | [ph-train-net](https://github.com/peterkuo/ph-train-net) |
+| [An Post Size & Rate Calc (Ireland)](https://peterkuo.github.io/ie-anpost-size/) | [ie-anpost-size](https://github.com/peterkuo/ie-anpost-size) |
+| [IE CGT 33% vs ETF Exit Tax](https://peterkuo.github.io/ie-cgt-exit/) | [ie-cgt-exit](https://github.com/peterkuo/ie-cgt-exit) |
+| [IE RTB Rent & Notice Calc (Ireland)](https://peterkuo.github.io/ie-rtb-rent/) | [ie-rtb-rent](https://github.com/peterkuo/ie-rtb-rent) |
+| [Sweden ISK Tax Calculator](https://peterkuo.github.io/se-isk-skatt/) | [se-isk-skatt](https://github.com/peterkuo/se-isk-skatt) |
+| [Sweden Vacation & 12% Pay](https://peterkuo.github.io/se-semester-pay/) | [se-semester-pay](https://github.com/peterkuo/se-semester-pay) |
+| [SE LAS Notice & Lease Date (Sweden)](https://peterkuo.github.io/se-uppsagning/) | [se-uppsagning](https://github.com/peterkuo/se-uppsagning) |
+| [Norway Wealth Tax (Formuesskatt)](https://peterkuo.github.io/no-formuesskatt/) | [no-formuesskatt](https://github.com/peterkuo/no-formuesskatt) |
+| [NO Notice Period & Deposit (Norway)](https://peterkuo.github.io/no-oppsigelse/) | [no-oppsigelse](https://github.com/peterkuo/no-oppsigelse) |
+| [Posten NO Size & Rate (Norway)](https://peterkuo.github.io/no-posten-size/) | [no-posten-size](https://github.com/peterkuo/no-posten-size) |
+| [NO Net Salary & Trinnskatt (Norway)](https://peterkuo.github.io/no-skatt-netto/) | [no-skatt-netto](https://github.com/peterkuo/no-skatt-netto) |
+| [NO Sykepenger & 6G Cap](https://peterkuo.github.io/no-sykepenger/) | [no-sykepenger](https://github.com/peterkuo/no-sykepenger) |
+| [PL IKE vs IKZE Tax Calc (Poland)](https://peterkuo.github.io/pl-ikze-ike/) | [pl-ikze-ike](https://github.com/peterkuo/pl-ikze-ike) |
+| [InPost Paczkomat Size Calc (PL)](https://peterkuo.github.io/pl-inpost-size/) | [pl-inpost-size](https://github.com/peterkuo/pl-inpost-size) |
+| [PL VAT 23% & MPP (Poland)](https://peterkuo.github.io/pl-vat-split/) | [pl-vat-split](https://github.com/peterkuo/pl-vat-split) |
+| [PL Sick Leave L4 Pay Calc (Poland)](https://peterkuo.github.io/pl-l4-chorobowe/) | [pl-l4-chorobowe](https://github.com/peterkuo/pl-l4-chorobowe) |
+| [PL Notice & Ekwiwalent (Poland)](https://peterkuo.github.io/pl-wypowiedzenie/) | [pl-wypowiedzenie](https://github.com/peterkuo/pl-wypowiedzenie) |
+| [Austria Familienbonus Plus](https://peterkuo.github.io/at-familienbonus/) | [at-familienbonus](https://github.com/peterkuo/at-familienbonus) |
+| [AT Rent Kaution & MRG (Austria)](https://peterkuo.github.io/at-miet-kaution/) | [at-miet-kaution](https://github.com/peterkuo/at-miet-kaution) |
+| [PL B2B ZUS Relief Ladder (Poland)](https://peterkuo.github.io/pl-zus-ulga/) | [pl-zus-ulga](https://github.com/peterkuo/pl-zus-ulga) |
+| [bpost Size & Postage (BE)](https://peterkuo.github.io/be-bpost-size/) | [be-bpost-size](https://github.com/peterkuo/be-bpost-size) |
+| [BE Rent Indexation (Belgium)](https://peterkuo.github.io/be-huur-index/) | [be-huur-index](https://github.com/peterkuo/be-huur-index) |
+| [BE Freelancer BTW & RSZ (Belgium)](https://peterkuo.github.io/be-btw-freelance/) | [be-btw-freelance](https://github.com/peterkuo/be-btw-freelance) |
+| [Sweden Sick Pay & VAB](https://peterkuo.github.io/se-vab-sjuklon/) | [se-vab-sjuklon](https://github.com/peterkuo/se-vab-sjuklon) |
+| [PT Rent Update & Tax (Portugal)](https://peterkuo.github.io/pt-arrendamento/) | [pt-arrendamento](https://github.com/peterkuo/pt-arrendamento) |
+| [CTT Portugal Size & Rate (PT)](https://peterkuo.github.io/pt-ctt-size/) | [pt-ctt-size](https://github.com/peterkuo/pt-ctt-size) |
+| [PT 14-Month Net & IRS (Portugal)](https://peterkuo.github.io/pt-irs-netto/) | [pt-irs-netto](https://github.com/peterkuo/pt-irs-netto) |
+| [PT IMI Property Tax Calc (Portugal)](https://peterkuo.github.io/pt-imi-calc/) | [pt-imi-calc](https://github.com/peterkuo/pt-imi-calc) |
+| [PT Recibos Verdes Calc (Portugal)](https://peterkuo.github.io/pt-recibos-verdes/) | [pt-recibos-verdes](https://github.com/peterkuo/pt-recibos-verdes) |
+| [DK Deed Duty & Property Tax](https://peterkuo.github.io/dk-bolig-skat/) | [dk-bolig-skat](https://github.com/peterkuo/dk-bolig-skat) |
+| [DK Feriepenge Calculator (Denmark)](https://peterkuo.github.io/dk-feriepenge/) | [dk-feriepenge](https://github.com/peterkuo/dk-feriepenge) |
+| [DK Expat Tax 32.84% (Denmark)](https://peterkuo.github.io/dk-forskerordning/) | [dk-forskerordning](https://github.com/peterkuo/dk-forskerordning) |
+| [DK Rent Depositum Check (Denmark)](https://peterkuo.github.io/dk-leje-depositum/) | [dk-leje-depositum](https://github.com/peterkuo/dk-leje-depositum) |
+| [DK Job & Rent Notice (Denmark)](https://peterkuo.github.io/dk-opsigelse/) | [dk-opsigelse](https://github.com/peterkuo/dk-opsigelse) |
+| [MX Finiquito & Liquidación (Mexico)](https://peterkuo.github.io/mx-finiquito/) | [mx-finiquito](https://github.com/peterkuo/mx-finiquito) |
+| [MX RESICO 1–2.5% vs PFAE (Mexico)](https://peterkuo.github.io/mx-resico-tax/) | [mx-resico-tax](https://github.com/peterkuo/mx-resico-tax) |
+| [PT Property Mais-Valias (Portugal)](https://peterkuo.github.io/pt-mais-valias/) | [pt-mais-valias](https://github.com/peterkuo/pt-mais-valias) |
+| [MX Parcel Vol Weight Calc (Mexico)](https://peterkuo.github.io/mx-envio-vol/) | [mx-envio-vol](https://github.com/peterkuo/mx-envio-vol) |
+| [MX Infonavit & Mortgage](https://peterkuo.github.io/mx-infonavit-pts/) | [mx-infonavit-pts](https://github.com/peterkuo/mx-infonavit-pts) |
+| [MX PTU Profit Sharing (Mexico)](https://peterkuo.github.io/mx-ptu-calc/) | [mx-ptu-calc](https://github.com/peterkuo/mx-ptu-calc) |
+| [Dubai Rent & Ejari Costs (UAE)](https://peterkuo.github.io/ae-ejari-chiller/) | [ae-ejari-chiller](https://github.com/peterkuo/ae-ejari-chiller) |
+| [Emirates Post Size & Rate (UAE)](https://peterkuo.github.io/ae-epg-size/) | [ae-epg-size](https://github.com/peterkuo/ae-epg-size) |
+| [UAE Golden Visa Checker (UAE)](https://peterkuo.github.io/ae-golden-visa/) | [ae-golden-visa](https://github.com/peterkuo/ae-golden-visa) |
+| [UAE Salary Split & ILOE (UAE)](https://peterkuo.github.io/ae-iloe-salary/) | [ae-iloe-salary](https://github.com/peterkuo/ae-iloe-salary) |
+| [UAE Overtime & Leave Pay (UAE)](https://peterkuo.github.io/ae-ot-leave/) | [ae-ot-leave](https://github.com/peterkuo/ae-ot-leave) |
+| [Dubai RERA Rent Cap Calc (UAE)](https://peterkuo.github.io/ae-rera-rent/) | [ae-rera-rent](https://github.com/peterkuo/ae-rera-rent) |
+| [Mexico UMA & Minimum Wage Converter](https://peterkuo.github.io/mx-uma-convert/) | [mx-uma-convert](https://github.com/peterkuo/mx-uma-convert) |
+| [Saudi Ejar Rent & Fees (SA)](https://peterkuo.github.io/sa-ejar-rent/) | [sa-ejar-rent](https://github.com/peterkuo/sa-ejar-rent) |
+| [Saudi EOSB Gratuity Calc (Saudi Arabia)](https://peterkuo.github.io/sa-eosb-calc/) | [sa-eosb-calc](https://github.com/peterkuo/sa-eosb-calc) |
+| [Saudi GOSI & Salary Split (KSA)](https://peterkuo.github.io/sa-gosi-salary/) | [sa-gosi-salary](https://github.com/peterkuo/sa-gosi-salary) |
+| [Saudi Hijri & Gregorian](https://peterkuo.github.io/sa-hijri-date/) | [sa-hijri-date](https://github.com/peterkuo/sa-hijri-date) |
+| [Saudi OT 150% & Leave Pay (SA)](https://peterkuo.github.io/sa-ot-leave/) | [sa-ot-leave](https://github.com/peterkuo/sa-ot-leave) |
+| [Saudi Zakat vs CIT & WHT](https://peterkuo.github.io/sa-zakat-cit/) | [sa-zakat-cit](https://github.com/peterkuo/sa-zakat-cit) |
 
 ## Development
 
