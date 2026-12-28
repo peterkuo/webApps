@@ -657,3 +657,31 @@ test('Typing Studio classroom links preserve the selected language and explain o
   assert.match(file('about/cards/typing-studio.svg'), /F and J/);
   assert.equal(file('index.html').split('href="https://peterkuo.github.io/typing-studio/"').length, 2);
 });
+
+test('editorial guides survive directory regeneration with their screenshots and canonical URLs', async () => {
+  const { editorialGuides, writeTraditionalGuide } = await import('./build-showcase.mjs');
+  const { mkdtempSync, copyFileSync, unlinkSync, rmdirSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const dir = mkdtempSync(join(tmpdir(), 'guide-'));
+  const file = join(dir, 'index.html');
+  try {
+    for (const slug of editorialGuides) {
+      const folder = 'about/zh-tw/' + slug + '/';
+      copyFileSync(folder + 'index.html', file);
+      const page = readFileSync(file, 'utf8');
+      writeTraditionalGuide({ slug }, [], dir);
+      assert.equal(readFileSync(file, 'utf8'), page);
+      assert.ok(page.includes('rel="canonical" href="https://peterkuo.github.io/webApps/' + folder + '"'));
+      assert.ok(page.includes('href="https://peterkuo.github.io/' + slug + '/'));
+      assert.doesNotMatch(page, /下一份範本|五款範本|file:\/\/|localhost|data:image\/png;base64/);
+      for (const name of ['desktop.png', 'mobile.png']) {
+        assert.ok(page.includes('src="' + name + '"'));
+        assert.equal(readFileSync(folder + name).toString('ascii', 1, 4), 'PNG');
+      }
+    }
+  } finally {
+    if (existsSync(file)) unlinkSync(file);
+    rmdirSync(dir);
+  }
+});

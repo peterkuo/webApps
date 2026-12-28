@@ -1,5 +1,9 @@
 # webApps 接手紀錄
 
+## 第三階段 R1 八款繁中 About
+
+A01–A08 的正式原稿為 about/zh-tw/ 各自的 index.html，旁置 desktop.png、mobile.png。tools/build-showcase.mjs 的 editorialGuides 保護專稿，遺失時停止，勿用通用文案覆寫。示範版本對應操作證據，產品純升版不改寫。VAT 案例依 v001 程式與 Revenue 2026 表，制度改動需重核。大字對話板 v040、跑馬燈 v020 已更新畫面。Edge 1366、360 寬度試玩、圖片放大及站內連結通過。英文和其他產品不變。
+
 ## 2026-12-29　公關憲法 R1 與研發交接
 
 核定[十三章六十七條](PR-CONSTITUTION.md)，共用規範 R232 r1。八款設計基準存於共用規範庫 docs/pr-samples。由研發記錄可公開的產品故事，公關依正式交付 SHA 接件。這次只建立規範與交接，不改任何正式 About 或個別 App。

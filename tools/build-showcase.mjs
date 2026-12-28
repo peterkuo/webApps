@@ -836,6 +836,23 @@ function buildSitemapXml(allApps) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`;
 }
 
+// These published documents own their copy, dated evidence and interactive examples.
+export const editorialGuides = new Set([
+  'emboss-label', 'checkers', 'ie-vat-split', 'typing-studio', 'simple-stopwatch', 'big-text-board', 'scrolling-text', 'pdf-forge'
+]);
+
+export function writeTraditionalGuide(app, apps, zhDir) {
+  const file = path.join(zhDir, 'index.html');
+  if (editorialGuides.has(app.slug)) {
+    const page = readFileSync(file, 'utf8');
+    if (!page.includes('<meta name="editorial-guide" content="' + app.slug + '">')) {
+      throw new Error('Missing editorial guide: ' + app.slug);
+    }
+    return;
+  }
+  writeFileSync(file, buildAppPage(app, 'zh-TW', apps), 'utf8');
+}
+
 export function buildShowcase() {
   const { apps, directoryGroups } = loadDirectoryData();
   const aboutDir = path.join(ROOT, 'about');
@@ -862,7 +879,7 @@ export function buildShowcase() {
     mkdirSync(enDir, { recursive: true });
     mkdirSync(zhDir, { recursive: true });
     writeFileSync(path.join(enDir, 'index.html'), buildAppPage(app, 'en', apps), 'utf8');
-    writeFileSync(path.join(zhDir, 'index.html'), buildAppPage(app, 'zh-TW', apps), 'utf8');
+    writeTraditionalGuide(app, apps, zhDir);
   }
 
   writeFileSync(path.join(ROOT, 'sitemap.xml'), buildSitemapXml(apps), 'utf8');
