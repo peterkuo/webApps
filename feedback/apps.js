@@ -4879,5 +4879,53 @@ window.FEEDBACK_APPS = [
     "zh-CN": "越南离职补偿与失业金",
     "ja": "ベトナム退職金・失業保険計算",
     "ko": "베트남 퇴직금·실업급여 계산기"
+  },
+  {
+    "slug": "vn-pit-refund",
+    "en": "Vietnam Annual PIT Settlement",
+    "zh-TW": "越南年度個稅結算退補稅",
+    "zh-CN": "越南年度个税结算退补税",
+    "ja": "ベトナム個人所得税 年末精算",
+    "ko": "베트남 연간 개인소득세 정산"
+  },
+  {
+    "slug": "vn-post-size",
+    "en": "VN Post Volumetric Weight (Vietnam)",
+    "zh-TW": "越南國內快遞體積重試算",
+    "zh-CN": "越南国内快递体积重试算",
+    "ja": "ベトナム宅配・容積重量計算",
+    "ko": "베트남 택배 부피무게 계산기"
+  },
+  {
+    "slug": "vn-property-fee",
+    "en": "VN Property Transfer Fees",
+    "zh-TW": "越南買房登記與轉讓稅費",
+    "zh-CN": "越南买房登记与转让税费",
+    "ja": "ベトナム不動産登記・譲渡税計算",
+    "ko": "베트남 부동산 등기·양도세 계산기"
+  },
+  {
+    "slug": "vn-tet-bonus",
+    "en": "VN 13th Month & Tet Bonus",
+    "zh-TW": "越南 13 薪與年終獎金稅負",
+    "zh-CN": "越南 13 薪与年终奖金税负",
+    "ja": "ベトナム賞与・13ヶ月目給与税計算",
+    "ko": "베트남 설 보너스·13월 급여 세금"
+  },
+  {
+    "slug": "vn-trc-183day",
+    "en": "VN 183-Day Tax & TRC Check",
+    "zh-TW": "越南 183 天稅務居民與 TRC",
+    "zh-CN": "越南 183 天税务居民与 TRC",
+    "ja": "ベトナム183日税務居住・TRC確認",
+    "ko": "베트남 183일 세무거주·TRC 확인"
+  },
+  {
+    "slug": "vn-vat-invoice",
+    "en": "VN VAT & Household Tax (Vietnam)",
+    "zh-TW": "越南 VAT 8%·10% 與個體戶稅",
+    "zh-CN": "越南 VAT 8%·10% 与个体户税",
+    "ja": "ベトナムVAT 8%·10%・個人事業税計算",
+    "ko": "베트남 VAT 8%·10%·개인사업자 세금"
   }
 ];
