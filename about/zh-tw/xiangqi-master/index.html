@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>象棋大師｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="把 3000+ ELO 特級大師象棋引擎塞進一個離線檔案——搭飛機也能跟人類天花板對弈！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="象棋大師, Pikafish 網頁版, 3000 ELO 象棋 AI, 離線 NNUE 象棋引擎, TaiOne">
+  <title>象棋大師｜TaiOne</title>
+  <meta name="description" content="內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/xiangqi-master/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/xiangqi-master/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/xiangqi-master/">
@@ -14,112 +13,184 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/xiangqi-master/">
-  <meta property="og:title" content="象棋大師｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="把 3000+ ELO 特級大師象棋引擎塞進一個離線檔案——搭飛機也能跟人類天花板對弈！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="象棋大師｜TaiOne">
+  <meta property="og:description" content="內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="象棋大師｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="把 3000+ ELO 特級大師象棋引擎塞進一個離線檔案——搭飛機也能跟人類天花板對弈！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="象棋大師｜TaiOne">
+  <meta name="twitter:description" content="內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"象棋大師","url":"https://peterkuo.github.io/xiangqi-master/","applicationCategory":"GameApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"把 3000+ ELO 特級大師象棋引擎塞進一個離線檔案——搭飛機也能跟人類天花板對弈！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"第 6 級特級大師需要連網或靠雲端伺服器算棋嗎？","acceptedAnswer":{"@type":"Answer","text":"完全不需要！整個 KuihuaFish WASM 引擎與神經網路都在你的裝置本地背景運算，開飛航模式一樣全速運作。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。象棋大師 完全免費、零廣告、免註冊帳號，原始碼採 GPL-3.0 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"象棋大師","url":"https://peterkuo.github.io/xiangqi-master/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。","image":"https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg"}</script>
+  <meta name="editorial-guide" content="xiangqi-master">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#8b2c20;--pale:#faf1ec;--line:#e7d7ce;--muted:#5e4f49;font-variant-numeric:tabular-nums}
+    a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--green);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#2c353a;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--green);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--green)}.cta{display:inline-block;background:var(--green);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;text-align:center;min-width:0}
+    .stage button,.gallery button,dialog button{padding:7px 13px;border:1px solid #cbb7ad;border-radius:7px;background:white;font-size:15px;color:#2c1f1b;font-weight:600;min-height:38px}
+    .stage button:hover{box-shadow:0 0 0 2px var(--green)}
+    .xq-board{max-width:280px;margin:0 auto 10px;background:#f2d8a7;border:2px solid #7d4e24;border-radius:8px;padding:10px}
+    .xq-board svg{display:block;width:100%;height:auto}
+    .stage .row{justify-content:center;gap:8px}.stage output{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--green);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#364954}
+    .note{background:var(--pale);border-left:3px solid var(--green);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .wide{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px}.wide p{font-size:16px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery,.wide{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/xiangqi-master/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">殺法體驗</a>
+    <a href="#tactics">實戰策略</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#editions">三版差異</a>
+    <a href="#details">引擎與授權</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">棋類與對決 · Face human-ceiling grandmaster strength in Chinese Chess, with god-tier win-rate analysis on every move. · GPL-3.0</p>
+        <div class="eyebrow">棋類特級大師　·　示範版本 v008</div>
         <h1>象棋大師</h1>
-        <p class="lead">把 3000+ ELO 特級大師象棋引擎塞進一個離線檔案——搭飛機也能跟人類天花板對弈！</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/xiangqi-master/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/xiangqi-master/offline.html" download="xiangqi-master.html">⬇ 下載離線單檔 HTML</a>
+        <p>想在瀏覽器裡直接對戰 NNUE 神經網路象棋引擎，或把剛下完的殘局交給 MultiPV 拆解每一手勝率？象棋大師內建 KuihuaFish（Pikafish 改良版）WebAssembly 引擎，不需安裝軟體就能離線分析。</p>
+        <a class="cta" href="https://peterkuo.github.io/xiangqi-master/?lang=zh-TW">開啟象棋大師 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>GPL-3.0 開源・無廣告・可離線使用</small>
+      </div>
+      <div class="stage" aria-label="象棋馬後炮殺法體驗">
+        <div class="xq-board">
+          <svg id="xqSvg" viewBox="0 0 220 180" aria-label="馬後炮殘局局部示意"></svg>
         </div>
+        <div class="row">
+          <button id="xqPlay" type="button">走「炮五平五（馬後炮）」</button>
+          <button id="xqReset" type="button">重來</button>
+        </div>
+        <output id="xqTip">黑將在 5 路底線被紅馬鎖住九宮中路。點上方按鈕看紅炮借紅馬當炮架完成「馬後炮」絕殺！</output>
       </div>
-      <div class="preview">
-        <img src="../../cards/xiangqi-master.svg" width="1200" height="630" alt="象棋大師 — 直面人類天花板等級的終極棋力，每一步都有神級勝率復盤。">
-      </div>
-    </div>
+    </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：想用頂尖 NNUE 象棋引擎覆盤，通常得在電腦折騰安裝軟體或依賴雲端伺服器</p><p class="vs-new">TaiOne 解法：直接在瀏覽器透過 WebAssembly 本地執行 KuihuaFish（衍生自 Pikafish）＋ NNUE 神經網路，免裝免伺服器</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：手機上很難看懂多分支變化與真實勝率評估</p><p class="vs-new">TaiOne 解法：原生支援 MultiPV 多路箭頭、校準 WDL 勝率百分比與單子精算分析</p></div>
+    <section id="tactics">
+      <h2>新手也能看懂的象棋核心策略</h2>
+      <p>中國象棋在 9×10 交叉點對弈，楚河漢界隔開雙方，將／帥與士守在九宮，目標是將死對手主帥（且雙方將帥不可在無子隔開的同一直線照面）。對戰 AI 或覆盤時，最常遇到的三個核心概念：</p>
+      <ol class="steps">
+        <li><strong>中炮搶先與屏風馬</strong><span>開局「炮二平五」直瞄中兵搶佔中路；後手常以雙馬護中卒的「屏風馬」穩健反擊。象棋大師內建名局打譜，可一步步拆解開局定式。</span></li>
+        <li><strong>馬後炮與雙車錯</strong><span>炮必須隔一子才能吃子（稱為「炮架」）。讓馬卡在黑將前兩格同時封住左右逃路，再用炮隔馬將軍，就是經典「馬後炮」。</span></li>
+        <li><strong>單子精算與勝率檢視</strong><span>開啟「◎ 評估」後，引擎會以漸進式 MultiPV 標出前幾名推薦著法與 WDL 勝率；點選棋盤上任一己方棋子，還能只針對該子跑 <code>searchmoves</code> 精算。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>沿用清爽原木棋盤，桌機左側滿版棋盤配右側棋譜與控制列，手機單手即可點選走棋與開啟評估條。支援殘局擺設、拍照輔助轉 FEN、PGN/FEN 匯出入與乾淨殘局圖分享。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="象棋大師 v008 電腦畫面：原木 9×10 棋盤、MultiPV 評估箭頭與勝率條"></button>
+          <figcaption>電腦 · 原木棋盤與即時 MultiPV 評估</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="象棋大師 v008 手機直式畫面：滿寬棋盤與底部五鍵操作列"></button>
+          <figcaption>手機 · 滿寬棋盤與單手操作列</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="editions">
+      <h2>象棋三兄弟怎麼選？</h2>
+      <div class="wide">
+        <div>
+          <h3>象棋大師（本頁 · GPL-3.0）</h3>
+          <p>Lv.1–Lv.5 階梯陪練，Lv.6 解鎖 KuihuaFish WASM + CC0 NNUE 全力模式，適合想深度拆譜、考驗殘局與對戰高強度 AI 的棋友。</p>
+        </div>
+        <div>
+          <h3>輕量版與妙手大師</h3>
+          <p>只需秒開輕量對弈或 MIT 授權，選<a href="https://peterkuo.github.io/xiangqi/?lang=zh-TW">象棋（輕量版）↗</a>；想體驗刻意找棄子奇招與多步虛影的趣味玩法，看<a href="https://peterkuo.github.io/xiangqi-brilliant/?lang=zh-TW">象棋妙手大師 ↗</a>。</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>L1–L5 統一階梯＋L6 全火力特級大師（對標人類天花板 3000+ ELO）</p></div>
-          <div class="card"><h3>02</h3><p>完整保留名局打譜、自由擺殘局、PGN/FEN 與教科書盤面圖片分享</p></div>
-          <div class="card"><h3>03</h3><p>100% 離線執行，Ctrl+S 可存成約 7.2 MB 可攜式單檔 HTML（GPL-3.0 開源）</p></div>
-        </div>
-      </div>
+    <section id="details">
+      <h2>引擎技術、授權與使用限制</h2>
+      <p>本頁示範互動僅為輕量局部殘局，不載入大型引擎。正式版採單執行緒 WASM + SIMD，不需瀏覽器 <code>SharedArrayBuffer</code> 或 COOP/COEP 標頭，在手機、桌機與單檔離線 HTML（約 7.2 MB，內嵌壓縮權重）皆可獨立運行。</p>
+      <p class="note">實際搜尋深度與棋力取決於裝置 CPU 效能、WASM SIMD 支援與分配思考時間。因內嵌 Pikafish 衍生引擎 KuihuaFish，本專案採 <strong>GNU GPL-3.0-or-later</strong> 授權（內建 NNUE 網路為 CC0 公眾領域），與 TaiOne 其他 MIT 專案不同。</p>
+      <a class="cta" href="https://peterkuo.github.io/xiangqi-master/?lang=zh-TW">開啟象棋大師 ↗</a>
+      <a href="https://peterkuo.github.io/xiangqi-master/offline.html" download>下載離線版</a>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>進階棋友離線深度覆盤與殘局攻防分析</li>
-          <li>隨時在手機／平板挑戰世界頂尖 AI 棋力</li>
-          <li>搭配名局打譜即時觀察每一步的 NNUE 勝率變化</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>第 6 級特級大師需要連網或靠雲端伺服器算棋嗎？</summary><p>完全不需要！整個 KuihuaFish WASM 引擎與神經網路都在你的裝置本地背景運算，開飛航模式一樣全速運作。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。象棋大師 完全免費、零廣告、免註冊帳號，原始碼採 GPL-3.0 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/xiangqi/"><strong>象棋</strong><span>六級棋力陪你從入門練到高手，還能擺殘局、翻名譜跟親友對弈。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/chess/"><strong>西洋棋</strong><span>六級棋力陪練配百局經典名譜，擺殘局、看勝率或約戰好友都順手。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/chess-master/"><strong>西洋棋大師</strong><span>對標世界頂尖特級大師棋力，每手都給你神級走法剖析與深度復盤。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/othello/"><strong>黑白棋</strong><span>一子逆轉滿盤黑白，六級陪練、尾盤算透提示與名局打譜一次滿足。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/xiangqi/?lang=zh-TW">象棋（MIT 輕量版）↗</a>
+        <a href="https://peterkuo.github.io/xiangqi-brilliant/?lang=zh-TW">象棋妙手大師 ↗</a>
+        <a href="https://peterkuo.github.io/chess-master/?lang=zh-TW">西洋棋大師 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/xiangqi-master">GitHub (GPL-3.0) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../xiangqi-master/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/xiangqi-master">原始碼 · GPL-3.0 ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const q=id=>document.getElementById(id);
+const NS='http://www.w3.org/2000/svg';
+let mated=false;
+function el(t,a){const n=document.createElementNS(NS,t);for(const [k,v] of Object.entries(a||{}))n.setAttribute(k,v);return n}
+function draw(){
+  const svg=q('xqSvg'); svg.textContent='';
+  // 5 cols (files 3..7), 4 rows (ranks 0..3) showing Black palace
+  const xs=[30,70,110,150,190], ys=[26,68,110,152];
+  for(const y of ys) svg.appendChild(el('line',{x1:30,y1:y,x2:190,y2:y,stroke:'#7d4e24','stroke-width':1.5}));
+  for(const x of xs) svg.appendChild(el('line',{x1:x,y1:26,x2:x,y2:152,stroke:'#7d4e24','stroke-width':1.5}));
+  svg.appendChild(el('line',{x1:70,y1:26,x2:150,y2:110,stroke:'#7d4e24','stroke-width':1.2,'stroke-dasharray':'4 3'}));
+  svg.appendChild(el('line',{x1:150,y1:26,x2:70,y2:110,stroke:'#7d4e24','stroke-width':1.2,'stroke-dasharray':'4 3'}));
+  const piece=(cx,cy,txt,red)=>{
+    svg.appendChild(el('circle',{cx,cy,r:16,fill:'#fdf7ea',stroke:red?'#a9281d':'#222629','stroke-width':2.2}));
+    const tx=el('text',{x:cx,y:cy+6,'text-anchor':'middle','font-size':16,'font-weight':700,fill:red?'#a9281d':'#222629'});
+    tx.textContent=txt; svg.appendChild(tx);
+  };
+  piece(110,26,'將',false);
+  piece(70,26,'士',false);
+  piece(110,110,'馬',true);
+  if(mated){
+    svg.appendChild(el('line',{x1:150,y1:152,x2:110,y2:152,stroke:'#0b7a5c','stroke-width':3,'stroke-dasharray':'4 3'}));
+    piece(110,152,'炮',true);
+  }else{
+    piece(150,152,'炮',true);
+  }
+}
+q('xqPlay').onclick=()=>{mated=true;draw();q('xqTip').textContent='絕殺！紅炮隔著紅馬將軍，黑將不能吃馬、左右又被紅馬與黑士封死，這就是經典「馬後炮」。'};
+q('xqReset').onclick=()=>{mated=false;draw();q('xqTip').textContent='黑將在 5 路底線被紅馬鎖住九宮中路。點上方按鈕看紅炮借紅馬當炮架完成「馬後炮」絕殺！'};
+draw();
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>

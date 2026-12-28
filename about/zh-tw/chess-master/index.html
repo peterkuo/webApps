@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>西洋棋大師｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="內建 3400+ ELO Stockfish 19 Lite NNUE 引擎——免伺服器、手機斷網也能跑的西洋棋大師！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="西洋棋大師, Stockfish 19 網頁版, 3400 ELO 離線西洋棋, WASM NNUE 西洋棋, TaiOne">
+  <title>西洋棋大師｜TaiOne</title>
+  <meta name="description" content="內建 Stockfish 19 Lite NNUE WebAssembly 引擎的離線西洋棋大師版：六級棋力、MultiPV 與 WDL 勝率分析、100 局驗證名局與殘局擺設，GPL-3.0 授權。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/chess-master/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/chess-master/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/chess-master/">
@@ -14,112 +13,172 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/chess-master/">
-  <meta property="og:title" content="西洋棋大師｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="內建 3400+ ELO Stockfish 19 Lite NNUE 引擎——免伺服器、手機斷網也能跑的西洋棋大師！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="西洋棋大師｜TaiOne">
+  <meta property="og:description" content="內建 Stockfish 19 Lite NNUE WebAssembly 引擎的離線西洋棋大師版：六級棋力、MultiPV 與 WDL 勝率分析、100 局驗證名局與殘局擺設，GPL-3.0 授權。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/chess-master.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="西洋棋大師｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="內建 3400+ ELO Stockfish 19 Lite NNUE 引擎——免伺服器、手機斷網也能跑的西洋棋大師！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="西洋棋大師｜TaiOne">
+  <meta name="twitter:description" content="內建 Stockfish 19 Lite NNUE WebAssembly 引擎的離線西洋棋大師版：六級棋力、MultiPV 與 WDL 勝率分析、100 局驗證名局與殘局擺設，GPL-3.0 授權。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/chess-master.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"西洋棋大師","url":"https://peterkuo.github.io/chess-master/","applicationCategory":"GameApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"內建 3400+ ELO Stockfish 19 Lite NNUE 引擎——免伺服器、手機斷網也能跑的西洋棋大師！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/chess-master.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"iPhone 或 Android 手機真的能離線跑 Stockfish 19 嗎？","acceptedAnswer":{"@type":"Answer","text":"真的可以！它採用不需 SharedArrayBuffer 的單執行緒 WASM 技術，在手機、平板與電腦都能 100% 離線順跑。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。西洋棋大師 完全免費、零廣告、免註冊帳號，原始碼採 GPL-3.0 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"西洋棋大師","url":"https://peterkuo.github.io/chess-master/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"內建 Stockfish 19 Lite NNUE WebAssembly 引擎的離線西洋棋大師版：六級棋力、MultiPV 與 WDL 勝率分析、100 局驗證名局與殘局擺設，GPL-3.0 授權。","image":"https://peterkuo.github.io/webApps/about/cards/chess-master.svg"}</script>
+  <meta name="editorial-guide" content="chess-master">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#2c4d3e;--pale:#eef4f1;--line:#d8e3dd;--muted:#52635c;font-variant-numeric:tabular-nums}
+    a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--green);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#243a47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--green);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--green)}.cta{display:inline-block;background:var(--green);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;text-align:center;min-width:0}
+    .stage button,.gallery button,dialog button{padding:7px 13px;border:1px solid #b6c7be;border-radius:7px;background:white;font-size:15px;color:#172e25;font-weight:600;min-height:38px}
+    .stage button:hover{box-shadow:0 0 0 2px var(--green)}
+    .ch-grid{display:grid;grid-template-columns:repeat(4,1fr);max-width:240px;margin:0 auto 12px;border:2px solid #2c4d3e;border-radius:6px;overflow:hidden}
+    .sq{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:30px;line-height:1;user-select:none;border:0;padding:0;min-height:0;border-radius:0}
+    .sq.l{background:#efe8d5}.sq.d{background:#5c7f6c}.sq.hi{box-shadow:inset 0 0 0 3px #f2b84b}
+    .stage .row{justify-content:center;gap:8px}.stage output{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--green);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#364954}
+    .note{background:var(--pale);border-left:3px solid var(--green);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .wide{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px}.wide p{font-size:16px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery,.wide{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/chess-master/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">底線將殺體驗</a>
+    <a href="#tactics">實戰策略</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#editions">三版差異</a>
+    <a href="#details">引擎與授權</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">棋類與對決 · Challenge world-class grandmaster strength in Chess, with deep tactical evaluations on every single move. · GPL-3.0</p>
+        <div class="eyebrow">棋類特級大師　·　示範版本 v007</div>
         <h1>西洋棋大師</h1>
-        <p class="lead">內建 3400+ ELO Stockfish 19 Lite NNUE 引擎——免伺服器、手機斷網也能跑的西洋棋大師！</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/chess-master/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/chess-master/offline.html" download="chess-master.html">⬇ 下載離線單檔 HTML</a>
+        <p>打開瀏覽器就能和 Stockfish 19 Lite NNUE 下棋、拆譜或打 100 局歷史名局。支援三檔 MultiPV 勝率分析、單子精算與殘局擺設，不必註冊帳號也能離線復盤。</p>
+        <a class="cta" href="https://peterkuo.github.io/chess-master/?lang=zh-TW">開啟西洋棋大師 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>GPL-3.0 開源・無廣告・可離線使用</small>
+      </div>
+      <div class="stage" aria-label="西洋棋底線將殺示意">
+        <div class="ch-grid" id="chGrid" aria-label="4×4 局部底線將殺棋盤（e–h 路，5–8 列）"></div>
+        <div class="row">
+          <button id="chMove" type="button">走「Re8# 底線將殺」</button>
+          <button id="chReset" type="button">重來</button>
         </div>
+        <output id="chTip">黑王（♚）躲在底線被自家三隻小兵（♟）關住。點上方按鈕看白車（♖）沿開放 e 路直衝底線將死！</output>
       </div>
-      <div class="preview">
-        <img src="../../cards/chess-master.svg" width="1200" height="630" alt="西洋棋大師 — 對標世界頂尖特級大師棋力，每手都給你神級走法剖析與深度復盤。">
-      </div>
-    </div>
+    </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：雲端 Stockfish 分析往往要付費訂閱，一斷網就不能覆盤</p><p class="vs-new">TaiOne 解法：單執行緒 Stockfish 19 Lite WASM + NNUE 直接在瀏覽器背景運算，免伺服器、手機平板皆順暢</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：想看多分支深度評估與真實勝率卻被複雜介面勸退</p><p class="vs-new">TaiOne 解法：提供快速／深度／全力三檔 MultiPV 漸進評估與 WDL 勝率百分比</p></div>
+    <section id="tactics">
+      <h2>從入門到拆譜的三個實戰策略</h2>
+      <p>西洋棋在 8×8 黑白格對弈、白方先手，包含王車易位、吃過路兵與底線升變等規則。用西洋棋大師練棋時，最實用的三個切入點：</p>
+      <ol class="steps">
+        <li><strong>搶佔中心與出子</strong><span>開局用中心兵（e4/d4）與馬、象控制中央四格，儘早王車易位保護國王，避免在開局階段反覆動同一枚子。</span></li>
+        <li><strong>開放直線與底線弱點</strong><span>像上方示範的「底線將殺」，當對手王前小兵還沒開出逃生格（Luft）時，搶下開放直線就能一舉將死。</span></li>
+        <li><strong>100 局名局打譜＋接手實戰</strong><span>內建 100 局經引擎驗證的經典對局與殺法，可開猜棋模式測驗直覺，或在任一局面點「從此接手」改和 Stockfish 19 實戰，下完再一鍵回打譜。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>桌機左側全高棋盤配右側棋譜與分析控制列，開啟「◎ 評估」即顯示 Stockfish 19 漸進式 MultiPV 推薦箭頭與 WDL 勝率條；支援 PGN/FEN 匯出入、乾淨棋盤 PNG 分享與離線 QR。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="西洋棋大師 v007 電腦畫面：8×8 棋盤、Stockfish 19 評估箭頭與勝率條"></button>
+          <figcaption>電腦 · 滿版棋盤與 Stockfish 19 評估</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="西洋棋大師 v007 手機直式畫面：滿寬棋盤與底部操作列"></button>
+          <figcaption>手機 · 滿寬棋盤與快速切換分析</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="editions">
+      <h2>西洋棋三種版本怎麼挑？</h2>
+      <div class="wide">
+        <div>
+          <h3>西洋棋大師（本頁 · GPL-3.0）</h3>
+          <p>Lv.1–Lv.5 分級陪練，Lv.6 解鎖 Stockfish 19 Lite Single NNUE 全力模式，專為認真復盤、打譜與高強度對戰設計。</p>
+        </div>
+        <div>
+          <h3>輕量版與妙手大師</h3>
+          <p>想要極速載入或 MIT 授權，選<a href="https://peterkuo.github.io/chess/?lang=zh-TW">西洋棋（輕量版）↗</a>；想玩刻意強化棄子妙手與多步虛影的趣味變體，看<a href="https://peterkuo.github.io/chess-brilliant/?lang=zh-TW">西洋棋妙手大師 ↗</a>。</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>對標人類天花板（3400+ ELO）L6 特級大師，同時保留 L1–L5 親切階梯</p></div>
-          <div class="card"><h3>02</h3><p>原生 MultiPV + WDL 評估箭頭與單子 searchmoves 精算</p></div>
-          <div class="card"><h3>03</h3><p>完整包含 100 局名局打譜、殘局擺設、PGN/FEN 與 Ctrl+S 離線單檔（GPL-3.0）</p></div>
-        </div>
-      </div>
+    <section id="details">
+      <h2>引擎技術、授權與使用限制</h2>
+      <p>正式版於背景 Web Worker 執行單執行緒 Stockfish 19 Lite Single WASM（內嵌 NNUE 網路 <code>nn-61e7af4bb97d</code>），無需 <code>SharedArrayBuffer</code> 或特殊伺服器標頭，支援加到主畫面及 <code>Ctrl+S</code> 單檔離線使用。</p>
+      <p class="note">實際搜尋深度與棋力依裝置 CPU 速度與思考時間（快速／深度／全力）而異。本頁互動僅為局部規則示意，不載入 Stockfish 引擎。因內建 Stockfish 19，本專案採 <strong>GNU GPL-3.0-or-later</strong> 授權。</p>
+      <a class="cta" href="https://peterkuo.github.io/chess-master/?lang=zh-TW">開啟西洋棋大師 ↗</a>
+      <a href="https://peterkuo.github.io/chess-master/offline.html" download>下載離線版</a>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>進階棋友離線覆盤與 PGN 深度分析</li>
-          <li>搭飛機或無網路環境用 Stockfish 19 研究開局與殘局</li>
-          <li>一邊看 100 局經典名局一邊用頂級引擎驗證著法</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>iPhone 或 Android 手機真的能離線跑 Stockfish 19 嗎？</summary><p>真的可以！它採用不需 SharedArrayBuffer 的單執行緒 WASM 技術，在手機、平板與電腦都能 100% 離線順跑。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。西洋棋大師 完全免費、零廣告、免註冊帳號，原始碼採 GPL-3.0 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/xiangqi/"><strong>象棋</strong><span>六級棋力陪你從入門練到高手，還能擺殘局、翻名譜跟親友對弈。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/xiangqi-master/"><strong>象棋大師</strong><span>直面人類天花板等級的終極棋力，每一步都有神級勝率復盤。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/chess/"><strong>西洋棋</strong><span>六級棋力陪練配百局經典名譜，擺殘局、看勝率或約戰好友都順手。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/othello/"><strong>黑白棋</strong><span>一子逆轉滿盤黑白，六級陪練、尾盤算透提示與名局打譜一次滿足。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/chess/?lang=zh-TW">西洋棋（MIT 輕量版）↗</a>
+        <a href="https://peterkuo.github.io/chess-brilliant/?lang=zh-TW">西洋棋妙手大師 ↗</a>
+        <a href="https://peterkuo.github.io/xiangqi-master/?lang=zh-TW">象棋大師 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/chess-master">GitHub (GPL-3.0) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../chess-master/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/chess-master">原始碼 · GPL-3.0 ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const q=id=>document.getElementById(id);
+let mated=false;
+function draw(){
+  const g=q('chGrid'); g.textContent='';
+  // 4x4 corner: files e(0), f(1), g(2), h(3); ranks 8(0), 7(1), 6(2), 5(3)
+  const pcs={'0,2':'♚','1,1':'♟','1,2':'♟','1,3':'♟'};
+  pcs[mated?'0,0':'3,0']='♖';
+  for(let r=0;r<4;r++){
+    for(let c=0;c<4;c++){
+      const d=document.createElement('div');
+      d.className='sq '+((r+c)%2===0?'l':'d')+(mated&&r===0&&c===0?' hi':'');
+      d.textContent=pcs[`${r},${c}`]||'';
+      g.appendChild(d);
+    }
+  }
+}
+q('chMove').onclick=()=>{mated=true;draw();q('chTip').textContent='Re8# 將殺！白車控制整個第 8 橫線，黑王被自家三兵擋住無處可逃，這就是經典底線將殺。'};
+q('chReset').onclick=()=>{mated=false;draw();q('chTip').textContent='黑王（♚）躲在底線被自家三隻小兵（♟）關住。點上方按鈕看白車（♖）沿開放 e 路直衝底線將死！'};
+draw();
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>

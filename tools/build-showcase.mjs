@@ -838,7 +838,13 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
-  'emboss-label', 'checkers', 'ie-vat-split', 'typing-studio', 'simple-stopwatch', 'big-text-board', 'scrolling-text', 'pdf-forge'
+  'emboss-label', 'checkers', 'ie-vat-split', 'typing-studio', 'simple-stopwatch', 'big-text-board', 'scrolling-text', 'pdf-forge',
+  'note-paper', 'mental-math', 'same-frame',
+  'find-me', 'countdown', 'dice',
+  'xiangqi-master', 'chess-master', 'gomoku-master',
+  'riichi-mahjong', 'texas-holdem', 'mental-bullets',
+  'us-plan-showdown', 'timer', 'counter',
+  'typing-test-zh', 'typing-test-en', 'stopwatch'
 ]);
 
 export function writeTraditionalGuide(app, apps, zhDir) {

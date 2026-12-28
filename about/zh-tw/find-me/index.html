@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>集合指南針｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="不用加好友、不用開地圖 App——靠一根橘色大箭頭在人海中找朋友。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="集合指南針, 定位尋人箭頭, 免裝App找朋友, 離線GPS指南針, TaiOne">
+  <title>集合指南針｜TaiOne</title>
+  <meta name="description" content="免帳號、免地圖服務的口袋集合指南針：分享一個集合點或預先輸入座標，用橘色箭頭與直線距離朝對方會合，並交代位置權限與使用限制。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/find-me/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/find-me/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/find-me/">
@@ -14,112 +13,177 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/find-me/">
-  <meta property="og:title" content="集合指南針｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="不用加好友、不用開地圖 App——靠一根橘色大箭頭在人海中找朋友。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="集合指南針｜TaiOne">
+  <meta property="og:description" content="免帳號、免地圖服務的口袋集合指南針：分享一個集合點或預先輸入座標，用橘色箭頭與直線距離朝對方會合，並交代位置權限與使用限制。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/find-me.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="集合指南針｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="不用加好友、不用開地圖 App——靠一根橘色大箭頭在人海中找朋友。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="集合指南針｜TaiOne">
+  <meta name="twitter:description" content="免帳號、免地圖服務的口袋集合指南針：分享一個集合點或預先輸入座標，用橘色箭頭與直線距離朝對方會合，並交代位置權限與使用限制。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/find-me.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"集合指南針","url":"https://peterkuo.github.io/find-me/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"不用加好友、不用開地圖 App——靠一根橘色大箭頭在人海中找朋友。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/find-me.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"它會把我的定位上傳到伺服器追蹤嗎？","acceptedAnswer":{"@type":"Answer","text":"完全不會！位置資訊只存在你分享給朋友的網址片段或 QR Code 中，沒有任何伺服器紀錄。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。集合指南針 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"集合指南針","url":"https://peterkuo.github.io/find-me/","applicationCategory":"NavigationApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"免帳號、免地圖服務的口袋集合指南針：分享一個集合點或預先輸入座標，用橘色箭頭與直線距離朝對方會合，並交代位置權限與使用限制。","image":"https://peterkuo.github.io/webApps/about/cards/find-me.svg"}</script>
+  <meta name="editorial-guide" content="find-me">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#9c4a1a;--pale:#fbf2eb;--line:#e9dcd2;--muted:#5e554d;font-variant-numeric:tabular-nums}
+    a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--green);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#2c353a;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--green);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--green)}.cta{display:inline-block;background:var(--green);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;text-align:center;min-width:0}
+    .stage button,.gallery button,dialog button{padding:7px 13px;border:1px solid #ccb9ab;border-radius:7px;background:white;font-size:15px;color:#2b231d;font-weight:600;min-height:38px}
+    .stage button:hover{box-shadow:0 0 0 2px var(--green)}
+    .dial-wrap{width:184px;height:184px;margin:0 auto 12px;position:relative}
+    .dial-wrap svg{width:100%;height:100%;display:block}
+    .ctrl{display:grid;gap:8px;text-align:left;font-size:14px;margin-bottom:8px}.ctrl label{display:flex;justify-content:space-between;align-items:center;gap:10px}.ctrl input[type=range]{flex:1}
+    .stage output{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--green);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#364954}
+    .note{background:var(--pale);border-left:3px solid var(--green);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .wide{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px}.wide p{font-size:16px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery,.wide{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/find-me/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">方向示意</a>
+    <a href="#how">設定集合點</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#perm">權限與隱私</a>
+    <a href="#details">距離與限制</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">測量、導航與寄件 · Share a meeting point and follow the arrow. · MIT</p>
+        <div class="eyebrow">會合與方位　·　示範版本 v018</div>
         <h1>集合指南針</h1>
-        <p class="lead">不用加好友、不用開地圖 App——靠一根橘色大箭頭在人海中找朋友。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/find-me/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/find-me/offline.html" download="find-me.html">⬇ 下載離線單檔 HTML</a>
+        <p>在音樂祭、大型公園或觀光夜市跟朋友走散，不想加好友、開帳號或盯著複雜地圖。只要把一個集合點轉成 QR Code 或連結傳給對方，橘色箭頭就會指出方向和直線距離。</p>
+        <a class="cta" href="https://peterkuo.github.io/find-me/?lang=zh-TW">開啟集合指南針 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>免帳號・免地圖服務・支援離線掃碼</small>
+      </div>
+      <div class="stage" aria-label="指南針方向示意（不要求定位權限）">
+        <div class="dial-wrap">
+          <svg viewBox="0 0 200 200" aria-label="集合指南針轉向示意">
+            <circle cx="100" cy="100" r="90" fill="#fffdf9" stroke="#d5c7bc" stroke-width="4"/>
+            <g id="rim">
+              <text x="100" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#9c4a1a">N</text>
+              <text x="174" y="106" text-anchor="middle" font-size="14" font-weight="600" fill="#6b5e54">E</text>
+              <text x="100" y="182" text-anchor="middle" font-size="14" font-weight="600" fill="#6b5e54">S</text>
+              <text x="26" y="106" text-anchor="middle" font-size="14" font-weight="600" fill="#6b5e54">W</text>
+            </g>
+            <g id="arrow">
+              <polygon points="100,38 115,112 100,98 85,112" fill="#e05a1e"/>
+            </g>
+            <circle cx="100" cy="100" r="7" fill="#2b231d"/>
+          </svg>
         </div>
+        <div class="ctrl">
+          <label><span>模擬身體轉向 <b id="hdgVal">45°</b></span><input id="hdgRange" type="range" min="0" max="359" value="45"></label>
+        </div>
+        <output id="fmTip">本區為純前端示意，不會要求定位或羅盤權限。轉到橘色箭頭朝上，就代表正面向集合點（範例：台北 101，距離 180 公尺）。</output>
       </div>
-      <div class="preview">
-        <img src="../../cards/find-me.svg" width="1200" height="630" alt="集合指南針 — 分享集合點，跟著箭頭找方向。">
-      </div>
-    </div>
+    </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：在音樂祭、夜市或出國旅遊跟朋友走散，看地圖東南西北轉半天還是找不到</p><p class="vs-new">TaiOne 解法：傳一個位置連結或掃 QR Code，畫面直接出現大箭頭指著對方方向與直線距離</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：一般定位 App 要註冊帳號，還會把行蹤留在雲端伺服器</p><p class="vs-new">TaiOne 解法：免帳號、免後端伺服器，座標只存在你分享的連結或離線 QR 裡</p></div>
+    <section id="how">
+      <h2>設定集合點與會合流程</h2>
+      <ol class="steps">
+        <li><strong>分享集合點</strong><span>點「分享位置」，可選「使用目前位置」，或預先貼上十進位經緯度（例如 <code>25.0330, 121.5654</code>）或完整 Google Maps／Apple Maps／OSM 網址，並可附最多 40 字地點名稱。</span></li>
+        <li><strong>傳給對方</strong><span>讓對方掃描螢幕上的 QR Code、傳送截圖，或直接複製連結與代碼。兩台裝置若已先快取正式版，面對面掃碼完全不需網路。</span></li>
+        <li><strong>跟著橘色箭頭走</strong><span>對方點「尋找位置」掃碼、匯入圖片或貼上連結，核對地點與時間後按「開始尋找」，轉動身體讓橘色箭頭指向上方即可朝目標前進。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>首頁直接呈現清晰羅盤與「分享位置／尋找位置」兩個主要入口；點一下羅盤也可只開方向指引而不分享自己的位置。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="集合指南針 v018 電腦畫面：羅盤錶盤與分享位置、尋找位置按鈕"></button>
+          <figcaption>電腦 · 羅盤首頁與雙入口</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="集合指南針 v018 手機直式畫面：單手可操作的大羅盤與入口按鈕"></button>
+          <figcaption>手機 · 單手可掌握的集合羅盤</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="perm">
+      <h2>位置、相機與羅盤權限怎麼用？</h2>
+      <div class="wide">
+        <div>
+          <h3>按需請求，絕不上傳</h3>
+          <p>只有在按下「使用目前位置」、「開始尋找」或「掃描 QR」時，才會向瀏覽器請求定位、方向感測或後鏡頭（絕不要求麥克風）。所有座標與畫面都在裝置本機處理，不經伺服器轉傳。</p>
+        </div>
+        <div>
+          <h3>分享連結請私下傳送</h3>
+          <p>正式版 HTTPS 分享連結會把座標、精準度與時間寫在 URL fragment（<code>#</code> 後方）。任何拿到連結、代碼或 QR 截圖的人都能讀出該集合點，且連結沒有過期或撤銷機制，請僅傳給需要會合的對象。</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>支援定位目前位置，也能貼上 Google / Apple 地圖網址預先約好集合點</p></div>
-          <div class="card"><h3>02</h3><p>超大橘色方向箭頭＋即時直線距離，對不擅長看地圖的人超友善</p></div>
-          <div class="card"><h3>03</h3><p>內建 QR Code 掃描與離線使用能力，斷網也能點對點交換座標</p></div>
-        </div>
-      </div>
+    <section id="details">
+      <h2>重要限制先說清楚</h2>
+      <p>集合指南針刻意做成「定點會合」工具：只有尋找方的位置會持續更新，無法遠端即時追蹤對方的移動；若對方換了位置，需重新分享一個新點。</p>
+      <p class="note">顯示的距離為兩點直線距離，不包含建築物、道路轉彎或樓層高低。室內、金屬結構、磁場干擾與手機過度傾斜都會影響電子羅盤；當雙方定位誤差圓重疊時，橘色箭頭會自動隱藏以免誤導。短網址（如 <code>maps.app.goo.gl</code>）無法在離線狀態自動展開，請先長按地圖複製經緯度或貼上完整網址。</p>
+      <a class="cta" href="https://peterkuo.github.io/find-me/?lang=zh-TW">開啟集合指南針 ↗</a>
+      <a href="https://peterkuo.github.io/find-me/offline.html" download>下載離線版</a>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>音樂祭、跨年晚會、大公園與夜市找走散的朋友</li>
-          <li>記住自己把車停在哪裡（停車位導引）</li>
-          <li>帶長輩或團員出遊設定集合點</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>它會把我的定位上傳到伺服器追蹤嗎？</summary><p>完全不會！位置資訊只存在你分享給朋友的網址片段或 QR Code 中，沒有任何伺服器紀錄。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。集合指南針 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/clinometer/"><strong>水平儀</strong><span>把手機放上桌面，看看哪邊高。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/sound-meter/"><strong>音量計</strong><span>用麥克風比較周遭聲音的大小。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/booth-caliper/"><strong>名片即卡尺</strong><span>把名片放小零件旁拍一張，立刻量出毫米尺寸並做出估價規格卡。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/pulse-read/"><strong>機台脈搏與破字修復鏡</strong><span>修補螢幕跳動破字、免錄影捕捉故障燈閃爍，秒出診斷圖卡回報。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/sun-compass/?lang=zh-TW">看房採光羅盤 ↗</a>
+        <a href="https://peterkuo.github.io/clinometer/?lang=zh-TW">水平儀 ↗</a>
+        <a href="https://peterkuo.github.io/big-text-board/?lang=zh-TW">大字對話板 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/find-me">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../find-me/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/find-me">原始碼 · MIT ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const q=id=>document.getElementById(id);
+const targetBearing=115;
+function sync(){
+  const h=Number(q('hdgRange').value);
+  q('hdgVal').textContent=h+'°';
+  q('rim').setAttribute('transform',`rotate(${-h} 100 100)`);
+  const rel=((targetBearing-h)%360+360)%360;
+  q('arrow').setAttribute('transform',`rotate(${rel} 100 100)`);
+  const diff=Math.min(rel,360-rel);
+  q('fmTip').textContent=diff<=12?'方向對準了！橘色箭頭朝上，往前走就是範例集合點（直線距離 180 公尺）。':`目前方位角 ${h}°，繼續轉動讓橘色箭頭指向上方（目標方位 115°）。`;
+}
+q('hdgRange').oninput=sync; sync();
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>

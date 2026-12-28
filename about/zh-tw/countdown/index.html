@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>日子｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="一眼看見距離期待的日子還有幾天，或是重要紀念日已經過了幾天。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="倒數日網頁, 免費紀念日計算, 天數倒數工具, 離線倒數日, TaiOne">
+  <title>日子｜TaiOne</title>
+  <meta name="description" content="把「今天」放在畫面正中央的安靜日期清單：往上捲回顧已過幾天，往下捲倒數還有幾天，留白間距會隨相隔天數拉開。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/countdown/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/countdown/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/countdown/">
@@ -14,112 +13,189 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/countdown/">
-  <meta property="og:title" content="日子｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="一眼看見距離期待的日子還有幾天，或是重要紀念日已經過了幾天。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="日子｜TaiOne">
+  <meta property="og:description" content="把「今天」放在畫面正中央的安靜日期清單：往上捲回顧已過幾天，往下捲倒數還有幾天，留白間距會隨相隔天數拉開。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/countdown.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="日子｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="一眼看見距離期待的日子還有幾天，或是重要紀念日已經過了幾天。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="日子｜TaiOne">
+  <meta name="twitter:description" content="把「今天」放在畫面正中央的安靜日期清單：往上捲回顧已過幾天，往下捲倒數還有幾天，留白間距會隨相隔天數拉開。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/countdown.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"日子","url":"https://peterkuo.github.io/countdown/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"一眼看見距離期待的日子還有幾天，或是重要紀念日已經過了幾天。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/countdown.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我記錄的紀念日和行程會上傳到雲端嗎？","acceptedAnswer":{"@type":"Answer","text":"完全不會！所有資料都只存在你的本機瀏覽器，隱私完全掌握在自己手裡。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。日子 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"日子","url":"https://peterkuo.github.io/countdown/","applicationCategory":"UtilitiesApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"把「今天」放在畫面正中央的安靜日期清單：往上捲回顧已過幾天，往下捲倒數還有幾天，留白間距會隨相隔天數拉開。","image":"https://peterkuo.github.io/webApps/about/cards/countdown.svg"}</script>
+  <meta name="editorial-guide" content="countdown">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#2d5a4c;--pale:#eef5f2;--line:#dce5e1;--muted:#52635d;font-variant-numeric:tabular-nums}
+    a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--green);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#243a47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--green);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--green)}.cta{display:inline-block;background:var(--green);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;text-align:left;min-width:0}
+    .stage button,.gallery button,dialog button{padding:7px 13px;border:1px solid #b6c7c0;border-radius:7px;background:white;font-size:15px;color:#172e26;font-weight:600;min-height:38px}
+    .stage button:hover{box-shadow:0 0 0 2px var(--green)}
+    .cd-list{background:white;border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:12px}
+    .cd-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed #e6edea;font-size:15px}
+    .cd-row:last-child{border-bottom:0}
+    .cd-today{background:var(--pale);border-radius:6px;padding:6px 10px;margin:6px 0;font-weight:700;color:var(--green);font-size:14px;text-align:center}
+    .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c7382c;margin-right:6px;vertical-align:1px}
+    .cd-form{display:grid;grid-template-columns:1fr auto auto;gap:6px;margin-bottom:8px}
+    .cd-form input{border:1px solid #b6c7c0;border-radius:6px;padding:6px 8px;font-size:14px;min-width:0}
+    .stage output{display:block;font-size:13px;color:var(--muted)}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--green);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#364954}
+    .note{background:var(--pale);border-left:3px solid var(--green);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .wide{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px}.wide p{font-size:16px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery,.wide{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.cd-form{grid-template-columns:1fr}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/countdown/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">試加一個日子</a>
+    <a href="#how">倒數與回顧</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#design">留白時間感</a>
+    <a href="#details">備份與限制</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">時間與專注 · See days left until an event or days since. · MIT</p>
+        <div class="eyebrow">日期倒數與紀念　·　示範版本 v006</div>
         <h1>日子</h1>
-        <p class="lead">一眼看見距離期待的日子還有幾天，或是重要紀念日已經過了幾天。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/countdown/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/countdown/offline.html" download="countdown.html">⬇ 下載離線單檔 HTML</a>
+        <p>離交稿還有幾天？上次家族聚餐過了幾天？「日子」沒有通知轟炸和紅點焦慮，一打開就把「今天」安靜地放在畫面中間——往上捲看過去的回顧，往下捲看即將到來的倒數。</p>
+        <a class="cta" href="https://peterkuo.github.io/countdown/?lang=zh-TW">開啟日子 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>免安裝・免費・無廣告・可離線使用</small>
+      </div>
+      <div class="stage" aria-label="日子倒數與回顧體驗">
+        <div class="cd-list" id="cdList"></div>
+        <div class="cd-form">
+          <input id="cdName" type="text" maxlength="20" placeholder="輸入示範日子，如：出發旅行" aria-label="示範事件名稱">
+          <input id="cdDays" type="number" min="-365" max="365" value="14" aria-label="距今天數，負數為過去，正數為未來">
+          <button id="cdAdd" type="button">加入</button>
         </div>
+        <output id="cdTip">輸入負數（如 -10）看回顧、正數（如 14）看倒數。本區僅作介紹頁示意，不會寫入正式版。</output>
       </div>
-      <div class="preview">
-        <img src="../../cards/countdown.svg" width="1200" height="630" alt="日子 — 看重要日子還有幾天，或已過幾天。">
-      </div>
-    </div>
+    </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：倒數日 App 超過兩個事件就要付月費，還把私人日子上傳雲端</p><p class="vs-new">TaiOne 解法：無限事件完全免費，所有日期 100% 保存在你自己的裝置上</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：界面花俏雜亂，反而看不清楚剩下幾天</p><p class="vs-new">TaiOne 解法：清爽卡片排版，倒數與正數紀念日一目了然</p></div>
+    <section id="how">
+      <h2>一條時間軸，同時收下倒數與回顧</h2>
+      <ol class="steps">
+        <li><strong>過去自動留著回顧</strong><span>已經過期的事件不會消失，而是留在「今天」上方顯示「已過 X 天」，紀念日、換濾心或上次體檢過了多久一目了然。</span></li>
+        <li><strong>未來往下捲看倒數</strong><span>尚未到的日期排在「今天」下方顯示「還有 X 天」；捲遠了只要點頂部日曆圖示，立刻捲回今天。</span></li>
+        <li><strong>標記重要與誤刪救回</strong><span>可替特別的日子加上一顆小紅點（不打亂時間順序）。點任一列可修改、改期或刪除，刪除後 12 秒內都能一鍵復原。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>正式版支援四種字級（小／中／大預設／特大），窄螢幕時日期會自動換到事件名稱下方，把右側留給大大的天數。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="日子 v006 電腦畫面：今天置中，上方為過去事件回顧，下方為未來倒數與紅點標記"></button>
+          <figcaption>電腦 · 今天置中，上回顧下倒數</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="日子 v006 手機直式畫面：事件名稱、日期與右側醒目天數"></button>
+          <figcaption>手機 · 窄螢幕清楚讀出相隔天數</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="design">
+      <h2>為什麼兩件事之間的空白不一樣大？</h2>
+      <div class="wide">
+        <div>
+          <h3>留白就是時間距離</h3>
+          <p>兩筆只差三天的行程會緊緊靠在一起，隔了一整季的日子之間則拉出一段留白。不用讀完所有數字，光看捲動節奏就能感覺這段時間有多鬆或多密。</p>
+        </div>
+        <div>
+          <h3>依本機日曆天數計算</h3>
+          <p>純粹以你所在時區的日曆天數計算，不搞複雜的時分秒倒數跳動，讓畫面保持安靜耐看。</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>同時支援「倒數還有幾天」與「已經過了幾天」兩種計算模式</p></div>
-          <div class="card"><h3>02</h3><p>零廣告、免註冊，隱私日期絕不離開你的手機或電腦</p></div>
-          <div class="card"><h3>03</h3><p>支援離線單檔保存與 18 國語言</p></div>
-        </div>
-      </div>
+    <section id="details">
+      <h2>本機保存、JSON 備份與限制</h2>
+      <p>所有事件名稱、日期與重要標記只存在這台裝置的瀏覽器 IndexedDB 中，沒有帳號或雲端同步。點「？」→「匯出備份」可下載一份未加密的 JSON 檔案；換手機或換瀏覽器時用「匯入備份」即可合併還原，不會蓋掉原本已有的紀錄。</p>
+      <p class="note">無痕模式、清除網站資料或系統儲存空間吃緊時，瀏覽器可能清除本機資料，重要日期建議定期匯出 JSON 備份。離線 HTML 單檔不含你的個人事件，部分手機檔案檢視器可能不支援本機檔長期存檔。</p>
+      <a class="cta" href="https://peterkuo.github.io/countdown/?lang=zh-TW">開啟日子 ↗</a>
+      <a href="https://peterkuo.github.io/countdown/offline.html" download>下載離線版</a>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>出國旅行、考試、婚禮、連假倒數</li>
-          <li>交往結婚紀念日、寶寶出生天數、戒菸習慣天數追蹤</li>
-          <li>專案截止日與目標進度提醒</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>我記錄的紀念日和行程會上傳到雲端嗎？</summary><p>完全不會！所有資料都只存在你的本機瀏覽器，隱私完全掌握在自己手裡。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。日子 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/clock/"><strong>時鐘</strong><span>挑個喜歡的鐘面，把螢幕變桌鐘。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/timer/"><strong>計時器</strong><span>十個數字鍵，最多按六下就開始倒數。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/stopwatch/"><strong>分圈碼錶</strong><span>記下每圈用時，比較各圈快慢。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/simple-stopwatch/"><strong>極簡碼表</strong><span>兩個大按鍵，計時就這麼簡單。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/dot-year/?lang=zh-TW">一格一記 365 點陣牆 ↗</a>
+        <a href="https://peterkuo.github.io/trial-countdown/?lang=zh-TW">試用取消倒數 ↗</a>
+        <a href="https://peterkuo.github.io/filter-tag/?lang=zh-TW">耗材褪色貼 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/countdown">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../countdown/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/countdown">原始碼 · MIT ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const q=id=>document.getElementById(id);
+const items=[
+  {name:'上次家族聚餐',days:-24,imp:false},
+  {name:'跨年煙火',days:3,imp:true},
+  {name:'春節連假',days:39,imp:true}
+];
+function render(){
+  const box=q('cdList'); box.textContent='';
+  const past=items.filter(x=>x.days<0).sort((a,b)=>a.days-b.days);
+  const fut=items.filter(x=>x.days>=0).sort((a,b)=>a.days-b.days);
+  const addRow=x=>{
+    const d=document.createElement('div'); d.className='cd-row';
+    const left=document.createElement('span');
+    if(x.imp){const dot=document.createElement('span');dot.className='dot';left.appendChild(dot)}
+    left.append(x.name);
+    const right=document.createElement('strong');
+    right.textContent=x.days<0?`已過 ${-x.days} 天`:x.days===0?'就是今天':`還有 ${x.days} 天`;
+    d.append(left,right); box.appendChild(d);
+  };
+  past.forEach(addRow);
+  const mid=document.createElement('div'); mid.className='cd-today'; mid.textContent='— 今天 —'; box.appendChild(mid);
+  fut.forEach(addRow);
+}
+q('cdAdd').onclick=()=>{
+  const name=(q('cdName').value||'示範日子').trim();
+  const days=Math.max(-365,Math.min(365,Math.round(Number(q('cdDays').value)||0)));
+  items.push({name,days,imp:days>=0});
+  q('cdName').value='';
+  q('cdTip').textContent=days<0?`已將「${name}」加入上方回顧（已過 ${-days} 天）。`:`已將「${name}」加入下方倒數（還有 ${days} 天）。`;
+  render();
+};
+render();
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>

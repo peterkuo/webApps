@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>計時器｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="十個數字鍵，六下以內就能開始倒數的極速計時器。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="線上計時器, 快速倒數計時器, 免費無廣告計時器, 離線計時器, TaiOne">
+  <title>計時器｜TaiOne</title>
+  <meta name="description" content="像實體廚房計時器一樣順手的全螢幕倒數計時器：十個數字鍵、最多按六下就能開始，輸入 130 就是 1 分 30 秒，歸零直接按開始還能當碼錶。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/timer/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/timer/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/timer/">
@@ -14,112 +13,176 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/timer/">
-  <meta property="og:title" content="計時器｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="十個數字鍵，六下以內就能開始倒數的極速計時器。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="計時器｜TaiOne">
+  <meta property="og:description" content="像實體廚房計時器一樣順手的全螢幕倒數計時器：十個數字鍵、最多按六下就能開始，輸入 130 就是 1 分 30 秒，歸零直接按開始還能當碼錶。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/timer.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="計時器｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="十個數字鍵，六下以內就能開始倒數的極速計時器。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="計時器｜TaiOne">
+  <meta name="twitter:description" content="像實體廚房計時器一樣順手的全螢幕倒數計時器：十個數字鍵、最多按六下就能開始，輸入 130 就是 1 分 30 秒，歸零直接按開始還能當碼錶。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/timer.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"計時器","url":"https://peterkuo.github.io/timer/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"十個數字鍵，六下以內就能開始倒數的極速計時器。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/timer.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"為什麼不用滾輪而用十個數字鍵？","acceptedAnswer":{"@type":"Answer","text":"滾輪需要滑動對準分與秒，數字鍵像微波爐面板一樣直覺，兩秒內就能啟動倒數。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。計時器 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"計時器","url":"https://peterkuo.github.io/timer/","applicationCategory":"UtilitiesApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"像實體廚房計時器一樣順手的全螢幕倒數計時器：十個數字鍵、最多按六下就能開始，輸入 130 就是 1 分 30 秒，歸零直接按開始還能當碼錶。","image":"https://peterkuo.github.io/webApps/about/cards/timer.svg"}</script>
+  <meta name="editorial-guide" content="timer">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#19624c;--pale:#edf6f2;--line:#d8e5e0;--muted:#52645d;font-variant-numeric:tabular-nums}
+    a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--green);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#243a47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--green);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--green)}.cta{display:inline-block;background:var(--green);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;text-align:center;min-width:0}
+    .stage button,.gallery button,dialog button{padding:7px 10px;border:1px solid #b6c8c0;border-radius:7px;background:white;font-size:15px;color:#172e25;font-weight:600;min-height:40px}
+    .stage button:hover{box-shadow:0 0 0 2px var(--green)}
+    .lcd{background:#18241f;color:#9ef2c9;font:700 clamp(40px,5vw,56px)/1.25 ui-monospace,Consolas,monospace;border-radius:8px;padding:12px;margin-bottom:10px;letter-spacing:.04em}
+    .lcd.done{background:#c24b1a;color:#fff}
+    .kgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:8px}
+    .kact{display:grid;grid-template-columns:1fr 1.4fr;gap:6px}
+    .kact .go{background:var(--green);color:white;border-color:var(--green)}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--green);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#364954}
+    .note{background:var(--pale);border-left:3px solid var(--green);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/timer/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">試按十鍵</a>
+    <a href="#how">最多六下開始</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#details">響鈴與限制</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">時間與專注 · Ten number keys. Start a countdown in six taps or fewer. · MIT</p>
+        <div class="eyebrow">時間與廚房　·　示範版本 v021</div>
         <h1>計時器</h1>
-        <p class="lead">十個數字鍵，六下以內就能開始倒數的極速計時器。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/timer/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/timer/offline.html" download="timer.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>手機內建計時器要轉滾輪半天，手沾著麵粉更是難滑。這款全螢幕計時器只放 1–0 十個大數字鍵，像微波爐一樣按 1、3、0 再按開始就是 1 分 30 秒，最多按六下就能開跑。</p>
+        <a class="cta" href="https://peterkuo.github.io/timer/?lang=zh-TW">開啟計時器 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>免安裝・免費・無廣告・可離線使用</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/timer.svg" width="1200" height="630" alt="計時器 — 十個數字鍵，最多按六下就開始倒數。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：手機內建滾輪選分選秒太慢，煮菜手忙腳亂時很難滑</p><p class="vs-new">TaiOne 解法：像微波爐一樣直接按數字鍵，按完秒開始倒數</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：網頁計時器廣告一堆、斷網就打不開</p><p class="vs-new">TaiOne 解法：純本地執行、零廣告，還可下載成單一離線檔</p></div>
+      <div class="stage" aria-label="計時器十鍵試按體驗">
+        <div class="lcd" id="tLcd">00:00</div>
+        <div class="kgrid" id="tKeys"></div>
+        <div class="kact">
+          <button id="tClr" type="button">清除</button>
+          <button id="tGo" type="button" class="go">開始</button>
         </div>
+        <output id="tTip">試按 1、3、0 再按「開始」（靜音示意，不發警報聲）。歸零時直接按開始會變正數碼錶。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>直覺十鍵輸入：直接輸入時間數字，最多 6 下就能啟動</p></div>
-          <div class="card"><h3>02</h3><p>超大字體剩餘時間與清晰提醒音，遠看也不漏接</p></div>
-          <div class="card"><h3>03</h3><p>跨手機、平板、電腦即開即用，不需登入任何帳號</p></div>
-        </div>
+    <section id="how">
+      <h2>十個數字鍵，最多六下就能開始</h2>
+      <ol class="steps">
+        <li><strong>末兩碼自動當秒數</strong><span>依序輸入 1、3、0 就是 01:30，輸入 9、0 按開始會自動進位成 01:30（上限 99:59）。就算要重設一個四位數時間，清除＋4 碼＋開始最多也只要按六下。</span></li>
+        <li><strong>歸零按開始變碼錶</strong><span>畫面是 00:00 時直接按「開始」，立即切換成正數碼錶；中途可暫停或直接輸入新時間。</span></li>
+        <li><strong>響鈴後一鍵重跑原時間</strong><span>時間到時螢幕會轉亮橘色並重複提醒最長一分鐘，按下「停止」會自動叫回剛剛設定的原始倒數時間，連續泡茶或煮麵免重輸。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>大字體雙位數顯示器配實體感十鍵鍵盤，點右上角喇叭可靜音，「？」內提供「測試鈴聲」按鈕（不會誤開靜音設定）。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="計時器 v021 電腦畫面：1 分 30 秒倒數中，下方十個數字鍵與清除、暫停鍵"></button>
+          <figcaption>電腦 · 輸入 130 倒數中</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="計時器 v021 手機直式畫面：滿屏數字顯示與大十鍵鍵盤"></button>
+          <figcaption>手機 · 單手易按的大十鍵配置</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>手沖咖啡、泡麵、烘焙廚房計時</li>
-          <li>課堂小組討論與限時測驗</li>
-          <li>快速午休與拉筋伸展倒數</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>背景限制與重要提醒</h2>
+      <p class="note"><strong>請保持頁面在螢幕前景顯示。</strong>受瀏覽器省電機制限制，鎖定螢幕或切換到其他 App 可能導致響鈴延遲或無聲，且網頁無法偵測裝置實際喇叭音量。倒數依系統時鐘校正，若手動變更系統時間會影響剩餘秒數。重要提醒或關火安全請以系統內建鬧鐘為準。</p>
+      <a class="cta" href="https://peterkuo.github.io/timer/?lang=zh-TW">開啟計時器 ↗</a>
+      <a href="https://peterkuo.github.io/timer/webTimer.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>為什麼不用滾輪而用十個數字鍵？</summary><p>滾輪需要滑動對準分與秒，數字鍵像微波爐面板一樣直覺，兩秒內就能啟動倒數。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。計時器 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/clock/"><strong>時鐘</strong><span>挑個喜歡的鐘面，把螢幕變桌鐘。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/stopwatch/"><strong>分圈碼錶</strong><span>記下每圈用時，比較各圈快慢。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/simple-stopwatch/"><strong>極簡碼表</strong><span>兩個大按鍵，計時就這麼簡單。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/countdown/"><strong>日子</strong><span>看重要日子還有幾天，或已過幾天。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/simple-stopwatch/?lang=zh-TW">極簡碼表 ↗</a>
+        <a href="https://peterkuo.github.io/stopwatch/?lang=zh-TW">分圈碼錶 ↗</a>
+        <a href="https://peterkuo.github.io/finish-together/?lang=zh-TW">同步廚房計時器 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/timer">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../timer/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/timer">原始碼 · MIT ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const q=id=>document.getElementById(id);
+let buf='', sec=0, up=false, run=false, tm=null;
+const fmt=s=>`${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;
+function showBuf(){
+  const p=buf.padStart(4,'0');
+  q('tLcd').textContent=p.slice(0,2)+':'+p.slice(2);
+  q('tLcd').classList.remove('done');
+}
+for(const d of ['1','2','3','4','5','6','7','8','9','0']){
+  const b=document.createElement('button'); b.type='button'; b.textContent=d;
+  b.onclick=()=>{
+    if(run){clearInterval(tm);run=false;q('tGo').textContent='開始'}
+    buf=(buf+d).slice(-4); showBuf();
+    q('tTip').textContent=`已輸入 ${buf}，按「開始」立刻倒數（若超過 60 秒會自動進位）。`;
+  };
+  q('tKeys').appendChild(b);
+}
+q('tClr').onclick=()=>{clearInterval(tm);run=false;buf='';sec=0;q('tGo').textContent='開始';showBuf();q('tTip').textContent='已清除。按數字鍵設定時間，或直接按「開始」當正數碼錶。'};
+q('tGo').onclick=()=>{
+  if(run){clearInterval(tm);run=false;q('tGo').textContent='繼續';return}
+  if(sec===0){
+    const p=buf.padStart(4,'0');
+    const m=Number(p.slice(0,2)), s=Number(p.slice(2));
+    sec=Math.min(5999,m*60+s);
+    up=sec===0;
+  }
+  run=true; q('tGo').textContent='暫停'; q('tLcd').classList.remove('done');
+  q('tLcd').textContent=fmt(sec);
+  q('tTip').textContent=up?'從 00:00 啟動：目前為正數碼錶模式。':`倒數進行中（${fmt(sec)}），正式版時間到會亮橘色並響鈴。`;
+  tm=setInterval(()=>{
+    if(up){sec=Math.min(5999,sec+1);q('tLcd').textContent=fmt(sec)}
+    else{
+      sec--; q('tLcd').textContent=fmt(Math.max(0,sec));
+      if(sec<=0){clearInterval(tm);run=false;q('tGo').textContent='開始';q('tLcd').classList.add('done');q('tTip').textContent='時間到！正式版此時螢幕轉橘並響鈴提醒。'}
+    }
+  },1000);
+};
+showBuf();
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>

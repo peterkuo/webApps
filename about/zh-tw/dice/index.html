@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>骰盅｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="搖一搖手機就擲出 1 到 6 顆骰子——再也不怕骰子掉到桌底下！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="線上骰盅, 搖手機擲骰子, 免費虛擬骰子, 離線骰盅, TaiOne">
+  <title>骰盅｜TaiOne</title>
+  <meta name="description" content="內建 3D 物理引擎的口袋骰盅：支援 1～6 顆骰子，手機可直立輕搖、放平看點數，電腦點擊即擲，碰撞音效全部本機即時合成。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/dice/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/dice/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/dice/">
@@ -14,112 +13,182 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/dice/">
-  <meta property="og:title" content="骰盅｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="搖一搖手機就擲出 1 到 6 顆骰子——再也不怕骰子掉到桌底下！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="骰盅｜TaiOne">
+  <meta property="og:description" content="內建 3D 物理引擎的口袋骰盅：支援 1～6 顆骰子，手機可直立輕搖、放平看點數，電腦點擊即擲，碰撞音效全部本機即時合成。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/dice.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="骰盅｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="搖一搖手機就擲出 1 到 6 顆骰子——再也不怕骰子掉到桌底下！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="骰盅｜TaiOne">
+  <meta name="twitter:description" content="內建 3D 物理引擎的口袋骰盅：支援 1～6 顆骰子，手機可直立輕搖、放平看點數，電腦點擊即擲，碰撞音效全部本機即時合成。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/dice.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"骰盅","url":"https://peterkuo.github.io/dice/","applicationCategory":"GameApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"搖一搖手機就擲出 1 到 6 顆骰子——再也不怕骰子掉到桌底下！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/dice.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"電腦沒有體感搖晃也能用嗎？","acceptedAnswer":{"@type":"Answer","text":"可以！在電腦或平板上直接點擊就能流暢擲骰。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。骰盅 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"骰盅","url":"https://peterkuo.github.io/dice/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"內建 3D 物理引擎的口袋骰盅：支援 1～6 顆骰子，手機可直立輕搖、放平看點數，電腦點擊即擲，碰撞音效全部本機即時合成。","image":"https://peterkuo.github.io/webApps/about/cards/dice.svg"}</script>
+  <meta name="editorial-guide" content="dice">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#7f2a24;--pale:#f9f0ee;--line:#e8d8d5;--muted:#5e504e;font-variant-numeric:tabular-nums}
+    a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--green);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#2c353a;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--green);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--green)}.cta{display:inline-block;background:var(--green);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;text-align:center;min-width:0}
+    .stage button,.gallery button,dialog button{padding:7px 13px;border:1px solid #cbb7b4;border-radius:7px;background:white;font-size:15px;color:#2b1e1d;font-weight:600;min-height:38px}
+    .stage button:hover{box-shadow:0 0 0 2px var(--green)}.stage button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+    .tray{background:#1f3d2e;border:4px solid #5c3a23;border-radius:14px;padding:18px 12px;margin:10px 0 12px;display:flex;justify-content:center;flex-wrap:wrap;gap:12px;min-height:92px;align-items:center}
+    .die{width:54px;height:54px;border-radius:10px;background:#fffdf8;box-shadow:0 4px 8px rgba(0,0,0,.35);display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);padding:6px;gap:2px}
+    .pip{width:9px;height:9px;border-radius:50%;background:#1e1c1a;margin:auto}.pip.red{background:#b82921}
+    .stage .row{justify-content:center;gap:8px}.stage output{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--green);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#364954}
+    .note{background:var(--pale);border-left:3px solid var(--green);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .wide{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:18px}.wide p{font-size:16px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery,.wide{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/dice/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">試擲體驗</a>
+    <a href="#how">搖一搖怎麼用</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#sound">物理與音效</a>
+    <a href="#details">權限與限制</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">聚會與破冰 · Shake to roll one to six dice. · MIT</p>
+        <div class="eyebrow">桌遊與聚會　·　示範版本 v018</div>
         <h1>骰盅</h1>
-        <p class="lead">搖一搖手機就擲出 1 到 6 顆骰子——再也不怕骰子掉到桌底下！</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/dice/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/dice/offline.html" download="dice.html">⬇ 下載離線單檔 HTML</a>
+        <p>聚會玩桌遊或決定誰去買飲料，手邊剛好沒有實體骰子？打開骰盅選 1 到 6 顆骰子，手機可以像拿真杯子一樣直立輕搖再放平看點數，電腦點一下就擲出 3D 物理落點。</p>
+        <a class="cta" href="https://peterkuo.github.io/dice/?lang=zh-TW">開啟骰盅 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>免安裝・免費・無廣告・可離線使用</small>
+      </div>
+      <div class="stage" aria-label="骰盅點數示意（不啟用音效與感測）">
+        <div class="row">
+          <button type="button" data-n="1" aria-pressed="false">1 顆</button>
+          <button type="button" data-n="3" aria-pressed="true">3 顆</button>
+          <button type="button" data-n="5" aria-pressed="false">5 顆</button>
+          <button type="button" data-n="6" aria-pressed="false">6 顆</button>
         </div>
+        <div class="tray" id="diceTray" aria-live="polite"></div>
+        <div class="row">
+          <button id="rollBtn" type="button">擲一下示意</button>
+        </div>
+        <output id="diceTip">本區為介紹頁靜音示意；正式版內建 3D 物理碰撞與即時合成音效。</output>
       </div>
-      <div class="preview">
-        <img src="../../cards/dice.svg" width="1200" height="630" alt="骰盅 — 搖一搖，一次擲出一到六顆骰子。">
-      </div>
-    </div>
+    </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：玩桌遊、聚會玩吹牛時手邊剛好沒骰子，或骰子滾不見</p><p class="vs-new">TaiOne 解法：手機一搖就開擲，支援 1 到 6 顆骰子自由切換</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：骰子 App 擲幾次就跳出全螢幕影片廣告超掃興</p><p class="vs-new">TaiOne 解法：永遠零廣告、免安裝，斷網露營搭機也能盡情搖</p></div>
+    <section id="how">
+      <h2>手機像拿真杯子搖，電腦點一下就開</h2>
+      <ol class="steps">
+        <li><strong>設定顆數</strong><span>點右上角齒輪可選 1～6 顆骰子（預設 3 顆）、開關音效與切換 18 種語言。</span></li>
+        <li><strong>手機體感搖法</strong><span>點骰盅下方的「啟用動態感測」並允許權限。拿穩手機直立輕搖，待骰子落定後慢慢把螢幕放平，視角會順勢轉成俯視看點數，點數本身鎖定不會亂翻；再立起來就能重搖。</span></li>
+        <li><strong>免體感點擊法</strong><span>在電腦或未開動態感測時，直接點一下骰盅（或按 Enter／空白鍵），就會自動擲骰並切換到清楚的俯視畫面，不需要額外按鈕或數字面板。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>正式版使用本地打包的 cannon-es 3D 物理引擎，骰子會真實撞擊杯壁與圓頂再落在深色毛氈底盤上；螢幕閱讀器也會依序報讀每顆點數。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="骰盅 v018 電腦 3D 俯視畫面：三顆立體骰子落在圓形骰盅內"></button>
+          <figcaption>電腦 · 3D 物理落點俯視</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="骰盅 v018 手機直式畫面：圓形骰盅與下方動態感測入口"></button>
+          <figcaption>手機 · 直立握持與動態感測</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="sound">
+      <h2>碰撞音效與物理細節</h2>
+      <div class="wide">
+        <div>
+          <h3>依撞擊力道即時合成聲音</h3>
+          <p>沒有外部音檔，每一聲骰子互撞、撞杯頂與落毛氈的聲響，都依當下物理撞擊力道在本機即時合成。放平偷看點數時刻意保持安靜，右上角喇叭可隨時靜音。</p>
+        </div>
+        <div>
+          <h3>直立鎖定減少畫面亂轉</h3>
+          <p>啟用動態感測時會嘗試請求直式鎖定；若系統不允許鎖定，建議在 iPhone 控制中心開啟直向鎖定或關閉 Android 自動旋轉，手感最穩。</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>支援體感搖手機擲骰與點擊擲骰，手感俐落不卡頓</p></div>
-          <div class="card"><h3>02</h3><p>1 到 6 顆骰子自由選擇，點數清晰好讀</p></div>
-          <div class="card"><h3>03</h3><p>免費開源、100% 離線可用，隨時隨地開局</p></div>
-        </div>
-      </div>
+    <section id="details">
+      <h2>感測權限與使用限制</h2>
+      <p>動態感測需在 HTTPS 連線下運作（區網 HTTP 預覽僅支援點擊擲骰），所有感測數值全程留在本機不傳送。本機僅保存語言、骰子顆數與音效偏好。</p>
+      <p class="note">本工具為休閒娛樂用的 3D 物理模擬，感測校正、碰撞力道與穩定判定均屬近似值，不適用於需要密碼學可驗證公平性的場合。若要多人防作弊吹牛骰，請改用具備承諾驗證機制的「防作弊吹牛骰」。</p>
+      <a class="cta" href="https://peterkuo.github.io/dice/?lang=zh-TW">開啟骰盅 ↗</a>
+      <a href="https://peterkuo.github.io/dice/offline.html" download>下載離線版</a>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>派對聚會、吹牛遊戲與桌遊替代骰子</li>
-          <li>露營、搭飛機、旅行輕裝玩遊戲</li>
-          <li>數學課機率教學示範</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>電腦沒有體感搖晃也能用嗎？</summary><p>可以！在電腦或平板上直接點擊就能流暢擲骰。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。骰盅 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/drinks/"><strong>飲料杯</strong><span>選杯喜歡的飲料，傾斜手機假裝喝。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/lucky-top/"><strong>幸運陀螺</strong><span>轉動陀螺，看看今天抽到哪句祝福。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/rock-paper-scissors/"><strong>防作弊猜拳</strong><span>先鎖拳再同時開牌，徹底杜絕慢出耍賴，連賭注都能留證！</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/stage-draw/"><strong>舞台抽獎</strong><span>貼上名單直接上大螢幕開抽，不重複中獎，缺席也能秒補抽！</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/liars-dice/?lang=zh-TW">防作弊吹牛骰 ↗</a>
+        <a href="https://peterkuo.github.io/lucky-top/?lang=zh-TW">幸運陀螺 ↗</a>
+        <a href="https://peterkuo.github.io/rock-paper-scissors/?lang=zh-TW">防作弊猜拳 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/dice">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../dice/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/dice">原始碼 · MIT ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const q=id=>document.getElementById(id);
+const PIPS={1:[4],2:[2,6],3:[2,4,6],4:[0,2,6,8],5:[0,2,4,6,8],6:[0,2,3,5,6,8]};
+let count=3;
+function roll(){
+  const tray=q('diceTray'); tray.textContent='';
+  const vals=[];
+  for(let i=0;i<count;i++){
+    const v=Math.floor(Math.random()*6)+1; vals.push(v);
+    const d=document.createElement('div'); d.className='die'; d.setAttribute('aria-label',v+' 點');
+    for(let c=0;c<9;c++){
+      const cell=document.createElement('span');
+      if(PIPS[v].includes(c))cell.className='pip'+(v===1||v===4?' red':'');
+      d.appendChild(cell);
+    }
+    tray.appendChild(d);
+  }
+  const sum=vals.reduce((a,b)=>a+b,0);
+  q('diceTip').textContent=`示意結果：${vals.join('、')}（共 ${sum} 點）。正式版支援 3D 物理碰撞與手機搖動。`;
+}
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{
+  count=Number(b.dataset.n);
+  document.querySelectorAll('[data-n]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  roll();
+});
+q('rollBtn').onclick=roll; roll();
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>
