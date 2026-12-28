@@ -5679,5 +5679,45 @@ window.FEEDBACK_APPS = [
     "zh-CN": "沙特 Nitaqat 沙化率估算（沙特）",
     "ja": "サウジ Nitaqat 現地化率計算（SA）",
     "ko": "사우디 Nitaqat 자국민 고용률 계산기 (SA)"
+  },
+  {
+    "slug": "chess-brilliant",
+    "en": "Chess Brilliant",
+    "zh-TW": "西洋棋妙手大師",
+    "zh-CN": "国际象棋妙手大师",
+    "ja": "チェス妙手マスター",
+    "ko": "체스 브릴리언트"
+  },
+  {
+    "slug": "xiangqi-brilliant",
+    "en": "Xiangqi Brilliant",
+    "zh-TW": "象棋妙手大師",
+    "zh-CN": "象棋妙手大师",
+    "ja": "シャンチー妙手マスター",
+    "ko": "중국장기 브릴리언트"
+  },
+  {
+    "slug": "shogi-brilliant",
+    "en": "Shogi Brilliant",
+    "zh-TW": "將棋妙手大師",
+    "zh-CN": "将棋妙手大师",
+    "ja": "将棋妙手マスター",
+    "ko": "쇼기 브릴리언트"
+  },
+  {
+    "slug": "go-9x9-brilliant",
+    "en": "9×9 Go Brilliant",
+    "zh-TW": "9 路圍棋妙手大師",
+    "zh-CN": "9 路围棋妙手大师",
+    "ja": "9路囲碁・妙手マスター",
+    "ko": "9×9 바둑 묘수 마스터"
+  },
+  {
+    "slug": "go-19x19-brilliant",
+    "en": "19×19 Go Brilliant",
+    "zh-TW": "19 路圍棋妙手大師",
+    "zh-CN": "19 路围棋妙手大师",
+    "ja": "19路囲碁・妙手マスター",
+    "ko": "19×19 바둑 묘수 마스터"
   }
 ];

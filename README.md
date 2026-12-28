@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 711 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 716 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -55,6 +55,11 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Xiangqi Master](https://peterkuo.github.io/xiangqi-master/) | [xiangqi-master](https://github.com/peterkuo/xiangqi-master) |
 | [Chess](https://peterkuo.github.io/chess/) | [chess](https://github.com/peterkuo/chess) |
 | [Chess Master](https://peterkuo.github.io/chess-master/) | [chess-master](https://github.com/peterkuo/chess-master) |
+| [Chess Brilliant](https://peterkuo.github.io/chess-brilliant/) | [chess-brilliant](https://github.com/peterkuo/chess-brilliant) |
+| [Xiangqi Brilliant](https://peterkuo.github.io/xiangqi-brilliant/) | [xiangqi-brilliant](https://github.com/peterkuo/xiangqi-brilliant) |
+| [Shogi Brilliant](https://peterkuo.github.io/shogi-brilliant/) | [shogi-brilliant](https://github.com/peterkuo/shogi-brilliant) |
+| [9×9 Go Brilliant](https://peterkuo.github.io/go-9x9-brilliant/) | [go-9x9-brilliant](https://github.com/peterkuo/go-9x9-brilliant) |
+| [19×19 Go Brilliant](https://peterkuo.github.io/go-19x19-brilliant/) | [go-19x19-brilliant](https://github.com/peterkuo/go-19x19-brilliant) |
 | [Anti-Cheat Rock Paper Scissors](https://peterkuo.github.io/rock-paper-scissors/) | [rock-paper-scissors](https://github.com/peterkuo/rock-paper-scissors) |
 | [Othello](https://peterkuo.github.io/othello/) | [othello](https://github.com/peterkuo/othello) |
 | [Othello Master](https://peterkuo.github.io/othello-master/) | [othello-master](https://github.com/peterkuo/othello-master) |

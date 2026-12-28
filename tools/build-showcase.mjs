@@ -262,7 +262,8 @@ function buildAppPage(app, lang, allApps) {
   const offlineUrl = `${ORIGIN}${app.slug}/offline.html`;
   const repoUrl = `${GITHUB}${app.slug}`;
   const ogImg = `${SITE}about/cards/${app.slug}.svg`;
-  const licenseNote = app.slug.endsWith('-master') ? 'GPL-3.0' : 'MIT';
+  const licenseNote = app.slug.endsWith('-master') ||
+    ['chess-brilliant', 'xiangqi-brilliant', 'shogi-brilliant'].includes(app.slug) ? 'GPL-3.0' : 'MIT';
 
   const title = studio ? (isZh ? '多語盲打｜注音鍵位練習、指法圖與國小電腦課教案' : 'Typing Studio | Learn Zhuyin on an English keyboard') : isZh
     ? `${c.name}｜免費免安裝、無廣告離線網頁工具 — TaiOne`
@@ -592,14 +593,15 @@ function buildBoardHallPage(lang, allApps) {
   const baseToAbout = isZh ? '../../' : '../';
   const boardApps = allApps.filter(a => a.cat === 'twoPlayer');
   const masters = boardApps.filter(a => a.slug.endsWith('-master'));
-  const classics = boardApps.filter(a => !a.slug.endsWith('-master'));
+  const brilliant = boardApps.filter(a => a.slug.endsWith('-brilliant'));
+  const classics = boardApps.filter(a => !/-(master|brilliant)$/.test(a.slug));
 
   const title = isZh
     ? `TaiOne 離線棋院｜${boardApps.length} 款免費無廣告棋類與世界冠軍級 AI 引擎`
     : `TaiOne Offline Board & Chess Hall — ${boardApps.length} Free Ad-Free Games & Grandmaster AI`;
   const desc = isZh
-    ? `免費、無廣告、100% 離線的網頁棋院：收錄 ${masters.length} 款 WASM/NNUE 特級大師引擎與 ${classics.length} 款經典棋類對決，支援名局打譜、擺殘局、P2P QR 對戰與單檔下載。`
-    : `Play ${boardApps.length} classic board games and ${masters.length} world-champion WASM/NNUE grandmaster engines 100% offline with zero ads, P2P QR rooms, and standalone HTML downloads.`;
+    ? `免費、無廣告、100% 離線的網頁棋院：收錄 ${masters.length} 款特級大師、${brilliant.length} 款愛出奇招的妙手大師與 ${classics.length} 款經典棋類對決，支援名局打譜、擺殘局、P2P QR 對戰與單檔下載。`
+    : `Play ${boardApps.length} board games including ${brilliant.length} playful Brilliant opponents and ${masters.length} world-champion WASM/NNUE grandmaster engines 100% offline with zero ads, P2P QR rooms, and standalone HTML downloads.`;
 
   const renderCard = a => {
     const guideHref = isZh ? `${SITE}about/zh-tw/${a.slug}/` : `${SITE}about/${a.slug}/`;
@@ -661,6 +663,11 @@ function buildBoardHallPage(lang, allApps) {
       <h2>🏆 ${isZh ? `特級大師重引擎系列（${masters.length} 款 · WASM / NNUE · GPL-3.0）` : `Grandmaster Engine Series (${masters.length} · WASM / NNUE · GPL-3.0)`}</h2>
       <p style="color:var(--muted);margin:-6px 0 14px">${isZh ? '對標人類天花板棋力，直接在手機與電腦本地執行神經網路引擎，免伺服器、搭飛機斷網照樣全速覆盤。' : 'Human-ceiling neural engines running locally in WebAssembly — zero server needed, even in airplane mode.'}</p>
       <div class="picks-grid">${masters.map(renderCard).join('')}</div>
+    </section>
+    <section class="cat-group">
+      <h2>${isZh ? '妙手大師' : 'Brilliant Moves'}</h2>
+      <p>${isZh ? '這群大師有點貪玩，特別愛找出人意料的妙手。輪到你，猜得出它在打什麼主意嗎？' : 'These playful opponents go looking for surprising moves. Can you spot what they’re up to?'}</p>
+      <div class="picks-grid">${brilliant.map(renderCard).join('')}</div>
     </section>
 
     <section class="cat-group">
