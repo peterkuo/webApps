@@ -1554,10 +1554,11 @@ tagClearBtn.onclick = () => {
     history.replaceState(null, '', url);
   }
   syncAudienceUI();
-  syncAudienceUI();
   syncRegionUI();
   syncTagUI();
   filter();
+  // Restoring featured cards above the filters can displace Explore on mobile.
+  exploreBar.scrollIntoView({ block: 'start', behavior: 'instant' });
 };
 tagBar.append(tagClearBtn);
 
