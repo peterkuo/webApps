@@ -41,7 +41,7 @@ function loadDirectoryData() {
   const entryRe = /<a class="entry ([a-z]+)"(?:\s+data-region="([A-Z]{2})")?\s+href="https:\/\/peterkuo\.github\.io\/([\w-]+)\/"(?:\s+data-region="([A-Z]{2})")?>[\s\S]*?<svg class="tile" viewBox="0 0 24 24"[^>]*>([\s\S]*?)<\/svg>[\s\S]*?<strong data-text="(app\d+)">([^<]+)<\/strong><small data-text="(summary\d+)">([^<]+)<\/small>[\s\S]*?<code dir="ltr">([^<]+)<\/code>/g;
   const apps = [];
   for (const m of html.matchAll(entryRe)) {
-    const [, tone, regBefore, slug, regAfter, iconInner, appKey, , sumKey, version] = m;
+    const [, tone, regBefore, slug, regAfter, iconInner, appKey, , sumKey, , version] = m;
     const region = regBefore || regAfter || '';
     const cat = directoryCategory(slug);
     apps.push({
@@ -119,10 +119,34 @@ function copyFor(app, lang) {
   };
 }
 
+function studioCard() {
+  const keys = ['A','S','D','F','G','H','J','K','L',';'];
+  const symbols = [...'ㄇㄋㄎㄑㄕㄘㄨㄜㄠㄤ'];
+  const row = keys.map((k,i) => {
+    const home = k === 'F' || k === 'J';
+    return `<g transform="translate(${84 + i * 104} 264)">
+    <rect width="94" height="126" rx="14" fill="${home ? '#ffc969' : '#fffdf6'}"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">${k}</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">${symbols[i]}</text>
+${home ? '<path d="M32 113h30" stroke="#774708" stroke-width="5" stroke-linecap="round"/>' : ''}
+    </g>`;
+  }).join('\n');
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Typing Studio · 注音基準排" font-family="system-ui, sans-serif" font-weight="700">
+  <rect width="1200" height="630" fill="#113e39"/>
+  <text x="84" y="92" font-size="27" fill="#9fe1c8" letter-spacing="4">TAIONE  /  TYPING STUDIO</text>
+  <text x="80" y="193" font-size="72" fill="#fffdf6">多語盲打  ·  Zhuyin</text>
+  ${row}
+  <g fill="#ffc969" text-anchor="middle" font-size="30"><text x="443" y="451">F</text><text x="755" y="451">J</text></g>
+  <text x="84" y="555" font-size="35" fill="#fffdf6">先摸到凸點，再看螢幕。  Find the bumps on F and J.</text>
+</svg>\n`;
+}
+
+
 function buildCardSvg(app) {
   const p = PALETTES[app.tone] || PALETTES.forest;
   const title = esc(app.nameEn);
   const zh = esc(app.nameZh);
+  if (app.slug === "typing-studio") return studioCard();
   const sub = esc((app.sumEn || '').slice(0, 72));
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="${p.bg}"/>
@@ -150,6 +174,7 @@ body{margin:0}
 a{color:inherit}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line);background:var(--paper)}
+.studio .wrap.bar,.studio .wrap.hero{padding-inline:20px}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;flex-wrap:wrap;padding:10px 0}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
 .nav-links{display:flex;align-items:center;gap:14px;font-size:.93rem;color:var(--muted);flex-wrap:wrap}
@@ -232,16 +257,17 @@ function buildAppPage(app, lang, allApps) {
   const canonical = isZh ? zhUrl : enUrl;
   const altUrl = isZh ? enUrl : zhUrl;
   const baseToAbout = isZh ? '../../' : '../';
+  const studio = app.slug === 'typing-studio';
   const liveUrl = `${ORIGIN}${app.slug}/?lang=${lang}`;
   const offlineUrl = `${ORIGIN}${app.slug}/offline.html`;
   const repoUrl = `${GITHUB}${app.slug}`;
   const ogImg = `${SITE}about/cards/${app.slug}.svg`;
   const licenseNote = app.slug.endsWith('-master') ? 'GPL-3.0' : 'MIT';
 
-  const title = isZh
+  const title = studio ? (isZh ? '多語盲打｜注音鍵位練習、指法圖與國小電腦課教案' : 'Typing Studio | Learn Zhuyin on an English keyboard') : isZh
     ? `${c.name}｜免費免安裝、無廣告離線網頁工具 — TaiOne`
     : `${c.name} — Free, Ad-Free Offline Web App | TaiOne`;
-  const desc = isZh
+  const desc = studio ? c.headline : isZh
     ? `${c.headline} 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。`
     : `${c.headline} No install, ad-free, open source, free, and downloadable as a standalone offline HTML file.`;
 
@@ -255,12 +281,32 @@ function buildAppPage(app, lang, allApps) {
     ['How do I use it completely offline?', 'Add it to your phone’s Home Screen, or click “Download offline HTML” above to keep a single standalone HTML file that runs without internet.']
   ];
 
+  const studioLinks = studio ? [
+    [liveUrl + '&kb=zhuyin', isZh ? '開始練注音' : 'Practise Zhuyin'],
+    [ORIGIN + 'typing-studio/teachers/' + (isZh ? 'zh-tw/' : ''), isZh ? '40 分鐘教案與教材包' : 'Teacher guide'],
+    [ORIGIN + 'typing-studio/charts/zh-tw.svg', isZh ? '列印注音指法圖' : 'Printable Zhuyin chart'],
+    [ORIGIN + 'typing-studio/guide/', isZh ? '14 天練習課表' : '14-day plan (繁中)'],
+    [offlineUrl, isZh ? '另存離線練習檔' : 'Save offline practice'],
+    ...(isZh ? [] : [[ORIGIN + 'typing-studio/teachers/zh-tw/', '40-minute lesson (繁中)']])
+  ].map(([url, label], index) =>
+    `<a class="btn ${index ? 'btn-secondary' : 'btn-primary'}" href="${esc(url)}"${url === offlineUrl ? ' download="typing-studio.html"' : ''}>${esc(label)}</a>`
+  ) : [];
+  if (studio) {
+    faqs[1] = isZh
+      ? ['學生需要註冊嗎？', '不用。把練習連結貼到班級網站，學生用電腦開啟即可。第一次上課可以先不派作業。']
+      : ['Do students need an account?', 'No. Post the practice link on your class website. Students can open it on a computer and start typing.'];
+    faqs[2] = isZh
+      ? ['離線可以練什麼？', '若瀏覽器直接開啟離線檔，請另存為 HTML。下載後可在電腦上離線練習打字。多人對戰需要連線，語音需有對應的本機語音包。']
+      : ['What works offline?', 'If the file opens in your browser, save it as HTML. Core typing practice works offline. Multiplayer requires internet access. Speech needs an installed voice for that language.'];
+  }
+
+
   const appLd = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: c.name,
     url: `${ORIGIN}${app.slug}/`,
-    applicationCategory: ['twoPlayer','cardGames','partyGames','puzzles'].includes(app.cat) ? 'GameApplication' : 'UtilitiesApplication',
+    applicationCategory: studio ? "EducationalApplication" : ['twoPlayer','cardGames','partyGames','puzzles'].includes(app.cat) ? 'GameApplication' : 'UtilitiesApplication',
     operatingSystem: 'Any (iOS, Android, Windows, macOS, Linux)',
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -279,12 +325,12 @@ function buildAppPage(app, lang, allApps) {
     }))
   };
 
-  const related = allApps
+  const related = studio ? ["typing-test-zh", "typing-test-en"].map(slug => allApps.find(x => x.slug === slug)).filter(Boolean) : allApps
     .filter(x => x.slug !== app.slug && x.cat === app.cat)
     .concat(allApps.filter(x => x.slug !== app.slug && x.cat !== app.cat))
     .slice(0, 4);
 
-  const trustItems = isZh
+  const trustItems = studio ? (isZh ? ["免費", "無廣告", "免註冊", "核心練習可離線"] : ["Free", "Ad-free", "No sign-up", "Offline practice"]) : isZh
     ? ['免安裝', '無廣告', '開源', '免費', '可自行下載離線使用']
     : ['No install', 'Ad-free', 'Open source', 'Free', 'Downloadable offline HTML'];
 
@@ -316,7 +362,7 @@ function buildAppPage(app, lang, allApps) {
   <script type="application/ld+json">${JSON.stringify(appLd)}</script>
   <script type="application/ld+json">${JSON.stringify(faqLd)}</script>
 </head>
-<body>
+<body${studio ? ' class="studio"' : ''}>
   <header>
     <div class="wrap bar">
       <a class="brand" href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">
@@ -335,13 +381,13 @@ function buildAppPage(app, lang, allApps) {
   <main>
     <div class="wrap hero">
       <div>
-        <p class="eyebrow">${esc(c.catLabel)} · ${esc(app.version)} · ${licenseNote}</p>
+        <p class="eyebrow">${esc(c.catLabel)} · ${studio ? (isZh ? '電腦與實體鍵盤' : 'Computer + physical keyboard') : esc(app.version) + ' · ' + licenseNote}</p>
         <h1>${esc(c.name)}</h1>
         <p class="lead">${esc(c.headline)}</p>
         <ul class="trust">${trustItems.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
         <div class="actions">
-          <a class="btn btn-primary" href="${liveUrl}">▶ ${isZh ? '立即開啟使用' : 'Open tool now'}</a>
-          <a class="btn btn-secondary" href="${offlineUrl}" download="${app.slug}.html">⬇ ${isZh ? '下載離線單檔 HTML' : 'Download offline HTML'}</a>
+          ${studio ? studioLinks.slice(0, 2).join('\n          ') : `<a class="btn btn-primary" href="${liveUrl}">▶ ${isZh ? '立即開啟使用' : 'Open tool now'}</a>
+          <a class="btn btn-secondary" href="${offlineUrl}" download="${app.slug}.html">⬇ ${isZh ? '下載離線單檔 HTML' : 'Download offline HTML'}</a>`}
         </div>
       </div>
       <div class="preview">
@@ -351,16 +397,21 @@ function buildAppPage(app, lang, allApps) {
 
     <section class="band">
       <div class="wrap">
-        <h2>${isZh ? '它解決了什麼問題？' : 'What problem does it solve?'}</h2>
+        <h2>${studio ? (isZh ? '上課前先試這兩件事' : 'Before your first lesson') : isZh ? '它解決了什麼問題？' : 'What problem does it solve?'}</h2>
         <div class="vs-grid">
-          ${c.problem.map(([oldWay, newWay]) => `<div class="vs-card"><p class="vs-old">${isZh ? '常見困擾：' : 'Usual hassle: '}${esc(oldWay)}</p><p class="vs-new">${isZh ? 'TaiOne 解法：' : 'With ' + esc(c.name) + ': '}${esc(newWay)}</p></div>`).join('\n          ')}
+          ${c.problem.map(([oldWay, newWay]) => `<div class="vs-card"><p class="vs-old">${studio ? '' : isZh ? '常見困擾：' : 'Usual hassle: '}${esc(oldWay)}</p><p class="vs-new">${studio ? '' : isZh ? 'TaiOne 解法：' : 'With ' + esc(c.name) + ': '}${esc(newWay)}</p></div>`).join('\n          ')}
         </div>
       </div>
     </section>
-
+    ${studio ? `<section>
+      <div class="wrap">
+        <h2>${isZh ? '教學與自學資源' : 'Classroom and study resources'}</h2>
+        <div class="actions">${studioLinks.slice(2).join('\n          ')}</div>
+      </div>
+    </section>` : ''}
     <section>
       <div class="wrap">
-        <h2>${isZh ? '最大賣點與特色' : 'Why people love it'}</h2>
+        <h2>${studio ? (isZh ? '從鍵位練習到課後作業' : 'From practice to homework') : isZh ? '最大賣點與特色' : 'Why people love it'}</h2>
         <div class="cards">
           ${c.highlights.map((h, i) => `<div class="card"><h3>0${i + 1}</h3><p>${esc(h)}</p></div>`).join('\n          ')}
         </div>
@@ -369,7 +420,7 @@ function buildAppPage(app, lang, allApps) {
 
     <section class="band">
       <div class="wrap">
-        <h2>${isZh ? '最適合這些使用情境' : 'Best used for'}</h2>
+        <h2>${studio ? (isZh ? '在教室和家裡怎麼練' : 'Practice tips for class and home') : isZh ? '最適合這些使用情境' : 'Best used for'}</h2>
         <ul class="scenes">
           ${c.scenarios.map(s => `<li>${esc(s)}</li>`).join('\n          ')}
         </ul>

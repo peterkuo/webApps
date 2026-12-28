@@ -1,14 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#f4eae3"/>
-  <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#ebd8cb" stroke-width="3"/>
-  <rect x="96" y="108" width="116" height="116" rx="28" fill="#f4eae3" stroke="#ebd8cb" stroke-width="2"/>
-  <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#b44d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h20v13H2z M6 10h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M6 13h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1 M9 16h6"/></g>
-  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Follow finger guides for different keyboards.</text>
-  <text x="248" y="216" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Typing studio</text>
-  <text x="96" y="308" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">多語盲打</text>
-  <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Follow finger guides for different keyboards.</text>
-  <g transform="translate(96 446)">
-    <rect width="1008" height="72" rx="18" fill="#f4eae3"/>
-    <text x="28" y="45" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="23" font-weight="600">No install · Ad-free · Open source · Free · Downloadable offline HTML</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Typing Studio · 注音基準排" font-family="system-ui, sans-serif" font-weight="700">
+  <rect width="1200" height="630" fill="#113e39"/>
+  <text x="84" y="92" font-size="27" fill="#9fe1c8" letter-spacing="4">TAIONE  /  TYPING STUDIO</text>
+  <text x="80" y="193" font-size="72" fill="#fffdf6">多語盲打  ·  Zhuyin</text>
+  <g transform="translate(84 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">A</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄇ</text>
+
+    </g>
+<g transform="translate(188 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">S</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄋ</text>
+
+    </g>
+<g transform="translate(292 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">D</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄎ</text>
+
+    </g>
+<g transform="translate(396 264)">
+    <rect width="94" height="126" rx="14" fill="#ffc969"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">F</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄑ</text>
+<path d="M32 113h30" stroke="#774708" stroke-width="5" stroke-linecap="round"/>
+    </g>
+<g transform="translate(500 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">G</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄕ</text>
+
+    </g>
+<g transform="translate(604 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">H</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄘ</text>
+
+    </g>
+<g transform="translate(708 264)">
+    <rect width="94" height="126" rx="14" fill="#ffc969"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">J</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄨ</text>
+<path d="M32 113h30" stroke="#774708" stroke-width="5" stroke-linecap="round"/>
+    </g>
+<g transform="translate(812 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">K</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄜ</text>
+
+    </g>
+<g transform="translate(916 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">L</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄠ</text>
+
+    </g>
+<g transform="translate(1020 264)">
+    <rect width="94" height="126" rx="14" fill="#fffdf6"/>
+    <text x="15" y="45" font-size="34" fill="#103e39">;</text>
+    <text x="43" y="96" font-size="37" fill="#185a52">ㄤ</text>
+
+    </g>
+  <g fill="#ffc969" text-anchor="middle" font-size="30"><text x="443" y="451">F</text><text x="755" y="451">J</text></g>
+  <text x="84" y="555" font-size="35" fill="#fffdf6">先摸到凸點，再看螢幕。  Find the bumps on F and J.</text>
 </svg>

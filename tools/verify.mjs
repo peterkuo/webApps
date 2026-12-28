@@ -639,3 +639,21 @@ test('version and credit stay plain text in the header',()=>{
     assert.doesNotMatch(header,/<a\b/);
   }
 });
+
+test('Typing Studio classroom links preserve the selected language and explain offline limits', () => {
+  const file = p => readFileSync(p, 'utf8');
+  for (const [locale, folder] of [['en', ''], ['zh-TW', 'zh-tw/']]) {
+    const page = file('about/' + folder + 'typing-studio/index.html');
+    assert.ok(page.includes('typing-studio/?lang=' + locale + '&amp;kb=zhuyin'));
+    for (const dest of ['teachers/zh-tw/', 'guide/', 'charts/zh-tw.svg', 'offline.html']) {
+      assert.ok(page.includes('https://peterkuo.github.io/typing-studio/' + dest), dest);
+    }
+    const [product, faq] = Array.from(page.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g), match => JSON.parse(match[1]));
+    assert.equal(product.applicationCategory, 'EducationalApplication');
+    assert.ok(faq.mainEntity.some(q => /多人對戰需要連線|Multiplayer requires internet/.test(q.acceptedAnswer.text)));
+    assert.doesNotMatch(page, /100% offline|IME 免疫|10 秒批次|Follow finger guides for different keyboards/i);
+    assert.match(file('about/' + folder + 'index.html'), /typing-studio\//);
+  }
+  assert.match(file('about/cards/typing-studio.svg'), /F and J/);
+  assert.equal(file('index.html').split('href="https://peterkuo.github.io/typing-studio/"').length, 2);
+});

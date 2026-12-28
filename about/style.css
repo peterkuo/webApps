@@ -6,6 +6,7 @@ body{margin:0}
 a{color:inherit}
 .wrap{max-width:960px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line);background:var(--paper)}
+.studio .wrap.bar,.studio .wrap.hero{padding-inline:20px}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;flex-wrap:wrap;padding:10px 0}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
 .nav-links{display:flex;align-items:center;gap:14px;font-size:.93rem;color:var(--muted);flex-wrap:wrap}

@@ -1379,6 +1379,29 @@ featuredJump.onclick = () => {
 featuredHead.append(featuredTitleWrap, featuredJump);
 featuredSection.append(featuredHead);
 
+// Two classroom entry points, separate from the ordinary tool link and its copy target.
+const typingFeature = document.createElement('div');
+typingFeature.className = 'typing-feature';
+const typingIntro = document.createElement('a');
+const typingPractice = document.createElement('a');
+const typingLesson = document.createElement('a');
+typingFeature.append(typingIntro, typingPractice, typingLesson);
+featuredSection.append(typingFeature);
+function updateTypingFeature(code) {
+  const zh = code === 'zh-TW';
+  typingFeature.hidden = location.protocol === 'file:' || (!zh && code !== 'en');
+  if (typingFeature.hidden) return;
+  const base = 'https://peterkuo.github.io/';
+  typingIntro.textContent = zh ? '多語盲打｜用實體鍵盤練注音' : 'Typing Studio · Zhuyin on an English keyboard';
+  typingIntro.setAttribute('href', base + 'webApps/about/' + (zh ? 'zh-tw/' : '') + 'typing-studio/');
+  typingPractice.textContent = zh ? '開始練注音' : 'Practise Zhuyin';
+  typingPractice.setAttribute('href', base + 'typing-studio/?lang=' + (zh ? 'zh-TW' : 'en') + '&kb=zhuyin');
+  typingLesson.textContent = zh ? '40 分鐘教案' : 'Teacher guide';
+  typingLesson.setAttribute('href', base + 'typing-studio/teachers/' + (zh ? 'zh-tw/' : ''));
+}
+
+
+
 const featuredCards = [];
 const featuredLaneHeadings = new Map();
 for (const group of FEATURED_GROUPS) {
@@ -2024,6 +2047,7 @@ function translate() {
       }
     }
   }
+  updateTypingFeature(code);
   for (const item of featuredCards) {
     const titleKey = item.origin.querySelector('strong')?.dataset.text;
     const sumKey = item.origin.querySelector('small')?.dataset.text;

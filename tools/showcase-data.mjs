@@ -516,35 +516,61 @@ export const SHOWCASE = {
     }
   },
   'typing-studio': {
-    en: {
-      headline: 'Master touch typing across 17 world keyboards — with floating translucent hands and zero ads.',
-      problem: [
-        ['Most typing sites drown learners in ads, logins, and English-only drills', '17 world keyboards, 18 interface languages, floating finger guides, and zero sign-up'],
-        ['School computer labs often lack reliable internet or block cloud apps', 'Downloads as a single 100% offline HTML file with built-in teacher homework grading']
+    "en": {
+      "headline": "Teaching Zhuyin on an English keyboard? Students can follow the on-screen hands and practise on a physical keyboard without switching input methods.",
+      "problem": [
+        [
+          "The keys have no Zhuyin labels.",
+          "Open the Zhuyin layout with English instructions. Match the highlighted key to the finger shown on screen."
+        ],
+        [
+          "You have one lesson and a room full of shared computers.",
+          "Share the practice link through your class website. Students can start without accounts. Try the link on a school computer before class."
+        ]
       ],
-      highlights: [
-        'Dynamic floating translucent hands align with your exact keyboard layout and custom finger habits',
-        'Real-frequency vocabulary corpora (not random gibberish) plus 17×17 cross-language glosses',
-        'Optional gamification, multiplayer F1 races, and 100% offline single-file HTML for classrooms'
+      "highlights": [
+        "Choose the keyboard layout separately from the interface language. Switch to English or Korean practice without changing the instructions.",
+        "The next exercises adapt to errors and slower keystrokes. Customise finger assignments to suit the learner.",
+        "Share a homework link and check several result codes together. The checksum helps detect copying errors."
       ],
-      scenarios: ['Kids and students learning proper 10-finger touch typing at school', 'Language learners practicing Japanese, Korean, Zhuyin, Arabic, Thai, or European keyboards', 'Adults breaking hunt-and-peck habits without ads or subscriptions'],
-      keywords: 'free touch typing tutor, offline typing practice, 17 keyboards, Zhuyin typing, guided hands typing, TaiOne',
-      faq: ['Can teachers use Typing Studio in offline school computer labs?', 'Yes! Press Ctrl+S to save one standalone offline HTML file onto a USB drive — it includes lessons, real-frequency word banks, and serverless homework grading.']
+      "scenarios": [
+        "Start with the F and J bumps. Ask students to find each key by touch before looking down.",
+        "Print a Zhuyin chart for a family using a laptop with English keycaps.",
+        "On a phone? Save this guide and open the practice link on a computer with a physical keyboard."
+      ],
+      "keywords": "Zhuyin keyboard practice, Bopomofo finger chart, typing lessons for Mandarin classes, Typing Studio",
+      "faq": [
+        "Does this teach Chinese character selection?",
+        "The exercises teach physical key positions. Choosing Chinese characters in an input method is a separate skill."
+      ]
     },
-    'zh-TW': {
-      headline: '17 國鍵盤十指盲打與跨語詞彙練習——浮動雙手引導、零廣告、學校機房免連網。',
-      problem: [
-        ['一般打字網站廣告滿天飛、還要註冊帳號，而且多半只有英文', '支援台灣注音、英文、日韓、東南亞與歐洲共 17 國鍵盤與 18 種介面語言，免註冊零廣告'],
-        ['國中小電腦教室常斷網，或受限於輸入法選字框干擾練習', '實體鍵位直讀免切換輸入法，還能 Ctrl+S 存成單一離線檔放隨身碟帶著走']
+    "zh-TW": {
+      "headline": "第一次帶全班練注音？把練習連結貼到班級網站，學生用電腦和實體鍵盤，跟著畫面上的雙手找鍵位。免註冊，沒有廣告。",
+      "problem": [
+        [
+          "鍵帽上沒有注音，學生不知道該按哪裡。",
+          "畫面會標出下一個鍵和建議使用的手指。練習鍵位時，不必切換系統輸入法。"
+        ],
+        [
+          "機房網路不穩，擔心課上到一半中斷。",
+          "上課前先用學生電腦試開連結。若學校允許下載，先存好離線練習檔，再斷網試打一題。"
+        ]
       ],
-      highlights: [
-        '動態半透明浮動雙手精準對齊 10 指休息鍵位，並支援小手／個人指法自訂',
-        '採用國教院 TBCL、108 課綱等真實詞頻語料，搭配 17×17 雙向詞彙釋義與實境短句',
-        '內建老師免後端出作業與 10 秒批次批改、可選遊戲化模式與多人即時賽車'
+      "highlights": [
+        "介面和練習鍵盤可分開選。用繁中介面練英打，也能用英文介面練台灣注音。",
+        "練習會依錯誤和按得較慢的鍵調整出題。需要不同的手指分工時，可以逐鍵自訂指法。",
+        "老師可分享作業連結，收回多筆附校驗的成績碼後一起批改。"
       ],
-      scenarios: ['台灣國中小學生學注音與英文十指盲打', '學外語時同步練日文、韓文、泰文、法德西文鍵盤', '上班族戒掉二指神功、提升打字流暢度'],
-      keywords: '多語盲打, 免費注音打字練習, 十指盲打教學, 離線打字練習, 學校電腦課打字, TaiOne',
-      faq: ['練習中文注音時，Windows 輸入法選字框會跳出來干擾嗎？', '不會！它採用實體鍵位直讀（IME 免疫），不用反覆切換系統輸入法就能流暢練習。']
+      "scenarios": [
+        "第一次上課，先摸到 F 和 J 的凸點，再看螢幕練習雙手定位。",
+        "家中只有英文鍵盤，也能對照可列印的指法圖練注音。",
+        "正在用手機看教材？先收藏這一頁，回到電腦前再開始練習。"
+      ],
+      "keywords": "多語盲打, 注音鍵位練習, 國小電腦課教案, 注音指法圖, 英文鍵盤練注音",
+      "faq": [
+        "練注音需要先安裝輸入法嗎？",
+        "練習鍵位不需要另外安裝注音輸入法。選字和組字仍要在實際輸入中文時另行練習。"
+      ]
     }
   },
   'typing-test-zh': {
@@ -1997,8 +2023,8 @@ export const PDF_SUPPORT_SLUGS = ['snap-polish', 'batch-pix', 'text-diff', 'quic
 export const AUTHOR_PICKS = [
   {
     slug: 'typing-studio',
-    en: '17 world keyboards, floating translucent hands, and 100% offline single-file classroom mode.',
-    'zh-TW': '17 國鍵盤、浮動雙手指法引導與真實詞頻語料，學校電腦教室斷網也能練。'
+    en: 'Practise Zhuyin on an English keyboard with on-screen finger guides.',
+    'zh-TW': '跟著畫面上的雙手練注音。附 40 分鐘教案和可列印的指法圖。'
   },
   {
     slug: 'xiangqi-master',

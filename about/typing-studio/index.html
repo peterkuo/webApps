@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>Typing studio — Free, Ad-Free Offline Web App | TaiOne</title>
-  <meta name="description" content="Master touch typing across 17 world keyboards — with floating translucent hands and zero ads. No install, ad-free, open source, free, and downloadable as a standalone offline HTML file.">
-  <meta name="keywords" content="free touch typing tutor, offline typing practice, 17 keyboards, Zhuyin typing, guided hands typing, TaiOne">
+  <title>Typing Studio | Learn Zhuyin on an English keyboard</title>
+  <meta name="description" content="Teaching Zhuyin on an English keyboard? Students can follow the on-screen hands and practise on a physical keyboard without switching input methods.">
+  <meta name="keywords" content="Zhuyin keyboard practice, Bopomofo finger chart, typing lessons for Mandarin classes, Typing Studio">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/typing-studio/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/typing-studio/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/typing-studio/">
@@ -14,19 +14,19 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/typing-studio/">
-  <meta property="og:title" content="Typing studio — Free, Ad-Free Offline Web App | TaiOne">
-  <meta property="og:description" content="Master touch typing across 17 world keyboards — with floating translucent hands and zero ads. No install, ad-free, open source, free, and downloadable as a standalone offline HTML file.">
+  <meta property="og:title" content="Typing Studio | Learn Zhuyin on an English keyboard">
+  <meta property="og:description" content="Teaching Zhuyin on an English keyboard? Students can follow the on-screen hands and practise on a physical keyboard without switching input methods.">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/typing-studio.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Typing studio — Free, Ad-Free Offline Web App | TaiOne">
-  <meta name="twitter:description" content="Master touch typing across 17 world keyboards — with floating translucent hands and zero ads. No install, ad-free, open source, free, and downloadable as a standalone offline HTML file.">
+  <meta name="twitter:title" content="Typing Studio | Learn Zhuyin on an English keyboard">
+  <meta name="twitter:description" content="Teaching Zhuyin on an English keyboard? Students can follow the on-screen hands and practise on a physical keyboard without switching input methods.">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/typing-studio.svg">
   <link rel="icon" href="../../icons/app-192.png">
   <link rel="stylesheet" href="../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Typing studio","url":"https://peterkuo.github.io/typing-studio/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"Master touch typing across 17 world keyboards — with floating translucent hands and zero ads. No install, ad-free, open source, free, and downloadable as a standalone offline HTML file.","image":"https://peterkuo.github.io/webApps/about/cards/typing-studio.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can teachers use Typing Studio in offline school computer labs?","acceptedAnswer":{"@type":"Answer","text":"Yes! Press Ctrl+S to save one standalone offline HTML file onto a USB drive — it includes lessons, real-frequency word banks, and serverless homework grading."}},{"@type":"Question","name":"Is it truly free, ad-free, and no sign-up?","acceptedAnswer":{"@type":"Answer","text":"Yes. Typing studio is 100% free with zero ads, zero login walls, and transparent MIT open-source code."}},{"@type":"Question","name":"How do I use it completely offline?","acceptedAnswer":{"@type":"Answer","text":"Add it to your phone’s Home Screen, or click “Download offline HTML” above to keep a single standalone HTML file that runs without internet."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Typing studio","url":"https://peterkuo.github.io/typing-studio/","applicationCategory":"EducationalApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"Teaching Zhuyin on an English keyboard? Students can follow the on-screen hands and practise on a physical keyboard without switching input methods.","image":"https://peterkuo.github.io/webApps/about/cards/typing-studio.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this teach Chinese character selection?","acceptedAnswer":{"@type":"Answer","text":"The exercises teach physical key positions. Choosing Chinese characters in an input method is a separate skill."}},{"@type":"Question","name":"Do students need an account?","acceptedAnswer":{"@type":"Answer","text":"No. Post the practice link on your class website. Students can open it on a computer and start typing."}},{"@type":"Question","name":"What works offline?","acceptedAnswer":{"@type":"Answer","text":"If the file opens in your browser, save it as HTML. Core typing practice works offline. Multiplayer requires internet access. Speech needs an installed voice for that language."}}]}</script>
 </head>
-<body>
+<body class="studio">
   <header>
     <div class="wrap bar">
       <a class="brand" href="https://peterkuo.github.io/webApps/about/">
@@ -45,48 +45,56 @@
   <main>
     <div class="wrap hero">
       <div>
-        <p class="eyebrow">Typing &amp; Study · Follow finger guides for different keyboards. · MIT</p>
+        <p class="eyebrow">Typing &amp; Study · Computer + physical keyboard</p>
         <h1>Typing studio</h1>
-        <p class="lead">Master touch typing across 17 world keyboards — with floating translucent hands and zero ads.</p>
-        <ul class="trust"><li>No install</li><li>Ad-free</li><li>Open source</li><li>Free</li><li>Downloadable offline HTML</li></ul>
+        <p class="lead">Teaching Zhuyin on an English keyboard? Students can follow the on-screen hands and practise on a physical keyboard without switching input methods.</p>
+        <ul class="trust"><li>Free</li><li>Ad-free</li><li>No sign-up</li><li>Offline practice</li></ul>
         <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/typing-studio/?lang=en">▶ Open tool now</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/typing-studio/offline.html" download="typing-studio.html">⬇ Download offline HTML</a>
+          <a class="btn btn-primary" href="https://peterkuo.github.io/typing-studio/?lang=en&amp;kb=zhuyin">Practise Zhuyin</a>
+          <a class="btn btn-secondary" href="https://peterkuo.github.io/typing-studio/teachers/">Teacher guide</a>
         </div>
       </div>
       <div class="preview">
-        <img src="../cards/typing-studio.svg" width="1200" height="630" alt="Typing studio — Follow finger guides for different keyboards.">
+        <img src="../cards/typing-studio.svg" width="1200" height="630" alt="Typing studio — Learn Zhuyin on an English keyboard with finger guides.">
       </div>
     </div>
 
     <section class="band">
       <div class="wrap">
-        <h2>What problem does it solve?</h2>
+        <h2>Before your first lesson</h2>
         <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">Usual hassle: Most typing sites drown learners in ads, logins, and English-only drills</p><p class="vs-new">With Typing studio: 17 world keyboards, 18 interface languages, floating finger guides, and zero sign-up</p></div>
-          <div class="vs-card"><p class="vs-old">Usual hassle: School computer labs often lack reliable internet or block cloud apps</p><p class="vs-new">With Typing studio: Downloads as a single 100% offline HTML file with built-in teacher homework grading</p></div>
+          <div class="vs-card"><p class="vs-old">The keys have no Zhuyin labels.</p><p class="vs-new">Open the Zhuyin layout with English instructions. Match the highlighted key to the finger shown on screen.</p></div>
+          <div class="vs-card"><p class="vs-old">You have one lesson and a room full of shared computers.</p><p class="vs-new">Share the practice link through your class website. Students can start without accounts. Try the link on a school computer before class.</p></div>
         </div>
       </div>
     </section>
-
     <section>
       <div class="wrap">
-        <h2>Why people love it</h2>
+        <h2>Classroom and study resources</h2>
+        <div class="actions"><a class="btn btn-secondary" href="https://peterkuo.github.io/typing-studio/charts/zh-tw.svg">Printable Zhuyin chart</a>
+          <a class="btn btn-secondary" href="https://peterkuo.github.io/typing-studio/guide/">14-day plan (繁中)</a>
+          <a class="btn btn-secondary" href="https://peterkuo.github.io/typing-studio/offline.html" download="typing-studio.html">Save offline practice</a>
+          <a class="btn btn-secondary" href="https://peterkuo.github.io/typing-studio/teachers/zh-tw/">40-minute lesson (繁中)</a></div>
+      </div>
+    </section>
+    <section>
+      <div class="wrap">
+        <h2>From practice to homework</h2>
         <div class="cards">
-          <div class="card"><h3>01</h3><p>Dynamic floating translucent hands align with your exact keyboard layout and custom finger habits</p></div>
-          <div class="card"><h3>02</h3><p>Real-frequency vocabulary corpora (not random gibberish) plus 17×17 cross-language glosses</p></div>
-          <div class="card"><h3>03</h3><p>Optional gamification, multiplayer F1 races, and 100% offline single-file HTML for classrooms</p></div>
+          <div class="card"><h3>01</h3><p>Choose the keyboard layout separately from the interface language. Switch to English or Korean practice without changing the instructions.</p></div>
+          <div class="card"><h3>02</h3><p>The next exercises adapt to errors and slower keystrokes. Customise finger assignments to suit the learner.</p></div>
+          <div class="card"><h3>03</h3><p>Share a homework link and check several result codes together. The checksum helps detect copying errors.</p></div>
         </div>
       </div>
     </section>
 
     <section class="band">
       <div class="wrap">
-        <h2>Best used for</h2>
+        <h2>Practice tips for class and home</h2>
         <ul class="scenes">
-          <li>Kids and students learning proper 10-finger touch typing at school</li>
-          <li>Language learners practicing Japanese, Korean, Zhuyin, Arabic, Thai, or European keyboards</li>
-          <li>Adults breaking hunt-and-peck habits without ads or subscriptions</li>
+          <li>Start with the F and J bumps. Ask students to find each key by touch before looking down.</li>
+          <li>Print a Zhuyin chart for a family using a laptop with English keycaps.</li>
+          <li>On a phone? Save this guide and open the practice link on a computer with a physical keyboard.</li>
         </ul>
       </div>
     </section>
@@ -95,9 +103,9 @@
       <div class="wrap">
         <h2>Frequently asked questions</h2>
         <div class="faq">
-          <details open><summary>Can teachers use Typing Studio in offline school computer labs?</summary><p>Yes! Press Ctrl+S to save one standalone offline HTML file onto a USB drive — it includes lessons, real-frequency word banks, and serverless homework grading.</p></details>
-          <details open><summary>Is it truly free, ad-free, and no sign-up?</summary><p>Yes. Typing studio is 100% free with zero ads, zero login walls, and transparent MIT open-source code.</p></details>
-          <details open><summary>How do I use it completely offline?</summary><p>Add it to your phone’s Home Screen, or click “Download offline HTML” above to keep a single standalone HTML file that runs without internet.</p></details>
+          <details open><summary>Does this teach Chinese character selection?</summary><p>The exercises teach physical key positions. Choosing Chinese characters in an input method is a separate skill.</p></details>
+          <details open><summary>Do students need an account?</summary><p>No. Post the practice link on your class website. Students can open it on a computer and start typing.</p></details>
+          <details open><summary>What works offline?</summary><p>If the file opens in your browser, save it as HTML. Core typing practice works offline. Multiplayer requires internet access. Speech needs an installed voice for that language.</p></details>
         </div>
       </div>
     </section>
@@ -108,8 +116,6 @@
         <div class="related">
           <a class="rel" href="https://peterkuo.github.io/webApps/about/typing-test-zh/"><strong>Chinese typing test</strong><span>Freshly generated passages test Chinese typing speed without relying on memory.</span></a>
           <a class="rel" href="https://peterkuo.github.io/webApps/about/typing-test-en/"><strong>English Typing Test</strong><span>Random words discourage memorization and reveal weak spots in your typing.</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/mental-math/"><strong>Mental math</strong><span>Set the difficulty and challenge friends to beat your score.</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/flash-deck/"><strong>FlashDeck</strong><span>Memorize faster with flip cards, matching games, audio reads, and smart review timing.</span></a>
         </div>
       </div>
     </section>
