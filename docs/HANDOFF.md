@@ -1,5 +1,9 @@
 # webApps 接手紀錄
 
+## 精選代表作與多語盲打鍵盤
+
+旗艦獨立一列，另 15 款含集合指南針，思維子彈依原列標示 Beta。精選不改清單正式狀態。鍵盤依 typing-studio v032 的 getDefaultLayoutForUiLang、getKeyPrimarySymbol、buildFloatingHandsSVG 與 updateHandAndGuideLine 標準桌機輸出。更新時比對 18 語系實際鍵帽與曲線。德文 Y 用左小指，孟加拉文預設英文配置。1280 線上模式、390 單檔版逐語核對連結、輪廓及指法。
+
 ## R233 首繪語言與復原
 
 維護 locales.js 後執行 node tools/offline.mjs，同步產生 index.html 內首屏與 i18n/ 下 18 份語系資料，連同離線檔一起提交。純升版不改語系內容。tools/languages.mjs 共用原判語邏輯。startup.js 依序啟動，單語檔失敗改讀完整字典，10 秒仍未啟動回到英文靜態入口並可重試。

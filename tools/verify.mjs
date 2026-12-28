@@ -721,3 +721,30 @@ test('startup uses only the chosen language and preserves the static fallback', 
     assert.equal(root.dir,'ltr');
   }
 });
+
+test('featured keyboard uses the 18 Typing Studio defaults and standard finger positions', () => {
+  const source = read('app.js');
+  const layouts = JSON.parse(source.split('const typingLayouts = ')[1].split(';\n')[0]);
+  assert.deepEqual(Object.keys(layouts).sort(), Object.keys(messages).sort());
+  const defaults = 'en_qwerty zhuyin zh_pinyin ja_romaji ko_2set es_qwerty pt_qwerty fr_azerty de_qwertz it_qwerty ru_jcuken tr_q ar_101 hi_inscript en_qwerty id_qwerty vi_telex th_kedmanee';
+  const order = 'en zh-TW zh-CN ja ko es pt fr de it ru tr ar hi bn id vi th'.split(' ');
+  assert.equal(order.map(l => layouts[l][0]).join(' '), defaults);
+  const geometry = JSON.parse(source.split('const typingGeometry = ')[1].split(';\n')[0]);
+  const guides = JSON.parse(source.split('const typingGuides = ')[1].split(';\n')[0]);
+  for (const [lang, [,keys,shape,zone]] of Object.entries(layouts)) {
+    const {centers, fingers} = geometry[shape];
+    const {target, curve} = guides[zone];
+    assert.equal(keys.length,30);
+    assert.equal(zone,lang === 'de' ? 'lp' : 'ri');
+    assert.equal(target,lang === 'de' ? 20 : 5);
+    const [, ,x,y] = fingers.find(([id])=>id===zone);
+    assert.ok(curve.startsWith('M '+x+' '+y+' Q '));
+    assert.deepEqual(curve.split(' ').slice(-2).map(Number),centers[target]);
+  }
+  assert.equal(layouts['zh-TW'][1][5],'ㄗ');
+  assert.equal(layouts.de[1][20],'Y');
+  assert.equal(layouts.fr[1].slice(0,6).join(''),'AZERTY');
+  const picks = source.split('const FEATURED_SLUGS = [')[1].split('];')[0].match(/[a-z0-9-]+/g);
+  assert.equal(new Set(picks).size,15);
+  assert.ok(picks.includes('find-me') && !picks.includes('typing-studio'));
+});

@@ -339,17 +339,19 @@ dialog .info{margin-bottom:8px}
 .featured-jump{min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid #c7ddd1;background:#fff;color:var(--green);font-size:13px;font-weight:600;white-space:nowrap}
 .typing-feature:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;padding:10px 14px;margin:0 0 14px;background:#e5f2ec;color:#144c3c;border-inline-start:4px solid #136957;border-radius:8px}
 .typing-feature a{display:inline-flex;align-items:center;min-height:40px;color:inherit;font-size:.9em;font-weight:650;text-underline-offset:4px}
-.typing-feature a:first-child{margin-inline-end:auto;font-size:1em;font-weight:750;text-decoration:none}
+.typing-feature a:first-child{font-size:1em;font-weight:750;text-decoration:none}
 .typing-feature a:first-child:hover{text-decoration:underline}
-.typing-feature a:nth-child(2){background:#136957;color:white;text-decoration:none;padding:4px 14px;border-radius:8px}
+.typing-feature a:nth-child(3){background:#136957;color:white;text-decoration:none;padding:4px 14px;border-radius:8px}
 .typing-feature a:focus-visible{outline:3px solid #a3490c;outline-offset:3px}
-@media(max-width:640px){.typing-feature a:first-child{flex-basis:100%}}
+.typing-feature .typing-diagram{justify-content:center;flex:1 1 188px;min-width:0}
+.typing-diagram svg{width:100%;max-width:340px;display:block}
+@media(max-width:810px){
+  .typing-feature:not([hidden]){justify-content:center}
+  .typing-feature a:first-child{flex-basis:100%;justify-content:center;text-align:center}
+  .typing-feature .typing-diagram{flex-basis:100%}
+}
 
 .featured-jump:hover{background:#edf6f1;border-color:var(--green)}
-.featured-lane{margin-top:14px}
-.featured-lane:first-of-type{margin-top:0}
-.featured-lane-title{display:flex;align-items:center;gap:6px;margin:0 0 8px;font-size:13.5px;font-weight:700;color:#3d5c50;letter-spacing:.01em}
-.featured-lane-title small{font-size:12px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
 .featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .featured-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:start;gap:4px 10px;padding:12px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;min-width:0;transition:border-color .15s,background-color .15s}
 .featured-card .tile{grid-row:1/3;grid-column:1;width:38px;height:38px;border-radius:11px;padding:8px;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none;align-self:center}
@@ -396,6 +398,13 @@ dialog .info{margin-bottom:8px}
 </style>
 </head>
 <body>
+  <template id="typingKeys">
+    <svg viewBox="0 54 862 320" xmlns="http://www.w3.org/2000/svg" direction="ltr" aria-hidden="true" focusable="false">
+      <defs><marker id="typingArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 1L10 5L0 9Z"/></marker></defs>
+      <rect x="10" y="60" width="842" height="239" rx="24" fill="#bedbd0"/>
+      <g class="key-demo" fill="none" stroke-linejoin="round" stroke-linecap="round" text-anchor="middle" font-family="system-ui,sans-serif"></g>
+    </svg>
+  </template>
   <noscript>Enable JavaScript for language selection, search and filters. Tool links work without it.</noscript>
   <p id="startupError" lang="en" dir="ltr">Showing the basic directory. <button type="button" onclick="history.go(0)">Try again</button></p>
   <main>
@@ -35557,32 +35566,29 @@ let activeAudience = readInitialAudience();
 
 const TAGS = ["board","master-ai","mahjong","cards","puzzle","party","calm","quotes","pdf","photo","study","time","music","finance","law","measure","care","utility","audience","regional"];
 
-const FEATURED_GROUPS = [
-  { key: 'board', slugs: ['xiangqi-master','chess-master','go-19x19-master','shogi-master','othello-master','gomoku-master','dark-chess','battleship'] },
-  { key: 'cards', slugs: ['taiwan-mahjong','riichi-mahjong','hongkong-mahjong','big-two','texas-holdem','dou-dizhu'] },
-  { key: 'daily', slugs: ['note-paper','clock','timer','calculator','focus-clock','countdown','big-text-board','print-sheet','same-frame','fill-light','find-me','dice'] },
-  { key: 'craft', slugs: ['typing-studio','mental-math','sound-meter','tuner'] }
+const FEATURED_SLUGS = [
+  'xiangqi-master', 'chess-master', 'gomoku-master', 'riichi-mahjong', 'texas-holdem', 'note-paper', 'simple-stopwatch', 'big-text-board', 'countdown', 'same-frame', 'find-me', 'dice', 'mental-math', 'mental-bullets', 'us-plan-showdown'
 ];
 
 const FEATURED_I18N = {
-  en:     { title:'Featured stable releases', jump:'Explore all {n}', explore:'Explore all tools', hideBeta:'Stable only', regionalSummary:'Regional tools ({n} · {c} regions)', lanes:{ board:'Board & Grandmaster AI', cards:'Mahjong & Card Classics', daily:'Everyday Essentials', craft:'Study, Measure & Music' } },
-  'zh-TW':{ title:'精選正式版代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'僅看正式版', regionalSummary:'各國特化工具（{n} 款 · {c} 國）', lanes:{ board:'棋類大師旗艦', cards:'麻將與撲克代表', daily:'高頻精品日常工具', craft:'學習・測量・音樂' } },
-  'zh-CN':{ title:'精选正式版代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'仅看正式版', regionalSummary:'各国特化工具（{n} 款 · {c} 国）', lanes:{ board:'棋类大师旗舰', cards:'麻将与扑克代表', daily:'高频精品日常工具', craft:'学习・测量・音乐' } },
-  ja:     { title:'厳選・正式版コレクション', jump:'全 {n} 件を見る', explore:'すべてのツール', hideBeta:'正式版のみ', regionalSummary:'地域特化ツール（{n} 件・{c} 地域）', lanes:{ board:'ボードゲーム＆最強AI', cards:'麻雀＆トランプ定番', daily:'毎日の定番ツール', craft:'学習・計測・音楽' } },
-  ko:     { title:'엄선된 정식 버전', jump:'전체 {n}개 보기', explore:'전체 도구 탐색', hideBeta:'정식 버전만', regionalSummary:'지역 특화 도구 ({n}개 · {c}개국)', lanes:{ board:'보드게임 & 마스터 AI', cards:'마작 & 카드 대표작', daily:'일상 필수 도구', craft:'학습·측정·음악' } },
-  es:     { title:'Destacados estables', jump:'Ver las {n} apps', explore:'Explorar todas', hideBeta:'Solo estables', regionalSummary:'Herramientas regionales ({n} · {c} países)', lanes:{ board:'Juegos de mesa e IA', cards:'Mahjong y cartas', daily:'Esenciales diarios', craft:'Estudio, medida y música' } },
-  pt:     { title:'Destaques estáveis', jump:'Explorar {n} apps', explore:'Explorar tudo', hideBeta:'Só estáveis', regionalSummary:'Ferramentas regionais ({n} · {c} países)', lanes:{ board:'Tabuleiro e IA Mestre', cards:'Mahjong e cartas', daily:'Essenciais do dia', craft:'Estudo, medida e música' } },
-  fr:     { title:'Sélection stable', jump:'Voir les {n} outils', explore:'Tout explorer', hideBeta:'Stables uniquement', regionalSummary:'Outils régionaux ({n} · {c} pays)', lanes:{ board:'Jeux de plateau & IA', cards:'Mahjong & cartes', daily:'Essentiels quotidiens', craft:'Étude, mesure & musique' } },
-  de:     { title:'Ausgewählte Vollversionen', jump:'Alle {n} ansehen', explore:'Alle Tools entdecken', hideBeta:'Nur stabil', regionalSummary:'Regionale Tools ({n} · {c} Länder)', lanes:{ board:'Brettspiele & Meister-KI', cards:'Mahjong & Karten', daily:'Alltags-Klassiker', craft:'Lernen, Messen & Musik' } },
-  it:     { title:'Selezionati stabili', jump:'Esplora tutti ({n})', explore:'Esplora tutti', hideBeta:'Solo stabili', regionalSummary:'Strumenti regionali ({n} · {c} paesi)', lanes:{ board:'Giochi da tavolo e IA', cards:'Mahjong e carte', daily:'Essenziali quotidiani', craft:'Studio, misura e musica' } },
-  ru:     { title:'Избранные стабильные', jump:'Все {n} инстр.', explore:'Все инструменты', hideBeta:'Без Beta', regionalSummary:'Региональные ({n} · {c} стран)', lanes:{ board:'Настольные и ИИ', cards:'Маджонг и карты', daily:'На каждый день', craft:'Учёба, замеры и музыка' } },
-  tr:     { title:'Öne çıkan kararlı sürümler', jump:'Tüm {n} araç', explore:'Tüm araçları keşfet', hideBeta:'Yalnızca kararlı', regionalSummary:'Bölgesel araçlar ({n} · {c} ülke)', lanes:{ board:'Masa oyunları ve YZ', cards:'Mahjong ve kartlar', daily:'Günlük temel araçlar', craft:'Çalışma, ölçüm ve müzik' } },
-  ar:     { title:'إصدارات مستقرة مختارة', jump:'استكشف الكل ({n})', explore:'استكشف جميع الأدوات', hideBeta:'المستقرة فقط', regionalSummary:'أدوات إقليمية ({n} · {c} دولة)', lanes:{ board:'ألعاب الطاولة والذكاء', cards:'ماجونغ وورق', daily:'أساسيات يومية', craft:'دراسة وقياس وموسيقى' } },
-  hi:     { title:'चुनिंदा स्थिर संस्करण', jump:'सभी {n} देखें', explore:'सभी टूल देखें', hideBeta:'केवल स्थिर', regionalSummary:'क्षेत्रीय टूल ({n} · {c} देश)', lanes:{ board:'बोर्ड गेम और AI', cards:'माहजोंग और कार्ड', daily:'दैनिक आवश्यक टूल', craft:'अध्ययन, माप और संगीत' } },
-  bn:     { title:'নির্বাচিত স্থিতিশীল সংস্করণ', jump:'সব {n}টি দেখুন', explore:'সব টুল দেখুন', hideBeta:'শুধু স্থিতিশীল', regionalSummary:'আঞ্চলিক টুল ({n}টি · {c} দেশ)', lanes:{ board:'বোর্ড গেম ও AI', cards:'মাহজং ও তাস', daily:'দৈনন্দিন প্রয়োজনীয়', craft:'পড়াশোনা, পরিমাপ ও সংগীত' } },
-  id:     { title:'Pilihan versi stabil', jump:'Lihat semua {n}', explore:'Jelajahi semua alat', hideBeta:'Stabil saja', regionalSummary:'Alat regional ({n} · {c} negara)', lanes:{ board:'Papan & AI Master', cards:'Mahjong & kartu', daily:'Alat harian utama', craft:'Belajar, ukur & musik' } },
-  vi:     { title:'Bản chính thức nổi bật', jump:'Xem tất cả {n}', explore:'Khám phá tất cả', hideBeta:'Chỉ bản chính thức', regionalSummary:'Công cụ theo khu vực ({n} · {c} quốc gia)', lanes:{ board:'Cờ bàn & AI Đại sư', cards:'Mạt chược & bài', daily:'Tiện ích hằng ngày', craft:'Học tập, đo đạc & nhạc' } },
-  th:     { title:'รุ่นเสถียรคัดสรร', jump:'ดูทั้งหมด {n} รายการ', explore:'สำรวจเครื่องมือทั้งหมด', hideBeta:'เฉพาะรุ่นเสถียร', regionalSummary:'เครื่องมือเฉพาะประเทศ ({n} · {c} ประเทศ)', lanes:{ board:'เกมกระดานและ AI ระดับเซียน', cards:'ไพ่นกกระจอกและไพ่', daily:'เครื่องมือประจำวัน', craft:'การเรียน วัดขนาด และดนตรี' } }
+  en:     { title:'Featured picks', jump:'Explore all {n}', explore:'Explore all tools', hideBeta:'Stable only', regionalSummary:'Regional tools ({n} · {c} regions)' },
+  'zh-TW':{ title:'精選代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'僅看正式版', regionalSummary:'各國特化工具（{n} 款 · {c} 國）' },
+  'zh-CN':{ title:'精选代表作', jump:'探索全部 {n} 款', explore:'探索全部工具', hideBeta:'仅看正式版', regionalSummary:'各国特化工具（{n} 款 · {c} 国）' },
+  ja:     { title:'おすすめ', jump:'全 {n} 件を見る', explore:'すべてのツール', hideBeta:'正式版のみ', regionalSummary:'地域特化ツール（{n} 件・{c} 地域）' },
+  ko:     { title:'추천 앱', jump:'전체 {n}개 보기', explore:'전체 도구 탐색', hideBeta:'정식 버전만', regionalSummary:'지역 특화 도구 ({n}개 · {c}개국)' },
+  es:     { title:'Destacados', jump:'Ver las {n} apps', explore:'Explorar todas', hideBeta:'Solo estables', regionalSummary:'Herramientas regionales ({n} · {c} países)' },
+  pt:     { title:'Destaques', jump:'Explorar {n} apps', explore:'Explorar tudo', hideBeta:'Só estáveis', regionalSummary:'Ferramentas regionais ({n} · {c} países)' },
+  fr:     { title:'Notre sélection', jump:'Voir les {n} outils', explore:'Tout explorer', hideBeta:'Stables uniquement', regionalSummary:'Outils régionaux ({n} · {c} pays)' },
+  de:     { title:'Empfehlungen', jump:'Alle {n} ansehen', explore:'Alle Tools entdecken', hideBeta:'Nur stabil', regionalSummary:'Regionale Tools ({n} · {c} Länder)' },
+  it:     { title:'In evidenza', jump:'Esplora tutti ({n})', explore:'Esplora tutti', hideBeta:'Solo stabili', regionalSummary:'Strumenti regionali ({n} · {c} paesi)' },
+  ru:     { title:'Рекомендуем', jump:'Все {n} инстр.', explore:'Все инструменты', hideBeta:'Без Beta', regionalSummary:'Региональные ({n} · {c} стран)' },
+  tr:     { title:'Öne çıkanlar', jump:'Tüm {n} araç', explore:'Tüm araçları keşfet', hideBeta:'Yalnızca kararlı', regionalSummary:'Bölgesel araçlar ({n} · {c} ülke)' },
+  ar:     { title:'مختارات', jump:'استكشف الكل ({n})', explore:'استكشف جميع الأدوات', hideBeta:'المستقرة فقط', regionalSummary:'أدوات إقليمية ({n} · {c} دولة)' },
+  hi:     { title:'चुनिंदा ऐप्स', jump:'सभी {n} देखें', explore:'सभी टूल देखें', hideBeta:'केवल स्थिर', regionalSummary:'क्षेत्रीय टूल ({n} · {c} देश)' },
+  bn:     { title:'নির্বাচিত অ্যাপ', jump:'সব {n}টি দেখুন', explore:'সব টুল দেখুন', hideBeta:'শুধু স্থিতিশীল', regionalSummary:'আঞ্চলিক টুল ({n}টি · {c} দেশ)' },
+  id:     { title:'Pilihan', jump:'Lihat semua {n}', explore:'Jelajahi semua alat', hideBeta:'Stabil saja', regionalSummary:'Alat regional ({n} · {c} negara)' },
+  vi:     { title:'Ứng dụng nổi bật', jump:'Xem tất cả {n}', explore:'Khám phá tất cả', hideBeta:'Chỉ bản chính thức', regionalSummary:'Công cụ theo khu vực ({n} · {c} quốc gia)' },
+  th:     { title:'แอปแนะนำ', jump:'ดูทั้งหมด {n} รายการ', explore:'สำรวจเครื่องมือทั้งหมด', hideBeta:'เฉพาะรุ่นเสถียร', regionalSummary:'เครื่องมือเฉพาะประเทศ ({n} · {c} ประเทศ)' }
 };
 const TAG_NAMES = {
   "en": {
@@ -36057,7 +36063,7 @@ entries.forEach((entry,i)=>{
 });
 for (const link of document.links) selectableLink(link);
 
-// Build Featured Official Showcase + Explore bar + compact tag filter bar.
+// Build curated picks + Explore bar + compact tag filter bar.
 const entryTags = new Map();
 const entryBySlug = new Map();
 for (const entry of entries) {
@@ -36098,17 +36104,127 @@ typingFeature.className = 'typing-feature';
 const typingIntro = document.createElement('a');
 const typingPractice = document.createElement('a');
 const typingLesson = document.createElement('a');
-typingFeature.append(typingIntro, typingPractice, typingLesson);
+const typingDiagram = document.createElement('a');
+typingDiagram.className = 'typing-diagram';
+typingDiagram.append(document.getElementById('typingKeys').content.cloneNode(true));
+typingFeature.append(typingIntro, typingDiagram, typingPractice, typingLesson);
 featuredSection.append(typingFeature);
+/* Keyboard illustration adapted from TaiOne Typing Studio v032.
+MIT License (Applies to Original Source Code Only)
+
+Copyright (c) 2026 peterkuo
+Copyright (c) 2026 TaiOne (original contributions)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+const typingLayouts = {
+  "en": ["en_qwerty",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L",";","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "zh-TW": ["zhuyin",["ㄆ","ㄊ","ㄍ","ㄐ","ㄔ","ㄗ","ㄧ","ㄛ","ㄟ","ㄣ","ㄇ","ㄋ","ㄎ","ㄑ","ㄕ","ㄘ","ㄨ","ㄜ","ㄠ","ㄤ","ㄈ","ㄌ","ㄏ","ㄒ","ㄖ","ㄙ","ㄩ","ㄝ","ㄡ","ㄥ"],"standard","ri"],
+  "zh-CN": ["zh_pinyin",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L",";","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "ja": ["ja_romaji",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L",";","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "ko": ["ko_2set",["ㅂ","ㅈ","ㄷ","ㄱ","ㅅ","ㅛ","ㅕ","ㅑ","ㅐ","ㅔ","ㅁ","ㄴ","ㅇ","ㄹ","ㅎ","ㅗ","ㅓ","ㅏ","ㅣ",";","ㅋ","ㅌ","ㅊ","ㅍ","ㅠ","ㅜ","ㅡ",",",".","/"],"offset","ri"],
+  "es": ["es_qwerty",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L","Ñ","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "pt": ["pt_qwerty",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L","Ç","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "fr": ["fr_azerty",["A","Z","E","R","T","Y","U","I","O","P","Q","S","D","F","G","H","J","K","L","M","W","X","C","V","B","N",",",",",".","/"],"standard","ri"],
+  "de": ["de_qwertz",["Q","W","E","R","T","Z","U","I","O","P","A","S","D","F","G","H","J","K","L","Ö","Y","X","C","V","B","N","M",",",".","/"],"standard","lp"],
+  "it": ["it_qwerty",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L",";","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "ru": ["ru_jcuken",["Й","Ц","У","К","Е","Н","Г","Ш","Щ","З","Ф","Ы","В","А","П","Р","О","Л","Д","Ж","Я","Ч","С","М","И","Т","Ь","Б","Ю","/"],"standard","ri"],
+  "tr": ["tr_q",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L","Ş","Z","X","C","V","B","N","M","Ö","Ç","/"],"standard","ri"],
+  "ar": ["ar_101",["ض","ص","ث","ق","ف","غ","ع","ه","خ","ح","ش","س","ي","ب","ل","ا","ت","ن","م","ك","ئ","ء","ؤ","ر","لا","ى","ة","و","ز","ظ"],"standard","ri"],
+  "hi": ["hi_inscript",["ौ","ै","ा","ी","ू","ब","ह","ग","द","ज","ो","े","्","ि","ु","प","र","क","त","च","ॆ","ं","म","न","व","ल","स",",",".","य"],"offset","ri"],
+  "bn": ["en_qwerty",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L",";","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "id": ["id_qwerty",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L",";","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "vi": ["vi_telex",["Q","W","E","R","T","Y","U","I","O","P","A","S","D","F","G","H","J","K","L",";","Z","X","C","V","B","N","M",",",".","/"],"standard","ri"],
+  "th": ["th_kedmanee",["ๆ","ไ","ำ","พ","ะ","ั","ี","ร","น","ย","ฟ","ห","ก","ด","เ","้","่","า","ส","ว","ผ","ป","แ","อ","ิ","ื","ท","ม","ใ","ฝ"],"offset","ri"]
+};
+const typingGeometry = {
+  "standard": {"centers":[[62.5,105.4],[138,105.4],[213.5,105.4],[289,105.4],[364.4,105.4],[439.9,105.4],[515.4,105.4],[590.8,105.4],[666.3,105.4],[741.8,105.4],[78.9,178.1],[154.3,178.1],[229.8,178.1],[305.3,178.1],[380.8,178.1],[456.2,178.1],[531.7,178.1],[607.2,178.1],[682.6,178.1],[758.1,178.1],[102,250.8],[177.5,250.8],[252.9,250.8],[328.4,250.8],[403.9,250.8],[479.3,250.8],[554.8,250.8],[630.3,250.8],[705.8,250.8],[781.2,250.8]],"palms":["M 80.9 265.0 Q 192.1 251.0 303.3 263.0 L 309.3 293.0 Q 192.1 368.7 78.9 354.7 Z","M 533.7 263.0 Q 644.9 251.0 756.1 265.0 L 758.1 354.7 Q 644.9 368.7 527.7 293.0 Z"],"fingers":[["lp","M 74.8 269.2 L 64.5 180.0 A 14.5 14.5 0 1 1 93.2 176.2 L 107.0 264.9 Z",78.9,178.1],["lr","M 145.2 260.4 L 139.9 179.4 A 14.5 14.5 0 1 1 168.8 176.9 L 177.5 257.6 Z",154.3,178.1],["lm","M 212.6 256.8 L 215.3 177.9 A 14.5 14.5 0 1 1 244.3 178.3 L 245.1 257.2 Z",229.8,178.1],["li","M 277.2 261.8 L 290.9 176.1 A 14.5 14.5 0 1 1 319.6 180.1 L 309.4 266.3 Z",305.3,178.1],["lthumb","M 297.6 281.1 L 334.5 307.0 A 15.1 15.1 0 1 1 318.5 332.6 L 279.0 310.9 Z",326.5,319.8],["rthumb","M 554.4 312.6 L 485.5 334.1 A 15.1 15.1 0 1 1 475.5 305.6 L 542.9 279.5 Z",480.5,319.8],["ri","M 527.6 266.3 L 517.3 180.1 A 14.5 14.5 0 1 1 546.0 176.1 L 559.8 261.8 Z",531.7,178.1],["rm","M 591.9 257.2 L 592.7 178.3 A 14.5 14.5 0 1 1 621.7 177.9 L 624.4 256.8 Z",607.2,178.1],["rr","M 659.4 257.6 L 668.2 176.9 A 14.5 14.5 0 1 1 697.1 179.4 L 691.8 260.4 Z",682.6,178.1],["rp","M 730.0 264.9 L 743.7 176.2 A 14.5 14.5 0 1 1 772.5 180.0 L 762.2 269.2 Z",758.1,178.1]]},
+  "offset": {"centers":[[62.5,105.4],[138,105.4],[213.5,105.4],[289,105.4],[364.4,105.4],[439.9,105.4],[515.4,105.4],[590.8,105.4],[666.3,105.4],[741.8,105.4],[78.9,178.1],[154.3,178.1],[229.8,178.1],[305.3,178.1],[380.8,178.1],[456.2,178.1],[531.7,178.1],[607.2,178.1],[682.6,178.1],[758.1,178.1],[121.7,250.8],[197.2,250.8],[272.6,250.8],[348.1,250.8],[423.6,250.8],[499,250.8],[574.5,250.8],[650,250.8],[725.5,250.8],[800.9,250.8]],"palms":["M 80.9 265.0 Q 192.1 251.0 303.3 263.0 L 309.3 293.0 Q 192.1 368.7 78.9 354.7 Z","M 533.7 263.0 Q 644.9 251.0 756.1 265.0 L 758.1 354.7 Q 644.9 368.7 527.7 293.0 Z"],"fingers":[["lp","M 74.8 269.2 L 64.5 180.0 A 14.5 14.5 0 1 1 93.2 176.2 L 107.0 264.9 Z",78.9,178.1],["lr","M 145.2 260.4 L 139.9 179.4 A 14.5 14.5 0 1 1 168.8 176.9 L 177.5 257.6 Z",154.3,178.1],["lm","M 212.6 256.8 L 215.3 177.9 A 14.5 14.5 0 1 1 244.3 178.3 L 245.1 257.2 Z",229.8,178.1],["li","M 277.2 261.8 L 290.9 176.1 A 14.5 14.5 0 1 1 319.6 180.1 L 309.4 266.3 Z",305.3,178.1],["lthumb","M 295.0 279.8 L 352.2 305.9 A 15.1 15.1 0 1 1 340.8 333.8 L 281.7 312.3 Z",346.5,319.8],["rthumb","M 556.4 311.8 L 507.2 333.3 A 15.1 15.1 0 1 1 493.8 306.3 L 540.9 280.3 Z",500.5,319.8],["ri","M 527.6 266.3 L 517.3 180.1 A 14.5 14.5 0 1 1 546.0 176.1 L 559.8 261.8 Z",531.7,178.1],["rm","M 591.9 257.2 L 592.7 178.3 A 14.5 14.5 0 1 1 621.7 177.9 L 624.4 256.8 Z",607.2,178.1],["rr","M 659.4 257.6 L 668.2 176.9 A 14.5 14.5 0 1 1 697.1 179.4 L 691.8 260.4 Z",682.6,178.1],["rp","M 730.0 264.9 L 743.7 176.2 A 14.5 14.5 0 1 1 772.5 180.0 L 762.2 269.2 Z",758.1,178.1]]}
+};
+const typingGuides = {
+  "ri": {"curve":"M 531.7 178.1 Q 485.8 116.0 439.9 105.4","accent":"#e11d48","target":5},
+  "lp": {"curve":"M 78.9 178.1 Q 90.5 197.7 102.0 250.8","accent":"#d97706","target":20}
+};
+
+// Typing Studio v032 standard desktop hand geometry, cropped to the letter rows.
+// Keys are indexed by physical position, never by translated character.
+function drawTypingGuide(code) {
+  const [layout, labels, geometry, zone] = typingLayouts[code];
+  const {centers, palms, fingers} = typingGeometry[geometry];
+  const {curve, accent, target} = typingGuides[zone];
+  const svg = typingDiagram.querySelector('svg');
+  const group = svg.querySelector('.key-demo');
+  group.replaceChildren();
+  const add = (tag, attrs) => {
+    const node = document.createElementNS(svg.namespaceURI, tag);
+    for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, value);
+    group.append(node);
+    return node;
+  };
+  const key = labels[target];
+  svg.dataset.layout = layout;
+  svg.dataset.finger = zone;
+  svg.querySelector('marker path').setAttribute('fill', accent);
+  centers.forEach(([x,y], i) => {
+    const active = i === target;
+    add('rect', {x:x-34, y:y-32, width:68, height:64, rx:10, fill:active ? accent : '#fff'});
+    const text = add('text', {x, y:y+10, 'font-size':active && key !== 'Y' ? 29 : 33,
+      'font-weight':active ? 800 : 600, fill:active ? 'white' : '#244c42'});
+    text.textContent = active && key !== 'Y' ? 'Y' + key : labels[i];
+  });
+  for (const d of palms) add('path', {d, stroke:'#48746c', 'stroke-width':4});
+  for (const [finger,d,cx,cy] of fingers) {
+    const active = finger === zone;
+    add('path', {d, stroke:active ? accent : '#48746c', 'stroke-width':active ? 6 : 4});
+    if (active) add('circle', {cx,cy,r:7,fill:accent,stroke:'white','stroke-width':2});
+  }
+  add('path', {d:curve, stroke:accent, 'stroke-width':5, 'marker-end':'url(#typingArrow)'});
+  // Keep legends legible beneath the transparent finger outlines at phone sizes.
+  for (const text of group.querySelectorAll('text')) {
+    text.setAttribute('paint-order','stroke');
+    text.setAttribute('stroke', text.getAttribute('fill') === 'white' ? accent : 'white');
+    text.setAttribute('stroke-width','3');
+    group.append(text);
+  }
+  const from = labels[zone === 'lp' ? 10 : 16];
+  const name = code === 'zh-TW' ? '右手食指從 J 移到 Y（ㄗ）' :
+    code === 'en' ? 'Right index finger from J to Y' :
+    code === 'de' ? 'Linker kleiner Finger von A nach Y' : from + ' → ' + key;
+  typingDiagram.title = messages[code].app14 + ' · ' + name;
+  typingDiagram.setAttribute('aria-label', typingDiagram.title);
+  return layout;
+}
+
 function updateTypingFeature(code) {
   const zh = code === 'zh-TW';
-  typingFeature.hidden = location.protocol === 'file:' || (!zh && code !== 'en');
-  if (typingFeature.hidden) return;
+  const classroom = location.protocol !== 'file:' && (zh || code === 'en');
+  const layout = drawTypingGuide(code);
   const base = 'https://peterkuo.github.io/';
-  typingIntro.textContent = zh ? '多語盲打｜用實體鍵盤練注音' : 'Typing Studio · Zhuyin on an English keyboard';
+  typingLesson.hidden = !classroom;
+  typingPractice.hidden = !classroom;
+  typingIntro.textContent = !classroom ? messages[code].app14 : zh ? '多語盲打｜用實體鍵盤練注音' : 'Typing Studio · Touch typing';
   typingIntro.setAttribute('href', base + 'webApps/about/' + (zh ? 'zh-tw/' : '') + 'typing-studio/');
-  typingPractice.textContent = zh ? '開始練注音' : 'Practise Zhuyin';
-  typingPractice.setAttribute('href', base + 'typing-studio/?lang=' + (zh ? 'zh-TW' : 'en') + '&kb=zhuyin');
+  const practice = base + 'typing-studio/?lang=' + code + '&kb=' + layout;
+  typingDiagram.setAttribute('href', practice);
+  if (!classroom) typingIntro.setAttribute('href', practice);
+  typingPractice.textContent = zh ? '開始練注音' : 'Start typing';
+  typingPractice.setAttribute('href', practice);
   typingLesson.textContent = zh ? '40 分鐘教案' : 'Teacher guide';
   typingLesson.setAttribute('href', base + 'typing-studio/teachers/' + (zh ? 'zh-tw/' : ''));
 }
@@ -36116,26 +36232,12 @@ function updateTypingFeature(code) {
 
 
 const featuredCards = [];
-const featuredLaneHeadings = new Map();
-for (const group of FEATURED_GROUPS) {
-  const validSlugs = group.slugs.filter(slug => {
-    const origin = entryBySlug.get(slug);
-    return origin && !isBetaEntry(origin);
-  });
-  if (!validSlugs.length) continue;
-  const lane = document.createElement('div');
-  lane.className = 'featured-lane';
-  const laneHeading = document.createElement('h3');
-  laneHeading.className = 'featured-lane-title';
-  const laneLabel = document.createElement('span');
-  const laneNum = document.createElement('small');
-  laneNum.textContent = String(validSlugs.length);
-  laneHeading.append(laneLabel, laneNum);
-  featuredLaneHeadings.set(group.key, laneLabel);
+{
   const grid = document.createElement('div');
   grid.className = 'featured-grid';
-  for (const slug of validSlugs) {
+  for (const slug of FEATURED_SLUGS) {
     const origin = entryBySlug.get(slug);
+    if (!origin) continue;
     const tone = [...origin.classList].find(c => c !== 'entry') || 'forest';
     const card = document.createElement('a');
     card.className = 'featured-card ' + tone;
@@ -36165,10 +36267,9 @@ for (const group of FEATURED_GROUPS) {
     grid.append(card);
     featuredCards.push({ slug, origin, card, strong, small, ver });
   }
-  lane.append(laneHeading, grid);
-  featuredSection.append(lane);
+  featuredSection.append(grid);
 }
-featuredCount.textContent = String(featuredCards.length);
+featuredCount.textContent = String(featuredCards.length + 1);
 
 const exploreBar = document.createElement('div');
 exploreBar.id = 'exploreAll';
@@ -36701,7 +36802,6 @@ function translate(code) {
   featuredJump.textContent = fi.jump.replace('{n}', entries.length) + ' ↓';
   exploreTitle.textContent = fi.explore;
   hideBetaBtn.textContent = fi.hideBeta;
-  for (const [key, labelEl] of featuredLaneHeadings) labelEl.textContent = fi.lanes[key] || key;
   for (const entry of entries) {
     const button=entry.parentNode.querySelector('.copy');
     button.title=t.copyLink;
@@ -36765,6 +36865,12 @@ function translate(code) {
     const titleKey = item.origin.querySelector('strong')?.dataset.text;
     const sumKey = item.origin.querySelector('small')?.dataset.text;
     item.strong.textContent = (titleKey && t[titleKey]) || item.origin.querySelector('strong')?.textContent || item.slug;
+    if (isBetaEntry(item.origin)) {
+      const badge = document.createElement('span');
+      badge.className = 'beta-badge';
+      badge.textContent = 'Beta';
+      item.strong.append(badge);
+    }
     item.small.textContent = (sumKey && t[sumKey]) || item.origin.querySelector('small')?.textContent || '';
     item.card.setAttribute('href', directoryURL(item.origin.href, code));
   }
