@@ -4479,5 +4479,325 @@ window.FEEDBACK_APPS = [
     "zh-CN": "越南薪资 Gross↔Net 试算",
     "ja": "ベトナム給与手取り計算 (Gross↔Net)",
     "ko": "베트남 급여 실수령액 계산기 (VN)"
+  },
+  {
+    "slug": "my-income-tax",
+    "en": "Malaysia Income Tax Calc (MY)",
+    "zh-TW": "馬來西亞 LHDN 個人所得稅",
+    "zh-CN": "马来西亚个人所得税计算器",
+    "ja": "マレーシア個人所得税計算",
+    "ko": "말레이시아 소득세 계산기"
+  },
+  {
+    "slug": "my-tenancy-stamp",
+    "en": "MY Tenancy Stamp & Deposit (Malaysia)",
+    "zh-TW": "馬來西亞租約印花稅與押金",
+    "zh-CN": "马来西亚租约印花税与押金",
+    "ja": "マレーシア賃貸印紙税・敷金計算",
+    "ko": "말레이시아 임대차 인지세·보증금"
+  },
+  {
+    "slug": "my-zakat-rebate",
+    "en": "MY Zakat & Tax Rebate (Malaysia)",
+    "zh-TW": "馬來西亞 Zakat 與所得稅抵扣（MY）",
+    "zh-CN": "马来西亚 Zakat 与所得税抵扣（MY）",
+    "ja": "マレーシア Zakat・所得税控除（MY）",
+    "ko": "말레이시아 자카트·소득세 공제 (MY)"
+  },
+  {
+    "slug": "ph-rent-control",
+    "en": "PH Rent Control & Deposit (Philippines)",
+    "zh-TW": "菲律賓租金管制與押金檢核（PH）",
+    "zh-CN": "菲律宾租金管制与押金核查（PH）",
+    "ja": "フィリピン家賃規制・敷金チェッカー（PH）",
+    "ko": "필리핀 임대료 상한·보증금 계산기 (PH)"
+  },
+  {
+    "slug": "ph-retirement-ra7641",
+    "en": "PH RA 7641 Retirement Pay",
+    "zh-TW": "菲律賓 RA 7641 退休金",
+    "zh-CN": "菲律宾 RA 7641 退休金",
+    "ja": "フィリピン RA 7641 退職金",
+    "ko": "필리핀 RA 7641 퇴직금"
+  },
+  {
+    "slug": "ie-bik-car",
+    "en": "Ireland Company Car BIK Calc",
+    "zh-TW": "愛爾蘭公司車 BIK 福利稅",
+    "zh-CN": "爱尔兰公司车 BIK 福利税",
+    "ja": "アイルランド社用車 BIK 税額計算",
+    "ko": "아일랜드 법인차 BIK 세금 계산기"
+  },
+  {
+    "slug": "ie-pension-relief",
+    "en": "IE Pension Tax Relief (Ireland)",
+    "zh-TW": "愛爾蘭退休金減稅上限",
+    "zh-CN": "爱尔兰养老金减税上限",
+    "ja": "アイルランド年金税額控除上限",
+    "ko": "아일랜드 연금 세액공제 한도"
+  },
+  {
+    "slug": "ie-vat-split",
+    "en": "IE VAT & Threshold Calc (Ireland)",
+    "zh-TW": "愛爾蘭 VAT 拆算與登記門檻",
+    "zh-CN": "爱尔兰 VAT 拆算与登记门槛",
+    "ja": "アイルランドVAT・登録閾値計算",
+    "ko": "아일랜드 VAT·등록 기준 계산기"
+  },
+  {
+    "slug": "ph-vat-ewt",
+    "en": "PH VAT 12% & EWT Invoice (Philippines)",
+    "zh-TW": "菲律賓 VAT 12% 與預扣 EWT 發票試算",
+    "zh-CN": "菲律宾 VAT 12% 与预扣 EWT 发票计算",
+    "ja": "フィリピンVAT 12%・源泉税EWT計算",
+    "ko": "필리핀 VAT 12%·원천세 EWT 계산기"
+  },
+  {
+    "slug": "no-feriepenger",
+    "en": "NO Feriepenger Calculator (Norway)",
+    "zh-TW": "挪威 10.2%·12% 假期薪資 (挪威)",
+    "zh-CN": "挪威 10.2%·12% 假期薪资 (挪威)",
+    "ja": "ノルウェー休暇手当 10.2%·12% (ノルウェー)",
+    "ko": "노르웨이 휴가수당 10.2%·12% (노르웨이)"
+  },
+  {
+    "slug": "se-postnord-size",
+    "en": "PostNord SE Size & Rate (Sweden)",
+    "zh-TW": "瑞典 PostNord 尺寸郵資",
+    "zh-CN": "瑞典 PostNord 尺寸邮资",
+    "ja": "スウェーデン PostNord 郵便・小包料金",
+    "ko": "스웨덴 PostNord 규격·우편요금"
+  },
+  {
+    "slug": "no-ask-skatt",
+    "en": "NO ASK & 37.84% Share Tax",
+    "zh-TW": "挪威 ASK 帳戶與 37.84% 股利稅",
+    "zh-CN": "挪威 ASK 账户与 37.84% 股息税",
+    "ja": "ノルウェー ASK・株式税 37.84% 計算",
+    "ko": "노르웨이 ASK·배당세 37.84% 계산기"
+  },
+  {
+    "slug": "no-bolig-doc",
+    "en": "Norway Stamp Duty & 5x DTI",
+    "zh-TW": "挪威買房印花稅與 5x DTI",
+    "zh-CN": "挪威购房印花税与 5x DTI",
+    "ja": "ノルウェー住宅印紙税・5倍DTI",
+    "ko": "노르웨이 주택 인지세·5배 DTI"
+  },
+  {
+    "slug": "no-elbil-mva",
+    "en": "Norway EV MVA & Weight Tax (NO)",
+    "zh-TW": "挪威電動車 500k MVA 與重量稅",
+    "zh-CN": "挪威电动车 500k MVA 与重量税",
+    "ja": "ノルウェーEV 500k MVA・重量税計算",
+    "ko": "노르웨이 전기차 500k MVA·중량세"
+  },
+  {
+    "slug": "no-mva-enk",
+    "en": "Norway MVA 25% & ENK Check",
+    "zh-TW": "挪威 MVA 增值稅與 ENK 門檻",
+    "zh-CN": "挪威 MVA 增值税与 ENK 门槛",
+    "ja": "ノルウェー MVA・ENK 判定",
+    "ko": "노르웨이 MVA·ENK 계산기"
+  },
+  {
+    "slug": "pl-uop-vs-b2b",
+    "en": "PL UoP vs B2B Net Calc (Poland)",
+    "zh-TW": "波蘭受僱 UoP 與 B2B 實領計算（波蘭）",
+    "zh-CN": "波兰受雇 UoP 与 B2B 实领计算（波兰）",
+    "ja": "ポーランド UoP・B2B 手取り比較",
+    "ko": "폴란드 UoP·B2B 실수령액 계산기"
+  },
+  {
+    "slug": "pl-najem-ryczalt",
+    "en": "PL Rental Ryczałt 8.5% (Poland)",
+    "zh-TW": "波蘭房東租金平稅 Ryczałt（波蘭）",
+    "zh-CN": "波兰房东租金平税 Ryczałt（波兰）",
+    "ja": "ポーランド家賃定率税 Ryczałt 8.5%（ポーランド）",
+    "ko": "폴란드 임대료 단일세 Ryczałt 8.5%(폴란드)"
+  },
+  {
+    "slug": "pl-pcc-buy",
+    "en": "PL Property PCC & Notary (Poland)",
+    "zh-TW": "波蘭二手房 PCC 2% 與公證費（波蘭）",
+    "zh-CN": "波兰二手房 PCC 2% 与公证费（波兰）",
+    "ja": "ポーランド中古不動産PCC・公証費用（ポーランド）",
+    "ko": "폴란드 중고 주택 PCC·공증비 계산기(폴란드)"
+  },
+  {
+    "slug": "at-brutto-netto",
+    "en": "Austria 14-Salary Brutto-Netto",
+    "zh-TW": "奧地利 14 薪實領試算",
+    "zh-CN": "奥地利 14 薪实领试算",
+    "ja": "オーストリア 14回給与手取り計算",
+    "ko": "오스트리아 14개월 급여 실수령 계산기"
+  },
+  {
+    "slug": "at-abfertigung",
+    "en": "AT Abfertigung Neu Calc",
+    "zh-TW": "奧地利離職金 Abfertigung Neu",
+    "zh-CN": "奥地利离职金 Abfertigung Neu",
+    "ja": "オーストリア退職金 Abfertigung",
+    "ko": "오스트리아 퇴직금 Abfertigung"
+  },
+  {
+    "slug": "at-kaufnebenkosten",
+    "en": "Austria Property Closing Costs",
+    "zh-TW": "奧地利買房雜費總覽",
+    "zh-CN": "奥地利买房杂费计算",
+    "ja": "オーストリア不動産購入諸費用",
+    "ko": "오스트리아 부동산 취득 부대비용"
+  },
+  {
+    "slug": "at-pendlerpauschale",
+    "en": "Austria Commuter Tax Allowance (AT)",
+    "zh-TW": "奧地利通勤免稅額試算 (AT)",
+    "zh-CN": "奥地利通勤免税额计算 (AT)",
+    "ja": "オーストリア通勤控除計算 (AT)",
+    "ko": "오스트리아 통근 세액공제 계산기 (AT)"
+  },
+  {
+    "slug": "at-post-paket",
+    "en": "Austrian Post Size & Rate",
+    "zh-TW": "奧地利郵政尺寸與運費",
+    "zh-CN": "奥地利邮政尺寸与运费",
+    "ja": "オーストリア郵便サイズ・料金計算",
+    "ko": "오스트리아 우편 규격·요금 계산기"
+  },
+  {
+    "slug": "be-opzeg-notice",
+    "en": "BE Notice Weeks (Belgium)",
+    "zh-TW": "比利時法定通知期週數",
+    "zh-CN": "比利时法定通知期周数",
+    "ja": "ベルギー法定解雇・退職予告期間",
+    "ko": "벨기에 법정 해고·퇴직 예고 기간"
+  },
+  {
+    "slug": "be-ecocheque-meal",
+    "en": "BE Meal & Eco Cheques",
+    "zh-TW": "比利時餐券與環保券試算",
+    "zh-CN": "比利时餐券与环保券试算",
+    "ja": "ベルギー食事券・エコ券試算",
+    "ko": "벨기에 식권·에코체크 계산기"
+  },
+  {
+    "slug": "pt-nhr-ifici",
+    "en": "PT IFICI 20% vs IRS",
+    "zh-TW": "葡萄牙 IFICI 20% 稅率比較",
+    "zh-CN": "葡萄牙 IFICI 20% 税率比较",
+    "ja": "ポルトガル IFICI 20% 税比較",
+    "ko": "포르투갈 IFICI 20% 세금 비교"
+  },
+  {
+    "slug": "pt-iva-calc",
+    "en": "Portugal IVA Calc (PT)",
+    "zh-TW": "葡萄牙 IVA 拆算 (PT)",
+    "zh-CN": "葡萄牙 IVA 拆算 (PT)",
+    "ja": "ポルトガル IVA 計算 (PT)",
+    "ko": "포르투갈 IVA 계산기 (PT)"
+  },
+  {
+    "slug": "pt-rescisao-calc",
+    "en": "Portugal Severance & Final Pay",
+    "zh-TW": "葡萄牙離職結算與資遣費",
+    "zh-CN": "葡萄牙离职结算与遣散费",
+    "ja": "ポルトガル退職精算・解雇手当",
+    "ko": "포르투갈 퇴직 정산·해고수당"
+  },
+  {
+    "slug": "dk-aktieskat",
+    "en": "DK Share Tax vs ASK 17%",
+    "zh-TW": "丹麥股票稅 vs ASK 17% 帳戶",
+    "zh-CN": "丹麦股票税 vs ASK 17% 账户",
+    "ja": "デンマーク株式税 vs ASK 17%",
+    "ko": "덴마크 주식세 vs ASK 17%"
+  },
+  {
+    "slug": "dk-korselsfradrag",
+    "en": "DK Commuter Deduction (Denmark)",
+    "zh-TW": "丹麥通勤里程扣除額試算（丹麥）",
+    "zh-CN": "丹麦通勤里程扣除额试算（丹麦）",
+    "ja": "デンマーク通勤控除計算（デンマーク）",
+    "ko": "덴마크 출퇴근 공제 계산기 (덴마크)"
+  },
+  {
+    "slug": "dk-moms-freelance",
+    "en": "DK Moms 25% & Freelance (Denmark)",
+    "zh-TW": "丹麥 Moms 25% 與 B-skat 試算",
+    "zh-CN": "丹麦 Moms 25% 与 B-skat 试算",
+    "ja": "デンマーク Moms 25%・B-skat計算",
+    "ko": "덴마크 Moms 25%·B-skat 계산기"
+  },
+  {
+    "slug": "dk-postnord-size",
+    "en": "DK Parcel Rate (PostNord & DAO)",
+    "zh-TW": "丹麥國內包裹運費 (PostNord & DAO)",
+    "zh-CN": "丹麦国内包裹运费 (PostNord & DAO)",
+    "ja": "デンマーク国内小包料金 (PostNord & DAO)",
+    "ko": "덴마크 국내 택배 요금 (PostNord & DAO)"
+  },
+  {
+    "slug": "mx-aguinaldo-vac",
+    "en": "MX Aguinaldo & Vacaciones (Mexico)",
+    "zh-TW": "墨西哥年終獎金與新制年假",
+    "zh-CN": "墨西哥年终奖金与新制年假",
+    "ja": "メキシコ賞与・有給休暇計算",
+    "ko": "멕시코 아기날도·유급휴가 계산"
+  },
+  {
+    "slug": "mx-isai-buy",
+    "en": "MX Property ISAI & Notary (Mexico)",
+    "zh-TW": "墨西哥買房 ISAI 過戶稅 (Mexico)",
+    "zh-CN": "墨西哥买房 ISAI 过户税 (Mexico)",
+    "ja": "メキシコ不動産 ISAI・公証費用 (MX)",
+    "ko": "멕시코 부동산 ISAI 취득세·공증비"
+  },
+  {
+    "slug": "ae-gratuity-eos",
+    "en": "UAE EOS Gratuity (UAE)",
+    "zh-TW": "阿聯酋離職酬金試算 (UAE)",
+    "zh-CN": "阿联酋离职酬金计算器 (UAE)",
+    "ja": "UAE 退職金計算 (UAE)",
+    "ko": "UAE 퇴직금 계산기 (UAE)"
+  },
+  {
+    "slug": "ae-traffic-salik",
+    "en": "Dubai Salik & Traffic Cost (UAE)",
+    "zh-TW": "杜拜 Salik 過路費與違規黑點（阿聯）",
+    "zh-CN": "迪拜 Salik 过路费与违章扣分（阿联酋）",
+    "ja": "ドバイ Salik 通行料・交通違反（UAE）",
+    "ko": "두바이 Salik 통행료·교통범칙금 (UAE)"
+  },
+  {
+    "slug": "sa-iqama-fees",
+    "en": "Saudi Iqama & Dependent Fee",
+    "zh-TW": "沙烏地 Iqama 與家屬人頭費",
+    "zh-CN": "沙特 Iqama 与家属人头费",
+    "ja": "サウジ居留証・扶養家族費用",
+    "ko": "사우디 이카마·가족 체류비"
+  },
+  {
+    "slug": "sa-rett-vat",
+    "en": "Saudi RETT & VAT",
+    "zh-TW": "沙烏地房產稅與增值稅",
+    "zh-CN": "沙特房产税与增值税",
+    "ja": "サウジ不動産税・VAT",
+    "ko": "사우디 부동산세·VAT"
+  },
+  {
+    "slug": "sa-spl-size",
+    "en": "Saudi Post SPL Size & Rate (SA)",
+    "zh-TW": "沙烏地郵政 SPL 體積重運費",
+    "zh-CN": "沙特邮政 SPL 体积重运费",
+    "ja": "サウジ郵便 SPL 容積重量・送料計算",
+    "ko": "사우디 우체국 SPL 부피무게·요금"
+  },
+  {
+    "slug": "scratch-paper",
+    "en": "Scratch Paper",
+    "zh-TW": "草稿紙",
+    "zh-CN": "草稿纸",
+    "ja": "下書き用紙",
+    "ko": "연습장"
   }
 ];
