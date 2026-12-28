@@ -4799,5 +4799,85 @@ window.FEEDBACK_APPS = [
     "zh-CN": "草稿纸",
     "ja": "下書き用紙",
     "ko": "연습장"
+  },
+  {
+    "slug": "th-income-tax",
+    "en": "TH Personal Income Tax (Thailand)",
+    "zh-TW": "泰國個人所得稅與扣除額（TH）",
+    "zh-CN": "泰国个人所得税与扣除额（TH）",
+    "ja": "タイ個人所得税・控除計算（TH）",
+    "ko": "태국 개인소득세·공제 계산기 (TH)"
+  },
+  {
+    "slug": "th-land-transfer",
+    "en": "TH Property Transfer Tax",
+    "zh-TW": "泰國買房過戶費與 SBT 分攤",
+    "zh-CN": "泰国买房过户费与 SBT 分摊",
+    "ja": "タイ不動産登記費・SBT計算",
+    "ko": "태국 부동산 명의이전세 계산기"
+  },
+  {
+    "slug": "th-ot-calc",
+    "en": "TH Overtime Pay (1.5x·3x)",
+    "zh-TW": "泰國法定加班費倍率試算",
+    "zh-CN": "泰国法定加班费倍率试算",
+    "ja": "タイ法定残業代計算 (1.5x・3x)",
+    "ko": "태국 법정 초과근무 수당 계산기"
+  },
+  {
+    "slug": "th-rental-law",
+    "en": "TH Rental Law & Utility (Thailand)",
+    "zh-TW": "泰國租屋押金與水電費率檢核",
+    "zh-CN": "泰国租房押金与水电费率核查",
+    "ja": "タイ賃貸敷金・電気料金チェッカー",
+    "ko": "태국 임대 보증금·전기요금 검사기"
+  },
+  {
+    "slug": "th-severance-pay",
+    "en": "TH Severance Pay 6-Tier (Thailand)",
+    "zh-TW": "泰國法定遣散費 6 級試算",
+    "zh-CN": "泰国法定遣散费 6 级试算",
+    "ja": "タイ法定解雇手当 6段階計算",
+    "ko": "태국 법정 퇴직금 6단계 계산기"
+  },
+  {
+    "slug": "th-sso-salary",
+    "en": "Thailand Net Salary & SSO Calc",
+    "zh-TW": "泰國薪資實領與社保 SSO",
+    "zh-CN": "泰国薪资实领与社保 SSO",
+    "ja": "タイ手取り給与・社会保険計算",
+    "ko": "태국 실수령액·사회보험 계산기"
+  },
+  {
+    "slug": "th-vat-wht",
+    "en": "Thailand VAT 7% & WHT Invoice",
+    "zh-TW": "泰國 VAT 7% 與預扣稅 WHT",
+    "zh-CN": "泰国 VAT 7% 与预扣税 WHT",
+    "ja": "タイ VAT 7%・源泉徴収(WHT)計算",
+    "ko": "태국 VAT 7%·원천징수(WHT) 계산기"
+  },
+  {
+    "slug": "th-visa-90day",
+    "en": "TH 90-Day TM.47 & 180d Tax",
+    "zh-TW": "泰國 90 天報到與 180 天稅務期",
+    "zh-CN": "泰国 90 天报到与 180 天税务期",
+    "ja": "タイ90日レポート・180日税務日数",
+    "ko": "태국 90일 신고·180일 세무 체류"
+  },
+  {
+    "slug": "vn-ot-calc",
+    "en": "VN Overtime Pay (150-300%)",
+    "zh-TW": "越南加班費試算 (150-300%)",
+    "zh-CN": "越南加班费试算 (150-300%)",
+    "ja": "ベトナム残業代計算 (150-300%)",
+    "ko": "베트남 연장근로수당 계산기"
+  },
+  {
+    "slug": "vn-severance-pay",
+    "en": "VN Severance & BHTN Calc",
+    "zh-TW": "越南離職補助與失業金",
+    "zh-CN": "越南离职补偿与失业金",
+    "ja": "ベトナム退職金・失業保険計算",
+    "ko": "베트남 퇴직금·실업급여 계산기"
   }
 ];

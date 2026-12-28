@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 601 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 611 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -627,6 +627,16 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Saudi RETT & VAT](https://peterkuo.github.io/sa-rett-vat/) | [sa-rett-vat](https://github.com/peterkuo/sa-rett-vat) |
 | [Saudi Post SPL Size & Rate (SA)](https://peterkuo.github.io/sa-spl-size/) | [sa-spl-size](https://github.com/peterkuo/sa-spl-size) |
 | [Scratch Paper](https://peterkuo.github.io/scratch-paper/) | [scratch-paper](https://github.com/peterkuo/scratch-paper) |
+| [TH Personal Income Tax (Thailand)](https://peterkuo.github.io/th-income-tax/) | [th-income-tax](https://github.com/peterkuo/th-income-tax) |
+| [TH Property Transfer Tax](https://peterkuo.github.io/th-land-transfer/) | [th-land-transfer](https://github.com/peterkuo/th-land-transfer) |
+| [TH Overtime Pay (1.5x·3x)](https://peterkuo.github.io/th-ot-calc/) | [th-ot-calc](https://github.com/peterkuo/th-ot-calc) |
+| [TH Rental Law & Utility (Thailand)](https://peterkuo.github.io/th-rental-law/) | [th-rental-law](https://github.com/peterkuo/th-rental-law) |
+| [TH Severance Pay 6-Tier (Thailand)](https://peterkuo.github.io/th-severance-pay/) | [th-severance-pay](https://github.com/peterkuo/th-severance-pay) |
+| [Thailand Net Salary & SSO Calc](https://peterkuo.github.io/th-sso-salary/) | [th-sso-salary](https://github.com/peterkuo/th-sso-salary) |
+| [Thailand VAT 7% & WHT Invoice](https://peterkuo.github.io/th-vat-wht/) | [th-vat-wht](https://github.com/peterkuo/th-vat-wht) |
+| [TH 90-Day TM.47 & 180d Tax](https://peterkuo.github.io/th-visa-90day/) | [th-visa-90day](https://github.com/peterkuo/th-visa-90day) |
+| [VN Overtime Pay (150-300%)](https://peterkuo.github.io/vn-ot-calc/) | [vn-ot-calc](https://github.com/peterkuo/vn-ot-calc) |
+| [VN Severance & BHTN Calc](https://peterkuo.github.io/vn-severance-pay/) | [vn-severance-pay](https://github.com/peterkuo/vn-severance-pay) |
 
 ## Development
 
