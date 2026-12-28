@@ -4927,5 +4927,13 @@ window.FEEDBACK_APPS = [
     "zh-CN": "越南 VAT 8%·10% 与个体户税",
     "ja": "ベトナムVAT 8%·10%・個人事業税計算",
     "ko": "베트남 VAT 8%·10%·개인사업자 세금"
+  },
+  {
+    "slug": "th-post-calc",
+    "en": "Thailand Post Rate Calc",
+    "zh-TW": "泰國郵政運費與尺寸",
+    "zh-CN": "泰国邮政运费与尺寸",
+    "ja": "タイ郵便 国内送料・サイズ計算",
+    "ko": "태국 우체국 요금·규격 계산기"
   }
 ];

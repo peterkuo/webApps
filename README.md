@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 617 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 618 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -643,6 +643,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [VN 13th Month & Tet Bonus](https://peterkuo.github.io/vn-tet-bonus/) | [vn-tet-bonus](https://github.com/peterkuo/vn-tet-bonus) |
 | [VN 183-Day Tax & TRC Check](https://peterkuo.github.io/vn-trc-183day/) | [vn-trc-183day](https://github.com/peterkuo/vn-trc-183day) |
 | [VN VAT & Household Tax (Vietnam)](https://peterkuo.github.io/vn-vat-invoice/) | [vn-vat-invoice](https://github.com/peterkuo/vn-vat-invoice) |
+| [Thailand Post Rate Calc](https://peterkuo.github.io/th-post-calc/) | [th-post-calc](https://github.com/peterkuo/th-post-calc) |
 
 ## Development
 

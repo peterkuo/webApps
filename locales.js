@@ -24660,3 +24660,77 @@ for (const [code, labels] of Object.entries({
     "summary616": "แยก VAT และประเมินภาษีกิจการครัวเรือน"
   }
 })) Object.assign(messages[code], labels);
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app617": "Thailand Post Rate Calc",
+    "summary617": "Compare domestic postage by service and parcel size."
+  },
+  "zh-TW": {
+    "app617": "泰國郵政運費與尺寸",
+    "summary617": "依包裹尺寸與重量比較國內郵資"
+  },
+  "zh-CN": {
+    "app617": "泰国邮政运费与尺寸",
+    "summary617": "按包裹尺寸和重量比较国内邮费"
+  },
+  "ja": {
+    "app617": "タイ郵便 国内送料・サイズ計算",
+    "summary617": "大きさと配送方法で国内送料を比較"
+  },
+  "ko": {
+    "app617": "태국 우체국 요금·규격 계산기",
+    "summary617": "크기와 서비스별 국내 우편료 비교"
+  },
+  "es": {
+    "app617": "Tarifas Postales (Tailandia)",
+    "summary617": "Compara tarifas por servicio y tamaño"
+  },
+  "pt": {
+    "app617": "Tarifas Postais (Tailândia)",
+    "summary617": "Compare portes por serviço e tamanho"
+  },
+  "fr": {
+    "app617": "Tarifs Postaux (Thaïlande)",
+    "summary617": "Comparez les tarifs par service et format"
+  },
+  "de": {
+    "app617": "Thailändische Post Tarifrechner",
+    "summary617": "Porto nach Dienst und Größe vergleichen"
+  },
+  "it": {
+    "app617": "Tariffe Postali (Thailandia)",
+    "summary617": "Confronta tariffe per servizio e formato"
+  },
+  "ru": {
+    "app617": "Почта Таиланда: тарифы и габариты",
+    "summary617": "Сравните тарифы по услуге и размеру"
+  },
+  "tr": {
+    "app617": "Tayland Posta Ücret Hesaplayıcı",
+    "summary617": "Hizmet ve boyuta göre posta ücretleri"
+  },
+  "ar": {
+    "app617": "حاسبة أسعار بريد تايلاند",
+    "summary617": "قارن البريد حسب الخدمة والحجم"
+  },
+  "hi": {
+    "app617": "थाईलैंड पोस्ट दर व आकार कैलकुलेटर",
+    "summary617": "सेवा और आकार से डाक दर तुलना"
+  },
+  "bn": {
+    "app617": "থাইল্যান্ড পোস্ট রেট ক্যালকুলেটর",
+    "summary617": "সেবা ও মাপে ডাকমাশুল তুলনা"
+  },
+  "id": {
+    "app617": "Tarif & Ukuran Pos Thailand",
+    "summary617": "Bandingkan ongkir menurut layanan dan ukuran"
+  },
+  "vi": {
+    "app617": "Tính cước Bưu điện Thái Lan",
+    "summary617": "So sánh cước theo dịch vụ và kích thước"
+  },
+  "th": {
+    "app617": "คำนวณค่าส่งไปรษณีย์ไทย",
+    "summary617": "เทียบค่าส่งตามบริการและขนาดพัสดุ"
+  }
+})) Object.assign(messages[code], labels);
