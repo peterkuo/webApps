@@ -339,7 +339,7 @@ dialog .info{margin-bottom:8px}
 .featured-jump{min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid #c7ddd1;background:#fff;color:var(--green);font-size:13px;font-weight:600;white-space:nowrap}
 .typing-feature:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;padding:10px 14px;margin:0 0 14px;background:#e5f2ec;color:#144c3c;border-inline-start:4px solid #136957;border-radius:8px}
 .typing-feature a{display:inline-flex;align-items:center;min-height:40px;color:inherit;font-size:.9em;font-weight:650;text-underline-offset:4px}
-.typing-feature a:first-child{font-size:1em;font-weight:750;text-decoration:none}
+.typing-feature a:first-child{flex:1 1 220px;min-width:0;overflow-wrap:anywhere;text-wrap:balance;font-size:1em;font-weight:750;text-decoration:none}
 .typing-feature a:first-child:hover{text-decoration:underline}
 .typing-feature a:nth-child(3){background:#136957;color:white;text-decoration:none;padding:4px 14px;border-radius:8px}
 .typing-feature a:focus-visible{outline:3px solid #a3490c;outline-offset:3px}
@@ -36211,6 +36211,27 @@ function drawTypingGuide(code) {
   return layout;
 }
 
+const typingTaglines = {
+  en: 'See the keys on screen without looking down',
+  'zh-TW': '鍵盤就在螢幕裡，不再低頭找半天',
+  'zh-CN': '键位就在屏幕上，不用低头找键',
+  ja: 'キーの位置は画面で確認。手元を見ずに練習',
+  ko: '고개를 숙이지 않고 화면에서 키 위치를 확인하세요',
+  es: 'Mira las teclas en pantalla sin bajar la vista',
+  pt: 'Veja as teclas na tela sem baixar os olhos',
+  fr: 'Repérez les touches à l’écran sans baisser les yeux',
+  de: 'Alle Tasten im Blick – direkt auf dem Bildschirm',
+  it: 'Trova i tasti sullo schermo senza abbassare lo sguardo',
+  ru: 'Клавиши видны на экране — не нужно смотреть вниз',
+  tr: 'Aşağı bakmadan tuşları ekranda görün',
+  ar: 'شاهد أماكن المفاتيح على الشاشة دون أن تنظر إلى أسفل',
+  hi: 'नीचे देखे बिना स्क्रीन पर ही कुंजियों की जगह देखें',
+  bn: 'নিচে না তাকিয়ে স্ক্রিনেই দেখুন কোন কী কোথায়',
+  id: 'Lihat letak tombol di layar tanpa menunduk',
+  vi: 'Xem vị trí phím trên màn hình, không cần cúi đầu',
+  th: 'ดูตำแหน่งปุ่มบนหน้าจอได้เลย ไม่ต้องก้มมองแป้นพิมพ์'
+};
+
 function updateTypingFeature(code) {
   const zh = code === 'zh-TW';
   const classroom = location.protocol !== 'file:' && (zh || code === 'en');
@@ -36218,7 +36239,8 @@ function updateTypingFeature(code) {
   const base = 'https://peterkuo.github.io/';
   typingLesson.hidden = !classroom;
   typingPractice.hidden = !classroom;
-  typingIntro.textContent = !classroom ? messages[code].app14 : zh ? '多語盲打｜用實體鍵盤練注音' : 'Typing Studio · Touch typing';
+  const name = code === 'en' ? 'Typing Studio' : messages[code].app14;
+  typingIntro.textContent = name + (code.startsWith('zh') ? '｜' : ' · ') + typingTaglines[code];
   typingIntro.setAttribute('href', base + 'webApps/about/' + (zh ? 'zh-tw/' : '') + 'typing-studio/');
   const practice = base + 'typing-studio/?lang=' + code + '&kb=' + layout;
   typingDiagram.setAttribute('href', practice);

@@ -283,7 +283,7 @@ dialog .info{margin-bottom:8px}
 .featured-jump{min-height:36px;padding:5px 12px;border-radius:999px;border:1px solid #c7ddd1;background:#fff;color:var(--green);font-size:13px;font-weight:600;white-space:nowrap}
 .typing-feature:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;padding:10px 14px;margin:0 0 14px;background:#e5f2ec;color:#144c3c;border-inline-start:4px solid #136957;border-radius:8px}
 .typing-feature a{display:inline-flex;align-items:center;min-height:40px;color:inherit;font-size:.9em;font-weight:650;text-underline-offset:4px}
-.typing-feature a:first-child{font-size:1em;font-weight:750;text-decoration:none}
+.typing-feature a:first-child{flex:1 1 220px;min-width:0;overflow-wrap:anywhere;text-wrap:balance;font-size:1em;font-weight:750;text-decoration:none}
 .typing-feature a:first-child:hover{text-decoration:underline}
 .typing-feature a:nth-child(3){background:#136957;color:white;text-decoration:none;padding:4px 14px;border-radius:8px}
 .typing-feature a:focus-visible{outline:3px solid #a3490c;outline-offset:3px}
