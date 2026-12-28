@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 698 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 706 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -724,6 +724,14 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [BE Bruto-Netto Salary](https://peterkuo.github.io/be-bruto-netto/) | [be-bruto-netto](https://github.com/peterkuo/be-bruto-netto) |
 | [BE Property Stamp Duty (Belgium)](https://peterkuo.github.io/be-registratie/) | [be-registratie](https://github.com/peterkuo/be-registratie) |
 | [BE Property Tax (OV)](https://peterkuo.github.io/be-kadastraal-ov/) | [be-kadastraal-ov](https://github.com/peterkuo/be-kadastraal-ov) |
+| [IE Statutory Redundancy (Ireland)](https://peterkuo.github.io/ie-redundancy-pay/) | [ie-redundancy-pay](https://github.com/peterkuo/ie-redundancy-pay) |
+| [IE Stamp Duty & HTB Calc (Ireland)](https://peterkuo.github.io/ie-stamp-htb/) | [ie-stamp-htb](https://github.com/peterkuo/ie-stamp-htb) |
+| [Ireland Car Import VRT & NOx](https://peterkuo.github.io/ie-vrt-import/) | [ie-vrt-import](https://github.com/peterkuo/ie-vrt-import) |
+| [Sweden Moms & Tax Reserve (SE)](https://peterkuo.github.io/se-moms-calc/) | [se-moms-calc](https://github.com/peterkuo/se-moms-calc) |
+| [BE Double Holiday Pay](https://peterkuo.github.io/be-vakantiegeld/) | [be-vakantiegeld](https://github.com/peterkuo/be-vakantiegeld) |
+| [Portugal IMT & IMT Jovem Calc (PT)](https://peterkuo.github.io/pt-imt-buy/) | [pt-imt-buy](https://github.com/peterkuo/pt-imt-buy) |
+| [MX ISR & IMSS Net Salary (Mexico)](https://peterkuo.github.io/mx-isr-neto/) | [mx-isr-neto](https://github.com/peterkuo/mx-isr-neto) |
+| [MX CFDI IVA & Retenciones (Mexico)](https://peterkuo.github.io/mx-iva-retencion/) | [mx-iva-retencion](https://github.com/peterkuo/mx-iva-retencion) |
 
 ## Development
 

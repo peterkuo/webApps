@@ -5575,5 +5575,69 @@ window.FEEDBACK_APPS = [
     "zh-CN": "比利时房产税 OV 估算",
     "ja": "ベルギー固定資産税 OV",
     "ko": "벨기에 재산세 OV"
+  },
+  {
+    "slug": "ie-redundancy-pay",
+    "en": "IE Statutory Redundancy (Ireland)",
+    "zh-TW": "愛爾蘭法定資遣費試算",
+    "zh-CN": "爱尔兰法定裁员补偿试算",
+    "ja": "アイルランド法定整理解雇手当計算",
+    "ko": "아일랜드 법정 정리해고 퇴직금 계산기"
+  },
+  {
+    "slug": "ie-stamp-htb",
+    "en": "IE Stamp Duty & HTB Calc (Ireland)",
+    "zh-TW": "愛爾蘭印花稅與 Help to Buy",
+    "zh-CN": "爱尔兰印花税与购房补贴",
+    "ja": "アイルランド印紙税・HTB試算",
+    "ko": "아일랜드 인지세·HTB 계산기"
+  },
+  {
+    "slug": "ie-vrt-import",
+    "en": "Ireland Car Import VRT & NOx",
+    "zh-TW": "愛爾蘭進口車 VRT 與 NOx 稅試算",
+    "zh-CN": "爱尔兰进口车 VRT 与 NOx 税试算",
+    "ja": "アイルランド輸入車 VRT・NOx税計算",
+    "ko": "아일랜드 수입차 VRT·NOx 세금 계산기"
+  },
+  {
+    "slug": "se-moms-calc",
+    "en": "Sweden Moms & Tax Reserve (SE)",
+    "zh-TW": "瑞典 Moms 增值稅與自僱留存 (SE)",
+    "zh-CN": "瑞典 Moms 增值税与自雇留存 (SE)",
+    "ja": "スウェーデン Moms・個人事業税試算 (SE)",
+    "ko": "스웨덴 Moms 부가세·자영업 세금 계산 (SE)"
+  },
+  {
+    "slug": "be-vakantiegeld",
+    "en": "BE Double Holiday Pay",
+    "zh-TW": "比利時雙重假期薪資 (BE)",
+    "zh-CN": "比利时双重假期工资 (BE)",
+    "ja": "ベルギー二重休暇手当 (BE)",
+    "ko": "벨기에 이중 휴가수당 (BE)"
+  },
+  {
+    "slug": "pt-imt-buy",
+    "en": "Portugal IMT & IMT Jovem Calc (PT)",
+    "zh-TW": "葡萄牙買房 IMT 與首購免稅 (PT)",
+    "zh-CN": "葡萄牙购房 IMT 与青年首套免税 (PT)",
+    "ja": "ポルトガル不動産取得税 IMT 計算 (PT)",
+    "ko": "포르투갈 부동산 취득세 IMT 계산기 (PT)"
+  },
+  {
+    "slug": "mx-isr-neto",
+    "en": "MX ISR & IMSS Net Salary (Mexico)",
+    "zh-TW": "墨西哥 ISR 與 IMSS 薪資實領",
+    "zh-CN": "墨西哥 ISR 与 IMSS 薪资实领",
+    "ja": "メキシコ ISR・IMSS 手取り給与計算",
+    "ko": "멕시코 ISR·IMSS 실수령액 계산기"
+  },
+  {
+    "slug": "mx-iva-retencion",
+    "en": "MX CFDI IVA & Retenciones (Mexico)",
+    "zh-TW": "墨西哥自由業發票 IVA 預扣",
+    "zh-CN": "墨西哥自由业发票 IVA 预扣",
+    "ja": "メキシコCFDI IVA・源泉徴収計算",
+    "ko": "멕시코 CFDI IVA·원천징수 계산기"
   }
 ];
