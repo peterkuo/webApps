@@ -255,6 +255,24 @@ inspect.onclick = async () => {
       const box = entry.closest('.item') || entry.parentElement;
       const actions = box?.querySelector('.actions') || box;
       if (!actions || actions.querySelector('.guide-link')) continue;
+      addGuide(actions, slug);
+    }
+
+    // Keep the two links as siblings for native middle-click and keyboard navigation.
+    for (const card of document.querySelectorAll('.featured-card[data-slug]')) {
+      if (card.closest('.featured-item')) continue;
+      const box = document.createElement('div');
+      box.className = 'featured-item';
+      card.replaceWith(box);
+      box.append(card);
+      addGuide(box, card.dataset.slug, card.querySelector('strong'));
+    }
+    const typing = document.querySelector('.typing-feature');
+    if (typing && !typing.querySelector('.guide-link')) {
+      addGuide(typing, 'typing-studio', document.querySelector('[data-text="app14"]'));
+    }
+
+    function addGuide(actions, slug, name) {
       const a = document.createElement('a');
       a.className = 'guide-link';
       a.href = guideHref(slug);
@@ -263,16 +281,16 @@ inspect.onclick = async () => {
       a.addEventListener('mouseenter', () => { a.style.opacity = '1'; });
       a.addEventListener('mouseleave', () => { a.style.opacity = '.62'; });
       actions.append(a);
-      links.push([a, slug]);
+      links.push([a, slug, name]);
     }
 
     function syncLang() {
       const zh = isZh();
       const label = zh ? '查看工具介紹頁' : 'Read product guide';
-      for (const [a, slug] of links) {
+      for (const [a, slug, name] of links) {
         a.href = guideHref(slug);
-        a.title = label;
-        a.setAttribute('aria-label', label);
+        a.title = name ? label + ' · ' + name.textContent : label;
+        a.setAttribute('aria-label', a.title);
       }
     }
     syncLang();
