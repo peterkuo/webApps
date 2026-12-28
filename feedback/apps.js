@@ -5639,5 +5639,21 @@ window.FEEDBACK_APPS = [
     "zh-CN": "墨西哥自由业发票 IVA 预扣",
     "ja": "メキシコCFDI IVA・源泉徴収計算",
     "ko": "멕시코 CFDI IVA·원천징수 계산기"
+  },
+  {
+    "slug": "se-pantbrev-lagfart",
+    "en": "SE Lagfart & Pantbrev Fee",
+    "zh-TW": "瑞典買房 Lagfart 與 Pantbrev 規費試算",
+    "zh-CN": "瑞典买房 Lagfart 与 Pantbrev 规费计算器",
+    "ja": "スウェーデン住宅購入 Lagfart・Pantbrev 試算",
+    "ko": "스웨덴 주택 Lagfart · Pantbrev 수수료 계산기"
+  },
+  {
+    "slug": "se-rot-rut",
+    "en": "Sweden ROT & RUT Deduction (SE)",
+    "zh-TW": "瑞典 ROT 與 RUT 退稅試算（瑞典）",
+    "zh-CN": "瑞典 ROT 与 RUT 退税计算（瑞典）",
+    "ja": "スウェーデン ROT・RUT 税控除（SE）",
+    "ko": "스웨덴 ROT·RUT 세액공제 계산기 (SE)"
   }
 ];

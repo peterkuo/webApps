@@ -28092,3 +28092,113 @@ for (const [code, labels] of Object.entries({
     "summary705": "คำนวณยอดรับหลังหัก IVA และ ISR"
   }
 })) Object.assign(messages[code], labels);
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app706": "SE Lagfart & Pantbrev Fee",
+    "summary706": "Budget for title registration and new mortgage deeds.",
+    "app707": "Sweden ROT & RUT Deduction (SE)",
+    "summary707": "See how much labour cost qualifies for a deduction."
+  },
+  "zh-TW": {
+    "app706": "瑞典買房 Lagfart 與 Pantbrev 規費試算",
+    "summary706": "合計產權登記和新設抵押權的費用",
+    "app707": "瑞典 ROT 與 RUT 退稅試算（瑞典）",
+    "summary707": "看看裝修和家事服務的工資能抵多少"
+  },
+  "zh-CN": {
+    "app706": "瑞典买房 Lagfart 与 Pantbrev 规费计算器",
+    "summary706": "合计产权登记和新设抵押权的费用",
+    "app707": "瑞典 ROT 与 RUT 退税计算（瑞典）",
+    "summary707": "看看装修和家政服务的人工费能抵多少"
+  },
+  "ja": {
+    "app706": "スウェーデン住宅購入 Lagfart・Pantbrev 試算",
+    "summary706": "所有権登記と新規抵当証書の費用を合算",
+    "app707": "スウェーデン ROT・RUT 税控除（SE）",
+    "summary707": "改修や家事の人件費から控除額を試算"
+  },
+  "ko": {
+    "app706": "스웨덴 주택 Lagfart · Pantbrev 수수료 계산기",
+    "summary706": "등기와 신규 저당권 설정 비용 합산",
+    "app707": "스웨덴 ROT·RUT 세액공제 계산기 (SE)",
+    "summary707": "집수리와 가사 서비스 인건비 공제액 확인"
+  },
+  "es": {
+    "app706": "Tasas Lagfart y Pantbrev en Suecia",
+    "summary706": "Suma registro y certificados hipotecarios nuevos",
+    "app707": "Deducción ROT y RUT (Suecia)",
+    "summary707": "Estima la deducción por mano de obra en casa"
+  },
+  "pt": {
+    "app706": "Taxas Lagfart e Pantbrev na Suécia",
+    "summary706": "Some registo e novos títulos hipotecários",
+    "app707": "Dedução ROT e RUT (Suécia)",
+    "summary707": "Calcule a dedução da mão de obra em casa"
+  },
+  "fr": {
+    "app706": "Frais Lagfart et Pantbrev en Suède",
+    "summary706": "Cumulez inscription et nouveaux titres hypothécaires",
+    "app707": "Déduction ROT & RUT (Suède)",
+    "summary707": "Estimez la déduction pour la main-d’œuvre à domicile"
+  },
+  "de": {
+    "app706": "Schweden Lagfart & Pantbrev Rechner",
+    "summary706": "Grundbucheintrag und neue Pfandbriefe kalkulieren",
+    "app707": "Schweden ROT & RUT Steuerabzug (SE)",
+    "summary707": "Abzug für Arbeiten im Haushalt berechnen"
+  },
+  "it": {
+    "app706": "Tasse Lagfart e Pantbrev in Svezia",
+    "summary706": "Somma registro e nuovi certificati ipotecari",
+    "app707": "Detrazione ROT e RUT (Svezia)",
+    "summary707": "Stima la detrazione per manodopera domestica"
+  },
+  "ru": {
+    "app706": "Налог Lagfart и Pantbrev в Швеции",
+    "summary706": "Сложите расходы на регистрацию и новые закладные",
+    "app707": "Налоговый вычет ROT и RUT (Швеция)",
+    "summary707": "Вычет за ремонт и помощь по хозяйству"
+  },
+  "tr": {
+    "app706": "İsveç Lagfart ve Pantbrev Hesaplayıcı",
+    "summary706": "Tapu ve yeni ipotek belgesi masrafları",
+    "app707": "İsveç ROT & RUT Vergi İndirimi (SE)",
+    "summary707": "Ev işçiliği için vergi indirimi"
+  },
+  "ar": {
+    "app706": "حاسبة رسوم Lagfart و Pantbrev في السويد",
+    "summary706": "اجمع تكلفة التسجيل وسندات الرهن الجديدة",
+    "app707": "خصم ROT وRUT الضريبي (السويد)",
+    "summary707": "قدّر خصم أجور أعمال المنزل"
+  },
+  "hi": {
+    "app706": "स्वीडन Lagfart और Pantbrev शुल्क कैलकुलेटर",
+    "summary706": "पंजीकरण और नए बंधक दस्तावेज़ों का खर्च",
+    "app707": "स्वीडन ROT और RUT कर कटौती (SE)",
+    "summary707": "घरेलू काम की मज़दूरी पर कटौती"
+  },
+  "bn": {
+    "app706": "সুইডেন Lagfart ও Pantbrev ফি ক্যালকুলেটর",
+    "summary706": "নিবন্ধন ও নতুন বন্ধক দলিলের খরচ",
+    "app707": "সুইডেন ROT ও RUT কর ছাড় (SE)",
+    "summary707": "বাড়ির কাজের মজুরিতে কর ছাড়"
+  },
+  "id": {
+    "app706": "Kalkulator Lagfart & Pantbrev Swedia",
+    "summary706": "Jumlahkan biaya pendaftaran dan akta hipotek baru",
+    "app707": "Potongan Pajak ROT & RUT Swedia (SE)",
+    "summary707": "Hitung potongan untuk upah pekerjaan rumah"
+  },
+  "vi": {
+    "app706": "Tính phí Lagfart & Pantbrev Thụy Điển",
+    "summary706": "Cộng phí đăng ký và chứng thư thế chấp mới",
+    "app707": "Khấu trừ thuế ROT & RUT Thụy Điển (SE)",
+    "summary707": "Tính giảm trừ nhân công sửa chữa và việc nhà"
+  },
+  "th": {
+    "app706": "คำนวณค่าธรรมเนียม Lagfart & Pantbrev สวีเดน",
+    "summary706": "รวมค่าจดทะเบียนและเอกสารจำนองใหม่",
+    "app707": "คำนวณลดหย่อนภาษี ROT & RUT สวีเดน (SE)",
+    "summary707": "ประเมินค่าลดหย่อนจากค่าแรงงานในบ้าน"
+  }
+})) Object.assign(messages[code], labels);
