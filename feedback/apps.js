@@ -5535,5 +5535,45 @@ window.FEEDBACK_APPS = [
     "zh-CN": "迪拜买房 DLD 4% 与首套 LTV（阿联酋）",
     "ja": "ドバイ不動産 DLD 4%・LTV 試算（UAE）",
     "ko": "두바이 부동산 DLD 4%·LTV 계산기 (UAE)"
+  },
+  {
+    "slug": "at-svs-epu",
+    "en": "Austria EPU SVS & €55k VAT",
+    "zh-TW": "奧地利自僱 SVS 補繳與免稅試算",
+    "zh-CN": "奥地利自雇 SVS 补缴与免税试算",
+    "ja": "オーストリア個人事業主 SVS・免税計算",
+    "ko": "오스트리아 개인사업자 SVS·면세 계산기"
+  },
+  {
+    "slug": "be-atn-car",
+    "en": "BE Company Car VAA·ATN (Belgium)",
+    "zh-TW": "比利時公司車 ATN·VAA 福利稅",
+    "zh-CN": "比利时公司车 ATN·VAA 福利税",
+    "ja": "ベルギー社用車 ATN·VAA 課税計算",
+    "ko": "벨기에 법인차량 ATN·VAA 과세 계산기"
+  },
+  {
+    "slug": "be-bruto-netto",
+    "en": "BE Bruto-Netto Salary",
+    "zh-TW": "比利時薪資實領 (BE)",
+    "zh-CN": "比利时税后工资 (BE)",
+    "ja": "ベルギー手取り給与 (BE)",
+    "ko": "벨기에 실수령 급여 (BE)"
+  },
+  {
+    "slug": "be-registratie",
+    "en": "BE Property Stamp Duty (Belgium)",
+    "zh-TW": "比利時買房登記稅（三區比較）",
+    "zh-CN": "比利时买房登记税（三区比较）",
+    "ja": "ベルギー不動産登記税（3地域比較）",
+    "ko": "벨기에 부동산 등록세 (3개 지역 비교)"
+  },
+  {
+    "slug": "be-kadastraal-ov",
+    "en": "BE Property Tax (OV)",
+    "zh-TW": "比利時房產稅 OV 估算",
+    "zh-CN": "比利时房产税 OV 估算",
+    "ja": "ベルギー固定資産税 OV",
+    "ko": "벨기에 재산세 OV"
   }
 ];
