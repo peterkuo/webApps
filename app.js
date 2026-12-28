@@ -4,8 +4,10 @@ const el = id => document.getElementById(id);
 const storageKey = 'webApps.language';
 const language = el('language');
 const dialog = document.querySelector('dialog');
-let choice = matchLanguage(new URLSearchParams(location.search).get('lang'));
-try { choice ||= matchLanguage(localStorage.getItem(storageKey)); } catch {}
+let choice = directoryStart.saved;
+// Keep English search aliases from the static HTML without fetching another pack.
+const englishLabels = Object.fromEntries(Array.from(document.querySelectorAll('.entry [data-text]'),
+  node => [node.dataset.text, node.textContent]));
 el('version').textContent = RELEASE;
 language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
@@ -1930,8 +1932,8 @@ view.setItems(entries.map((entry,i) => {
   const lang = document.documentElement.lang || 'en';
   const tNames = TAG_NAMES[lang] || TAG_NAMES.en;
   const tagWords = item.tags.map(t => t + ' ' + (tNames[t] || '') + ' ' + (TAG_NAMES.en[t] || '')).join(' ');
-  const text = [item.name(), messages.en['app'+item.i], item.id, item.region, tagWords, item.beta ? 'beta' : '', group, searchTerms[item.id],
-    item.entry.querySelector('small').textContent, messages.en['summary'+item.i],
+  const text = [item.name(), englishLabels['app'+item.i], item.id, item.region, tagWords, item.beta ? 'beta' : '', group, searchTerms[item.id],
+    item.entry.querySelector('small').textContent, englishLabels['summary'+item.i],
     item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
 });
@@ -1962,8 +1964,7 @@ query.oninput = filter;
 el('reset').onclick = () => { query.value=''; filter(); query.focus(); };
 window.addEventListener('pageshow',filter);
 
-function translate() {
-  const code = choice || detectLanguage(navigator.languages, navigator.language);
+function translate(code) {
   const t = messages[code];
   const fi = FEATURED_I18N[code] || FEATURED_I18N.en;
   document.documentElement.lang = code;
@@ -2068,8 +2069,19 @@ function translate() {
   view.translate(code,t);
   filter();
 }
-language.onchange = () => {
-  choice = matchLanguage(language.value);
+let languageRequest = 0;
+async function changeLanguage(next, automatic = false) {
+  const request = ++languageRequest;
+  const code = next || detectLanguage(navigator.languages, navigator.language);
+  try {
+    if (directoryStart.load) await directoryStart.load(code);
+  } catch {
+    if (request === languageRequest) language.value = choice || 'auto';
+    return;
+  }
+  if (request !== languageRequest) return;
+  choice = next;
+  if (automatic) return translate(code);
   try {
     if (choice) localStorage.setItem(storageKey, choice);
     else localStorage.removeItem(storageKey);
@@ -2079,8 +2091,11 @@ language.onchange = () => {
     url.searchParams.delete('lang');
     history.replaceState(null,'',url);
   }
-  translate();
-};
-window.addEventListener('languagechange',()=>{ if (!choice) translate(); });
+  translate(code);
+}
+language.onchange = () => changeLanguage(matchLanguage(language.value));
+window.addEventListener('languagechange',()=>{ if (!choice) changeLanguage(undefined, true); });
 el('help').onclick = () => dialog.showModal();
-translate();
+translate(directoryStart.code);
+document.documentElement.classList.remove('startup-failed');
+directoryStart.reveal();

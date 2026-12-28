@@ -17,7 +17,7 @@ createServer(async (req, res) => {
   const file = path === '/' ? 'index.html'
     : path === '/feedback' || path === '/feedback/' ? 'feedback/index.html'
       : path.slice(1);
-  if (/^(index\.html|versions\.js|history\/(?:index\.json|v\d{3,}\.html)|offline\.html|LICENSE|download\.js|style\.css|app\.js|directory-view\.js|version\.js|locales\.js|site\.js|sitemap\.xml|sw\.js|home-names\.js|manifest(?:-[a-z]{2}(?:-[A-Z]{2})?)?\.webmanifest|icons\/app-\d+\.png|feedback\/(?:index\.html|style\.css|app\.js|locales\.js|apps\.js|config\.js))$/.test(file)) {
+  if (/^(startup\.js|i18n\/[a-z]{2}(?:-[A-Z]{2})?\.json|index\.html|versions\.js|history\/(?:index\.json|v\d{3,}\.html)|offline\.html|LICENSE|download\.js|style\.css|app\.js|directory-view\.js|version\.js|locales\.js|site\.js|sitemap\.xml|sw\.js|home-names\.js|manifest(?:-[a-z]{2}(?:-[A-Z]{2})?)?\.webmanifest|icons\/app-\d+\.png|feedback\/(?:index\.html|style\.css|app\.js|locales\.js|apps\.js|config\.js))$/.test(file)) {
     try {
       const data = await readFile(new URL('../' + file, import.meta.url));
       res.writeHead(200, { 'Content-Type': types[extname(file)] || 'text/plain; charset=utf-8', 'Cache-Control': 'no-cache' });

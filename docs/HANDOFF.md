@@ -1,5 +1,11 @@
 # webApps 接手紀錄
 
+## R233 首繪語言與復原
+
+維護 locales.js 後執行 node tools/offline.mjs，同步產生 index.html 內首屏與 i18n/ 下 18 份語系資料，連同離線檔一起提交。純升版不改語系內容。tools/languages.mjs 共用原判語邏輯。startup.js 依序啟動，單語檔失敗改讀完整字典，10 秒仍未啟動回到英文靜態入口並可重試。
+
+桌機 Edge 冷啟動，延遲 zh-TW.json 900 ms，逐幀標題依序為「讓生活更方便的免費小工具」（等待及完成），無英文。快速切日文再阿拉伯文保留後者。已安裝快取斷網重開及切換 18 語、單檔免連網、無 JS、封鎖兩種字典復原均通過。
+
 ## 第三階段 R1 八款繁中 About
 
 A01–A08 的正式原稿為 about/zh-tw/ 各自的 index.html，旁置 desktop.png、mobile.png。tools/build-showcase.mjs 的 editorialGuides 保護專稿，遺失時停止，勿用通用文案覆寫。示範版本對應操作證據，產品純升版不改寫。VAT 案例依 v001 程式與 Revenue 2026 表，制度改動需重核。大字對話板 v040、跑馬燈 v020 已更新畫面。Edge 1366、360 寬度試玩、圖片放大及站內連結通過。英文和其他產品不變。

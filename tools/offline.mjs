@@ -1,3 +1,4 @@
+import {buildLanguages,languageFiles} from './languages.mjs';
 import { buildHomeFiles } from './home.mjs';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -7,8 +8,9 @@ const read = file => readFileSync(file, 'utf8').replaceAll('\r\n', '\n');
 // Package the original markup, never a visitor's live data or preferences.
 export function offlineHTML() {
   const source = read('index.html');
-  const scripts = [...source.matchAll(/<script defer src="\.\/([^"]+)"><\/script>/g)]
-    .map(match => match[1])
+  const tags = [...source.matchAll(/<script defer src="\.\/([^"]+)"><\/script>/g)]
+    .map(match => match[1]);
+  const scripts = ['locales.js', ...tags]
     .filter(file => !['site.js', 'download.js', 'versions.js'].includes(file))
     .map(file => {
       const code = read(file);
@@ -16,7 +18,7 @@ export function offlineHTML() {
       return '<script>\n' + code + '</script>';
     });
   const notice = read('LICENSE').trimEnd().replaceAll('&', '&amp;').replaceAll('<', '&lt;');
-  return source
+  return source.replace(/<!-- startup -->[\s\S]*?<!-- \/startup -->/, () => languageFiles(false).head)
     .replace(/<!-- web:head -->[\s\S]*?<!-- \/web:head -->/, () =>
       '<meta name="robots" content="noindex">\n  <style>\n' + read('style.css') + '</style>')
     .replace(/ *<!-- web:check -->[\s\S]*?<!-- \/web:check -->\n/, '')
@@ -31,6 +33,7 @@ export function buildOffline() {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  buildLanguages();
   buildHomeFiles();
   buildOffline();
 }

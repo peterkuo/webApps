@@ -685,3 +685,39 @@ test('editorial guides survive directory regeneration with their screenshots and
     rmdirSync(dir);
   }
 });
+
+test('startup uses only the chosen language and preserves the static fallback', async () => {
+  const {languageFiles} = await import('./languages.mjs');
+  const {files, head} = languageFiles();
+  assert.ok(read('index.html').includes(head));
+  const cached = new Set();
+  runInNewContext(read('sw.js') + '\nfiles.forEach(f => cached.add(f))', {
+    self:{registration:{scope:'https://example.org/'},addEventListener(){}}, cached
+  });
+  for (const [path, text] of Object.entries(files)) {
+    assert.equal(read(path), text, path);
+    assert.ok(cached.has('./' + path));
+  }
+  const source = head.split('<script>')[1].split('</script>')[0];
+  for (const [search, saved, browser, code] of [
+    ['?lang=ar','en','zh-TW','ar'], ['', 'zh-HK','en','zh-TW'],
+    ['',null,'zh-Hans','zh-CN'], ['', 'bad','ja','ja'], ['',null,'xx','en']
+  ]) {
+    const calls = [];
+    const root = {setAttribute(){},removeAttribute(){},hasAttribute:()=>true,classList:{add(){}}};
+    const start = runInNewContext(source + '\ndirectoryStart', {
+      document:{documentElement:root,title:'App directory'},
+      location:{search}, navigator:{language:browser}, URLSearchParams,
+      localStorage:{getItem(){ if (!saved) throw Error('blocked'); return saved; }},
+      setTimeout, clearTimeout, AbortController,
+      fetch:async path=>{calls.push(path);return new Response(files[path.slice(2)]);}
+    });
+    assert.equal(root.lang,code);
+    assert.equal(root.dir,code==='ar'?'rtl':'ltr');
+    assert.ok(await start.ready);
+    assert.deepEqual(calls,['./i18n/'+code+'.json']);
+    start.fallback();
+    assert.equal(root.lang,'en');
+    assert.equal(root.dir,'ltr');
+  }
+});

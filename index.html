@@ -9,6 +9,66 @@
   <title>App directory</title>
   <meta name="apple-mobile-web-app-title" content="App directory">
   <meta name="application-name" content="App directory">
+  <!-- startup -->
+<style>html:not(.startup-failed) #startupError{display:none}html[data-starting] body{margin:0;background:#f3f6f3;visibility:hidden}html[data-starting]::before{content:attr(data-starting);display:block;padding:2rem 5vw;color:#173b30;font:600 1.35rem/1.5 system-ui}</style>
+<script>const directoryStart = (function startDirectory(messages) {
+  function matchLanguage(tag) {
+  if (!tag) return;
+  const [base, ...parts] = tag.toLowerCase().replaceAll('_', '-').split('-');
+  if (base === 'zh') {
+    if (parts.includes('hant')) return 'zh-TW';
+    if (parts.includes('hans')) return 'zh-CN';
+    return parts.some(part => ['tw', 'hk', 'mo'].includes(part)) ? 'zh-TW' : 'zh-CN';
+  }
+  if (Object.hasOwn(messages, base)) return base;
+}
+function detectLanguage(preferences, language) {
+  const primary = preferences?.[0] || language;
+  return matchLanguage(primary) || 'en';
+}
+  const root = document.documentElement;
+  let saved = matchLanguage(new URLSearchParams(location.search).get('lang'));
+  try { saved ||= matchLanguage(localStorage.getItem('webApps.language')); } catch {}
+  const code = saved || detectLanguage(navigator.languages, navigator.language);
+  const names = messages[code];
+  const defaultTitle = document.title;
+  root.lang = code;
+  root.dir = code === 'ar' ? 'rtl' : 'ltr';
+  document.title = names.title;
+  function fallback() {
+    if (!root.hasAttribute('data-starting')) return;
+    root.lang = 'en';
+    root.dir = 'ltr';
+    document.title = defaultTitle;
+    root.classList.add('startup-failed');
+    reveal();
+  }
+  function reveal() {
+    root.removeAttribute('data-starting');
+    clearTimeout(timer);
+  }
+  const timer = setTimeout(fallback, 10000);
+  root.setAttribute('data-starting', names.heroTagline);
+  const start = {saved, code, reveal, fallback, match:matchLanguage, detect:detectLanguage};
+(function loadLanguage(start, messages, code) {
+  start.labels = messages;
+  start.load = async lang => {
+    if (messages[lang].search) return;
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 6500);
+    try {
+      const response = await fetch('./i18n/' + lang + '.json', {signal:controller.signal});
+      if (!response.ok) throw Error('Language unavailable');
+      const labels = await response.json();
+      if (labels.name !== messages[lang].name || !labels.search) throw Error('Invalid language');
+      messages[lang] = labels;
+    } finally { clearTimeout(timeout); }
+  };
+  start.ready = start.load(code).then(() => true, () => false);
+})(start, messages, code);
+  return start;
+})({"en":{"name":"English","heroTagline":"Little tools. Better everyday life.","title":"App directory"},"zh-TW":{"name":"繁體中文","heroTagline":"讓生活更方便的免費小工具","title":"應用程式清單"},"zh-CN":{"name":"简体中文","heroTagline":"让生活更方便的免费小工具","title":"应用程序列表"},"ja":{"name":"日本語","heroTagline":"毎日の暮らしをちょっと便利にする無料ツール。","title":"アプリ一覧"},"ko":{"name":"한국어","heroTagline":"일상을 더 편하게 만드는 무료 미니 도구.","title":"앱 목록"},"es":{"name":"Español","heroTagline":"Pequeñas herramientas para una vida cotidiana mejor.","title":"Directorio de apps"},"pt":{"name":"Português","heroTagline":"Pequenas ferramentas para facilitar o seu dia a dia.","title":"Lista de apps"},"fr":{"name":"Français","heroTagline":"Petits outils gratuits pour simplifier le quotidien.","title":"Répertoire d’apps"},"de":{"name":"Deutsch","heroTagline":"Kleine kostenlose Tools für einen leichteren Alltag.","title":"App-Verzeichnis"},"it":{"name":"Italiano","heroTagline":"Piccoli strumenti gratuiti per migliorare la vita di tutti i giorni.","title":"Elenco app"},"ru":{"name":"Русский","heroTagline":"Небольшие бесплатные инструменты для удобной повседневной жизни.","title":"Каталог приложений"},"tr":{"name":"Türkçe","heroTagline":"Günlük hayatı kolaylaştıran ücretsiz küçük araçlar.","title":"Uygulama listesi"},"ar":{"name":"العربية","heroTagline":"أدوات صغيرة مجانية لحياة يومية أسهل.","title":"دليل التطبيقات"},"hi":{"name":"हिन्दी","heroTagline":"रोज़मर्रा की ज़िंदगी आसान बनाने वाले मुफ़्त छोटे टूल।","title":"ऐप सूची"},"bn":{"name":"বাংলা","heroTagline":"দৈনন্দিন জীবন সহজ করার বিনামূল্যের ছোট টুল।","title":"অ্যাপ তালিকা"},"id":{"name":"Bahasa Indonesia","heroTagline":"Alat kecil gratis untuk keseharian yang lebih mudah.","title":"Daftar aplikasi"},"vi":{"name":"Tiếng Việt","heroTagline":"Công cụ nhỏ miễn phí giúp cuộc sống hằng ngày tiện hơn.","title":"Danh sách ứng dụng"},"th":{"name":"ไทย","heroTagline":"เครื่องมือเล็กๆ ฟรี ที่ช่วยให้ชีวิตประจำวันสะดวกขึ้น","title":"รายการแอป"}});</script>
+<!-- /startup -->
   <!-- web:head -->
   <link rel="canonical" href="https://peterkuo.github.io/webApps/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/">
@@ -34,17 +94,22 @@
   <link rel="icon" href="./icons/app-192.png">
   <link rel="apple-touch-icon" href="./icons/app-180.png">
   <link rel="stylesheet" href="./style.css">
+  <link rel="preload" as="script" href="./app.js">
+  <script src="./startup.js" defer></script>
+  <template id="directoryScripts">
   <script defer src="./version.js"></script>
-  <script defer src="./locales.js"></script>
   <script defer src="./home-names.js"></script>
   <script defer src="./directory-view.js"></script>
   <script defer src="./app.js"></script>
   <script defer src="./site.js"></script>
   <script defer src="./download.js"></script>
   <script defer src="./versions.js"></script>
+  </template>
   <!-- /web:head -->
 </head>
 <body>
+  <noscript>Enable JavaScript for language selection, search and filters. Tool links work without it.</noscript>
+  <p id="startupError" lang="en" dir="ltr">Showing the basic directory. <button type="button" onclick="history.go(0)">Try again</button></p>
   <main>
     <header>
       <div class="brand-hero">

@@ -9,7 +9,7 @@ const files = [
   './manifest-ru.webmanifest', './manifest-tr.webmanifest', './manifest-ar.webmanifest',
   './manifest-hi.webmanifest', './manifest-bn.webmanifest', './manifest-id.webmanifest',
   './manifest-vi.webmanifest', './manifest-th.webmanifest',
-  './version.js', './locales.js', './site.js', './download.js', './versions.js', './offline.html', './LICENSE',
+  './version.js', './startup.js', ...'en zh-TW zh-CN ja ko es pt fr de it ru tr ar hi bn id vi th'.split(' ').map(code => './i18n/' + code + '.json'), './site.js', './download.js', './versions.js', './offline.html', './LICENSE',
   './icons/app-180.png', './icons/app-192.png', './icons/app-512.png'
 ];
 
