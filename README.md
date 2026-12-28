@@ -1,5 +1,7 @@
 # webApps
 
+All About pages follow the [Web App editorial constitution (Traditional Chinese)](docs/PR-CONSTITUTION.md).
+
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
 Search 716 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.

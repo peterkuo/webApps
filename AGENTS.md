@@ -1,5 +1,7 @@
 # webApps 專案規則
 
+公關開工必讀[《Web App 公關憲法》R1](docs/PR-CONSTITUTION.md)。依同層 webapp-kit/docs/PRODUCT-STORY.md，以 `node ../webapp-kit/tools/product-story.mjs list` 接件。按正式 SHA 核對已授權公開的故事與實測，獨立核銷。不得把私人交接、設計範本或機器路徑提交到本站。
+
 此為獨立的 GitHub Pages Web App。先讀全域指示指定的共用庫，或相鄰的 ../webapp-kit/AGENTS.md 及其共用章節。無法存取時，讀 [完整規則快照](docs/WEBAPP-RULES.md)。本專案的具體例外優先。用繁體中文溝通。
 
 - 先查 README.md、docs/HANDOFF.md、docs/RIGHTS.md 和 Git 工作區。保留既有修改。新偏好依共用流程維護，不在多個專案重複改寫。
