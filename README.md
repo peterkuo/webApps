@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 691 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 693 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -717,6 +717,8 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Saudi Hijri & Gregorian](https://peterkuo.github.io/sa-hijri-date/) | [sa-hijri-date](https://github.com/peterkuo/sa-hijri-date) |
 | [Saudi OT 150% & Leave Pay (SA)](https://peterkuo.github.io/sa-ot-leave/) | [sa-ot-leave](https://github.com/peterkuo/sa-ot-leave) |
 | [Saudi Zakat vs CIT & WHT](https://peterkuo.github.io/sa-zakat-cit/) | [sa-zakat-cit](https://github.com/peterkuo/sa-zakat-cit) |
+| [Austria Car NoVA & Motor Tax](https://peterkuo.github.io/at-nova-car/) | [at-nova-car](https://github.com/peterkuo/at-nova-car) |
+| [Dubai DLD 4% & LTV Calc (UAE)](https://peterkuo.github.io/ae-dld-buy/) | [ae-dld-buy](https://github.com/peterkuo/ae-dld-buy) |
 
 ## Development
 

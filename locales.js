@@ -27438,3 +27438,113 @@ for (const [code, labels] of Object.entries({
     "summary690": "แบ่งซะกาตและภาษีตามสัดส่วนถือหุ้น"
   }
 })) Object.assign(messages[code], labels);
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app691": "Austria Car NoVA & Motor Tax",
+    "summary691": "Estimate both registration tax and monthly car tax.",
+    "app692": "Dubai DLD 4% & LTV Calc (UAE)",
+    "summary692": "Estimate transfer fees and cash needed for a first home."
+  },
+  "zh-TW": {
+    "app691": "奧地利購車 NoVA 與馬力稅",
+    "summary691": "分別估算新車登記稅與每月車稅",
+    "app692": "杜拜買房 DLD 4% 與首購 LTV（阿聯酋）",
+    "summary692": "首購要準備多少自備款和移轉費"
+  },
+  "zh-CN": {
+    "app691": "奥地利购车 NoVA 与马力税",
+    "summary691": "分别估算新车登记税和每月车税",
+    "app692": "迪拜买房 DLD 4% 与首套 LTV（阿联酋）",
+    "summary692": "首套房要准备多少首付和过户费"
+  },
+  "ja": {
+    "app691": "オーストリア自動車税（NoVA・mVSt）",
+    "summary691": "登録税と毎月の車両税を試算",
+    "app692": "ドバイ不動産 DLD 4%・LTV 試算（UAE）",
+    "summary692": "初回購入の頭金と移転費用を試算"
+  },
+  "ko": {
+    "app691": "오스트리아 자동차세 (NoVA·mVSt)",
+    "summary691": "등록세와 월 자동차세 계산",
+    "app692": "두바이 부동산 DLD 4%·LTV 계산기 (UAE)",
+    "summary692": "첫 주택 계약금과 이전 비용 추산"
+  },
+  "es": {
+    "app691": "NoVA e Impuesto de Motor (Austria)",
+    "summary691": "Estima matriculación e impuesto mensual del coche",
+    "app692": "Compra en Dubái DLD 4% y LTV (EAU)",
+    "summary692": "Calcula entrada y gastos de transmisión"
+  },
+  "pt": {
+    "app691": "NoVA e Imposto Automóvel (Áustria)",
+    "summary691": "Estime matrícula e imposto mensal do carro",
+    "app692": "Compra em Dubai DLD 4% e LTV (EAU)",
+    "summary692": "Calcule a entrada e despesas de transmissão"
+  },
+  "fr": {
+    "app691": "NoVA et taxe auto (Autriche)",
+    "summary691": "Estimez immatriculation et taxe auto mensuelle",
+    "app692": "Achat Dubaï DLD 4% & LTV (ÉAU)",
+    "summary692": "Estimez apport et frais de mutation"
+  },
+  "de": {
+    "app691": "NoVA & Kfz-Steuer Rechner (AT)",
+    "summary691": "Zulassung und monatliche Motorsteuer schätzen",
+    "app692": "Dubai Immobilien DLD 4% & LTV (VAE)",
+    "summary692": "Eigenmittel und Übertragungskosten ermitteln"
+  },
+  "it": {
+    "app691": "NoVA e tassa auto (Austria)",
+    "summary691": "Stima immatricolazione e tassa auto mensile",
+    "app692": "Acquisto Dubai DLD 4% e LTV (EAU)",
+    "summary692": "Stima anticipo e spese di trasferimento"
+  },
+  "ru": {
+    "app691": "Налог NoVA и автоналог (Австрия)",
+    "summary691": "Регистрация и ежемесячный налог на авто",
+    "app692": "Покупка в Дубае: DLD 4% и LTV (ОАЭ)",
+    "summary692": "Первый взнос и расходы на передачу жилья"
+  },
+  "tr": {
+    "app691": "Avusturya NoVA ve Motor Vergisi",
+    "summary691": "Tescil ve aylık araç vergisi",
+    "app692": "Dubai Emlak DLD %4 ve LTV (BAE)",
+    "summary692": "Peşinat ve devir masrafları"
+  },
+  "ar": {
+    "app691": "ضريبة السيارات NoVA والمحرك (النمسا)",
+    "summary691": "قدّر رسوم التسجيل وضريبة السيارة الشهرية",
+    "app692": "حاسبة رسوم أراضي دبي 4% والتمويل (الإمارات)",
+    "summary692": "قدّر الدفعة الأولى ورسوم النقل"
+  },
+  "hi": {
+    "app691": "ऑस्ट्रिया कार NoVA व मोटर कर",
+    "summary691": "पंजीकरण और मासिक वाहन कर",
+    "app692": "दुबई प्रॉपर्टी DLD 4% व LTV कैलकुलेटर (UAE)",
+    "summary692": "डाउन पेमेंट और हस्तांतरण शुल्क"
+  },
+  "bn": {
+    "app691": "অস্ট্রিয়া গাড়ি NoVA ও মোটর কর",
+    "summary691": "নিবন্ধন ও মাসিক গাড়ি কর",
+    "app692": "দুবাই সম্পত্তি DLD 4% ও LTV হিসাব (UAE)",
+    "summary692": "প্রথম কিস্তি ও হস্তান্তর খরচ"
+  },
+  "id": {
+    "app691": "Pajak Mobil NoVA & Motor (Austria)",
+    "summary691": "Hitung pajak pendaftaran dan pajak mobil bulanan",
+    "app692": "Kalkulator DLD 4% & LTV Dubai (UEA)",
+    "summary692": "Hitung uang muka dan biaya pengalihan"
+  },
+  "vi": {
+    "app691": "Thuế xe NoVA & Động cơ (Áo)",
+    "summary691": "Tính thuế đăng ký và thuế xe theo tháng",
+    "app692": "Tính phí DLD 4% & LTV Dubai (UAE)",
+    "summary692": "Tính tiền trả trước và phí sang tên"
+  },
+  "th": {
+    "app691": "ภาษีรถยนต์ NoVA และมอเตอร์ (ออสเตรีย)",
+    "summary691": "ประเมินภาษีจดทะเบียนและภาษีรถรายเดือน",
+    "app692": "คำนวณค่าโอน DLD 4% และ LTV ดูไบ (UAE)",
+    "summary692": "คำนวณเงินดาวน์และค่าโอน"
+  }
+})) Object.assign(messages[code], labels);

@@ -5519,5 +5519,21 @@ window.FEEDBACK_APPS = [
     "zh-CN": "沙特 Zakat 2.5% 与 CIT 20% 试算（SA）",
     "ja": "サウジ Zakat 2.5%・CIT 20% 試算（SA）",
     "ko": "사우디 자카트 2.5%·법인세 20% 계산기 (SA)"
+  },
+  {
+    "slug": "at-nova-car",
+    "en": "Austria Car NoVA & Motor Tax",
+    "zh-TW": "奧地利購車 NoVA 與馬力稅",
+    "zh-CN": "奥地利购车 NoVA 与马力税",
+    "ja": "オーストリア自動車税（NoVA・mVSt）",
+    "ko": "오스트리아 자동차세 (NoVA·mVSt)"
+  },
+  {
+    "slug": "ae-dld-buy",
+    "en": "Dubai DLD 4% & LTV Calc (UAE)",
+    "zh-TW": "杜拜買房 DLD 4% 與首購 LTV（阿聯酋）",
+    "zh-CN": "迪拜买房 DLD 4% 与首套 LTV（阿联酋）",
+    "ja": "ドバイ不動産 DLD 4%・LTV 試算（UAE）",
+    "ko": "두바이 부동산 DLD 4%·LTV 계산기 (UAE)"
   }
 ];
