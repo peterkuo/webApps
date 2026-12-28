@@ -28202,3 +28202,149 @@ for (const [code, labels] of Object.entries({
     "summary707": "ประเมินค่าลดหย่อนจากค่าแรงงานในบ้าน"
   }
 })) Object.assign(messages[code], labels);
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app708": "AT Notice & MRG Lease",
+    "summary708": "Check notice dates for leaving a job or ending a lease.",
+    "app709": "UAE VAT 5% & Corp Tax 9%",
+    "summary709": "Check VAT registration and estimate corporate tax.",
+    "app710": "Saudi Nitaqat Estimator (SA)",
+    "summary710": "Estimate the share of local staff using wage bands."
+  },
+  "zh-TW": {
+    "app708": "奧地利解約通知期與 MRG 退租",
+    "summary708": "查離職或退租要在哪天前通知",
+    "app709": "阿聯酋 VAT 5% 與企業稅 9%",
+    "summary709": "檢查加值稅登記門檻，試算企業稅",
+    "app710": "沙烏地 Nitaqat 沙化率估算（沙烏地）",
+    "summary710": "依薪資級距估算本國員工占比"
+  },
+  "zh-CN": {
+    "app708": "奥地利解约通知期与 MRG 退租",
+    "summary708": "查离职或退租需要提前多久通知",
+    "app709": "阿联酋 VAT 5% 与企业税 9%",
+    "summary709": "核对增值税登记门槛，估算企业税",
+    "app710": "沙特 Nitaqat 沙化率估算（沙特）",
+    "summary710": "按工资档位估算本国员工占比"
+  },
+  "ja": {
+    "app708": "オーストリア解約予告・MRG賃貸",
+    "summary708": "退職と退去の通知期限を確認",
+    "app709": "UAE VAT 5%・法人税 9%計算",
+    "summary709": "付加価値税の登録基準と法人税を確認",
+    "app710": "サウジ Nitaqat 現地化率計算（SA）",
+    "summary710": "給与帯別に自国民の雇用率を試算"
+  },
+  "ko": {
+    "app708": "오스트리아 해지예고·MRG 임대",
+    "summary708": "퇴사와 임대차 해지 통지 기한 확인",
+    "app709": "UAE VAT 5% · 법인세 9% 계산기",
+    "summary709": "부가세 등록 기준과 법인세 확인",
+    "app710": "사우디 Nitaqat 자국민 고용률 계산기 (SA)",
+    "summary710": "급여 구간별 자국민 고용 비율 계산"
+  },
+  "es": {
+    "app708": "Preaviso y alquiler MRG (AT)",
+    "summary708": "Comprueba plazos para dejar empleo o vivienda",
+    "app709": "IVA 5% y Sociedades 9% (EAU)",
+    "summary709": "Comprueba el alta de IVA y estima el impuesto de sociedades",
+    "app710": "Calculadora Nitaqat Arabia Saudita (SA)",
+    "summary710": "Estima el empleo local por tramo salarial"
+  },
+  "pt": {
+    "app708": "Aviso prévio e aluguel MRG (AT)",
+    "summary708": "Consulte prazos de saída do emprego ou da casa",
+    "app709": "IVA 5% e IRPJ 9% (EAU)",
+    "summary709": "Verifique o registo de IVA e estime o imposto empresarial",
+    "app710": "Estimador Nitaqat Arábia Saudita (SA)",
+    "summary710": "Estime o emprego local por escalão salarial"
+  },
+  "fr": {
+    "app708": "Préavis & bail MRG (Autriche)",
+    "summary708": "Vérifiez les délais de départ du travail ou du logement",
+    "app709": "TVA 5% et IS 9% (Émirats)",
+    "summary709": "Vérifiez le seuil de TVA et estimez l’impôt des sociétés",
+    "app710": "Calculateur Nitaqat Arabie saoudite (SA)",
+    "summary710": "Estimez l’emploi local par tranche de salaire"
+  },
+  "de": {
+    "app708": "Kündigungsfrist & MRG (AT)",
+    "summary708": "Fristen für Job- und Wohnungskündigung prüfen",
+    "app709": "VAE USt 5% & KSt 9% Rechner",
+    "summary709": "Umsatzgrenze und Körperschaftsteuer prüfen",
+    "app710": "Saudi Nitaqat-Rechner (SA)",
+    "summary710": "Inländeranteil nach Lohnstufen schätzen"
+  },
+  "it": {
+    "app708": "Preavviso e affitto MRG (AT)",
+    "summary708": "Verifica i termini per lasciare lavoro o alloggio",
+    "app709": "IVA 5% e IRES 9% (EAU)",
+    "summary709": "Controlla soglia IVA e imposta societaria",
+    "app710": "Calcolatore Nitaqat Arabia Saudita (SA)",
+    "summary710": "Stima la quota locale per fascia salariale"
+  },
+  "ru": {
+    "app708": "Срок увольнения и MRG (Австрия)",
+    "summary708": "Сроки уведомления об уходе с работы или выезде",
+    "app709": "НДС 5% и налог 9% (ОАЭ)",
+    "summary709": "Порог НДС и расчёт налога на прибыль",
+    "app710": "Калькулятор Nitaqat (Саудовская Аравия)",
+    "summary710": "Доля местных сотрудников по уровню зарплат"
+  },
+  "tr": {
+    "app708": "Avusturya İhbar ve MRG Kira",
+    "summary708": "İşten ve kiradan ayrılma bildirim süreleri",
+    "app709": "BAE KDV %5 ve Kurumlar %9",
+    "summary709": "KDV eşiği ve kurumlar vergisi",
+    "app710": "Suudi Arabistan Nitaqat Hesaplayıcı (SA)",
+    "summary710": "Ücret dilimine göre yerel çalışan oranı"
+  },
+  "ar": {
+    "app708": "إشعار الإنهاء وإيجار MRG (النمسا)",
+    "summary708": "راجع مهلة إشعار ترك الوظيفة أو السكن",
+    "app709": "ضريبة القيمة المضافة 5% والشركات 9% (الإمارات)",
+    "summary709": "راجع حد تسجيل القيمة المضافة وقدّر ضريبة الشركات",
+    "app710": "حاسبة نطاقات للتوطين (السعودية)",
+    "summary710": "قدّر نسبة التوطين حسب شرائح الأجور"
+  },
+  "hi": {
+    "app708": "ऑस्ट्रिया नोटिस व MRG किराया",
+    "summary708": "नौकरी या किराये का घर छोड़ने की सूचना अवधि",
+    "app709": "यूएई VAT 5% व कॉर्प टैक्स 9%",
+    "summary709": "वैट सीमा और कंपनी कर का अनुमान",
+    "app710": "सऊदी निताकत स्थानीयकरण कैलकुलेटर (SA)",
+    "summary710": "वेतन वर्ग से स्थानीय कर्मचारियों का अनुपात"
+  },
+  "bn": {
+    "app708": "অস্ট্রিয়া নোটিশ ও MRG ভাড়া",
+    "summary708": "চাকরি বা বাসা ছাড়ার নোটিশের সময়",
+    "app709": "আমিরাত ভ্যাট ৫% ও কর্প কর ৯%",
+    "summary709": "ভ্যাট সীমা ও কোম্পানি করের হিসাব",
+    "app710": "সৌদি নিতাকাত অনুপাত ক্যালকুলেটর (SA)",
+    "summary710": "বেতনভেদে স্থানীয় কর্মীর অনুপাত"
+  },
+  "id": {
+    "app708": "Notis Kerja & Sewa MRG (AT)",
+    "summary708": "Cek tenggat pemberitahuan berhenti kerja atau sewa",
+    "app709": "PPN 5% & Pajak Badan 9% (UEA)",
+    "summary709": "Cek ambang PPN dan pajak badan",
+    "app710": "Kalkulator Nitaqat Arab Saudi (SA)",
+    "summary710": "Taksir porsi pekerja lokal berdasarkan upah"
+  },
+  "vi": {
+    "app708": "Báo trước & thuê nhà MRG (Áo)",
+    "summary708": "Xem hạn báo trước khi nghỉ việc hoặc trả nhà",
+    "app709": "Thuế GTGT 5% & TNDN 9% (UAE)",
+    "summary709": "Xem ngưỡng VAT và thuế doanh nghiệp",
+    "app710": "Tính tỷ lệ Nitaqat Ả Rập Xê Út (SA)",
+    "summary710": "Ước tính tỷ lệ nhân viên bản địa theo lương"
+  },
+  "th": {
+    "app708": "แจ้งเลิกจ้างและเช่า MRG (ออสเตรีย)",
+    "summary708": "ดูวันแจ้งลาออกหรือย้ายออกจากบ้านเช่า",
+    "app709": "ภาษีมูลค่าเพิ่ม 5% และนิติบุคคล 9% (UAE)",
+    "summary709": "ดูเกณฑ์ VAT และภาษีบริษัท",
+    "app710": "คำนวณสัดส่วน Nitaqat ซาอุดีอาระเบีย (SA)",
+    "summary710": "ประเมินสัดส่วนแรงงานท้องถิ่นตามค่าจ้าง"
+  }
+})) Object.assign(messages[code], labels);

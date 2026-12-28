@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 708 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 711 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -734,6 +734,9 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [MX CFDI IVA & Retenciones (Mexico)](https://peterkuo.github.io/mx-iva-retencion/) | [mx-iva-retencion](https://github.com/peterkuo/mx-iva-retencion) |
 | [SE Lagfart & Pantbrev Fee](https://peterkuo.github.io/se-pantbrev-lagfart/) | [se-pantbrev-lagfart](https://github.com/peterkuo/se-pantbrev-lagfart) |
 | [Sweden ROT & RUT Deduction (SE)](https://peterkuo.github.io/se-rot-rut/) | [se-rot-rut](https://github.com/peterkuo/se-rot-rut) |
+| [AT Notice & MRG Lease](https://peterkuo.github.io/at-kuendigung/) | [at-kuendigung](https://github.com/peterkuo/at-kuendigung) |
+| [UAE VAT 5% & Corp Tax 9%](https://peterkuo.github.io/ae-vat-corp/) | [ae-vat-corp](https://github.com/peterkuo/ae-vat-corp) |
+| [Saudi Nitaqat Estimator (SA)](https://peterkuo.github.io/sa-nitaqat-calc/) | [sa-nitaqat-calc](https://github.com/peterkuo/sa-nitaqat-calc) |
 
 ## Development
 

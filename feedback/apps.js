@@ -5655,5 +5655,29 @@ window.FEEDBACK_APPS = [
     "zh-CN": "瑞典 ROT 与 RUT 退税计算（瑞典）",
     "ja": "スウェーデン ROT・RUT 税控除（SE）",
     "ko": "스웨덴 ROT·RUT 세액공제 계산기 (SE)"
+  },
+  {
+    "slug": "at-kuendigung",
+    "en": "AT Notice & MRG Lease",
+    "zh-TW": "奧地利解約通知期與 MRG 退租",
+    "zh-CN": "奥地利解约通知期与 MRG 退租",
+    "ja": "オーストリア解約予告・MRG賃貸",
+    "ko": "오스트리아 해지예고·MRG 임대"
+  },
+  {
+    "slug": "ae-vat-corp",
+    "en": "UAE VAT 5% & Corp Tax 9%",
+    "zh-TW": "阿聯酋 VAT 5% 與企業稅 9%",
+    "zh-CN": "阿联酋 VAT 5% 与企业税 9%",
+    "ja": "UAE VAT 5%・法人税 9%計算",
+    "ko": "UAE VAT 5% · 법인세 9% 계산기"
+  },
+  {
+    "slug": "sa-nitaqat-calc",
+    "en": "Saudi Nitaqat Estimator (SA)",
+    "zh-TW": "沙烏地 Nitaqat 沙化率估算（沙烏地）",
+    "zh-CN": "沙特 Nitaqat 沙化率估算（沙特）",
+    "ja": "サウジ Nitaqat 現地化率計算（SA）",
+    "ko": "사우디 Nitaqat 자국민 고용률 계산기 (SA)"
   }
 ];
