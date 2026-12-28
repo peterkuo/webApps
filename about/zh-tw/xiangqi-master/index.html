@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
   <title>象棋大師｜TaiOne</title>
-  <meta name="description" content="內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。">
+  <meta name="description" content="試走「炮四平五」，看懂馬後炮怎麼封住黑將的退路。象棋大師提供六種難度，還能擺出殘局，比較不同走法。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/xiangqi-master/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/xiangqi-master/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/xiangqi-master/">
@@ -14,14 +14,14 @@
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/xiangqi-master/">
   <meta property="og:title" content="象棋大師｜TaiOne">
-  <meta property="og:description" content="內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。">
+  <meta property="og:description" content="試走「炮四平五」，看懂馬後炮怎麼封住黑將的退路。象棋大師提供六種難度，還能擺出殘局，比較不同走法。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="象棋大師｜TaiOne">
-  <meta name="twitter:description" content="內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。">
+  <meta name="twitter:description" content="試走「炮四平五」，看懂馬後炮怎麼封住黑將的退路。象棋大師提供六種難度，還能擺出殘局，比較不同走法。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"象棋大師","url":"https://peterkuo.github.io/xiangqi-master/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"內建 KuihuaFish（Pikafish 改良版）NNUE WebAssembly 引擎的離線象棋大師版：提供 MultiPV 勝率評估、單子精算、殘局擺設與名局打譜，GPL-3.0 授權。","image":"https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"象棋大師","url":"https://peterkuo.github.io/xiangqi-master/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"試走「炮四平五」，看懂馬後炮怎麼封住黑將的退路。象棋大師提供六種難度，還能擺出殘局，比較不同走法。","image":"https://peterkuo.github.io/webApps/about/cards/xiangqi-master.svg"}</script>
   <meta name="editorial-guide" content="xiangqi-master">
   <style>
     *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#8b2c20;--pale:#faf1ec;--line:#e7d7ce;--muted:#5e4f49;font-variant-numeric:tabular-nums}
@@ -72,20 +72,21 @@
       <div>
         <div class="eyebrow">棋類特級大師　·　示範版本 v008</div>
         <h1>象棋大師</h1>
-        <p>想在瀏覽器裡直接對戰 NNUE 神經網路象棋引擎，或把剛下完的殘局交給 MultiPV 拆解每一手勝率？象棋大師內建 KuihuaFish（Pikafish 改良版）WebAssembly 引擎，不需安裝軟體就能離線分析。</p>
+        <p>這盤棋，你會先動馬，還是先動炮？試著把紅炮橫移一格，看看原地沒動的馬，怎麼幫炮將死黑將。</p>
+        <p>象棋大師有六種難度，可以先挑個對手下盤棋。碰到想不通的一步，就把局面擺回去，按「◎ 評估」，看棋盤上的箭頭，比較還有哪些走法。</p>
         <a class="cta" href="https://peterkuo.github.io/xiangqi-master/?lang=zh-TW">開啟象棋大師 ↗</a>
         <a href="#screens">看實際畫面 ↓</a>
         <small>GPL-3.0 開源・無廣告・可離線使用</small>
       </div>
       <div class="stage" aria-label="象棋馬後炮殺法體驗">
         <div class="xq-board">
-          <svg id="xqSvg" viewBox="0 0 220 180" aria-label="馬後炮殘局局部示意"></svg>
+          <svg id="xqSvg" viewBox="0 0 220 198" role="img" aria-label="馬後炮殘局局部示意"></svg>
         </div>
         <div class="row">
-          <button id="xqPlay" type="button">走「炮五平五（馬後炮）」</button>
+          <button id="xqPlay" type="button">走「炮四平五」</button>
           <button id="xqReset" type="button">重來</button>
         </div>
-        <output id="xqTip">黑將在 5 路底線被紅馬鎖住九宮中路。點上方按鈕看紅炮借紅馬當炮架完成「馬後炮」絕殺！</output>
+        <output id="xqTip">紅方的路數從右往左數。紅炮在四路，向左平移一格到五路，棋譜就寫作「炮四平五」。</output>
       </div>
     </section>
 
@@ -162,6 +163,7 @@
 const q=id=>document.getElementById(id);
 const NS='http://www.w3.org/2000/svg';
 let mated=false;
+const openingTip=q('xqTip').textContent;
 function el(t,a){const n=document.createElementNS(NS,t);for(const [k,v] of Object.entries(a||{}))n.setAttribute(k,v);return n}
 function draw(){
   const svg=q('xqSvg'); svg.textContent='';
@@ -177,7 +179,12 @@ function draw(){
     tx.textContent=txt; svg.appendChild(tx);
   };
   piece(110,26,'將',false);
-  piece(70,26,'士',false);
+  xs.forEach((x,i)=>{
+    const label=el('text',{x,y:190,'text-anchor':'middle','font-size':14,fill:'#633816'});
+    label.textContent='七六五四三'[i];
+    svg.appendChild(label);
+  });
+  svg.setAttribute('aria-label','局部示意：黑將在五路底線，紅馬在黑將前方兩格，紅炮在'+(mated?'五路，隔馬將軍。':'四路，準備平移到紅馬後方。'));
   piece(110,110,'馬',true);
   if(mated){
     svg.appendChild(el('line',{x1:150,y1:152,x2:110,y2:152,stroke:'#0b7a5c','stroke-width':3,'stroke-dasharray':'4 3'}));
@@ -186,8 +193,8 @@ function draw(){
     piece(150,152,'炮',true);
   }
 }
-q('xqPlay').onclick=()=>{mated=true;draw();q('xqTip').textContent='絕殺！紅炮隔著紅馬將軍，黑將不能吃馬、左右又被紅馬與黑士封死，這就是經典「馬後炮」。'};
-q('xqReset').onclick=()=>{mated=false;draw();q('xqTip').textContent='黑將在 5 路底線被紅馬鎖住九宮中路。點上方按鈕看紅炮借紅馬當炮架完成「馬後炮」絕殺！'};
+q('xqPlay').onclick=()=>{mated=true;draw();q('xqTip').textContent='馬後炮！紅馬同時守住黑將左右兩格，又當了紅炮的炮架。黑將就算往前一步，仍會被炮將軍，所以無路可逃。'};
+q('xqReset').onclick=()=>{mated=false;draw();q('xqTip').textContent=openingTip;};
 draw();
 document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
 function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
