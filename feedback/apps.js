@@ -4935,5 +4935,53 @@ window.FEEDBACK_APPS = [
     "zh-CN": "泰国邮政运费与尺寸",
     "ja": "タイ郵便 国内送料・サイズ計算",
     "ko": "태국 우체국 요금·규격 계산기"
+  },
+  {
+    "slug": "se-bolan-amortering",
+    "en": "Sweden Mortgage Amortization (SE)",
+    "zh-TW": "瑞典房貸強制還本規則 (SE)",
+    "zh-CN": "瑞典房贷强制还本规则 (SE)",
+    "ja": "スウェーデン住宅ローン返済義務 (SE)",
+    "ko": "스웨덴 주택담보대출 상환 의무 (SE)"
+  },
+  {
+    "slug": "dk-lon-netto",
+    "en": "DK Net Salary & Tax (Denmark)",
+    "zh-TW": "丹麥 AM-bidrag 與實領薪資",
+    "zh-CN": "丹麦 AM-bidrag 与实领薪资",
+    "ja": "デンマーク手取り給与・税金計算",
+    "ko": "덴마크 실수령액·세금 계산기"
+  },
+  {
+    "slug": "my-epf-pcb",
+    "en": "EPF & PCB Salary (Malaysia)",
+    "zh-TW": "馬來西亞 EPF 與 PCB 薪資實領",
+    "zh-CN": "马来西亚 EPF 与 PCB 工资实发",
+    "ja": "マレーシアEPF・PCB手取り給与計算",
+    "ko": "말레이시아 EPF·PCB 실수령액 계산기"
+  },
+  {
+    "slug": "pl-pit-netto",
+    "en": "PL UoP Brutto-Netto Calc (Poland)",
+    "zh-TW": "波蘭 UoP 薪資 PIT 實領試算（波蘭）",
+    "zh-CN": "波兰 UoP 薪资 PIT 实领试算（波兰）",
+    "ja": "ポーランド UoP 給与・PIT 手取り計算",
+    "ko": "폴란드 UoP 급여 PIT 실수령액 계산기"
+  },
+  {
+    "slug": "se-lone-netto",
+    "en": "Sweden Net Salary & Tax",
+    "zh-TW": "瑞典薪資實領與稅金試算",
+    "zh-CN": "瑞典薪资实领与税金计算",
+    "ja": "スウェーデン手取り給与・税金計算",
+    "ko": "스웨덴 실수령액·세금 계산기"
+  },
+  {
+    "slug": "pack-list",
+    "en": "PackList",
+    "zh-TW": "行李打包清單",
+    "zh-CN": "行李打包清单",
+    "ja": "持ち物リスト",
+    "ko": "짐 싸기 체크리스트"
   }
 ];

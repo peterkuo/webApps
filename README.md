@@ -2,7 +2,7 @@
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 618 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 624 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -644,6 +644,12 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [VN 183-Day Tax & TRC Check](https://peterkuo.github.io/vn-trc-183day/) | [vn-trc-183day](https://github.com/peterkuo/vn-trc-183day) |
 | [VN VAT & Household Tax (Vietnam)](https://peterkuo.github.io/vn-vat-invoice/) | [vn-vat-invoice](https://github.com/peterkuo/vn-vat-invoice) |
 | [Thailand Post Rate Calc](https://peterkuo.github.io/th-post-calc/) | [th-post-calc](https://github.com/peterkuo/th-post-calc) |
+| [Sweden Mortgage Amortization (SE)](https://peterkuo.github.io/se-bolan-amortering/) | [se-bolan-amortering](https://github.com/peterkuo/se-bolan-amortering) |
+| [DK Net Salary & Tax (Denmark)](https://peterkuo.github.io/dk-lon-netto/) | [dk-lon-netto](https://github.com/peterkuo/dk-lon-netto) |
+| [EPF & PCB Salary (Malaysia)](https://peterkuo.github.io/my-epf-pcb/) | [my-epf-pcb](https://github.com/peterkuo/my-epf-pcb) |
+| [PL UoP Brutto-Netto Calc (Poland)](https://peterkuo.github.io/pl-pit-netto/) | [pl-pit-netto](https://github.com/peterkuo/pl-pit-netto) |
+| [Sweden Net Salary & Tax](https://peterkuo.github.io/se-lone-netto/) | [se-lone-netto](https://github.com/peterkuo/se-lone-netto) |
+| [PackList](https://peterkuo.github.io/pack-list/) | [pack-list](https://github.com/peterkuo/pack-list) |
 
 ## Development
 
