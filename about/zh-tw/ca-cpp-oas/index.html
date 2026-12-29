@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>加拿大 CPP 與 OAS 扣減試算｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="加拿大退休金早領還是晚領？算清回本年齡並避開 OAS 扣減。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="加拿大 CPP 與 OAS 扣減試算, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne">
+  <title>加拿大 CPP 與 OAS 扣減試算｜TaiOne</title>
+  <meta name="description" content="加拿大退休金 CPP 60 歲提早領（-36%）、65 歲正常領與 70 歲延後領（+42%）累積金額損益兩平圖表（交叉點 73.9 / 78.2 / 81.9 歲），並同步監控 CRA Line 23400 淨所得是否觸發 15% OAS 老年金回收稅（Clawback）。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/ca-cpp-oas/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/ca-cpp-oas/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/ca-cpp-oas/">
@@ -14,112 +13,145 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/ca-cpp-oas/">
-  <meta property="og:title" content="加拿大 CPP 與 OAS 扣減試算｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="加拿大退休金早領還是晚領？算清回本年齡並避開 OAS 扣減。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="加拿大 CPP 與 OAS 扣減試算｜TaiOne">
+  <meta property="og:description" content="延後到 70 歲領 CPP 真的划算嗎？一邊畫出 60–95 歲累積給付交叉曲線，一邊檢查 15% OAS 回收稅警戒線。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/ca-cpp-oas.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="加拿大 CPP 與 OAS 扣減試算｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="加拿大退休金早領還是晚領？算清回本年齡並避開 OAS 扣減。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="加拿大 CPP 與 OAS 扣減試算｜TaiOne">
+  <meta name="twitter:description" content="內建 2026 CPP 基準與 Q4 2026 OAS 上限，即時對照 2026（CAD 95,323）與 2025（CAD 93,454）OAS 扣減門檻。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/ca-cpp-oas.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"加拿大 CPP 與 OAS 扣減試算","url":"https://peterkuo.github.io/ca-cpp-oas/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"加拿大退休金早領還是晚領？算清回本年齡並避開 OAS 扣減。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/ca-cpp-oas.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"加拿大 CPP 與 OAS 扣減試算真的免費又可以離線用嗎？","acceptedAnswer":{"@type":"Answer","text":"完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。加拿大 CPP 與 OAS 扣減試算 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"加拿大 CPP 與 OAS 扣減試算","url":"https://peterkuo.github.io/ca-cpp-oas/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"CAD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"比較加拿大 CPP 60/65/70 歲請領損益兩平年齡，並即時檢查 CRA Line 23400 是否超過 15% OAS 回收稅門檻。","image":"https://peterkuo.github.io/webApps/about/cards/ca-cpp-oas.svg"}</script>
+  <meta name="editorial-guide" content="ca-cpp-oas">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#9e1f28;--pale:#fdf3f4;--line:#ebd0d3;--muted:#6b4a4e;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #9e1f28;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3b2729;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#f8e2e4;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#473134}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/ca-cpp-oas/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW&amp;tag=regional&amp;region=CA">加拿大工具 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">CPP 該 60、65 還是 70 歲領？小心延後領卻撞上 15% OAS 回收稅</a>
+    <a href="#how">損益兩平交叉年齡與 OAS 回收稅監控</a>
+    <a href="#screens">英文／法文介面對照</a>
+    <a href="#details">法規基準與免責聲明</a>
+    <a href="#more">其他加拿大工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">理財、報稅與法規 · Claim Canada CPP early or wait? Find your breakeven age and avoid the 15% OAS clawback. · MIT</p>
+        <div class="eyebrow">加拿大 CA · Service Canada &amp; CRA 2026 基準　·　示範版本 v001 · Beta</div>
         <h1>加拿大 CPP 與 OAS 扣減試算</h1>
-        <p class="lead">加拿大退休金早領還是晚領？算清回本年齡並避開 OAS 扣減。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/ca-cpp-oas/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/ca-cpp-oas/offline.html" download="ca-cpp-oas.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>加拿大退休規劃最常見的兩難：60 歲提早領 <strong>CPP</strong> 要被打折 <code>−36%</code>，撐到 70 歲延後領卻可加給 <code>+42%</code>；但如果退休後加上 RRIF 提領與投資所得，延後領 CPP 反而可能把 <strong>CRA Line 23400 淨所得</strong>推破門檻，導致 <strong>OAS 老年金被倒扣 15%（Clawback）</strong>！本工具在單一畫面同時試算累積領取總額與實拿 OAS。</p>
+        <a class="cta" href="https://peterkuo.github.io/ca-cpp-oas/">開啟英文／法文工具 ↗</a>
+        <a href="#screens">看欄位中文對照 ↓</a>
+        <small>2026 CPP 平均／最高額快捷鈕・60–95 歲累積曲線互動拖曳・2026／2025 OAS 門檻切換</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/ca-cpp-oas.svg" width="1200" height="630" alt="加拿大 CPP 與 OAS 扣減試算 — 加拿大退休金早領還是晚領？算清回本年齡並避開 OAS 扣減。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆</p><p class="vs-new">TaiOne 解法：免安裝免註冊，打開瀏覽器一秒開始使用</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：沒有網路或換台裝置就打不開原本的線上工具</p><p class="vs-new">TaiOne 解法：支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用</p></div>
-        </div>
+      <div class="stage" aria-label="2026 加拿大 CPP 請領調整率與 OAS 回收稅基準對照表">
+        <table class="tbl">
+          <thead><tr><th>退休給付項目</th><th>規則／2026 基準</th><th>關鍵損益／門檻</th></tr></thead>
+          <tbody>
+            <tr><td>CPP 60 歲起領</td><td>−0.6%/月（共 −36%）</td><td>65 歲領在 73.9 歲追過 60 歲</td></tr>
+            <tr><td>CPP 65 歲基準</td><td>平均 CAD 858.34 · 最高 1,507.65/月</td><td>70 歲領在 78.2 歲追過 60 歲</td></tr>
+            <tr><td>CPP 70 歲起領</td><td>+0.7%/月（共 +42%）</td><td>70 歲領在 81.9 歲追過 65 歲</td></tr>
+            <tr><td>OAS 最高額／回收稅</td><td>65–74 歲 CAD 762.50 · 75+ 歲 838.75/月</td><td>2026 門檻 CAD 95,323（超額扣 15%）</td></tr>
+          </tbody>
+        </table>
+        <output>註：TFSA 免稅儲蓄帳戶提領不計入 Line 23400 淨所得，因此不會觸發 OAS 回收稅；RRSP/RRIF 提領則會計入。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>加拿大退休金早領還是晚領？算清回本年齡並避開 OAS 扣減。</p></div>
-          <div class="card"><h3>02</h3><p>完全免費、開源透明、零廣告、不蒐集個人資料</p></div>
-          <div class="card"><h3>03</h3><p>支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML</p></div>
-        </div>
+    <section id="how">
+      <h2>把三條曲線的交叉點與 15% 回收稅盲區同時看透</h2>
+      <ol class="steps">
+        <li><strong>實質購買力累積曲線（60–95 歲）</strong><span>以固定幣值繪製 60、65、70 歲開始請領 CPP 的歷年累積給付走勢，並直接標出三大數學交叉年齡（<code>73.9</code> 歲、<code>78.2</code> 歲、<code>81.9</code> 歲）；拖動 <strong>Inspect age</strong> 滑桿即可對照任意年齡差距。</span></li>
+        <li><strong>OAS 15% 回收稅（Clawback）三方案並排監控</strong><span>自動將「其他應稅年收入（不含 TFSA）＋ 年化 CPP ＋ 全額 OAS」加總估算 Line 23400，檢查是否跨越 <code>CAD 95,323</code>（2026 所得）或 <code>CAD 93,454</code>（2025 所得），算出每年被扣多少與實拿淨 OAS。</span></li>
+        <li><strong>支援預期壽命（Horizon age）設定與場景分享</strong><span>可依家族長壽情形調整比較終點年齡（例如 85 歲或 90 歲），立即標註哪個起領年齡累積最高；點選 <strong>Share scenario</strong> 即可複製摘要與 URL 參數給配偶或理財顧問討論。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>英文／法文介面怎麼填？</h2>
+      <p>工具提供加拿大官方雙語（<code>en</code> 英文／<code>fr</code> 法文）。點圖可放大檢視圖表與比較卡片，主要欄位中文對照如下：</p>
+      <p><b>Monthly CPP at age 65 (CAD)</b>：填入 My Service Canada Account 預估的 65 歲每月 CPP 金額，或直接點快捷鈕 <b>2026 Avg (858.34)</b>／<b>2026 Max (1,507.65)</b>。<br><b>Other annual taxable income (Line 23400)</b>：填入除 CPP 與 OAS 外的其他應稅年收入（如 RRIF 提領、企業退休金、應稅股息與資本利得；<b>TFSA 不計入</b>）。<br><b>Lifespan horizon age</b>：選擇預期壽命終點年齡；<b>OAS monthly base</b> 可選 <b>Age 65–74</b> 或 <b>Age 75+</b>（75 歲起 OAS 依法加發 10%）；<b>OAS clawback threshold</b> 可切換 2026 或 2025 年門檻。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="加拿大 CPP 與 OAS 扣減試算 v001 Beta 電腦畫面：上方顯示 60/65/70 歲起領累積給付交叉曲線，下方並排比較三方案的月領 CPP、Line 23400 淨所得與 15% OAS 回收稅"></button>
+          <figcaption>電腦 · 一眼看清 60/65/70 歲累積總額交叉點，以及三種請領年齡在 OAS 回收稅後的實拿差異</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="加拿大 CPP 與 OAS 扣減試算 v001 Beta 手機直式畫面：滑桿檢視特定年齡與 OAS 警戒狀態條"></button>
+          <figcaption>手機 · 滑動年齡檢視器，直覺確認何時回本、何時超過 OAS 扣減警戒線</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>日常隨手開啟即用的輕量工具</li>
-          <li>無網路或飛航模式下的離線使用</li>
-          <li>跨 iPhone、Android 與電腦免安裝即刻分享</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>法規基準與免責聲明</h2>
+      <p class="note"><strong>資料來源與免責聲明：</strong>本工具依據 Service Canada 2026 年 CPP（提早 −0.6%/月、延後 +0.7%/月，65 歲最高每月 CAD 1,507.65、平均 CAD 858.34）、2026 年第 4 季 OAS 最高月領額（65–74 歲 CAD 762.50、75+ 歲 CAD 838.75），以及 CRA Line 23400 回收稅門檻（2026 所得年度 CAD 95,323；2025 所得年度 CAD 93,454）以固定幣值建構。<strong>本試算僅供本機試算／格式參考，不構成正式法律、稅務或財務建議</strong>；個人實際領取額度請登入 My Service Canada Account 或參閱 <a href="https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security/recovery-tax.html" target="_blank" rel="noopener">CRA OAS Recovery Tax 官方說明 ↗</a>。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/ca-cpp-oas/">開啟英文／法文工具 ↗</a>
+      <a href="https://peterkuo.github.io/ca-cpp-oas/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>加拿大 CPP 與 OAS 扣減試算真的免費又可以離線用嗎？</summary><p>完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。加拿大 CPP 與 OAS 扣減試算 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/calculator/"><strong>計算機</strong><span>大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/counter/"><strong>計數器</strong><span>大按鍵，輕輕一按就 +1。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/trip-tax/"><strong>旅遊分帳退稅</strong><span>出國聚餐輕鬆分帳，自動算退稅門檻、刷卡回饋與最少轉帳次數。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/"><strong>租屋電費對帳器</strong><span>房東每度電收太貴？對照台電新制級距，一秒算出有沒有被多收錢。</span></a>
-        </div>
+    <section id="more">
+      <h2>其他加拿大工具</h2>
+      <div class="more">
+        <a href="../ca-rrsp-tfsa/">加拿大 RRSP · TFSA · FHSA 節稅試算</a>
+        <a href="../ca-prov-tax/">加拿大薪資與 CPP-EI 封頂試算 (CA)</a>
+        <a href="../ca-ccb-check/">加拿大兒童福利金與 RRSP 試算</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/ca-cpp-oas">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <span>TaiOne · webApps</span>
+  <a href="https://peterkuo.github.io/webApps/about/ca-cpp-oas/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>

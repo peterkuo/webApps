@@ -1,0 +1,4 @@
+'use strict';
+mountExample(({ask,say,paint,btn,choose,compare,quiz,slides,range,field,draw,line,dot,pad,time,every,hills,chess,make,surface,controls,result})=>{
+choose('Watch the cannon line. This is a detail of the palace, with the other defenders omitted.',['Before','Cannon to file 5','Remove the screen'],i=>{draw(g=>{for(let j=0;j<3;j++)line(g,108+j*42,18,108+j*42,144);for(let j=0;j<4;j++)line(g,108,18+j*42,192,18+j*42);for(let [x,y,t,c] of [[150,18,'G','#172629'],[150,102,'H','#9f312c'],[i?150:192,144,'C','#9f312c']]){if(i===2&&t==='H')continue;dot(g,x,y,15,c);g.fillStyle='white';g.fillText(t,x,y+6)}});say(['G is the black general. H is the red horse. C is the cannon on file four.','The cannon now attacks over the horse. The horse also covers both sideways exits.','With no screen left, the cannon cannot capture along this file.'][i])})
+});

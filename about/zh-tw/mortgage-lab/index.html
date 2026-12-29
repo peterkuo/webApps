@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>房貸精算室｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="房貸試算, 房貸精算室, 寬限期試算, 本息平均攤還, 本金平均攤還, 提前還款 vs ETF, 升息壓力測試, CSV 匯出, 免費無廣告, TaiOne">
+  <title>房貸精算室｜TaiOne</title>
+  <meta name="description" content="零廣告、無房仲留資彈窗的離線房貸精算室：比較本息均攤與本金均攤、0–5 年寬限期結束月付跳升與 +0.5%/+1.0% 升息壓力測試，並以同預算公平規則對決「提前還房貸縮短年期 vs 投入 ETF」淨資產交叉點，支援匯出 UTF-8 CSV。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/mortgage-lab/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/mortgage-lab/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/mortgage-lab/">
@@ -14,112 +13,170 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/mortgage-lab/">
-  <meta property="og:title" content="房貸精算室｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="房貸精算室｜TaiOne">
+  <meta property="og:description" content="零廣告、無房仲留資彈窗的離線房貸精算室：比較本息均攤與本金均攤、0–5 年寬限期結束月付跳升與 +0.5%/+1.0% 升息壓力測試，並以同預算公平規則對決「提前還房貸縮短年期 vs 投入 ETF」淨資產交叉點，支援匯出 UTF-8 CSV。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/mortgage-lab.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="房貸精算室｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="房貸精算室｜TaiOne">
+  <meta name="twitter:description" content="零廣告、無房仲留資彈窗的離線房貸精算室：比較本息均攤與本金均攤、0–5 年寬限期結束月付跳升與 +0.5%/+1.0% 升息壓力測試，並以同預算公平規則對決「提前還房貸縮短年期 vs 投入 ETF」淨資產交叉點，支援匯出 UTF-8 CSV。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/mortgage-lab.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"房貸精算室","url":"https://peterkuo.github.io/mortgage-lab/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/mortgage-lab.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"提前還款 vs 投入 ETF 如何確保比較公平？","acceptedAnswer":{"@type":"Answer","text":"兩種方案每月的總現金流出完全一致。提前還款（採縮短年期）清償後，原本釋出的房貸月付金與多餘資金會自動轉投同一檔 ETF 複利至原貸款期滿，並通過零套利平價驗證。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。房貸精算室 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"房貸精算室","url":"https://peterkuo.github.io/mortgage-lab/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"零廣告、無房仲留資彈窗的離線房貸精算室：比較本息均攤與本金均攤、0–5 年寬限期結束月付跳升與 +0.5%/+1.0% 升息壓力測試，並以同預算公平規則對決「提前還房貸縮短年期 vs 投入 ETF」淨資產交叉點，支援匯出 UTF-8 CSV。","image":"https://peterkuo.github.io/webApps/about/cards/mortgage-lab.svg"}</script>
+  <meta name="editorial-guide" content="mortgage-lab">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1b2421;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1e5c4e;--pale:#eff6f4;--line:#cddfd9;--muted:#51655f;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#283b36;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .fld{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+    .fld label{font-size:13px;font-weight:650;display:block}
+    .fld input,.fld select{width:100%;padding:7px 8px;border:1px solid var(--line);border-radius:7px;background:#fff;margin-top:3px;font-size:15px}
+    .kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .kpi{background:#fff;border:1px solid var(--line);border-radius:9px;padding:10px 12px}
+    .kpi span{display:block;font-size:12px;color:var(--muted)}
+    .kpi b{display:block;font-size:18px;color:var(--accent);margin-top:2px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#314640}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.fld{grid-template-columns:1fr}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/mortgage-lab/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">寬限期跳升與提前還款兩難</a>
+    <a href="#how">升息壓力測試與同預算對決</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#details">模型假設與非理財建議聲明</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">理財、報稅與法規 · Compare mortgage grace-period payment jumps and see whether extra payments beat steady investing. · MIT</p>
+        <div class="eyebrow">買房與貸款試算 · 零留資彈窗・同預算公平對決　·　示範版本 v004 · Beta</div>
         <h1>房貸精算室</h1>
-        <p class="lead">零廣告、無房仲留資彈窗的房貸精算室：一眼看清寬限期月付暴增衝擊，與提前還款 vs 定投 ETF 雙曲線對決。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/mortgage-lab/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/mortgage-lab/offline.html" download="mortgage-lab.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>簽約前最想知道兩件事：<strong>「寬限期結束後每月要多繳多少、萬一升息扛不扛得住？」</strong>以及<strong>「手邊多出一筆閒錢，到底該拿去提前還房貸省利息，還是定期投入 ETF？」</strong>沒有建商廣告也沒有留電話索取報表，打開就能把 30 年／40 年攤還細節算個透徹。</p>
+        <a class="cta" href="https://peterkuo.github.io/mortgage-lab/?lang=zh-TW">開啟房貸精算室 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>本息均攤／本金均攤・0–5 年寬限期＋升息測試・提前還款 vs ETF 淨資產曲線・UTF-8 BOM CSV 匯出</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/mortgage-lab.svg" width="1200" height="630" alt="房貸精算室 — 試算房貸寬限期月付暴增，直接對比提前還款與定投哪個划算。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：市面房貸試算網常塞滿房仲廣告與留資彈窗，也少見寬限期前後衝擊對比</p><p class="vs-new">TaiOne 解法：純淨 80/20 精算介面，免註冊、零廣告、100% 本機離線運算</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：多數比較表忽略「提前還清後釋出的月付金」，導致提前還款與投資 ETF 預算不對等</p><p class="vs-new">TaiOne 解法：嚴格採用同月總現金流出一致模型，還清後省下的月付金自動轉投同檔 ETF 複利滾存</p></div>
+      <div class="stage" aria-label="寬限期前後月付跳升速算">
+        <div class="fld">
+          <label>貸款總額（萬）<input id="mlP" type="number" min="100" max="10000" step="50" value="1000"></label>
+          <label>年利率（%）<input id="mlR" type="number" min="0.5" max="12" step="0.05" value="2.2"></label>
+          <label>年限／寬限期<select id="mlT"><option value="30,3" selected>30 年（寬限 3 年）</option><option value="40,5">40 年（寬限 5 年）</option><option value="30,0">30 年（無寬限期）</option></select></label>
         </div>
+        <div class="kpis" aria-live="polite">
+          <div class="kpi"><span>寬限期內月繳（純利息）</span><b id="mlG">NT$18,333</b></div>
+          <div class="kpi"><span>寬限期後本息均攤月付</span><b id="mlA">NT$40,948</b></div>
+        </div>
+        <output id="mlO">寬限期結束當月跳增 +NT$22,615（若升息 +0.5% 至 2.70%，月付將升至 NT$43,499）。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>支援本息／本金平均攤還、寬限期（0–5 年）前後利息本金堆疊對照與 +0.5%／+1.0% 升息壓力測試</p></div>
-          <div class="card"><h3>02</h3><p>原生向量 SVG 互動雙曲線圖：淨資產對決（標註黃金交叉）、剩餘本金 vs ETF 市值、逐年本息結構</p></div>
-          <div class="card"><h3>03</h3><p>內建 UTF-8 BOM 匯出 CSV（Excel 開啟不亂碼）、# 片段隱私分享連結與離線單檔 HTML 下載</p></div>
-        </div>
+    <section id="how">
+      <h2>沒有隱藏套利偏差，把還款與投資放在同一條基準線比較</h2>
+      <ol class="steps">
+        <li><strong>寬限期衝擊條與 <code>+0.5%</code>／<code>+1.0%</code> 升息壓力測試</strong><span>並排比較「本息平均攤還」與「本金平均攤還」，清楚拆出 <code>0–5</code> 年寬限期結束當月的月付跳升幅度，並同步試算升息半碼到四碼後的每月現金流壓力。</span></li>
+        <li><strong>零套利公平對決：提前還款縮短年期 vs 投入 ETF</strong><span>兩邊動用完全相同的每月加碼／單筆閒錢預算；當提前還款組提早把房貸清償完畢後，原本省下來的每月房貸額度也會自動轉投入同一檔 ETF 複利滾存，真正做到同現金流基準的淨資產比較。</span></li>
+        <li><strong>互動向量圖表、UTF-8 BOM CSV 明細與零上傳分享</strong><span>支援淨資產雙曲線（標示黃金交叉年）、貸款餘額 vs ETF 部位、年度本息堆疊長條圖；逐年與逐月攤還表可一鍵匯出 Excel 不亂碼的 CSV，分享連結僅存於網址 <code>#</code> 片段。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>桌機左右並列參數與互動曲線，手機頂端附即時戰報條，滑過圖表即可逐年對照兩方案差距。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="房貸精算室 v004 Beta 電腦畫面：貸款與寬限期條件、升息壓力測試及提前還款對決 ETF 淨資產雙曲線"></button>
+          <figcaption>電腦 · 一眼看懂寬限期結束月付跳幅，與提前還款轉投 ETF 的長期淨值曲線</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="房貸精算室 v004 Beta 手機直式畫面：接待中心現場快速試算 30 年與 40 年房貸月付"></button>
+          <figcaption>手機 · 看屋現場 10 秒按出不同成數與寬限期的真實月付壓力</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>買房前評估 2～5 年寬限期滿後的月付金暴增幅度與升息風險</li>
-          <li>試算手頭多餘資金與年終單筆投入，提前還貸與定投 ETF 何時出現黃金交叉</li>
-          <li>一鍵匯出逐年或逐月攤還明細 CSV 供 Excel 規劃家庭現金流</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>模型假設、限制與非理財建議聲明</h2>
+      <p class="note"><strong>重要免責與模型限制：</strong>本工具僅供個人教育試算參考，<strong>不構成房貸申辦、稅務或投資理財建議</strong>。試算採單一固定年利率與假設之固定淨年化 ETF 報酬率（未計入股市年度波動、順序風險、銀行綁約期提前清償違約金、兩段式階梯利率與房屋本身漲跌估值；稅費或基金內扣費用請自行折算為淨報酬率輸入）。目前為 <code>v004 · Beta</code>（完整支援繁中與英文介面），所有試算資料均不離開本機。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/mortgage-lab/?lang=zh-TW">開啟房貸精算室 ↗</a>
+      <a href="https://peterkuo.github.io/mortgage-lab/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>提前還款 vs 投入 ETF 如何確保比較公平？</summary><p>兩種方案每月的總現金流出完全一致。提前還款（採縮短年期）清償後，原本釋出的房貸月付金與多餘資金會自動轉投同一檔 ETF 複利至原貸款期滿，並通過零套利平價驗證。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。房貸精算室 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/calculator/"><strong>計算機</strong><span>大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/counter/"><strong>計數器</strong><span>大按鍵，輕輕一按就 +1。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/trip-tax/"><strong>旅遊分帳退稅</strong><span>出國聚餐輕鬆分帳，自動算退稅門檻、刷卡回饋與最少轉帳次數。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/"><strong>租屋電費對帳器</strong><span>房東每度電收太貴？對照台電新制級距，一秒算出有沒有被多收錢。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="../buy-vs-rent/">買房 vs 租房精算師</a>
+        <a href="../tw-house-closing/">台灣買房交屋總帳</a>
+        <a href="../compound-lab/">複利定期定額圖表</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/mortgage-lab">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <span>TaiOne · webApps</span>
+  <a href="https://peterkuo.github.io/webApps/about/mortgage-lab/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const pIn = document.getElementById('mlP'), rIn = document.getElementById('mlR'), tIn = document.getElementById('mlT');
+  const gEl = document.getElementById('mlG'), aEl = document.getElementById('mlA'), oEl = document.getElementById('mlO');
+  const pmt = (P, annualPct, months) => {
+    const r = annualPct / 100 / 12;
+    if (r <= 0) return P / months;
+    return P * r * Math.pow(1 + r, months) / (Math.pow(1 + r, months) - 1);
+  };
+  const money = n => 'NT$' + Math.round(n).toLocaleString('en-US');
+  const upd = () => {
+    const P = Math.min(50000, Math.max(10, Number(pIn.value) || 1000)) * 10000;
+    const rate = Math.min(20, Math.max(0, Number(rIn.value) || 2.2));
+    const [yrs, gr] = tIn.value.split(',').map(Number);
+    const remM = (yrs - gr) * 12;
+    const gracePay = gr > 0 ? (P * (rate / 100) / 12) : pmt(P, rate, yrs * 12);
+    const afterPay = pmt(P, rate, remM);
+    const hikePay = pmt(P, rate + 0.5, remM);
+    gEl.textContent = gr > 0 ? money(gracePay) : '無寬限期';
+    aEl.textContent = money(afterPay);
+    oEl.textContent = gr > 0
+      ? `寬限期結束當月跳增 +${money(afterPay - gracePay)}（若升息 +0.5% 至 ${(rate + 0.5).toFixed(2)}%，月付將升至 ${money(hikePay)}）。`
+      : `全程 ${yrs} 年無寬限期月付 ${money(afterPay)}（若升息 +0.5% 至 ${(rate + 0.5).toFixed(2)}%，月付將升至 ${money(hikePay)}）。`;
+  };
+  pIn.addEventListener('input', upd); rIn.addEventListener('input', upd); tIn.addEventListener('change', upd);
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>

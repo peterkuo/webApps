@@ -1,0 +1,10 @@
+#sample .switches{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 .8em}
+#sample button{min-height:46px;line-height:1.4;margin:0;white-space:normal;overflow-wrap:anywhere}
+#sample button[aria-pressed=true]{background:#07554c;color:white;text-decoration:underline;text-underline-offset:4px}
+#sample output{display:block;margin:0 0 .9em;line-height:1.5;font-weight:500}
+#sample a{display:block}
+#sample img{width:100%;height:auto;display:block;border:1px solid #b0c0b8;border-radius:6px}
+#sample small{display:block;margin-top:10px;line-height:1.5}
+#sample button:focus-visible,#sample a:focus-visible{outline-offset:3px;outline:3px solid #8d4005}
+.reference{overflow-wrap:anywhere}
+@media(max-width:600px){#sample{padding:12px}.switches button{flex:1}}

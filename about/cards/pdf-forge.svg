@@ -3,7 +3,7 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#ebd8cb" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#f4eae3" stroke="#ebd8cb" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#b44d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15h6"/><path d="M12 12v6"/></g>
-  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Merge, reorder, rotate, number, and watermark PDFs while keeping sensitive files private.</text>
+  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · v004</text>
   <text x="248" y="216" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Local PDF Forge</text>
   <text x="96" y="308" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">本機 PDF 工作台</text>
   <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Merge, reorder, rotate, number, and watermark PDFs while keeping sensiti</text>

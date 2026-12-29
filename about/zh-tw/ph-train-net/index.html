@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>菲律賓 TRAIN 稅與實領薪資｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="看看所得稅和社保如何影響實領薪資 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="菲律賓 TRAIN 稅與實領薪資, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne">
+  <title>菲律賓 TRAIN 稅與實領薪資｜TaiOne</title>
+  <meta name="description" content="離線精算菲律賓薪資單實領淨薪（Take-Home Pay）：整合 2025–2026 年 SSS 15% 新表（含 MPF/WISP 強制公積金與 EC 工傷險）、PhilHealth 5.0% 健保、Pag-IBIG 2%（上限 ₱200/月）及 TRAIN 法案（RA 10963）預扣所得稅，並並排顯示月領與半月（15 日／30 日）明細。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/ph-train-net/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/ph-train-net/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/ph-train-net/">
@@ -14,112 +13,149 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/ph-train-net/">
-  <meta property="og:title" content="菲律賓 TRAIN 稅與實領薪資｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="看看所得稅和社保如何影響實領薪資 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="菲律賓 TRAIN 稅與實領薪資｜TaiOne">
+  <meta property="og:description" content="2025 年菲律賓 SSS 調升至 15%（投保天花板拉高至 PHP 35,000）後，每月和 15/30 日半月薪資單實領多少？一秒算給你看。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/ph-train-net.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="菲律賓 TRAIN 稅與實領薪資｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="看看所得稅和社保如何影響實領薪資 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="菲律賓 TRAIN 稅與實領薪資｜TaiOne">
+  <meta name="twitter:description" content="完整拆解 SSS（Regular + MPF）、PhilHealth 5%、Pag-IBIG ₱200 上限與 TRAIN 累進稅，支援 MWE 免稅與 13 薪 ₱90k 免稅計算。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/ph-train-net.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"菲律賓 TRAIN 稅與實領薪資","url":"https://peterkuo.github.io/ph-train-net/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"看看所得稅和社保如何影響實領薪資 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/ph-train-net.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"菲律賓 TRAIN 稅與實領薪資真的免費又可以離線用嗎？","acceptedAnswer":{"@type":"Answer","text":"完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。菲律賓 TRAIN 稅與實領薪資 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"菲律賓 TRAIN 稅與實領薪資","url":"https://peterkuo.github.io/ph-train-net/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"依據菲律賓 TRAIN 法案（RA 10963）、SSS Circ. 2024-006（15%）、PhilHealth（5%）與 Pag-IBIG 費率試算月領與半月實領薪資。","image":"https://peterkuo.github.io/webApps/about/cards/ph-train-net.svg"}</script>
+  <meta name="editorial-guide" content="ph-train-net">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#0e4d8c;--pale:#eef5fc;--line:#c7daee;--muted:#495f75;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #0e4d8c;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#25374a;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dceaf8;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2c3f52}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/ph-train-net/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW&amp;tag=regional&amp;region=PH">菲律賓工具 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">2025–2026 年菲律賓月薪扣除三大社保與所得稅怎麼算？</a>
+    <a href="#how">SSS 15%、PhilHealth、Pag-IBIG 與 TRAIN 預扣表</a>
+    <a href="#screens">英文介面怎麼填？</a>
+    <a href="#details">稅法依據與免責聲明</a>
+    <a href="#more">其他菲律賓工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">理財、報稅與法規 · See how income tax and social contributions affect pay. · MIT</p>
+        <div class="eyebrow">菲律賓 PH · TRAIN Law &amp; SSS Circ. 2024-006　·　示範版本 v001 · Beta</div>
         <h1>菲律賓 TRAIN 稅與實領薪資</h1>
-        <p class="lead">看看所得稅和社保如何影響實領薪資</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/ph-train-net/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/ph-train-net/offline.html" download="ph-train-net.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>拿到菲律賓公司月薪 Offer 時，要先扣除 <strong>SSS 社保</strong>、<strong>PhilHealth 健保</strong>、<strong>Pag-IBIG 公積金</strong>，餘額超過 <code>PHP 20,833/月</code>（年薪 PHP 250,000）才依 <strong>TRAIN 累進稅率（0% – 35%）</strong>扣繳所得稅。2025 年起 SSS 總費率已正式調升至 <strong>15%</strong> 並拉高投保上限至 <code>PHP 35,000</code>，還同步列出菲律賓常見 <strong>15 日／30 日半月實領</strong>！</p>
+        <a class="cta" href="https://peterkuo.github.io/ph-train-net/">開啟英文工具 ↗</a>
+        <a href="#screens">看欄位中文對照 ↓</a>
+        <small>月領／半月領／年薪自由輸入・支援免稅 De Minimis 津貼與 MWE 基本工資免稅・列印 A4 薪資試算單</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/ph-train-net.svg" width="1200" height="630" alt="菲律賓 TRAIN 稅與實領薪資 — 看看所得稅和社保如何影響實領薪資">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆</p><p class="vs-new">TaiOne 解法：免安裝免註冊，打開瀏覽器一秒開始使用</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：沒有網路或換台裝置就打不開原本的線上工具</p><p class="vs-new">TaiOne 解法：支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用</p></div>
-        </div>
+      <div class="stage" aria-label="菲律賓 2025–2026 年法定薪資扣繳與勞健退費率總表">
+        <table class="tbl">
+          <thead><tr><th>法定扣繳項目</th><th>員工自付／稅率</th><th>投保上限或免稅門檻</th></tr></thead>
+          <tbody>
+            <tr><td>SSS 社保（2025 15% 新表）</td><td>5%（雇主 10%＋EC ₱10/₱30）</td><td>MSC ₱5,000–₱35,000（含 MPF/WISP）</td></tr>
+            <tr><td>PhilHealth 健保（RA 11223）</td><td>2.5%（總費率 5.0% 勞資對半）</td><td>月薪下限 ₱10,000 · 上限 ₱100,000</td></tr>
+            <tr><td>Pag-IBIG 公積金（HDMF）</td><td>2%（月薪 ≤ ₱1,500 為 1%）</td><td>投保薪資上限 ₱10,000（員工最高 ₱200/月）</td></tr>
+            <tr><td>BIR TRAIN 預扣所得稅</td><td>0% 起至 35% 超額累進</td><td>月應稅所得 ≤ ₱20,833（年 25 萬）免稅</td></tr>
+          </tbody>
+        </table>
+        <output>特別注意：SSS 月投保薪資級距（MSC）超過 PHP 20,000 至 PHP 35,000 的部分，會自動分流至強制公積金帳戶（MPF / WISP）並顯示於明細中。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>看看所得稅和社保如何影響實領薪資</p></div>
-          <div class="card"><h3>02</h3><p>完全免費、開源透明、零廣告、不蒐集個人資料</p></div>
-          <div class="card"><h3>03</h3><p>支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML</p></div>
-        </div>
+    <section id="how">
+      <h2>核對菲律賓 Payslip 實領金額的三項核心邏輯</h2>
+      <ol class="steps">
+        <li><strong>先扣強制社保（SSS + PhilHealth + Pag-IBIG）再課所得稅</strong><span>勞健退自付額依法屬於非應稅扣除項，會先從月薪總額減除後，剩下的淨應稅所得才對照 BIR TRAIN 月度預扣稅表，因此「應稅額」不等於本薪。</span></li>
+        <li><strong>精準區分應稅津貼、免稅 De Minimis 與 MWE 資格</strong><span>可填入應稅補助（Taxable Allowances）與免稅微額福利（De Minimis，如米糧、交通或制服津貼），並支援勾選最低工資受僱者（Minimum Wage Earner）全面免稅與年終 13 薪 <code>PHP 90,000</code> 免稅門檻試算。</span></li>
+        <li><strong>月領（Monthly）與 15 日／30 日半月領（Semi-Monthly）並排</strong><span>菲律賓多數企業每月發薪兩次；系統以整數 centavos 守恆拆算每半個月實入銀行帳戶的金額（含公司與員工各自負擔比率），可直接匯出 CSV 或列印 A4 薪資單。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>英文介面怎麼填？</h2>
+      <p>正式工具採英文單語版，開啟後依序填入月薪或選擇輸入頻率即可（點圖可放大）：</p>
+      <ol class="steps">
+        <li><strong>Frequency &amp; Basic Pay</strong><span>切換 <b>Monthly</b>、<b>Semi-Monthly</b> 或 <b>Annual</b> 輸入薪資，也可直接點按常用範例鍵測試。</span></li>
+        <li><strong>Allowances &amp; Exceptions</strong><span>選填應稅津貼、免稅 <b>De Minimis</b> 福利、自訂 13 薪／獎金或勾選 <b>Minimum Wage Earner (MWE)</b>。</span></li>
+        <li><strong>Payslip Breakdown</strong><span>右側（或手機切換 <b>Payslip</b> 分頁）立即顯示月度、半月度實領淨薪、SSS Regular／MPF 分項與雇主負擔總成本。</span></li>
+      </ol>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="菲律賓 TRAIN 稅與實領薪資 v001 Beta 電腦畫面：薪資輸入、2025 SSS 15%／PhilHealth 5%／Pag-IBIG 扣款與月領／半月領明細並排"></button>
+          <figcaption>電腦 · 左欄填寫本薪與津貼，右側並排核對 Monthly 與 Semi-Monthly（15 日／30 日）實領淨額</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="菲律賓 TRAIN 稅與實領薪資 v001 Beta 手機直式畫面：Calculate 與 Payslip 雙分頁檢視"></button>
+          <figcaption>手機 · Calculate 與 Payslip 分頁切換，談薪或拿到薪資單當下就能核對各項扣款</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>日常隨手開啟即用的輕量工具</li>
-          <li>無網路或飛航模式下的離線使用</li>
-          <li>跨 iPhone、Android 與電腦免安裝即刻分享</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>稅法依據與免責聲明</h2>
+      <p class="note"><strong>稅法依據與免責聲明：</strong>本工具依據菲律賓《TRAIN 法案》（RA 10963）現行 2025–2026 年個人所得稅與預扣表、SSS Circular No. 2024-006（15% 費率與 PHP 35,000 MSC 上限）、PhilHealth 5.0% 費率表及 Pag-IBIG Fund（HDMF）每月 ₱200 扣繳上限建構，官方預扣表與公告可查閱 <a href="https://www.bir.gov.ph/">菲律賓國稅局 BIR 官網 ↗</a>。本工具<strong>僅供本機試算／格式參考，不構成正式法律、稅務或財務建議</strong>；實際發薪扣繳仍以貴公司人資系統與官方公告為準。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/ph-train-net/">開啟英文工具 ↗</a>
+      <a href="https://peterkuo.github.io/ph-train-net/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>菲律賓 TRAIN 稅與實領薪資真的免費又可以離線用嗎？</summary><p>完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。菲律賓 TRAIN 稅與實領薪資 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/calculator/"><strong>計算機</strong><span>大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/counter/"><strong>計數器</strong><span>大按鍵，輕輕一按就 +1。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/trip-tax/"><strong>旅遊分帳退稅</strong><span>出國聚餐輕鬆分帳，自動算退稅門檻、刷卡回饋與最少轉帳次數。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/"><strong>租屋電費對帳器</strong><span>房東每度電收太貴？對照台電新制級距，一秒算出有沒有被多收錢。</span></a>
-        </div>
+    <section id="more">
+      <h2>其他菲律賓工具</h2>
+      <div class="more">
+        <a href="../ph-13th-separation/">菲律賓 13 薪與離職補償</a>
+        <a href="../ph-ot-nightdiff/">菲律賓加班與假日薪資試算（PH）</a>
+        <a href="../ph-bir-8pct/">菲律賓 BIR 8% 平稅比較</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/ph-train-net">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <span>TaiOne · webApps</span>
+  <a href="https://peterkuo.github.io/webApps/about/ph-train-net/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>

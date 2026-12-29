@@ -3,7 +3,7 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#ebd8cb" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#f4eae3" stroke="#ebd8cb" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#b44d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></g>
-  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Enter your target lift to see exact barbell plates per side, visual racks, and warm-up ramps.</text>
+  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · v001</text>
   <text x="248" y="216" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Barbell Plate Calc</text>
   <text x="96" y="308" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">槓鈴配重計算機</text>
   <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Enter your target lift to see exact barbell plates per side, visual rack</text>

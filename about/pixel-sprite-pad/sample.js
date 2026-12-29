@@ -1,0 +1,4 @@
+'use strict';
+mountExample(({ask,say,paint,btn,choose,compare,quiz,slides,range,field,draw,line,dot,pad,time,every,hills,chess,make,surface,controls,result})=>{
+ask('Draw a tiny sprite. Switch on symmetry to change two columns at once.');let mirror=false;let cells=[];const grid=make('div','grid',surface);grid.style.gridTemplateColumns='repeat(5,45px)';for(let i=0;i<25;i++){const b=btn('·',()=>{let on=!b.classList.contains('on');for(let j of mirror?[i,i+4-2*(i%5)]:[i]){cells[j].classList.toggle('on',on);cells[j].textContent=on?'■':'·';cells[j].setAttribute('aria-pressed',String(on))}say(cells.filter(e=>e.classList.contains('on')).length+' filled pixels')},grid);b.setAttribute('aria-label','Row '+(1+Math.floor(i/5))+' column '+(1+i%5));cells.push(b)}btn('Mirror off',b=>{mirror=!mirror;b.textContent=mirror?'Mirror on':'Mirror off';say(mirror?'Left and right strokes linked':'Single-pixel mode')})
+});

@@ -3,7 +3,7 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#ebd8cb" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#f4eae3" stroke="#ebd8cb" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#b44d2a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></g>
-  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Compress, crop, watermark, and bundle over a hundred photos at once without batch limits.</text>
+  <text x="248" y="156" fill="#b44d2a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · v006</text>
   <text x="248" y="216" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">BatchPix</text>
   <text x="96" y="308" fill="#6e2e19" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">批次壓縮裁切盒 BatchPix</text>
   <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Compress, crop, watermark, and bundle over a hundred photos at once with</text>

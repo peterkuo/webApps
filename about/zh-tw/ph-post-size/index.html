@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>菲律賓國內包裹體積重試算（PH）｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="比較兩種材積公式算出的計費重量 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="菲律賓國內包裹體積重試算（PH）, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne">
+  <title>菲律賓國內包裹體積重試算（PH）｜TaiOne</title>
+  <meta name="description" content="離線試算菲律賓國內寄件實際重量與體積重（L×W×H ÷ 3500 vs ÷ 5000），一次對照 J&amp;T Express PH（A1/A4/A3 袋與箱型）、LBC Express（N-Pack 與 Kilobox）及 PHLPost（ePacket 與 EMS 圍長上限），支援公分／英吋即時換算與硬箱跳過軟袋檢核。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/ph-post-size/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/ph-post-size/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/ph-post-size/">
@@ -14,112 +13,148 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/ph-post-size/">
-  <meta property="og:title" content="菲律賓國內包裹體積重試算（PH）｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="比較兩種材積公式算出的計費重量 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="菲律賓國內包裹體積重試算（PH）｜TaiOne">
+  <meta property="og:description" content="寄 J&amp;T、LBC 或 PHLPost 常被用體積重加價？一秒對比 ÷3500 與 ÷5000 差距，並檢核哪一款寄件袋或紙箱裝得下。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/ph-post-size.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="菲律賓國內包裹體積重試算（PH）｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="比較兩種材積公式算出的計費重量 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="菲律賓國內包裹體積重試算（PH）｜TaiOne">
+  <meta name="twitter:description" content="支援 cm/in 切換、軟袋鼓脹幾何檢核、J&amp;T／LBC／PHLPost 規格比對與 A4 裝箱試算單列印。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/ph-post-size.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"菲律賓國內包裹體積重試算（PH）","url":"https://peterkuo.github.io/ph-post-size/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"比較兩種材積公式算出的計費重量 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/ph-post-size.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"菲律賓國內包裹體積重試算（PH）真的免費又可以離線用嗎？","acceptedAnswer":{"@type":"Answer","text":"完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。菲律賓國內包裹體積重試算（PH） 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"菲律賓國內包裹體積重試算（PH）","url":"https://peterkuo.github.io/ph-post-size/","applicationCategory":"UtilitiesApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"離線試算菲律賓 J&T Express PH、LBC Express 與 PHLPost 國內包裹實際重量與體積重（÷3500 vs ÷5000）及袋箱規格。","image":"https://peterkuo.github.io/webApps/about/cards/ph-post-size.svg"}</script>
+  <meta name="editorial-guide" content="ph-post-size">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#0e4d8c;--pale:#eef5fc;--line:#c7daee;--muted:#495f75;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #0e4d8c;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#25374a;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dceaf8;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2c3f52}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/ph-post-size/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW&amp;tag=regional&amp;region=PH">菲律賓工具 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">為什麼寄菲律賓國內快遞，體積重常比實重貴？</a>
+    <a href="#how">÷3500 vs ÷5000 除數與袋箱幾何檢核</a>
+    <a href="#screens">英文介面怎麼填？</a>
+    <a href="#details">寄件依據與免責聲明</a>
+    <a href="#more">其他菲律賓工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">測量、導航與寄件 · Check how two volume formulas change billable weight. · MIT</p>
+        <div class="eyebrow">菲律賓 PH · J&amp;T / LBC / PHLPost　·　示範版本 v001 · Beta</div>
         <h1>菲律賓國內包裹體積重試算（PH）</h1>
-        <p class="lead">比較兩種材積公式算出的計費重量</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/ph-post-size/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/ph-post-size/offline.html" download="ph-post-size.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>在菲律賓寄送服飾、鞋盒或電子產品時，快遞櫃檯會取「實際秤重」與「體積重」兩者較高者計費！本土私營快遞（<strong>J&amp;T Express PH、LBC Express</strong>）大多採 <code>長×寬×高 ÷ 3500</code>，而 <strong>PHLPost 郵政</strong>或空運常見 <code>÷ 5000</code>——同一個鞋盒算下來就差了 <code>0.75 kg</code>。</p>
+        <a class="cta" href="https://peterkuo.github.io/ph-post-size/">開啟英文工具 ↗</a>
+        <a href="#screens">看欄位中文對照 ↓</a>
+        <small>內建 4 款常見物品預設尺寸・軟袋包覆幾何自動算鼓脹・支援公分／英吋切換與 A4 列印</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/ph-post-size.svg" width="1200" height="630" alt="菲律賓國內包裹體積重試算（PH） — 比較兩種材積公式算出的計費重量">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆</p><p class="vs-new">TaiOne 解法：免安裝免註冊，打開瀏覽器一秒開始使用</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：沒有網路或換台裝置就打不開原本的線上工具</p><p class="vs-new">TaiOne 解法：支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用</p></div>
-        </div>
+      <div class="stage" aria-label="菲律賓三大國內快遞體積重除數與尺寸重量上限一覽">
+        <table class="tbl">
+          <thead><tr><th>菲律賓快遞商</th><th>體積重除數</th><th>主要寄件袋／紙箱與上限</th></tr></thead>
+          <tbody>
+            <tr><td>J&amp;T Express PH</td><td>÷ 3500</td><td>Pouch A1/A4/A3 (3–10 kg) · 自備箱 ≤ 50 kg</td></tr>
+            <tr><td>LBC Express</td><td>÷ 3500</td><td>N-Pack 袋 (0.5–3 kg) · Kilobox (1–20 kg)</td></tr>
+            <tr><td>PHLPost 郵政</td><td>÷ 5000</td><td>小包 L+W+H ≤ 90 cm · EMS 長+圍 ≤ 300 cm (20 kg)</td></tr>
+          </tbody>
+        </table>
+        <output>算例：標準鞋盒 33 × 22 × 12 cm、實重 1.20 kg → ÷3500 體積重為 2.49 kg、÷5000 為 1.74 kg，兩者直接差出 +0.75 kg 計費重。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>比較兩種材積公式算出的計費重量</p></div>
-          <div class="card"><h3>02</h3><p>完全免費、開源透明、零廣告、不蒐集個人資料</p></div>
-          <div class="card"><h3>03</h3><p>支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML</p></div>
-        </div>
+    <section id="how">
+      <h2>菲律賓網拍寄件最容易被退件或補差額的三件事</h2>
+      <ol class="steps">
+        <li><strong>軟袋並非量表面長寬，還要扣掉「鼓脹包覆厚度」</strong><span>很多人以為 36 × 27 cm 的 A4 破壞袋就能塞進 33 × 22 × 12 cm 的盒子；其實盒子放進軟袋會吃掉側邊寬度（檢核 <code>L+H</code> 與 <code>W+H</code>），且不得超過袋口最大鼓脹厚度，工具會直接標記「放不進軟袋」。</span></li>
+        <li><strong>硬盒／防壓商品一鍵跳過平口破壞袋（Rigid Box）</strong><span>當寄送手機盒、玻璃或不可摺壓商品時，勾選 <b>Rigid box / non-foldable item</b>，系統便會跳過平面袋，直接為您推薦剛剛好塞得下的紙箱級距（如 Kilobox 或 Own Box）。</span></li>
+        <li><strong>公分與英吋（<code>cm / in</code>）精準整數換算與超規阻斷</strong><span>LBC Kilobox 官方習慣用英吋標示（如 <code>14 × 10.5 × 7 in</code>）；本工具採 <code>0.1 mm</code> 整數換算消除小數誤差，若長寬高或 <code>L + Girth</code> 超過物流上限，會同步封鎖推薦並提示改用貨運。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>英文介面怎麼填？</h2>
+      <p>正式工具採英文單語版，開啟後選擇物流商與量測尺寸即可（點圖可放大）：</p>
+      <ol class="steps">
+        <li><strong>Philippines Courier &amp; Presets</strong><span>上方切換 <b>J&amp;T Express PH</b>、<b>LBC Express</b> 或 <b>PHLPost</b>，也可一鍵帶入 <b>Apparel Pouch</b>（衣物袋）、<b>Shoe Box</b>（鞋盒）、<b>Phone Box</b> 或 <b>Bulky Pillow</b>（蓬鬆枕頭）。</span></li>
+        <li><strong>Dimensions &amp; Actual Weight</strong><span>切換 <code>cm</code> 或 <code>in</code> 填入長、寬、高與電子秤實重（<b>Actual Scale Weight</b>），上方立刻並列比較實際重、<code>÷3500</code> 與 <code>÷5000</code> 計費重量。</span></li>
+        <li><strong>Pouch &amp; Limits</strong><span>檢查各款寄件袋與紙箱的合格狀態（亮綠推薦最適級距），並可複製摘要或列印 A4 裝箱參考單。</span></li>
+      </ol>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="菲律賓國內包裹體積重試算 v001 Beta 電腦畫面：J&T／LBC／PHLPost 物流切換、長寬高體積重除數比較與寄件袋箱型相容表"></button>
+          <figcaption>電腦 · 左欄輸入箱子尺寸與實重，即時比對 ÷3500 與 ÷5000 計費重量及各家袋箱相容表</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="菲律賓國內包裹體積重試算 v001 Beta 手機直式畫面：Measure & Calc 與 Pouch & Limits 雙分頁"></button>
+          <figcaption>手機 · 出貨打包前拿手機直接測出最適袋型，避免到門市才被加收箱費</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>日常隨手開啟即用的輕量工具</li>
-          <li>無網路或飛航模式下的離線使用</li>
-          <li>跨 iPhone、Android 與電腦免安裝即刻分享</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>寄件依據與免責聲明</h2>
+      <p class="note"><strong>寄件依據與免責聲明：</strong>本工具依據 2025–2026 年菲律賓郵政（PHLPost）、LBC Express 與 J&amp;T Express Philippines 公開國內包裹尺寸、重量與體積重計算準則建構，郵政官方資費與限制請參閱 <a href="https://phlpost.gov.ph/">菲律賓郵政 PHLPost 官網 ↗</a>。本工具<strong>僅供本機試算／格式參考，不構成正式法律、稅務或財務建議</strong>，亦不作為官方運費報價；實際計費與收件與否仍以各物流門市現場磅秤與皮尺量測為準。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/ph-post-size/">開啟英文工具 ↗</a>
+      <a href="https://peterkuo.github.io/ph-post-size/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>菲律賓國內包裹體積重試算（PH）真的免費又可以離線用嗎？</summary><p>完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。菲律賓國內包裹體積重試算（PH） 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/find-me/"><strong>集合指南針</strong><span>分享集合點，跟著箭頭找方向。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/clinometer/"><strong>水平儀</strong><span>把手機放上桌面，看看哪邊高。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/sound-meter/"><strong>音量計</strong><span>用麥克風比較周遭聲音的大小。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/booth-caliper/"><strong>名片即卡尺</strong><span>把名片放小零件旁拍一張，立刻量出毫米尺寸並做出估價規格卡。</span></a>
-        </div>
+    <section id="more">
+      <h2>其他菲律賓工具</h2>
+      <div class="more">
+        <a href="../ph-vat-ewt/">菲律賓 VAT 12% 與預扣 EWT 發票試算</a>
+        <a href="../ph-bir-8pct/">菲律賓 BIR 8% 平稅比較</a>
+        <a href="../ph-rent-control/">菲律賓租金管制與押金檢核（PH）</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/ph-post-size">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <span>TaiOne · webApps</span>
+  <a href="https://peterkuo.github.io/webApps/about/ph-post-size/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>

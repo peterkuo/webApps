@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>越南薪資 Gross↔Net 試算｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="越南 Gross 與 Net 怎麼互算？含社保上限、扶養與稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="越南薪資 Gross↔Net 試算, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne">
+  <title>越南薪資 Gross↔Net 試算｜TaiOne</title>
+  <meta name="description" content="越南薪資 Gross 與 Net 雙向試算器（2025 與 2026 上／下半年三期別）：完整拆解個人 10.5% 三險（BHXH 8%＋BHYT 1.5%＋BHTN 1%）與區域投保上限、5 級與 7 級超額累進 PIT 所得稅，以及雇主端 21.5% 用人成本估算。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/vn-gross-net/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/vn-gross-net/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/vn-gross-net/">
@@ -14,112 +13,144 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/vn-gross-net/">
-  <meta property="og:title" content="越南薪資 Gross↔Net 試算｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="越南 Gross 與 Net 怎麼互算？含社保上限、扶養與稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="越南薪資 Gross↔Net 試算｜TaiOne">
+  <meta property="og:description" content="越南 2026 年改採 5 級個人所得稅與 1,550 萬 VND 免稅額、7 月調升社保上限至 5,060 萬 VND：一鍵雙向反推實領與總成本。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/vn-gross-net.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="越南薪資 Gross↔Net 試算｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="越南 Gross 與 Net 怎麼互算？含社保上限、扶養與稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="越南薪資 Gross↔Net 試算｜TaiOne">
+  <meta name="twitter:description" content="支援 2025、2026 H1、2026 H2 期別切換，精準計算三險上限、I–IV 區失業險與累進個稅。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/vn-gross-net.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"越南薪資 Gross↔Net 試算","url":"https://peterkuo.github.io/vn-gross-net/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"越南 Gross 與 Net 怎麼互算？含社保上限、扶養與稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/vn-gross-net.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"越南薪資 Gross↔Net 試算真的免費又可以離線用嗎？","acceptedAnswer":{"@type":"Answer","text":"完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。越南薪資 Gross↔Net 試算 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"越南薪資 Gross↔Net 試算","url":"https://peterkuo.github.io/vn-gross-net/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"依據越南 2025–2026 年社保上限、區域最低薪資與個人所得稅制雙向試算 Gross 與 Net 薪資。","image":"https://peterkuo.github.io/webApps/about/cards/vn-gross-net.svg"}</script>
+  <meta name="editorial-guide" content="vn-gross-net">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#9e2a2b;--pale:#fdf4f3;--line:#ebd2cf;--muted:#6e4b4a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #9e2a2b;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3d2828;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#f7e2df;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#4d3535}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/vn-gross-net/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW&amp;tag=regional&amp;region=VN">越南工具 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">越南談薪常講 Net 或 Gross，2025 與 2026 三段稅制差在哪？</a>
+    <a href="#how">三險分級上限、雙向整數反推與雇主成本</a>
+    <a href="#screens">越文／英文介面對照</a>
+    <a href="#details">法規依據與免責聲明</a>
+    <a href="#more">其他越南工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">理財、報稅與法規 · Convert Vietnamese gross and net salaries with regional insurance caps, family deductions, and PIT. · MIT</p>
+        <div class="eyebrow">越南 VN · 2025 / 2026 雙稅制三險計算　·　示範版本 v003 · Beta</div>
         <h1>越南薪資 Gross↔Net 試算</h1>
-        <p class="lead">越南 Gross 與 Net 怎麼互算？含社保上限、扶養與稅。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/vn-gross-net/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/vn-gross-net/offline.html" download="vn-gross-net.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>在越南核薪或談 Offer 時，HR 與候選人一個報稅前（Gross）、一個談稅後實領（Net），加上 <strong>2026 年個稅免稅額大幅調升、級距縮減為 5 級，且 7 月起社保上限調升</strong>，手算極易出錯。本工具一鍵切換 <strong>Gross → Net</strong> 與 <strong>Net → Gross</strong> 整數越盾反推，一次看清員工三險、個稅明細與雇主 <code>21.5%</code> 總用人成本。</p>
+        <a class="cta" href="https://peterkuo.github.io/vn-gross-net/">開啟越文／英文工具 ↗</a>
+        <a href="#screens">看欄位中文對照 ↓</a>
+        <small>2025 / 2026 上半年 / 2026 下半年三期切換・支援自訂投保基數與 I–IV 區最低薪資</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/vn-gross-net.svg" width="1200" height="630" alt="越南薪資 Gross↔Net 試算 — 越南 Gross 與 Net 怎麼互算？含社保上限、扶養與稅。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆</p><p class="vs-new">TaiOne 解法：免安裝免註冊，打開瀏覽器一秒開始使用</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：沒有網路或換台裝置就打不開原本的線上工具</p><p class="vs-new">TaiOne 解法：支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用</p></div>
-        </div>
+      <div class="stage" aria-label="越南 2025 與 2026 年薪資扣繳官方參數對照表">
+        <table class="tbl">
+          <thead><tr><th>法定參數（月）</th><th>2025 年度</th><th>2026 上半年</th><th>2026 下半年</th></tr></thead>
+          <tbody>
+            <tr><td>本人免稅扣除額</td><td>1,100 萬 VND</td><td>1,550 萬 VND</td><td>1,550 萬 VND</td></tr>
+            <tr><td>扶養親屬（每人）</td><td>440 萬 VND</td><td>620 萬 VND</td><td>620 萬 VND</td></tr>
+            <tr><td>PIT 累進級距數</td><td>7 級（5–35%）</td><td>5 級（5–35%）</td><td>5 級（5–35%）</td></tr>
+            <tr><td>BHXH／BHYT 上限</td><td>4,680 萬 VND</td><td>4,680 萬 VND</td><td>5,060 萬 VND</td></tr>
+          </tbody>
+        </table>
+        <output>例如月 Gross 3,000 萬 VND、無扶養人、全薪投保：2026 年實領 26,215,000 VND（PIT 635,000 VND），較 2025 年 25,222,500 VND 每月多領近百萬越盾！</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>越南 Gross 與 Net 怎麼互算？含社保上限、扶養與稅。</p></div>
-          <div class="card"><h3>02</h3><p>完全免費、開源透明、零廣告、不蒐集個人資料</p></div>
-          <div class="card"><h3>03</h3><p>支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML</p></div>
-        </div>
+    <section id="how">
+      <h2>搞定越南薪資結構裡最關鍵的三組細節</h2>
+      <ol class="steps">
+        <li><strong>精確拆解 10.5% 三險與雙軌封頂</strong><span>員工端計收 <code>BHXH 8%</code>＋<code>BHYT 1.5%</code>（上限 4,680 萬或 2026 年 7 月起 5,060 萬 VND）與 <code>BHTN 1%</code>（上限為 20 × 所選 I–IV 區最低薪資）；支援切換「全薪投保」或「自訂投保基數」。</span></li>
+        <li><strong>整數越盾（VND）二分反推 Net → Gross</strong><span>實務上反推常因四捨五入差一兩塊錢；本引擎對每項保險與個稅級距取整並精確反算，確保目標 Net 能回推對應的準確合約 Gross。</span></li>
+        <li><strong>雇主端 21.5% 用人成本同屏顯現</strong><span>除了實領條形圖與 5 級／7 級 PIT 累進明細，底部同步列出雇主端 <code>BHXH 17.5%</code>＋<code>BHYT 3%</code>＋<code>BHTN 1%</code> 合計成本，方便公司編列預算。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>越文／英文介面怎麼填？</h2>
+      <p>工具介面提供越南文（<code>vi</code>）與英文（<code>en</code>）：頂部先選換算方向 <b>Gross → Net</b> 或 <b>Net → Gross</b> 與 <b>Salary period</b>（<em>Kỳ lương</em>，期別），接著輸入月薪（純整數越盾）、<b>Dependents</b>（<em>Người phụ thuộc</em>，扶養人數）、<b>Minimum wage region</b>（<em>Vùng lương tối thiểu</em>，I–IV 區），以及 <b>Insurance contribution base</b>（全薪或自訂基數）。點圖可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="越南薪資 Gross↔Net 試算 v003 Beta 電腦畫面：雙向切換、三險與PIT組成比例條、各級距稅額明細及雇主21.5%成本估算"></button>
+          <figcaption>電腦 · 核對 2026 年三段期別下的員工三險上限、逐級 PIT 稅額與雇主負擔總成本</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="越南薪資 Gross↔Net 試算 v003 Beta 手機直式畫面：頂部淨薪卡片與快速調整扶養親屬與區域"></button>
+          <figcaption>手機 · 面試或核薪現場輸入目標 Net，幾秒反推出應開立的合約 Gross 金額</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>日常隨手開啟即用的輕量工具</li>
-          <li>無網路或飛航模式下的離線使用</li>
-          <li>跨 iPhone、Android 與電腦免安裝即刻分享</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>法規依據與免責聲明</h2>
+      <p class="note"><strong>法規依據與限制：</strong>本試算整合越南 2025–2026 年所得稅及社會保險制度（含第 73/2024/NĐ-CP 號與第 74/2024/NĐ-CP 號議定、第 954/2020/UBTVQH14 號決議、2026 年起實施之 5 級制 1,550 萬 / 620 萬扣除額及 7 月調升上限規則），適用標準投保之越南稅務居民受僱員工。雇主端未預設計入選填之 2% 工會費（Kinh phí công đoàn）。本工具僅供本機試算／格式參考，不構成正式法律、稅務或財務建議，實際薪資單扣繳請以公司人資或 <a href="https://thuedientu.gdt.gov.vn/">越南稅務總局 eTax ↗</a> 公告為準。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/vn-gross-net/">開啟越文／英文工具 ↗</a>
+      <a href="https://peterkuo.github.io/vn-gross-net/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>越南薪資 Gross↔Net 試算真的免費又可以離線用嗎？</summary><p>完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。越南薪資 Gross↔Net 試算 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/calculator/"><strong>計算機</strong><span>大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/counter/"><strong>計數器</strong><span>大按鍵，輕輕一按就 +1。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/trip-tax/"><strong>旅遊分帳退稅</strong><span>出國聚餐輕鬆分帳，自動算退稅門檻、刷卡回饋與最少轉帳次數。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/"><strong>租屋電費對帳器</strong><span>房東每度電收太貴？對照台電新制級距，一秒算出有沒有被多收錢。</span></a>
-        </div>
+    <section id="more">
+      <h2>其他越南工具</h2>
+      <div class="more">
+        <a href="../vn-pit-refund/">越南年度個稅結算退補稅</a>
+        <a href="../vn-tet-bonus/">越南 13 薪與年終獎金稅負</a>
+        <a href="../vn-bhxh-lump/">越南一次領回社保試算（越南）</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/vn-gross-net">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <span>TaiOne · webApps</span>
+  <a href="https://peterkuo.github.io/webApps/about/vn-gross-net/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>

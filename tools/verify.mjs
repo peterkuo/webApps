@@ -659,7 +659,7 @@ test('Typing Studio classroom links preserve the selected language and explain o
 });
 
 test('editorial guides survive directory regeneration with their screenshots and canonical URLs', async () => {
-  const { editorialGuides, writeTraditionalGuide } = await import('./build-showcase.mjs');
+  const { editorialGuides, writeTraditionalGuide, writeEnglishGuide } = await import('./build-showcase.mjs');
   const { mkdtempSync, copyFileSync, unlinkSync, rmdirSync } = await import('node:fs');
   const { tmpdir } = await import('node:os');
   const { join } = await import('node:path');
@@ -667,6 +667,18 @@ test('editorial guides survive directory regeneration with their screenshots and
   const file = join(dir, 'index.html');
   try {
     for (const slug of editorialGuides) {
+      const english = 'about/' + slug + '/';
+      copyFileSync(english + 'index.html', file);
+      const translated = readFileSync(file, 'utf8');
+      writeEnglishGuide({ slug }, [], dir);
+      assert.equal(readFileSync(file, 'utf8'), translated);
+      assert.ok(translated.includes('rel="canonical" href="https://peterkuo.github.io/webApps/' + english + '"'), slug);
+      assert.ok(translated.includes('href="https://peterkuo.github.io/' + slug + '/'), slug);
+      assert.doesNotMatch(translated, /file:\/\/|localhost|data:image\/png;base64/);
+      for (const name of ['desktop.png', 'mobile.png']) {
+        assert.ok(translated.includes('src="' + name + '"'), slug);
+        assert.equal(readFileSync(english + name).toString('ascii', 1, 4), 'PNG');
+      }
       const folder = 'about/zh-tw/' + slug + '/';
       copyFileSync(folder + 'index.html', file);
       const page = readFileSync(file, 'utf8');

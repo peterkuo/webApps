@@ -246,7 +246,11 @@ inspect.onclick = async () => {
     const entries = [...document.querySelectorAll('.entry')];
     if (!entries.length) return;
     const isZh = () => /^zh-(TW|HK|MO|Hant)/i.test(document.documentElement.lang);
-    const guideHref = slug => (isZh() ? './about/zh-tw/' : './about/') + slug + '/';
+    const guideHref = slug => {
+      if (isZh()) return './about/zh-tw/' + slug + '/';
+      const lang = document.documentElement.lang;
+      return './about/' + slug + '/' + (lang && lang !== 'en' ? '?lang=' + encodeURIComponent(lang) : '');
+    };
     const links = [];
     for (const entry of entries) {
       const m = (entry.getAttribute('href') || '').match(/peterkuo\.github\.io\/([\w-]+)\//);
@@ -286,9 +290,10 @@ inspect.onclick = async () => {
 
     function syncLang() {
       const zh = isZh();
-      const label = zh ? '查看工具介紹頁' : 'Read product guide';
+      const label = zh ? '查看工具介紹頁' : 'Read product guide in English';
       for (const [a, slug, name] of links) {
         a.href = guideHref(slug);
+        a.hreflang = zh ? 'zh-TW' : 'en';
         a.title = name ? label + ' · ' + name.textContent : label;
         a.setAttribute('aria-label', a.title);
       }

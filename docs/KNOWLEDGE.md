@@ -1,5 +1,9 @@
 # 公開清單維護
 
+## About 雙語專稿
+
+工具列入 tools/build-showcase.mjs 的 editorialGuides 後，英文與繁中頁都要有對應 slug 的 editorial-guide 標記。重建只更新共用入口與制式介紹，遇到缺稿或標記不符應先查明原因，避免用制式頁覆寫專稿。
+
 ## 領域與參考關係
 
 ```knowledge-links

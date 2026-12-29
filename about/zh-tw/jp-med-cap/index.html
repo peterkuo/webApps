@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>日本高額療養費上限與醫療帳本｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="日本看病住院怕花破表？算清高額療養費上限，記錄全家收據拚退稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="日本高額療養費上限與醫療帳本, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne">
+  <title>日本高額療養費上限與醫療帳本｜TaiOne</title>
+  <meta name="description" content="日本公的醫療保險「高額療養費制度」（支援 2026 年 8 月令和 8 年改定與改定前雙軌級距）自付上限試算，結合國稅廳家庭「医療費控除」十萬円門檻記帳本，可一鍵匯出 CSV。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-med-cap/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/jp-med-cap/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-med-cap/">
@@ -14,112 +13,146 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/jp-med-cap/">
-  <meta property="og:title" content="日本高額療養費上限與醫療帳本｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="日本看病住院怕花破表？算清高額療養費上限，記錄全家收據拚退稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="日本高額療養費上限與醫療帳本｜TaiOne">
+  <meta property="og:description" content="看病住院每月自付最高上限是多少？自動切換 70 歲以下／70–74 歲與 2026 年 8 月新舊級距，並記錄全家看診車資衝過 10 萬円控除線。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/jp-med-cap.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="日本高額療養費上限與醫療帳本｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="日本看病住院怕花破表？算清高額療養費上限，記錄全家收據拚退稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="日本高額療養費上限與醫療帳本｜TaiOne">
+  <meta name="twitter:description" content="試算日本高額療養費每月上限與多数回該当，並追蹤全家醫療收據與通院車資報稅。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/jp-med-cap.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"日本高額療養費上限與醫療帳本","url":"https://peterkuo.github.io/jp-med-cap/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"日本看病住院怕花破表？算清高額療養費上限，記錄全家收據拚退稅。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/jp-med-cap.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"日本高額療養費上限與醫療帳本真的免費又可以離線用嗎？","acceptedAnswer":{"@type":"Answer","text":"完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。日本高額療養費上限與醫療帳本 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"日本高額療養費上限與醫療帳本","url":"https://peterkuo.github.io/jp-med-cap/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"依據日本厚生労働省高額療養費制度（2026 年 8 月改定前後）與國稅廳醫療費控除（10 萬円／總所得 5%）提供本機自付上限試算與收據帳本。","image":"https://peterkuo.github.io/webApps/about/cards/jp-med-cap.svg"}</script>
+  <meta name="editorial-guide" content="jp-med-cap">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1f4b7a;--pale:#eef4fa;--line:#c9d9eb;--muted:#485d75;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#233344;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dce8f5;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2d3d4e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/jp-med-cap/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW&amp;tag=regional&amp;region=JP">日本工具 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">日本看病住院收到高額帳單，實際最多自付多少？</a>
+    <a href="#how">高額療養費雙年度級距與十萬円醫療帳本</a>
+    <a href="#screens">日文／英文介面對照</a>
+    <a href="#details">制度依據與免責聲明</a>
+    <a href="#more">其他日本工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">理財、報稅與法規 · Facing heavy medical bills in Japan? Find your monthly High-Cost Medical ceiling and track family receipts for tax deductions. · MIT</p>
+        <div class="eyebrow">日本 JP · 厚生労働省 高額療養費 &amp; 医療費控除　·　示範版本 v003</div>
         <h1>日本高額療養費上限與醫療帳本</h1>
-        <p class="lead">日本看病住院怕花破表？算清高額療養費上限，記錄全家收據拚退稅。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/jp-med-cap/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/jp-med-cap/offline.html" download="jp-med-cap.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>在日本只要加入健康保險（健保組合或國民健康保險），單月醫療自付額一旦超過法定上限，超出的部分可透過「高額療養費制度」退還或事前減免。本工具完整收錄 <strong>2026 年 8 月令和 8 年改定前後</strong> 雙時期上限表，並內建可將花費直接存入「医療費控除帳（<code>10 萬円</code>／總所得 <code>5%</code> 報稅門檻）」的家庭收據帳本。</p>
+        <a class="cta" href="https://peterkuo.github.io/jp-med-cap/">開啟日文／英文工具 ↗</a>
+        <a href="#screens">看欄位中文對照 ↓</a>
+        <small>70 歲未滿與 70–74 歲級距齊全・支援 4 次以上多数回該当減額・UTF-8 CSV 匯出</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/jp-med-cap.svg" width="1200" height="630" alt="日本高額療養費上限與醫療帳本 — 日本看病住院怕花破表？算清高額療養費上限，記錄全家收據拚退稅。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆</p><p class="vs-new">TaiOne 解法：免安裝免註冊，打開瀏覽器一秒開始使用</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：沒有網路或換台裝置就打不開原本的線上工具</p><p class="vs-new">TaiOne 解法：支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用</p></div>
-        </div>
+      <div class="stage" aria-label="日本高額療養費 70 歲未滿重點級距與醫療費控除基準對照表">
+        <table class="tbl">
+          <thead><tr><th>制度／所得級距（70 歲未滿）</th><th>改定前（〜2026/07）</th><th>2026 年 8 月改定後</th></tr></thead>
+          <tbody>
+            <tr><td>区分ア（年收約 1,160 萬円＋）</td><td>252,600 + 1%</td><td>270,300 + 1%</td></tr>
+            <tr><td>区分ウ（年收約 370–770 萬円）</td><td>80,100 + 1%</td><td>85,800 + 1%（參考值）</td></tr>
+            <tr><td>区分エ（年收約 370 萬円以下）</td><td>57,600 円固定</td><td>上限調整（對照工具選單）</td></tr>
+            <tr><td>区分オ（住民稅非課稅世帶）</td><td>35,400 円</td><td>36,900 円</td></tr>
+            <tr><td>年度報稅：医療費控除門檻</td><td>100,000 円（或所得 5%）</td><td>同左（最高控除 200 萬円）</td></tr>
+          </tbody>
+        </table>
+        <output>說明：第二分頁「医療費控除帳」可登記看診費、藥局處方、搭電車／巴士就醫車資並扣除保險理賠給付，自動核算是否跨過 10 萬円報稅門檻。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>日本看病住院怕花破表？算清高額療養費上限，記錄全家收據拚退稅。</p></div>
-          <div class="card"><h3>02</h3><p>完全免費、開源透明、零廣告、不蒐集個人資料</p></div>
-          <div class="card"><h3>03</h3><p>支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML</p></div>
-        </div>
+    <section id="how">
+      <h2>一張表算清健保退費，再把淨自付直接送進年度報稅帳本</h2>
+      <ol class="steps">
+        <li><strong>支援「窗口實付 3 割」或「100% 總醫療費」反推</strong><span>不知總點數沒關係，直接選自己這次在醫院櫃檯付的 <code>窓口負担額 (30%/20%/10%)</code> 或醫療明細上的 <code>100% 總額</code>，立即得出個人每月上限、預估健保退回額與年間上限參考值。</span></li>
+        <li><strong>一鍵勾選「12 個月內第 4 次以上（多数回該当）」</strong><span>慢性病追蹤或連續住院同一家庭一年內達 3 次高額上限後，第 4 個月起適用更低的 <code>多数回該当</code> 月上限，勾選核取方塊即自動套算。</span></li>
+        <li><strong>家庭醫療與就醫車資帳本（支援 4.5 秒 Undo）</strong><span>點一下 <code>実質負担額を医療費控除帳へ保存</code>，就會把本次實際負擔寫入第二分頁；平時也能隨手記下家人看診費與搭車車資、扣除保險理賠（保険補てん），年底一鍵匯出中文／日文相容的 UTF-8 BOM CSV 供確定申告用。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>日文／英文欄位怎麼對照填寫？</h2>
+      <p>工具提供日文（<code>ja</code>）與英文（<code>en</code>）大字體清楚介面，照下方雙分頁欄位即可完成記帳（點圖可放大）：</p>
+      <p class="note"><strong>欄位中文對照：</strong>分頁一 <code>高額療養費上限 / Monthly Cap</code>：<code>年齢区分</code>（70 歲未滿／70–74 歲）、<code>適用時期</code>（2026 年 8 月以後／至 2026 年 7 月）、<code>所得区分</code>（依標準報酬月額或年收選擇級距）、<code>多数回該当</code>（12 個月內第 4 次以上達上限）。分頁二 <code>医療費控除帳 / Tax Log</code>：<code>種別</code>（診察・薬局＝醫療藥費、通院交通費＝就醫車資、保険補てん＝保險理賠扣除）、<code>対象者</code>（家族成員）、<code>CSV出力</code>（下載報稅用表格）。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="日本高額療養費上限與醫療帳本電腦畫面：雙分頁切換、年齡與所得級距選單、每月上限與預估退費卡片及加入控除帳本按鈕"></button>
+          <figcaption>電腦 · 左側設定年齡、2026/8 新舊制與所得級距，右側明確列出每月自付上限、退費估算與年度上限</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="日本高額療養費上限與醫療帳本手機直式畫面：大字體自付上限讀數與單手易點的級距選項"></button>
+          <figcaption>手機 · 在醫院批價櫃檯等待時就能查出本月自付天花板，順手把收據與電車車資存進本機帳本</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>日常隨手開啟即用的輕量工具</li>
-          <li>無網路或飛航模式下的離線使用</li>
-          <li>跨 iPhone、Android 與電腦免安裝即刻分享</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>制度依據與免責聲明</h2>
+      <p class="note"><strong>依據與免責：</strong>制度參數依據日本 <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html">厚生労働省「高額療養費制度を利用される皆さまへ」↗</a>（含 2026 年 8 月改定與改定前對照）及國稅廳医療費控除（10 萬円／總所得金額等 5% 門檻、上限 200 萬円）規定。<strong>僅供本機試算／格式參考，不構成正式法律、稅務或財務建議</strong>；實際給付資格與自付額請以協會健保、健保組合或地方國保窗口核定為準。所有收據資料完全留存本機，MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/jp-med-cap/">開啟日文／英文工具 ↗</a>
+      <a href="https://peterkuo.github.io/jp-med-cap/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>日本高額療養費上限與醫療帳本真的免費又可以離線用嗎？</summary><p>完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。日本高額療養費上限與醫療帳本 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/calculator/"><strong>計算機</strong><span>大按鍵計算機，自訂照片背景、按鍵透明度和每顆按鍵的音效。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/counter/"><strong>計數器</strong><span>大按鍵，輕輕一按就 +1。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/trip-tax/"><strong>旅遊分帳退稅</strong><span>出國聚餐輕鬆分帳，自動算退稅門檻、刷卡回饋與最少轉帳次數。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/rent-power/"><strong>租屋電費對帳器</strong><span>房東每度電收太貴？對照台電新制級距，一秒算出有沒有被多收錢。</span></a>
-        </div>
+    <section id="more">
+      <h2>其他日本工具</h2>
+      <div class="more">
+        <a href="../jp-furusato/">日本故鄉納稅上限與 5 自治體</a>
+        <a href="../jp-income-wall/">日本年收之壁試算（JP）</a>
+        <a href="../jp-invoice-calc/">日本源泉10.21%與發票試算</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/jp-med-cap">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <span>TaiOne · webApps</span>
+  <a href="https://peterkuo.github.io/webApps/about/jp-med-cap/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>

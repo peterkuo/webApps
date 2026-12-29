@@ -3,7 +3,7 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#dfd6f0" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#eeeaf6" stroke="#dfd6f0" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#6244a8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v15H3zM7 3v6m10-6v6M3 11h18M8 16h2m4 0h2"/></g>
-  <text x="248" y="156" fill="#6244a8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · Compare weekday and holiday overtime pay.</text>
+  <text x="248" y="156" fill="#6244a8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · v001</text>
   <text x="248" y="216" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">TH Overtime Pay (1.5x·3x)</text>
   <text x="96" y="308" fill="#3f2a6d" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">泰國法定加班費倍率試算</text>
   <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Compare weekday and holiday overtime pay.</text>

@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>韓國年假天數與未休津貼試算（KR）｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="韓國年假剩幾天、未休能換多少錢？比較到職日與會計年度制算法。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="韓國年假天數與未休津貼試算（KR）, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne">
+  <title>韓國年假天數與未休津貼試算（KR）｜TaiOne</title>
+  <meta name="description" content="韓國《勤勞基準法》第 60 條年假（연차）與未休年假現金補償（연차수당）離線計算器：並排比較法定「入職日基準（입사일 기준）」與企業常用「會計年度基準（회계연도 기준）」，自動精算首年比例天數、離職時累計差額，並可由時薪或月薪 ÷ 209 換算 1 日通常工資。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-annual-leave/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/kr-annual-leave/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-annual-leave/">
@@ -14,112 +13,150 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/kr-annual-leave/">
-  <meta property="og:title" content="韓國年假天數與未休津貼試算（KR）｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="韓國年假剩幾天、未休能換多少錢？比較到職日與會計年度制算法。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="韓國年假天數與未休津貼試算（KR）｜TaiOne">
+  <meta property="og:description" content="韓國工作未滿一年最多有 11 天月假、滿一年 15 天，但公司用 1 月 1 日會計年度算會不會少給？並排比較兩種算法並算出離職應補發年假津貼。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/kr-annual-leave.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="韓國年假天數與未休津貼試算（KR）｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="韓國年假剩幾天、未休能換多少錢？比較到職日與會計年度制算法。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="韓國年假天數與未休津貼試算（KR）｜TaiOne">
+  <meta name="twitter:description" content="並排比較入職日 vs 會計年度年假（1/1、3/1、4/1），自動換算 ÷209 通常日薪與未休天數補償金額。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/kr-annual-leave.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"韓國年假天數與未休津貼試算（KR）","url":"https://peterkuo.github.io/kr-annual-leave/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"韓國年假剩幾天、未休能換多少錢？比較到職日與會計年度制算法。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/kr-annual-leave.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"韓國年假天數與未休津貼試算（KR）真的免費又可以離線用嗎？","acceptedAnswer":{"@type":"Answer","text":"完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。韓國年假天數與未休津貼試算（KR） 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"韓國年假天數與未休津貼試算（KR）","url":"https://peterkuo.github.io/kr-annual-leave/","applicationCategory":"UtilitiesApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"依據韓國《勤勞基準法》第 60 條並排比較入職日與會計年度年假產生天數，並試算未休年假現金津貼。","image":"https://peterkuo.github.io/webApps/about/cards/kr-annual-leave.svg"}</script>
+  <meta name="editorial-guide" content="kr-annual-leave">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1b4d6e;--pale:#eef4f8;--line:#c6d6e2;--muted:#4b6170;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1b4d6e;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#243847;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dce9f2;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2f4454}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/kr-annual-leave/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW&amp;tag=regional&amp;region=KR">韓國工具 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">入職日 vs 會計年度年假，離職時公司少算了幾天？</a>
+    <a href="#how">第 60 條階梯天數、雙制差額與 ÷209 換算</a>
+    <a href="#screens">韓文／英文介面對照</a>
+    <a href="#details">法規依據與免責聲明</a>
+    <a href="#more">其他韓國工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">時間與專注 · Calculate South Korean annual leave days and unused leave payout under both join-date and fiscal-year methods. · MIT</p>
+        <div class="eyebrow">韓國 KR · 근로기준법 제60조（年假與津貼）　·　示範版本 v002</div>
         <h1>韓國年假天數與未休津貼試算（KR）</h1>
-        <p class="lead">韓國年假剩幾天、未休能換多少錢？比較到職日與會計年度制算法。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/kr-annual-leave/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/kr-annual-leave/offline.html" download="kr-annual-leave.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>韓國《勤勞基準法》第 60 條規定年假應依<strong>入職日（입사일 기준）</strong>起算，但不少韓國企業為了人事統一，改採 <strong>1 月 1 日（或 3/1、4/1）會計年度基準</strong>按比例給假。離職結算時，依法不能讓勞工吃虧——若會計年度累計給假少於入職日基準，雇主必須補足差額！這支離線計算器把兩套算法並排對照，一鍵算出剩餘天數與未休年假現金津貼。</p>
+        <a class="cta" href="https://peterkuo.github.io/kr-annual-leave/">開啟韓文／英文工具 ↗</a>
+        <a href="#screens">看欄位中文對照 ↓</a>
+        <small>未滿 1 年月假（最高 11 天）・滿 1 年 15 天（上限 25 天）・時薪／月薪 ÷209 換算</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/kr-annual-leave.svg" width="1200" height="630" alt="韓國年假天數與未休津貼試算（KR） — 韓國年假剩幾天、未休能換多少錢？比較到職日與會計年度制算法。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆</p><p class="vs-new">TaiOne 解法：免安裝免註冊，打開瀏覽器一秒開始使用</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：沒有網路或換台裝置就打不開原本的線上工具</p><p class="vs-new">TaiOne 解法：支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用</p></div>
-        </div>
+      <div class="stage" aria-label="韓國《勤勞基準法》第 60 條法定年假給假規則表">
+        <table class="tbl">
+          <thead><tr><th>年資階段</th><th>入職日基準（法定）</th><th>備註／會計年度對照</th></tr></thead>
+          <tbody>
+            <tr><td>未滿 1 年</td><td>每滿 1 月給 1 天（最多 11 天）</td><td>不從滿 1 年的 15 天中扣除</td></tr>
+            <tr><td>滿 1 年 ～ 第 2 年</td><td>15 天</td><td>會計年度首年依在職天數比例 × 15</td></tr>
+            <tr><td>第 3 年起每滿 2 年</td><td>+1 天（最高上限 25 天）</td><td>如第 3–4 年 16 天、第 5–6 年 17 天</td></tr>
+            <tr><td>未休年假現金補償</td><td>未休天數 × 1 日通常工資</td><td>時薪×日工時 或 月通常工資÷209×日工時</td></tr>
+          </tbody>
+        </table>
+        <output>若選擇會計年度基準計算，工具會自動比對兩制「累計總天數（Cumulative）」，提示離職時雇主是否需補發差額天數。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>韓國年假剩幾天、未休能換多少錢？比較到職日與會計年度制算法。</p></div>
-          <div class="card"><h3>02</h3><p>完全免費、開源透明、零廣告、不蒐集個人資料</p></div>
-          <div class="card"><h3>03</h3><p>支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML</p></div>
-        </div>
+    <section id="how">
+      <h2>算清韓國年假與連休轉換津貼的三個關鍵</h2>
+      <ol class="steps">
+        <li><strong>入職日基準 vs 會計年度（1/1、3/1、4/1）並排對比</strong><span>同時列出本週期天數與歷年累計天數，幫您查出年中入職、跨年後離職時到底有沒有因為會計年度結算被少給假。</span></li>
+        <li><strong>內建「時薪 / 月通常工資 ÷ 209」日薪小幫手</strong><span>不知道「1 日通常工資（1일 통상임금）」怎麼填？展開下方折疊區輸入時薪或每月固定通常薪資（含固定津貼），即依韓國法定 <code>209 小時</code> 基準換算每日補償單價。</span></li>
+        <li><strong>0.5 天半假加減按鈕與逐年明細對帳</strong><span>直接點 <code>−0.5</code> / <code>+0.5</code> 填入本週期已休天數，即時扣減並換算剩餘可領的未休年假津貼（연차수당）。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>韓文／英文介面怎麼填？</h2>
+      <p>工具支援韓文（<code>ko</code>）與英文（<code>en</code>），日期使用標準日曆選擇器，金額以韓元（KRW）輸入。對照下方欄位即可完成試算，點圖可放大檢視。</p>
+      <ul>
+        <li><b>Join Date / Reference / Exit Date</b>：到職日與計算基準日（或預定離職日）。</li>
+        <li><b>Used Days (This Cycle)</b>：本週期已休完的年假天數（支援 0.5 天半休）。</li>
+        <li><b>Daily Ordinary Wage (KRW)</b>：1 日通常工資；可點開下方 <b>Convert from hourly or monthly ordinary wage</b>，用時薪或月薪直接推算套用。</li>
+        <li><b>Cash-Out Basis / Fiscal Year Start</b>：選擇依「入職日」或「會計年度（1/1、3/1、4/1）」計算補償金額。</li>
+      </ul>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="韓國年假天數與未休津貼試算 v002 電腦畫面：上方並排比較入職日基準與會計年度基準之週期天數與累計天數，下方提供入離職日期、已休天數與 ÷209 日薪換算器"></button>
+          <figcaption>電腦 · 一眼比對入職日基準與會計年度累計年假差額，並直接換算出應領現金補償</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="韓國年假天數與未休津貼試算 v002 手機直式畫面：加減已休半天假並查看剩餘年假天數"></button>
+          <figcaption>手機 · 提出離職前打開手機對一下剩下幾天年假，確認沒少算離職補償金</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>日常隨手開啟即用的輕量工具</li>
-          <li>無網路或飛航模式下的離線使用</li>
-          <li>跨 iPhone、Android 與電腦免安裝即刻分享</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>法規依據與免責聲明</h2>
+      <p class="note"><strong>法規依據與免責聲明：</strong>本工具依據韓國《勤勞基準法》第 60 條（근로기준법 제60조）之「5 人以上事業場、全勤／出勤率達 80% 以上」標準年假規定與常見會計年度比例基準編寫，不含未滿 5 人事業場、出勤率低於 80% 或企業依法實施「年假使用促進制度（연차 사용촉진제도）」免付現金之特殊情況。詳細規定請參閱 <a href="https://www.moel.go.kr/">韓國雇用勞動部（MOEL）官網 ↗</a>。本試算僅供本機試算／格式參考，不構成正式法律、稅務或財務建議。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/kr-annual-leave/">開啟韓國年假天數與未休津貼試算（KR） ↗</a>
+      <a href="https://peterkuo.github.io/kr-annual-leave/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>韓國年假天數與未休津貼試算（KR）真的免費又可以離線用嗎？</summary><p>完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。韓國年假天數與未休津貼試算（KR） 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/clock/"><strong>時鐘</strong><span>挑個喜歡的鐘面，把螢幕變桌鐘。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/timer/"><strong>計時器</strong><span>十個數字鍵，最多按六下就開始倒數。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/stopwatch/"><strong>分圈碼錶</strong><span>記下每圈用時，比較各圈快慢。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/simple-stopwatch/"><strong>極簡碼表</strong><span>兩個大按鍵，計時就這麼簡單。</span></a>
-        </div>
+    <section id="more">
+      <h2>其他韓國工具</h2>
+      <div class="more">
+        <a href="../kr-severance-calc/">韓國退職金與週休津貼試算（KR）</a>
+        <a href="../kr-salary-net/">韓國薪資實領與四大保險試算</a>
+        <a href="../kr-age-man/">韓國滿歲、年歲與傳統歲數對照（KR）</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/kr-annual-leave">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <span>TaiOne · webApps</span>
+  <a href="https://peterkuo.github.io/webApps/about/kr-annual-leave/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
 </body>
 </html>
