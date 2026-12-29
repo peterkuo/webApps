@@ -1,5 +1,9 @@
 # webApps 接手紀錄
 
+## v231 棋院新增十款
+
+#717–726 首次收錄，八款妙手大師、國際跳棋、國際跳棋特級大師均為 v001 Beta。清單 726 款，棋院 48 款。保留 v229 象棋大師專稿、v230 的 100 款專稿。新增項目的雙語介紹頁沿用目錄生成版。
+
 ## 精選代表作與多語盲打鍵盤
 
 旗艦獨立一列，另 15 款含集合指南針，思維子彈依原列標示 Beta。精選不改清單正式狀態。鍵盤依 typing-studio v032 的 getDefaultLayoutForUiLang、getKeyPrimarySymbol、buildFloatingHandsSVG 與 updateHandAndGuideLine 標準桌機輸出。更新時比對 18 語系實際鍵帽與曲線。德文 Y 用左小指，孟加拉文預設英文配置。1280 線上模式、390 單檔版逐語核對連結、輪廓及指法。

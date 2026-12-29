@@ -263,7 +263,7 @@ function buildAppPage(app, lang, allApps) {
   const repoUrl = `${GITHUB}${app.slug}`;
   const ogImg = `${SITE}about/cards/${app.slug}.svg`;
   const licenseNote = app.slug.endsWith('-master') ||
-    ['chess-brilliant', 'xiangqi-brilliant', 'shogi-brilliant'].includes(app.slug) ? 'GPL-3.0' : 'MIT';
+    ['chess-brilliant', 'xiangqi-brilliant', 'shogi-brilliant', 'draughts-brilliant', 'gomoku-brilliant', 'hex-brilliant', 'othello-brilliant'].includes(app.slug) ? 'GPL-3.0' : 'MIT';
 
   const title = studio ? (isZh ? '多語盲打｜注音鍵位練習、指法圖與國小電腦課教案' : 'Typing Studio | Learn Zhuyin on an English keyboard') : isZh
     ? `${c.name}｜免費免安裝、無廣告離線網頁工具 — TaiOne`

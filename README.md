@@ -4,7 +4,7 @@ All About pages follow the [Web App editorial constitution (Traditional Chinese)
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 716 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 726 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -62,6 +62,16 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Shogi Brilliant](https://peterkuo.github.io/shogi-brilliant/) | [shogi-brilliant](https://github.com/peterkuo/shogi-brilliant) |
 | [9×9 Go Brilliant](https://peterkuo.github.io/go-9x9-brilliant/) | [go-9x9-brilliant](https://github.com/peterkuo/go-9x9-brilliant) |
 | [19×19 Go Brilliant](https://peterkuo.github.io/go-19x19-brilliant/) | [go-19x19-brilliant](https://github.com/peterkuo/go-19x19-brilliant) |
+| [Checkers Brilliant](https://peterkuo.github.io/checkers-brilliant/) | [checkers-brilliant](https://github.com/peterkuo/checkers-brilliant) |
+| [Dots & Boxes Brilliant](https://peterkuo.github.io/dots-and-boxes-brilliant/) | [dots-and-boxes-brilliant](https://github.com/peterkuo/dots-and-boxes-brilliant) |
+| [International Draughts](https://peterkuo.github.io/draughts/) | [draughts](https://github.com/peterkuo/draughts) |
+| [Draughts Brilliant Master](https://peterkuo.github.io/draughts-brilliant/) | [draughts-brilliant](https://github.com/peterkuo/draughts-brilliant) |
+| [Draughts Grandmaster](https://peterkuo.github.io/draughts-master/) | [draughts-master](https://github.com/peterkuo/draughts-master) |
+| [Gomoku Brilliant](https://peterkuo.github.io/gomoku-brilliant/) | [gomoku-brilliant](https://github.com/peterkuo/gomoku-brilliant) |
+| [Hex Brilliant](https://peterkuo.github.io/hex-brilliant/) | [hex-brilliant](https://github.com/peterkuo/hex-brilliant) |
+| [Othello Brilliant](https://peterkuo.github.io/othello-brilliant/) | [othello-brilliant](https://github.com/peterkuo/othello-brilliant) |
+| [Quoridor Brilliant](https://peterkuo.github.io/quoridor-brilliant/) | [quoridor-brilliant](https://github.com/peterkuo/quoridor-brilliant) |
+| [Hive Brilliant](https://peterkuo.github.io/hive-brilliant/) | [hive-brilliant](https://github.com/peterkuo/hive-brilliant) |
 | [Anti-Cheat Rock Paper Scissors](https://peterkuo.github.io/rock-paper-scissors/) | [rock-paper-scissors](https://github.com/peterkuo/rock-paper-scissors) |
 | [Othello](https://peterkuo.github.io/othello/) | [othello](https://github.com/peterkuo/othello) |
 | [Othello Master](https://peterkuo.github.io/othello-master/) | [othello-master](https://github.com/peterkuo/othello-master) |

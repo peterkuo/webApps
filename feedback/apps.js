@@ -5719,5 +5719,85 @@ window.FEEDBACK_APPS = [
     "zh-CN": "19 路围棋妙手大师",
     "ja": "19路囲碁・妙手マスター",
     "ko": "19×19 바둑 묘수 마스터"
+  },
+  {
+    "slug": "checkers-brilliant",
+    "en": "Checkers Brilliant",
+    "zh-TW": "西洋跳棋妙手大師",
+    "zh-CN": "西洋跳棋妙手大师",
+    "ja": "チェッカー妙手マスター",
+    "ko": "체커 묘수 마스터"
+  },
+  {
+    "slug": "dots-and-boxes-brilliant",
+    "en": "Dots & Boxes Brilliant",
+    "zh-TW": "點格棋妙手大師",
+    "zh-CN": "点格棋妙手大师",
+    "ja": "ドット＆ボックス妙手マスター",
+    "ko": "도트 앤 박스 묘수 마스터"
+  },
+  {
+    "slug": "draughts",
+    "en": "International Draughts",
+    "zh-TW": "國際跳棋 10×10",
+    "zh-CN": "国际跳棋 10×10",
+    "ja": "国際ドラフツ 10×10",
+    "ko": "국제 드래프츠 10×10"
+  },
+  {
+    "slug": "draughts-brilliant",
+    "en": "Draughts Brilliant Master",
+    "zh-TW": "國際跳棋妙手大師",
+    "zh-CN": "国际跳棋妙手大师",
+    "ja": "国際ドラフツ妙手マスター",
+    "ko": "국제 드래프츠 묘수 마스터"
+  },
+  {
+    "slug": "draughts-master",
+    "en": "Draughts Grandmaster",
+    "zh-TW": "國際跳棋特級大師",
+    "zh-CN": "国际跳棋特级大师",
+    "ja": "国際ドラフツ特級マスター",
+    "ko": "국제 드래프츠 그랜드마스터"
+  },
+  {
+    "slug": "gomoku-brilliant",
+    "en": "Gomoku Brilliant",
+    "zh-TW": "五子棋妙手大師",
+    "zh-CN": "五子棋妙手大师",
+    "ja": "五目並べ・妙手マスター",
+    "ko": "오목 묘수 마스터"
+  },
+  {
+    "slug": "hex-brilliant",
+    "en": "Hex Brilliant",
+    "zh-TW": "六貫棋妙手大師",
+    "zh-CN": "六贯棋妙手大师",
+    "ja": "ヘックス妙手マスター",
+    "ko": "헥스 묘수 마스터"
+  },
+  {
+    "slug": "othello-brilliant",
+    "en": "Othello Brilliant",
+    "zh-TW": "黑白棋妙手大師",
+    "zh-CN": "黑白棋妙手大师",
+    "ja": "オセロ・妙手マスター",
+    "ko": "오델로 묘수 마스터"
+  },
+  {
+    "slug": "quoridor-brilliant",
+    "en": "Quoridor Brilliant",
+    "zh-TW": "步步為營妙手大師",
+    "zh-CN": "步步为营妙手大师",
+    "ja": "コリドール妙手マスター",
+    "ko": "쿼리도 묘수 마스터"
+  },
+  {
+    "slug": "hive-brilliant",
+    "en": "Hive Brilliant",
+    "zh-TW": "昆蟲棋妙手大師",
+    "zh-CN": "昆虫棋妙手大师",
+    "ja": "ハイブ妙手マスター",
+    "ko": "하이브 묘수 마스터"
   }
 ];
