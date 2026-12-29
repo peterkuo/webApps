@@ -1,3 +1,4 @@
+import { autoPlace } from './place-apps.mjs';
 import {buildLanguages,languageFiles} from './languages.mjs';
 import { buildHomeFiles } from './home.mjs';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -33,6 +34,7 @@ export function buildOffline() {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  autoPlace();
   buildLanguages();
   buildHomeFiles();
   buildOffline();

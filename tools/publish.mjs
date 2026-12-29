@@ -1,5 +1,6 @@
 // Publish only committed work. Derive the release from the last successful push,
 // so retrying after a network failure never consumes another number.
+import { autoPlace } from './place-apps.mjs';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -54,12 +55,13 @@ function publish() {
     ? git('show', remote + ':version.js') : null;
   const release = nextVersion(prior);
   const source = "const RELEASE = '" + release + "';";
+  const positioned = autoPlace();
   const archived = prior ? archiveRelease(remote) : [];
   const changed = readFileSync('version.js', 'utf8').trim() !== source;
   if (changed) writeFileSync('version.js', source + '\n');
   buildOffline();
   execFileSync(process.execPath, ['--test', 'tools/verify.mjs'], { stdio: 'inherit' });
-  const releaseFiles = ['version.js', 'offline.html', ...archived];
+  const releaseFiles = ['version.js', 'offline.html', ...positioned, ...archived];
   if (git('status', '--porcelain', '--', ...releaseFiles)) {
     git('add', '--', ...releaseFiles);
     git('diff', '--cached', '--check');

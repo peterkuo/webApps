@@ -403,9 +403,9 @@ dialog .info{margin-bottom:8px}
 }
 
 /* Explore: function topics, audience and country, then visible section shortcuts. */
-#tagBar{display:grid;grid-template-columns:auto 1fr auto;gap:10px;padding:12px;overflow:visible}
+#tagBar{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:12px;overflow:visible}
 #tagBar .tag-label{align-self:center}
-.topics,.facets,#topicFilters{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.topics,#topicFilters{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
 .topics{grid-column:2/-1}
 .topics button,.jump button,.jump select,#tagBar button,.region-sub-bar button{font-size:14px;min-height:38px;white-space:normal;overflow-wrap:anywhere}
 .topics button{border:1px solid transparent;background:transparent;padding:6px 10px;border-radius:9px;color:#245546}
@@ -413,20 +413,16 @@ dialog .info{margin-bottom:8px}
 .topics button[aria-expanded=true]::after{content:'⌃'}
 .topics button:hover,.topics button[aria-expanded=true],.jump button:hover{background:#dcece4;color:#104b3b}
 #topicFilters{grid-column:1/-1;border-block-start:1px solid #cbded5;padding-block-start:10px}
-.facets{grid-column:1/3}
-#tagBar .tag-clear{grid-column:3}
 .jump{position:sticky;top:0;z-index:5;background:#f5f8f5;padding:6px;display:flex;gap:8px;border:1px solid #d6e4dc;border-radius:12px;color:var(--green)}
 .jump select{flex:1;min-width:0;width:auto}
 .jump button{padding:6px 10px}
 .jump div{display:none}
 nav .group,.regional-toggle{scroll-margin-top:70px}
 @media(max-width:720px){
-  #tagBar{grid-template-columns:1fr auto;gap:8px}
+  #tagBar{grid-template-columns:minmax(0,1fr);gap:8px}
   #tagBar .tag-label{grid-column:1}
   .topics{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   .topics button{background:#fff;border-color:#d7e3dc;padding:6px}
-  .facets{grid-column:1/-1}
-  #tagBar .tag-clear{grid-area:1/2}
   #tagBar button,.jump button,.jump select,.region-sub-bar button{min-height:44px}
   .jump button{max-width:46%}
 }
@@ -454,6 +450,23 @@ nav .group,.regional-toggle{scroll-margin-top:70px}
 .regional-toggle:disabled{cursor:default;opacity:1}
 .regional-toggle:disabled .regional-chevron{display:none}
 @media(max-width:680px){.route-fields{grid-template-columns:minmax(0,1fr);gap:0}.route-switch{width:100%}.route-switch button{padding:6px;min-height:44px}}
+
+/* Independent audience and location controls stay above the topic disclosure. */
+.facets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.facet-entry{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-height:52px;background:#fff;border:1px solid #b4d2c5;color:#174c3c;font-size:16px;text-align:start;overflow-wrap:anywhere}
+.facet-entry small{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;color:#346858;background:#e8f3ed;padding:2px 7px;border-radius:6px}
+.facet-entry svg{flex:none;width:22px;height:22px;color:var(--green)}
+.facet-entry::after{content:'';width:7px;height:7px;flex:none;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin-inline-start:auto}
+.facet-entry[aria-expanded=true]::after{transform:rotate(225deg)}
+.facet-entry:hover,.facet-entry[aria-expanded=true]{background:#e3f2ea;border-color:var(--green)}
+.facet-entry[aria-expanded=true]{box-shadow:inset 0 -3px var(--green)}
+.explore-title-wrap{flex-wrap:wrap}
+@media(max-width:500px){
+  .facets{gap:6px}
+  .facet-entry{padding:8px;gap:5px;font-size:14px}
+  .facet-entry svg{width:17px;height:17px}
+  .facet-entry small{font-size:12px;padding:2px 3px}
+}
 </style>
 </head>
 <body>
@@ -35010,7 +35023,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     const scoped = options.regionalBrowse?.();
     regionalToggle.disabled = Boolean(scoped);
     const routeLink = regionalPanel.querySelector('.route-link');
-    if (routeLink) routeLink.hidden = Boolean(scoped);
+    if (routeLink) routeLink.hidden = Boolean(options.routeVisible?.());
     if (scoped) {
       regionalPicker.hidden = true;
       return;
@@ -37093,12 +37106,21 @@ const topicButtons = topicTags.map((tags,i) => {
 });
 const choices = document.createElement('div');
 choices.id = 'topicFilters';
+const facetIcons = {
+  "audience": "<svg aria-hidden=\"true\" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='9' cy='8' r='3.5'/><path d='M2 20v-1a7 5 0 0 1 14 0v1M16 5a3 3 0 0 1 0 6m2 4q4 1 4 5'/></svg>",
+  "regional": "<svg aria-hidden=\"true\" xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.7'><circle cx='12' cy='12' r='10'/><ellipse cx='12' cy='12' rx='4.5' ry='10'/><path d='M2 12h20'/></svg>"
+};
 const facets = document.createElement('div');
 facets.className = 'facets';
 for (const [tag,button] of tagButtons) {
-  (['regional','audience'].includes(tag) ? facets : choices).append(button);
+  if (tag === 'regional' || tag === 'audience') {
+    button.className = 'facet-entry';
+    button.setAttribute('aria-controls',tag === 'regional' ? 'regionSubBar' : 'audienceSubBar');
+    facets.append(button);
+  } else choices.append(button);
 }
-tagBar.append(topics,choices,facets,tagClearBtn);
+tagBar.append(topics,choices);
+exploreLeft.append(tagClearBtn);
 function showTopics() {
   const text = topicLabels[document.documentElement.lang] || topicLabels.en;
   topicButtons.forEach((button,i) => {
@@ -37149,7 +37171,7 @@ function updateJump(headings,regional,lang) {
     jumpList.append(button);
   }
   function go(target) {
-    if (target.disabled && target.id === 'regionalToggle') target = regionSubBar;
+    if (target.disabled && target.id === 'regionalToggle') target = regionSubBar.hidden ? target.parentElement : regionSubBar;
     if (target.tagName !== 'BUTTON') target.tabIndex = -1;
     target.focus({preventScroll:true});
     target.scrollIntoView({block:'start'});
@@ -37326,7 +37348,7 @@ function makeAudienceSubPill(aud) {
 makeAudienceSubPill('');
 for (const aud of AUDIENCES) makeAudienceSubPill(aud);
 
-document.querySelector('.tools')?.after(featuredSection, exploreBar, tagBar, audienceSubBar, regionSubBar);
+document.querySelector('.tools')?.after(featuredSection, exploreBar, facets, audienceSubBar, regionSubBar, tagBar);
 
 // Device preference badges (only for tools with clear hardware/screen preference) & compact filter.
 const DEVICE_SETS = {
@@ -37429,7 +37451,8 @@ function syncTagUI() {
     const count = counts[tag] || 0;
     btn.setAttribute('aria-pressed', String(on));
     btn.classList.toggle('is-empty', !on && count === 0);
-    btn.innerHTML = `${labels[tag]} <small>${count}</small>`;
+    if (btn.parentElement === facets) btn.setAttribute('aria-expanded',String(on || !!(tag === 'audience' ? activeAudience : activeRegion)));
+    btn.innerHTML = `${facetIcons[tag] || ""}<span>${labels[tag]}</span> <small>${count}</small>`;
   }
 }
 
@@ -37526,8 +37549,9 @@ const view = directoryView(document.querySelector('nav'),'webApps.view.','catego
     regionSubBar.scrollIntoView({block:'start'});
     purposeField.select.focus({preventScroll:true});
   },
-  regionalBrowse: () => activeTags.has('regional'),
-  shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
+  routeVisible: () => activeTags.has('regional'),
+  regionalBrowse: () => activeTags.has('regional') || activeTags.has('audience') || !!activeAudience,
+  shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeAudience || activeTags.has('audience') || activeTags.has('regional')),
   isSearching: () => Boolean(query.value.trim()),
   tagOrder: TAGS.filter(t => t !== 'regional' && t !== 'audience'),
   browseHeading: (key, code) => browseHeading(key, code, TAG_NAMES[code] || TAG_NAMES.en),

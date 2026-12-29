@@ -375,7 +375,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     const scoped = options.regionalBrowse?.();
     regionalToggle.disabled = Boolean(scoped);
     const routeLink = regionalPanel.querySelector('.route-link');
-    if (routeLink) routeLink.hidden = Boolean(scoped);
+    if (routeLink) routeLink.hidden = Boolean(options.routeVisible?.());
     if (scoped) {
       regionalPicker.hidden = true;
       return;

@@ -367,3 +367,7 @@ Edge 模擬舊 v003 快取自動轉入 v004，並在測試站確認開啟、回�
 ## v236 地區用途
 
 343 款、34 個國家與地區、13 種用途。新增地區工具時依 docs/KNOWLEDGE.md 登記 regionalUses。保留 About 與個別 App。
+
+## v237 R240 歸位與探索入口
+
+新增列自動歸位接點在 tools/offline.mjs 與 tools/publish.mjs。分類契約、例外及測試見 docs/KNOWLEDGE.md。兩專區移出子標籤，保留既有 726 款和 About。
