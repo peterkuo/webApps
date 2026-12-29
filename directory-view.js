@@ -478,6 +478,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
       }
     }
     syncRegionalDrawer(counts);
+    options.updateJump?.(headings,regionalToggle,lang);
     return total;
   }
 

@@ -778,3 +778,18 @@ test('browse order covers each entry once, respects regions and keeps board vari
     assert.ok(labels[code].every(label=>label.trim()),code);
   }
 });
+
+test('Explore topics expose each filter once and localize every control', () => {
+  const app = read('app.js');
+  const block = app.slice(app.indexOf('const topicLabels ='),app.indexOf('const TAG_SETS ='));
+  const tags = JSON.parse(app.match(/const TAGS = (\[.*?\]);/)[1]);
+  const {topicTags,topicLabels,browseTags,browseGroups} = runInNewContext(
+    read('directory-view.js')+'\n'+block+'\n({topicTags,topicLabels,browseTags,browseGroups})');
+  assert.deepEqual([...topicTags.flat(),'audience','regional'].sort(),tags.sort());
+  assert.equal(new Set(tags).size,tags.length);
+  for (const key of browseTags) assert.ok(browseGroups[key]?.length,key);
+  for (const lang of Object.keys(messages)) {
+    assert.equal(topicLabels[lang].length,topicTags.length+2,lang);
+    assert.ok(topicLabels[lang].every(name=>name.trim()),lang);
+  }
+});
