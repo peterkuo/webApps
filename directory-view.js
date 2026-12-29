@@ -169,11 +169,102 @@ function selectableLink(link) {
   });
 }
 
+// Browsing order only. Keep directoryGroups for legacy metadata and About.
+const browseGroups = {
+  board: 'xiangqi xiangqi-master xiangqi-brilliant chess chess-master chess-brilliant shogi shogi-master shogi-brilliant dark-chess go-9x9 go-9x9-master go-9x9-brilliant go-19x19 go-19x19-master go-19x19-brilliant othello othello-master othello-brilliant gomoku gomoku-master gomoku-brilliant connect-four ultimate-ttt hex hex-master hex-brilliant dots-and-boxes dots-and-boxes-brilliant checkers checkers-brilliant draughts draughts-master draughts-brilliant chinese-checkers backgammon backgammon-master mancala nine-mens-morris quoridor quoridor-brilliant hive hive-brilliant amazons quarto stratego battleship chess-clock'.split(' '),
+  mahjong: 'taiwan-mahjong hongkong-mahjong riichi-mahjong sichuan-mahjong mcr-mahjong'.split(' '),
+  cards: 'big-two daifugo dou-dizhu pick-red chinese-poker tractor texas-holdem omaha five-card-draw five-card-stud teen-patti blackjack ten-and-half chip-tray bridge spades hearts oh-hell euchre belote skat durak gin-rummy rummy-500 canasta cribbage sevens ninety-nine twenty-four cheat old-maid color-wild crazy-eights solitaire solitaire-klondike spider-solitaire freecell pyramid-solitaire tripeaks-solitaire'.split(' '),
+  puzzle: 'chroma-daily word-guess-daily beam-daily daily-cut sudoku-zen nonogram-picross table-mines minesweeper-pro mahjong-solitaire brain-pulse make-ten schulte-chain one-stroke ray-mirror align-dial fold-clap slide-wood block-zen block-blast-zen sand-sort water-sort-zen pixel-peel still-here dodge-99 brim-drop last-sliver orbit-golf'.split(' '),
+  party: 'dice liars-dice rock-paper-scissors finger-roulette blind-arrow stand-up-crowd stage-draw bingo-cage secret-ballot undercover-pass hot-word tilt-charades charades-headband doodle-relay high-low-stage split-clash blackbox-bomb code-defuse blind-ten sync-check stage-cue stage-buzzer quiz-buzzer flip-score'.split(' '),
+  typing: 'typing-studio typing-test-zh typing-test-en zh-convert kana-drill dictation-box'.split(' '),
+  study: 'mental-math column-math times-grid frac-slice balance-beam time-dial net-fold voxel-view origami-fold-guide flash-deck mask-study pocket-omr'.split(' '),
+  music: 'tempo blind-tempo step-beat beat-echo polyrhythm-lab tuner pitch-snipe ear-wordle auto-echo echo-ring sight-read tone-wheel chord-guitar chord-flow lead-sheet pocket-kalimba recorder-board pod-recorder audio-speed audio-trim ring-cut'.split(' '),
+  photo: 'fill-light lightbox neg-loupe personal-color swatch-fan palette-extract same-frame delay-mirror handsfree-log camera-lucida clapperboard film-carousel film-lut-lab snap-polish batch-pix id-photo-crop img-kb-fit chat-blur redaction-pen exif-stripper watermark-shield collage-grid stitch-long photo-grid-split carousel-maker before-after-wipe thumbnail-composer meme-caption device-mockup pixel-sprite-pad flipbook-anim svg-trace svg-trace-vector favicon-forge srt-studio'.split(' '),
+  notes: 'note-paper scratch-paper free-board sketch-whiteboard mind-map flow-chart kanban-board habit-grid spot-report'.split(' '),
+  pdf: 'pdf-forge pdf-to-cbz sign-local print-sheet resume-craft citation-forge md-studio text-cleaner text-diff list-match gap-checker batch-renamer emboss-label'.split(' '),
+  present: 'scrolling-text big-text-board face-to-face teleprompter doc-cam desk-stand qr-maker qr-studio'.split(' '),
+  data: 'table-to-csv csv-join sql-sandbox json-forge regex-lab log-lens cron-craft'.split(' '),
+  security: 'pass-forge totp-lab file-locker hash-verify'.split(' '),
+  time: 'clock day-clock life-dial stopwatch simple-stopwatch timer countdown turn-timer hiit-tabata coffee-brew fasting-clock sleep-cycle'.split(' '),
+  plan: 'focus-clock time-tracker finish-together world-meet ics-builder leave-time trial-countdown snap-urgency'.split(' '),
+  measure: 'screen-ruler pocket-tape equal-tape booth-caliper meter-pair pan-scale angle-bench clinometer pin-guide screw-mat room-floorplan volvelle sun-compass sound-meter mic-cam-check gamepad-check screen-check dead-pixel'.split(' '),
+  utility: 'find-me park-pin pack-list plug-voltage parcel-board shelf-pick filter-tag wash-label laundry-care lock-check safe-lock-check pet-toxic-check freeze-glass'.split(' '),
+  care: 'sos-card remote-guide clear-loupe hearing-hz pill-relay pulse-read bp-log bp-logbook cycle-private skincare-routine caffeine-half tdee-macro weight-trend gym-log plate-calc stretch-flow'.split(' '),
+  calm: 'breath-halo breath-pacer sound-nest wind-chime pocket-radio music-strip night-light incense-timer sand-glass sand-frame ink-stone ink-calligraphy sky-swatch dot-year mood-pixels warm-cup drinks offline-answering'.split(' '),
+  quotes: 'one-verse world-words letter-shards prism-letter atelier-notes nature-heuristics serendipity-log mental-bullets reframe-ask off-duty-slip door-note mbti-test tarot-spread iching-coins lucky-top talisman-maker'.split(' '),
+  calc: 'calculator simple-calculator graph-calc counter secret-scale recipe-scale recipe-scaler oven-convert unit-price-pk discount-stack cart-split bill-split owe-you-one change-tray quick-quote trip-tax fx-pocket-cheat'.split(' '),
+  finance: 'ledger-lite sub-radar mortgage-lab buy-vs-rent compound-lab fire-planner rebalance-calc'.split(' '),
+  region_TW: 'labor-receipt tw-labor-audit tw-income-tax tax-radar tw-nhi-family rent-power tw-house-closing tw-car-tax tw-red-envelope tw-post-calc tw-roc-date tw-legal-letter tw-traffic-settle'.split(' '),
+  region_JP: 'jp-income-wall jp-furusato jp-invoice-calc jp-rirekisho jp-wareki-lens jp-rent-audit jp-taikyo-check jp-post-size jp-med-cap jp-noshi-guide'.split(' '),
+  region_US: 'us-w2-vs-1099 us-ot-audit us-1099-tax us-183-test us-mileage-log us-ss-breakeven us-plan-showdown us-medbill-shield us-deposit-law us-ship-box'.split(' '),
+  region_DE: 'de-minijob-midijob de-steuerklasse de-kleinunternehmer de-elterngeld de-kuendigung de-mietminderung de-nebenkosten-check de-rundfunk-check de-sepa-qr de-pfand-porto'.split(' '),
+  region_GB: 'uk-ir35-rate uk-100k-trap uk-state-pension-ni uk-isa-split uk-student-loan uk-section21-notice uk-deposit-check uk-sdlt-calc uk-flight-uk261 uk-royalmail-size'.split(' '),
+  region_FR: 'fr-brut-net fr-rupture-conv fr-auto-entrepreneur fr-frais-km fr-quotient-familial fr-preavis-lettre fr-depot-garantie fr-frais-notaire fr-colissimo-size fr-cerfa-attestation'.split(' '),
+  region_CA: 'ca-prov-tax ca-t2125-home ca-land-transfer ca-cpp-oas ca-rrsp-tfsa ca-ccb-check ca-rent-increase ca-post-box ca-gst-hst ca-pr-citizenship'.split(' '),
+  region_KR: 'kr-salary-net kr-annual-leave kr-severance-calc kr-card-25 kr-gift-tax kr-jeonse-guard kr-wolse-convert kr-brokerage-fee kr-delivery-box kr-age-man'.split(' '),
+  region_AU: 'au-leave-loading au-redundancy-pay au-abn-bas au-super-tax au-hecs-help au-medicare-mls au-bond-notice au-negative-gear au-stamp-duty au-auspost-size'.split(' '),
+  region_SG: 'sg-compass-check sg-mom-notice sg-income-tax sg-cdc-gst sg-cpf-split sg-tenancy-stamp sg-bto-grant sg-absd-stamp sg-coe-parf sg-singpost-size'.split(' '),
+  region_HK: 'hk-salary-tax hk-severance-pay hk-mpf-offset hk-freelance-tax hk-tenancy-guard hk-public-housing hk-mortgage-stress hk-stamp-duty hk-gov-rates hk-hkpost-calc'.split(' '),
+  region_NL: 'nl-bruto-netto nl-transitie-pay nl-30-ruling nl-zzp-tax nl-box3-tax nl-eigen-risico nl-toeslagen-check nl-huurprijs nl-hypotheek-max nl-postnl-size'.split(' '),
+  region_CH: 'ch-lohn-netto ch-post-paket ch-cross-border ch-mwst-check ch-pillar-3a ch-krankenkasse ch-kuendigung ch-rent-ref ch-hypothek-trag ch-quellensteuer'.split(' '),
+  region_ES: 'es-irpf-neto es-baja-medica es-finiquito es-paro-check es-beckham-law es-autonomo-fee es-iva-trimestre es-alquiler-fianza es-itp-buy es-correos-size'.split(' '),
+  region_IT: 'it-ral-netto it-tfr-calc it-naspi-calc it-rientro-cervelli it-forfettario it-affitto-notice it-cedolare-secca it-prima-casa it-imu-calc it-poste-size'.split(' '),
+  region_NZ: 'nz-paye-kiwi nz-holiday-pay nz-gst-provisional nz-super-pension nz-working-families nz-rental-bond nz-healthy-homes nz-first-home nz-brightline-tax nz-nzpost-size'.split(' '),
+  region_BR: 'br-clt-vs-pj br-decimo-terceiro br-ferias-calc br-rescisao br-inss-irrf br-mei-das br-fgts-saque br-aluguel-igpm br-itbi-buy br-correios-size'.split(' '),
+  region_ID: 'id-bpjs-net id-lembur-calc id-thr-calc id-pesangon id-pph21-ter id-ppn-calc id-umkm-tax id-bphtb-buy id-jne-vol id-kitas-183'.split(' '),
+  region_IN: 'in-ctc-inhand in-gratuity-epf in-tax-regime in-hra-exempt in-gst-invoice in-capital-gains in-nps-ppf in-rent-agreement in-stamp-duty in-indiapost-size'.split(' '),
+  region_TH: 'th-sso-salary th-ot-calc th-severance-pay th-income-tax th-vat-wht th-rental-law th-land-transfer th-post-calc th-visa-90day th-buddhist-year'.split(' '),
+  region_VN: 'vn-gross-net vn-ot-calc vn-tet-bonus vn-severance-pay vn-bhxh-lump vn-pit-refund vn-vat-invoice vn-property-fee vn-post-size vn-trc-183day'.split(' '),
+  region_MY: 'my-epf-pcb my-ea-ot-leave my-income-tax my-zakat-rebate my-sst-invoice my-tenancy-stamp my-dsr-loan my-stamp-rpgt my-roadtax-calc my-poslaju-size'.split(' '),
+  region_PH: 'ph-train-net ph-ot-nightdiff ph-13th-separation ph-retirement-ra7641 ph-bir-8pct ph-vat-ewt ph-rent-control ph-pagibig-loan ph-cgt-dst ph-post-size'.split(' '),
+  region_IE: 'ie-paye-usc ie-bik-car ie-redundancy-pay ie-pension-relief ie-cgt-exit ie-vat-split ie-rtb-rent ie-stamp-htb ie-vrt-import ie-anpost-size'.split(' '),
+  region_NO: 'no-skatt-netto no-feriepenger no-sykepenger no-oppsigelse no-mva-enk no-formuesskatt no-ask-skatt no-bolig-doc no-elbil-mva no-posten-size'.split(' '),
+  region_SE: 'se-lone-netto se-semester-pay se-vab-sjuklon se-uppsagning se-moms-calc se-isk-skatt se-bolan-amortering se-pantbrev-lagfart se-rot-rut se-postnord-size'.split(' '),
+  region_PL: 'pl-pit-netto pl-uop-vs-b2b pl-l4-chorobowe pl-wypowiedzenie pl-zus-ulga pl-vat-split pl-ikze-ike pl-najem-ryczalt pl-pcc-buy pl-inpost-size'.split(' '),
+  region_AT: 'at-brutto-netto at-pendlerpauschale at-abfertigung at-kuendigung at-svs-epu at-familienbonus at-miet-kaution at-kaufnebenkosten at-nova-car at-post-paket'.split(' '),
+  region_BE: 'be-bruto-netto be-ecocheque-meal be-atn-car be-vakantiegeld be-opzeg-notice be-btw-freelance be-huur-index be-registratie be-kadastraal-ov be-bpost-size'.split(' '),
+  region_PT: 'pt-irs-netto pt-rescisao-calc pt-nhr-ifici pt-recibos-verdes pt-iva-calc pt-mais-valias pt-arrendamento pt-imt-buy pt-imi-calc pt-ctt-size'.split(' '),
+  region_DK: 'dk-lon-netto dk-feriepenge dk-opsigelse dk-korselsfradrag dk-forskerordning dk-moms-freelance dk-aktieskat dk-leje-depositum dk-bolig-skat dk-postnord-size'.split(' '),
+  region_MX: 'mx-isr-neto mx-aguinaldo-vac mx-ptu-calc mx-finiquito mx-resico-tax mx-iva-retencion mx-infonavit-pts mx-isai-buy mx-envio-vol mx-uma-convert'.split(' '),
+  region_AE: 'ae-iloe-salary ae-ot-leave ae-gratuity-eos ae-vat-corp ae-ejari-chiller ae-rera-rent ae-dld-buy ae-traffic-salik ae-epg-size ae-golden-visa'.split(' '),
+  region_SA: 'sa-gosi-salary sa-ot-leave sa-eosb-calc sa-nitaqat-calc sa-zakat-cit sa-ejar-rent sa-rett-vat sa-spl-size sa-iqama-fees sa-hijri-date'.split(' '),
+};
+const browseIndex = new Map(Object.entries(browseGroups).flatMap(([key,list]) =>
+  list.map((id,index) => [id,{key,index}])));
+const browseLabelKeys = 'typing study notes present data security time plan measure calc'.split(' ');
+const browseLabels = {
+  "en": ["Typing & languages","Math & study","Notes & planning boards","Presentation & display","Code & data","Security & privacy","Clocks & timers","Scheduling & focus","Measurement & testing","Calculations & shopping"],
+  "zh-TW": ["打字與語言","數學與學習","筆記與整理","簡報與展示","程式與資料","安全與隱私","時鐘與計時","行程與專注","測量與檢測","計算與消費"],
+  "zh-CN": ["打字与语言","数学与学习","笔记与整理","演示与展示","编程与数据","安全与隐私","时钟与计时","日程与专注","测量与检测","计算与消费"],
+  "ja": ["タイピングと言語","数学と学習","メモと整理","発表と表示","プログラミングとデータ","セキュリティとプライバシー","時計とタイマー","予定と集中","計測とテスト","計算と買い物"],
+  "ko": ["타자와 언어","수학과 학습","메모와 정리","발표와 화면 표시","코딩과 데이터","보안과 개인정보","시계와 타이머","일정과 집중","측정과 검사","계산과 쇼핑"],
+  "es": ["Escritura e idiomas","Matemáticas y estudio","Notas y organización","Presentaciones y pantallas","Código y datos","Seguridad y privacidad","Relojes y temporizadores","Agenda y concentración","Medición y pruebas","Cálculos y compras"],
+  "pt": ["Digitação e idiomas","Matemática e estudos","Notas e organização","Apresentações e telas","Código e dados","Segurança e privacidade","Relógios e temporizadores","Agenda e foco","Medição e testes","Cálculos e compras"],
+  "fr": ["Frappe et langues","Maths et études","Notes et organisation","Présentation et affichage","Code et données","Sécurité et confidentialité","Horloges et minuteries","Agenda et concentration","Mesures et tests","Calculs et achats"],
+  "de": ["Tippen und Sprachen","Mathe und Lernen","Notizen und Organisation","Präsentation und Anzeige","Code und Daten","Sicherheit und Datenschutz","Uhren und Timer","Termine und Fokus","Messen und Prüfen","Rechnen und Einkaufen"],
+  "it": ["Digitazione e lingue","Matematica e studio","Note e organizzazione","Presentazioni e schermi","Codice e dati","Sicurezza e privacy","Orologi e timer","Agenda e concentrazione","Misure e test","Calcoli e acquisti"],
+  "ru": ["Печать и языки","Математика и учёба","Заметки и организация","Презентации и показ","Код и данные","Безопасность и приватность","Часы и таймеры","Планы и концентрация","Измерения и тесты","Расчёты и покупки"],
+  "tr": ["Yazma ve diller","Matematik ve öğrenme","Notlar ve düzenleme","Sunum ve ekran","Kod ve veri","Güvenlik ve gizlilik","Saatler ve sayaçlar","Planlama ve odaklanma","Ölçüm ve test","Hesaplama ve alışveriş"],
+  "ar": ["الكتابة واللغات","الرياضيات والدراسة","الملاحظات والتنظيم","العروض والشاشات","البرمجة والبيانات","الأمان والخصوصية","الساعات والمؤقتات","الجدولة والتركيز","القياس والاختبار","الحساب والتسوق"],
+  "hi": ["टाइपिंग और भाषाएँ","गणित और पढ़ाई","नोट्स और संगठन","प्रस्तुति और प्रदर्शन","कोड और डेटा","सुरक्षा और गोपनीयता","घड़ियाँ और टाइमर","समय-सारणी और एकाग्रता","माप और परीक्षण","गणना और खरीदारी"],
+  "bn": ["টাইপিং ও ভাষা","গণিত ও পড়াশোনা","নোট ও সংগঠন","উপস্থাপনা ও প্রদর্শন","কোড ও ডেটা","নিরাপত্তা ও গোপনীয়তা","ঘড়ি ও টাইমার","সময়সূচি ও মনোযোগ","পরিমাপ ও পরীক্ষা","হিসাব ও কেনাকাটা"],
+  "id": ["Mengetik dan bahasa","Matematika dan belajar","Catatan dan pengaturan","Presentasi dan tampilan","Kode dan data","Keamanan dan privasi","Jam dan pewaktu","Jadwal dan fokus","Pengukuran dan pengujian","Hitungan dan belanja"],
+  "vi": ["Gõ phím và ngôn ngữ","Toán và học tập","Ghi chú và sắp xếp","Trình bày và hiển thị","Lập trình và dữ liệu","Bảo mật và riêng tư","Đồng hồ và hẹn giờ","Lịch và tập trung","Đo lường và kiểm tra","Tính toán và mua sắm"],
+  "th": ["การพิมพ์และภาษา","คณิตศาสตร์และการเรียน","บันทึกและจัดระเบียบ","การนำเสนอและแสดงผล","โค้ดและข้อมูล","ความปลอดภัยและความเป็นส่วนตัว","นาฬิกาและตัวจับเวลา","ตารางเวลาและสมาธิ","การวัดและทดสอบ","การคำนวณและซื้อของ"],
+};
+function browseHeading(key,lang,tags) {
+  const i = browseLabelKeys.indexOf(key);
+  return i < 0 ? tags[key] : (browseLabels[lang] || browseLabels.en)[i];
+}
+
 function directoryView(container, prefix, defaultMode, options = {}) {
   const sort = document.getElementById('sort');
   const direction = document.getElementById('direction');
   const modes = ['category','byTag','modified','created','byName','recent','favorites'];
-  const order = Object.keys(directoryGroups);
+  const order = Object.keys(browseGroups).filter(k => !k.startsWith('region_')).concat('other');
+  const position = item => browseIndex.get(item.id)?.index ?? Number.MAX_SAFE_INTEGER;
+  const withinGroup = (a,b) => position(a)-position(b);
+  const heading = key => options.browseHeading?.(key,lang) || labels[key] || labels.other;
   const read = key => {
     try { return localStorage.getItem(prefix + key); } catch { return null; }
   };
@@ -207,7 +298,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
 
   function decorate(item) {
     const {id,row,star} = item;
-    item.category = directoryCategory(id);
+    item.category = item.region ? directoryCategory(id) : browseIndex.get(id)?.key || 'other';
     if (read('star.'+id) === '1') favorites.add(id);
     const date = Number(read('visit.'+id));
     if (Number.isFinite(date) && date>0 && date<=Date.now()) visits.set(id,date);
@@ -351,7 +442,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     let total = 0;
     const tagOrder = options.tagOrder || [];
     for (const item of items) {
-      const show = visible(item,labels[item.category]);
+      const show = visible(item,heading(item.category));
       item.row.hidden = !show;
       for (const extra of extraRows.get(item.id) || []) extra.hidden = !show;
       if (show) {
@@ -455,7 +546,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     function compare(a,b) {
       if (mode === 'category') {
         const rank = k => k.startsWith('region_') ? order.length + (sortedRegions.indexOf(k.slice(7)) + 1 || 99) : order.indexOf(k);
-        return rank(bucket(a)) - rank(bucket(b));
+        return rank(bucket(a)) - rank(bucket(b)) || withinGroup(a,b);
       }
       if (mode === 'byName') return collator.compare(a.name(),b.name());
       if (mode === 'favorites') return Number(favorites.has(b.id))-Number(favorites.has(a.id));
@@ -500,7 +591,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
         h.append(headingLabel, cnt);
         headings.set(key, h);
         fragment.append(h);
-        for (const item of list) {
+        for (const item of list.sort((a,b) => order.indexOf(a.category)-order.indexOf(b.category) || withinGroup(a,b))) {
           if (!placed.has(item.id)) {
             placed.add(item.id);
             fragment.append(item.row);
@@ -510,7 +601,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
         }
       }
       if (regionalItems.length) {
-        regionalItems.sort((a,b) => (sortedRegions.indexOf(a.region) + 1 || 99) - (sortedRegions.indexOf(b.region) + 1 || 99));
+        regionalItems.sort((a,b) => (sortedRegions.indexOf(a.region) + 1 || 99) - (sortedRegions.indexOf(b.region) + 1 || 99) || withinGroup(a,b));
         regionalDrawer = ensureRegionalDrawer();
         for (const item of regionalItems) {
           const key = 'region_' + item.region;
@@ -546,7 +637,7 @@ function directoryView(container, prefix, defaultMode, options = {}) {
         h.className = 'group';
         const cnt = document.createElement('span');
         cnt.className = 'group-count';
-        const headingLabel = labels[key] || (key.startsWith('region_') && options.regionHeading?.(key.slice(7), lang)) || labels.other;
+        const headingLabel = key.startsWith('region_') ? labels[key] || options.regionHeading?.(key.slice(7), lang) || labels.other : heading(key);
         h.append(headingLabel, cnt);
         if (!isRegional && options.onSelectCategoryTag) {
           const moreBtn = document.createElement('button');

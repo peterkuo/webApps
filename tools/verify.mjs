@@ -748,3 +748,33 @@ test('featured keyboard uses the 18 Typing Studio defaults and standard finger p
   assert.equal(new Set(picks).size,15);
   assert.ok(picks.includes('find-me') && !picks.includes('typing-studio'));
 });
+
+test('browse order covers each entry once, respects regions and keeps board variants together', () => {
+  const {groups,keys,labels} = runInNewContext(read('directory-view.js')+
+    '\n({groups:browseGroups,keys:browseLabelKeys,labels:browseLabels})');
+  const places = new Map();
+  for (const [key,list] of Object.entries(groups)) {
+    for (const id of list) {
+      assert.ok(!places.has(id), 'duplicate '+id);
+      places.set(id,key);
+    }
+  }
+  for (const [entry] of read('index.html').matchAll(/<a class="entry [^>]+>/g)) {
+    const id = new URL(entry.match(/href="([^"]+)"/)[1]).pathname.split('/')[1];
+    const region = entry.match(/data-region="([A-Z]+)"/)?.[1];
+    assert.ok(places.has(id),id);
+    if (region) assert.equal(places.get(id),'region_'+region,id);
+    else assert.ok(!places.get(id).startsWith('region_'),id);
+    places.delete(id);
+  }
+  assert.deepEqual([...places.keys()],[]);
+  for (const id of groups.board.filter(id=>!/-master$|-brilliant$/.test(id))) {
+    const family = [id,id+'-master',id+'-brilliant'].filter(x=>groups.board.includes(x));
+    const start = groups.board.indexOf(id);
+    assert.deepEqual([...groups.board.slice(start,start+family.length)],family);
+  }
+  for (const code of Object.keys(messages)) {
+    assert.equal(labels[code].length,keys.length,code);
+    assert.ok(labels[code].every(label=>label.trim()),code);
+  }
+});

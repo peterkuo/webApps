@@ -1957,16 +1957,13 @@ const MORE_RELATED_LABEL = {
   ar:'+ {n} أدوات ذات صلة →', hi:'+ {n} और संबंधित →', bn:'+ আরও {n}টি সম্পর্কিত →',
   id:'+ {n} terkait lainnya →', vi:'+ {n} công cụ liên quan →', th:'+ อีก {n} รายการที่เกี่ยวข้อง →'
 };
-const CAT_TO_TAG = {
-  twoPlayer:'board', cardGames:'cards', partyGames:'party', puzzles:'puzzle',
-  mathTools:'finance', writingTools:'pdf', timeTools:'time', typingTools:'study',
-  lights:'photo', measures:'measure', music:'music', fun:'care', calm:'calm', quotes:'quotes'
-};
+const CAT_TO_TAG = Object.fromEntries(TAGS.map(tag => [tag,tag]));
 
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category',{
   shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
   isSearching: () => Boolean(query.value.trim()),
   tagOrder: TAGS.filter(t => t !== 'regional' && t !== 'audience'),
+  browseHeading: (key, code) => browseHeading(key, code, TAG_NAMES[code] || TAG_NAMES.en),
   tagHeading: (tag, code) => (TAG_NAMES[code] || TAG_NAMES.en)[tag] || tag,
   modeLabel: (m, code) => m === 'byTag' ? (BY_TAG_LABEL[code] || BY_TAG_LABEL.en) : m,
   categoryMore: (catKey, visibleItems, code) => {
