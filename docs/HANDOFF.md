@@ -363,3 +363,7 @@ Edge 模擬舊 v003 快取自動轉入 v004，並在測試站確認開啟、回�
 ## v235 探索區
 
 第二階段完成。分類跳轉與六主題標籤維護見 docs/KNOWLEDGE.md。保留 About，跨國用途瀏覽尚未實作。
+
+## v236 地區用途
+
+343 款、34 個國家與地區、13 種用途。新增地區工具時依 docs/KNOWLEDGE.md 登記 regionalUses。保留 About 與個別 App。

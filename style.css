@@ -385,3 +385,16 @@ nav .group,.regional-toggle{scroll-margin-top:70px}
   .jump div button:hover,.jump div button:focus-visible{background:#dcece4}
   nav .group,.regional-toggle{scroll-margin-top:12px}
 }
+
+/* Regional browsing keeps the leading dimension unrestricted. */
+#regionSubBar{padding:12px;margin-bottom:14px;background:#eef5f0;border:1px solid #cadfd2;border-radius:14px;scroll-margin-top:16px}
+.route-switch,.route-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.route-switch{width:fit-content;max-width:100%;padding:3px;background:#dceae1;border-radius:12px}
+.route-switch button,.route-link{min-height:40px;padding:7px 14px;border:0;border-radius:10px;background:transparent;color:#215745;overflow-wrap:anywhere}
+.route-switch button[aria-pressed=true]{background:var(--green);color:white}
+.route-fields label{display:grid;gap:5px;min-width:0;height:auto;align-items:start;justify-content:stretch;background:none;border:0;padding:10px 0 0;color:#285345;overflow-wrap:anywhere}
+.route-fields select{width:100%;min-width:0;max-width:100%;background:white;color:#123e32;border-color:#b5cebf;font-size:16px}
+.route-link{margin-block:8px;background:#dfefe6}
+.regional-toggle:disabled{cursor:default;opacity:1}
+.regional-toggle:disabled .regional-chevron{display:none}
+@media(max-width:680px){.route-fields{grid-template-columns:minmax(0,1fr);gap:0}.route-switch{width:100%}.route-switch button{padding:6px;min-height:44px}}

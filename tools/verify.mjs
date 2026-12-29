@@ -793,3 +793,22 @@ test('Explore topics expose each filter once and localize every control', () => 
     assert.ok(topicLabels[lang].every(name=>name.trim()),lang);
   }
 });
+
+test('regional purposes cover exactly the regional directory and all translations', () => {
+  const app = read('app.js');
+  const data = app.slice(app.indexOf('const regionalUses ='),app.indexOf('function readPurpose()'));
+  const {regionalUses,usesById,purposeKeys,purposeNames} = runInNewContext(data+
+    '\n({regionalUses,usesById,purposeKeys,purposeNames})');
+  const regional = [...read('index.html').matchAll(/<a class="entry [^"]+" [^>]*data-region="[A-Z]{2}"[^>]*>/g)]
+    .map(([a])=>new URL(a.match(/href="([^"]+)"/)[1]).pathname.split('/')[1]);
+  assert.deepEqual([...usesById.keys()].sort(),regional.sort());
+  assert.deepEqual(Object.keys(regionalUses),[...purposeKeys]);
+  for (const ids of Object.values(regionalUses)) assert.equal(ids.length,new Set(ids).size);
+  for (const code of Object.keys(messages)) {
+    assert.equal(purposeNames[code].length,purposeKeys.length+3,code);
+    assert.ok(purposeNames[code].every(s=>s.trim()),code);
+  }
+  assert.ok(usesById.get('ie-vat-split').includes('vat'));
+  assert.ok(usesById.get('tw-post-calc').includes('post'));
+  assert.deepEqual([...usesById.get('dk-opsigelse')].sort(),['rent','work']);
+});

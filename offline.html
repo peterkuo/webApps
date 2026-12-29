@@ -441,6 +441,19 @@ nav .group,.regional-toggle{scroll-margin-top:70px}
   .jump div button:hover,.jump div button:focus-visible{background:#dcece4}
   nav .group,.regional-toggle{scroll-margin-top:12px}
 }
+
+/* Regional browsing keeps the leading dimension unrestricted. */
+#regionSubBar{padding:12px;margin-bottom:14px;background:#eef5f0;border:1px solid #cadfd2;border-radius:14px;scroll-margin-top:16px}
+.route-switch,.route-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.route-switch{width:fit-content;max-width:100%;padding:3px;background:#dceae1;border-radius:12px}
+.route-switch button,.route-link{min-height:40px;padding:7px 14px;border:0;border-radius:10px;background:transparent;color:#215745;overflow-wrap:anywhere}
+.route-switch button[aria-pressed=true]{background:var(--green);color:white}
+.route-fields label{display:grid;gap:5px;min-width:0;height:auto;align-items:start;justify-content:stretch;background:none;border:0;padding:10px 0 0;color:#285345;overflow-wrap:anywhere}
+.route-fields select{width:100%;min-width:0;max-width:100%;background:white;color:#123e32;border-color:#b5cebf;font-size:16px}
+.route-link{margin-block:8px;background:#dfefe6}
+.regional-toggle:disabled{cursor:default;opacity:1}
+.regional-toggle:disabled .regional-chevron{display:none}
+@media(max-width:680px){.route-fields{grid-template-columns:minmax(0,1fr);gap:0}.route-switch{width:100%}.route-switch button{padding:6px;min-height:44px}}
 </style>
 </head>
 <body>
@@ -34994,6 +35007,14 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     }
     lastSearching = searching;
 
+    const scoped = options.regionalBrowse?.();
+    regionalToggle.disabled = Boolean(scoped);
+    const routeLink = regionalPanel.querySelector('.route-link');
+    if (routeLink) routeLink.hidden = Boolean(scoped);
+    if (scoped) {
+      regionalPicker.hidden = true;
+      return;
+    }
     let effective = availableRegions[0];
     if (availableRegions.length > 1) {
       if (regionalCountry === '*') effective = '*';
@@ -35145,6 +35166,14 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     regionalPicker.id = 'regionalPicker';
     regionalPicker.className = 'regional-picker';
     regionalPicker.setAttribute('role', 'group');
+    if (options.openRegionalRoute) {
+      const link = document.createElement('button');
+      link.type = 'button';
+      link.className = 'route-link';
+      link.textContent = options.regionalRouteLabel(lang) + ' ↑';
+      link.onclick = options.openRegionalRoute;
+      regionalPanel.append(link);
+    }
     regionalPanel.append(regionalPicker);
     regionalToggle.onclick = () => {
       regionalExpanded = !regionalExpanded;
@@ -36982,9 +37011,13 @@ const tagButtons = new Map();
 function syncTagURL() {
   if (typeof location === 'undefined' || location.protocol === 'file:') return;
   const url = new URL(location.href);
+  if (activeRegion) url.searchParams.set('region',activeRegion);
+  else url.searchParams.delete('region');
+  if (activePurpose) url.searchParams.set('purpose',activePurpose);
+  else url.searchParams.delete('purpose');
   if (activeTags.size) url.searchParams.set('tag', [...activeTags].join(','));
   else url.searchParams.delete('tag');
-  if (/tag=/i.test(url.hash)) url.hash = '';
+  if (/(tag|region)=/i.test(url.hash)) url.hash = '';
   history.replaceState(null, '', url);
 }
 for (const tag of TAGS) {
@@ -36996,7 +37029,7 @@ for (const tag of TAGS) {
     if (activeTags.has(tag)) {
       activeTags.delete(tag);
       if (tag === 'regional') {
-        activeRegion = '';
+        activeRegion = ''; activePurpose = ''; purposeFirst = false;
         if (typeof location !== 'undefined' && location.protocol !== 'file:') {
           const url = new URL(location.href);
           url.searchParams.delete('region');
@@ -37029,7 +37062,7 @@ tagClearBtn.hidden = true;
 tagClearBtn.onclick = () => {
   openTopic = -1;
   activeTags.clear();
-  activeRegion = '';
+  activeRegion = ''; activePurpose = ''; purposeFirst = false;
   activeAudience = '';
   syncTagURL();
   if (typeof location !== 'undefined' && location.protocol !== 'file:') {
@@ -37116,6 +37149,7 @@ function updateJump(headings,regional,lang) {
     jumpList.append(button);
   }
   function go(target) {
+    if (target.disabled && target.id === 'regionalToggle') target = regionSubBar;
     if (target.tagName !== 'BUTTON') target.tabIndex = -1;
     target.focus({preventScroll:true});
     target.scrollIntoView({block:'start'});
@@ -37138,35 +37172,130 @@ function updateJump(headings,regional,lang) {
 
 
 // Expandable country sub-bar (only visible when 'regional' tag or ?region= is active).
-const regionSubBar = document.createElement('div');
-regionSubBar.id = 'regionSubBar';
-regionSubBar.className = 'region-sub-bar';
-regionSubBar.hidden = true;
-const regionSubButtons = new Map();
-function makeRegionSubPill(code) {
-  const btn = document.createElement('button');
-  btn.type = 'button';
-  btn.className = 'region-pill';
-  btn.dataset.region = code;
-  btn.onclick = () => {
-    activeRegion = activeRegion === code ? '' : code;
-    if (activeRegion) activeTags.add('regional');
-    if (typeof location !== 'undefined' && location.protocol !== 'file:') {
-      const url = new URL(location.href);
-      if (activeRegion) url.searchParams.set('region', activeRegion);
-      else url.searchParams.delete('region');
-      if (/region=/i.test(url.hash)) url.hash = '';
-      history.replaceState(null, '', url);
-    }
-    syncTagURL();
-    filter();
-  };
-  regionSubBar.append(btn);
-  regionSubButtons.set(code, btn);
+const regionalUses = {
+  pay: 'labor-receipt tw-labor-audit jp-income-wall us-w2-vs-1099 us-ot-audit de-minijob-midijob de-steuerklasse uk-ir35-rate fr-brut-net kr-salary-net au-leave-loading hk-salary-tax nl-bruto-netto ch-lohn-netto es-irpf-neto it-ral-netto nz-paye-kiwi nz-holiday-pay br-clt-vs-pj br-decimo-terceiro br-ferias-calc br-inss-irrf id-bpjs-net id-lembur-calc id-thr-calc in-ctc-inhand th-sso-salary th-ot-calc vn-gross-net vn-ot-calc vn-tet-bonus my-epf-pcb my-ea-ot-leave ph-train-net ph-ot-nightdiff ph-13th-separation ie-paye-usc ie-bik-car no-skatt-netto no-feriepenger se-lone-netto se-semester-pay pl-pit-netto pl-uop-vs-b2b at-brutto-netto be-bruto-netto be-ecocheque-meal be-atn-car be-vakantiegeld pt-irs-netto dk-lon-netto dk-feriepenge mx-isr-neto mx-aguinaldo-vac mx-ptu-calc ae-iloe-salary ae-ot-leave sa-gosi-salary sa-ot-leave'.split(' '),
+  work: 'tw-labor-audit jp-rirekisho us-ot-audit fr-rupture-conv kr-annual-leave kr-severance-calc au-leave-loading au-redundancy-pay sg-compass-check sg-mom-notice hk-severance-pay hk-mpf-offset nl-transitie-pay ch-kuendigung es-baja-medica es-finiquito es-paro-check it-tfr-calc it-naspi-calc nz-holiday-pay br-ferias-calc br-rescisao id-lembur-calc id-pesangon in-gratuity-epf th-ot-calc th-severance-pay vn-ot-calc vn-severance-pay my-ea-ot-leave ph-ot-nightdiff ph-13th-separation ph-retirement-ra7641 ie-redundancy-pay no-feriepenger no-sykepenger no-oppsigelse se-semester-pay se-vab-sjuklon se-uppsagning pl-l4-chorobowe pl-wypowiedzenie at-abfertigung at-kuendigung be-vakantiegeld be-opzeg-notice pt-rescisao-calc dk-feriepenge dk-opsigelse mx-aguinaldo-vac mx-finiquito ae-ot-leave ae-gratuity-eos sa-ot-leave sa-eosb-calc sa-nitaqat-calc'.split(' '),
+  tax: 'labor-receipt tw-income-tax tw-car-tax jp-income-wall jp-furusato jp-med-cap us-1099-tax us-mileage-log de-steuerklasse uk-100k-trap fr-frais-km fr-quotient-familial ca-prov-tax ca-t2125-home kr-card-25 kr-gift-tax au-medicare-mls au-negative-gear sg-income-tax hk-salary-tax nl-30-ruling nl-box3-tax ch-cross-border ch-quellensteuer es-beckham-law it-rientro-cervelli it-cedolare-secca nz-brightline-tax br-inss-irrf id-pph21-ter in-tax-regime in-hra-exempt in-capital-gains th-income-tax vn-pit-refund my-income-tax my-zakat-rebate ie-paye-usc ie-pension-relief ie-cgt-exit no-skatt-netto no-formuesskatt no-ask-skatt se-isk-skatt se-rot-rut pl-najem-ryczalt at-pendlerpauschale at-familienbonus pt-irs-netto pt-nhr-ifici pt-mais-valias dk-korselsfradrag dk-forskerordning dk-aktieskat'.split(' '),
+  business: 'labor-receipt tax-radar jp-invoice-calc us-w2-vs-1099 us-1099-tax de-kleinunternehmer uk-ir35-rate fr-auto-entrepreneur ca-t2125-home au-abn-bas hk-freelance-tax nl-zzp-tax es-autonomo-fee es-iva-trimestre it-forfettario nz-gst-provisional br-clt-vs-pj br-mei-das id-umkm-tax th-vat-wht vn-vat-invoice my-sst-invoice ph-bir-8pct ph-vat-ewt ie-vat-split no-mva-enk se-moms-calc pl-uop-vs-b2b pl-zus-ulga pl-vat-split at-svs-epu be-btw-freelance pt-recibos-verdes dk-moms-freelance mx-resico-tax mx-iva-retencion ae-vat-corp sa-nitaqat-calc sa-zakat-cit'.split(' '),
+  vat: 'jp-invoice-calc de-kleinunternehmer ca-gst-hst au-abn-bas sg-cdc-gst ch-mwst-check es-iva-trimestre nz-gst-provisional id-ppn-calc in-gst-invoice th-vat-wht vn-vat-invoice my-sst-invoice ph-vat-ewt ie-vat-split no-mva-enk no-elbil-mva se-moms-calc pl-vat-split be-btw-freelance pt-iva-calc dk-moms-freelance mx-iva-retencion ae-vat-corp sa-rett-vat'.split(' '),
+  rent: 'rent-power jp-rent-audit jp-taikyo-check us-deposit-law de-mietminderung de-nebenkosten-check de-rundfunk-check uk-section21-notice uk-deposit-check fr-preavis-lettre fr-depot-garantie ca-rent-increase kr-jeonse-guard kr-wolse-convert kr-brokerage-fee au-bond-notice sg-tenancy-stamp hk-tenancy-guard nl-huurprijs ch-kuendigung ch-rent-ref es-alquiler-fianza it-affitto-notice it-cedolare-secca nz-rental-bond nz-healthy-homes br-aluguel-igpm in-hra-exempt in-rent-agreement th-rental-law my-tenancy-stamp ph-rent-control ie-rtb-rent no-oppsigelse se-uppsagning pl-najem-ryczalt at-kuendigung at-miet-kaution be-huur-index pt-arrendamento dk-opsigelse dk-leje-depositum ae-ejari-chiller ae-rera-rent sa-ejar-rent'.split(' '),
+  property: 'tw-house-closing uk-sdlt-calc fr-frais-notaire ca-land-transfer kr-brokerage-fee au-negative-gear au-stamp-duty sg-bto-grant sg-absd-stamp hk-public-housing hk-mortgage-stress hk-stamp-duty hk-gov-rates nl-hypotheek-max ch-hypothek-trag es-itp-buy it-prima-casa it-imu-calc nz-first-home nz-brightline-tax br-itbi-buy id-bphtb-buy in-stamp-duty th-land-transfer vn-property-fee my-dsr-loan my-stamp-rpgt ph-pagibig-loan ph-cgt-dst ie-stamp-htb no-bolig-doc se-bolan-amortering se-pantbrev-lagfart se-rot-rut pl-pcc-buy at-kaufnebenkosten be-registratie be-kadastraal-ov pt-imt-buy pt-imi-calc dk-bolig-skat mx-infonavit-pts mx-isai-buy ae-dld-buy sa-rett-vat'.split(' '),
+  invest: 'tw-income-tax us-ss-breakeven uk-state-pension-ni uk-isa-split ca-cpp-oas ca-rrsp-tfsa au-super-tax sg-cpf-split hk-mpf-offset nl-box3-tax ch-pillar-3a it-tfr-calc nz-paye-kiwi nz-super-pension br-fgts-saque in-gratuity-epf in-capital-gains in-nps-ppf vn-bhxh-lump my-epf-pcb my-stamp-rpgt ph-retirement-ra7641 ie-pension-relief ie-cgt-exit no-formuesskatt no-ask-skatt se-isk-skatt pl-ikze-ike pt-mais-valias dk-aktieskat'.split(' '),
+  health: 'tw-nhi-family jp-med-cap us-ss-breakeven us-plan-showdown us-medbill-shield de-elterngeld uk-student-loan fr-quotient-familial ca-cpp-oas ca-ccb-check au-hecs-help au-medicare-mls sg-bto-grant hk-public-housing nl-eigen-risico nl-toeslagen-check ch-krankenkasse es-baja-medica es-paro-check it-naspi-calc nz-super-pension nz-working-families br-fgts-saque id-bpjs-net th-sso-salary vn-bhxh-lump no-sykepenger se-vab-sjuklon pl-l4-chorobowe at-familienbonus ae-iloe-salary sa-gosi-salary'.split(' '),
+  transport: 'tw-car-tax tw-traffic-settle us-mileage-log uk-flight-uk261 fr-frais-km sg-coe-parf my-roadtax-calc ie-bik-car ie-vrt-import no-elbil-mva at-pendlerpauschale at-nova-car be-atn-car dk-korselsfradrag ae-traffic-salik'.split(' '),
+  post: 'tw-post-calc jp-post-size us-ship-box de-pfand-porto uk-royalmail-size fr-colissimo-size ca-post-box kr-delivery-box au-auspost-size sg-singpost-size hk-hkpost-calc nl-postnl-size ch-post-paket es-correos-size it-poste-size nz-nzpost-size br-correios-size id-jne-vol in-indiapost-size th-post-calc vn-post-size my-poslaju-size ph-post-size ie-anpost-size no-posten-size se-postnord-size pl-inpost-size at-post-paket be-bpost-size pt-ctt-size dk-postnord-size mx-envio-vol ae-epg-size sa-spl-size'.split(' '),
+  residency: 'us-183-test ca-pr-citizenship sg-compass-check nl-30-ruling ch-cross-border es-beckham-law it-rientro-cervelli id-kitas-183 th-visa-90day vn-trc-183day pt-nhr-ifici dk-forskerordning ae-golden-visa sa-iqama-fees'.split(' '),
+  daily: 'tw-red-envelope tw-roc-date tw-legal-letter jp-rirekisho jp-wareki-lens jp-noshi-guide de-kuendigung de-rundfunk-check de-sepa-qr fr-cerfa-attestation kr-age-man th-buddhist-year mx-uma-convert sa-hijri-date'.split(' '),
+};
+const usesById = new Map();
+for (const [key,ids] of Object.entries(regionalUses)) {
+  for (const id of ids) {
+    if (!usesById.has(id)) usesById.set(id,[]);
+    usesById.get(id).push(key);
+  }
 }
-makeRegionSubPill('');
-for (const code of REGIONS) makeRegionSubPill(code);
+const purposeKeys = ['pay','work','tax','business','vat','rent','property','invest','health','transport','post','residency','daily'];
+const purposeNames = {
+  "en": ["By country","By purpose","All purposes","Pay & deductions","Employment & leave","Personal tax","Business & freelancing","VAT / GST & sales tax","Rent & deposits","Property & mortgages","Pensions & investing","Health & benefits","Vehicles & travel","Post & shipping","Visas & residency","Daily life & documents"],
+  "zh-TW": ["依國家或地區","依用途","全部用途","薪資與扣款","勞動權益與休假","個人稅務","營業與接案","VAT、GST 與消費稅","租屋與押金","房產與房貸","退休與投資","醫療與福利","車輛與交通","郵資與寄件","簽證與居留","生活與文件"],
+  "zh-CN": ["按国家或地区","按用途","全部用途","工资与扣款","劳动权益与休假","个人税务","经营与接单","VAT、GST 与消费税","租房与押金","房产与房贷","退休与投资","医疗与福利","车辆与交通","邮费与寄件","签证与居留","生活与文件"],
+  "ja": ["国・地域別","用途別","すべての用途","給与と控除","雇用と休暇","個人の税金","事業とフリーランス","VAT・GST・消費税","賃貸と敷金","不動産と住宅ローン","年金と投資","医療と福祉","車と交通","郵便と配送","ビザと居住","暮らしと書類"],
+  "ko": ["국가·지역별","용도별","모든 용도","급여와 공제","고용과 휴가","개인 세금","사업과 프리랜서","VAT·GST·소비세","임대와 보증금","부동산과 주택 대출","연금과 투자","의료와 복지","차량과 교통","우편과 배송","비자와 거주","생활과 서류"],
+  "es": ["Por país o región","Por uso","Todos los usos","Salario y deducciones","Empleo y permisos","Impuestos personales","Negocios y autónomos","IVA, GST y ventas","Alquiler y fianza","Vivienda e hipotecas","Pensiones e inversión","Salud y ayudas","Vehículos y transporte","Correo y envíos","Visados y residencia","Vida diaria y documentos"],
+  "pt": ["Por país ou região","Por finalidade","Todas as finalidades","Salário e descontos","Emprego e licenças","Impostos pessoais","Negócios e autônomos","IVA, GST e vendas","Aluguel e caução","Imóveis e financiamento","Aposentadoria e investimentos","Saúde e benefícios","Veículos e transporte","Correio e envios","Vistos e residência","Cotidiano e documentos"],
+  "fr": ["Par pays ou région","Par usage","Tous les usages","Salaire et retenues","Emploi et congés","Fiscalité personnelle","Entreprises et indépendants","TVA, TPS et ventes","Location et caution","Immobilier et prêts","Retraite et placements","Santé et aides","Véhicules et transports","Poste et envois","Visas et résidence","Quotidien et documents"],
+  "de": ["Nach Land oder Region","Nach Zweck","Alle Zwecke","Gehalt und Abzüge","Arbeit und Urlaub","Persönliche Steuern","Gewerbe und Selbstständigkeit","MwSt., GST und Umsatzsteuer","Miete und Kaution","Immobilien und Kredite","Rente und Anlagen","Gesundheit und Sozialleistungen","Fahrzeuge und Verkehr","Post und Versand","Visa und Aufenthalt","Alltag und Dokumente"],
+  "it": ["Per paese o area","Per uso","Tutti gli usi","Stipendi e trattenute","Lavoro e ferie","Imposte personali","Imprese e autonomi","IVA, GST e vendite","Affitto e cauzione","Immobili e mutui","Pensioni e investimenti","Salute e sussidi","Veicoli e trasporti","Posta e spedizioni","Visti e residenza","Vita quotidiana e documenti"],
+  "ru": ["По стране или региону","По назначению","Все задачи","Зарплата и удержания","Работа и отпуск","Личные налоги","Бизнес и фриланс","НДС и налог с продаж","Аренда и залог","Недвижимость и ипотека","Пенсия и инвестиции","Здоровье и пособия","Авто и транспорт","Почта и доставка","Визы и проживание","Быт и документы"],
+  "tr": ["Ülke veya bölgeye göre","Amaca göre","Tüm amaçlar","Maaş ve kesintiler","İş ve izin","Kişisel vergiler","İşletme ve serbest çalışma","KDV, GST ve satış vergisi","Kira ve depozito","Emlak ve konut kredisi","Emeklilik ve yatırım","Sağlık ve yardımlar","Araç ve ulaşım","Posta ve kargo","Vize ve ikamet","Günlük yaşam ve belgeler"],
+  "ar": ["حسب البلد أو المنطقة","حسب الغرض","كل الأغراض","الرواتب والاقتطاعات","العمل والإجازات","الضرائب الشخصية","الأعمال والعمل الحر","ضريبة القيمة المضافة والمبيعات","الإيجار والتأمين","العقارات والرهن","التقاعد والاستثمار","الصحة والإعانات","المركبات والنقل","البريد والشحن","التأشيرات والإقامة","الحياة اليومية والوثائق"],
+  "hi": ["देश या क्षेत्र के अनुसार","उद्देश्य के अनुसार","सभी उद्देश्य","वेतन और कटौती","रोज़गार और छुट्टी","व्यक्तिगत कर","व्यवसाय और फ्रीलांस","वैट, जीएसटी और बिक्री कर","किराया और जमा","संपत्ति और गृह ऋण","पेंशन और निवेश","स्वास्थ्य और लाभ","वाहन और परिवहन","डाक और शिपिंग","वीज़ा और निवास","दैनिक जीवन और दस्तावेज़"],
+  "bn": ["দেশ বা অঞ্চল অনুযায়ী","উদ্দেশ্য অনুযায়ী","সব উদ্দেশ্য","বেতন ও কর্তন","চাকরি ও ছুটি","ব্যক্তিগত কর","ব্যবসা ও ফ্রিল্যান্স","ভ্যাট, জিএসটি ও বিক্রয় কর","ভাড়া ও জামানত","সম্পত্তি ও গৃহঋণ","পেনশন ও বিনিয়োগ","স্বাস্থ্য ও ভাতা","যানবাহন ও পরিবহন","ডাক ও সরবরাহ","ভিসা ও বসবাস","দৈনন্দিন জীবন ও নথি"],
+  "id": ["Menurut negara atau wilayah","Menurut tujuan","Semua tujuan","Gaji dan potongan","Pekerjaan dan cuti","Pajak pribadi","Usaha dan pekerja lepas","PPN, GST dan pajak penjualan","Sewa dan deposit","Properti dan KPR","Pensiun dan investasi","Kesehatan dan tunjangan","Kendaraan dan transportasi","Pos dan pengiriman","Visa dan izin tinggal","Kehidupan dan dokumen"],
+  "vi": ["Theo quốc gia hoặc khu vực","Theo mục đích","Mọi mục đích","Lương và khấu trừ","Việc làm và nghỉ phép","Thuế cá nhân","Kinh doanh và làm tự do","VAT, GST và thuế bán hàng","Thuê nhà và đặt cọc","Bất động sản và vay mua nhà","Hưu trí và đầu tư","Y tế và phúc lợi","Xe và giao thông","Bưu chính và vận chuyển","Thị thực và cư trú","Đời sống và giấy tờ"],
+  "th": ["ตามประเทศหรือภูมิภาค","ตามวัตถุประสงค์","ทุกวัตถุประสงค์","เงินเดือนและรายการหัก","งานและวันลา","ภาษีบุคคล","ธุรกิจและฟรีแลนซ์","VAT, GST และภาษีขาย","ค่าเช่าและเงินประกัน","อสังหาริมทรัพย์และสินเชื่อ","บำนาญและการลงทุน","สุขภาพและสวัสดิการ","รถและการเดินทาง","ไปรษณีย์และการจัดส่ง","วีซ่าและถิ่นที่อยู่","ชีวิตประจำวันและเอกสาร"],
+};
+function readPurpose() {
+  const key = new URLSearchParams(location.search).get('purpose');
+  return purposeKeys.includes(key) ? key : '';
+}
+let activePurpose = readPurpose();
+let purposeFirst = !!activePurpose;
+if (activeRegion || activePurpose) activeTags.add('regional');
+const regionSubBar = document.createElement('section');
+regionSubBar.id = 'regionSubBar';
+regionSubBar.hidden = true;
+const routeSwitch = document.createElement('div');
+routeSwitch.className = 'route-switch';
+const routeButtons = [false,true].map(first => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.onclick = () => { purposeFirst = first; syncRegionUI(); };
+  routeSwitch.append(button);
+  return button;
+});
+const routeFields = document.createElement('div');
+routeFields.className = 'route-fields';
+function makeField(id) {
+  const select = document.createElement('select');
+  select.id = id;
+  const label = document.createElement('label');
+  const title = document.createElement('span');
+  label.append(title,select);
+  routeFields.append(label);
+  return {select,label,title};
+}
+const countryField = makeField('countryChoice');
+const purposeField = makeField('purposeChoice');
+regionSubBar.append(routeSwitch,routeFields);
+function applyRoute() {
+  activeRegion = countryField.select.value;
+  activePurpose = purposeField.select.value;
+  activeTags.add('regional');
+  syncTagURL();
+  filter();
+}
 
+function renderRoute(lang,preferred,candidates) {
+  const countries = REGION_NAMES[lang] || REGION_NAMES.en;
+  const names = purposeNames[lang] || purposeNames.en;
+  const codes = [...new Set([...preferred,...REGIONS])].filter(code=>REGIONS.includes(code));
+  const order = purposeFirst ? [purposeField,countryField] : [countryField,purposeField];
+  if (routeFields.firstChild !== order[0].label) routeFields.prepend(order[0].label);
+  routeButtons.forEach((button,i) => {
+    button.textContent = names[i];
+    button.setAttribute('aria-pressed',String(Boolean(i) === purposeFirst));
+  });
+  for (const [step,field] of order.entries()) {
+    const byPurpose = field === purposeField;
+    const selected = byPurpose ? activePurpose : activeRegion;
+    const available = candidates.filter(([region,uses]) => step === 0 || (byPurpose
+      ? !activeRegion || region === activeRegion
+      : !activePurpose || uses.includes(activePurpose)));
+    const keys = byPurpose ? purposeKeys : codes;
+    const counts = new Map(keys.map(key=>[key,0]));
+    for (const [region,uses] of available) {
+      for (const key of byPurpose ? uses : [region]) counts.set(key,counts.get(key)+1);
+    }
+    field.title.textContent = (step+1)+' · '+names[Number(byPurpose)];
+    const caption = byPurpose ? names[2] : countries.all;
+    field.select.replaceChildren(new Option(caption+' ('+available.length+')',''));
+    for (const [key,count] of counts) {
+      if (!count && key !== selected) continue;
+      const name = byPurpose ? names[3+keys.indexOf(key)] : key+' · '+(countries[key] || key);
+      field.select.add(new Option(name+' ('+count+')',key));
+    }
+    field.select.value = selected;
+  }
+  // A change to the first field can invalidate the second choice.
+  const first = order[0].select, second = order[1].select;
+  first.onchange = () => {
+    if (first.value && second.value && !candidates.some(([r,uses]) =>
+      r === countryField.select.value && uses.includes(purposeField.select.value))) second.value = '';
+    applyRoute();
+  };
+  second.onchange = applyRoute;
+}
 // Expandable audience sub-bar (visible when 'audience' tag or ?audience= is active).
 const audienceSubBar = document.createElement('div');
 audienceSubBar.id = 'audienceSubBar';
@@ -37284,6 +37413,7 @@ function syncTagUI() {
     const r = (entry.dataset.region || '').toUpperCase();
     if (activeRegion && r !== activeRegion) continue;
     const slug = new URL(entry.href).pathname.split('/')[1];
+    if (activePurpose && !usesById.get(slug)?.includes(activePurpose)) continue;
     if (activeAudience && !AUDIENCE_SETS[activeAudience]?.has(slug)) continue;
     if (!deviceMatches(deviceOf(slug))) continue;
     const tags = entryTags.get(entry) || [];
@@ -37317,6 +37447,7 @@ function syncAudienceUI() {
     if (hideBeta && isBetaEntry(entry)) continue;
     const slug = new URL(entry.href).pathname.split('/')[1];
     if (activeRegion && (entry.dataset.region || '').toUpperCase() !== activeRegion) continue;
+    if (activePurpose && !usesById.get(slug)?.includes(activePurpose)) continue;
     if (!AUDIENCE_ALL.has(slug)) continue;
     if (!deviceMatches(deviceOf(slug))) continue;
     const tags = entryTags.get(entry) || [];
@@ -37342,13 +37473,12 @@ function syncRegionUI() {
   regionSubBar.hidden = !showSub;
   const preferred = LANG_PREFERRED_REGIONS[lang] || [];
   if (showSub) {
-    const counts = Object.fromEntries(REGIONS.map(r => [r, 0]));
-    let totalReg = 0;
+    const candidates = [];
     for (const entry of entries) {
       if (query.value.trim() && !searchHits.has(entry)) continue;
       if (hideBeta && isBetaEntry(entry)) continue;
       const r = (entry.dataset.region || '').toUpperCase();
-      if (!r || !Object.hasOwn(counts, r)) continue;
+      if (!r || !REGIONS.includes(r)) continue;
       const slug = new URL(entry.href).pathname.split('/')[1];
       if (activeAudience && !AUDIENCE_SETS[activeAudience]?.has(slug)) continue;
       if (!deviceMatches(deviceOf(slug))) continue;
@@ -37356,23 +37486,9 @@ function syncRegionUI() {
       let ok = true;
       for (const t of activeTags) if (!tags.includes(t)) { ok = false; break; }
       if (!ok) continue;
-      counts[r]++;
-      totalReg++;
+      candidates.push([r,usesById.get(slug) || []]);
     }
-    const orderedCodes = ['', ...preferred.filter(r => REGIONS.includes(r)), ...REGIONS.filter(r => !preferred.includes(r))];
-    for (const code of orderedCodes) {
-      const btn = regionSubButtons.get(code);
-      if (!btn) continue;
-      regionSubBar.append(btn);
-      btn.setAttribute('aria-pressed', String(activeRegion === code));
-      if (!code) {
-        btn.hidden = false;
-        btn.innerHTML = `${labels.all} <small>${totalReg}</small>`;
-      } else {
-        btn.hidden = counts[code] === 0 && activeRegion !== code;
-        btn.innerHTML = `<span class="region-code" dir="ltr">${code}</span> ${labels[code] || code} <small>${counts[code]}</small>`;
-      }
-    }
+    renderRoute(lang,preferred,candidates);
   }
   for (const entry of entries) {
     const r = (entry.dataset.region || '').toUpperCase();
@@ -37401,6 +37517,16 @@ const CAT_TO_TAG = Object.fromEntries(TAGS.map(tag => [tag,tag]));
 
 const view = directoryView(document.querySelector('nav'),'webApps.view.','category',{
   updateJump,
+  regionalRouteLabel: code => (purposeNames[code] || purposeNames.en)[1],
+  openRegionalRoute: () => {
+    activeTags.add('regional');
+    purposeFirst = true;
+    syncTagURL();
+    filter();
+    regionSubBar.scrollIntoView({block:'start'});
+    purposeField.select.focus({preventScroll:true});
+  },
+  regionalBrowse: () => activeTags.has('regional'),
   shouldExpandRegional: () => Boolean(query.value.trim() || activeRegion || activeTags.has('regional')),
   isSearching: () => Boolean(query.value.trim()),
   tagOrder: TAGS.filter(t => t !== 'regional' && t !== 'audience'),
@@ -37424,7 +37550,7 @@ const view = directoryView(document.querySelector('nav'),'webApps.view.','catego
     if (!tag) return;
     activeTags.clear();
     activeTags.add(tag);
-    activeRegion = '';
+    activeRegion = ''; activePurpose = ''; purposeFirst = false;
     if (typeof location !== 'undefined' && location.protocol !== 'file:') {
       const url = new URL(location.href);
       url.searchParams.delete('region');
@@ -37490,6 +37616,7 @@ view.setItems(entries.map((entry,i) => {
   }
   if (hideBeta && item.beta) return false;
   if (activeRegion && item.region !== activeRegion) return false;
+  if (activePurpose && !usesById.get(item.id)?.includes(activePurpose)) return false;
   if (activeAudience && !AUDIENCE_SETS[activeAudience]?.has(item.id)) return false;
   if (!deviceMatches(item.device)) return false;
   for (const t of activeTags) if (!item.tags.includes(t)) return false;
@@ -37513,6 +37640,7 @@ window.addEventListener('hashchange', () => {
   const nextAud = readInitialAudience();
   if (nextAud !== activeAudience) { activeAudience = nextAud; changed = true; }
   const nextTags = readInitialTags();
+  if (activeRegion || activePurpose) nextTags.add('regional');
   if (nextTags.size !== activeTags.size || [...nextTags].some(t => !activeTags.has(t))) {
     activeTags = nextTags;
     changed = true;

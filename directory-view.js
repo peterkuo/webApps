@@ -372,6 +372,14 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     }
     lastSearching = searching;
 
+    const scoped = options.regionalBrowse?.();
+    regionalToggle.disabled = Boolean(scoped);
+    const routeLink = regionalPanel.querySelector('.route-link');
+    if (routeLink) routeLink.hidden = Boolean(scoped);
+    if (scoped) {
+      regionalPicker.hidden = true;
+      return;
+    }
     let effective = availableRegions[0];
     if (availableRegions.length > 1) {
       if (regionalCountry === '*') effective = '*';
@@ -523,6 +531,14 @@ function directoryView(container, prefix, defaultMode, options = {}) {
     regionalPicker.id = 'regionalPicker';
     regionalPicker.className = 'regional-picker';
     regionalPicker.setAttribute('role', 'group');
+    if (options.openRegionalRoute) {
+      const link = document.createElement('button');
+      link.type = 'button';
+      link.className = 'route-link';
+      link.textContent = options.regionalRouteLabel(lang) + ' ↑';
+      link.onclick = options.openRegionalRoute;
+      regionalPanel.append(link);
+    }
     regionalPanel.append(regionalPicker);
     regionalToggle.onclick = () => {
       regionalExpanded = !regionalExpanded;
