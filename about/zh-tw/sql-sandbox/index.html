@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>SQL 練功房｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="內建電商與校園範例資料和50道挑戰題，打開就能動手練查詢。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="SQL 練功房, 免費網頁工具, 免安裝, 無廣告, 離線使用, 開源, TaiOne">
+  <title>SQL 練功房｜TaiOne</title>
+  <meta name="description" content="免安裝、零 WASM 的純前端離線 SQL 練習平台：內建電商與校園兩套真實感資料庫與 50 道漸進題（涵蓋 JOIN、子查詢、CTE 與 Window 視窗函數），自動批改並比較結果。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/sql-sandbox/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/sql-sandbox/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/sql-sandbox/">
@@ -14,112 +13,155 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/sql-sandbox/">
-  <meta property="og:title" content="SQL 練功房｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="內建電商與校園範例資料和50道挑戰題，打開就能動手練查詢。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="SQL 練功房｜TaiOne">
+  <meta property="og:description" content="免安裝、零 WASM 的純前端離線 SQL 練習平台：內建電商與校園兩套真實感資料庫與 50 道漸進題（涵蓋 JOIN、子查詢、CTE 與 Window 視窗函數），自動批改並比較結果。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/sql-sandbox.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SQL 練功房｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="內建電商與校園範例資料和50道挑戰題，打開就能動手練查詢。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="SQL 練功房｜TaiOne">
+  <meta name="twitter:description" content="免安裝、零 WASM 的純前端離線 SQL 練習平台：內建電商與校園兩套真實感資料庫與 50 道漸進題（涵蓋 JOIN、子查詢、CTE 與 Window 視窗函數），自動批改並比較結果。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/sql-sandbox.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SQL 練功房","url":"https://peterkuo.github.io/sql-sandbox/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"內建電商與校園範例資料和50道挑戰題，打開就能動手練查詢。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/sql-sandbox.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"SQL 練功房真的免費又可以離線用嗎？","acceptedAnswer":{"@type":"Answer","text":"完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。SQL 練功房 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"SQL 練功房","url":"https://peterkuo.github.io/sql-sandbox/","applicationCategory":"DeveloperApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"免安裝、零 WASM 的純前端離線 SQL 練習平台：內建電商與校園兩套真實感資料庫與 50 道漸進題（涵蓋 JOIN、子查詢、CTE 與 Window 視窗函數），自動批改並比較結果。","image":"https://peterkuo.github.io/webApps/about/cards/sql-sandbox.svg"}</script>
+  <meta name="editorial-guide" content="sql-sandbox">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1d242e;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1b5e57;--pale:#edf6f5;--line:#d1e3e0;--muted:#4e6461;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#2b3d3b;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+    .pills button{padding:4px 9px;border-radius:99px;border:1px solid var(--line);background:#fff;font-size:12px;font-weight:700}
+    .pills button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .sql-box{background:#162225;color:#d9f2ee;border-radius:9px;padding:12px;font:13px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#3c4f4d}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/sql-sandbox/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">五階段 50 題</a>
+    <a href="#how">純 JS 關聯引擎</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#details">離線與進度</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">PDF、文件與寫作 · Practice SQL queries right away with sample e-commerce and campus datasets plus 50 challenges. · MIT</p>
+        <div class="eyebrow">離線關聯式 SQL 沙盒　·　示範版本 v002</div>
         <h1>SQL 練功房</h1>
-        <p class="lead">內建電商與校園範例資料和50道挑戰題，打開就能動手練查詢。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/sql-sandbox/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/sql-sandbox/offline.html" download="sql-sandbox.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>不用裝 PostgreSQL 也不用付費開雲端環境。純 JavaScript 關聯式 SQL 引擎（免 WASM、單檔不到 260 KB）內建電商與校園兩套真實感資料庫與 <strong>50 道漸進關卡</strong>，從基礎 <code>SELECT</code> 一路練到 <code>CTE</code> 與 <code>Window</code> 視窗函數。</p>
+        <a class="cta" href="https://peterkuo.github.io/sql-sandbox/?lang=zh-TW">開啟 SQL 練功房 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>免帳號・50 道自動批改關卡・支援 CTE／Window／JOIN・可離線</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/sql-sandbox.svg" width="1200" height="630" alt="SQL 練功房 — 內建電商與校園範例資料和50道挑戰題，打開就能動手練查詢。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：為了簡單需求得下載肥大 App，打開還滿屏廣告與登入牆</p><p class="vs-new">TaiOne 解法：免安裝免註冊，打開瀏覽器一秒開始使用</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：沒有網路或換台裝置就打不開原本的線上工具</p><p class="vs-new">TaiOne 解法：支援加到主畫面與下載單一離線 HTML 檔，斷網也能永久用</p></div>
+      <div class="stage" aria-label="SQL 練功房五階段代表語法速覽">
+        <div class="pills" role="group" aria-label="關卡階段">
+          <button type="button" data-st="1" aria-pressed="false">1 篩選</button>
+          <button type="button" data-st="2" aria-pressed="false">2 聚合</button>
+          <button type="button" data-st="3" aria-pressed="false">3 JOIN</button>
+          <button type="button" data-st="4" aria-pressed="false">4 子查詢</button>
+          <button type="button" data-st="5" aria-pressed="true">5 視窗函數</button>
         </div>
+        <div class="sql-box" id="sqCode">WITH ranked AS (
+  SELECT dept_id, name, score,
+    DENSE_RANK() OVER (PARTITION BY dept_id ORDER BY score DESC) AS rk
+  FROM enrollments
+)
+SELECT * FROM ranked WHERE rk &lt;= 3;</div>
+        <output id="sqOut">第 41–50 題專攻 WITH CTE 與 ROW_NUMBER／RANK／DENSE_RANK／LAG／LEAD 視窗函數。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>內建電商與校園範例資料和50道挑戰題，打開就能動手練查詢。</p></div>
-          <div class="card"><h3>02</h3><p>完全免費、開源透明、零廣告、不蒐集個人資料</p></div>
-          <div class="card"><h3>03</h3><p>支援 18 種語言、跨手機／平板／電腦，並可自行下載離線 HTML</p></div>
-        </div>
+    <section id="how">
+      <h2>兩套高還原真實場景資料庫，寫錯表名還會溫馨提醒</h2>
+      <ol class="steps">
+        <li><strong>純 JS 關聯引擎，完整支援進階語法</strong><span>支援 3 值 NULL 邏輯、五種 <code>JOIN</code>、<code>GROUP BY / HAVING</code>、相關子查詢、集合運算（<code>UNION / INTERSECT / EXCEPT</code>）、<code>WITH</code> CTE、完整 <code>OVER (PARTITION BY ... ORDER BY ... ROWS/RANGE)</code> 視窗函數，以及隔離可重設的 <code>INSERT / UPDATE / DELETE / CREATE TABLE</code>。</span></li>
+        <li><strong>電商與校園兩套含真實陷阱的資料庫</strong><span>100% 合成無個資：「電商商店」含 NULL 折扣碼、推薦人自關聯、零訂單顧客；「校園紀錄」含未結算 NULL 成績與同分並列，專門鍛鍊實務容易踩坑的邊界條件。</span></li>
+        <li><strong>50 題自動批改＋預期輸出比對</strong><span>每題都在乾淨資料庫副本自動評分，提供預期輸出與我的結果切換比對、折疊提示、參考解答、一鍵排版與 CSV 複製。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>提供中英雙語題目與資料表結構檢視，表名或欄名拼錯時會直接提示最接近的名稱。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="SQL 練功房 v002 電腦畫面：SQL 編輯器、50 題進度與查詢結果表"></button>
+          <figcaption>電腦 · 題目、SQL 編輯器與即時結果比對</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="SQL 練功房 v002 手機直式畫面：隨手練習 SQL 查詢與看 Schema"></button>
+          <figcaption>手機 · 零安裝隨時練 SQL 面試題</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>日常隨手開啟即用的輕量工具</li>
-          <li>無網路或飛航模式下的離線使用</li>
-          <li>跨 iPhone、Android 與電腦免安裝即刻分享</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>進度備份與離線說明</h2>
+      <p class="note">所有解題進度與最近查詢僅留存於你的瀏覽器本機，並可於 <code>? → 進度備份（JSON）</code> 一鍵匯出還原；按 <code>Ctrl+S</code> 可下載不到 260 KB 的單檔離線 HTML，沒網路也能照跑全部 50 題。</p>
+      <a class="cta" href="https://peterkuo.github.io/sql-sandbox/?lang=zh-TW">開啟 SQL 練功房 ↗</a>
+      <a href="https://peterkuo.github.io/sql-sandbox/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>SQL 練功房真的免費又可以離線用嗎？</summary><p>完全免費、零廣告且開源。你可以直接加到手機主畫面，或點擊下載離線 HTML 單檔，沒網路也能照常使用。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。SQL 練功房 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/note-paper/"><strong>便條紙</strong><span>極簡手寫，還藏著橡皮擦。密技你來找找看！</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/scrolling-text/"><strong>跑馬燈</strong><span>多台手機拼接，讓你的訊息更長、更醒目！</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/sign-local/"><strong>本機簽名印章</strong><span>文件免列印直接手寫簽名，拍下印章就能變透明紅章蓋上去。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-forge/"><strong>本機 PDF 工作台</strong><span>合併、抽頁、旋轉、加頁碼與浮水印一次搞定，機密文件不外流。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="../flow-chart/">流程圖繪製器 ↗</a>
+        <a href="../graph-calc/">函數繪圖機 ↗</a>
+        <a href="../citation-forge/">文獻引用產生器 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/sql-sandbox">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../sql-sandbox/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/sql-sandbox">原始碼 · MIT ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const q=id=>document.getElementById(id);
+const st={
+  1:{c:'SELECT name, price\nFROM products\nWHERE price BETWEEN 300 AND 800\n  AND coupon_code IS NULL;',o:'第 01–10 題：基礎 SELECT、WHERE、NULL 判斷、LIKE 與 CASE WHEN。'},
+  2:{c:'SELECT category_id, COUNT(*) AS cnt, AVG(price) AS avg_p\nFROM products\nGROUP BY category_id\nHAVING COUNT(*) >= 3;',o:'第 11–20 題：GROUP BY、HAVING、COUNT(DISTINCT) 與 GROUP_CONCAT。'},
+  3:{c:'SELECT c.name, COUNT(o.id) AS orders\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nGROUP BY c.id;',o:'第 21–30 題：INNER／LEFT／RIGHT／FULL OUTER 與自關聯 JOIN。'},
+  4:{c:'SELECT name FROM products p\nWHERE NOT EXISTS (\n  SELECT 1 FROM order_items oi WHERE oi.product_id = p.id\n);',o:'第 31–40 題：相關子查詢、EXISTS、集合運算與隔離 DML 練習。'},
+  5:{c:'WITH ranked AS (\n  SELECT dept_id, name, score,\n    DENSE_RANK() OVER (PARTITION BY dept_id ORDER BY score DESC) AS rk\n  FROM enrollments\n)\nSELECT * FROM ranked WHERE rk <= 3;',o:'第 41–50 題專攻 WITH CTE 與 ROW_NUMBER／RANK／DENSE_RANK／LAG／LEAD 視窗函數。'}
+};
+document.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{
+  const v=st[b.dataset.st];
+  document.querySelectorAll('[data-st]').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));
+  q('sqCode').textContent=v.c; q('sqOut').textContent=v.o;
+});
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>
