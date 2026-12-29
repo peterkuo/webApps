@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"國際跳棋特級大師 · 每個落點都是下一跳的起點 | TaiOne","description":"棋譜只寫 46×21，沒告訴你飛王在哪裡轉彎。把棋盤上的三枚黑子當成路標，倒推看看。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/draughts-master/","image":["https://peterkuo.github.io/webApps/about/zh-tw/draughts-master/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/draughts-master/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"國際跳棋特級大師","url":"https://peterkuo.github.io/draughts-master/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/draughts-master/blob/562b2bf585043d4d1d1c91608301aecfdc2c7eeb/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/draughts-master/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>國際跳棋特級大師</h1><p class="lead">棋譜只寫 46×21，沒告訴你飛王在哪裡轉彎。把棋盤上的三枚黑子當成路標，倒推看看。</p><a class="cta" href="https://peterkuo.github.io/draughts-master/?lang=zh-TW">開啟國際跳棋特級大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="46 → 19 → 8 → 21，依序越過 32、13、17。黑子全數離盤，畫面判白勝。" width="1280" height="800" src="desktop.png" alt="國際跳棋特級大師 · 白王在 46，黑子分布在 32、13、17。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>走完 46×21，黑方還剩幾枚？</h2><p>白王在 46，黑子分布在 32、13、17。</p>
@@ -25,6 +25,19 @@
 <p id="result" aria-live="polite">46 → 19 → 8 → 21，依序越過 32、13、17。黑子全數離盤，畫面判白勝。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>每個落點都是下一跳的起點</h2><p>10×10 國際跳棋白先。普通兵斜向前走，前後都能吃。升王後沿空斜線長走，跳過敵子再選空格降落。必須吃最多子，清空或困住對手便贏。</p><p>這題的英文標題寫雙吃，實際回放是三吃。只看起點終點，會漏掉飛王在 19 和 8 改變方向。回到起點，一次只找下一個轉彎。</p></section>
+<section id="compare"><h2>把剛輸的一手留下來</h2>
+<p>覆盤時先別從第一手重看。賽後失誤回顧最多挑出三手，選一手回到出錯前，遮住建議，自己走一次。需要把這題帶給棋友時，FEN 留下單一盤面，PDN 則能把之前的走法一起帶走。</p>
+<h3 id="topic">今天想怎麼練？</h3><p class="small">選一項比較。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">日常對弈</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">挑戰引擎</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">覆盤分析</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>日常對弈</strong> 用第 1 至 5 級練飛王轉向。先猜下一個落點，走錯就退回上一手重試。</p>
+<p id="tip-1"><strong>挑戰引擎</strong> 選第 6 級，把你最有把握的一條路拿去對弈。若電腦走了別的分支，記下分岔點。</p>
+<p id="tip-2"><strong>覆盤分析</strong> 按「評估」後看畫面上的 Scan d 或 JS d。字母後的數字是搜尋深度，別把它讀成勝率。</p>
+</div>
+<p>想先把普通兵的前後跳吃練熟，試試<a href="../draughts/">國際跳棋 10×10</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「飛王戰術：長對角線雙吃絕殺」。先停在起始局面。</p><p>從起點看這題，先算再按「評估」。第 1 至 5 級用輕量引擎，第 6 級和評估用 Scan 3.1。分析需載入較多資料，速度視裝置而定。想練棄子提示可改玩妙手版。</p>
 <h3>自己練，或找人對弈</h3>

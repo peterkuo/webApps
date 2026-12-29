@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"昆蟲棋妙手大師 · 先數蜂后身邊的空位 | TaiOne","description":"蜂后旁只缺一格，地面入口卻擠不進去。把視線拉到蜂巢外圍，看看誰能越過整排棋子。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/hive-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/hive-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/hive-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"昆蟲棋妙手大師","url":"https://peterkuo.github.io/hive-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/hive-brilliant/blob/e4c8e201dac6701a15e606f4a2d0496e402a2c0b/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/hive-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>昆蟲棋妙手大師</h1><p class="lead">蜂后旁只缺一格，地面入口卻擠不進去。把視線拉到蜂巢外圍，看看誰能越過整排棋子。</p><a class="cta" href="https://peterkuo.github.io/hive-brilliant/?lang=zh-TW">開啟昆蟲棋妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="白蚱蜢跳進最後的缺口。黑后從 5/6 變成 6/6，白勝。包圍圈裡也有黑方自己的棋子。" width="1280" height="800" src="desktop.png" alt="昆蟲棋妙手大師 · 黑后周圍已佔五格。白方外圍有一隻蚱蜢。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>這一手要沿直線越過連續棋子，落在第一個空格。該用誰？</h2><p>黑后周圍已佔五格。白方外圍有一隻蚱蜢。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">白蚱蜢跳進最後的缺口。黑后從 5/6 變成 6/6，白勝。包圍圈裡也有黑方自己的棋子。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>先數蜂后身邊的空位</h2><p>沒有固定棋盤，六角棋子本身拼出蜂巢。輪流放子或移動，每種昆蟲走法不同。自己的蜂后入場後才能移動棋子，移動途中也不能把蜂巢拆成兩團。先圍滿對方蜂后的六邊就贏，同時被圍則和局。</p><p>和第一次玩的朋友各指一隻可以靠近蜂后的昆蟲。再試著把那隻棋子從原位拿掉，若整群因此斷開，即使終點再漂亮也不能走。</p></section>
+<section id="compare"><h2>搬走一隻，誰就能動了？</h2>
+<p>有些棋子像把兩半蜂巢別在一起的別針。把牠移開會斷巢，所以牠暫時走不了。若有別的棋子從側邊搭上，原來被釘住的那隻就可能重獲自由。再看一次蚱蜢的起點，試著指出是哪幾隻蟲維持了蜂巢相連。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">標準評估</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">!! 優先</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">!! 積極</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">!! 浪漫進攻</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>標準評估</strong> 先數雙方蜂后旁還有幾個空位，再找出真正能離開原位的棋子。</p>
+<p id="tip-1"><strong>!! 優先</strong> 看蚱蜢能否越過窄門。只要途中先遇到空格，就得在那裡落地。</p>
+<p id="tip-2"><strong>!! 積極</strong> 試一題甲蟲壓頂。爬上別隻棋子後，底下那隻暫時動不了，換你找下一個收口點。</p>
+<p id="tip-3"><strong>!! 浪漫進攻</strong> 想救出受困蜂后，換到 PLM 擴充題找球潮蟲移動鄰子的機會。先確認搬走後不會斷巢，基本版沒有這招。</p>
+</div>
+<p>想先把每隻昆蟲的走法練熟，試試<a href="../hive/">昆蟲棋</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「詰題：蚱蜢飛躍盲點絕殺」。先停在起始局面。</p><p>從這題起點走一步，對照蜂后旁的數字。魔術師會找凌空突襲和甲蟲壓制。這局是基本版，首手禁后，別把擴充昆蟲的能力算進來。</p>
 <h3>自己練，或找人對弈</h3>

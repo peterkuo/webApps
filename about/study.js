@@ -35,6 +35,20 @@
   };
   one('#answers').hidden = false;
   result.hidden = true;
+  const choices = one('.choices');
+  if (choices) {
+    const topics = [...choices.querySelectorAll('button')];
+    const select = current => {
+      for (const topic of topics) {
+        const selected = topic === current;
+        topic.setAttribute('aria-pressed', String(selected));
+        document.getElementById(topic.getAttribute('aria-controls')).hidden = !selected;
+      }
+    };
+    for (const topic of topics) topic.onclick = () => select(topic);
+    select(topics[0]);
+    choices.hidden = false;
+  }
   const dialog = one('dialog');
   const image = dialog.querySelector('img');
   if (dialog.showModal) {

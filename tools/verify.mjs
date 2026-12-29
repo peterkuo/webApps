@@ -709,6 +709,9 @@ test('bilingual board studies keep distinct before/after frames and one answer p
       assert.deepEqual([...options].sort(), ['no', 'yes'], folder);
       assert.match(html, /src="(?:\.\.\/){1,2}study\.js"/);
       assert.ok(html.includes('id="reset"') && html.includes('id="result"'), folder);
+      const topics = [...html.matchAll(/aria-controls="(tip-\d+)"/g)].map(match => match[1]);
+      assert.equal(new Set(topics).size, slug.endsWith('-brilliant') ? 4 : 3, folder);
+      for (const id of topics) assert.ok(html.includes('<p id="' + id + '"><strong>'), folder + id);
       for (const [first, last] of [['desktop', 'after'], ['mobile', 'mobile-after']]) {
         const frames = [first, last].map(name => readFileSync(folder + name + '.png'));
         assert.equal(frames[1].toString('ascii', 1, 4), 'PNG');

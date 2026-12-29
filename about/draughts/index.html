@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"en","headline":"International Draughts · From 32 dark squares to 50 | TaiOne","description":"Coming from American checkers? You may be about to leave a capture on the board. An ordinary man can jump backwards here, even before it becomes a king.","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/draughts/","image":["https://peterkuo.github.io/webApps/about/draughts/desktop.png","https://peterkuo.github.io/webApps/about/draughts/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"International Draughts","url":"https://peterkuo.github.io/draughts/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/draughts/blob/add396109f73a1eda2f08b1c084e617bc829459b/LICENSE"}}</script>
 <link rel="stylesheet" href="../study.css"><script defer src="../study.js"></script><script defer src="../route.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · Board games</a><a href="https://peterkuo.github.io/webApps/?lang=en">All apps</a><a hreflang="zh-TW" lang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/draughts/">繁體中文</a></header>
-<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
+<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
 <section id="try"><h1>International Draughts</h1><p class="lead">Coming from American checkers? You may be about to leave a capture on the board. An ordinary man can jump backwards here, even before it becomes a king.</p><a class="cta" href="https://peterkuo.github.io/draughts/?lang=en">Play International Draughts ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="40 → 29 → 38 takes 34 on the way out and 33 on the way back. White still has a man. Black is down to one piece." width="1280" height="800" src="desktop.png" alt="International Draughts · White can jump from 40 over 34 to 29."></a><figcaption>Desktop study. Select the image to enlarge it. This example replays one recorded line.</figcaption></figure>
 <div><span id="phase">Before</span><h2>On 29, can this uncrowned man turn back over 33?</h2><p>White can jump from 40 over 34 to 29.</p>
@@ -25,6 +25,19 @@
 <p id="result" aria-live="polite">40 → 29 → 38 takes 34 on the way out and 33 on the way back. White still has a man. Black is down to one piece.</p>
 <div class="row"><button id="flip" hidden data-back="Before" data-next="After">Before</button><button id="reset" hidden>Try again</button></div></div></div></section>
 <section id="rules"><h2>From 32 dark squares to 50</h2><p>Each side starts with 20 men on the dark squares of a 10×10 board. White starts. Step one diagonal square forward or make a compulsory capture, taking the greatest number available. End on the far rank for a flying king. Win by leaving no opposing piece able to move.</p><p>Pass the device to a friend and call out the missing landing. The compact score 40×38 skips 29. You’re changing diagonals, even though the start and finish are on the same row.</p></section>
+<section id="compare"><h2>What changes when you move to 10×10?</h2>
+<p>Suppose a jump to the left takes one man and a jump to the right takes three. In American checkers both are legal. In international draughts only the right-hand route is available. That explains why an obvious jump can be missing from the highlights.</p>
+<h3 id="topic">Compare the two rule sets</h3><p class="small">Select a topic to compare.</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">Starting setup</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">Captures</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">Crowning</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>Starting setup</strong> American checkers starts with 12 men per side on 32 dark squares, Black first. International draughts uses 20 each on 50 dark squares, White first.</p>
+<p id="tip-1"><strong>Captures</strong> An American man jumps forward and a king jumps an adjacent piece. An international man can jump backwards and a flying king can approach from a distance.</p>
+<p id="tip-2"><strong>Crowning</strong> An American man stops to crown when it jumps onto the back row. In international play it must finish the capture there to become a king.</p>
+</div>
+<p>For forward-only captures by uncrowned men, try <a href="../checkers/">Checkers</a>.</p></section>
 <section id="study"><h2>Find the position in the app</h2>
 <p>Open the study library and choose “Backward Capture Trap (FMJD Specialty)”. Pause after move 2.</p><p>Advance two moves, then take over. This edition keeps all six computer levels in JavaScript for quick practice. Move to Grandmaster if you want Scan analysis.</p>
 <h3>Solo practice or a game with a friend</h3>

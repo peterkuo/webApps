@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"六貫棋妙手大師 · 橋還沒補，就已經有用 | TaiOne","description":"兩枚紅子看似斷了線，卻有兩個地方可以接通。藍方剛搶了其中之一，現在換你補橋。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/hex-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/hex-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/hex-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"六貫棋妙手大師","url":"https://peterkuo.github.io/hex-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v002","license":"https://github.com/peterkuo/hex-brilliant/blob/a79f652a77fff841dc7d3fe95f71001dc52f7766/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/hex-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>六貫棋妙手大師</h1><p class="lead">兩枚紅子看似斷了線，卻有兩個地方可以接通。藍方剛搶了其中之一，現在換你補橋。</p><a class="cta" href="https://peterkuo.github.io/hex-brilliant/?lang=zh-TW">開啟六貫棋妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="紅補 g4，f4、g4、g5 三格連成一段。藍堵了 f5，卻沒切斷這座橋。" width="1280" height="800" src="desktop.png" alt="六貫棋妙手大師 · 藍剛下 f5。紅 f4 和 g5 還沒相鄰。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>紅哪一手能同時碰到 f4 與 g5？</h2><p>藍剛下 f5。紅 f4 和 g5 還沒相鄰。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">紅補 g4，f4、g4、g5 三格連成一段。藍堵了 f5，卻沒切斷這座橋。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>橋還沒補，就已經有用</h2><p>兩人在菱形棋盤輪流佔一個六角格，棋子放下就不移動。這題是 11×11，紅連上下，藍連左右。沿共用邊相接，先把自己的兩邊接通就贏。</p><p>兩子之間有兩個共用空格，就像一座有兩個橋墩的橋。對手一次只能搶一格。還沒被碰時可先往遠處發展，但若已有一格被占，就要重算。</p></section>
+<section id="compare"><h2>把目光從缺口移到邊線</h2>
+<p>橋接練熟後，換到邊線看看。若你每往前一步，對手都在旁邊堵一格，兩串棋會像梯子一路延伸。這時遠處一枚早就放好的棋子，可能剛好讓你轉向接邊。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">標準評估</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">偏好妙手</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">主動鋪局</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">浪漫冒險</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>標準評估</strong> 先用 7×7 小盤，從兩條目標邊各往中央數，找出還缺的連接。</p>
+<p id="tip-1"><strong>偏好妙手</strong> 開啟虛影連線，先找兩個共用空格，再假想藍方占掉其中一個。</p>
+<p id="tip-2"><strong>主動鋪局</strong> 換到 9×9，讓一位棋友沿邊封堵。試著在幾格之外先放一枚接應子。</p>
+<p id="tip-3"><strong>浪漫冒險</strong> 回到 11×11，在遠處搭橋之前先查近處。若舊橋只剩一個連接點，對手可能搶先切斷。</p>
+</div>
+<p>想用同一盤練整條邊線的布局，試試<a href="../hex-master/">六貫棋大師</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「虛擬橋接（2-Bridge）與防截斷 (11×11)」。停在第 6 手。</p><p>在第 6 手停住，切到第 7 手看補橋。魔術師會找橋接和切斷機會，第 6 級與評估會用 HexHex 模型。局部接上了，離全盤兩邊相通還有距離。</p>
 <h3>自己練，或找人對弈</h3>

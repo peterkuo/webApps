@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"黑白棋妙手大師 · 角落為什麼珍貴？ | TaiOne","description":"大家都說別送角。只剩八個空格時，黑棋偏偏先下角的隔壁。把白棋的回應也算進來，才看得出這步的用意。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/othello-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/othello-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/othello-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"黑白棋妙手大師","url":"https://peterkuo.github.io/othello-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v002","license":"https://github.com/peterkuo/othello-brilliant/blob/31254ea1824071175d1cdd9c3d0bf08c02350fe7/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/othello-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>黑白棋妙手大師</h1><p class="lead">大家都說別送角。只剩八個空格時，黑棋偏偏先下角的隔壁。把白棋的回應也算進來，才看得出這步的用意。</p><a class="cta" href="https://peterkuo.github.io/othello-brilliant/?lang=zh-TW">開啟黑白棋妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="棋譜走 b1 → b2 → a1，黑棋搶到角，暫時以 39 比 20 領先。盤上還留五個空格。" width="1280" height="800" src="desktop.png" alt="黑白棋妙手大師 · 黑 30、白 26，左上 a1 尚空。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>黑 b1、白 b2 之後，黑要下哪裡才能拿到左上角？</h2><p>黑 30、白 26，左上 a1 尚空。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">棋譜走 b1 → b2 → a1，黑棋搶到角，暫時以 39 比 20 領先。盤上還留五個空格。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>角落為什麼珍貴？</h2><p>8×8 棋盤中央先放四子。黑先，落子要沿橫、直或斜線夾住連續的對方棋子，夾到的全部翻面。無合法步就跳過，雙方都不能走時，盤面子多的一方贏。</p><p>角的外側沒有位置可以夾，所以拿下後不會再翻面。和朋友覆盤時，先遮住比數，各自數數對方下一手還能下幾個地方，再討論要不要貪這一排。</p></section>
+<section id="compare"><h2>角旁邊的兩格，危險在哪裡？</h2>
+<p>以 a1 為例，b2 是斜對角的 X 位，b1 是貼著角的邊格。兩格都可能送角，理由卻不同。看這段回放時，先沿邊看 b1，再從 a1 往右下沿斜線讀過 b2。能不能翻面，得看另一端是誰的子。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">只看最佳手</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">偏好妙手</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">主動鋪陳</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">冒險奇襲</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>只看最佳手</strong> 剩八個空格時先列合法著，試著估算走完後對手還剩幾種選擇。</p>
+<p id="tip-1"><strong>偏好妙手</strong> 先不翻最多子，找一手能在邊上楔進去、替下一手取得角落的棋。</p>
+<p id="tip-2"><strong>主動鋪陳</strong> 用虛影逐手讀。若對方無合法步而必須跳過，你會接著拿哪一格？</p>
+<p id="tip-3"><strong>冒險奇襲</strong> 故意踩 X 位前，先讓對手試拿角。只有算清楚後面能拿回什麼，才值得冒這個險。</p>
+</div>
+<p>想把焦點放在殘局子數和應手，試試<a href="../othello-master/">黑白棋大師</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「!! 殘局 #1：左上角楔入精算（+24）」。先停在起始局面。</p><p>從殘局開頭連按三次「下一步」。用陪練找搶角機會，再用 Egaroucid 評估其他應手。這是棋譜選的一條路，白方換一手就要重算。</p>
 <h3>自己練，或找人對弈</h3>

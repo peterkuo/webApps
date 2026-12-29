@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"en","headline":"Othello Brilliant · Why a corner stays yours | TaiOne","description":"“Stay away from the square beside a corner” is handy advice until there are eight empty squares left. Read one reply further before you reject b1.","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/othello-brilliant/","image":["https://peterkuo.github.io/webApps/about/othello-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/othello-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"Othello Brilliant","url":"https://peterkuo.github.io/othello-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v002","license":"https://github.com/peterkuo/othello-brilliant/blob/31254ea1824071175d1cdd9c3d0bf08c02350fe7/LICENSE"}}</script>
 <link rel="stylesheet" href="../study.css"><script defer src="../study.js"></script><script defer src="../route.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · Board games</a><a href="https://peterkuo.github.io/webApps/?lang=en">All apps</a><a hreflang="zh-TW" lang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/othello-brilliant/">繁體中文</a></header>
-<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
+<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
 <section id="try"><h1>Othello Brilliant</h1><p class="lead">“Stay away from the square beside a corner” is handy advice until there are eight empty squares left. Read one reply further before you reject b1.</p><a class="cta" href="https://peterkuo.github.io/othello-brilliant/?lang=en">Play Othello Brilliant ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="The line b1 → b2 → a1 gives Black the corner and a 39–20 lead. Five squares remain empty. The final count can still change." width="1280" height="800" src="desktop.png" alt="Othello Brilliant · Black leads 30–26. The top-left corner at a1 is empty."></a><figcaption>Desktop study. Select the image to enlarge it. This example replays one recorded line.</figcaption></figure>
 <div><span id="phase">Before</span><h2>After Black b1 and White b2, which move anchors the top-left corner?</h2><p>Black leads 30–26. The top-left corner at a1 is empty.</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">The line b1 → b2 → a1 gives Black the corner and a 39–20 lead. Five squares remain empty. The final count can still change.</p>
 <div class="row"><button id="flip" hidden data-back="Before" data-next="After">Before</button><button id="reset" hidden>Try again</button></div></div></div></section>
 <section id="rules"><h2>Why a corner stays yours</h2><p>Start with four discs at the centre of an 8×8 board. Black moves first. Bracket at least one opposing disc in a straight line and flip every line you close. Pass if you have no move. When neither side can play, count discs. More wins.</p><p>There’s nowhere beyond a corner to complete a bracket. Once taken, it stays yours. Cover the score during a review with a friend. Count the replies a move leaves before counting how many discs it flips.</p></section>
+<section id="compare"><h2>Two ways to get too close to a corner</h2>
+<p>Around a1, b2 is the diagonal X-square and b1 sits on the edge. Either can give away a corner. For this wedge, look along the edge first, then trace the diagonal through b2. A line only flips when there’s a friendly disc at the other end.</p>
+<h3 id="topic">What would you look for in each mode?</h3><p class="small">Pick an evaluation setting for a practice idea. The app calculates actual moves from your position.</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">Best only</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">Prefer brilliant</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">Active setup</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">Romantic venture</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>Best only</strong> With eight vacancies, list the legal moves. Estimate how many replies each would leave.</p>
+<p id="tip-1"><strong>Prefer brilliant</strong> Look for a wedge along the edge that buys access to the corner, even if another move flips more discs.</p>
+<p id="tip-2"><strong>Active setup</strong> Read the preview a move at a time. If your opponent has to pass, which square would you take next?</p>
+<p id="tip-3"><strong>Romantic venture</strong> Before risking an X-square, let your opponent claim the corner in your analysis. What can you get back for it?</p>
+</div>
+<p>To study endgame counts and replies, try <a href="../othello-master/">Othello Master</a>.</p></section>
 <section id="study"><h2>Find the position in the app</h2>
 <p>Open the study library and choose “!! Endgame #1: Top-Left Wedge (+24)”. Stay at the starting position.</p><p>Advance three times from the endgame start. Try Sparring for corner opportunities and Egaroucid analysis to examine alternatives. This line depends on White’s reply.</p>
 <h3>Solo practice or a game with a friend</h3>

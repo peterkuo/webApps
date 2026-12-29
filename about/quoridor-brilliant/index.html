@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"en","headline":"Quoridor Brilliant · What makes the diagonal legal? | TaiOne","description":"Your opponent is one step ahead with a wall directly behind them. Before spending a wall of your own, look for a sideways landing.","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/quoridor-brilliant/","image":["https://peterkuo.github.io/webApps/about/quoridor-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/quoridor-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"Quoridor Brilliant","url":"https://peterkuo.github.io/quoridor-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/quoridor-brilliant/blob/c845a189a6575fd9d2591643da6b99b9464f20ff/LICENSE"}}</script>
 <link rel="stylesheet" href="../study.css"><script defer src="../study.js"></script><script defer src="../route.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · Board games</a><a href="https://peterkuo.github.io/webApps/?lang=en">All apps</a><a hreflang="zh-TW" lang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/quoridor-brilliant/">繁體中文</a></header>
-<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
+<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
 <section id="try"><h1>Quoridor Brilliant</h1><p class="lead">Your opponent is one step ahead with a wall directly behind them. Before spending a wall of your own, look for a sideways landing.</p><a class="cta" href="https://peterkuo.github.io/quoridor-brilliant/?lang=en">Play Quoridor Brilliant ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="First jumps from e6 to f7 with both walls still in reserve. On the next two turns First follows the f-file to f8 and f9." width="1280" height="800" src="desktop.png" alt="Quoridor Brilliant · First is on e6 and Second on e7. A wall cuts off the straight jump to e8."></a><figcaption>Desktop study. Select the image to enlarge it. This example replays one recorded line.</figcaption></figure>
 <div><span id="phase">Before</span><h2>Which landing gets First around the other pawn?</h2><p>First is on e6 and Second on e7. A wall cuts off the straight jump to e8.</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">First jumps from e6 to f7 with both walls still in reserve. On the next two turns First follows the f-file to f8 and f9.</p>
 <div class="row"><button id="flip" hidden data-back="Before" data-next="After">Before</button><button id="reset" hidden>Try again</button></div></div></div></section>
 <section id="rules"><h2>What makes the diagonal legal?</h2><p>Race across a 9×9 board to any square on the opposite edge. Spend each turn on a move or a wall. Normally you step one square horizontally or vertically. Every wall must leave both players a route to the goal.</p><p>Meet face to face without a wall between you and you can usually jump straight over. A wall behind the other pawn opens the possibility of a side landing. Check that side for a second wall before committing.</p></section>
+<section id="compare"><h2>How many steps is your last wall worth?</h2>
+<p>Picture a bottleneck two turns ahead. A wall in front of the other pawn might cost it a single step. A wall farther down the lane, followed by a second one at the exit, can force a long detour. Keep at least one legal route open for each player.</p>
+<h3 id="topic">What would you look for in each mode?</h3><p class="small">Pick an evaluation setting for a practice idea. The app calculates actual moves from your position.</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">Standard</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">Prefer brilliant</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">Active setup</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">Romantic risk</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>Standard</strong> Count the moves to each goal before placing anything. A turn spent building is a turn you aren’t advancing.</p>
+<p id="tip-1"><strong>Prefer brilliant</strong> Check close-range jumps. Blocking a straight jump can give the other pawn a useful diagonal shortcut.</p>
+<p id="tip-2"><strong>Active setup</strong> Follow the wall preview in order. Try the distant wall first, then the nearer one. Recount both shortest routes.</p>
+<p id="tip-3"><strong>Romantic risk</strong> With one wall left, ask a friend to escape around the opposite side. If that route is shorter, you may want to keep the wall.</p>
+</div>
+<p>To practise racing with as few walls as possible, try <a href="../quoridor/">Quoridor</a>.</p></section>
 <section id="study"><h2>Find the position in the app</h2>
 <p>Open the study library and choose “Diagonal Jump Breakthrough”. Stay at the starting position.</p><p>Predict the opening jump, then play from here. Give a friend the last two walls and see how far they can send you around. Magician favours surprising blocks. Compare the paths left to each player.</p>
 <h3>Solo practice or a game with a friend</h3>

@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"en","headline":"Hive Brilliant · Count exits before choosing an insect | TaiOne","description":"One space beside the queen is still open. The ground entrance is too tight to slide through. Look along the line of insects leading into the pocket.","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/hive-brilliant/","image":["https://peterkuo.github.io/webApps/about/hive-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/hive-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"Hive Brilliant","url":"https://peterkuo.github.io/hive-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/hive-brilliant/blob/e4c8e201dac6701a15e606f4a2d0496e402a2c0b/LICENSE"}}</script>
 <link rel="stylesheet" href="../study.css"><script defer src="../study.js"></script><script defer src="../route.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · Board games</a><a href="https://peterkuo.github.io/webApps/?lang=en">All apps</a><a hreflang="zh-TW" lang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/hive-brilliant/">繁體中文</a></header>
-<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
+<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
 <section id="try"><h1>Hive Brilliant</h1><p class="lead">One space beside the queen is still open. The ground entrance is too tight to slide through. Look along the line of insects leading into the pocket.</p><a class="cta" href="https://peterkuo.github.io/hive-brilliant/?lang=en">Play Hive Brilliant ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="The white grasshopper fills the pocket. Black’s queen goes from 5/6 to 6/6 and White wins. Some of the surrounding pieces belong to Black." width="1280" height="800" src="desktop.png" alt="Hive Brilliant · Five of the six spaces around Black’s queen are occupied. A white grasshopper waits outside."></a><figcaption>Desktop study. Select the image to enlarge it. This example replays one recorded line.</figcaption></figure>
 <div><span id="phase">Before</span><h2>Which insect can leap a solid line and land in the first gap?</h2><p>Five of the six spaces around Black’s queen are occupied. A white grasshopper waits outside.</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">The white grasshopper fills the pocket. Black’s queen goes from 5/6 to 6/6 and White wins. Some of the surrounding pieces belong to Black.</p>
 <div class="row"><button id="flip" hidden data-back="Before" data-next="After">Before</button><button id="reset" hidden>Try again</button></div></div></div></section>
 <section id="rules"><h2>Count exits before choosing an insect</h2><p>The tiles form the board. Add an insect or move one according to its ability. Your queen must be in play before you move pieces, and the hive must stay connected throughout. Surround the opposing queen on all six sides to win. Surround both together and it’s a draw.</p><p>Playing with a newcomer? Each point to a potential attacker. Imagine lifting it. If that splits the hive, the move fails before the destination even matters.</p></section>
+<section id="compare"><h2>Lift one insect and watch the rest</h2>
+<p>One insect may be the only link between two groups. It’s pinned until another route joins them. Add a neighbour at the side and a piece that looked trapped can become mobile. Trace the links that remain when the grasshopper takes off.</p>
+<h3 id="topic">What would you look for in each mode?</h3><p class="small">Pick an evaluation setting for a practice idea. The app calculates actual moves from your position.</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">Standard</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">!! Prefer</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">!! Active</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">!! Romantic</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>Standard</strong> Count spaces around both queens, then check which attackers are actually free to move.</p>
+<p id="tip-1"><strong>!! Prefer</strong> Trace a grasshopper jump across a tight gate. The first empty space ends the jump.</p>
+<p id="tip-2"><strong>!! Active</strong> Try a beetle climb. The insect underneath can’t move while covered. Where could you close the ring next?</p>
+<p id="tip-3"><strong>!! Romantic</strong> In a PLM expansion study, look for a pillbug that can relocate a neighbour and rescue the queen. Check hive continuity first. This option isn’t in the base set.</p>
+</div>
+<p>To get comfortable moving each insect, try <a href="../hive/">Hive</a>.</p></section>
 <section id="study"><h2>Find the position in the app</h2>
 <p>Open the study library and choose “Puzzle: Grasshopper Pocket Strike”. Stay at the starting position.</p><p>Advance once and watch the count beside the queen. Magician looks for jumps and beetle pins. This is a base-set study with no queen on the first turn. Expansion powers are out of play.</p>
 <h3>Solo practice or a game with a friend</h3>

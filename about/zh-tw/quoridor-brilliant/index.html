@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"步步為營妙手大師 · 一道牆改變了跳法 | TaiOne","description":"對方站在正前方，背後又擋著一堵牆。這時先別急著繞遠路，看看對手旁邊有沒有能落腳的格子。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/quoridor-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/quoridor-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/quoridor-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"步步為營妙手大師","url":"https://peterkuo.github.io/quoridor-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/quoridor-brilliant/blob/c845a189a6575fd9d2591643da6b99b9464f20ff/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/quoridor-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>步步為營妙手大師</h1><p class="lead">對方站在正前方，背後又擋著一堵牆。這時先別急著繞遠路，看看對手旁邊有沒有能落腳的格子。</p><a class="cta" href="https://peterkuo.github.io/quoridor-brilliant/?lang=zh-TW">開啟步步為營妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="先手從 e6 斜跳到 f7，兩面牆都留著。接下來棋譜沿 f8、f9 抵達終點排。" width="1280" height="800" src="desktop.png" alt="步步為營妙手大師 · 先手在 e6，後手在 e7。橫牆擋住了直跳到 e8 的路。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>先手要繞過對方，棋譜選了哪個落點？</h2><p>先手在 e6，後手在 e7。橫牆擋住了直跳到 e8 的路。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">先手從 e6 斜跳到 f7，兩面牆都留著。接下來棋譜沿 f8、f9 抵達終點排。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>一道牆改變了跳法</h2><p>9×9 棋盤，先抵達對面底排的玩家贏。每回合移動一枚棋子或擺一面牆。平常只走上下左右一格，放牆後雙方都得保有通往終點的路。</p><p>迎面相鄰而中間沒牆，通常能直跳過對手。若背後有牆擋住，就看對手兩側哪裡能通。想斜走時先檢查這兩個條件，空格近不代表走得到。</p></section>
+<section id="compare"><h2>最後一面牆，值得現在用嗎？</h2>
+<p>想像對手再走兩步就會經過一個窄口。現在把牆橫在他面前，他也許只繞一格。在遠處先放一面牆，等他靠近再補第二面，卻可能逼他沿原路折返。每次放牆前，記得兩邊都要留得出路。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">標準評估</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">偏好妙手</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">主動鋪局</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">浪漫冒險</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>標準評估</strong> 先算不放牆時你和對手各要走幾步。花一回合築牆，也等於自己少前進一步。</p>
+<p id="tip-1"><strong>偏好妙手</strong> 檢查貼身的跳法。擋住直跳的牆有時反而讓對手斜跳，抄到更近的路。</p>
+<p id="tip-2"><strong>主動鋪局</strong> 沿著評估裡的虛影牆先後試走。先放遠牆，再補近牆，看看兩邊的最短路徑各多了幾格。</p>
+<p id="tip-3"><strong>浪漫冒險</strong> 只剩一面牆時，請棋友試著從另一側逃走。若那條路更短，守住最後一面牆也許更好。</p>
+</div>
+<p>想先專心練習用最少的牆跑到底線，試試<a href="../quoridor/">步步為營</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「殘局斜跳穿牆術」。先停在起始局面。</p><p>從起點試猜第一手，再從此處接手，讓朋友試著用最後兩牆改道。魔術師偏好出其不意的封路，評估時別只數眼前的直線距離。</p>
 <h3>自己練，或找人對弈</h3>

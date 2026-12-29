@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"en","headline":"Gomoku Brilliant · Where the two threats cross | TaiOne","description":"Your opponent has three in a row with both ends open. You can block either end. Which block gives your opponent something more urgent to worry about?","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/gomoku-brilliant/","image":["https://peterkuo.github.io/webApps/about/gomoku-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/gomoku-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"Gomoku Brilliant","url":"https://peterkuo.github.io/gomoku-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v002","license":"https://github.com/peterkuo/gomoku-brilliant/blob/7173747af4e6953b569477d92ea28e7a72aa54d0/LICENSE"}}</script>
 <link rel="stylesheet" href="../study.css"><script defer src="../study.js"></script><script defer src="../route.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · Board games</a><a href="https://peterkuo.github.io/webApps/?lang=en">All apps</a><a hreflang="zh-TW" lang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/gomoku-brilliant/">繁體中文</a></header>
-<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
+<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
 <section id="try"><h1>Gomoku Brilliant</h1><p class="lead">Your opponent has three in a row with both ends open. You can block either end. Which block gives your opponent something more urgent to worry about?</p><a class="cta" href="https://peterkuo.github.io/gomoku-brilliant/?lang=en">Play Gomoku Brilliant ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="J8 closes Black’s right end and joins White’s J9, J10 and J11. In the study Black replies at J12. Now White is asking the questions." width="1280" height="800" src="desktop.png" alt="Gomoku Brilliant · Seven moves in, Black has G8 through I8. White holds J9 through J11."></a><figcaption>Desktop study. Select the image to enlarge it. This example replays one recorded line.</figcaption></figure>
 <div><span id="phase">Before</span><h2>Block Black and make four white stones in one move. Where?</h2><p>Seven moves in, Black has G8 through I8. White holds J9 through J11.</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">J8 closes Black’s right end and joins White’s J9, J10 and J11. In the study Black replies at J12. Now White is asking the questions.</p>
 <div class="row"><button id="flip" hidden data-back="Before" data-next="After">Before</button><button id="reset" hidden>Try again</button></div></div></div></section>
 <section id="rules"><h2>Where the two threats cross</h2><p>Black opens on a 15×15 grid. Take turns placing stones on intersections to connect five horizontally, vertically or diagonally. This study uses Renju. Black has restrictions on double threes, double fours and overlines, runs longer than five. Check the rules before switching from freestyle.</p><p>For a quick club drill, have one player point to both blocks and the other trace White’s column. The difference between the two blocks is easiest to see when you stop looking along Black’s row.</p></section>
+<section id="compare"><h2>Make your opponent answer the block</h2>
+<p>A counter-four makes a threat while stopping one. In Renju, White has another resource. A defence that would be a forbidden move for Black can leave a perfectly empty intersection unavailable. Check the rule setting before planning around it.</p>
+<h3 id="topic">What would you look for in each mode?</h3><p class="small">Pick an evaluation setting for a practice idea. The app calculates actual moves from your position.</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">Best only</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">Prefer brilliant</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">Active setup</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">Romantic venture</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>Best only</strong> In freestyle, find a row of three with two open ends. Compare closing the left end with closing the right.</p>
+<p id="tip-1"><strong>Prefer brilliant</strong> Compare F8 and J8. Which block obliges your opponent to spend a turn defending?</p>
+<p id="tip-2"><strong>Active setup</strong> Set up a sequence of forcing fours. Name the required reply each time before looking for the next attack.</p>
+<p id="tip-3"><strong>Romantic venture</strong> Try setting up a threat away from the action. Play out the quickest reply first. A clever plan is too slow if the other player can already make five.</p>
+</div>
+<p>To practise threes and fours in a regular game, try <a href="../gomoku/">Gomoku</a>.</p></section>
 <section id="study"><h2>Find the position in the app</h2>
 <p>Open the study library and choose “!! Defensive Block with Counter-Four”. Pause after move 7.</p><p>Stop after move seven and predict White’s reply. Magician looks for tactical flourishes. Sparring leaves chances for you to spot. Rapfi powers level 6 and deeper analysis, so allow time for the engine to load.</p>
 <h3>Solo practice or a game with a friend</h3>

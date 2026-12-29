@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"點格棋妙手大師 · 想留住這一筆嗎？ | TaiOne","description":"只差一條線就追平，畫完還能再拿一筆。拿紙跟朋友玩的點格棋，最後幾條邊常比前面十幾條都重要。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/dots-and-boxes-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/dots-and-boxes-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/dots-and-boxes-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"點格棋妙手大師","url":"https://peterkuo.github.io/dots-and-boxes-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v002","license":"https://github.com/peterkuo/dots-and-boxes-brilliant/blob/b407409c4846fc828e4d1b26ad2dd4a2e2aeafb4/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/dots-and-boxes-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>點格棋妙手大師</h1><p class="lead">只差一條線就追平，畫完還能再拿一筆。拿紙跟朋友玩的點格棋，最後幾條邊常比前面十幾條都重要。</p><a class="cta" href="https://peterkuo.github.io/dots-and-boxes-brilliant/?lang=zh-TW">開啟點格棋妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="B1–B2 圍起左上格。比分變成 1 比 1，畫面仍寫「先手」，因為這一筆得分了。" width="1280" height="913" src="desktop.png" alt="點格棋妙手大師 · 第 17 筆後，後手以 1 比 0 領先，左上格還差右邊。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>輪到先手，哪一筆能追平並繼續畫？</h2><p>第 17 筆後，後手以 1 比 0 領先，左上格還差右邊。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">B1–B2 圍起左上格。比分變成 1 比 1，畫面仍寫「先手」，因為這一筆得分了。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>想留住這一筆嗎？</h2><p>兩人輪流連起相鄰的兩個點，只能畫水平或垂直線。正統玩法中，補上第四邊就拿下那一格並再畫一筆。所有格子圍完，格數多的贏。這題採得分續走。</p><p>找一串只差兩邊的格子。有人打開第一格，就可能讓對手一路收走。若盤上還有更長的鏈，有時刻意留兩格，反而能讓對手不得不先開下一串。</p></section>
+<section id="compare"><h2>一條鏈留兩格，繞成環呢？</h2>
+<p>把兩排空格想成兩串葡萄。吃光眼前這串的人還得再畫一筆，可能把下一整串都交出去。試試在長鏈末端改畫另一條邊，把最後兩格一起讓掉。對手收下後得先動下一串，這招叫雙重讓步。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">標準評估</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">!! 優先</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">!! 積極</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">!! 浪漫棄格</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>標準評估</strong> 先數還有幾筆不會替對手補出第三邊。最後一筆安全線由誰畫？</p>
+<p id="tip-1"><strong>!! 優先</strong> 找一條同時是兩格最後一邊的線。畫一筆可以得兩分，手裡還留著下一筆。</p>
+<p id="tip-2"><strong>!! 積極</strong> 長鏈剩兩格時，分別算出收光與讓兩格的總分，把下一串也算進去。</p>
+<p id="tip-3"><strong>!! 浪漫棄格</strong> 換成閉環，試算讓四格換回控制權。若這是最後一環，就沒有下一串可以抵銷這四分。</p>
+</div>
+<p>想把紙筆遊戲帶上車，從一般對局開始，試試<a href="../dots-and-boxes/">點格棋</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「雙重讓步經典課（3×3 Double-Cross）」。停在第 17 手。</p><p>在第 17 筆停下，從這裡接手試走。回到打譜再看第 18 筆。試試魔術師的讓格戰術，換成反向計分或取消續走後要重新計算。</p>
 <h3>自己練，或找人對弈</h3>

@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"en","headline":"Dots & Boxes Brilliant · When would you give up a box? | TaiOne","description":"Pass a pencil back and forth until a box is nearly closed. Suddenly keeping the pencil matters as much as scoring. Try the last few strokes of a 3×3 game.","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/dots-and-boxes-brilliant/","image":["https://peterkuo.github.io/webApps/about/dots-and-boxes-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/dots-and-boxes-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"Dots & Boxes Brilliant","url":"https://peterkuo.github.io/dots-and-boxes-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v002","license":"https://github.com/peterkuo/dots-and-boxes-brilliant/blob/b407409c4846fc828e4d1b26ad2dd4a2e2aeafb4/LICENSE"}}</script>
 <link rel="stylesheet" href="../study.css"><script defer src="../study.js"></script><script defer src="../route.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · Board games</a><a href="https://peterkuo.github.io/webApps/?lang=en">All apps</a><a hreflang="zh-TW" lang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/dots-and-boxes-brilliant/">繁體中文</a></header>
-<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
+<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
 <section id="try"><h1>Dots &amp; Boxes Brilliant</h1><p class="lead">Pass a pencil back and forth until a box is nearly closed. Suddenly keeping the pencil matters as much as scoring. Try the last few strokes of a 3×3 game.</p><a class="cta" href="https://peterkuo.github.io/dots-and-boxes-brilliant/?lang=en">Play Dots &amp; Boxes Brilliant ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="B1–B2 closes the top-left box. The score reads 1–1 and the extra turn belongs to First." width="1280" height="932" src="desktop.png" alt="Dots &amp; Boxes Brilliant · After line 17, Second leads 1–0. The top-left box lacks its right edge."></a><figcaption>Desktop study. Select the image to enlarge it. This example replays one recorded line.</figcaption></figure>
 <div><span id="phase">Before</span><h2>Which line ties the score and lets First draw again?</h2><p>After line 17, Second leads 1–0. The top-left box lacks its right edge.</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">B1–B2 closes the top-left box. The score reads 1–1 and the extra turn belongs to First.</p>
 <div class="row"><button id="flip" hidden data-back="Before" data-next="After">Before</button><button id="reset" hidden>Try again</button></div></div></div></section>
 <section id="rules"><h2>When would you give up a box?</h2><p>Join adjacent dots horizontally or vertically. Complete a fourth side and you claim the box and draw again. Once every box has an owner, the higher total wins. This study uses the standard extra-turn rule.</p><p>Trace a chain of two-sided boxes. Opening it can give away a run of points. Late in a game, leaving two boxes for your opponent can buy control of the next, longer chain. Compare the sizes before you make that trade.</p></section>
+<section id="compare"><h2>Two boxes for a chain, four for a loop</h2>
+<p>Imagine two runs of boxes with no safe lines left. Finish the first run and you may have to open the second. A double-cross changes who goes first. Leave the last pair as a gift, and the player who takes them has to make the next stroke.</p>
+<h3 id="topic">What would you look for in each mode?</h3><p class="small">Pick an evaluation setting for a practice idea. The app calculates actual moves from your position.</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">Standard</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">!! Prefer</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">!! Active</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">!! Romantic</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>Standard</strong> Count the lines that won’t give a box its third side. Who gets the last safe stroke?</p>
+<p id="tip-1"><strong>!! Prefer</strong> Find a shared edge that would complete two boxes at once. One stroke can score twice and keep the pen.</p>
+<p id="tip-2"><strong>!! Active</strong> At the end of a long chain, score both choices. Include the next run when comparing a clean sweep with a two-box handout.</p>
+<p id="tip-3"><strong>!! Romantic</strong> In a loop, test a four-box handout. If this is the last loop, there’s no later chain to pay you back.</p>
+</div>
+<p>For a pencil-and-paper game without the pencil, try <a href="../dots-and-boxes/">Dots and Boxes</a>.</p></section>
 <section id="study"><h2>Find the position in the app</h2>
 <p>Open the study library and choose “Classic Double-Cross Lesson (3×3)”. Pause after move 17.</p><p>Pause at 17, take over, then compare your line with stroke 18. Try Magician for handout tactics. Recount the trade if you change the scoring or turn rules.</p>
 <h3>Solo practice or a game with a friend</h3>

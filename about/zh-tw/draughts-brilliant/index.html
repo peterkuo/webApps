@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"國際跳棋妙手大師 · 先把對手請到 28 | TaiOne","description":"白方先送掉一枚兵。兩手之後，原本堵路的黑子反而成了通往底線的踏腳石。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/draughts-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/draughts-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/draughts-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"國際跳棋妙手大師","url":"https://peterkuo.github.io/draughts-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/draughts-brilliant/blob/7fbce539ea6bd737d09889fceb1dc017c9754757/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/draughts-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>國際跳棋妙手大師</h1><p class="lead">白方先送掉一枚兵。兩手之後，原本堵路的黑子反而成了通往底線的踏腳石。</p><a class="cta" href="https://peterkuo.github.io/draughts-brilliant/?lang=zh-TW">開啟國際跳棋妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="32 → 23 → 14 → 3，一手吃掉 28、19、9，白兵升成飛王。算上開頭送掉的一兵，白方淨賺兩子。" width="1280" height="800" src="desktop.png" alt="國際跳棋妙手大師 · 28–22、17×28 之後，白 32 面前出現連跳。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>白棋要走滿這條吃子路線，該停在哪裡？</h2><p>28–22、17×28 之後，白 32 面前出現連跳。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">32 → 23 → 14 → 3，一手吃掉 28、19、9，白兵升成飛王。算上開頭送掉的一兵，白方淨賺兩子。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>先把對手請到 28</h2><p>國際跳棋用 10×10 棋盤，白先。普通兵平走只能斜向前，吃子可以往回跳。有多條吃子路線要選吃得最多的。最後停在敵方底線才升王。對手沒子或無路可走即勝。</p><p>試著把黑 28 想回原來的 17。沒有它，白 32 就少了起跳的第一個支點。這是皇家打擊好玩的地方，先算出對手非吃不可的回應，再安排自己的落點。</p></section>
+<section id="compare"><h2>跳過的棋子，為什麼還擋路？</h2>
+<p>國際跳棋要等整串跳完才提子。同一枚敵子不能跨兩次，也不能當它已經消失、讓飛王穿回去。開啟多步虛影，沿箭頭逐段讀，比直接盯著升王格更容易發現走不通的轉角。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">標準評估</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">偏好 !!</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">積極 !!</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">浪漫 !!</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>標準評估</strong> 把所有能吃的路線按吃子數分組。少吃一枚的路線，即使能升王也不能選。</p>
+<p id="tip-1"><strong>偏好 !!</strong> 用「!!」回看 28–22。先算黑方被迫落在哪裡，再找白兵的起跳點。</p>
+<p id="tip-2"><strong>積極 !!</strong> 從最後的 3 號格倒著推，14、23 和 32 各需要哪枚黑子搭橋？</p>
+<p id="tip-3"><strong>浪漫 !!</strong> 把升王的好處先放一邊。若對手有另一條同樣長的吃法，送出去的一兵還能換回三枚嗎？</p>
+</div>
+<p>只想用 Scan 拆解自己的棋譜，試試<a href="../draughts-master/">國際跳棋特級大師</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「!! 皇家打擊：棄一吃三・衝冠大貫穿」。停在第 2 手。</p><p>從開局按兩次「下一步」就到圖中。用「!!」找出讓路的那手，再比較一般與魔術師風格。這版在 Scan 分析之外多了妙手提示，想自己找機會可先關提示。</p>
 <h3>自己練，或找人對弈</h3>

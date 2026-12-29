@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"國際跳棋 10×10 · 從 32 個暗格換到 50 個 | TaiOne","description":"習慣西洋跳棋的人，常在 29 號格停下來。這裡的普通兵可以倒著吃，試試把漏看的第二跳找回來。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/draughts/","image":["https://peterkuo.github.io/webApps/about/zh-tw/draughts/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/draughts/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"國際跳棋 10×10","url":"https://peterkuo.github.io/draughts/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/draughts/blob/add396109f73a1eda2f08b1c084e617bc829459b/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/draughts/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>國際跳棋 10×10</h1><p class="lead">習慣西洋跳棋的人，常在 29 號格停下來。這裡的普通兵可以倒著吃，試試把漏看的第二跳找回來。</p><a class="cta" href="https://peterkuo.github.io/draughts/?lang=zh-TW">開啟國際跳棋 10×10 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="40 → 29 → 38，先吃 34，再向後吃 33。白兵仍是普通兵，黑方從三枚剩一枚。" width="1280" height="800" src="desktop.png" alt="國際跳棋 10×10 · 白 40 可以越過黑 34，落在 29。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>到了 29，普通兵能回頭吃 33 嗎？</h2><p>白 40 可以越過黑 34，落在 29。</p>
@@ -25,6 +25,19 @@
 <p id="result" aria-live="polite">40 → 29 → 38，先吃 34，再向後吃 33。白兵仍是普通兵，黑方從三枚剩一枚。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>從 32 個暗格換到 50 個</h2><p>這款採 10×10 國際規則，白先。雙方各 20 子，走暗格。平走斜向前一格，有吃必吃，分岔時得吃最多枚。停在對面底線才升成能沿斜線長走的飛王。對方沒子或不能動就贏。</p><p>找朋友同機練習，輪流念出「起點、轉彎、終點」。棋譜的 40×38 省略了 29，記得先找跳過的兩枚子，別沿著同一排橫走。</p></section>
+<section id="compare"><h2>同一個岔路，換棋盤就得換走法</h2>
+<p>假設左邊能跳一枚，右邊能跳三枚。英美式兩邊都可以選，國際跳棋得走右邊。這就是為什麼點了一枚看似能吃的兵，畫面卻只標出另一條路。</p>
+<h3 id="topic">8×8 和 10×10 對照</h3><p class="small">選一項比較。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">開局</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">跳吃</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">升王</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>開局</strong> 8×8 英美式用 32 個暗格，每方 12 枚，黑先。10×10 用 50 個暗格，每方 20 枚，白先。</p>
+<p id="tip-1"><strong>跳吃</strong> 英美式普通兵只向前吃，王每次跳過相鄰敵子。國際跳棋普通兵能回頭吃，飛王還能隔著空格跳。</p>
+<p id="tip-2"><strong>升王</strong> 英美式普通兵跳到底線就停下升王。國際跳棋要把連跳走完，最後仍在底線才升王。</p>
+</div>
+<p>想換回黑先、普通兵只往前吃的規則，試試<a href="../checkers/">西洋跳棋</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「後向吃子陷阱（10×10 獨有戰術）」。停在第 2 手。</p><p>打譜前進兩手，從這一步接手。這版六級電腦都在瀏覽器用 JavaScript 運算，適合反覆試走。需要 Scan 分析時選特級大師版。</p>
 <h3>自己練，或找人對弈</h3>

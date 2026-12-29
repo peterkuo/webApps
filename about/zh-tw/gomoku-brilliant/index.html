@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"五子棋妙手大師 · 找兩條線的交點 | TaiOne","description":"輪到你擋黑棋的活三。兩頭都能擋，但只有一頭能讓黑方下一手反過來擔心你。","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/gomoku-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/gomoku-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/gomoku-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"五子棋妙手大師","url":"https://peterkuo.github.io/gomoku-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v002","license":"https://github.com/peterkuo/gomoku-brilliant/blob/7173747af4e6953b569477d92ea28e7a72aa54d0/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/gomoku-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>五子棋妙手大師</h1><p class="lead">輪到你擋黑棋的活三。兩頭都能擋，但只有一頭能讓黑方下一手反過來擔心你。</p><a class="cta" href="https://peterkuo.github.io/gomoku-brilliant/?lang=zh-TW">開啟五子棋妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="白下 J8，封住黑棋右端，自己從 J8 連到 J11。棋譜下一手黑回 J12。換你給對手出題了。" width="1280" height="800" src="desktop.png" alt="五子棋妙手大師 · 連珠第 7 手後，黑子橫排在 G8、H8、I8，白子直排在 J9 到 J11。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>白要一邊擋、一邊連成四子。下哪裡？</h2><p>連珠第 7 手後，黑子橫排在 G8、H8、I8，白子直排在 J9 到 J11。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">白下 J8，封住黑棋右端，自己從 J8 連到 J11。棋譜下一手黑回 J12。換你給對手出題了。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>找兩條線的交點</h2><p>雙方在 15×15 棋盤交叉點輪流落子，黑先，爭取橫、直或斜向連五。這題用連珠規則，黑棋有三三、四四與長連等禁手。先看規則選項，再把自由五子棋的經驗帶過來。</p><p>和同學練防守時，先沿對方的線看兩端，再把視線轉九十度。這題只要看漏 J9 上方的兩子，兩種擋法就好像沒有差別。</p></section>
+<section id="compare"><h2>一手擋棋，兩個方向都要算</h2>
+<p>反四的意思是擋住對手的同時，自己也排成四子。連珠還多一層心思。白方若能把黑方唯一的防守點逼到禁手上，即使那格空著，黑方也不能照平常的方式補。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">只看最佳手</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">偏好妙手</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">主動鋪陳</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">冒險奇襲</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>只看最佳手</strong> 先用自由規則找兩端都還空著的三連，再比較擋左與擋右。</p>
+<p id="tip-1"><strong>偏好妙手</strong> 對照 F8 和 J8。哪一點能讓對方忙著防守，少一次延伸原本的進攻？</p>
+<p id="tip-2"><strong>主動鋪陳</strong> 從擺殘局練習連續衝四。每一次都先說出對手得補哪裡，再找下一個攻點。</p>
+<p id="tip-3"><strong>冒險奇襲</strong> 想用遠處一子鋪路，先把對方最直接的反擊走完。若對方能先連五，再漂亮的伏筆也來不及。</p>
+</div>
+<p>想先熟悉活三和衝四，試試<a href="../gomoku/">五子棋</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「!! 防禦兼反沖四奪先手」。停在第 7 手。</p><p>前進到第 7 手，猜白的反擊。魔術師偏好有戰術味道的走法，陪練會留機會給你找。第 6 級與深入分析使用 Rapfi，初次載入可能多等一會兒。</p>
 <h3>自己練，或找人對弈</h3>

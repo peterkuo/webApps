@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"zh-TW","headline":"西洋跳棋妙手大師 · 8×8，先辨認暗格 | TaiOne","description":"把兩枚白子排成一條通往王城的路。黑棋跳到一半，你能忍住換手的衝動嗎？","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/zh-tw/checkers-brilliant/","image":["https://peterkuo.github.io/webApps/about/zh-tw/checkers-brilliant/desktop.png","https://peterkuo.github.io/webApps/about/zh-tw/checkers-brilliant/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"西洋跳棋妙手大師","url":"https://peterkuo.github.io/checkers-brilliant/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/checkers-brilliant/blob/81a0772fe70c18af1c466ec7a1f0062549f4f9cc/LICENSE"}}</script>
 <link rel="stylesheet" href="../../study.css"><script defer src="../../study.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · 棋院</a><a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具</a><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/checkers-brilliant/">English</a></header>
-<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
+<div class="wrap"><nav aria-label="文章目錄"><a href="#try">看盤猜招</a><a href="#rules">玩法</a><a href="#compare">比較</a><a href="#study">打譜</a><a href="#phone">手機畫面</a><a href="#more">延伸閱讀</a></nav><main>
 <section id="try"><h1>西洋跳棋妙手大師</h1><p class="lead">把兩枚白子排成一條通往王城的路。黑棋跳到一半，你能忍住換手的衝動嗎？</p><a class="cta" href="https://peterkuo.github.io/checkers-brilliant/?lang=zh-TW">開啟西洋跳棋妙手大師 ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="14 → 23 → 30，跳過 18、26，白子從五枚剩三枚。黑棋抵達底線升王，這才輪到白方。" width="1280" height="800" src="desktop.png" alt="西洋跳棋妙手大師 · 黑 14，白 18、26 擋在升王路上。"></a><figcaption>桌機版打譜，點圖放大。 這裡只重播指定局面。</figcaption></figure>
 <div><span id="phase">走之前</span><h2>黑從 14 跳到 23，這一手在哪裡結束？</h2><p>黑 14，白 18、26 擋在升王路上。</p>
@@ -25,6 +25,21 @@
 <p id="result" aria-live="polite">14 → 23 → 30，跳過 18、26，白子從五枚剩三枚。黑棋抵達底線升王，這才輪到白方。</p>
 <div class="row"><button id="flip" hidden data-back="走之前" data-next="走之後">走之前</button><button id="reset" hidden>再猜一次</button></div></div></div></section>
 <section id="rules"><h2>8×8，先辨認暗格</h2><p>英美式西洋跳棋只走 32 個暗格。黑先，普通子斜向前走一格，能跳吃就得吃，同一枚棋能再吃就得接著跳。升王後可以往回走。吃光對手，或讓對方無棋可走就贏。</p><p>教孩子連跳時，可以請他每跳一次就念出落點。題名寫「三連跳」，但這段棋譜有三個位置、兩次跳吃。數盤面上少了幾枚子，比看題名更準。</p></section>
+<section id="compare"><h2>有吃必吃，能不能挑著吃？</h2>
+<p>英美式開局雙方各 12 枚。若兩枚棋子都能吃，你可以挑一條路，哪怕另一條吃得更多。設計棄子陷阱時，先把對方每條岔路都找出來。只要對手有第二個出口，你精心排好的連跳就可能落空。</p>
+<h3 id="topic">換個評估風格，練哪一手？</h3><p class="small">以下是四種「評估」設定的練習建議。切換看看，實際推薦著要回到 App 依盤面計算。</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">標準評估</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">偏好妙手</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">主動鋪局</button>
+<button type="button" aria-controls="tip-3" aria-pressed="false">浪漫冒險</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>標準評估</strong> 先留住底排守兵，看看對方從哪條斜線最接近升王。</p>
+<p id="tip-1"><strong>偏好妙手</strong> 用編號虛影讀一遍連跳，數的是跨過幾枚子，別把起點也算進去。</p>
+<p id="tip-2"><strong>主動鋪局</strong> 試著送出一兵，把守在底線的對手引開，再檢查落點是否真的空了。</p>
+<p id="tip-3"><strong>浪漫冒險</strong> 想連送兩子時，先替對手找一條能提早轉彎的跳法。若找得到，這筆代價可能收不回來。</p>
+</div>
+<p>想從沒有妙手提示的 8×8 對局開始，試試<a href="../checkers/">西洋跳棋</a>。</p></section>
 <section id="study"><h2>到棋盤上試一遍</h2>
 <p>打開「名局打譜」，選「三連跳直搗底線升王（Triple Jump Crown）」。先停在起始局面。</p><p>從第 0 手看黑棋的路線，再試「猜下一步」。換到魔術師風格，留意電腦會不會先送一子，借強制吃子把你的防線拉開。</p>
 <h3>自己練，或找人對弈</h3>

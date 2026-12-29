@@ -16,7 +16,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"en","headline":"Draughts Grandmaster · Read a capture like a route map | TaiOne","description":"The score sheet says 46×21. That tells you where the king started and finished, but leaves out every turn along the way. Can you reconstruct the sweep?","mainEntityOfPage":"https://peterkuo.github.io/webApps/about/draughts-master/","image":["https://peterkuo.github.io/webApps/about/draughts-master/desktop.png","https://peterkuo.github.io/webApps/about/draughts-master/mobile.png"],"author":{"@type":"Organization","name":"TaiOne"},"about":{"@type":"WebApplication","name":"Draughts Grandmaster","url":"https://peterkuo.github.io/draughts-master/","applicationCategory":"GameApplication","operatingSystem":"Web","softwareVersion":"v003","license":"https://github.com/peterkuo/draughts-master/blob/562b2bf585043d4d1d1c91608301aecfdc2c7eeb/LICENSE"}}</script>
 <link rel="stylesheet" href="../study.css"><script defer src="../study.js"></script><script defer src="../route.js"></script></head><body>
 <header><a href="../board-games/">TaiOne · Board games</a><a href="https://peterkuo.github.io/webApps/?lang=en">All apps</a><a hreflang="zh-TW" lang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/draughts-master/">繁體中文</a></header>
-<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
+<div class="wrap"><nav aria-label="On this page"><a href="#try">Try it</a><a href="#rules">Rules</a><a href="#compare">Compare</a><a href="#study">Replay</a><a href="#phone">Phone</a><a href="#more">More</a></nav><main>
 <section id="try"><h1>Draughts Grandmaster</h1><p class="lead">The score sheet says 46×21. That tells you where the king started and finished, but leaves out every turn along the way. Can you reconstruct the sweep?</p><a class="cta" href="https://peterkuo.github.io/draughts-master/?lang=en">Play Draughts Grandmaster ↗</a>
 <div class="play"><figure><a class="photo" href="desktop.png"><img id="position" data-after="46 → 19 → 8 → 21 takes 32, 13 and 17 in order. The last black piece comes off and White wins." width="1280" height="800" src="desktop.png" alt="Draughts Grandmaster · The white king starts on 46. Black holds 32, 13 and 17."></a><figcaption>Desktop study. Select the image to enlarge it. This example replays one recorded line.</figcaption></figure>
 <div><span id="phase">Before</span><h2>How many black pieces survive 46×21?</h2><p>The white king starts on 46. Black holds 32, 13 and 17.</p>
@@ -25,6 +25,19 @@
 <p id="result" aria-live="polite">46 → 19 → 8 → 21 takes 32, 13 and 17 in order. The last black piece comes off and White wins.</p>
 <div class="row"><button id="flip" hidden data-back="Before" data-next="After">Before</button><button id="reset" hidden>Try again</button></div></div></div></section>
 <section id="rules"><h2>Read a capture like a route map</h2><p>White moves first in international draughts. Men move diagonally forward and jump both ways. Kings fly along open diagonals and can choose an empty landing beyond a captured piece. The longest capture by piece count is compulsory. Win by taking or immobilising the other side.</p><p>The library calls this a double sweep. Replay shows three captures. Rewind and look for just the first turn on 19, then trace the second on 8. Short notation hides both decisions.</p></section>
+<section id="compare"><h2>Take one position home from a loss</h2>
+<p>Start your review at a turning point. The post-game review can flag up to three mistakes. Pick one and replay it before checking the recommendation. Save a FEN position to challenge a friend, or export PDN if you want them to see how the game got there.</p>
+<h3 id="topic">Choose a training goal</h3><p class="small">Select a topic to compare.</p>
+<div class="choices" role="group" aria-labelledby="topic" hidden>
+<button type="button" aria-controls="tip-0" aria-pressed="true">Practice</button>
+<button type="button" aria-controls="tip-1" aria-pressed="false">Level 6</button>
+<button type="button" aria-controls="tip-2" aria-pressed="false">Analysis</button>
+</div><div class="ideas" aria-live="polite" aria-atomic="true">
+<p id="tip-0"><strong>Practice</strong> Use levels 1–5 to practise turns with a flying king. Predict a landing and undo the move if you miss it.</p>
+<p id="tip-1"><strong>Level 6</strong> At level 6, play out your favourite line. Note the first point where the computer chooses a different branch.</p>
+<p id="tip-2"><strong>Analysis</strong> After choosing Evaluate, look for Scan d or JS d. The number after the d reports search depth, not your odds of winning.</p>
+</div>
+<p>To practise backward captures with a lighter engine, try <a href="../draughts/">International Draughts</a>.</p></section>
 <section id="study"><h2>Find the position in the app</h2>
 <p>Open the study library and choose “Flying King: Long-Diagonal Double Sweep”. Stay at the starting position.</p><p>Pause at the start and calculate before choosing Evaluate. Levels 1–5 use the lighter engine. Level 6 and analysis use Scan 3.1, which takes more data and device time. Pick the Brilliant edition for tactical cues.</p>
 <h3>Solo practice or a game with a friend</h3>

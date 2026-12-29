@@ -35,6 +35,13 @@ figcaption { padding-top: .55rem }
 #feedback { display: block; font-weight: 650; color: #774009 }
 #result { margin: .4rem 0 .9rem }
 #flip,#reset { font-size: .95rem }
+.choices:not([hidden]) { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1rem 0 .75rem }
+.choices button { font-size: .97rem; padding: .55rem .85rem }
+.choices button[aria-pressed=true]::before { content: '✓ '; }
+.ideas { max-width: 68ch; border-left: .25rem solid var(--green); background: #eaf1ea; padding: 1rem 1.2rem }
+.ideas p:not([hidden]) { margin: 0 }
+.ideas strong { display: block; margin-bottom: .3rem }
+.ideas p:not([hidden]) + p:not([hidden]) { margin-top: 1rem }
 .pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; max-width: 35rem; margin-top: 1.2rem }
 li { margin: .45rem 0 }
 ul { padding-inline-start: 1.25em }
@@ -58,5 +65,6 @@ dialog .row { justify-content: end; padding-bottom: .6rem }
   .lead { font-size: 1.05rem }
   .play h2 { font-size: 1.16rem }
   .pair { gap: .6rem }
-  nav a { padding-inline: .45rem }
+  nav a { padding-inline: .4rem }
+  .choices button { flex: 1 1 40%; padding-inline: .4rem }
 }
