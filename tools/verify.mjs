@@ -698,6 +698,32 @@ test('editorial guides survive directory regeneration with their screenshots and
   }
 });
 
+test('bilingual board studies keep distinct before/after frames and one answer per puzzle', () => {
+  for (const slug of ['checkers-brilliant', 'dots-and-boxes-brilliant', 'draughts-brilliant',
+    'draughts-master', 'draughts', 'gomoku-brilliant', 'hex-brilliant', 'hive-brilliant',
+    'othello-brilliant', 'quoridor-brilliant']) {
+    const folders = ['about/', 'about/zh-tw/'].map(prefix => prefix + slug + '/');
+    const answers = folders.map(folder => {
+      const html = readFileSync(folder + 'index.html', 'utf8');
+      const options = [...html.matchAll(/data-answer="(yes|no)"/g)].map(match => match[1]);
+      assert.deepEqual([...options].sort(), ['no', 'yes'], folder);
+      assert.match(html, /src="(?:\.\.\/){1,2}study\.js"/);
+      assert.ok(html.includes('id="reset"') && html.includes('id="result"'), folder);
+      for (const [first, last] of [['desktop', 'after'], ['mobile', 'mobile-after']]) {
+        const frames = [first, last].map(name => readFileSync(folder + name + '.png'));
+        assert.equal(frames[1].toString('ascii', 1, 4), 'PNG');
+        assert.ok(!frames[0].equals(frames[1]), folder);
+        assert.ok(frames[0].subarray(16, 24).equals(frames[1].subarray(16, 24)), folder);
+      }
+      return options;
+    });
+    assert.deepEqual(answers[0], answers[1], slug);
+    for (const file of ['desktop.png', 'mobile.png', 'after.png', 'mobile-after.png']) {
+      assert.ok(!readFileSync(folders[0] + file).equals(readFileSync(folders[1] + file)), slug + '/' + file);
+    }
+  }
+});
+
 test('startup uses only the chosen language and preserves the static fallback', async () => {
   const {languageFiles} = await import('./languages.mjs');
   const {files, head} = languageFiles();

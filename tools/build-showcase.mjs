@@ -838,6 +838,8 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'checkers-brilliant', 'dots-and-boxes-brilliant', 'draughts-brilliant', 'draughts-master', 'draughts',
+  'gomoku-brilliant', 'hex-brilliant', 'hive-brilliant', 'othello-brilliant', 'quoridor-brilliant',
   'emboss-label', 'checkers', 'ie-vat-split', 'typing-studio', 'simple-stopwatch', 'big-text-board', 'scrolling-text', 'pdf-forge',
   'note-paper', 'mental-math', 'same-frame',
   'find-me', 'countdown', 'dice',
