@@ -870,7 +870,25 @@ export const editorialGuides = new Set([
   'sand-frame', 'finish-together', 'ink-stone',
   'coffee-brew', 'kanban-board', 'world-meet',
   'cron-craft', 'ics-builder', 'leave-time',
-  'park-pin', 'totp-lab'
+  'park-pin', 'totp-lab',
+  'chat-blur', 'sky-swatch', 'clapperboard',
+  'neg-loupe', 'snap-polish', 'batch-pix',
+  'film-carousel', 'personal-color', 'id-photo-crop',
+  'booth-caliper', 'pulse-read', 'meter-pair',
+  'pin-guide', 'delay-mirror', 'swatch-fan',
+  'screen-check', 'camera-lucida', 'handsfree-log',
+  'film-lut-lab', 'collage-grid', 'device-mockup',
+  'exif-stripper', 'pixel-sprite-pad', 'redaction-pen',
+  'carousel-maker', 'before-after-wipe', 'flipbook-anim',
+  'palette-extract', 'photo-grid-split', 'thumbnail-composer',
+  'favicon-forge', 'img-kb-fit', 'meme-caption',
+  'stitch-long', 'svg-trace', 'svg-trace-vector',
+  'print-sheet', 'doc-cam', 'watermark-shield',
+  'resume-craft', 'parcel-board', 'spot-report',
+  'desk-stand', 'list-match', 'off-duty-slip',
+  'file-locker', 'lead-sheet', 'md-studio',
+  'pdf-to-cbz', 'table-to-csv', 'text-cleaner',
+  'drinks', 'lucky-top', 'rock-paper-scissors'
 ]);
 
 export function writeTraditionalGuide(app, apps, zhDir) {

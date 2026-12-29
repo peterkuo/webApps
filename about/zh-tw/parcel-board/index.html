@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>管室速遞哨｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="老舊社區管理室免買系統救星：掃條碼拍外觀一鍵馬賽克，秒吐零個資 LINE 催領燈號看板。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="管室速遞哨, 社區管理室, 包裹管理, 催領看板, 零個資, 馬賽克, 加密交接, 離線工具, 免費無廣告, TaiOne">
+  <title>管室速遞哨｜TaiOne</title>
+  <meta name="description" content="免月費、零上傳的社區管理室包裹登記與催領工具：掃條碼或拍照一鍵不可逆遮蔽姓名電話、依樓層戶別與貨架（A/B/C/冷藏/冷凍）入庫，秒吐只含戶號件數燈號的零個資 LINE 催領看板，並支援 AES-GCM-256 加密換班交接。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/parcel-board/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/parcel-board/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/parcel-board/">
@@ -14,112 +13,141 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/parcel-board/">
-  <meta property="og:title" content="管室速遞哨｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="老舊社區管理室免買系統救星：掃條碼拍外觀一鍵馬賽克，秒吐零個資 LINE 催領燈號看板。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="管室速遞哨｜TaiOne">
+  <meta property="og:description" content="免月費、零上傳的社區管理室包裹登記與催領工具：掃條碼或拍照一鍵不可逆遮蔽姓名電話、依樓層戶別與貨架（A/B/C/冷藏/冷凍）入庫，秒吐只含戶號件數燈號的零個資 LINE 催領看板，並支援 AES-GCM-256 加密換班交接。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/parcel-board.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="管室速遞哨｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="老舊社區管理室免買系統救星：掃條碼拍外觀一鍵馬賽克，秒吐零個資 LINE 催領燈號看板。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="管室速遞哨｜TaiOne">
+  <meta name="twitter:description" content="免月費、零上傳的社區管理室包裹登記與催領工具：掃條碼或拍照一鍵不可逆遮蔽姓名電話、依樓層戶別與貨架（A/B/C/冷藏/冷凍）入庫，秒吐只含戶號件數燈號的零個資 LINE 催領看板，並支援 AES-GCM-256 加密換班交接。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/parcel-board.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"管室速遞哨","url":"https://peterkuo.github.io/parcel-board/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"老舊社區管理室免買系統救星：掃條碼拍外觀一鍵馬賽克，秒吐零個資 LINE 催領燈號看板。 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/parcel-board.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"包裹照片和住戶個資真的不會上傳嗎？","acceptedAnswer":{"@type":"Answer","text":"完全不會。所有打碼縮圖與紀錄皆 100% 留在本機 IndexedDB，領取即焚毀影像且滿 30 天自動清理，催領圖卡也結構性排除姓名、電話、單號與照片。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。管室速遞哨 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"管室速遞哨","url":"https://peterkuo.github.io/parcel-board/","applicationCategory":"BusinessApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"免月費、零上傳的社區管理室包裹登記與催領工具：掃條碼或拍照一鍵不可逆遮蔽姓名電話、依樓層戶別與貨架（A/B/C/冷藏/冷凍）入庫，秒吐只含戶號件數燈號的零個資 LINE 催領看板，並支援 AES-GCM-256 加密換班交接。","image":"https://peterkuo.github.io/webApps/about/cards/parcel-board.svg"}</script>
+  <meta name="editorial-guide" content="parcel-board">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2522;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#236652;--pale:#eff8f4;--line:#cde3db;--muted:#4e6960;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#2c423b;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .board{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:7px;font-size:13px}
+    .prow{display:flex;justify-content:space-between;align-items:center;padding:7px 9px;border-radius:7px;background:#f5faf7;border:1px solid var(--line)}
+    .prow.picked{opacity:.48;text-decoration:line-through}
+    .lamp{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+    .prow button{border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;font:600 12px system-ui}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#354c44}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/parcel-board/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">零個資看板示意</a>
+    <a href="#how">打碼入庫與加密交接</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#details">條碼相容與隱私</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">PDF、文件與寫作 · Log lobby parcels with permanent label redaction and share pickup boards without exposing resident info. · MIT</p>
+        <div class="eyebrow">社區管理室零月費救星　·　示範版本 v003</div>
         <h1>管室速遞哨</h1>
-        <p class="lead">老舊社區管理室免買系統救星：掃條碼拍外觀一鍵馬賽克，秒吐零個資 LINE 催領燈號看板。</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/parcel-board/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/parcel-board/offline.html" download="parcel-board.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>老舊社區不想花錢買月租包裹系統，又怕管理員拍包裹貼住戶 LINE 群會外洩姓名手機？掃條碼或拍照一鍵不可逆遮蔽託運單個資，依樓層戶別與貨架（A/B/C/冷藏/冷凍）入庫，秒產<strong>只顯示戶號、架位、件數與滯留燈號</strong>的零個資催領看板。</p>
+        <a class="cta" href="https://peterkuo.github.io/parcel-board/?lang=zh-TW">開啟管室速遞哨 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>免帳號・一鍵不可逆遮個資・零個資 LINE 催領看板・領走即銷毀縮圖・AES-GCM 換班交接</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/parcel-board.svg" width="1200" height="630" alt="管室速遞哨 — 社區收包裹自動把個資打碼，一鍵生出不露姓名電話的催領看板。">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：紙本登記翻找慢、用手機拍面單又怕住戶姓名電話留在相簿或外流</p><p class="vs-new">TaiOne 解法：本機掃條碼拍外觀縮圖＋一鍵不可逆像素馬賽克姓名電話，領取當下立即焚毀影像</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：在社區 LINE 群組貼催領名單最怕露出住戶個資與完整單號</p><p class="vs-new">TaiOne 解法：圖卡結構上只取樓層戶別、貨架區、件數與紅黃綠燈號，徹底零個資</p></div>
+      <div class="stage" aria-label="零個資社區催領看板與領取即時銷毀示意（不請求相機）">
+        <div class="board">
+          <div class="prow" id="pb1"><span><i class="lamp" style="background:#d93838"></i><b>5F-2</b> · 冷凍區 · 1 件（滯留 2 天）</span><button type="button" data-id="pb1">領取</button></div>
+          <div class="prow" id="pb2"><span><i class="lamp" style="background:#e09a2b"></i><b>8F-1</b> · A 貨架 · 2 件（滯留 1 天）</span><button type="button" data-id="pb2">領取</button></div>
+          <div class="prow" id="pb3"><span><i class="lamp" style="background:#2b8a57"></i><b>12F-3</b> · B 貨架 · 1 件（今日到件）</span><button type="button" data-id="pb3">領取</button></div>
         </div>
+        <output id="pbOut">零個資結構設計：催領看板絕不出現姓名、電話、單號與照片；點「領取」即銷毀本機縮圖。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>Canvas 實體像素覆寫馬賽克，入庫僅存扁平縮圖、絕不保留原圖</p></div>
-          <div class="card"><h3>02</h3><p>內建 30 天自動焚毀舊影像引擎與手機號碼誤填攔截警語</p></div>
-          <div class="card"><h3>03</h3><p>支援 AES-GCM 256 加密換班交接包 JSON 與免相機示範模式</p></div>
-        </div>
+    <section id="how">
+      <h2>一台舊平板就能上崗，從入庫、催領到換班全程零個資外洩</h2>
+      <ol class="steps">
+        <li><strong>拍照即不可逆遮蔽託運單＋30 天自動清理</strong><span>入庫拍照時可一鍵「遮蔽託運單」或拖曳打碼永久覆寫收件人姓名電話；外觀備註輸入貌似手機號碼時會主動警示；住戶領走當下立即銷毀縮圖（未領亦於 30 天後自動清除）。</span></li>
+        <li><strong>結構性零個資 LINE 催領 PNG 看板／文字</strong><span>一鍵匯出貼進社區群組的催領圖卡或純文字，<strong>結構上完全排除</strong>姓名、電話、貨運單號、備註與照片，只呈現戶別、貨架、件數與紅黃綠滯留燈號。</span></li>
+        <li><strong>PBKDF2 + AES-GCM-256 加密換班交接包</strong><span>早晚班交接或換平板時，透過瀏覽器原生 Web Crypto 匯出設密 JSON 檔，安全交接所有未領包裹；內建「示範包裹」免開鏡頭即可完整演練。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>大按鈕設計讓值班警衛與管理員一學就會，輸入戶號或單號末碼秒查貨架位置。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="管室速遞哨 v003 電腦畫面：待領包裹清單、貨架分區與零個資催領看板"></button>
+          <figcaption>電腦／平板 · 櫃檯入庫、貨架查詢與催領看板匯出</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="管室速遞哨 v003 手機直式畫面：管理員用手機快速掃碼與核銷包裹"></button>
+          <figcaption>手機 · 走動盤點貨架與一鍵核銷領取</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>免訂閱費的中小型社區管理室包裹入庫與領取</li>
-          <li>每日一鍵吐出 LINE 群組零個資催領燈號看板圖卡</li>
-          <li>早晚班人員以加密 JSON 交接包安全移交待領清單</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>條碼掃描相容性與隱私提醒</h2>
+      <p class="note">即時條碼偵測（<code>BarcodeDetector</code>）目前於 Android／桌機版 Chrome 與 Edge 可用，<strong>iOS Safari 尚未原生支援</strong>，iPhone／iPad 請改用「拍照／選圖」或手動輸入末碼即可同樣順暢作業。即時鏡頭須在 <strong>HTTPS 安全網址</strong> 下授權使用；所有資料皆 100% 留存於管理室本機 IndexedDB，零雲端上傳。</p>
+      <a class="cta" href="https://peterkuo.github.io/parcel-board/?lang=zh-TW">開啟管室速遞哨 ↗</a>
+      <a href="https://peterkuo.github.io/parcel-board/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>包裹照片和住戶個資真的不會上傳嗎？</summary><p>完全不會。所有打碼縮圖與紀錄皆 100% 留在本機 IndexedDB，領取即焚毀影像且滿 30 天自動清理，催領圖卡也結構性排除姓名、電話、單號與照片。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。管室速遞哨 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/note-paper/"><strong>便條紙</strong><span>極簡手寫，還藏著橡皮擦。密技你來找找看！</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/scrolling-text/"><strong>跑馬燈</strong><span>多台手機拼接，讓你的訊息更長、更醒目！</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/sign-local/"><strong>本機簽名印章</strong><span>文件免列印直接手寫簽名，拍下印章就能變透明紅章蓋上去。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-forge/"><strong>本機 PDF 工作台</strong><span>合併、抽頁、旋轉、加頁碼與浮水印一次搞定，機密文件不外流。</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="../list-match/">名單對帳器 ↗</a>
+        <a href="../handsfree-log/">免動手點交拍 ↗</a>
+        <a href="../spot-report/">現場回報 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/parcel-board">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../parcel-board/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/parcel-board">原始碼 · MIT ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+document.querySelectorAll('.prow button').forEach(b=>b.onclick=()=>{
+  const row=document.getElementById(b.dataset.id);
+  const done=row.classList.toggle('picked');
+  b.textContent=done?'已領':'領取';
+  document.getElementById('pbOut').textContent=done?'已標記領取並即時銷毀本機外觀縮圖（正式版可復原誤按）。':'零個資結構設計：催領看板絕不出現姓名、電話、單號與照片。';
+});
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>

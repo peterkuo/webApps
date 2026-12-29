@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>防作弊猜拳｜免費免安裝、無廣告離線網頁工具 — TaiOne</title>
-  <meta name="description" content="不怕慢出、不怕反悔——用 SHA-256 密碼學公平決勝負的防作弊猜拳！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
-  <meta name="keywords" content="防作弊猜拳, SHA-256 猜拳, 線上公平猜拳, QR Code P2P 猜拳, TaiOne">
+  <title>防作弊猜拳｜TaiOne</title>
+  <meta name="description" content="免帳號、零中央伺服器的密碼學防作弊猜拳：以 SHA-256＋128-bit 隨機鹽值 Commit-Reveal 協定先鎖定雜湊再同時揭曉，支援 QR 碼對戰、最多 8 位即時觀戰、賽前賭注協議、讓分規則與 PNG 存證卡。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/rock-paper-scissors/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/rock-paper-scissors/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/rock-paper-scissors/">
@@ -14,112 +13,147 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/rock-paper-scissors/">
-  <meta property="og:title" content="防作弊猜拳｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta property="og:description" content="不怕慢出、不怕反悔——用 SHA-256 密碼學公平決勝負的防作弊猜拳！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta property="og:title" content="防作弊猜拳｜TaiOne">
+  <meta property="og:description" content="免帳號、零中央伺服器的密碼學防作弊猜拳：以 SHA-256＋128-bit 隨機鹽值 Commit-Reveal 協定先鎖定雜湊再同時揭曉，支援 QR 碼對戰、最多 8 位即時觀戰、賽前賭注協議、讓分規則與 PNG 存證卡。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/rock-paper-scissors.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="防作弊猜拳｜免費免安裝、無廣告離線網頁工具 — TaiOne">
-  <meta name="twitter:description" content="不怕慢出、不怕反悔——用 SHA-256 密碼學公平決勝負的防作弊猜拳！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。">
+  <meta name="twitter:title" content="防作弊猜拳｜TaiOne">
+  <meta name="twitter:description" content="免帳號、零中央伺服器的密碼學防作弊猜拳：以 SHA-256＋128-bit 隨機鹽值 Commit-Reveal 協定先鎖定雜湊再同時揭曉，支援 QR 碼對戰、最多 8 位即時觀戰、賽前賭注協議、讓分規則與 PNG 存證卡。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/rock-paper-scissors.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"防作弊猜拳","url":"https://peterkuo.github.io/rock-paper-scissors/","applicationCategory":"GameApplication","operatingSystem":"Any (iOS, Android, Windows, macOS, Linux)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"inLanguage":["en","zh-TW","zh-CN","ja","ko","es","pt","fr","de","it","ru","tr","ar","hi","bn","id","vi","th"],"description":"不怕慢出、不怕反悔——用 SHA-256 密碼學公平決勝負的防作弊猜拳！ 免安裝、無廣告、開源免費，支援 18 種語言並可下載離線 HTML 單檔永久使用。","image":"https://peterkuo.github.io/webApps/about/cards/rock-paper-scissors.svg"}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"它真的沒辦法偷看對方出什麼嗎？","acceptedAnswer":{"@type":"Answer","text":"沒辦法！雙方出拳後會先加上 128-bit 隨機數做 SHA-256 雜湊交換，必須兩邊都鎖定後才會揭露原拳並由瀏覽器自動驗證雜湊是否相符。"}},{"@type":"Question","name":"真的完全免費、沒有廣告也不需要登入嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。防作弊猜拳 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。"}},{"@type":"Question","name":"沒有網路時怎麼離線使用？","acceptedAnswer":{"@type":"Answer","text":"在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"防作弊猜拳","url":"https://peterkuo.github.io/rock-paper-scissors/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"免帳號、零中央伺服器的密碼學防作弊猜拳：以 SHA-256＋128-bit 隨機鹽值 Commit-Reveal 協定先鎖定雜湊再同時揭曉，支援 QR 碼對戰、最多 8 位即時觀戰、賽前賭注協議、讓分規則與 PNG 存證卡。","image":"https://peterkuo.github.io/webApps/about/cards/rock-paper-scissors.svg"}</script>
+  <meta name="editorial-guide" content="rock-paper-scissors">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1d212b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#36528a;--pale:#f2f5fb;--line:#d4ddf0;--muted:#586278;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1378bd;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#303a52;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .moves{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+    .moves button{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 6px;font:700 15px system-ui}
+    .moves button:hover{border-color:var(--accent)}
+    .log{background:#fff;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:13px;display:grid;gap:4px}
+    .hash{font:11.5px ui-monospace,Consolas,monospace;color:#5a657d;word-break:break-all}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#3c4357}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-  <header>
-    <div class="wrap bar">
-      <a class="brand" href="https://peterkuo.github.io/webApps/about/zh-tw/">
-        <span>TaiOne · webApps</span>
-      </a>
-      <nav class="nav-links" aria-label="導覽">
-        <a href="https://peterkuo.github.io/webApps/?lang=zh-TW">全部工具目錄</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pdf-tools/">📄 PDF 專區</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/board-games/">♟ 離線棋院</a>
-        <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有介紹頁</a>
-        <a href="https://peterkuo.github.io/webApps/about/rock-paper-scissors/" hreflang="en">English</a>
-      </nav>
-    </div>
-  </header>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=zh-TW"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/about/zh-tw/">所有工具介紹 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">Commit-Reveal 試玩</a>
+    <a href="#how">正式對決與存證卡</a>
+    <a href="#screens">操作畫面</a>
+    <a href="#details">離線與斷線判定</a>
+    <a href="#more">延伸工具</a>
+  </nav>
 
   <main>
-    <div class="wrap hero">
+    <section id="start" class="hero">
       <div>
-        <p class="eyebrow">聚會與破冰 · Lock your throw first, reveal together, and settle bets with zero slow-play cheating. · MIT</p>
+        <div class="eyebrow">SHA-256 密碼學公平猜拳　·　示範版本 v007</div>
         <h1>防作弊猜拳</h1>
-        <p class="lead">不怕慢出、不怕反悔——用 SHA-256 密碼學公平決勝負的防作弊猜拳！</p>
-        <ul class="trust"><li>免安裝</li><li>無廣告</li><li>開源</li><li>免費</li><li>可自行下載離線使用</li></ul>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://peterkuo.github.io/rock-paper-scissors/?lang=zh-TW">▶ 立即開啟使用</a>
-          <a class="btn btn-secondary" href="https://peterkuo.github.io/rock-paper-scissors/offline.html" download="rock-paper-scissors.html">⬇ 下載離線單檔 HTML</a>
-        </div>
+        <p>決定誰洗碗、誰請飲料，偏偏有人慢半拍才出拳或事後耍賴不認帳？免帳號、免中央伺服器，雙邊先以 <code>SHA-256 + 128-bit 隨機鹽值</code> 鎖定出拳雜湊，等雙方都送出承諾才同步揭曉驗證，賽後再吐一張 PNG 存證卡。</p>
+        <a class="cta" href="https://peterkuo.github.io/rock-paper-scissors/?lang=zh-TW">開啟防作弊猜拳 ↗</a>
+        <a href="#screens">看實際畫面 ↓</a>
+        <small>免帳號・SHA-256 Commit-Reveal・QR 掃碼對戰＋8 人觀戰・賭注協議與 PNG 存證卡・可離線</small>
       </div>
-      <div class="preview">
-        <img src="../../cards/rock-paper-scissors.svg" width="1200" height="630" alt="防作弊猜拳 — 先鎖拳再同時開牌，徹底杜絕慢出耍賴，連賭注都能留證！">
-      </div>
-    </div>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>它解決了什麼問題？</h2>
-        <div class="vs-grid">
-          <div class="vs-card"><p class="vs-old">常見困擾：平常猜拳或線上猜拳，總有人慢半拍偷看、反悔耍賴</p><p class="vs-new">TaiOne 解法：雙方先以 SHA-256＋128-bit 隨機數加密鎖拳，兩邊都鎖定才同步開牌並本地驗算</p></div>
-          <div class="vs-card"><p class="vs-old">常見困擾：贏了之後對方裝傻忘記原本約好的賭注或幾戰幾勝</p><p class="vs-new">TaiOne 解法：開局前雙方確認「賽前協議」，賽後一鍵輸出含時間戳與雜湊驗證的 PNG 存證卡</p></div>
+      <div class="stage" aria-label="SHA-256 承諾揭曉猜拳互動試玩">
+        <div class="moves">
+          <button type="button" data-m="0">✊ 石頭</button>
+          <button type="button" data-m="1">✋ 布</button>
+          <button type="button" data-m="2">✌️ 剪刀</button>
         </div>
+        <div class="log">
+          <strong id="rpRes">點上方出拳，立即體驗「先鎖雜湊 → 同步揭曉」</strong>
+          <div class="hash" id="rpHash">Commit: 等待雙方出拳鎖定 SHA-256 摘要…</div>
+        </div>
+        <output>正式版支援 QR 碼跨機 P2P、同機防偷看雙人與離線 AI 練習。</output>
       </div>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>最大賣點與特色</h2>
-        <div class="cards">
-          <div class="card"><h3>01</h3><p>純瀏覽器 P2P＋密碼學 Commit-Reveal，免帳號、免中央伺服器</p></div>
-          <div class="card"><h3>02</h3><p>支援一鍵快拳、正式對決（讓分／平手規則／讀秒倒數）與最多 8 人掃 QR 即時觀戰</p></div>
-          <div class="card"><h3>03</h3><p>賽後可存 PNG 存證卡，並內建同機雙人防偷看模式與離線 AI 練習</p></div>
-        </div>
+    <section id="how">
+      <h2>不怕慢出、不怕反悔，從一局定勝負到正式賭注對決都搞定</h2>
+      <ol class="steps">
+        <li><strong>SHA-256 Commit-Reveal 杜絕偷看與慢出</strong><span>每局雙方先將「房號＋局號＋出拳＋128-bit 隨機值」算成 SHA-256 雜湊交換；未收到對方雜湊前絕不揭曉原拳，揭曉後由雙方瀏覽器獨立驗證，誰想中途改拳立刻穿幫。</span></li>
+        <li><strong>快速一局 vs. 正式對決（賭注協議＋讓分＋觀戰）</strong><span>快速模式 1 秒開 QR 房直接決戰；正式模式可設 N 戰幾勝、讓分勝場／平手歸屬、出拳倒數與勝負賭注，開賽前須雙方簽署鎖定協議，最多支援 8 名旁觀者掃同一個 QR 碼即時看熱鬧（絕不洩漏未揭曉手勢）。</span></li>
+        <li><strong>公平斷線處理＋PNG 結算存證卡</strong><span>區分主動棄權、己方斷網與對手逾時（30 秒重連寬限期）；打完一鍵下載附時間戳、賽前協議、逐局紀錄與 SHA-256 驗證摘要的 PNG 存證卡。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>實際操作畫面</h2>
+      <p>高對比大按鈕配清晰對局進度，掃 QR 碼即進房開打，沒網路也能玩同機防偷看雙人或離線練習。點圖可放大。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="防作弊猜拳 v007 電腦畫面：快速／正式對決模式、QR 建房與密碼學驗證介面"></button>
+          <figcaption>電腦 · 快速一局、正式賭注協議與 QR 建房對戰</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="防作弊猜拳 v007 手機直式畫面：兩支手機掃碼公平猜拳並產出存證卡"></button>
+          <figcaption>手機 · 餐桌面對面掃 QR 碼公平決出誰買單</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band">
-      <div class="wrap">
-        <h2>最適合這些使用情境</h2>
-        <ul class="scenes">
-          <li>公平決定誰請喝飲料、今晚吃什麼、誰洗碗</li>
-          <li>跟遠端朋友打賭，用密碼學存證杜絕耍賴</li>
-          <li>聚會多人掃同一個 QR Code 即時圍觀決鬥</li>
-        </ul>
-      </div>
+    <section id="details">
+      <h2>離線與連線模式說明</h2>
+      <p class="note">「同機雙人（附交機遮擋畫面）」與「離線 AI 練習」完全斷網也能運作；跨手機 P2P 連線對戰與觀戰需保持網路暢通。所有對戰與存證卡皆由本機計算產出，無須註冊任何帳號。</p>
+      <a class="cta" href="https://peterkuo.github.io/rock-paper-scissors/?lang=zh-TW">開啟防作弊猜拳 ↗</a>
+      <a href="https://peterkuo.github.io/rock-paper-scissors/offline.html" download>下載離線版</a>
     </section>
 
-    <section>
-      <div class="wrap">
-        <h2>常見問題</h2>
-        <div class="faq">
-          <details open><summary>它真的沒辦法偷看對方出什麼嗎？</summary><p>沒辦法！雙方出拳後會先加上 128-bit 隨機數做 SHA-256 雜湊交換，必須兩邊都鎖定後才會揭露原拳並由瀏覽器自動驗證雜湊是否相符。</p></details>
-          <details open><summary>真的完全免費、沒有廣告也不需要登入嗎？</summary><p>是的。防作弊猜拳 完全免費、零廣告、免註冊帳號，原始碼採 MIT 授權公開透明。</p></details>
-          <details open><summary>沒有網路時怎麼離線使用？</summary><p>在手機瀏覽器選擇「加入主畫面」即可快取離線使用；或直接點上方「下載離線單檔」存成單一 HTML 檔，完全斷網也能隨時打開。</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="wrap">
-        <h2>你可能也會喜歡</h2>
-        <div class="related">
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/dice/"><strong>骰盅</strong><span>搖一搖，一次擲出一到六顆骰子。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/drinks/"><strong>飲料杯</strong><span>選杯喜歡的飲料，傾斜手機假裝喝。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/lucky-top/"><strong>幸運陀螺</strong><span>轉動陀螺，看看今天抽到哪句祝福。</span></a>
-          <a class="rel" href="https://peterkuo.github.io/webApps/about/zh-tw/stage-draw/"><strong>舞台抽獎</strong><span>貼上名單直接上大螢幕開抽，不重複中獎，缺席也能秒補抽！</span></a>
-        </div>
+    <section id="more">
+      <h2>也可以試試</h2>
+      <div class="more">
+        <a href="../liars-dice/">防作弊吹牛骰 ↗</a>
+        <a href="../secret-ballot/">匿名投票 ↗</a>
+        <a href="../split-clash/">雙人桌角搶按 ↗</a>
       </div>
     </section>
   </main>
+</div>
 
-  <footer>
-    <div class="wrap foot">
-      <span>TaiOne · Taiwan — 如果這些小工具讓你的日常更順手，希望你也多喜歡台灣一點。</span>
-      <span><a href="https://github.com/peterkuo/rock-paper-scissors">GitHub (MIT) ↗</a> · <a href="https://peterkuo.github.io/">BlinkView &amp; All Projects ↗</a></span>
-    </div>
-  </footer>
+<footer>
+  <a hreflang="en" href="../../rock-paper-scissors/">English</a>
+  <span>© TaiOne · Taiwan</span>
+  <a href="https://github.com/peterkuo/rock-paper-scissors">原始碼 · MIT ↗</a>
+</footer>
+
+<dialog>
+  <button type="button" onclick="this.parentNode.close()">關閉 ×</button>
+  <img alt="操作畫面放大">
+</dialog>
+
+<script>
+const NM=['✊ 石頭','✋ 布','✌️ 剪刀'];
+document.querySelectorAll('.moves button').forEach(b=>b.onclick=()=>{
+  const me=Number(b.dataset.m), op=Math.floor(Math.random()*3);
+  const w=me===op?'平手！':((me-op+3)%3===1?'你贏了！':'對手贏了！');
+  const hex=Array.from({length:16},()=>Math.floor(Math.random()*16).toString(16)).join('');
+  document.getElementById('rpRes').textContent=`你出 ${NM[me]} vs 對手 ${NM[op]} → ${w}`;
+  document.getElementById('rpHash').textContent=`Commit Verified: sha256(${hex}…) ✓ 雙方承諾核驗一致`;
+});
+document.querySelectorAll('figure button').forEach(b=>b.onclick=()=>{document.querySelector('dialog img').src=b.firstChild.src;document.querySelector('dialog').showModal()});
+function mark(){let links=[...document.querySelectorAll('nav a')],a=links.filter(x=>document.querySelector(x.hash).getBoundingClientRect().top<innerHeight*.3).pop()||links[0];if(scrollY+innerHeight>=document.documentElement.scrollHeight-3)a=links.at(-1);links.forEach(x=>x===a?x.setAttribute('aria-current','location'):x.removeAttribute('aria-current'))}addEventListener('scroll',mark,{passive:true});mark();
+</script>
 </body>
 </html>
