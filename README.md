@@ -4,7 +4,7 @@ All About pages follow the [Web App editorial constitution (Traditional Chinese)
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 756 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 766 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -72,6 +72,16 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Othello Brilliant](https://peterkuo.github.io/othello-brilliant/) | [othello-brilliant](https://github.com/peterkuo/othello-brilliant) |
 | [Quoridor Brilliant](https://peterkuo.github.io/quoridor-brilliant/) | [quoridor-brilliant](https://github.com/peterkuo/quoridor-brilliant) |
 | [Hive Brilliant](https://peterkuo.github.io/hive-brilliant/) | [hive-brilliant](https://github.com/peterkuo/hive-brilliant) |
+| [Oslo Ruter Reis vs 30-Day Ticket 2026 Calculator](https://peterkuo.github.io/no-ruter-reis/) | [no-ruter-reis](https://github.com/peterkuo/no-ruter-reis) |
+| [Auckland AT HOP Fare Cap](https://peterkuo.github.io/nz-at-hop-cap/) | [nz-at-hop-cap](https://github.com/peterkuo/nz-at-hop-cap) |
+| [Warsaw WTP Commuter Pass vs. Karta Warszawiaka & Single Ticket Calculator (PL)](https://peterkuo.github.io/pl-bilet-miejski/) | [pl-bilet-miejski](https://github.com/peterkuo/pl-bilet-miejski) |
+| [Delhi Metro Fare & Smart Card 10%+10% Off-Peak Calculator (IN)](https://peterkuo.github.io/in-delhi-metro/) | [in-delhi-metro](https://github.com/peterkuo/in-delhi-metro) |
+| [Milan ATM Commuter Pass & 730 Tax Credit Calculator (IT)](https://peterkuo.github.io/it-atm-milano/) | [it-atm-milano](https://github.com/peterkuo/it-atm-milano) |
+| [CDMX Tarjeta MI](https://peterkuo.github.io/mx-metrobus/) | [mx-metrobus](https://github.com/peterkuo/mx-metrobus) |
+| [Malaysia Rapid KL My50 vs. Rapid Bulanan & Cashless Fare Calculator (MY)](https://peterkuo.github.io/my-my50-pass/) | [my-my50-pass](https://github.com/peterkuo/my-my50-pass) |
+| [Philippines Metro Manila LRT-1, LRT-2 & MRT-3 Beep Card vs. SJT Fare Calculator (PH)](https://peterkuo.github.io/ph-lrt-mrt-fare/) | [ph-lrt-mrt-fare](https://github.com/peterkuo/ph-lrt-mrt-fare) |
+| [Portugal Passe Ferroviário Verde vs. Navegante Calculator (PT)](https://peterkuo.github.io/pt-passe-verde/) | [pt-passe-verde](https://github.com/peterkuo/pt-passe-verde) |
+| [Riyadh Metro & Bus Darb Pass Calculator](https://peterkuo.github.io/sa-riyadh-pass/) | [sa-riyadh-pass](https://github.com/peterkuo/sa-riyadh-pass) |
 | [Random Number Generator](https://peterkuo.github.io/random-number/) | [random-number](https://github.com/peterkuo/random-number) |
 | [Seat Draw](https://peterkuo.github.io/seat-draw/) | [seat-draw](https://github.com/peterkuo/seat-draw) |
 | [Secret Match](https://peterkuo.github.io/secret-match/) | [secret-match](https://github.com/peterkuo/secret-match) |
