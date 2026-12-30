@@ -113,7 +113,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Dice Tray](https://peterkuo.github.io/dice-tray/) | [dice-tray](https://github.com/peterkuo/dice-tray) |
 | [Fair Sample](https://peterkuo.github.io/fair-sample/) | [fair-sample](https://github.com/peterkuo/fair-sample) |
 | [Gilt Fox & Steed](https://peterkuo.github.io/gilt-steed/) | [gilt-steed](https://github.com/peterkuo/gilt-steed) |
-| [Hourglass](https://peterkuo.github.io/hourglass/) | [hourglass](https://github.com/peterkuo/hourglass) |
+| [Walnut Hourglass](https://peterkuo.github.io/hourglass/) | [hourglass](https://github.com/peterkuo/hourglass) |
 | [APR Lab](https://peterkuo.github.io/apr-lab/) | [apr-lab](https://github.com/peterkuo/apr-lab) |
 | [Energy Lab](https://peterkuo.github.io/energy-lab/) | [energy-lab](https://github.com/peterkuo/energy-lab) |
 | [Germany Deutschlandticket & Jobticket Calculator (DE)](https://peterkuo.github.io/de-deutschlandticket/) | [de-deutschlandticket](https://github.com/peterkuo/de-deutschlandticket) |
@@ -244,7 +244,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Screen Check](https://peterkuo.github.io/screen-check/) | [screen-check](https://github.com/peterkuo/screen-check) |
 | [Japan Withholding + Invoice Calc](https://peterkuo.github.io/jp-invoice-calc/) | [jp-invoice-calc](https://github.com/peterkuo/jp-invoice-calc) |
 | [I Ching Coins](https://peterkuo.github.io/iching-coins/) | [iching-coins](https://github.com/peterkuo/iching-coins) |
-| [Hourglass](https://peterkuo.github.io/sand-glass/) | [sand-glass](https://github.com/peterkuo/sand-glass) |
+| [Tilt Hourglass](https://peterkuo.github.io/sand-glass/) | [sand-glass](https://github.com/peterkuo/sand-glass) |
 | [US Health Plan Showdown](https://peterkuo.github.io/us-plan-showdown/) | [us-plan-showdown](https://github.com/peterkuo/us-plan-showdown) |
 | [Stage Cue](https://peterkuo.github.io/stage-cue/) | [stage-cue](https://github.com/peterkuo/stage-cue) |
 | [Breath Halo](https://peterkuo.github.io/breath-halo/) | [breath-halo](https://github.com/peterkuo/breath-halo) |
@@ -338,7 +338,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Shogi Master](https://peterkuo.github.io/shogi-master/) | [shogi-master](https://github.com/peterkuo/shogi-master) |
 | [Sichuan Bloody Battle Mahjong](https://peterkuo.github.io/sichuan-mahjong/) | [sichuan-mahjong](https://github.com/peterkuo/sichuan-mahjong) |
 | [Skat Classic](https://peterkuo.github.io/skat/) | [skat](https://github.com/peterkuo/skat) |
-| [Klondike Solitaire](https://peterkuo.github.io/solitaire/) | [solitaire](https://github.com/peterkuo/solitaire) |
+| [Klondike Solitaire · Daily Challenge](https://peterkuo.github.io/solitaire/) | [solitaire](https://github.com/peterkuo/solitaire) |
 | [Emergency and Home Card](https://peterkuo.github.io/sos-card/) | [sos-card](https://github.com/peterkuo/sos-card) |
 | [Spades Classic](https://peterkuo.github.io/spades/) | [spades](https://github.com/peterkuo/spades) |
 | [Spider Solitaire Classic](https://peterkuo.github.io/spider-solitaire/) | [spider-solitaire](https://github.com/peterkuo/spider-solitaire) |
@@ -488,7 +488,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Sketch Board](https://peterkuo.github.io/sketch-whiteboard/) | [sketch-whiteboard](https://github.com/peterkuo/sketch-whiteboard) |
 | [Skincare Routine](https://peterkuo.github.io/skincare-routine/) | [skincare-routine](https://github.com/peterkuo/skincare-routine) |
 | [Sleep Cycle Calc](https://peterkuo.github.io/sleep-cycle/) | [sleep-cycle](https://github.com/peterkuo/sleep-cycle) |
-| [Klondike Solitaire](https://peterkuo.github.io/solitaire-klondike/) | [solitaire-klondike](https://github.com/peterkuo/solitaire-klondike) |
+| [Klondike Solitaire · 300 Deals](https://peterkuo.github.io/solitaire-klondike/) | [solitaire-klondike](https://github.com/peterkuo/solitaire-klondike) |
 | [SQL Sandbox](https://peterkuo.github.io/sql-sandbox/) | [sql-sandbox](https://github.com/peterkuo/sql-sandbox) |
 | [Step Beat](https://peterkuo.github.io/step-beat/) | [step-beat](https://github.com/peterkuo/step-beat) |
 | [Stretch Flow](https://peterkuo.github.io/stretch-flow/) | [stretch-flow](https://github.com/peterkuo/stretch-flow) |

@@ -302,7 +302,7 @@ const messages = {
     "summary248": "Sichuan Bloody Battle Mahjong — 108-tile pure suited mahjong with Swap-Three, Dingque void suit, Wind and Rain kong payouts, Multi-Ron, Lv.1–6 AI, exact shanten evaluation, Mental Poker SRA P2P, and offline HTML.",
     "app249": "Skat Classic",
     "summary249": "Skat Classic — Germany’s classic 3-player 32-card 1v2 trick-taking game with official ISPA Reizen bidding, Suit/Grand/Null games, Spitzen multiplier, Ramsch/Seeger/Kontra variants, Lv.1–6 AI with exact =4-trick solver, 4×8 card tracker, 10 puzzles, Mental...",
-    "app250": "Klondike Solitaire",
+    "app250": "Klondike Solitaire · Daily Challenge",
     "summary250": "Klondike Solitaire — classic single-player card game with smooth click and drag controls, guaranteed winnable deals, daily challenge sharing with QR, Lv.1–6 fair hint engine, 10 puzzles, 18 languages, and offline HTML.",
     "app251": "Emergency and Home Card",
     "summary251": "Emergency and Home Card — 100% offline senior medical ID, 9:19.5 lock screen generator, 300dpi foldable wallet card, and large-print taxi drop-off landmark card.",
@@ -642,7 +642,7 @@ const messages = {
     "summary248": "108 張純花色四川血戰到底麻將，支援換三張、定缺、刮風下雨、一炮多響、6 級 AI 與 P2P。",
     "app249": "斯卡特",
     "summary249": "德國經典三人 32 張 1v2 斯卡特撲克，支援 ISPA 叫牌、花色／Grand／Null 局、6 級 AI 與 P2P。",
-    "app250": "經典接龍",
+    "app250": "經典接龍・每日挑戰",
     "summary250": "純淨零廣告經典紙牌接龍，支援翻 1／翻 3 張、點擊與拖曳操作、智慧解法提示與每日挑戰。",
     "app251": "急診鎖屏與回家地標卡",
     "summary251": "100% 離線長輩醫療急救鎖屏桌布、300dpi 折疊皮夾卡與大字計程車回家地標卡產生器。",
@@ -982,7 +982,7 @@ const messages = {
     "summary248": "108 张纯花色四川血战到底麻将，支持换三张、定缺、刮风下雨、一炮多响、6 级 AI 与 P2P。",
     "app249": "斯卡特",
     "summary249": "德国经典三人 32 张 1v2 斯卡特扑克，支持 ISPA 叫牌、花色／Grand／Null 局、6 级 AI 与 P2P。",
-    "app250": "经典接龙",
+    "app250": "经典接龙・每日挑战",
     "summary250": "纯净零广告经典纸牌接龙，支持翻 1／翻 3 张、点击与拖拽操作、智能解法提示与每日挑战。",
     "app251": "急诊锁屏与回家地标卡",
     "summary251": "100% 离线长辈医疗急救锁屏壁纸、300dpi 折叠钱包卡与大字出租车回家地标卡生成器。",
@@ -1322,7 +1322,7 @@ const messages = {
     "summary248": "換三張・定缺・刮風下雨・一砲多響まで完全再現した108枚四川血戦麻雀。6段階AI・P2P対応。",
     "app249": "スカート",
     "summary249": "ISPA公式ライツェン叫牌・スート／グランド／ヌル局・6段階AI・P2P対応の3人ドイツ・スカート。",
-    "app250": "クロンダイク",
+    "app250": "クロンダイク・毎日チャレンジ",
     "summary250": "広告なしの定番クロンダイク・ソリティア。1枚/3枚めくり・滑らか操作・ヒント・日替わり挑戦。",
     "app251": "緊急医療・帰宅カード",
     "summary251": "100%オフラインの緊急医療ロック画面壁紙・300dpi折畳み携帯カード・大文字帰宅案内カード作成。",
@@ -1662,7 +1662,7 @@ const messages = {
     "summary248": "환삼장·정결·다중 론까지 완벽 구현한 108패 사천 혈전 마작. 6단계 AI, 샹텐 평가, P2P 지원.",
     "app249": "스카트",
     "summary249": "공식 ISPA 라이첸 비딩, 그랜드·눌 게임, 6단계 AI와 P2P를 갖춘 독일 3인 스카트 카드 게임.",
-    "app250": "솔리테어",
+    "app250": "솔리테어 · 오늘의 도전",
     "summary250": "광고 없는 클래식 클론다이크 솔리테어. 1장/3장 뽑기, 부드러운 조작, 힌트, 데일리 챌린지.",
     "app251": "응급 의료·귀가 카드",
     "summary251": "100% 오프라인 어르신 응급 의료 잠금화면·300dpi 지갑 카드·큰 글씨 귀가 안내 카드 생성기.",
@@ -2002,7 +2002,7 @@ const messages = {
     "summary248": "Mahjong Sichuan de 108 fichas con intercambio de 3, palo ausente, Multi-Ron, IA de 6 niveles y P2P.",
     "app249": "Skat Clásico",
     "summary249": "Skat alemán de 3 jugadores y 32 cartas con subasta ISPA, Grand/Null, IA de 6 niveles y P2P.",
-    "app250": "Solitario Klondike",
+    "app250": "Solitario Klondike · Reto diario",
     "summary250": "Solitario Klondike clásico sin anuncios con robo de 1 o 3 cartas, control fluido, pistas y reto diario.",
     "app251": "Tarjeta médica y hogar",
     "summary251": "Generador 100 % offline de pantalla de bloqueo médica, tarjeta plegable 300dpi y tarjeta grande de regreso a casa.",
@@ -2342,7 +2342,7 @@ const messages = {
     "summary248": "Mahjong Sichuan de 108 peças com troca de 3, naipe ausente, Multi-Ron, IA de 6 níveis e P2P.",
     "app249": "Skat Clássico",
     "summary249": "Skat alemão de 3 jogadores e 32 cartas com leilão ISPA, Grand/Null, IA de 6 níveis e P2P.",
-    "app250": "Paciência",
+    "app250": "Paciência · Desafio diário",
     "summary250": "Paciência Klondike clássica sem anúncios com 1 ou 3 cartas, arraste suave, dicas e desafio diário.",
     "app251": "Cartão médico e retorno",
     "summary251": "Gerador 100% offline de tela de bloqueio médica, cartão dobrável 300dpi e cartão grande de retorno para casa.",
@@ -2682,7 +2682,7 @@ const messages = {
     "summary248": "Mahjong Sichuan à 108 tuiles avec échange de 3, couleur absente, Multi-Ron, IA 6 niveaux et P2P.",
     "app249": "Skat Classique",
     "summary249": "Skat allemand à 3 joueurs et 32 cartes avec enchères ISPA, Grand/Null, IA 6 niveaux et P2P.",
-    "app250": "Solitaire Klondike",
+    "app250": "Solitaire Klondike · Défi du jour",
     "summary250": "Solitaire Klondike classique sans pub avec pioche 1 ou 3 cartes, glisser-déposer fluide et défi du jour.",
     "app251": "Carte urgence et retour",
     "summary251": "Générateur 100 % hors ligne d'écran de verrouillage médical, carte portefeuille 300dpi et carte de retour.",
@@ -3022,7 +3022,7 @@ const messages = {
     "summary248": "Sichuan-Mahjong mit 108 Steinen, 3-Tausch, Fehlmuster, Multi-Ron, 6 KI-Stufen und P2P.",
     "app249": "Skat Klassisch",
     "summary249": "Klassischer 3-Spieler-Skat mit 32 Karten, ISPA-Reizen, Farb-/Grand-/Nullspiel, 6 KI-Stufen und P2P.",
-    "app250": "Klondike Solitär",
+    "app250": "Klondike Solitär · Tagesaufgabe",
     "summary250": "Werbefreies Klondike-Solitär mit 1er-/3er-Zug, flüssiger Steuerung, Hinweisen und Tages-Challenge.",
     "app251": "Notfall- and Heimwegkarte",
     "summary251": "100 % Offline-Generator für Notfall-Sperrbildschirm, faltbare 300-dpi-Ausweiskarte und Heimweg-Karte.",
@@ -3362,7 +3362,7 @@ const messages = {
     "summary248": "Mahjong Sichuan a 108 tessere con scambio di 3, seme mancante, Multi-Ron, IA a 6 livelli e P2P.",
     "app249": "Skat Classico",
     "summary249": "Skat tedesco per 3 giocatori e 32 carte con licita ISPA, Grand/Null, IA a 6 livelli e P2P.",
-    "app250": "Solitario Klondike",
+    "app250": "Solitario Klondike · Sfida quotidiana",
     "summary250": "Solitario Klondike classico senza pubblicità con pesca 1 o 3 carte, comandi fluidi e sfida quotidiana.",
     "app251": "Scheda medica e rientro",
     "summary251": "Generatore 100% offline di schermata di blocco medica, tessera pieghevole 300dpi e scheda rientro a casa.",
@@ -3702,7 +3702,7 @@ const messages = {
     "summary248": "Сычуаньский маджонг на 108 костей с обменом трёх, отказом от масти, мульти-роном, ИИ и P2P.",
     "app249": "Скат",
     "summary249": "Немецкий Скат на 3 игроков и 32 карты с торговлей ISPA, Гранд/Нуль, 6 уровнями ИИ и P2P.",
-    "app250": "Косынка",
+    "app250": "Косынка · Задача дня",
     "summary250": "Классическая Косынка без рекламы: по 1 или 3 карты, плавное управление, подсказки и дейлики.",
     "app251": "Медкарта и адрес дома",
     "summary251": "100% офлайн-генератор экстренных обоев блокировки, складной медкарты 300dpi и крупной карточки адреса.",
@@ -4042,7 +4042,7 @@ const messages = {
     "summary248": "108 taşlı Sichuan Kanlı Savaş Mahjong: üçlü takas, eksik renk, çoklu Ron, 6 seviyeli YZ ve P2P.",
     "app249": "Klasik Skat",
     "summary249": "32 kartlık Alman 3 oyunculu Skat: resmi ISPA ihalesi, Grand/Null, 6 seviyeli YZ ve P2P.",
-    "app250": "Klasik Solitaire",
+    "app250": "Klondike · Günlük görev",
     "summary250": "Reklamsız klasik Klondike Solitaire: 1/3 kart çekme, akıcı kontrol, ipuçları ve günlük görev.",
     "app251": "Acil sağlık ve ev kartı",
     "summary251": "Tamamen çevrimdışı acil tıbbi kilit ekranı, 300dpi katlanır cüzdan kartı ve büyük yazılı eve dönüş kartı.",
@@ -4382,7 +4382,7 @@ const messages = {
     "summary248": "ماجونغ سيتشوان بـ 108 قطع مع تبديل ثلاثي وتعدد الفائزين و6 مستويات ذكاء اصطناعي وP2P.",
     "app249": "سكات الكلاسيكية",
     "summary249": "لعبة سكات الألمانية لـ 3 لاعبين بـ 32 بطاقة مع مزايدة ISPA و6 مستويات ذكاء اصطناعي وP2P.",
-    "app250": "سوليتير كلوندايك",
+    "app250": "سوليتير كلوندايك · التحدي اليومي",
     "summary250": "سوليتير كلوندايك الكلاسيكية بلا إعلانات مع سحب بطاقة أو 3 وتلميحات ذكية وتحدي يومي.",
     "app251": "بطاقة الطوارئ والعودة",
     "summary251": "منشئ محلي 100% لخلفية قفل طبية طارئة وبطاقة محفظة 300dpi وبطاقة عنوان عودة بخط كبير.",
@@ -4722,7 +4722,7 @@ const messages = {
     "summary248": "108-टाइल सिचुआन माहजोंग: स्वैप-थ्री, डिंगक्यू, मल्टी-रॉन, 6-स्तरीय एआई और P2P।",
     "app249": "स्कैट क्लासिक",
     "summary249": "32-कार्ड जर्मन 3-खिलाड़ी स्काट: आधिकारिक ISPA बिडिंग, ग्रैंड/नल, 6-स्तरीय एआई और P2P।",
-    "app250": "क्लोंडाइक सॉलिटेयर",
+    "app250": "क्लोंडाइक सॉलिटेयर · दैनिक चुनौती",
     "summary250": "विज्ञापन-मुक्त क्लासिक क्लोंडाइक सॉलिटेयर: 1/3 कार्ड ड्रॉ, स्मूद कंट्रोल, हिंट और दैनिक चुनौती।",
     "app251": "आपातकालीन व घर कार्ड",
     "summary251": "100% ऑफ़लाइन इमरजेंसी मेडिकल लॉक स्क्रीन, 300dpi वॉलेट कार्ड और बड़े अक्षरों वाला घर-वापसी कार्ड।",
@@ -5062,7 +5062,7 @@ const messages = {
     "summary248": "১০৮ টাইলসের সিচুয়ান মাহজং: সোয়াপ-থ্রি, মাল্টি-রন, ৬ স্তরের এআই ও P2P।",
     "app249": "স্ক্যাট ক্লাসিক",
     "summary249": "৩২ কার্ডের জার্মান ৩ জনের স্কাট: ISPA বিডিং, গ্র্যান্ড/নাল, ৬ স্তরের এআই ও P2P।",
-    "app250": "সলিটায়ার",
+    "app250": "সলিটায়ার · দৈনিক চ্যালেঞ্জ",
     "summary250": "বিজ্ঞাপনমুক্ত ক্লাসিক ক্লনডাইক সলিটায়ার: ১/৩ কার্ড ড্র, স্মুথ কন্ট্রোল ও দৈনিক চ্যালেঞ্জ।",
     "app251": "জরুরি স্বাস্থ্য ও বাড়ি কার্ড",
     "summary251": "১০০% অফলাইন জরুরি মেডিকেল লক স্ক্রিন, ৩০০dpi ওয়ালেট কার্ড ও বড় লেখার বাড়ি ফেরার কার্ড।",
@@ -5402,7 +5402,7 @@ const messages = {
     "summary248": "Mahjong Sichuan 108 ubin dengan tukar-3, Dingque, Multi-Ron, AI 6 tingkat, dan P2P.",
     "app249": "Skat Klasik",
     "summary249": "Skat Jerman 3 pemain 32 kartu dengan lelang ISPA, Suit/Grand/Null, AI 6 tingkat, dan P2P.",
-    "app250": "Solitaire Klasik",
+    "app250": "Solitaire · Tantangan harian",
     "summary250": "Klondike Solitaire klasik bebas iklan dengan tarik 1/3 kartu, kontrol halus, petunjuk, dan tantangan harian.",
     "app251": "Kartu Darurat and Pulang",
     "summary251": "Pembuat 100% offline layar kunci medis darurat, kartu dompet lipat 300dpi, dan kartu pulang huruf besar.",
@@ -5742,7 +5742,7 @@ const messages = {
     "summary248": "Mạt chược Tứ Xuyên 108 quân với đổi 3 quân, định khuyết, đa ù, AI 6 cấp và P2P.",
     "app249": "Bài Skat",
     "summary249": "Bài Skat Đức 3 người 32 lá chuẩn đấu giá ISPA, Grand/Null, AI 6 cấp và P2P.",
-    "app250": "Solitaire Cổ điển",
+    "app250": "Solitaire · Thử thách mỗi ngày",
     "summary250": "Solitaire Klondike cổ điển không quảng cáo, rút 1 hoặc 3 lá, thao tác mượt và thử thách hằng ngày.",
     "app251": "Thẻ cấp cứu and về nhà",
     "summary251": "Tạo 100% ngoại tuyến màn hình khóa y tế khẩn cấp, thẻ ví 300dpi và thẻ chỉ đường về nhà chữ lớn.",
@@ -6082,7 +6082,7 @@ const messages = {
     "summary248": "ไพ่นกกระจอกเสฉวน 108 ตัว ครบกฎแลก 3 ใบ ตัดสี กงจ่ายทันที ชนะพร้อมกัน และ AI 6 ระดับ",
     "app249": "สกาต",
     "summary249": "ไพ่สกาตเยอรมัน 3 คน 32 ใบ ครบกติกาประมูล ISPA โหมด Grand/Null AI 6 ระดับ และ P2P",
-    "app250": "โซลิแทร์คลาสสิก",
+    "app250": "โซลิแทร์ · ท้าทายรายวัน",
     "summary250": "โซลิแทร์คลอนไดก์คลาสสิกไร้โฆษณา เลือกจั่ว 1 หรือ 3 ใบ ลากวางลื่นไหล พร้อมโจทย์ประจำวัน",
     "app251": "บัตรฉุกเฉินและกลับบ้าน",
     "summary251": "สร้างภาพล็อกหน้าจอข้อมูลแพทย์ฉุกเฉิน การ์ดพับ 300dpi และการ์ดบอกทางกลับบ้านตัวใหญ่แบบออฟไลน์",
@@ -30707,5 +30707,176 @@ for (const [code, labels] of Object.entries({
     "summary767": "ประเมินค่าเดินทาง Bangkok BTS ตามความถี่ในการเดินทาง",
     "app768": "คำนวณบัตรรายเดือนรถไฟฟ้าเวียดนาม (โฮจิมินห์และฮานอย) เทียบตั๋วเที่ยวเดียว (VN)",
     "summary768": "ประเมินค่าเดินทาง Vietnam Metro ตามความถี่ในการเดินทาง"
+  }
+})) Object.assign(messages[code], labels);
+
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app400": "Klondike Solitaire · 300 Deals"
+  },
+  "zh-TW": {
+    "app400": "經典接龍・300 局"
+  },
+  "zh-CN": {
+    "app400": "经典接龙・300 局"
+  },
+  "ja": {
+    "app400": "クロンダイク・300 問"
+  },
+  "ko": {
+    "app400": "솔리테어 · 300판"
+  },
+  "es": {
+    "app400": "Solitario Klondike · 300 partidas"
+  },
+  "pt": {
+    "app400": "Paciência · 300 jogos"
+  },
+  "fr": {
+    "app400": "Solitaire Klondike · 300 parties"
+  },
+  "de": {
+    "app400": "Klondike Solitär · 300 Spiele"
+  },
+  "it": {
+    "app400": "Solitario Klondike · 300 partite"
+  },
+  "ru": {
+    "app400": "Косынка · 300 раскладов"
+  },
+  "tr": {
+    "app400": "Klondike · 300 oyun"
+  },
+  "ar": {
+    "app400": "سوليتير كلوندايك · ٣٠٠ توزيعة"
+  },
+  "hi": {
+    "app400": "क्लोंडाइक सॉलिटेयर · 300 बाज़ियाँ"
+  },
+  "bn": {
+    "app400": "সলিটায়ার · ৩০০টি খেলা"
+  },
+  "id": {
+    "app400": "Solitaire · 300 permainan"
+  },
+  "vi": {
+    "app400": "Solitaire · 300 ván"
+  },
+  "th": {
+    "app400": "โซลิแทร์ · 300 เกม"
+  }
+})) Object.assign(messages[code], labels);
+
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app156": "Tilt Hourglass"
+  },
+  "zh-TW": {
+    "app156": "傾斜沙漏"
+  },
+  "zh-CN": {
+    "app156": "倾斜沙漏"
+  },
+  "ja": {
+    "app156": "傾ける砂時計"
+  },
+  "ko": {
+    "app156": "기울이는 모래시계"
+  },
+  "es": {
+    "app156": "Reloj de arena inclinable"
+  },
+  "pt": {
+    "app156": "Ampulheta inclinável"
+  },
+  "fr": {
+    "app156": "Sablier inclinable"
+  },
+  "de": {
+    "app156": "Kippbare Sanduhr"
+  },
+  "it": {
+    "app156": "Clessidra inclinabile"
+  },
+  "ru": {
+    "app156": "Наклонные песочные часы"
+  },
+  "tr": {
+    "app156": "Eğilebilir kum saati"
+  },
+  "ar": {
+    "app156": "ساعة رملية قابلة للإمالة"
+  },
+  "hi": {
+    "app156": "झुकने वाली रेत घड़ी"
+  },
+  "bn": {
+    "app156": "কাত করা বালিঘড়ি"
+  },
+  "id": {
+    "app156": "Jam Pasir Miring"
+  },
+  "vi": {
+    "app156": "Đồng hồ cát nghiêng"
+  },
+  "th": {
+    "app156": "นาฬิกาทรายเอียงได้"
+  }
+})) Object.assign(messages[code], labels);
+
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app732": "Walnut Hourglass"
+  },
+  "zh-TW": {
+    "app732": "胡桃木沙漏"
+  },
+  "zh-CN": {
+    "app732": "胡桃木沙漏"
+  },
+  "ja": {
+    "app732": "クルミ材の砂時計"
+  },
+  "ko": {
+    "app732": "호두나무 모래시계"
+  },
+  "es": {
+    "app732": "Reloj de arena de nogal"
+  },
+  "pt": {
+    "app732": "Ampulheta de nogueira"
+  },
+  "fr": {
+    "app732": "Sablier en noyer"
+  },
+  "de": {
+    "app732": "Sanduhr aus Nussbaum"
+  },
+  "it": {
+    "app732": "Clessidra in noce"
+  },
+  "ru": {
+    "app732": "Песочные часы из ореха"
+  },
+  "tr": {
+    "app732": "Ceviz ağacından kum saati"
+  },
+  "ar": {
+    "app732": "ساعة رملية من خشب الجوز"
+  },
+  "hi": {
+    "app732": "अखरोट की लकड़ी की रेत घड़ी"
+  },
+  "bn": {
+    "app732": "আখরোট কাঠের বালিঘড়ি"
+  },
+  "id": {
+    "app732": "Jam Pasir Kayu Walnut"
+  },
+  "vi": {
+    "app732": "Đồng hồ cát gỗ óc chó"
+  },
+  "th": {
+    "app732": "นาฬิกาทรายไม้วอลนัต"
   }
 })) Object.assign(messages[code], labels);
