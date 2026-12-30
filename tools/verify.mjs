@@ -877,7 +877,8 @@ test('regional languages are additive, discoverable and linked to the intended p
     const url = 'https://peterkuo.github.io/webApps/' + folder;
     assert.ok(sitemap.includes('<loc>' + url + '</loc>'), path);
     assert.ok(page.includes('https://peterkuo.github.io/' + slug + '/?lang='), path);
-    assert.ok(page.includes('/LICENSE') && page.includes('offline.html') && page.includes('<details>'), path);
+    const offline = slug === 'big-text-board' ? 'bigTextBoard.html' : 'offline.html';
+    assert.ok(page.includes('/LICENSE') && page.includes('href="https://peterkuo.github.io/' + slug + '/' + offline + '"') && page.includes('<details>'), path);
     for (const base of ['about/', 'about/zh-tw/']) {
       assert.ok(read(base + slug + '/index.html').includes('href="' + url + '"'), path);
       assert.ok(page.includes('href="https://peterkuo.github.io/webApps/' + base + slug + '/"'), path);

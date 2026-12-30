@@ -1,0 +1,30 @@
+.edition h1{font-size:clamp(1.85rem,3.05vw,2.75rem);line-height:1.3}
+.edition:lang(th) h1,.edition:lang(bn) h1,.edition:lang(hi) h1,.edition:lang(ar) h1{line-height:1.5}
+.edition .intro{gap:28px;align-items:start}
+.edition .flag{display:inline-block;padding:5px 0}
+.compare{padding:0 0 18px}
+.compare h2{font-size:1.05rem;margin:0 0 .5em}
+.choices,.keys,.selector{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-block:10px}
+.choices button,.keys button,.selector a,.selector span{border:1px solid #7c9796;border-radius:7px;min-height:44px;background:#fff;color:#154746;padding:8px 13px;cursor:pointer;font:600 .96rem/1.5 system-ui;overflow-wrap:anywhere}
+.choices button[aria-pressed=true],.keys .target,.selector span{background:#105f59;color:white;border-color:#105f59}
+.choices button[aria-pressed=true]::before{content:"✓ ";font-weight:bold}
+.choices button:hover,.keys button:hover{border-color:#062929;box-shadow:0 0 0 1px #062929}
+.choices .reset{background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:4px}
+.edition .reply{border-inline-start:4px solid #c99331;padding:6px 14px;margin:.7rem 0 .5rem;background:#f7f0db;color:#2c392f}
+.edition .keys{direction:ltr;border:1px solid #b8ceca;padding:9px;border-radius:8px;justify-content:center}
+.edition .keys button{min-width:46px}
+.keys output{width:100%;text-align:center;letter-spacing:.08em;font-weight:bold}
+.edition .more>div{min-width:0}
+.edition .more .selector{gap:8px}
+.edition a:focus-visible{outline:3px solid #a96301;outline-offset:3px}
+.edition footer a{min-height:44px}
+.edition .sample{display:inline-block;padding:.6em .15em;font-weight:bold}
+.edition .lang-editions{justify-content:space-between;max-width:1130px;margin:auto;padding-inline:22px}
+.edition .lang-editions div{display:flex;flex-wrap:wrap;gap:0 10px}
+.edition .lang-editions a,.edition .lang-editions span{min-height:44px}
+.edition .intro h1{margin-block:.25em}
+.edition .intro p.lead{margin-block:.65em 1em}
+.edition .more h2:first-child{margin-top:0}
+@media(max-width:800px){.edition .lang-editions{padding-inline:16px;font-size:14px}.edition .intro{display:flex;flex-direction:column;gap:12px}.edition .intro>*{width:100%}.edition .intro h1{font-size:1.75rem}.edition .more{flex-direction:column}.edition .more figure{width:min(100%,300px)}.edition .choices button{font-size:.92rem;padding:9px}.edition main{padding-top:12px}.edition .selector a{font-size:.89rem}}
+@media(min-width:801px){.edition .intro{grid-template-columns:minmax(0,4fr) minmax(0,6fr)}.edition .more figure{width:min(305px,36%)}}
+@media print{.choices,.keys,dialog,.lang-editions,.selector{display:none!important}}

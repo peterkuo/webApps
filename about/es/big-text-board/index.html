@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="editorial-guide" content="big-text-board">
+<title>Pizarra de Texto Grande | Cómo mostrar un mensaje en una estación ruidosa</title>
+<meta name="description" content="¿En qué andén sale el tren? Compara una frase completa con un solo número en la pantalla del teléfono. Aprende a recuperar un mensaje y a usar frases frecuentes.">
+<link rel="canonical" href="https://peterkuo.github.io/webApps/about/es/big-text-board/">
+<link rel="alternate" hreflang="es" href="https://peterkuo.github.io/webApps/about/es/big-text-board/">
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/big-text-board/">
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/big-text-board/">
+<link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/big-text-board/">
+<meta property="og:title" content="Pizarra de Texto Grande | ¿De qué andén sale el tren?">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://peterkuo.github.io/webApps/about/es/big-text-board/">
+<meta property="og:description" content="Cambia entre la frase y el número para ver cuánto crecen las letras en el mismo espacio.">
+<meta property="og:image" content="https://peterkuo.github.io/webApps/about/es/big-text-board/desktop.png">
+<meta property="og:image:alt" content="La frase «El tren sale del andén 4» en letras claras sobre fondo oscuro">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cómo mostrar un mensaje en una estación ruidosa","inLanguage":"es","image":"https://peterkuo.github.io/webApps/about/es/big-text-board/desktop.png","about":{"@type":"WebApplication","name":"Pizarra de Texto Grande","softwareVersion":"v041","url":"https://peterkuo.github.io/big-text-board/?lang=es"}}</script>
+<link rel="stylesheet" href="../../regional.css">
+<script defer src="../../regional.js"></script>
+<style>
+.choice{display:flex;gap:.6em;flex-wrap:wrap;margin-block:1em}
+.choice button{font:inherit;border:1px solid #165b50;color:#165b50;background:white;min-height:48px;padding:8px 14px;border-radius:6px;cursor:pointer}
+.choice button[aria-pressed=true]{background:#17443c;color:white;box-shadow:inset 0 0 0 3px white;text-decoration:underline;text-underline-offset:4px}
+.edition .more figure{align-self:center}
+.edition h1{line-height:1.3}
+.edition p,.edition h1,.edition h2,.edition summary{hyphens:auto;overflow-wrap:anywhere}
+</style>
+<link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/big-text-board/">
+<link rel="alternate" hreflang="ko" href="https://peterkuo.github.io/webApps/about/ko/big-text-board/">
+<link rel="alternate" hreflang="pt" href="https://peterkuo.github.io/webApps/about/pt/big-text-board/">
+<link rel="alternate" hreflang="ar" href="https://peterkuo.github.io/webApps/about/ar/big-text-board/">
+<link rel="alternate" hreflang="hi" href="https://peterkuo.github.io/webApps/about/hi/big-text-board/">
+</head>
+<body class="edition">
+<div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/big-text-board/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/big-text-board/">繁體中文</a><a lang="ja" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/big-text-board/">日本語</a><a lang="ko" hreflang="ko" href="https://peterkuo.github.io/webApps/about/ko/big-text-board/">한국어</a><span lang="es" aria-current="page">Español</span><a lang="pt" hreflang="pt" href="https://peterkuo.github.io/webApps/about/pt/big-text-board/">Português (Brasil)</a><a lang="ar" hreflang="ar" href="https://peterkuo.github.io/webApps/about/ar/big-text-board/">العربية</a><a lang="hi" hreflang="hi" href="https://peterkuo.github.io/webApps/about/hi/big-text-board/">हिन्दी</a></div>
+<main><div class="intro">
+<div>
+<a class="flag" href="https://peterkuo.github.io/webApps/?lang=es">TaiOne · Vista previa local</a>
+<h1>Pizarra de Texto Grande</h1>
+<p class="lead">Tu acompañante te pregunta de qué andén sale el tren. Justo entonces suena un aviso por los altavoces. Escribe un 4 y gira el teléfono para que pueda verlo.</p>
+<a class="go" href="https://peterkuo.github.io/big-text-board/?lang=es">Abrir la pizarra ↗</a>
+<h2>¿Cuándo basta con un número?</h2>
+<p>Elige qué quieres mostrar. Las dos capturas cambian a la vez para que puedas comparar el tamaño del texto en cada pantalla.</p>
+<div class="choice" role="group" aria-label="Mensaje de ejemplo">
+<button type="button" data-suffix="-short" aria-pressed="false">Solo el 4</button>
+<button type="button" data-suffix="" aria-pressed="true">El tren sale del andén 4</button>
+</div>
+<output aria-live="polite">La frase completa aclara que el 4 indica el andén y no la hora.</output>
+<noscript><p>Ver el número solo en <a href="desktop-short.png">la computadora</a> o en <a href="mobile-short.png">el teléfono</a>.</p></noscript>
+</div>
+<figure><button type="button"><img data-kind="desktop" src="desktop.png" alt="La computadora muestra «El tren sale del andén 4»" width="1280" height="800"></button><figcaption>Computadora · Pulsa la imagen para ampliarla.</figcaption></figure></div>
+<section class="more">
+<figure><button type="button"><img data-kind="mobile" src="mobile.png" loading="lazy" alt="El teléfono muestra «El tren sale del andén 4» en cinco líneas" width="390" height="844"></button><figcaption>Teléfono en vertical · Vista simulada de 390 × 844 píxeles.</figcaption></figure>
+<div>
+<h2>Una pantalla para escribir y conversar</h2>
+<ol><li>Toca el fondo oscuro y escribe lo que quieras decir. La pizarra ajusta el tamaño a medida que escribes.</li>
+<li>Si aparece «Listo» sobre el teclado, tócalo para cerrar el teclado. El texto se ajustará al espacio que queda libre.</li>
+<li>Muestra la pantalla a la otra persona. Para cambiar el mensaje, toca de nuevo el texto.</li></ol>
+<p>En el ejemplo del teléfono, la frase ocupa cinco líneas. Si la otra persona ya sabe que hablas del andén, puedes mostrar solo el 4. Si necesita más detalles, prueba a mostrar primero el andén y después la hora. Los mensajes muy largos pueden requerir desplazamiento.</p>
+<details><summary>¿Cómo muestro una frase sin volver a escribirla?</summary><p>Desliza el dedo hacia abajo desde el centro de la pizarra o pulsa F2 en la computadora. En «Frecuentes», elige «Un momento, por favor». Aparecerá directamente en la pizarra. También puedes añadir tus propias frases.</p></details>
+<h2>Si borras algo por error</h2>
+<p>Después de pulsar «Borrar», tienes seis segundos para elegir «Deshacer». Hazlo antes de empezar otro mensaje.</p>
+<h2>Antes de prestar el teléfono</h2>
+<p>Al borrar el texto de la pantalla, el mensaje puede quedar en «Recientes». Por defecto, la pizarra guarda el borrador y el historial en el dispositivo. El modo privado evita que se guarden nuevas conversaciones. Revisa también las frases frecuentes, que se guardan por separado.</p>
+<p>En el menú «?», la opción «Compartir esta app» envía el nombre de la aplicación y su enlace. El mensaje que muestras queda fuera del enlace. Si prefieres dictar, el micrófono y sus permisos dependen del teclado y del sistema del dispositivo.</p>
+<h2>Otras formas de mostrar un mensaje</h2>
+<ul><li><a href="https://peterkuo.github.io/webApps/about/scrolling-text/?lang=es">Mostrar un texto en movimiento (guía en inglés)</a></li>
+<li><a href="https://peterkuo.github.io/webApps/about/note-paper/?lang=es">Escribir una nota (guía en inglés)</a></li></ul>
+</div></section>
+<footer>Big Text Board · v041 · <a href="https://peterkuo.github.io/big-text-board/es/">Ayuda en español</a> · <a href="https://peterkuo.github.io/big-text-board/bigTextBoard.html">Descargar HTML para usar sin conexión</a> · <a href="https://github.com/peterkuo/big-text-board/blob/5fb3a489dbd1b79457483f02dc93980d33f1658e/LICENSE">Licencia MIT</a></footer>
+</main>
+<dialog aria-label="Captura ampliada"><button type="button">Cerrar ×</button><img alt=""></dialog>
+<script>
+const choices=document.querySelectorAll('[data-suffix]');
+for(const button of choices)button.onclick=()=>{
+ for(const option of choices)option.setAttribute('aria-pressed',String(button===option));
+ for(const image of document.querySelectorAll('img[data-kind]')){
+   const kind=image.dataset.kind;
+   image.src=kind+button.dataset.suffix+'.png';
+   image.alt=(kind==='desktop'?'La computadora':'El teléfono')+(button.dataset.suffix?' muestra el número 4 en grande':' muestra «El tren sale del andén 4»');
+ }
+ document.querySelector('output').textContent=button.dataset.suffix?'El número se ve más grande. Es útil si ya te han preguntado por el andén.':'La frase completa aclara que el 4 indica el andén y no la hora.';
+};
+</script></body></html>

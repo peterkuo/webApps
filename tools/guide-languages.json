@@ -890,5 +890,65 @@
   ],
   "vn-metro-pass": [
     "vi"
+  ],
+  "typing-studio": [
+    "ja",
+    "ko",
+    "es",
+    "pt",
+    "zh-CN",
+    "it",
+    "tr",
+    "bn",
+    "ru"
+  ],
+  "big-text-board": [
+    "ja",
+    "ko",
+    "es",
+    "pt",
+    "ar",
+    "hi"
+  ],
+  "teleprompter": [
+    "es",
+    "pt",
+    "ar",
+    "hi"
+  ],
+  "pdf-forge": [
+    "fr",
+    "de",
+    "es",
+    "zh-CN",
+    "it",
+    "tr",
+    "bn",
+    "ru"
+  ],
+  "redaction-pen": [
+    "fr",
+    "de",
+    "es"
+  ],
+  "sign-local": [
+    "fr",
+    "de",
+    "es"
+  ],
+  "seat-draw": [
+    "id",
+    "vi",
+    "th"
+  ],
+  "team-maker": [
+    "id",
+    "vi",
+    "th"
+  ],
+  "decision-wheel": [
+    "id",
+    "vi",
+    "th"
   ]
 }

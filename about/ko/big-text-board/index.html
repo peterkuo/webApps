@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="editorial-guide" content="big-text-board">
+<title>큰 글씨 대화판 | 지하철역에서 출구 번호를 한눈에 보여 주세요</title>
+<meta name="description" content="말소리가 잘 들리지 않는 곳에서 휴대폰으로 짧은 문장을 보여 주세요. ‘3번 출구’와 ‘3번 출구 앞에서 만나요’를 번갈아 보며 글자 크기와 줄바꿈을 비교할 수 있습니다.">
+<link rel="canonical" href="https://peterkuo.github.io/webApps/about/ko/big-text-board/">
+<link rel="alternate" hreflang="ko" href="https://peterkuo.github.io/webApps/about/ko/big-text-board/">
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/big-text-board/">
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/big-text-board/">
+<link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/big-text-board/">
+<meta property="og:title" content="큰 글씨 대화판 | ‘3번 출구’를 화면 가득">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://peterkuo.github.io/webApps/about/ko/big-text-board/">
+<meta property="og:description" content="지하철역 안내 방송에 목소리가 묻힐 때, 약속 장소를 큰 글씨로 보여 주세요.">
+<meta property="og:image" content="https://peterkuo.github.io/webApps/about/ko/big-text-board/desktop.png">
+<meta property="og:image:alt" content="검은 화면에 크게 표시된 약속 장소와 문장">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"지하철역에서 큰 글씨 대화판으로 약속 장소 알려 주기","inLanguage":"ko","image":"https://peterkuo.github.io/webApps/about/ko/big-text-board/desktop.png","about":{"@type":"WebApplication","name":"큰 글씨 대화판","softwareVersion":"v041","url":"https://peterkuo.github.io/big-text-board/?lang=ko"}}</script>
+<link rel="stylesheet" href="../../regional.css">
+<script defer src="../../regional.js"></script>
+<style>
+.choice{display:flex;gap:.6em;flex-wrap:wrap;margin-block:1em}
+.choice button{font:inherit;border:1px solid #165b50;color:#165b50;background:white;min-height:48px;padding:8px 14px;border-radius:6px;cursor:pointer}
+.choice button[aria-pressed=true]{background:#17443c;color:white;box-shadow:inset 0 0 0 3px white;text-decoration:underline;text-underline-offset:4px}
+.edition .more figure{align-self:center}
+.edition h1{line-height:1.3}
+.edition p,.edition h1,.edition h2,.edition summary{word-break:keep-all;overflow-wrap:anywhere}
+</style>
+<link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/big-text-board/">
+<link rel="alternate" hreflang="es" href="https://peterkuo.github.io/webApps/about/es/big-text-board/">
+<link rel="alternate" hreflang="pt" href="https://peterkuo.github.io/webApps/about/pt/big-text-board/">
+<link rel="alternate" hreflang="ar" href="https://peterkuo.github.io/webApps/about/ar/big-text-board/">
+<link rel="alternate" hreflang="hi" href="https://peterkuo.github.io/webApps/about/hi/big-text-board/">
+</head>
+<body class="edition">
+<div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/big-text-board/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/big-text-board/">繁體中文</a><a lang="ja" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/big-text-board/">日本語</a><span lang="ko" aria-current="page">한국어</span><a lang="es" hreflang="es" href="https://peterkuo.github.io/webApps/about/es/big-text-board/">Español</a><a lang="pt" hreflang="pt" href="https://peterkuo.github.io/webApps/about/pt/big-text-board/">Português (Brasil)</a><a lang="ar" hreflang="ar" href="https://peterkuo.github.io/webApps/about/ar/big-text-board/">العربية</a><a lang="hi" hreflang="hi" href="https://peterkuo.github.io/webApps/about/hi/big-text-board/">हिन्दी</a></div>
+<main><div class="intro">
+<div>
+<a class="flag" href="https://peterkuo.github.io/webApps/?lang=ko">TaiOne · 미리보기</a>
+<h1>큰 글씨 대화판</h1>
+<p class="lead">지하철역 개찰구 너머로 일행이 보입니다. 몇 번 출구로 가라고 말하는 순간 안내 방송이 겹칩니다. 이럴 때 휴대폰에 ‘3번 출구’라고 써서 보여 주세요.</p>
+<a class="go" href="https://peterkuo.github.io/big-text-board/?lang=ko">큰 글씨 대화판 열기 ↗</a>
+<h2>어느 쪽이 멀리서도 잘 보일까요?</h2>
+<p>문장을 골라 보세요. 같은 크기의 화면에서 글자가 얼마나 커지는지 컴퓨터와 휴대폰의 실제 앱 화면으로 비교할 수 있습니다.</p>
+<div class="choice" role="group" aria-label="예문 선택"><button type="button" data-suffix="-short" aria-pressed="false">3번 출구</button><button type="button" data-suffix="" aria-pressed="true">3번 출구 앞에서 만나요</button></div>
+<output aria-live="polite">긴 문장에는 어디에서 무엇을 할지 함께 담았습니다.</output>
+<noscript><p>짧은 문구 보기 · <a href="desktop-short.png">컴퓨터</a> · <a href="mobile-short.png">휴대폰</a></p></noscript>
+</div>
+<figure><button type="button"><img data-kind="desktop" src="desktop.png" alt="컴퓨터 화면에 표시된 ‘3번 출구 앞에서 만나요’" width="1280" height="800"></button><figcaption>컴퓨터 · 이미지를 누르면 원래 크기로 볼 수 있습니다.</figcaption></figure></div>
+<section class="more">
+<figure><button type="button"><img data-kind="mobile" src="mobile.png" loading="lazy" alt="휴대폰 화면에 여러 줄로 표시된 ‘3번 출구 앞에서 만나요’" width="390" height="844"></button><figcaption>휴대폰 세로 화면을 모의한 예시 · 390 × 844</figcaption></figure>
+<div>
+<h2>썼던 화면 그대로 보여 주세요</h2>
+<ol><li>검은 화면을 눌러 글을 씁니다. 글자 크기는 문장의 길이와 화면에 남은 공간에 맞춰 바뀝니다.</li><li>휴대폰에 ‘완료’가 보이면 눌러 보세요. 키보드가 내려가면 그 자리까지 활용해 글씨를 다시 키웁니다.</li><li>상대방이 읽기 편하게 화면을 돌려 보여 주세요. 다음 말을 쓰려면 글씨를 다시 누릅니다.</li></ol>
+<p>짧은 안내는 한 번에 한 가지씩 보여 주는 편이 좋습니다. 예를 들어 친구가 출구 번호를 확인하면, 다음 화면에 ‘10분 뒤’라고 써 보세요. 문장이 아주 길면 화면을 스크롤해야 할 수도 있습니다.</p>
+<details><summary>같은 말을 자주 쓸 때는 어떻게 하나요?</summary><p>화면 가운데에서 아래로 쓸어내려 ‘자주 쓰는 말’을 엽니다. 컴퓨터에서는 F2 키를 눌러도 됩니다. ‘잠시만 기다려 주세요’처럼 미리 준비된 문장을 누르면 바로 크게 표시됩니다.</p></details>
+<h2>잘못 지웠을 때</h2>
+<p>‘지우기’를 누른 직후라면 새 문장을 쓰기 전에 6초 안에 ‘되돌리기’를 누르세요. 방금 지운 말이 다시 나타납니다.</p>
+<h2>여럿이 쓰는 기기라면</h2>
+<p>기본 설정에서는 작성 중인 글과 최근 기록이 기기에 남습니다. 화면을 지운 뒤에도 ‘최근’ 목록을 확인하세요. 비공개 모드에서는 새 대화가 저장되지 않지만, ‘자주 쓰는 말’은 따로 보관됩니다.</p>
+<p>‘?’ 메뉴의 ‘이 앱 공유’로 보내는 내용은 앱 이름과 링크입니다. 대화판에 쓴 문장은 포함되지 않습니다. 음성 입력은 기기의 키보드와 권한 설정에 따라 달라집니다.</p>
+<h2>다른 방식으로 전하기</h2>
+<ul><li><a href="https://peterkuo.github.io/webApps/about/scrolling-text/?lang=ko">문장이 흘러가는 전광판 소개(영어)</a></li><li><a href="https://peterkuo.github.io/webApps/about/note-paper/?lang=ko">메모지 도구 소개(영어)</a></li></ul></div></section>
+<footer>Big Text Board · v041 · <a href="https://peterkuo.github.io/big-text-board/ko/">한국어 사용 안내</a> · <a href="https://peterkuo.github.io/big-text-board/bigTextBoard.html">오프라인 HTML</a> · <a href="https://github.com/peterkuo/big-text-board/blob/5fb3a489dbd1b79457483f02dc93980d33f1658e/LICENSE">MIT 라이선스</a></footer>
+</main>
+<dialog aria-label="화면 확대"><button type="button">닫기 ×</button><img alt=""></dialog>
+<script>
+const choices=document.querySelectorAll('[data-suffix]');
+for(const button of choices)button.onclick=()=>{
+ for(const option of choices)option.setAttribute('aria-pressed',String(button===option));
+ for(const image of document.querySelectorAll('img[data-kind]')){
+   const kind=image.dataset.kind;
+   image.src=kind+button.dataset.suffix+'.png';
+   image.alt=(kind==='desktop'?'컴퓨터':'휴대폰')+' 화면에 표시된 ‘'+button.textContent+'’';
+ }
+ document.querySelector('output').textContent=button.dataset.suffix?'짧은 문구로 바꾸니 출구 번호가 더 크게 보입니다.':'긴 문장에는 어디에서 무엇을 할지 함께 담았습니다.';
+};
+</script></body></html>
