@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>台灣勞基法加班費與資遣費試算｜TaiOne</title>
-  <meta name="description" content="依據台灣《勞動基準法》第 16、24、38、39 條與《勞工退休金條例》第 12 條，整合 2026 年最低工資（月薪 TWD 29,500、時薪 TWD 196）驗算平日／休息日／國定假日加班費、週年制與曆年制特休折現，以及新制資遣費與預告期工資。">
+  <title>台灣加班費與資遣費怎麼算？｜TaiOne</title>
+  <meta name="description" content="拿薪資單核對平日加班費，再用兩年年資試算新制資遣費。分清平日每小時工資和平均工資，找出差額可能出在哪裡。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/tw-labor-audit/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/tw-labor-audit/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/tw-labor-audit/">
@@ -13,15 +13,15 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/tw-labor-audit/">
-  <meta property="og:title" content="台灣勞基法加班費與資遣費試算｜TaiOne">
-  <meta property="og:description" content="對照 2026 年最低工資檢核月薪／時薪加班費短少額、週年制 vs 曆年制特休清算，以及新制資遣費與預告工資。">
+  <meta property="og:title" content="台灣加班費與資遣費怎麼算？｜TaiOne">
+  <meta property="og:description" content="拿薪資單核對平日加班費，再用兩年年資試算新制資遣費。分清平日每小時工資和平均工資，找出差額可能出在哪裡。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/tw-labor-audit.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="台灣勞基法加班費與資遣費試算｜TaiOne">
-  <meta name="twitter:description" content="100% 本機零上傳核對台灣勞基法加班費、特休折現與新制資遣費，並可匯出 2× PNG 核對圖卡。">
+  <meta name="twitter:title" content="台灣加班費與資遣費怎麼算？｜TaiOne">
+  <meta name="twitter:description" content="拿薪資單核對平日加班費，再用兩年年資試算新制資遣費。分清平日每小時工資和平均工資，找出差額可能出在哪裡。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/tw-labor-audit.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"台灣勞基法加班費與資遣費試算","url":"https://peterkuo.github.io/tw-labor-audit/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"依台灣勞動基準法與 2026 年最低工資標準，本機驗算加班費、特休折現與新制資遣費。","image":"https://peterkuo.github.io/webApps/about/cards/tw-labor-audit.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"台灣勞基法加班費與資遣費試算","url":"https://peterkuo.github.io/tw-labor-audit/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"拿薪資單核對平日加班費，再用兩年年資試算新制資遣費。分清平日每小時工資和平均工資，找出差額可能出在哪裡。","image":"https://peterkuo.github.io/webApps/about/cards/tw-labor-audit.svg","softwareVersion":"v003"}</script>
   <meta name="editorial-guide" content="tw-labor-audit">
   <style>
     *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1b4b6b;--pale:#eff5f9;--line:#c6d7e3;--muted:#475d6d;font-variant-numeric:tabular-nums}
@@ -69,39 +69,16 @@
     <section id="start" class="hero">
       <div>
         <div class="eyebrow">台灣 TW · 《勞基法》第 16・24・38・39 條 &amp; 2026 最低工資　·　示範版本 v002</div>
-        <h1>台灣勞基法加班費與資遣費試算</h1>
-        <p>領薪水或辦理離職交接時，最怕遇到「平日加班只給 1.33 倍、休息日少算第 9 小時、曆年制特休離職沒補滿、或新制資遣費少算未滿一年比例」。這套工具把 <strong>2026 年最低工資（月薪 TWD 29,500、時薪 TWD 196）</strong>與《勞基法》各段倍率攤開精算，還可直接對比已領金額揪出短少差額。</p>
+        <h1>台灣加班費與資遣費怎麼算？</h1><p>拿薪資單核對平日加班費，再用兩年年資試算新制資遣費。分清平日每小時工資和平均工資，找出差額可能出在哪裡。</p>
         <a class="cta" href="https://peterkuo.github.io/tw-labor-audit/?lang=zh-TW">開啟試算工具 ↗</a>
         <a href="#screens">看操作畫面 ↓</a>
         <small>月薪 ÷ 240 與時薪制・支援 1.34/1.67/2.67 與精確分數 4/3・5/3・8/3 切換・本機匯出 2× PNG 核對圖卡</small>
       </div>
-      <div class="stage" aria-label="台灣勞基法加班倍率、特休與新制資遣費法定基準表">
-        <table class="tbl">
-          <thead><tr><th>法定項目</th><th>計算基準（2026）</th><th>重點倍率／上限</th></tr></thead>
-          <tbody>
-            <tr><td>平日延長工時（第 24 條）</td><td>前 2h ／ 第 3h 起</td><td>4/3 (1.34) ／ 5/3 (1.67)</td></tr>
-            <tr><td>休息日加班（第 24 條）</td><td>1–2h ／ 3–8h ／ 9–12h</td><td>4/3 ／ 5/3 ／ 8/3 (2.67)</td></tr>
-            <tr><td>國定假日出勤（第 39 條）</td><td>8 小時內（月薪／時薪）</td><td>加發 1 日工資 ／ 時薪 2 倍</td></tr>
-            <tr><td>特休天數（第 38 條）</td><td>滿半年 / 1 年 / 2 年 / 3 年</td><td>3 日 / 7 日 / 10 日 / 14 日</td></tr>
-            <tr><td>新制資遣費（勞退第 12 條）</td><td>每滿 1 年 0.5 個月</td><td>比例計算，上限 6 個月</td></tr>
-          </tbody>
-        </table>
-        <output>內建 2026 年最低工資檢核（月薪 TWD 29,500、時薪 TWD 196），輸入實領金額即可算出短少差額。</output>
-      </div>
-    </section>
-
-    <section id="how">
-      <h2>從單月加班明細到離職結算，三步驟核對權益</h2>
-      <ol class="steps">
-        <li><strong>加班費多筆登錄與短少檢核</strong><span>月薪制預設除以 240 換算平日每小時工資額，支援多筆平日、休息日與國定假日記錄，對比實領金額立刻顯示欠發金額。</span></li>
-        <li><strong>週年制 vs 曆年制特休並排比對</strong><span>同時列出法定週年制（滿半年 3 天至滿 10 年後逐年加 1 天達 30 天上限）與曆年制比例天數，避免離職結清時被少算補休天數。</span></li>
-        <li><strong>新制資遣費、預告期與圖卡匯出</strong><span>依實際日曆年資計算 <code>0.5</code> 個月／年之資遣費與 <code>10 / 20 / 30</code> 日預告期工資，一鍵複製文字明細或匯出 2× PNG 核對圖卡留存。</span></li>
-      </ol>
-    </section>
-
-    <section id="screens">
+      <div class="stage"><div><h2>核對薪資單，先分清兩種工資</h2><p>符合新制資遣條件、適用年資剛好兩年，若平均月工資為 45,000 元，試算為 45,000 × ½ × 2 ＝ 45,000 元。</p><a href="https://www.mol.gov.tw/1607/28162/28540/28564/28568/30457/post">勞動部新制資遣費說明 ↗</a></div></div></section>
+<section id="how"><h2>薪資單核對步驟</h2><ol class="steps"><li><strong>確認當天是哪種工作日</strong><span>同樣多做兩小時，平日和休息日適用的算法不同。先對照班表，再輸入時數。</span></li><li><strong>比對加班費</strong><span>假設平日每小時工資為 180 元，平日前兩小時以 4/3 倍計算，兩小時合計 480 元。核對時留意倍率和進位設定。</span></li><li><strong>另算新制資遣費</strong><span>先確認離職原因和適用年資，再核對平均工資。不要直接把最後一個月的底薪當成平均工資。</span></li></ol></section>
+<section id="screens">
       <h2>桌機與手機操作畫面</h2>
-      <p>薪資數字與加班明細僅存於瀏覽器本機 <code>localStorage</code>，絕不上傳伺服器或夾帶於分享連結中。點擊圖片可放大檢視。</p>
+      <p>點圖放大，比對加班明細和薪資差額。</p>
       <div class="gallery">
         <figure>
           <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="台灣勞基法加班費與資遣費試算 v002 電腦畫面：月薪時薪設定、加班倍率明細、特休週年制與曆年制對照，以及新制資遣費結算結果"></button>
@@ -115,8 +92,7 @@
     </section>
 
     <section id="details">
-      <h2>法規依據與免責聲明</h2>
-      <p class="note"><strong>法規依據與聲明：</strong>本工具依據中華民國《勞動基準法》第 16、24、32、38、39 條、《勞工退休金條例》第 12 條，以及勞動部公告之 2026 年（民國 115 年）最低工資（月薪 TWD 29,500、時薪 TWD 196）編寫；官方公告請參閱 <a href="https://www.mol.gov.tw/1607/28162/28166/28180/99861/28188/29025/post">勞動部最低工資專區 ↗</a>。僅供本機試算／格式參考，不構成正式法律、稅務或財務建議。MIT 開源免費。</p>
+      <h2>使用限制與參考資料</h2><p class="note">範例僅供估算。混合新舊制、工資項目或適用資格有疑義時，請洽勞工主管機關。<a href="https://www.mol.gov.tw/1607/28162/28166/28180/81521/81707/">勞動部加班費說明</a></p>
       <a class="cta" href="https://peterkuo.github.io/tw-labor-audit/?lang=zh-TW">開啟台灣勞基法加班費與資遣費試算 ↗</a>
       <a href="https://peterkuo.github.io/tw-labor-audit/offline.html" download>下載離線版</a>
     </section>

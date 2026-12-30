@@ -921,3 +921,28 @@ test('Typing Studio guides teach the same three keys and expose the lesson befor
     assert.deepEqual(keys.map(m => m[3]), expected);
   }
 });
+
+test('regional guides keep search, social and language links aligned', () => {
+  const titles = new Set();
+  for (const slug of ['tw-labor-audit', 'jp-rirekisho', 'us-plan-showdown']) {
+    const dirs = slug === 'jp-rirekisho' ? ['', 'zh-tw/', 'ja/'] : ['', 'zh-tw/'];
+    for (const dir of dirs) {
+      const page = read('about/' + dir + slug + '/index.html');
+      const title = page.match(/<title>(.*?)<\/title>/)[1];
+      const description = page.match(/name="description" content="([^"]+)"/)[1];
+      assert.equal((page.match(/<h1>/g) || []).length, 1);
+      assert.ok(!titles.has(title));
+      titles.add(title);
+      for (const prefix of ['og:', 'twitter:']) {
+        assert.ok(page.includes(prefix + 'title" content="' + title + '"'), slug);
+        assert.ok(page.includes(prefix + 'description" content="' + description + '"'), slug);
+      }
+      for (const other of dirs) {
+        const url = 'https://peterkuo.github.io/webApps/about/' + other + slug + '/';
+        const lang = other === '' ? 'en' : other === 'ja/' ? 'ja' : 'zh-Hant';
+        if (dir === other) assert.ok(page.includes('rel="canonical" href="' + url + '"'));
+        assert.ok(page.includes('hreflang="' + lang + '" href="' + url + '"'), slug);
+      }
+    }
+  }
+});

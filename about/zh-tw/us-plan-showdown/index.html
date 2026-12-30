@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>美國健保 HDHP+HSA vs PPO 試算｜TaiOne</title>
-  <meta name="description" content="依 2026 年 IRS Rev. Proc. 2025-19 法定上限，比較美國 HDHP+HSA 與 PPO 在全年醫療帳單 $0–$50,000 下的淨支出、節稅效果與黃金交叉點。">
+  <title>美國健保 HDHP＋HSA 和 PPO 哪個省？｜TaiOne</title>
+  <meta name="description" content="用兩組網內核定費用比較美國健保年度總成本。把保費、自付額和雇主 HSA 提撥一起算，看看醫療用量改變時，哪個方案較省。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/us-plan-showdown/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/us-plan-showdown/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/us-plan-showdown/">
@@ -13,15 +13,15 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/us-plan-showdown/">
-  <meta property="og:title" content="美國健保 HDHP+HSA vs PPO 試算｜TaiOne">
-  <meta property="og:description" content="依 2026 年 IRS Rev. Proc. 2025-19 法定上限，比較美國 HDHP+HSA 與 PPO 在全年醫療帳單 $0–$50,000 下的淨支出、節稅效果與黃金交叉點。">
+  <meta property="og:title" content="美國健保 HDHP＋HSA 和 PPO 哪個省？｜TaiOne">
+  <meta property="og:description" content="用兩組網內核定費用比較美國健保年度總成本。把保費、自付額和雇主 HSA 提撥一起算，看看醫療用量改變時，哪個方案較省。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/us-plan-showdown.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="美國健保 HDHP+HSA vs PPO 試算｜TaiOne">
-  <meta name="twitter:description" content="依 2026 年 IRS Rev. Proc. 2025-19 法定上限，比較美國 HDHP+HSA 與 PPO 在全年醫療帳單 $0–$50,000 下的淨支出、節稅效果與黃金交叉點。">
+  <meta name="twitter:title" content="美國健保 HDHP＋HSA 和 PPO 哪個省？｜TaiOne">
+  <meta name="twitter:description" content="用兩組網內核定費用比較美國健保年度總成本。把保費、自付額和雇主 HSA 提撥一起算，看看醫療用量改變時，哪個方案較省。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/us-plan-showdown.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"美國健保 HDHP+HSA vs PPO 試算","url":"https://peterkuo.github.io/us-plan-showdown/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"依 2026 年 IRS Rev. Proc. 2025-19 法定上限，比較美國 HDHP+HSA 與 PPO 在全年醫療帳單 $0–$50,000 下的淨支出、節稅效果與黃金交叉點。","image":"https://peterkuo.github.io/webApps/about/cards/us-plan-showdown.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"美國健保 HDHP+HSA vs PPO 試算","url":"https://peterkuo.github.io/us-plan-showdown/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"用兩組網內核定費用比較美國健保年度總成本。把保費、自付額和雇主 HSA 提撥一起算，看看醫療用量改變時，哪個方案較省。","image":"https://peterkuo.github.io/webApps/about/cards/us-plan-showdown.svg","softwareVersion":"v005"}</script>
   <meta name="editorial-guide" content="us-plan-showdown">
   <style>
     *{box-sizing:border-box}body{margin:0;color:#192c3b;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--green:#1c4d7a;--pale:#edf4fa;--line:#d5e2ee;--muted:#4d5f70;font-variant-numeric:tabular-nums}
@@ -71,11 +71,10 @@
     <section id="start" class="hero">
       <div>
         <div class="eyebrow">美國專用（US · 英文介面）　·　示範版本 v004</div>
-        <h1>美國健保 HDHP+HSA vs PPO 試算</h1>
-        <p>每年美國開放投保季（Open Enrollment），上班族最常卡關的問題就是「選保費低但自付額高的 HDHP＋HSA，還是保費高但自付額低的 PPO？」這套工具直接畫出全年醫療總帳單 $0 到 $50,000 的淨支出曲線，並精準標出兩方案反轉的黃金交叉點。</p>
+        <h1>美國健保 HDHP＋HSA 和 PPO 哪個省？</h1><p>用兩組網內核定費用比較美國健保年度總成本。把保費、自付額和雇主 HSA 提撥一起算，看看醫療用量改變時，哪個方案較省。</p>
         <a class="cta" href="https://peterkuo.github.io/us-plan-showdown/">開啟試算工具（英文介面）↗</a>
         <a href="#case">看 2026 核實案例 ↓</a>
-        <small>美國聯邦 2026 稅年・純本機計算零上傳・非正式稅務建議</small>
+        <small>美國聯邦 2026 稅年・分享前請確認連結內的數值・非正式稅務建議</small>
       </div>
       <div class="stage" aria-label="2026 個人方案固定驗證案例">
         <div style="font-size:14px;font-weight:700;color:#1c4d7a">切換全年醫療總帳單（2026 個人預設案例，USD）</div>
@@ -142,9 +141,9 @@
       </div>
     </section>
 
-    <section id="limits">
+    <section><h2>圖上的醫療費用怎麼填？</h2><p>請用保險公司核定的網內費用（allowed amount），包含保險公司和你各自負擔的部分。直接填醫院開價或自己實付的金額，都可能看錯曲線位置。</p><a href="https://www.healthcare.gov/glossary/total-cost-estimate/">HealthCare.gov 年度費用說明 ↗</a></section><section id="limits">
       <h2>制度例外與重要限制</h2>
-      <p class="note"><strong>僅供本機估算，非正式稅務、法律或醫療建議。</strong>本模型以聯邦稅與網內（In-Network）分段線性公式計算，<strong>未涵蓋</strong>：加州（CA）與紐澤西州（NJ）對 HSA 提撥課徵州所得稅的例外、PPO 門診定額掛號費（Copay）、處方藥分級差異、網外（Out-of-Network）帳單，以及家庭方案的嵌入式（Embedded）與非嵌入式自付額結構差異。正式版介面目前僅提供英文（en-US），所有輸入均留在本機瀏覽器不上傳。</p>
+      <p class="note"><strong>僅供本機估算，非正式稅務、法律或醫療建議。</strong>本模型以聯邦稅與網內（In-Network）分段線性公式計算，<strong>未涵蓋</strong>：加州（CA）與紐澤西州（NJ）對 HSA 提撥課徵州所得稅的例外、PPO 門診定額掛號費（Copay）、處方藥分級差異、網外（Out-of-Network）帳單，以及家庭方案的嵌入式（Embedded）與非嵌入式自付額結構差異。工具介面目前僅提供英文（en-US），分享連結會包含輸入的數值，請留意收件人。</p>
       <a class="cta" href="https://peterkuo.github.io/us-plan-showdown/">開啟試算工具（英文介面）↗</a>
       <a href="https://peterkuo.github.io/us-plan-showdown/offline.html" download>下載離線版</a>
     </section>

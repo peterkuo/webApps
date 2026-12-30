@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>日本履歷表 (JIS)｜TaiOne</title>
-  <meta name="description" content="免註冊、不傳資料上雲端的日本 JIS 標準 A4／B5 履歴書製作工具：支援生年月日自動依 4/2 學年制計算和曆（令和・平成・昭和）學歷時間軸、本機 30×40 mm 證件照裁切與乾淨 PDF 列印匯出。">
+  <title>日本履歷表怎麼填？從學歷年表到列印 PDF｜TaiOne</title>
+  <meta name="description" content="用日文或英文介面製作日本履歷書，核對姓名讀音、入學與畢業年月，再用 A4 或 B5 預覽，確認換頁後另存 PDF。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/">
   <link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/">
@@ -13,15 +13,15 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/">
-  <meta property="og:title" content="日本履歷表 (JIS)｜TaiOne">
-  <meta property="og:description" content="別再用註冊求職網才能下載的 Word 履歷範本！全部文字與大頭照只在你的瀏覽器處理，一鍵切換 JIS A4/B5 與厚生勞動省 2021 新版樣式。">
+  <meta property="og:title" content="日本履歷表怎麼填？從學歷年表到列印 PDF｜TaiOne">
+  <meta property="og:description" content="用日文或英文介面製作日本履歷書，核對姓名讀音、入學與畢業年月，再用 A4 或 B5 預覽，確認換頁後另存 PDF。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/jp-rirekisho.svg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="日本履歷表 (JIS)｜TaiOne">
-  <meta name="twitter:description" content="零上傳日本 JIS A4/B5 履歷生成器，含自動早生まれ學歷時間軸、和曆西曆切換與本機 3:4 證件照裁切。">
+  <meta name="twitter:title" content="日本履歷表怎麼填？從學歷年表到列印 PDF｜TaiOne">
+  <meta name="twitter:description" content="用日文或英文介面製作日本履歷書，核對姓名讀音、入學與畢業年月，再用 A4 或 B5 預覽，確認換頁後另存 PDF。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/jp-rirekisho.svg">
   <link rel="icon" href="../../../icons/app-192.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"日本履歷表 (JIS)","url":"https://peterkuo.github.io/jp-rirekisho/","applicationCategory":"BusinessApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純本機日本 JIS A4／B5 履歷書（履歴書）產生器，支援厚勞省 2021 建議樣式、4/2 早生まれ學年推算、和曆西曆切換與 30×40mm 證件照裁切。","image":"https://peterkuo.github.io/webApps/about/cards/jp-rirekisho.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"日本履歷表","url":"https://peterkuo.github.io/jp-rirekisho/","applicationCategory":"BusinessApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"用日文或英文介面製作日本履歷書，核對姓名讀音、入學與畢業年月，再用 A4 或 B5 預覽，確認換頁後另存 PDF。","image":"https://peterkuo.github.io/webApps/about/cards/jp-rirekisho.svg","softwareVersion":"v004"}</script>
   <meta name="editorial-guide" content="jp-rirekisho">
   <style>
     *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1e5c45;--pale:#edf6f2;--line:#c6ded4;--muted:#455d53;font-variant-numeric:tabular-nums}
@@ -59,7 +59,7 @@
   <nav aria-label="本頁目錄">
     <b>本頁內容</b>
     <a href="#start">求職網站總要求先註冊才能下載標準履歷表？</a>
-    <a href="#how">JIS A4／B5 雙版、早生まれ推算與零上傳證件照</a>
+    <a href="#how">填表與列印</a>
     <a href="#screens">日文／英文介面對照</a>
     <a href="#details">格式依據與免責聲明</a>
     <a href="#more">其他日本工具</a>
@@ -68,55 +68,32 @@
   <main>
     <section id="start" class="hero">
       <div>
-        <div class="eyebrow">日本 JP · 厚生労働省建議樣式 &amp; JIS A4/B5　·　示範版本 v003 · Beta</div>
-        <h1>日本履歷表 (JIS)</h1>
-        <p>到日本求職或打工面試都要附上一份標準 JIS「履歴書」，但坊間免費網站不是逼你註冊獵頭帳號，就是排版在 Word 裡一改行就整個框線歪掉。本工具 100% 在本機瀏覽器運算，輸入生日自動算好小學到大學的和曆入畢業年次（含 4 月 1 日前早生まれ判定），本機裁好 <code>30×40 mm</code> 證件照，直接列印出雙頁對齊的 A4 或 B5 PDF。</p>
+        <div class="eyebrow">日本 JP ·  A4/B5　·　示範版本 v003 · Beta</div>
+        <h1>日本履歷表怎麼填？從學歷年表到列印 PDF</h1><p>用日文或英文介面製作日本履歷書，核對姓名讀音、入學與畢業年月，再用 A4 或 B5 預覽，確認換頁後另存 PDF。</p>
         <a class="cta" href="https://peterkuo.github.io/jp-rirekisho/">開啟日文／英文工具 ↗</a>
         <a href="#screens">看欄位中文對照 ↓</a>
-        <small>文字與大頭照完全不離機・A4／B5 與和曆／西曆一鍵切換・內建溢位單頁警示與〇〇佔位提醒</small>
+        <small>請妥善保管履歷資料・A4／B5 與和曆／西曆一鍵切換・內建溢位單頁警示與〇〇佔位提醒</small>
       </div>
-      <div class="stage" aria-label="日本履歷書常見規格、證件照尺寸與厚生勞動省新樣式差異對照表">
-        <table class="tbl">
-          <thead><tr><th>格式項目</th><th>本工具內建支援規格</th><th>實務用途與注意</th></tr></thead>
-          <tbody>
-            <tr><td>用紙規格</td><td>A4（210×297 mm） / B5（182×257 mm）</td><td><code>@page</code> 列印自動切換紙張比例，建議先選企業指定尺寸</td></tr>
-            <tr><td>證明寫真（大頭照）</td><td>30×40 mm（3:4 比例本機 Canvas 裁切）</td><td>支援「中央」與「臉部上靠」兩種位置，原圖不進伺服器</td></tr>
-            <tr><td>年號格式</td><td>和曆（令和・平成・昭和） ⇄ 西曆</td><td>無論介面選日文或英文，紙面一律保持純正日文 JIS 格式</td></tr>
-            <tr><td>厚勞省 2021 新樣式</td><td>預設性別欄留白選項；可開關通勤時間與扶養欄</td><td>符合日本厚生勞動省新版平權建議格式，也可切回傳統欄位</td></tr>
-          </tbody>
-        </table>
-        <output>貼心防呆：系統自動偵測「〇〇」佔位文字並標示外框提醒替換；若第 1 或第 2 頁文字過長超出標準框線，上方會立即提示調整。</output>
-      </div>
-    </section>
-
-    <section id="how">
-      <h2>從生日推算學歷到無痛產出乾淨 PDF 的三個亮點</h2>
-      <ol class="steps">
-        <li><strong>一鍵依生日推算「4/2 學年制」學歷時間軸</strong><span>選擇最終學歷（高中、專門學校 2 年、短大 2 年、大學 4 年、研究所碩士）與是否有重考／延畢（<code>浪人・留年 +1/+2年</code>），按下 <code>学歴欄に自動反映</code> 立即填入完整入學與畢業月份；郵遞區號打滿 7 碼失焦自動補上連字號。</span></li>
-        <li><strong>日英介面切換，但紙面永遠純正日文 JIS</strong><span>不熟悉日文的操作者可在「？」把介面切為英文（<code>en</code>）方便填表，但右側預覽與列印出來的雙頁 <code>履歴書</code> 仍保持 100% 正統日文表頭、生年月日與「以上」結尾格式，絕不會印出日英混雜履歷。</span></li>
-        <li><strong>防誤刪雙層保護＋手機編輯／預覽底部拇指列</strong><span>重整不會遺失進度，清除全表需兩段式確認並附 Undo 復原；手機窄螢幕底部提供固定 <code>入力・和暦計算</code> ⇄ <code>プレビュー</code> 切換與列印鈕，隨時隨地微調履歷文字。</span></li>
-      </ol>
-    </section>
-
-    <section id="screens">
+      <div class="stage"><div><h2>先看徵才公告</h2><p>如果公司提供指定表格，優先使用該版本。可以自選格式時，再依紙張大小和提交方式調整。</p><a href="https://jsite.mhlw.go.jp/kumamoto-roudoukyoku/newpage_00155.html">日本厚生勞動省履歷表樣式說明 ↗</a></div></div></section>
+<section id="how"><h2>填表到送出，分三步檢查</h2><ol class="steps"><li><strong>先試填姓名</strong><span>氏名是姓名，ふりがな是讀音。先用假資料看預覽，確認兩欄位置。</span></li><li><strong>核對學歷年月</strong><span>例如 2020 年 4 月入學，和曆是令和 2 年 4 月。轉學或休學時，依實際證明修改推算日期。</span></li><li><strong>預覽列印結果</strong><span>選好 A4 或 B5，在瀏覽器列印預覽檢查志望動機有沒有被截斷。要交電子檔時可選另存為 PDF。</span></li></ol></section>
+<section id="screens">
       <h2>日文／英文欄位怎麼對照填寫？</h2>
-      <p>工具提供日文（<code>ja</code>）與英文（<code>en</code>）操作介面，依下方欄位依序填完即可按下 <code>印刷 / PDF保存</code>（點圖可放大）：</p>
+      <p>氏名對應姓名，学歴是學歷，職歴是工作經歷。點圖可放大查看欄位。</p>
       <p class="note"><strong>欄位中文對照：</strong>頂部切換 <code>用紙 A4 / B5</code> 與 <code>和暦 / 西暦</code>｜<code>基本情報・証明写真</code>（ふりがな＝平假名讀音、氏名＝姓名、写真を選択＝本機挑 3:4 證件照）｜<code>学歴・職歴</code>（先選最終學歷與浪人年數，按 <code>学歴欄に自動反映</code> 自動寫入後再將「〇〇」換成真校名；職歷區備有 <code>「なし」</code> 與 <code>「現在に至る」</code> 快捷鈕）｜<code>印刷 / PDF保存</code>（於瀏覽器列印對話框選擇「另存為 PDF」並取消頁首頁尾即可）。</p>
       <div class="gallery">
         <figure>
-          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="日本履歷表 (JIS) 電腦畫面：左側表單含大頭照裁切與學歷自動計算器，右側即時渲染雙頁標準日文 JIS 履歴書預覽"></button>
-          <figcaption>電腦 · 左邊輸入基本資料與自動算好的學歷，右邊即時檢視完整雙頁標準 JIS 履歴書排版</figcaption>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="日本履歷表 電腦畫面：左側表單含大頭照裁切與學歷自動計算器，右側即時渲染雙頁標準日文  履歴書預覽"></button>
+          <figcaption>電腦 · 左邊輸入基本資料與自動算好的學歷，右邊即時檢視完整雙頁履歴書排版</figcaption>
         </figure>
         <figure>
-          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="日本履歷表 (JIS) 手機直式畫面：分頁切換表單與履歴書預覽及底部吸底操作列"></button>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="日本履歷表 手機直式畫面：分頁切換表單與履歴書預覽及底部吸底操作列"></button>
           <figcaption>手機 · 雙分頁設計搭配底部吸底切換鍵，通勤時間也能在手機上更新志望動機與職歷</figcaption>
         </figure>
       </div>
     </section>
 
     <section id="details">
-      <h2>格式依據與免責聲明</h2>
-      <p class="note"><strong>依據與免責：</strong>版型參照 JIS 履歴書標準與 <a href="https://www.mhlw.go.jp/stf/newpage_18021.html">厚生労働省「新たな履歴書様式例」↗</a>，學年換算依據《学校教育法》4/2–4/1 規則。<strong>僅供本機試算／格式參考，不構成正式法律、稅務或財務建議</strong>；若應徵企業有指定專用 Word／Excel 格式或要求手寫提交，請以該企業要求為準。MIT 開源免費、零外部上傳。</p>
+      <h2>使用限制與參考資料</h2><p class="note">工具介面支援日文與英文。共用電腦使用完畢，請清除草稿並取走下載檔。</p>
       <a class="cta" href="https://peterkuo.github.io/jp-rirekisho/">開啟日文／英文工具 ↗</a>
       <a href="https://peterkuo.github.io/jp-rirekisho/offline.html" download>下載離線版</a>
     </section>

@@ -4,22 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="author" content="TaiOne">
-  <title>JIS 履歴書作成｜TaiOne</title>
-  <meta name="description" content="会員登録なし・完全ローカルで作成できるJIS規格（A4／B5）履歴書ビルダー。生年月日から早生まれ（4月1日以前）を含めて学歴を和暦・西暦で自動計算し、30×40mm証明写真のトリミングとPDF保存まで対応。">
+  <title>履歴書の作り方｜学歴の確認からPDF保存まで｜TaiOne</title>
+  <meta name="description" content="生年月日から入学・卒業年月の目安を調べ、和暦と西暦を切り替えて確認。A4・B5の印刷プレビューで改ページを確かめてからPDFに保存できます。">
   <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/">
   <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/">
-  <meta property="og:title" content="JIS 履歴書作成｜TaiOne">
-  <meta property="og:description" content="日本の就活履歴書で和暦計算に迷わない！学歴・職歴の自動換算と証明写真トリミングまで一括。">
+  <meta property="og:title" content="履歴書の作り方｜学歴の確認からPDF保存まで｜TaiOne">
+  <meta property="og:description" content="生年月日から入学・卒業年月の目安を調べ、和暦と西暦を切り替えて確認。A4・B5の印刷プレビューで改ページを確かめてからPDFに保存できます。">
   <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/desktop.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="JIS 履歴書作成｜TaiOne">
-  <meta name="twitter:description" content="厚労省様式例・JIS A4/B5対応。早生まれ判定付き和暦学歴自動計算とローカル証明写真トリミングで安全にPDF出力。">
+  <meta name="twitter:title" content="履歴書の作り方｜学歴の確認からPDF保存まで｜TaiOne">
+  <meta name="twitter:description" content="生年月日から入学・卒業年月の目安を調べ、和暦と西暦を切り替えて確認。A4・B5の印刷プレビューで改ページを確かめてからPDFに保存できます。">
   <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/desktop.png">
   <link rel="icon" href="../../../icons/app-192.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JIS 履歴書作成","url":"https://peterkuo.github.io/jp-rirekisho/","applicationCategory":"BusinessApplication","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"サーバー送信なし・完全オフライン対応の日本JIS A4/B5履歴書作成アプリ。早生まれ考慮の和暦学歴自動計算と証明写真ローカル整形に対応。","image":"https://peterkuo.github.io/webApps/about/cards/jp-rirekisho.svg"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":" 履歴書作成","url":"https://peterkuo.github.io/jp-rirekisho/","applicationCategory":"BusinessApplication","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"生年月日から入学・卒業年月の目安を調べ、和暦と西暦を切り替えて確認。A4・B5の印刷プレビューで改ページを確かめてからPDFに保存できます。","image":"https://peterkuo.github.io/webApps/about/cards/jp-rirekisho.svg","softwareVersion":"v004"}</script>
   <meta name="editorial-guide" content="jp-rirekisho">
   <style>
     *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;--accent:#23446b;--pale:#f0f4f9;--line:#ccd7e4;--muted:#4e5f73;font-variant-numeric:tabular-nums}
@@ -46,7 +46,7 @@
     @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
-<meta name="editorial-guide" content="jp-rirekisho"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/"><link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/"><link rel="stylesheet" href="../../regional.css"></head>
+<meta name="editorial-guide" content="jp-rirekisho"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/"><link rel="alternate" hreflang="zh-Hant" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/"><link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/"><link rel="stylesheet" href="../../regional.css"></head>
 <body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/">繁體中文</a><span lang="ja" aria-current="page">日本語</span></div>
 <header>
   <a href="https://peterkuo.github.io/webApps/?lang=ja"><b>TaiOne</b><span>webApps</span></a>
@@ -67,53 +67,30 @@
     <section id="start" class="hero">
       <div>
         <div class="eyebrow">日本規格・就職転職書類・v003 · Beta</div>
-        <h1>JIS 履歴書作成</h1>
-        <p>就活・転職で個人情報や証明写真を外部サービスへ登録することに不安がある方へ。ブラウザ内だけでJIS規格（A4／B5）および厚生労働省推奨様式の履歴書を作成し、早生まれを考慮した学歴自動計算から3:4証明写真トリミング、PDF印刷まで完全に端末内で完結します。</p>
+        <h1>履歴書の作り方｜学歴の確認からPDF保存まで</h1><p>生年月日から入学・卒業年月の目安を調べ、和暦と西暦を切り替えて確認。A4・B5の印刷プレビューで改ページを確かめてからPDFに保存できます。</p>
         <a class="cta" href="https://peterkuo.github.io/jp-rirekisho/?lang=ja">アプリを開く ↗</a>
         <a href="#screens">画面イメージを見る ↓</a>
-        <small>登録不要・データ＆顔写真はサーバー送信ゼロ・完全ローカル動作</small>
+        <small>登録不要・写真を使う場合は提出先の指定を確認</small>
       </div>
-      <div class="stage" aria-label="JIS規格サイズ・学年判定・改元境界の仕様一覧"><details><summary>例を見る · 用紙サイズ</summary><div><b>準拠ルール・仕様</b> · A4（210×297mm）／B5（182×257mm）</div><div><b>切替・自動処理</b> · 印刷用 @page 自動追従</div></details><details><summary>例を見る · 学年境界（早生まれ）</summary><div><b>準拠ルール・仕様</b> · 学校教育法（4月2日〜翌4月1日生まれ）</div><div><b>切替・自動処理</b> · 浪人・留年 +1/+2年加算可</div></details><details><summary>例を見る · 元号境界（改元）</summary><div><b>準拠ルール・仕様</b> · 2019年4月＝平成31年／5月＝令和元年</div><div><b>切替・自動処理</b> · 和暦 ⇄ 西暦 ワンタップ一括変換</div></details>
-        <table class="tbl">
-          <thead><tr><th>対応項目</th><th>準拠ルール・仕様</th><th>切替・自動処理</th></tr></thead>
-          <tbody>
-            <tr><td>用紙サイズ</td><td>A4（210×297mm）／B5（182×257mm）</td><td>印刷用 @page 自動追従</td></tr>
-            <tr><td>学年境界（早生まれ）</td><td>学校教育法（4月2日〜翌4月1日生まれ）</td><td>浪人・留年 +1/+2年加算可</td></tr>
-            <tr><td>元号境界（改元）</td><td>2019年4月＝平成31年／5月＝令和元年</td><td>和暦 ⇄ 西暦 ワンタップ一括変換</td></tr>
-            <tr><td>証明写真</td><td>30×40mm（3:4比率）Canvasトリミング</td><td>中央／顔上寄せ切替・端末内保存</td></tr>
-          </tbody>
-        </table>
-        <output>※ 厚生労働省「新たな履歴書様式例」（性別欄の任意化）を標準採用。従来の通勤時間・扶養家族欄の表示も切り替えられます。</output>
-      </div>
-    </section>
-
-    <section id="how">
-      <h2>3ステップで美しいJIS履歴書を作成</h2>
-      <ol class="steps">
-        <li><strong>基本情報と証明写真を入力</strong><span>氏名・ふりがな・生年月日・住所などを入力し、写真を選ぶとブラウザ内のCanvas処理で自動的に3:4比率へ整形されます。</span></li>
-        <li><strong>学歴タイムラインを自動反映</strong><span>生年月日と最終学歴（高校〜大学院修士）、浪人・留年年数を選ぶと、早生まれ判定を含めた入学・卒業年月が和暦／西暦で自動生成されます。</span></li>
-        <li><strong>A4／B5プレビューからPDF保存</strong><span>入力と並行してリアルタイムに履歴書プレビューを確認でき、ブラウザの「印刷 / PDF保存」から余白なしのきれいなPDFファイルに出力できます。</span></li>
-      </ol>
-    </section>
-
-    <section id="screens">
+      <div class="stage"><div><h2>応募先の指定を確認</h2><p>指定の書式があれば、そちらを使いましょう。自由に選べる場合は、提出方法に合わせて用紙サイズを決めます。</p><details><summary>用紙サイズの例</summary>A4 は 210 × 297 mm、JIS B5 は 182 × 257 mm です。印刷設定も同じサイズに合わせます。</details><details><summary>和暦の切り替わりの例</summary>2019年4月は平成31年4月、翌月は令和元年5月です。</details><a href="https://jsite.mhlw.go.jp/kumamoto-roudoukyoku/newpage_00155.html">厚生労働省の履歴書様式例について ↗</a></div></div></section>
+<section id="how"><h2>提出前の3つの確認</h2><ol class="steps"><li><strong>氏名とふりがなを入力</strong><span>まずは架空の名前で試し、ふりがなが正しい欄に入るか確認します。</span></li><li><strong>入学・卒業年月を照合</strong><span>2020年4月は令和2年4月です。休学や転校などで自動計算と異なる場合は、証明書の年月に直します。</span></li><li><strong>印刷前に改ページを確認</strong><span>A4またはB5を選び、志望動機の末尾まで印刷されるか確認します。電子提出なら印刷画面でPDF保存を選びます。</span></li></ol></section>
+<section id="screens">
       <h2>実際の操作画面</h2>
-      <p>デスクトップでは左に入力フォーム・右にJIS履歴書のリアルタイムプレビューを並べて編集でき、スマホでも入力タブとプレビュータブを軽快に往復できます。</p>
+      <p>画像を選ぶと拡大できます。</p>
       <div class="gallery">
         <figure>
-          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="JIS 履歴書作成のデスクトップ画面"></button>
-          <figcaption>PC版：入力フォームとJIS規格リアルタイムプレビューの2画面構成</figcaption>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt=" 履歴書作成のデスクトップ画面"></button>
+          <figcaption>PC版：入力フォームとリアルタイムプレビューの2画面構成</figcaption>
         </figure>
         <figure>
-          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="JIS 履歴書作成のスマートフォン画面"></button>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt=" 履歴書作成のスマートフォン画面"></button>
           <figcaption>スマホ版：学歴自動計算とワンタップでの和暦／西暦切替</figcaption>
         </figure>
       </div>
     </section>
 
     <section id="details">
-      <h2>準拠様式・プライバシー・オフライン版</h2>
-      <p class="note"><strong>ご注意：</strong>本ツールはブラウザ内のみで動作する参考作成・学年試算ツールであり、公式の証明や法的な意見を提供するものではありません。提出先企業の指定様式がある場合はそちらを優先してください。すべての入力テキストと証明写真画像は端末内のブラウザ（localStorage）にのみ保存されます。参照基準：<a href="https://www.mhlw.go.jp/stf/newpage_18048.html">厚生労働省「新たな履歴書様式例の作成について」↗</a>、学校教育法および元号を改める政令。</p>
+      <h2>書式と個人情報</h2><p class="note">共有端末では保存したデータやPDFを残さないようにしてください。</p>
       <a class="cta" href="https://peterkuo.github.io/jp-rirekisho/?lang=ja">アプリを開く ↗</a>
       <a href="https://peterkuo.github.io/jp-rirekisho/offline.html" download>オフライン版 HTML を保存</a>
     </section>

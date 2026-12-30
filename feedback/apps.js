@@ -1634,11 +1634,11 @@ window.FEEDBACK_APPS = [
   },
   {
     "slug": "jp-rirekisho",
-    "en": "JIS Resume (Japan)",
-    "zh-TW": "日本履歷表 (JIS)",
-    "zh-CN": "日本简历 (JIS)",
-    "ja": "JIS 履歴書作成",
-    "ko": "일본 이력서 (JIS)"
+    "en": "Japanese Resume Builder",
+    "zh-TW": "日本履歷表",
+    "zh-CN": "日本简历",
+    "ja": "履歴書作成",
+    "ko": "일본 이력서"
   },
   {
     "slug": "jp-taikyo-check",

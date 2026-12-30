@@ -273,7 +273,7 @@ const searchTerms = {
   "hive": "hive Hive 昆蟲棋 昆虫棋 ハイヴ 하이브",
   "hongkong-mahjong": "hongkong mahjong Hong Kong Mahjong 香港／廣東麻將 香港／广东麻将 香港麻雀 홍콩 마작",
   "jp-rent-audit": "jp rent audit Japan Rent Audit 日本租屋初期費用檢查 日本租房初期费用核查 賃貸初期費用監査機 일본 월세 초기비용 점검 JP",
-  "jp-rirekisho": "jp rirekisho JIS Resume (Japan) 日本履歷表 (JIS) 日本简历 (JIS) JIS 履歴書作成 일본 이력서 (JIS) JP",
+  "jp-rirekisho": "jp rirekisho Japanese Resume Builder 日本履歷表 日本简历 履歴書作成 일본 이력서 JP",
   "jp-taikyo-check": "jp taikyo check Japan Move-Out Check 日本退租原狀回復折舊試算 日本退租原状恢复折旧测算 退去原状回復チェッカー 일본 퇴거 원상회복 감가상각 계산기 JP",
   "nine-mens-morris": "nine mens morris Nine Men's Morris 九子直棋 ナイン・メンズ・モリス 나인 멘스 모리스",
   "oh-hell": "oh hell Oh Hell Classic 哦！地獄 哦！地狱 オー・ヘル 오 헬",

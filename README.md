@@ -292,7 +292,7 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Hive](https://peterkuo.github.io/hive/) | [hive](https://github.com/peterkuo/hive) |
 | [Hong Kong Mahjong](https://peterkuo.github.io/hongkong-mahjong/) | [hongkong-mahjong](https://github.com/peterkuo/hongkong-mahjong) |
 | [Japan Rent Audit](https://peterkuo.github.io/jp-rent-audit/) | [jp-rent-audit](https://github.com/peterkuo/jp-rent-audit) |
-| [JIS Resume (Japan)](https://peterkuo.github.io/jp-rirekisho/) | [jp-rirekisho](https://github.com/peterkuo/jp-rirekisho) |
+| [Japanese Resume Builder](https://peterkuo.github.io/jp-rirekisho/) | [jp-rirekisho](https://github.com/peterkuo/jp-rirekisho) |
 | [Japan Move-Out Check](https://peterkuo.github.io/jp-taikyo-check/) | [jp-taikyo-check](https://github.com/peterkuo/jp-taikyo-check) |
 | [Nine Men's Morris](https://peterkuo.github.io/nine-mens-morris/) | [nine-mens-morris](https://github.com/peterkuo/nine-mens-morris) |
 | [Oh Hell Classic](https://peterkuo.github.io/oh-hell/) | [oh-hell](https://github.com/peterkuo/oh-hell) |
