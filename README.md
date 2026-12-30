@@ -4,7 +4,7 @@ All About pages follow the [Web App editorial constitution (Traditional Chinese)
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 726 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 736 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -72,6 +72,16 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Othello Brilliant](https://peterkuo.github.io/othello-brilliant/) | [othello-brilliant](https://github.com/peterkuo/othello-brilliant) |
 | [Quoridor Brilliant](https://peterkuo.github.io/quoridor-brilliant/) | [quoridor-brilliant](https://github.com/peterkuo/quoridor-brilliant) |
 | [Hive Brilliant](https://peterkuo.github.io/hive-brilliant/) | [hive-brilliant](https://github.com/peterkuo/hive-brilliant) |
+| [Chaotic Pendulum](https://peterkuo.github.io/chaos-pendulum/) | [chaos-pendulum](https://github.com/peterkuo/chaos-pendulum) |
+| [Coin Flip](https://peterkuo.github.io/coin-flip/) | [coin-flip](https://github.com/peterkuo/coin-flip) |
+| [Decision Wheel](https://peterkuo.github.io/decision-wheel/) | [decision-wheel](https://github.com/peterkuo/decision-wheel) |
+| [Dice Tray](https://peterkuo.github.io/dice-tray/) | [dice-tray](https://github.com/peterkuo/dice-tray) |
+| [Fair Sample](https://peterkuo.github.io/fair-sample/) | [fair-sample](https://github.com/peterkuo/fair-sample) |
+| [Gilt Fox & Steed](https://peterkuo.github.io/gilt-steed/) | [gilt-steed](https://github.com/peterkuo/gilt-steed) |
+| [Hourglass](https://peterkuo.github.io/hourglass/) | [hourglass](https://github.com/peterkuo/hourglass) |
+| [APR Lab](https://peterkuo.github.io/apr-lab/) | [apr-lab](https://github.com/peterkuo/apr-lab) |
+| [Energy Lab](https://peterkuo.github.io/energy-lab/) | [energy-lab](https://github.com/peterkuo/energy-lab) |
+| [Germany Deutschlandticket & Jobticket Calculator (DE)](https://peterkuo.github.io/de-deutschlandticket/) | [de-deutschlandticket](https://github.com/peterkuo/de-deutschlandticket) |
 | [Anti-Cheat Rock Paper Scissors](https://peterkuo.github.io/rock-paper-scissors/) | [rock-paper-scissors](https://github.com/peterkuo/rock-paper-scissors) |
 | [Othello](https://peterkuo.github.io/othello/) | [othello](https://github.com/peterkuo/othello) |
 | [Othello Master](https://peterkuo.github.io/othello-master/) | [othello-master](https://github.com/peterkuo/othello-master) |
