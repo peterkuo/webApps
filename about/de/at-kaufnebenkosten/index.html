@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Kaufnebenkosten Rechner (Österreich)｜TaiOne</title>
+  <meta name="description" content="Offline-Rechner für Immobilien-Kaufnebenkosten in Österreich: 3,5 % Grunderwerbsteuer (inkl. § 7 GrEStG Familientarif), 1,1 % Grundbuch-Eigentum &amp; 1,2 % Pfandrecht (mit Schalter für die befristete § 25a GGG-Befreiung bis € 500.000), 3 % + 20 % USt Maklerprovision sowie Notar- und Treuhandkosten.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/de/at-kaufnebenkosten/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/at-kaufnebenkosten/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/de/at-kaufnebenkosten/">
+  <meta property="og:title" content="Kaufnebenkosten Rechner (Österreich)｜TaiOne">
+  <meta property="og:description" content="Alle Kaufnebenkosten beim Wohnungs- und Hauskauf in Österreich im Überblick: Grunderwerbsteuer, Grundbuchgebühren (inkl. § 25a GGG Vergleich), Makler und Vertragserrichtung.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/de/at-kaufnebenkosten/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kaufnebenkosten Rechner (Österreich)｜TaiOne">
+  <meta name="twitter:description" content="Alle Kaufnebenkosten beim Wohnungs- und Hauskauf in Österreich im Überblick: Grunderwerbsteuer, Grundbuchgebühren (inkl. § 25a GGG Vergleich), Makler und Vertragserrichtung.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/de/at-kaufnebenkosten/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kaufnebenkosten Rechner (Österreich)","url":"https://peterkuo.github.io/at-kaufnebenkosten/","applicationCategory":"FinanceApplication","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Berechnung von Grunderwerbsteuer (3,5 %), Grundbucheintragung (1,1 % / 1,2 %), Maklerprovision und Vertragserrichtung in Österreich.","image":"https://peterkuo.github.io/webApps/about/cards/at-kaufnebenkosten.svg"}</script>
+  <meta name="editorial-guide" content="at-kaufnebenkosten">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#211d1b;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#873528;--pale:#faf3f0;--line:#e4d5cf;--muted:#66554e;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3d2f29;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f2e2dc;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#463731}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="at-kaufnebenkosten"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-kaufnebenkosten/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-kaufnebenkosten/"><link rel="alternate" hreflang="de" href="https://peterkuo.github.io/webApps/about/de/at-kaufnebenkosten/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-kaufnebenkosten/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-kaufnebenkosten/">繁體中文</a><span lang="de" aria-current="page">Deutsch</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=de"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=de&amp;tag=regional&amp;region=AT">Österreich-Tools ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Seiteninhalt">
+    <b>Inhalt</b>
+    <a href="#start">Rund 10 % Eigenmittel extra</a>
+    <a href="#how">GrESt, Grundbuch &amp; § 25a GGG</a>
+    <a href="#screens">Ansichten &amp; Bedienung</a>
+    <a href="#details">Rechtsgrundlagen &amp; Fristen</a>
+    <a href="#more">Weitere Österreich-Tools</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Österreich (AT) · GrEStG &amp; GGG (2025–2026) · v001 · Beta</div>
+        <h1>Kaufnebenkosten Rechner (Österreich)</h1>
+        <p>Beim Wohnungs- oder Hauskauf in Österreich verlangen Banken bei der Eigenmittelprüfung in der Regel, dass <strong>Kaufnebenkosten von rund 8 % bis 11 % des Kaufpreises</strong> vollständig aus eigenen Mitteln gedeckt werden. Dieser Rechner schlüsselt Grunderwerbsteuer, Grundbuchgebühren, Maklerprovision samt 20 % USt sowie Notar- und Treuhandkosten auf den Cent genau auf.</p>
+        <a class="cta" href="https://peterkuo.github.io/at-kaufnebenkosten/?lang=de">Rechner öffnen ↗</a>
+        <a href="#screens">Ansichten ansehen ↓</a>
+        <small>3,5 % Grunderwerbsteuer · 1,1 % Eigentum + 1,2 % Pfandrecht · § 25a GGG Vergleich · A4-Druck</small>
+      </div>
+      <div class="stage" aria-label="Beispielrechnung bei € 450.000 Kaufpreis und € 360.000 Kredit"><details><summary>Beispiel anzeigen · Grunderwerbsteuer (GrESt)</summary><div><b>Satz</b> · 3,5 %</div><div><b>Betrag</b> · € 15.750</div></details><details><summary>Beispiel anzeigen · Grundbuch-Eintragung Eigentum</summary><div><b>Satz</b> · 1,1 %</div><div><b>Betrag</b> · € 4.950</div></details><details><summary>Beispiel anzeigen · Pfandrecht (Kredit € 360.000)</summary><div><b>Satz</b> · 1,2 %</div><div><b>Betrag</b> · € 4.320</div></details>
+        <table class="tbl">
+          <thead><tr><th>Position (€ 450.000 Kaufpreis)</th><th>Satz</th><th>Betrag</th></tr></thead>
+          <tbody>
+            <tr><td>Grunderwerbsteuer (GrESt)</td><td>3,5 %</td><td>€ 15.750</td></tr>
+            <tr><td>Grundbuch-Eintragung Eigentum</td><td>1,1 %</td><td>€ 4.950</td></tr>
+            <tr><td>Pfandrecht (Kredit € 360.000)</td><td>1,2 %</td><td>€ 4.320</td></tr>
+            <tr><td>Maklerprovision Käufer</td><td>3 % + 20 % USt</td><td>€ 16.200</td></tr>
+            <tr><td>Vertragserrichtung &amp; Treuhand</td><td>1,5 % + 20 % USt</td><td>€ 8.100</td></tr>
+            <tr><td>Gesamte Nebenkosten (ca. 10,96 %)</td><td>Standard</td><td>€ 49.320</td></tr>
+          </tbody>
+        </table>
+        <output>Bei provisionsfreiem Direktkauf vom Bauträger senkt ein Maklersatz von 0 % die Nebenkosten sofort um € 16.200.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Gesetzliche Abgaben und verhandelbare Honorare sauber trennen</h2>
+      <ol class="steps">
+        <li><strong>3,5 % Grunderwerbsteuer &amp; § 7 GrEStG Familientarif</strong><span>Standardmäßig gilt der Regelsatz von <code>3,5 %</code>; bei Übertragungen im Familienkreis lässt sich auf den begünstigten Stufentarif nach <code>§ 7 GrEStG</code> umschalten (<code>0,5 %</code> bis € 250.000, <code>2,0 %</code> bis € 400.000, darüber <code>3,5 %</code>).</span></li>
+        <li><strong>1,1 % Eigentum + 1,2 % Pfandrecht &amp; § 25a GGG-Vergleich</strong><span>Berücksichtigt das Auslaufen der befristeten Hauptwohnsitz-Befreiung nach <code>§ 25a GGG</code> am <strong>30.06.2026</strong> (bis € 500.000 Bemessungsgrundlage, Deckel bei € 2 Mio.): Für eine konservative Finanzierungsplanung bleibt der Schalter standardmäßig AUS und erlaubt den direkten Szenario-Vergleich.</span></li>
+        <li><strong>20 % USt auf den Cent genau &amp; teilbarer <code>#p=</code>-Link</strong><span>Maklercourtage (gesetzlicher Höchstsatz <code>3 %</code> netto bzw. <code>3,6 %</code> brutto) und Vertragserrichtung weisen Nettobetrag und <code>20 % USt</code> getrennt aus – ideal für das Bankgespräch und den A4-Ausdruck.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Ansichten &amp; Bedienung</h2>
+      <p>Geben Sie Kaufpreis (<em>Kaufpreis</em>) und allfälligen Kreditbetrag (<em>Pfandbetrag</em>) ein und passen Sie Makler- sowie Vertragshonorar bei Bedarf an. Alle Eingaben bleiben lokal im Browser. Zum Vergrößern auf ein Bild klicken.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Desktop-Ansicht von Kaufnebenkosten Rechner (Österreich) v001 Beta mit Eingaben für Kaufpreis und Pfandbetrag sowie Aufschlüsselung aller Steuern, Gebühren und USt-Anteile"></button>
+          <figcaption>Desktop · Eigenmittelbedarf für den Banktermin lückenlos vorab kalkulieren</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobile Hochformat-Ansicht von Kaufnebenkosten Rechner (Österreich) v001 Beta zum Vergleich von Objekten mit und ohne Maklerprovision direkt bei der Besichtigung"></button>
+          <figcaption>Mobil · Direkt bei der Besichtigung provisionsfreie und Makler-Angebote vergleichen</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Rechtsgrundlagen &amp; Haftungsausschluss</h2>
+      <p class="note"><strong>Hinweis zur Berechnung:</strong> Die Berechnung orientiert sich am österreichischen Grunderwerbsteuergesetz (GrEStG 1987), dem Gerichtsgebührengesetz (GGG inkl. § 25a-Befreiung mit Auslaufdatum 30.06.2026) und der Immobilienmaklerverordnung (IMV). Barauslagen, Beglaubigungskosten, Grundbuchsauszüge sowie Bank-Bearbeitungsgebühren fallen je nach Fall gesondert an. Offizielle Hinweise bietet <a href="https://www.oesterreich.gv.at/themen/bauen_und_wohnen/immobilienkauf.html">oesterreich.gv.at – Immobilienkauf ↗</a>. Nur zur lokalen Budgetorientierung; keine Rechts- oder Steuerberatung. MIT-Lizenz, kostenlos.</p>
+      <a class="cta" href="https://peterkuo.github.io/at-kaufnebenkosten/?lang=de">Rechner öffnen ↗</a>
+      <a href="https://peterkuo.github.io/at-kaufnebenkosten/offline.html" download>Offline-Version laden</a>
+    </section>
+
+    <section id="more">
+      <h2>Weitere Österreich-Tools</h2>
+      <div class="more">
+        <a href="../at-miet-kaution/">Mietkaution &amp; MRG Check (AT)</a>
+        <a href="../at-brutto-netto/">Brutto-Netto 14× (Österreich)</a>
+        <a href="../at-kuendigung/">Kündigungsfrist &amp; MRG (AT)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/at-kaufnebenkosten/blob/d4505cbd09eb5cda7e2edbe43642b91c668d1120/LICENSE">MIT</a> · <a href="https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/wohnen/8/Seite.210150">oesterreich.gv.at</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/at-kaufnebenkosten/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/at-kaufnebenkosten/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Schließen</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

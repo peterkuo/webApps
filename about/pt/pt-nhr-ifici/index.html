@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-PT" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Portugal IFICI 20% vs IRS｜TaiOne</title>
+  <meta name="description" content="Compare a taxa fixa de 20% do regime IFICI (NHR 2.0, Art. 58.º-A EBF) com os escalões progressivos do IRS geral em Portugal Continental (2025–2026), 100% offline.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/pt/pt-nhr-ifici/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/pt/pt-nhr-ifici/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/pt/pt-nhr-ifici/">
+  <meta property="og:title" content="Portugal IFICI 20% vs IRS｜TaiOne">
+  <meta property="og:description" content="Simulador local para comparar o IFICI (20% sobre rendimentos elegíveis de I&D e tecnologia) com o IRS progressivo de 2025–2026, Segurança Social e vantagem a 10 anos.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/pt/pt-nhr-ifici/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Portugal IFICI 20% vs IRS｜TaiOne">
+  <meta name="twitter:description" content="Compare o IFICI 20% (NHR 2.0) com o IRS progressivo em Portugal Continental nas Categorias A e B, sem envio de dados.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/pt/pt-nhr-ifici/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Portugal IFICI 20% vs IRS","url":"https://peterkuo.github.io/pt-nhr-ifici/","applicationCategory":"FinanceApplication","inLanguage":"pt-PT","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Compare a taxa fixa de 20% do regime IFICI (NHR 2.0, Art. 58.º-A EBF) com os escalões progressivos do IRS geral em Portugal Continental (2025–2026), 100% offline.","image":"https://peterkuo.github.io/webApps/about/cards/pt-nhr-ifici.svg"}</script>
+  <meta name="editorial-guide" content="pt-nhr-ifici">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="pt-nhr-ifici"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/pt-nhr-ifici/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pt-nhr-ifici/"><link rel="alternate" hreflang="pt" href="https://peterkuo.github.io/webApps/about/pt/pt-nhr-ifici/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/pt-nhr-ifici/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pt-nhr-ifici/">繁體中文</a><span lang="pt" aria-current="page">Português</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=pt"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=pt&amp;tag=regional&amp;region=PT">Ferramentas de Portugal ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Navegação da página">
+    <b>Nesta página</b>
+    <a href="#start">Visão geral</a>
+    <a href="#how">Como funciona</a>
+    <a href="#screens">Ecrãs</a>
+    <a href="#details">Base legal e offline</a>
+    <a href="#more">Mais ferramentas PT</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Portugal · v001 · Beta</div>
+        <h1>Portugal IFICI 20% vs IRS</h1>
+        <p>Descubra a partir de que patamar salarial compensa optar pela taxa fixa de 20% do IFICI (NHR 2.0, Art. 58.º-A do EBF) em vez dos escalões progressivos do IRS geral em Portugal Continental.</p>
+        <a class="cta" href="https://peterkuo.github.io/pt-nhr-ifici/?lang=pt">Abrir a ferramenta ↗</a>
+        <a href="#screens">Ver capturas ↓</a>
+        <small>Cálculos locais em cêntimos inteiros de euro · Sem conta, sem servidor, gratuito.</small>
+      </div>
+      <div class="stage" aria-label="Resumo comparativo IFICI vs IRS Geral"><details><summary>Ver exemplo · IFICI (Art. 58.º-A EBF)</summary><div><b>IRS / Taxa</b> · 20% taxa fixa (10 anos)</div><div><b>Passivos Estrang.</b> · 0% isento (fora de paraísos)</div></details><details><summary>Ver exemplo · IRS Geral 2026 (DL 212)</summary><div><b>IRS / Taxa</b> · 12,2% a 48% (9 escalões)</div><div><b>Passivos Estrang.</b> · 28% taxa autónoma</div></details><details><summary>Ver exemplo · Taxa de Solidariedade</summary><div><b>IRS / Taxa</b> · +2,5% (&gt;80k €) · +5% (&gt;250k €)</div><div><b>Passivos Estrang.</b> · Acresce ao IRS geral</div></details>
+        <table class="tbl">
+          <thead><tr><th>Regime</th><th>IRS / Taxa</th><th>Passivos Estrang.</th></tr></thead>
+          <tbody>
+            <tr><td>IFICI (Art. 58.º-A EBF)</td><td>20% taxa fixa (10 anos)</td><td>0% isento (fora de paraísos)</td></tr>
+            <tr><td>IRS Geral 2026 (DL 212)</td><td>12,2% a 48% (9 escalões)</td><td>28% taxa autónoma</td></tr>
+            <tr><td>Taxa de Solidariedade</td><td>+2,5% (&gt;80k €) · +5% (&gt;250k €)</td><td>Acresce ao IRS geral</td></tr>
+            <tr><td>Segurança Social</td><td>11% Cat. A · 21,4%×70% Cat. B</td><td>Devida em ambos os regimes</td></tr>
+          </tbody>
+        </table>
+        <output>Dedução específica Cat. A (Art. 25.º CIRS): 4 462,15 € (2025) ou 4 587,09 € (2026), ou 11% da SS se superior.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Como funciona</h2>
+      <ol class="steps">
+        <li><strong>Indique rendimento e ano</strong><span>Escolha o ano fiscal (2025 ou 2026), o rendimento bruto anual elegível em tecnologia, I&amp;D ou startup e utilize os atalhos de 45 mil € a 220 mil €.</span></li>
+        <li><strong>Ajuste categoria e agregado</strong><span>Alterne entre Categoria A (trabalho dependente, 11% SS) e Categoria B (regime simplificado, coeficiente 0,75 e SS até 12×IAS), com tributação separada ou conjunta (×2).</span></li>
+        <li><strong>Avalie a vantagem a 10 anos</strong><span>Veja a poupança anual e mensal, os rendimentos passivos estrangeiros isentos no IFICI, o detalhe dos 9 escalões, a folha A4 para impressão e a partilha por fragmento URL.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Ecrãs da ferramenta</h2>
+      <p>Interface limpa em português e inglês durante a fase Beta, concebida para comparar lado a lado o rendimento líquido nos dois regimes no computador ou no telemóvel.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Ecrã principal do simulador Portugal IFICI 20% vs IRS em computador, mostrando a comparação lado a lado e a poupança anual"></button>
+          <figcaption>Vista de computador com comparação lado a lado</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Vista móvel do simulador Portugal IFICI 20% vs IRS com separadores de comparação, opções e escalões"></button>
+          <figcaption>Vista de telemóvel por separadores</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Base legal e utilização offline</h2>
+      <p class="note"><strong>Apenas para simulação indicativa.</strong> Não constitui aconselhamento fiscal, jurídico ou contabilístico oficial. Baseado nas tabelas de 2025 (Lei n.º 55-A/2025) e 2026 (DL n.º 212/2026), Art. 68.º e 68.º-A do CIRS e Art. 58.º-A do EBF (Portaria n.º 352/2024/1). Confirme a elegibilidade de códigos CPP/CAE junto da FCT, AICEP, IAPMEI ou da <a href="https://www.portaldasfinancas.gov.pt/">Autoridade Tributária e Aduaneira (AT) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/pt-nhr-ifici/?lang=pt">Abrir a ferramenta ↗</a>
+      <a href="https://peterkuo.github.io/pt-nhr-ifici/offline.html" download>Transferir HTML offline</a>
+    </section>
+
+    <section id="more">
+      <h2>Mais ferramentas de Portugal</h2>
+      <div class="more">
+        <a href="../pt-irs-netto/">Salário Líquido 14 Meses &amp; IRS (PT)</a>
+        <a href="../pt-recibos-verdes/">Simulador Recibos Verdes (PT)</a>
+        <a href="../pt-mais-valias/">Mais-Valias Imóveis (Portugal)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/pt-nhr-ifici/blob/fdad310d6107a1db331b772f07083f9e8a245b18/LICENSE">MIT</a> · <a href="https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_Circulado_20276_2025.pdf">info.portaldasfinancas.gov.pt</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/pt/pt-nhr-ifici/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/pt-nhr-ifici/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Fechar</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

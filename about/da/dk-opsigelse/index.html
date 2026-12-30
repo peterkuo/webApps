@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="da" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>DK Funktionær Opsigelse &amp; Lejemål｜TaiOne</title>
+  <meta name="description" content="Beregn opsigelsesvarsel og fratrædelsesdato efter Funktionærloven (§ 2, § 2a og § 5) samt boligopsigelse efter Lejeloven (§§ 171, 175 og 11) for at undgå dobbelt husleje. 100% lokalt.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/da/dk-opsigelse/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/dk-opsigelse/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/da/dk-opsigelse/">
+  <meta property="og:title" content="DK Funktionær Opsigelse &amp; Lejemål｜TaiOne">
+  <meta property="og:description" content="Beregn varsler efter Funktionærloven (1–6 mdr., prøvetid, 120-dages regel, § 2a-godtgørelse) og synkronisér boligopsigelse efter Lejeloven.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/da/dk-opsigelse/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DK Funktionær Opsigelse &amp; Lejemål｜TaiOne">
+  <meta name="twitter:description" content="Tjek opsigelsesvarsler for både funktionærjob og lejebolig i Danmark — inkl. varsling mod dobbelt husleje.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/da/dk-opsigelse/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"DK Funktionær Opsigelse","url":"https://peterkuo.github.io/dk-opsigelse/","applicationCategory":"UtilitiesApplication","inLanguage":"da","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"DKK"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Beregn opsigelsesvarsel efter Funktionærloven og boligopsigelse efter Lejeloven med automatisk koordinering af frister.","image":"https://peterkuo.github.io/webApps/about/cards/dk-opsigelse.svg"}</script>
+  <meta name="editorial-guide" content="dk-opsigelse">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="dk-opsigelse"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/dk-opsigelse/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/dk-opsigelse/"><link rel="alternate" hreflang="da" href="https://peterkuo.github.io/webApps/about/da/dk-opsigelse/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/dk-opsigelse/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/dk-opsigelse/">繁體中文</a><span lang="da" aria-current="page">Dansk</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=da"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=da&amp;tag=regional&amp;region=DK">Værktøjer til Danmark ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sektionsnavigation">
+    <b>Indhold</b>
+    <a href="#start">Overblik</a>
+    <a href="#how">Sådan virker det</a>
+    <a href="#screens">Skærmbilleder</a>
+    <a href="#details">Regler &amp; offline</a>
+    <a href="#more">Flere værktøjer</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Danmark · v001 · Beta</div>
+        <h1>DK Funktionær Opsigelse</h1>
+        <p>Find din præcise sidste arbejdsdag efter Funktionærloven (med tillæg af opsigelsesvarslet) og sidste frist for at opsige lejeboligen efter Lejeloven — så du slipper for dyre måneder med dobbelt husleje.</p>
+        <a class="cta" href="https://peterkuo.github.io/dk-opsigelse/?lang=da">Åbn beregneren ↗</a>
+        <a href="#screens">Se skærmbilleder ↓</a>
+        <small>Funktionærloven (§§ 2, 2a, 5) · Lejeloven (§§ 171, 175, 11) · A4-udskrift &amp; 100 % lokal</small>
+      </div>
+      <div class="stage" aria-label="Opsigelsesvarsler efter Funktionærloven og Lejeloven"><details><summary>Vis eksempel · Arbejdsgiver opsiger (≤ 6 mdr. – &gt; 9 år)</summary><div><b>Varsel</b> · 1 / 3 / 4 / 5 / 6 mdr.</div><div><b>Ophørstidspunkt</b> · Altid til måneds udgang</div></details><details><summary>Vis eksempel · Egen opsigelse (§ 2, stk. 6)</summary><div><b>Varsel</b> · 1 md. (el. aftalt 2–3 mdr.)</div><div><b>Ophørstidspunkt</b> · Til måneds udgang</div></details><details><summary>Vis eksempel · Prøvetid / 120-dages regel</summary><div><b>Varsel</b> · 14 dage / 1 md.</div><div><b>Ophørstidspunkt</b> · Skriftlig klausul påkrævet</div></details>
+        <table class="tbl">
+          <thead><tr><th>Regel / Situation</th><th>Varsel</th><th>Ophørstidspunkt</th></tr></thead>
+          <tbody>
+            <tr><td>Arbejdsgiver opsiger (≤ 6 mdr. – &gt; 9 år)</td><td>1 / 3 / 4 / 5 / 6 mdr.</td><td>Altid til måneds udgang</td></tr>
+            <tr><td>Egen opsigelse (§ 2, stk. 6)</td><td>1 md. (el. aftalt 2–3 mdr.)</td><td>Til måneds udgang</td></tr>
+            <tr><td>Prøvetid / 120-dages regel</td><td>14 dage / 1 md.</td><td>Skriftlig klausul påkrævet</td></tr>
+            <tr><td>Lejebolig (§ 171 / § 175)</td><td>3 mdr. (1 md. værelse)</td><td>Til den 1. (nøgler ÷14 dage § 11)</td></tr>
+          </tbody>
+        </table>
+        <output>Viser næste anciennitetsspring (fx 5 mdr. eller 2 år 9 mdr.), § 2a-godtgørelse (12 / 17 år) og sidste boligopsigelsesdato.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Synkronisér job- og boligopsigelse i tre trin</h2>
+      <ol class="steps">
+        <li><strong>Angiv ansættelse &amp; dato</strong><span>Vælg hvem der opsiger, indtast tiltrædelses- og opsigelsesdato, og aktivér evt. skriftlig prøvetid, 120-dages reglen eller forlænget varsel.</span></li>
+        <li><strong>Tilføj lejemål &amp; § 11</strong><span>Vælg opsigelsesvarsel for boligen (standard 3 mdr.) og markér hvis lejekontrakten har § 11-istandsættelse med fraflytning 14 dage før ophør.</span></li>
+        <li><strong>Se datoer &amp; undgå dobbelthusleje</strong><span>Aflæs sidste arbejdsdag, evt. § 2a fratrædelsesgodtgørelse og den præcise sidste dag, udlejer skal modtage din opsigelse.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Skærmbilleder</h2>
+      <p>Tryk på et billede for at åbne det i fuld størrelse og se dato-synkroniseringen mellem job og bolig.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Skrivebordsvisning af DK Funktionær Opsigelse med arbejdsgivervarsel, boligopsigelse og anciennitetsgrænse"></button>
+          <figcaption>Skrivebord: funktionærvarsel og boligfrist samlet</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobilvisning af DK Funktionær Opsigelse med faner for job, bolig og samlet oversigt"></button>
+          <figcaption>Mobil: tre faner til job, bolig og oversigt</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Lovgrundlag, privatliv &amp; offlinebrug</h2>
+      <p class="note"><strong>Ansvarsfraskrivelse:</strong> Alle datoer, løn- og huslejetal beregnes lokalt i din browser og uploades aldrig. Værktøjet er udelukkende til orienterende planlægning og udgør ikke formel juridisk rådgivning eller erstatning for fagforening/advokat. Tjek gældende lovtekster på <a href="https://www.retsinformation.dk/">Retsinformation.dk ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/dk-opsigelse/?lang=da">Åbn beregneren ↗</a>
+      <a href="https://peterkuo.github.io/dk-opsigelse/offline.html" download>Hent offline-HTML</a>
+    </section>
+
+    <section id="more">
+      <h2>Flere værktøjer til Danmark</h2>
+      <div class="more">
+        <a href="../dk-leje-depositum/">DK Depositum &amp; Lejelov</a>
+        <a href="../dk-feriepenge/">DK Feriepenge (12,5 % &amp; Ferietillæg)</a>
+        <a href="../dk-lon-netto/">DK Nettoløn &amp; Skat</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/dk-opsigelse/blob/88b5972dc730abb56ef7cb27399399ba34adc56d/LICENSE">MIT</a> · <a href="https://www.retsinformation.dk/eli/lta/1971/413">retsinformation.dk</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/dk-opsigelse/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/dk-opsigelse/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Luk</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

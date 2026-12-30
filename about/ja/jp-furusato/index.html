@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>ふるさと納税 上限＆5自治体管理｜TaiOne</title>
+  <meta name="description" content="ふるさと納税の安全な控除上限額を90%安全マージン付きで試算し、ワンストップ特例制度の5自治体枠（同一自治体の重複除外）と1月10日必着締切まで一括管理できるローカルツール。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ja/jp-furusato/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/jp-furusato/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ja/jp-furusato/">
+  <meta property="og:title" content="ふるさと納税 上限＆5自治体管理｜TaiOne">
+  <meta property="og:description" content="ふるさと納税の寄付しすぎを防止！安全な控除上限を試算し、ワンストップ特例5自治体枠も管理。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ja/jp-furusato/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ふるさと納税 上限＆5自治体管理｜TaiOne">
+  <meta name="twitter:description" content="給与・扶養・iDeCo・住宅ローン控除から安全上限を試算し、ワンストップ特例5自治体枠と1月10日必着カウントダウンを管理。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ja/jp-furusato/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ふるさと納税 上限＆5自治体管理","url":"https://peterkuo.github.io/jp-furusato/","applicationCategory":"FinanceApplication","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"日本のふるさと納税における安全な控除上限試算とワンストップ特例5自治体枠・1月10日必着管理を行うオフライン対応ツール。","image":"https://peterkuo.github.io/webApps/about/cards/jp-furusato.svg"}</script>
+  <meta name="editorial-guide" content="jp-furusato">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;--accent:#1f584c;--pale:#eef6f4;--line:#c8dfd9;--muted:#48615b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#243a35;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dcedea;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2f443f}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="jp-furusato"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-furusato/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-furusato/"><link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/jp-furusato/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-furusato/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-furusato/">繁體中文</a><span lang="ja" aria-current="page">日本語</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ja"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ja&amp;tag=regional&amp;region=JP">日本向けツール一覧 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="ページ内目次">
+    <b>目次</b>
+    <a href="#start">概要</a>
+    <a href="#how">使い方</a>
+    <a href="#screens">画面イメージ</a>
+    <a href="#details">制度根拠とオフライン版</a>
+    <a href="#more">関連ツール</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">日本税制・ふるさと納税管理・v002</div>
+        <h1>ふるさと納税 上限＆5自治体管理</h1>
+        <p>ふるさと納税で寄付しすぎて自己負担が増えてしまう失敗を防ぐためのローカル試算・管理ツールです。安全マージン（初期値90%）付きの上限試算に加え、ワンストップ特例制度の「5自治体枠」の重複除外カウントと「翌年1月10日必着」の提出状況までまとめて管理できます。</p>
+        <a class="cta" href="https://peterkuo.github.io/jp-furusato/?lang=ja">アプリを開く ↗</a>
+        <a href="#screens">画面イメージを見る ↓</a>
+        <small>登録不要・年収や寄付履歴は端末内のみ保存・オフライン対応</small>
+      </div>
+      <div class="stage" aria-label="ふるさと納税の安全上限とワンストップ特例ルール"><details><summary>例を見る · 安全上限マージン</summary><div><b>計算・判定ルール</b> · 賞与・控除変動による超過を防ぐ安全係数</div><div><b>アプリでの扱い</b> · 85%／90%（推奨）／95%／100% 切替</div></details><details><summary>例を見る · 各種控除の反映</summary><div><b>計算・判定ルール</b> · 配偶者・一般/特定扶養・iDeCo・住宅ローン控除</div><div><b>アプリでの扱い</b> · 住宅ローン1年目は確定申告必須を案内</div></details><details><summary>例を見る · ワンストップ5団体枠</summary><div><b>計算・判定ルール</b> · 年間5自治体までなら確定申告不要（同一自治体は重複可）</div><div><b>アプリでの扱い</b> · 6自治体目で確定申告必要を自動警告</div></details>
+        <table class="tbl">
+          <thead><tr><th>確認ポイント</th><th>計算・判定ルール</th><th>アプリでの扱い</th></tr></thead>
+          <tbody>
+            <tr><td>安全上限マージン</td><td>賞与・控除変動による超過を防ぐ安全係数</td><td>85%／90%（推奨）／95%／100% 切替</td></tr>
+            <tr><td>各種控除の反映</td><td>配偶者・一般/特定扶養・iDeCo・住宅ローン控除</td><td>住宅ローン1年目は確定申告必須を案内</td></tr>
+            <tr><td>ワンストップ5団体枠</td><td>年間5自治体までなら確定申告不要（同一自治体は重複可）</td><td>6自治体目で確定申告必要を自動警告</td></tr>
+            <tr><td>1月10日必着締切</td><td>郵送（消印不可・必着）またはオンライン申請</td><td>必着カウントダウン＆申請済管理</td></tr>
+          </tbody>
+        </table>
+        <output>※ 同じ自治体へ複数回寄付してもワンストップ特例上は「1自治体」としてカウントされます。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>3ステップで上限と特例申請を管理</h2>
+      <ol class="steps">
+        <li><strong>安全上限シミュレーターを試算</strong><span>給与年収（万円）と家族扶養・iDeCo・住宅ローン控除額を入力し、安全マージン（標準90%）を掛けた安全な寄付上限目安を算出します。</span></li>
+        <li><strong>寄付した自治体と金額を記録</strong><span>年ごとに自治体名と寄付金額を追加すると、残りの寄付枠と重複を除いたワンストップ自治体数（5自治体まで）が自動集計されます。</span></li>
+        <li><strong>1月10日必着チェックリストで漏れ防止</strong><span>自治体ごとの申請ステータス（未申請／申請済／受付完了）やマイナンバー書類の準備状況を確認し、翌年1月10日の必着期限に備えます。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>実際の操作画面</h2>
+      <p>画面上部に安全上限・残り枠・自治体数・1月10日必着カウントダウンを常時表示し、入力と申請管理を迷わず進められます。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="ふるさと納税 上限＆5自治体管理のデスクトップ画面"></button>
+          <figcaption>PC版：安全上限シミュレーターと5自治体ワンストップ管理表</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="ふるさと納税 上限＆5自治体管理のスマートフォン画面"></button>
+          <figcaption>スマホ版：寄付枠サマリーと1月10日締切チェックリスト</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>制度根拠・プライバシー・オフライン版</h2>
+      <p class="note"><strong>ご注意：</strong>本ツールの試算は2025〜2026年基準の給与・住民税および概算約15%の社会保険料を用いた端末内ローカル目安であり、正式な税務・法律助言ではありません。入力された収入や寄付記録は外部サーバーへ送信されません。正確な控除上限額は源泉徴収票やお住まいの自治体、および <a href="https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/080430_2_kojin.html">総務省「ふるさと納税ポータルサイト」↗</a> をご確認ください。</p>
+      <a class="cta" href="https://peterkuo.github.io/jp-furusato/?lang=ja">アプリを開く ↗</a>
+      <a href="https://peterkuo.github.io/jp-furusato/offline.html" download>オフライン版 HTML を保存</a>
+    </section>
+
+    <section id="more">
+      <h2>日本向け関連ツール</h2>
+      <div class="more">
+        <a href="../jp-income-wall/">年収の壁 手取りレーダー（JP）</a>
+        <a href="../jp-med-cap/">高額療養費上限＆医療費控除ログ</a>
+        <a href="../jp-invoice-calc/">源泉10.21%＆インボイス速算</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/jp-furusato/blob/a4832d6a6b10886cb881e35f5ea982b28de8df5f/LICENSE">MIT</a> · <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1155.htm">nta.go.jp</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/jp-furusato/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/jp-furusato/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">閉じる</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

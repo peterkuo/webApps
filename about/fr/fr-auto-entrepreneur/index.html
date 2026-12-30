@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Calculateur URSSAF Micro (FR)｜TaiOne</title>
+  <meta name="description" content="Simulateur hors ligne pour micro-entrepreneur en France : cotisations URSSAF 2026 (BIC/BNC), réduction ACRE (−25 % ou −50 %), versement libératoire et alerte seuils de TVA.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/fr/fr-auto-entrepreneur/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/fr/fr-auto-entrepreneur/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/fr/fr-auto-entrepreneur/">
+  <meta property="og:title" content="Calculateur URSSAF Micro (FR)｜TaiOne">
+  <meta property="og:description" content="Estimez vos cotisations URSSAF 2026, la CFP, l'ACRE et surveillez vos plafonds de franchise en base de TVA avant dépassement.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/fr/fr-auto-entrepreneur/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calculateur URSSAF Micro (FR)｜TaiOne">
+  <meta name="twitter:description" content="Taux URSSAF 2026 BIC/BNC, ACRE et seuils de TVA pour auto-entrepreneurs en France, 100 % local.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/fr/fr-auto-entrepreneur/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur URSSAF Micro (FR)","url":"https://peterkuo.github.io/fr-auto-entrepreneur/","applicationCategory":"FinanceApplication","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Calculateur local des cotisations URSSAF 2026, de l'exonération ACRE, du versement libératoire et des seuils de franchise de TVA pour micro-entrepreneurs en France.","image":"https://peterkuo.github.io/webApps/about/cards/fr-auto-entrepreneur.svg"}</script>
+  <meta name="editorial-guide" content="fr-auto-entrepreneur">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b468c;--pale:#eef3fa;--line:#c7d6eb;--muted:#485b7a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dce8f8;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="fr-auto-entrepreneur"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-auto-entrepreneur/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-auto-entrepreneur/"><link rel="alternate" hreflang="fr" href="https://peterkuo.github.io/webApps/about/fr/fr-auto-entrepreneur/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-auto-entrepreneur/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-auto-entrepreneur/">繁體中文</a><span lang="fr" aria-current="page">Français</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr&amp;tag=regional&amp;region=FR">Outils France ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sommaire de la page">
+    <b>Sur cette page</b>
+    <a href="#start">Cotisations et TVA</a>
+    <a href="#how">Fonctionnement</a>
+    <a href="#screens">Aperçu de l'outil</a>
+    <a href="#details">Cadre légal</a>
+    <a href="#more">Autres outils FR</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">France (FR) · URSSAF &amp; TVA 2026 · v002 · Beta</div>
+        <h1>Calculateur URSSAF Micro (FR)</h1>
+        <p>Micro-entrepreneur en France ? Entre la hausse du taux BNC SSI à <code>25,6 %</code> en 2026, le nouveau barème ACRE (<code>−25 %</code> à compter du 1er juillet 2026 contre <code>−50 %</code> auparavant) et les seuils de franchise en base de TVA, connaître votre revenu net réel demande un calcul précis. Simulez vos cotisations mensuelles ou trimestrielles et suivez vos plafonds TVA et micro-entreprise avant de les dépasser.</p>
+        <a class="cta" href="https://peterkuo.github.io/fr-auto-entrepreneur/?lang=fr">Ouvrir l'outil ↗</a>
+        <a href="#screens">Voir l'interface ↓</a>
+        <small>100 % local sans envoi de chiffre d'affaires · Taux BIC/BNC 2026 à jour · Partage par lien sans données sensibles</small>
+      </div>
+      <div class="stage" aria-label="Barème 2026 des cotisations sociales et seuils TVA en micro-entreprise"><details><summary>Voir l’exemple · BIC Vente de marchandises</summary><div><b>Cotisations sociales</b> · 12,3 %</div><div><b>Seuil TVA (base / majoré)</b> · 85 000 € / 93 500 €</div><div><b>Plafond micro</b> · 203 100 €</div></details><details><summary>Voir l’exemple · BIC Prestations de services</summary><div><b>Cotisations sociales</b> · 21,2 %</div><div><b>Seuil TVA (base / majoré)</b> · 37 500 € / 41 250 €</div><div><b>Plafond micro</b> · 83 600 €</div></details><details><summary>Voir l’exemple · BNC Libéral SSI</summary><div><b>Cotisations sociales</b> · 25,6 %</div><div><b>Seuil TVA (base / majoré)</b> · 37 500 € / 41 250 €</div><div><b>Plafond micro</b> · 83 600 €</div></details>
+        <table class="tbl">
+          <thead><tr><th>Activité (2026)</th><th>Cotisations sociales</th><th>Seuil TVA (base / majoré)</th><th>Plafond micro</th></tr></thead>
+          <tbody>
+            <tr><td>BIC Vente de marchandises</td><td>12,3 %</td><td>85 000 € / 93 500 €</td><td>203 100 €</td></tr>
+            <tr><td>BIC Prestations de services</td><td>21,2 %</td><td>37 500 € / 41 250 €</td><td>83 600 €</td></tr>
+            <tr><td>BNC Libéral SSI</td><td>25,6 %</td><td>37 500 € / 41 250 €</td><td>83 600 €</td></tr>
+            <tr><td>BNC Libéral CIPAV</td><td>23,2 %</td><td>37 500 € / 41 250 €</td><td>83 600 €</td></tr>
+          </tbody>
+        </table>
+        <output>Ajoutés selon votre activité : CFP (0,1 % à 0,3 %) et versement libératoire de l'impôt sur le revenu optionnel (1,0 %, 1,7 % ou 2,2 %).</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Maîtrisez vos charges et vos seuils en trois temps</h2>
+      <ol class="steps">
+        <li><strong>Taux sociaux 2026 et options fiscales</strong><span>Sélectionnez votre catégorie (BIC Vente, BIC Services, BNC SSI à <code>25,6 %</code> ou BNC CIPAV à <code>23,2 %</code>), activez la Contribution à la Formation Professionnelle (CFP) et testez l'option pour le versement libératoire d'impôt sur le revenu selon votre tranche.</span></li>
+        <li><strong>Double régime ACRE 2026 pris en compte</strong><span>La réduction de première année s'applique exclusivement aux cotisations sociales (hors CFP et versement libératoire) : choisissez entre <code>−50 %</code> (début d'activité avant le 1er juillet 2026) et <code>−25 %</code> (à compter du 1er juillet 2026).</span></li>
+        <li><strong>Surveillance des seuils TVA et plafonds micro</strong><span>Que vous saisissiez un chiffre d'affaires mensuel, trimestriel ou annuel, l'outil annualise votre rythme d'encaissement et vous alerte à l'approche des seuils de franchise de TVA (<code>85 000 € / 93 500 €</code> en vente ; <code>37 500 € / 41 250 €</code> en services) ainsi que des plafonds du régime micro 2026–2028 (<code>203 100 €</code> et <code>83 600 €</code>).</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Aperçu sur ordinateur et mobile</h2>
+      <p>Visualisez immédiatement votre net encaissé, la décomposition détaillée des prélèvements (URSSAF, CFP, impôt) et la jauge de progression vers les seuils de TVA et de sortie du régime micro. Cliquez sur une image pour l'agrandir.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Interface ordinateur de Calculateur URSSAF Micro v002 : ventilation des cotisations BIC/BNC 2026, option ACRE et jauges de seuils TVA"></button>
+          <figcaption>Ordinateur · Calcul net, options ACRE / versement libératoire et suivi des plafonds</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Interface mobile de Calculateur URSSAF Micro v002 affichant le revenu net et l'alerte de seuil TVA"></button>
+          <figcaption>Mobile · Contrôle instantané des charges avant d'émettre une facture</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Sources officielles et avertissement</h2>
+      <p class="note"><strong>Sources réglementaires et clause de non-responsabilité :</strong> ce simulateur reprend les barèmes 2026 publiés par l'URSSAF et impots.gouv.fr pour les micro-entrepreneurs en France (cotisations BIC/BNC, CFP, versement libératoire, réforme ACRE 2026 et seuils de TVA / plafonds micro). Les résultats sont fournis à titre indicatif dans votre navigateur et ne constituent pas un conseil fiscal, comptable ou juridique. Vérifiez toujours votre situation réelle et effectuez vos déclarations sur <a href="https://www.autoentrepreneur.urssaf.fr/">autoentrepreneur.urssaf.fr ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/fr-auto-entrepreneur/?lang=fr">Ouvrir l'outil ↗</a>
+      <a href="https://peterkuo.github.io/fr-auto-entrepreneur/offline.html" download>Télécharger la version hors ligne</a>
+    </section>
+
+    <section id="more">
+      <h2>Autres outils pour la France</h2>
+      <div class="more">
+        <a href="../fr-brut-net/">Salaire Brut → Net France</a>
+        <a href="../fr-quotient-familial/">Quotient Familial Impôts (FR)</a>
+        <a href="../fr-frais-km/">Frais kilométriques vs 10 % (France)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/fr-auto-entrepreneur/blob/609a9a12829e996efbd37835d3211790acd56b21/LICENSE">MIT</a> · <a href="https://mon-entreprise.urssaf.fr/documentation/modele-ti/entreprise/chiffre-d%27affaires">mon-entreprise.urssaf.fr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/fr/fr-auto-entrepreneur/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/fr-auto-entrepreneur/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Fermer</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>أجور العمل الإضافي والإجازة السنوية (الإمارات)｜TaiOne</title>
+  <meta name="description" content="احسب أجر العمل الإضافي (+25% نهارًا و+50% ليلاً أو في أيام الراحة والعطلات) وبدل الإجازة السنوية (30 يومًا) وفق قانون العمل الإماراتي رقم 33 لسنة 2021.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ar/ae-ot-leave/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/ae-ot-leave/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ar/ae-ot-leave/">
+  <meta property="og:title" content="أجور العمل الإضافي والإجازة السنوية (الإمارات)｜TaiOne">
+  <meta property="og:description" content="حاسبة الساعات الإضافية (8 ساعات عادي أو 6 ساعات في رمضان) ورصيد الإجازة السنوية وبدل الأيام غير المستخدمة في الإمارات.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ar/ae-ot-leave/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="أجور العمل الإضافي والإجازة السنوية (الإمارات)｜TaiOne">
+  <meta name="twitter:description" content="قدّر أجر العمل الإضافي (المواد 19 و28) وتراكم الإجازة السنوية وبدل الإجازة (المادة 29) وفق قانون العمل الإماراتي.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ar/ae-ot-leave/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"أجور العمل الإضافي والإجازة السنوية (الإمارات)","url":"https://peterkuo.github.io/ae-ot-leave/","applicationCategory":"FinanceApplication","inLanguage":"ar","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"حاسبة أجور العمل الإضافي (+25% و+50%) وتراكم الإجازة السنوية وبدلها وفق قانون العمل الإماراتي 33 لسنة 2021.","image":"https://peterkuo.github.io/webApps/about/cards/ae-ot-leave.svg"}</script>
+  <meta name="editorial-guide" content="ae-ot-leave">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#155248;--pale:#eff6f4;--line:#c7ddd7;--muted:#475e59;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.01em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dcedea;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="ae-ot-leave"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/ae-ot-leave/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/ae-ot-leave/"><link rel="alternate" hreflang="ar" href="https://peterkuo.github.io/webApps/about/ar/ae-ot-leave/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/ae-ot-leave/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/ae-ot-leave/">繁體中文</a><span lang="ar" aria-current="page">العربية</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ar"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ar&amp;tag=regional&amp;region=AE">أدوات الإمارات ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="التنقل في الصفحة">
+    <b>محتويات الصفحة</b>
+    <a href="#start">نظرة عامة</a>
+    <a href="#how">تفاصيل الحساب</a>
+    <a href="#screens">معاينة الواجهة</a>
+    <a href="#details">المرجع وإخلاء المسؤولية</a>
+    <a href="#more">أدوات أخرى للإمارات</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">v001 · Beta · الإمارات العربية المتحدة</div>
+        <h1>أجور العمل الإضافي والإجازة السنوية (الإمارات)</h1>
+        <p>احسب بدقة مستحقات الساعات الإضافية في قانون العمل الإماراتي (النهاري +25% والليلي والراحات +50%) ومقابل ساعات الدوام العادية أو الرمضانية، إلى جانب تراكم الإجازة السنوية (30 يومًا) وبدل الإجازة غير المستنفدة.</p>
+        <a class="cta" href="https://peterkuo.github.io/ae-ot-leave/?lang=ar">افتح الأداة الآن ↗</a>
+        <a href="#screens">شاهد لقطات الشاشة ↓</a>
+        <small>مجاني بدون إعلانات · يعمل دون إنترنت · حساب محلي 100% دون رفع بيانات</small>
+      </div>
+      <div class="stage" aria-label="نسب العمل الإضافي واستحقاق الإجازة في الإمارات"><details><summary>عرض المثال · الإضافي الاعتيادي</summary><div><b>النسبة / الاستحقاق</b> · +25% (1.25×)</div><div><b>أساس الاحتساب (المواد 19 و28 و29)</b> · على الأجر الأساسي فقط (÷ 30 ÷ 8 أو 6 ساعات)</div></details><details><summary>عرض المثال · الإضافي الليلي (10م–4ص)</summary><div><b>النسبة / الاستحقاق</b> · +50% (1.50×)</div><div><b>أساس الاحتساب (المواد 19 و28 و29)</b> · على أجر الساعة الأساسي</div></details><details><summary>عرض المثال · يوم الراحة / العطلة الرسمية</summary><div><b>النسبة / الاستحقاق</b> · +50% (1.50×)</div><div><b>أساس الاحتساب (المواد 19 و28 و29)</b> · في حال عدم منح يوم راحة بديل</div></details>
+        <table class="tbl">
+          <thead><tr><th>البند القانوني</th><th>النسبة / الاستحقاق</th><th>أساس الاحتساب (المواد 19 و28 و29)</th></tr></thead>
+          <tbody>
+            <tr><td>الإضافي الاعتيادي</td><td>+25% (1.25×)</td><td>على الأجر الأساسي فقط (÷ 30 ÷ 8 أو 6 ساعات)</td></tr>
+            <tr><td>الإضافي الليلي (10م–4ص)</td><td>+50% (1.50×)</td><td>على أجر الساعة الأساسي</td></tr>
+            <tr><td>يوم الراحة / العطلة الرسمية</td><td>+50% (1.50×)</td><td>في حال عدم منح يوم راحة بديل</td></tr>
+            <tr><td>رصيد الإجازة السنوية</td><td>يومان/شهر (6–11 شهرًا) أو 30 يومًا/سنة</td><td>صرف غير المستنفدة على الأساسي، والمدفوعة على الشامل</td></tr>
+          </tbody>
+        </table>
+        <output>يدعم التبديل بين دوام 8 ساعات القياسي و6 ساعات في شهر رمضان، مع حساب التواريخ بتوقيت UTC والفلس الصحيح.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>فحص كشوف الرواتب وتسوية الإجازات بدقة</h2>
+      <ol class="steps">
+        <li><strong>الساعات العادية والرمضانية</strong><span>أدخل الراتب الأساسي الشهري وحدد عدد ساعات الدوام اليومية (8 ساعات أو 6 ساعات في رمضان) لحساب أجر الساعة بدقة.</span></li>
+        <li><strong>التمييز بين الإجازة الفعلية والبدل النقدي</strong><span>تقارن الأداة بين صرف بدل الإجازة غير المستخدمة (على الراتب الأساسي ÷ 30) وأجر الإجازة السنوية المدفوعة أثناء العمل (الأجر الشامل ÷ 30).</span></li>
+        <li><strong>تراكم الرصيد وكشف A4</strong><span>احسب الرصيد المتراكم من تاريخ المباشرة ومطابقته مع شرائح القانون (أقل من 6 أشهر، 6–11 شهرًا، أو سنة فأكثر) واطبع الكشف فورًا.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>معاينة الشاشة على الحاسوب والهاتف</h2>
+      <p>واجهة كاملة باللغة العربية (RTL) والإنجليزية تعمل دون اتصال لحساب الرواتب في أقسام الموارد البشرية أو المراجعة الشخصية.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="واجهة حاسبة العمل الإضافي والإجازة السنوية في الإمارات على الحاسوب"></button>
+          <figcaption>واجهة الحاسوب: حساب الساعات الإضافية ورصيد الإجازة السنوية</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="واجهة حاسبة العمل الإضافي والإجازة السنوية في الإمارات على الهاتف"></button>
+          <figcaption>واجهة الهاتف: مراجعة سريعة لأجور الساعات والبدلات</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>المرجع القانوني وإخلاء المسؤولية</h2>
+      <p class="note"><strong>تنبيه مهم:</strong> تعتمد الحاسبة على المواد 19 و28 و29 من المرسوم بقانون اتحادي رقم 33 لسنة 2021 بشأن تنظيم علاقات العمل لأغراض التقدير الشخصي والمحاسبي فقط، ولا تُعد رأيًا قانونيًا رسميًا. راجع اللوائح المعتمدة لدى <a href="https://www.mohre.gov.ae/">وزارة الموارد البشرية والتوطين (MOHRE) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/ae-ot-leave/?lang=ar">افتح الأداة الآن ↗</a>
+      <a href="https://peterkuo.github.io/ae-ot-leave/offline.html" download>تنزيل نسخة العمل دون إنترنت (HTML)</a>
+    </section>
+
+    <section id="more">
+      <h2>أدوات أخرى متخصصة للإمارات</h2>
+      <div class="more">
+        <a href="../ae-gratuity-eos/">مكافأة نهاية الخدمة (الإمارات)</a>
+        <a href="../ae-iloe-salary/">تفاصيل الراتب وتأمين ILOE (الإمارات)</a>
+        <a href="../ae-vat-corp/">ضريبة القيمة المضافة 5% والشركات 9% (الإمارات)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/ae-ot-leave/blob/8dec70115c432fecd7c1d1d1c7789b567e97d75c/LICENSE">MIT</a> · <a href="https://uaelegislation.gov.ae/en/legislations/1541/download">uaelegislation.gov.ae</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/ae-ot-leave/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/ae-ot-leave/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">إغلاق</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

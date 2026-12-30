@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="sv" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Moms &amp; Enskild Firma Skattereserv (Sverige)｜TaiOne</title>
+  <meta name="description" content="Räkna ut svensk moms (25 %, 12 %, 6 %, 0 %) exklusive eller inklusive moms samt beräkna skattereserv för enskild firma (schablonavdrag, egenavgifter 28,97 %, kommunalskatt och statlig skatt).">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/sv/se-moms-calc/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/se-moms-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/sv/se-moms-calc/">
+  <meta property="og:title" content="Moms &amp; Enskild Firma Skattereserv (Sverige)｜TaiOne">
+  <meta property="og:description" content="Hur mycket bör du lägga undan per faktura eller per år? Beräkna moms, egenavgifter, kommunalskatt och kontrollera gränserna 120 000 kr och 643 000 kr.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/sv/se-moms-calc/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Moms &amp; Enskild Firma Skattereserv (Sverige)｜TaiOne">
+  <meta name="twitter:description" content="Offline-kalkylator för svensk moms (25/12/6/0 %) och preliminär skattereserv i enskild firma (NE-bilaga).">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/sv/se-moms-calc/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Moms & Enskild Firma Skattereserv (Sverige)","url":"https://peterkuo.github.io/se-moms-calc/","applicationCategory":"FinanceApplication","inLanguage":"sv","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Räkna ut svensk moms (25 %, 12 %, 6 %, 0 %) samt skattereserv för enskild firma helt lokalt och offline.","image":"https://peterkuo.github.io/webApps/about/cards/se-moms-calc.svg"}</script>
+  <meta name="editorial-guide" content="se-moms-calc">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b4b6b;--pale:#eff5fa;--line:#cadbe8;--muted:#4d606d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf4;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="se-moms-calc"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/se-moms-calc/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/se-moms-calc/"><link rel="alternate" hreflang="sv" href="https://peterkuo.github.io/webApps/about/sv/se-moms-calc/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/se-moms-calc/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/se-moms-calc/">繁體中文</a><span lang="sv" aria-current="page">Svenska</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=sv"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=sv&amp;tag=regional&amp;region=SE">Verktyg för Sverige ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sidnavigering">
+    <b>Innehåll</b>
+    <a href="#start">Översikt</a>
+    <a href="#how">Så fungerar det</a>
+    <a href="#screens">Skärmdumpar</a>
+    <a href="#details">Regler &amp; offline</a>
+    <a href="#more">Fler verktyg</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Sverige · v002 · Beta</div>
+        <h1>Moms &amp; Enskild Firma</h1>
+        <p>Hur mycket av fakturan får du faktiskt behålla i fickan när moms, egenavgifter och skatt är betalda? Räkna ut moms åt båda håll (Exkl. ↔ Inkl. moms) och lägg upp en trygg skattereserv för din enskilda firma – per faktura eller på helår.</p>
+        <a class="cta" href="https://peterkuo.github.io/se-moms-calc/?lang=sv">Öppna kalkylatorn ↗</a>
+        <a href="#screens">Se skärmdumpar ↓</a>
+        <small>Exakt öre-räkning (netto + moms = total) utan serveruppladdning, med A4-utskrift och kopierbar sammanställning.</small>
+      </div>
+      <div class="stage" aria-label="Svenska momssatser och skattesatser för enskild firma 2025–2026"><details><summary>Visa exempel · Moms (standard / hotell / böcker)</summary><div><b>Sats</b> · 25 % / 12 % / 6 %</div><div><b>Användning</b> · Inkl. 0 % momsbefrielse; livsmedel 6 % fr.o.m. 1/4 2026</div></details><details><summary>Visa exempel · Omsättningsgräns moms</summary><div><b>Sats</b> · 120 000 kr / år</div><div><b>Användning</b> · Gräns för frivillig momsbefrielse</div></details><details><summary>Visa exempel · Schablonavdrag (NE-bilaga)</summary><div><b>Sats</b> · 25 %</div><div><b>Användning</b> · Avdrag för beräknade egenavgifter på överskott</div></details>
+        <table class="tbl">
+          <thead><tr><th>Skatt / gräns</th><th>Sats</th><th>Användning</th></tr></thead>
+          <tbody>
+            <tr><td>Moms (standard / hotell / böcker)</td><td>25 % / 12 % / 6 %</td><td>Inkl. 0 % momsbefrielse; livsmedel 6 % fr.o.m. 1/4 2026</td></tr>
+            <tr><td>Omsättningsgräns moms</td><td>120 000 kr / år</td><td>Gräns för frivillig momsbefrielse</td></tr>
+            <tr><td>Schablonavdrag (NE-bilaga)</td><td>25 %</td><td>Avdrag för beräknade egenavgifter på överskott</td></tr>
+            <tr><td>Egenavgifter</td><td>28,97 % (10,21 %)</td><td>Standard eller lägre sats för ålderspensionär</td></tr>
+            <tr><td>Kommunalskatt &amp; statlig skatt</td><td>29–35 % · +20 %</td><td>Statlig skatt över 643 000 kr skiktgräns (2026)</td></tr>
+          </tbody>
+        </table>
+        <output>Innehåller även valbart schabloniserat grundavdrag i årsprognosen samt mätare mot 120 tkr och 643 tkr.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Tre steg till din skattereserv</h2>
+      <ol class="steps">
+        <li><strong>Välj enstaka faktura eller årsprognos</strong><span>Ange belopp exklusive eller inklusive moms samt avdragsgilla kostnader och välj rätt momssats (25 %, 12 %, 6 % eller 0 %).</span></li>
+        <li><strong>Ställ in kommunalskatt och undantag</strong><span>Justera kommunalskatt (29–35 %), växla till lägre egenavgifter (10,21 %) vid behov och välj om schabloniserat grundavdrag ska ingå i årsprognosen.</span></li>
+        <li><strong>Se moms, skattereserv och kvar netto</strong><span>Avläs hur mycket som ska sättas undan till Skatteverket och hur mycket som blir kvar, kopiera uträkningen eller skriv ut på A4.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Skärmdumpar</h2>
+      <p>Visar uppdelning av moms och NE-skattereserv tillsammans med mätare för momsgräns och statlig skatt på både dator och mobil.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Datorvy av Moms &amp; Enskild Firma med momsuppdelning och skattereserv"></button>
+          <figcaption>Datorvy — moms, egenavgifter och skiktgräns</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobilvy av Moms &amp; Enskild Firma med snabböversikt över moms och skattereserv"></button>
+          <figcaption>Mobilvy — snabb beloppsremsa och sammanställning</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Skatteregler, integritet &amp; offline</h2>
+      <p>Alla uträkningar sker lokalt i din webbläsare i hela ören så att <code>netto + moms === totalbelopp</code> utan avrundningsglapp. Dina faktura- och omsättningssiffror stannar alltid på din enhet och appen fungerar offline.</p>
+      <p class="note"><strong>Ansvarsfriskrivning:</strong> Endast för lokal beräkning och planering i Sverige – utgör inte formell skatte-, redovisnings- eller juridisk rådgivning. Kontrollera alltid aktuella regler och gränsbelopp före deklaration hos <a href="https://www.skatteverket.se/">Skatteverket ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/se-moms-calc/?lang=sv">Öppna kalkylatorn ↗</a>
+      <a href="https://peterkuo.github.io/se-moms-calc/offline.html" download>Ladda ner fristående offline-HTML</a>
+    </section>
+
+    <section id="more">
+      <h2>Fler verktyg för Sverige</h2>
+      <div class="more">
+        <a href="../se-rot-rut/">ROT- &amp; RUT-avdrag</a>
+        <a href="../se-lone-netto/">Lön efter skatt</a>
+        <a href="../se-isk-skatt/">ISK-skatt kalkylator</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/se-moms-calc/blob/6ee4443c07bc3f092cc247e409ef8af224b5dbb0/LICENSE">MIT</a> · <a href="https://www.skatteverket.se/foretag/moms/momssatser.4.58d555751259e4d66168000409.html">skatteverket.se</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/se-moms-calc/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/se-moms-calc/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Stäng</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

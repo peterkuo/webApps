@@ -1,3 +1,4 @@
+import { editions, regionalPaths } from './guide-languages.mjs';
 import './history.test.mjs';
 import './publish.test.mjs';
 import './feedback.test.mjs';
@@ -74,7 +75,7 @@ test('769 public destinations are unique and equally accessible offline', () => 
   for (const file of ['index.html','offline.html','app.js','site.js']) {
     assert.doesNotMatch(read(file),/localhost|127\.0\.0\.1|192\.168\.|catalog\.local|catalog\.json/i);
   }
-  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length, 19 + 6 + links.length * 2);
+  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length, 19 + 6 + links.length * 2 + Object.values(editions).flat().length);
   assert.ok(existsSync('about/index.html') && existsSync('about/zh-tw/index.html'));
   assert.ok(existsSync('about/board-games/index.html') && existsSync('about/zh-tw/board-games/index.html'));
   assert.ok(existsSync('about/pdf-tools/index.html') && existsSync('about/zh-tw/pdf-tools/index.html'));
@@ -852,4 +853,38 @@ test('regional purposes cover exactly the regional directory and all translation
   assert.ok(usesById.get('ie-vat-split').includes('vat'));
   assert.ok(usesById.get('tw-post-calc').includes('post'));
   assert.deepEqual([...usesById.get('dk-opsigelse')].sort(),['rent','work']);
+});
+
+test('regional languages are additive, discoverable and linked to the intended product', () => {
+  const read = name => readFileSync(name, 'utf8');
+  const apps = [...read('index.html').matchAll(/<a class="entry [^"]+"([^>]*)>/g)].map(([,attrs]) => ({
+    slug: attrs.match(/github\.io\/([\w-]+)\//)[1],
+    region: attrs.match(/data-region="([A-Z]{2})"/)?.[1]
+  }));
+  const sitemap = read('sitemap.xml');
+  const paths = regionalPaths(apps);
+  for (const {slug} of apps) {
+    for (const dir of ['', 'zh-tw/']) {
+      const page = read('about/' + dir + slug + '/index.html');
+      assert.ok(page.includes('name="editorial-guide" content="' + slug + '"'), slug);
+      if (!dir) assert.ok(page.includes('route.js'), slug);
+    }
+  }
+  for (const path of paths) {
+    const folder = 'about/' + path;
+    const slug = path.split('/')[1];
+    const page = read(folder + 'index.html');
+    const url = 'https://peterkuo.github.io/webApps/' + folder;
+    assert.ok(sitemap.includes('<loc>' + url + '</loc>'), path);
+    assert.ok(page.includes('https://peterkuo.github.io/' + slug + '/?lang='), path);
+    assert.ok(page.includes('/LICENSE') && page.includes('offline.html') && page.includes('<details>'), path);
+    for (const base of ['about/', 'about/zh-tw/']) {
+      assert.ok(read(base + slug + '/index.html').includes('href="' + url + '"'), path);
+      assert.ok(page.includes('href="https://peterkuo.github.io/webApps/' + base + slug + '/"'), path);
+    }
+    for (const f of ['desktop.png', 'mobile.png']) {
+      assert.equal(readFileSync(folder + f).toString('ascii', 1, 4), 'PNG');
+    }
+    assert.doesNotMatch(page, /file:\/\/|localhost|_codex-review|project-docs|Antigravity/i);
+  }
 });

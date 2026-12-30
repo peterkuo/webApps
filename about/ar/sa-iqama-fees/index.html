@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>رسوم الإقامة والمرافقين (السعودية)｜TaiOne</title>
+  <meta name="description" content="حاسبة محلية دون إنترنت لميزانية رسوم الإقامة والمرافقين في السعودية (2025–2026): تحسب المقابل المالي للمرافقين (400 ر.س/شهر)، تجديد هوية مقيم، رخصة العمل (مكتب العمل/قوى)، وتأشيرة الخروج والعودة، مع فصل حصة المقيم عبر أبشر وسداد عن التزامات صاحب العمل وفق المادة 40 من نظام العمل.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ar/sa-iqama-fees/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/sa-iqama-fees/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ar/sa-iqama-fees/">
+  <meta property="og:title" content="رسوم الإقامة والمرافقين (السعودية)｜TaiOne">
+  <meta property="og:description" content="احسب ميزانيتك الشخصية لرسوم المرافقين (400 ر.س/شهر) وتأشيرات الخروج والعودة، وافصلها بدقة عن رسوم الإقامة ورخصة العمل التي يتحملها صاحب العمل بموجب المادة 40.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ar/sa-iqama-fees/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="رسوم الإقامة والمرافقين (السعودية)｜TaiOne">
+  <meta name="twitter:description" content="تخطيط دقيق لرسوم الإقامة والمرافقين في السعودية وجدولة الأقساط ربع السنوية عبر سداد مع تصدير CSV وطباعة A4.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ar/sa-iqama-fees/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"رسوم الإقامة والمرافقين (السعودية)","url":"https://peterkuo.github.io/sa-iqama-fees/","applicationCategory":"FinanceApplication","inLanguage":"ar","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"حاسبة رسوم الإقامة والمرافقين في المملكة العربية السعودية وفق جداول الجوازات وقوى (2025–2026) والمادة 40 من نظام العمل السعودي.","image":"https://peterkuo.github.io/webApps/about/cards/sa-iqama-fees.svg"}</script>
+  <meta name="editorial-guide" content="sa-iqama-fees">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#0f5e3e;--pale:#eef7f2;--line:#c6dfd1;--muted:#466155;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b31;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#d7eee2;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30453b}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="sa-iqama-fees"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/sa-iqama-fees/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/sa-iqama-fees/"><link rel="alternate" hreflang="ar" href="https://peterkuo.github.io/webApps/about/ar/sa-iqama-fees/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/sa-iqama-fees/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/sa-iqama-fees/">繁體中文</a><span lang="ar" aria-current="page">العربية</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ar"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ar&amp;tag=regional&amp;region=SA">أدوات السعودية ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="محتويات الصفحة">
+    <b>محتويات الصفحة</b>
+    <a href="#start">نظرة عامة والرسوم النظامية</a>
+    <a href="#how">المزايا وتوزيع الالتزامات</a>
+    <a href="#screens">واجهة الاستخدام واللقطات</a>
+    <a href="#details">المرجع النظامي وإخلاء المسؤولية</a>
+    <a href="#more">أدوات أخرى للسعودية</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">المملكة العربية السعودية · الجوازات والموارد البشرية (2025–2026) · v001 · Beta</div>
+        <h1>رسوم الإقامة والمرافقين (السعودية)</h1>
+        <p>خطّط لميزانية إقامتك العائلية في المملكة العربية السعودية بوضوح تام دون التباس بين ما تسدده شخصيًا عبر «أبشر» و«سداد» وما يتحمله صاحب العمل نظامًا بموجب المادة 40 من نظام العمل السعودي. تحسب الأداة جميع الرسوم بدقة الهللة الصحيحة (<code dir="ltr">1 SAR = 100 halalas</code>) لتشمل المقابل المالي للمرافقين، وتجديد هوية مقيم، ورخصة العمل، وتأشيرات الخروج والعودة.</p>
+        <a class="cta" href="https://peterkuo.github.io/sa-iqama-fees/?lang=ar">افتح الأداة الآن ↗</a>
+        <a href="#screens">شاهد لقطات الشاشة ↓</a>
+        <small>جدول رسوم 2025–2026 · تقسيم الأقساط ربع السنوية · تصدير CSV وطباعة A4 · محلي 100% دون إنترنت</small>
+      </div>
+      <div class="stage" aria-label="ملخص الرسوم النظامية للإقامة والعمل في السعودية لعام 2025–2026"><details><summary>عرض المثال · المقابل المالي للمرافقين</summary><div><b>التعرفة المعتمدة</b> · 400 ر.س / شهر / مرافق</div><div><b>الملزم بالسداد نظامًا</b> · المقيم (ما لم ينص العقد على التغطية)</div></details><details><summary>عرض المثال · هوية مقيم (القطاع الخاص / المنزلي)</summary><div><b>التعرفة المعتمدة</b> · 650 ر.س / 600 ر.س سنويًا</div><div><b>الملزم بالسداد نظامًا</b> · صاحب العمل (المادة 40)</div></details><details><summary>عرض المثال · رخصة العمل (مكتب العمل / قوى)</summary><div><b>التعرفة المعتمدة</b> · 100 ر.س + 700–800 ر.س/شهر</div><div><b>الملزم بالسداد نظامًا</b> · صاحب العمل (تُعفى المنشآت الصغيرة)</div></details>
+        <table class="tbl">
+          <thead><tr><th>بند الرسوم النظامية</th><th>التعرفة المعتمدة</th><th>الملزم بالسداد نظامًا</th></tr></thead>
+          <tbody>
+            <tr><td>المقابل المالي للمرافقين</td><td>400 ر.س / شهر / مرافق</td><td>المقيم (ما لم ينص العقد على التغطية)</td></tr>
+            <tr><td>هوية مقيم (القطاع الخاص / المنزلي)</td><td>650 ر.س / 600 ر.س سنويًا</td><td>صاحب العمل (المادة 40)</td></tr>
+            <tr><td>رخصة العمل (مكتب العمل / قوى)</td><td>100 ر.س + 700–800 ر.س/شهر</td><td>صاحب العمل (تُعفى المنشآت الصغيرة)</td></tr>
+            <tr><td>تأشيرة الخروج والعودة</td><td>200 (مفردة) / 500 (متعددة)</td><td>للموظف: صاحب العمل · للمرافقين: المقيم</td></tr>
+          </tbody>
+        </table>
+        <output>مثال عملي: موظف مقيم يعول زوجة وطفلًا (مرافقان) بتجديد 12 شهرًا مع تأشيرة خروج وعودة مفردة لشهرين لكل مرافق: يتحمل شخصيًا 10,000 ر.س (بمعدل ادخار شهري 833.33 ر.س)، بينما يتحمل صاحب العمل رسوم الإقامة ورخصة العمل.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>تحويل فواتير أبشر وقوى إلى خطة ادخار وميزانية واضحة</h2>
+      <ol class="steps">
+        <li><strong>المقابل المالي للمرافقين وجدول سداد</strong><span>احسب رسوم المرافقين بواقع <code>400 ر.س</code> شهريًا لكل تابع مع دعم دورات السداد (<code>3 / 6 / 9 / 12</code> شهرًا)، وجدولة الأقساط ربع السنوية ومبلغ الادخار الشهري المطلوب باستخدام تواريخ <code dir="ltr">Date.UTC()</code> الخالية من انحراف التوقيت.</span></li>
+        <li><strong>فصل التزامات المادة 40 وخيارات التغطية</strong><span>يُلزم نظام العمل في مادته الأربعين صاحب العمل بدفع رسوم هوية مقيم (<code>650 ر.س/سنة</code>)، ورخصة العمل والمقابل المالي (<code>100 ر.س/سنة + 800 أو 700 ر.س/شهر</code> أو إعفاء المنشآت الصغيرة <code>0/شهر</code>)، مع إتاحة خيار تغطية الشركة لرسوم المرافقين بنسبة <code>0% / 50% / 100%</code>.</span></li>
+        <li><strong>تأشيرات الخروج والعودة المفردة والمتعددة</strong><span>تحسب الأداة التأشيرة المفردة (<code>200 ر.س</code> لأول شهرين + <code>100 ر.س</code> لكل شهر إضافي) والمتعددة (<code>500 ر.س</code> لأول 3 أشهر + <code>200 ر.س</code> لكل شهر إضافي) مع فصل تأشيرة الموظف عن المرافقين وتعدد السفرات.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>واجهة عربية كاملة تدعم التخصيص والطباعة</h2>
+      <p>تدعم الأداة اللغة العربية بالكامل باتجاه من اليمين إلى اليسار (<code>RTL</code>) إلى جانب اللغة الإنجليزية عبر قائمة المساعدة (<b>؟</b>). تبدأ باختيار سيناريو جاهز (<b>موظف أعزب</b> أو <b>عائلة</b>) ثم تضبط عدد المرافقين ومدة التجديد، وتحدد تفاصيل تأشيرة الخروج والعودة، وتفتح قسم <b>الإعفاءات وخيارات نظام العمل</b> لتعديل فئة الكفالة ومستوى مكتب العمل، فتظهر فورًا حصة ما تدفعه شخصيًا وحصة صاحب العمل مع إمكانية طباعة بيان <b>A4</b> أو تصدير ملف <b>CSV</b> محليًا. اضغط على الصور للتكبير.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="لقطة شاشة حاسوب لأداة رسوم الإقامة والمرافقين السعودية v001 Beta تعرض مدخلات المرافقين والتأشيرات وجدول فصل التكاليف بين المقيم وصاحب العمل"></button>
+          <figcaption>شاشة الحاسوب · مقارنة فورية بين مصروفاتك عبر أبشر والتزامات صاحب العمل في قوى ومقيم</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="لقطة شاشة جوال لأداة رسوم الإقامة والمرافقين السعودية v001 Beta تظهر السيناريوهات السريعة وشريط الملخص الفوري"></button>
+          <figcaption>شاشة الجوال · أزرار سيناريوهات سريعة لمعرفة مبلغ الادخار الشهري المطلوب في ثوانٍ</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>المرجع النظامي وإخلاء المسؤولية</h2>
+      <p class="note"><strong>الأساس النظامي وإخلاء المسؤولية:</strong> تستند الحسابات إلى جداول المديرية العامة للجوازات (أبشر / مقيم) ووزارة الموارد البشرية والتنمية الاجتماعية (قوى) والمادة 40 من نظام العمل السعودي لدورة 2025–2026، وتُنفَّذ جميع العمليات بالهللات الصحيحة محليًا داخل متصفحك دون رفع أي بيانات. <strong>هذه الأداة للاستئناس والتقدير المالي فقط ولا تُعد استشارة قانونية أو نظامية أو ضريبية رسمية</strong>؛ يُرجى التحقق دائمًا من الفواتير النهائية عبر سداد وقنوات <a href="https://www.hrsd.gov.sa/">وزارة الموارد البشرية والتنمية الاجتماعية ↗</a>. الأداة مجانية ومفتوحة المصدر (MIT).</p>
+      <a class="cta" href="https://peterkuo.github.io/sa-iqama-fees/?lang=ar">افتح الأداة الآن ↗</a>
+      <a href="https://peterkuo.github.io/sa-iqama-fees/offline.html" download>تنزيل النسخة العاملة دون إنترنت</a>
+    </section>
+
+    <section id="more">
+      <h2>أدوات أخرى للسعودية</h2>
+      <div class="more">
+        <a href="../sa-nitaqat-calc/">حاسبة نطاقات للتوطين</a>
+        <a href="../sa-gosi-salary/">حاسبة التأمينات والراتب</a>
+        <a href="../sa-ejar-rent/">حاسبة إيجار السكني والرسوم</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/sa-iqama-fees/blob/318da34fe1da938389e414d8d71734dcd31a9b40/LICENSE">MIT</a> · <a href="https://www.hrsd.gov.sa/sites/default/files/2024-08/Guide%20to%20Services%20Provided%20for%20Expatriates.pdf">hrsd.gov.sa</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/sa-iqama-fees/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/sa-iqama-fees/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">إغلاق</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

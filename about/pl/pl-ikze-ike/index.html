@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Kalkulator IKE vs IKZE｜TaiOne</title>
+  <meta name="description" content="Porównaj konta emerytalne IKE i IKZE z kontem opodatkowanym 19% podatkiem Belki według polskich limitów MRPiPS na lata 2025 i 2026. Sprawdź ulgę PIT (12%, 19%, 32%), reinwestycję zwrotu oraz podatek 10% na wyjściu.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/pl/pl-ikze-ike/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/pl/pl-ikze-ike/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/pl/pl-ikze-ike/">
+  <meta property="og:title" content="Kalkulator IKE vs IKZE｜TaiOne">
+  <meta property="og:description" content="Zestawienie korzyści podatkowych IKE (0% Belki) i IKZE (odpis PIT + 10% na wyjściu) na podstawie limitów na lata 2025–2026 dla etatu i JDG.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/pl/pl-ikze-ike/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalkulator IKE vs IKZE｜TaiOne">
+  <meta name="twitter:description" content="Sprawdź, czy przy Twojej stawce PIT bardziej opłaca się najpierw wypełnić limit IKZE czy IKE.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/pl/pl-ikze-ike/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator IKE vs IKZE","url":"https://peterkuo.github.io/pl-ikze-ike/","applicationCategory":"FinanceApplication","inLanguage":"pl","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"PLN"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Porównaj konta emerytalne IKE i IKZE z rachunkiem maklerskim objętym 19% podatkiem Belki według polskich limitów MRPiPS na lata 2025 i 2026.","image":"https://peterkuo.github.io/webApps/about/cards/pl-ikze-ike.svg"}</script>
+  <meta name="editorial-guide" content="pl-ikze-ike">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#8c1d33;--pale:#fbf3f5;--line:#e4cdd2;--muted:#5b4a4e;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f4e3e7;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="pl-ikze-ike"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/pl-ikze-ike/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-ikze-ike/"><link rel="alternate" hreflang="pl" href="https://peterkuo.github.io/webApps/about/pl/pl-ikze-ike/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/pl-ikze-ike/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-ikze-ike/">繁體中文</a><span lang="pl" aria-current="page">Polski</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=pl"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=pl&amp;tag=regional&amp;region=PL">Narzędzia dla Polski ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Spis treści strony">
+    <b>Na tej stronie</b>
+    <a href="#start">Przegląd</a>
+    <a href="#how">Jak to działa</a>
+    <a href="#screens">Zrzuty ekranu</a>
+    <a href="#details">Przepisy i offline</a>
+    <a href="#more">Więcej narzędzi</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">v001 · Beta · Polska</div>
+        <h1>Kalkulator IKE vs IKZE</h1>
+        <p>Sprawdź, które konto trzeciego filaru daje wyższy kapitał netto po podatku: IKE (0% podatku Belki na wyjściu) czy IKZE (bieżąca ulga w PIT 12%, 19% lub 32% i ryczałt 10% po 65. roku życia), w tym strategię łączoną oraz scenariusz wczesnego zwrotu.</p>
+        <a class="cta" href="https://peterkuo.github.io/pl-ikze-ike/?lang=pl">Otwórz kalkulator ↗</a>
+        <a href="#screens">Zobacz zrzuty ↓</a>
+        <small>Ustawowe limity wpłat na 2025 i 2026 rok · obliczenia w pełnych groszach · wydruk A4.</small>
+      </div>
+      <div class="stage" aria-label="Limity wpłat IKE i IKZE w latach 2025–2026"><details><summary>Zobacz przykład · IKE (3× przec. wyn.)</summary><div><b>Limit 2025</b> · 26 019,00 zł</div><div><b>Limit 2026 i podatki</b> · 28 260,00 zł · 0% Belki (60+ lat)</div></details><details><summary>Zobacz przykład · IKZE etat (1,2×)</summary><div><b>Limit 2025</b> · 10 407,60 zł</div><div><b>Limit 2026 i podatki</b> · 11 304,00 zł · odpis PIT → 10% (65+ lat)</div></details><details><summary>Zobacz przykład · IKZE JDG / firma (1,8×)</summary><div><b>Limit 2025</b> · 15 611,40 zł</div><div><b>Limit 2026 i podatki</b> · 16 956,00 zł · wyższy zwrot PIT → 10%</div></details>
+        <table class="tbl">
+          <thead><tr><th>Konto (MRPiPS)</th><th>Limit 2025</th><th>Limit 2026 i podatki</th></tr></thead>
+          <tbody>
+            <tr><td>IKE (3× przec. wyn.)</td><td>26 019,00 zł</td><td>28 260,00 zł · 0% Belki (60+ lat)</td></tr>
+            <tr><td>IKZE etat (1,2×)</td><td>10 407,60 zł</td><td>11 304,00 zł · odpis PIT → 10% (65+ lat)</td></tr>
+            <tr><td>IKZE JDG / firma (1,8×)</td><td>15 611,40 zł</td><td>16 956,00 zł · wyższy zwrot PIT → 10%</td></tr>
+            <tr><td>Zwykłe konto maklerskie</td><td>Bez limitu</td><td>19% podatku Belki od zysku</td></tr>
+          </tbody>
+        </table>
+        <output>Uwzględnia automatyczne przeniesienie nadwyżki ponad limit IKZE na IKE, reinwestycję zwrotu PIT oraz wariant wcześniejszego zwrotu.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Jak porównać IKE i IKZE w trzech krokach</h2>
+      <ol class="steps">
+        <li><strong>Ustaw profil podatkowy</strong><span>Wybierz rok limitu (2025 lub 2026), formę zatrudnienia (etat 1,2× czy JDG 1,8×) oraz stawkę PIT: 12%, 19% liniowy albo 32%.</span></li>
+        <li><strong>Podaj wpłatę i horyzont</strong><span>Wpisz roczną kwotę oszczędności, planowaną liczbę lat oraz oczekiwaną stopę zwrotu; możesz też włączyć reinwestycję zwrotu PIT w IKE.</span></li>
+        <li><strong>Porównaj majątek netto</strong><span>Zobacz werdykt kolejności wpłat, zestawienie majątku netto dla IKE, IKZE, IKZE + IKE i konta z 19% podatkiem Belki oraz tabelę rok po roku.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Widok na komputerze i telefonie</h2>
+      <p>Na desktopie karta werdyktu i porównanie czterech strategii aktualizują się natychmiast przy każdej zmianie suwaka; na telefonie możesz przełączyć widok na kartę Tabela i A4. Kliknij obrazek, aby powiększyć.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Zrzut ekranu Kalkulatora IKE vs IKZE na komputerze: zalecana kolejność, zwrot PIT i tabela porównawcza"></button>
+          <figcaption>Widok desktopowy — werdykt kolejności wpłat i porównanie netto z 19% podatkiem Belki</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Zrzut ekranu Kalkulatora IKE vs IKZE na smartfonie"></button>
+          <figcaption>Widok mobilny — czytelne podsumowanie na ekranie telefonu</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Podstawa prawna i tryb offline</h2>
+      <p class="note"><strong>Wyłącznie do szacunków lokalnych:</strong> limity pochodzą z obwieszczeń Ministra Rodziny, Pracy i Polityki Społecznej na lata 2025–2026 i zasad ustawy o IKE oraz IKZE. Narzędzie nie stanowi doradztwa inwestycyjnego ani podatkowego. Oficjalne limity sprawdza <a href="https://www.gov.pl/web/rodzina/ike-i-ikze">MRPiPS — Limity IKE i IKZE (gov.pl) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/pl-ikze-ike/?lang=pl">Otwórz kalkulator ↗</a>
+      <a href="https://peterkuo.github.io/pl-ikze-ike/offline.html" download>Pobierz wersję offline (HTML)</a>
+    </section>
+
+    <section id="more">
+      <h2>Więcej narzędzi dla Polski</h2>
+      <div class="more">
+        <a href="../pl-uop-vs-b2b/">Kalkulator UoP vs B2B</a>
+        <a href="../pl-pit-netto/">Kalkulator UoP Brutto–Netto</a>
+        <a href="../pl-zus-ulga/">Drabinka ulg ZUS (JDG)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/pl-ikze-ike/blob/a4f7219ab3519caf394682029608d886d0975beb/LICENSE">MIT</a> · <a href="https://www.gov.pl/web/rodzina/ikze-limit-wplat">gov.pl</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/pl/pl-ikze-ike/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/pl-ikze-ike/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Zamknij</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Restitution Dépôt de Garantie (10 %)｜TaiOne</title>
+  <meta name="description" content="Calculez le délai légal de restitution du dépôt de garantie (1 ou 2 mois), la majoration de 10 % par mois de retard (art. 22 loi du 6 juillet 1989) et générez une mise en demeure LRAR.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/fr/fr-depot-garantie/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/fr/fr-depot-garantie/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/fr/fr-depot-garantie/">
+  <meta property="og:title" content="Restitution Dépôt de Garantie (10 %)｜TaiOne">
+  <meta property="og:description" content="Vérifiez le délai de 1 ou 2 mois après remise des clés, calculez la pénalité légale de 10 % par mois commencé et imprimez votre mise en demeure LRAR.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/fr/fr-depot-garantie/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Restitution Dépôt de Garantie (10 %)｜TaiOne">
+  <meta name="twitter:description" content="Simulateur de pénalité de 10 % sur dépôt de garantie non restitué en France et lettre de mise en demeure conforme à l'art. 22 de la loi de 1989.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/fr/fr-depot-garantie/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Restitution Dépôt de Garantie (10 %)","url":"https://peterkuo.github.io/fr-depot-garantie/","applicationCategory":"FinanceApplication","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Calculateur local de restitution du dépôt de garantie, de la majoration légale de 10 % et générateur de lettre de mise en demeure LRAR (France).","image":"https://peterkuo.github.io/webApps/about/cards/fr-depot-garantie.svg"}</script>
+  <meta name="editorial-guide" content="fr-depot-garantie">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b468c;--pale:#eef3fa;--line:#c7d6eb;--muted:#485b7a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dce8f8;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="fr-depot-garantie"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-depot-garantie/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-depot-garantie/"><link rel="alternate" hreflang="fr" href="https://peterkuo.github.io/webApps/about/fr/fr-depot-garantie/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-depot-garantie/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-depot-garantie/">繁體中文</a><span lang="fr" aria-current="page">Français</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr&amp;tag=regional&amp;region=FR">Outils France ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sommaire de la page">
+    <b>Sur cette page</b>
+    <a href="#start">Délais et pénalité 10 %</a>
+    <a href="#how">Fonctionnement</a>
+    <a href="#screens">Aperçu de l'outil</a>
+    <a href="#details">Cadre légal</a>
+    <a href="#more">Autres outils FR</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">France (FR) · Loi n° 89-462 (art. 22) · v002 · Beta</div>
+        <h1>Restitution Dépôt de Garantie (10 %)</h1>
+        <p>Votre propriétaire tarde à vous rendre votre dépôt de garantie après l'état des lieux de sortie ? En France, passé le délai légal d'<code>1 mois</code> ou <code>2 mois</code>, le solde dû est majoré d'une pénalité de <strong>10 % du loyer hors charges</strong> pour chaque période mensuelle commencée en retard. Calculez le montant exact réclamable et imprimez votre <em>mise en demeure</em> en LRAR en quelques clics.</p>
+        <a class="cta" href="https://peterkuo.github.io/fr-depot-garantie/?lang=fr">Ouvrir l'outil ↗</a>
+        <a href="#screens">Voir l'interface ↓</a>
+        <small>100 % local sans envoi de bail · Prise en compte des 20 % de provision copropriété · Lettre LRAR prête en A4</small>
+      </div>
+      <div class="stage" aria-label="Règles légales de restitution et majoration de 10 % (article 22)"><details><summary>Voir l’exemple · État des lieux de sortie conforme</summary><div><b>Délai légal</b> · 1 mois</div><div><b>Majoration de retard</b> · +10 % du loyer HC / mois commencé</div></details><details><summary>Voir l’exemple · État des lieux non conforme (dégradations)</summary><div><b>Délai légal</b> · 2 mois</div><div><b>Majoration de retard</b> · +10 % du loyer HC / mois commencé</div></details><details><summary>Voir l’exemple · Logement en copropriété (provision)</summary><div><b>Délai légal</b> · Jusqu'à 20 % retenus</div><div><b>Majoration de retard</b> · Régularisation sous 1 mois après arrêté annuel</div></details>
+        <table class="tbl">
+          <thead><tr><th>Situation à la sortie</th><th>Délai légal</th><th>Majoration de retard</th></tr></thead>
+          <tbody>
+            <tr><td>État des lieux de sortie conforme</td><td>1 mois</td><td>+10 % du loyer HC / mois commencé</td></tr>
+            <tr><td>État des lieux non conforme (dégradations)</td><td>2 mois</td><td>+10 % du loyer HC / mois commencé</td></tr>
+            <tr><td>Logement en copropriété (provision)</td><td>Jusqu'à 20 % retenus</td><td>Régularisation sous 1 mois après arrêté annuel</td></tr>
+          </tbody>
+        </table>
+        <output>Condition impérative : le locataire doit avoir communiqué sa nouvelle adresse au bailleur ; à défaut, la majoration de 10 % ne court pas.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Trois étapes pour récupérer votre dépôt de garantie</h2>
+      <ol class="steps">
+        <li><strong>Contrôle du délai légal depuis la remise des clés</strong><span>Indiquez la date de remise des clés et si l'état des lieux de sortie est conforme à l'entrée (<code>1 mois</code>) ou comporte des réserves (<code>2 mois</code>) : l'outil fixe la date limite exacte de restitution.</span></li>
+        <li><strong>Calcul de la majoration de 10 % et de la provision</strong><span>Saisissez le loyer mensuel hors charges (<em>loyer en principal</em>), le montant versé, les retenues justifiées et l'éventuelle provision de <code>20 %</code> pour charges de copropriété : chaque mois de retard entamé ajoute <code>10 %</code> du loyer hors charges (sous réserve d'avoir transmis votre nouvelle adresse).</span></li>
+        <li><strong>Lettre de mise en demeure officielle en LRAR</strong><span>Générez le courrier juridique complet citant l'article 22 de la loi du 6 juillet 1989 avec le décompte chiffré, prêt à copier ou imprimer au format A4 pour envoi en recommandé avec avis de réception.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Aperçu sur ordinateur et mobile</h2>
+      <p>Visualisez à gauche le décompte des mois de retard et des pénalités cumulées, et à droite la mise en demeure structurée prête à envoyer à votre ancien bailleur ou agence. Cliquez sur une image pour l'agrandir.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Interface ordinateur de Restitution Dépôt de Garantie v002 : calcul de la pénalité de 10 % et lettre de mise en demeure LRAR"></button>
+          <figcaption>Ordinateur · Échéance légale, décompte des pénalités de 10 % et courrier LRAR</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Interface mobile de Restitution Dépôt de Garantie v002 affichant le nombre de mois de retard et le total réclamé"></button>
+          <figcaption>Mobile · Vérification rapide du retard et du montant majoré</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Références légales et avertissement</h2>
+      <p class="note"><strong>Cadre légal et clause de non-responsabilité :</strong> ce calculateur s'appuie sur l'article 22 de la loi n° 89-462 du 6 juillet 1989 applicable aux résidences principales (locations vides et meublées) en France. Toutes les données sont traitées localement dans votre navigateur sans aucun transfert vers un serveur. Cet outil fournit un calcul indicatif et un modèle de lettre ; il ne constitue pas un conseil juridique personnalisé. Consultez les démarches détaillées (mise en demeure, conciliateur de justice) sur <a href="https://www.service-public.fr/particuliers/vosdroits/F31269">Service-Public.fr (dépôt de garantie) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/fr-depot-garantie/?lang=fr">Ouvrir l'outil ↗</a>
+      <a href="https://peterkuo.github.io/fr-depot-garantie/offline.html" download>Télécharger la version hors ligne</a>
+    </section>
+
+    <section id="more">
+      <h2>Autres outils pour la France</h2>
+      <div class="more">
+        <a href="../fr-preavis-lettre/">Préavis de bail France (FR)</a>
+        <a href="../fr-cerfa-attestation/">Attestation sur l'honneur (FR)</a>
+        <a href="../fr-frais-notaire/">Frais de notaire France</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/fr-depot-garantie/blob/09028570837d605b86e4231925113fd9bb74e16a/LICENSE">MIT</a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F31269">service-public.gouv.fr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/fr/fr-depot-garantie/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/fr-depot-garantie/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Fermer</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

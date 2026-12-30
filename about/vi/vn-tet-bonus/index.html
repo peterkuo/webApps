@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Thuế Thưởng Tết &amp; Tháng 13 (VN)｜TaiOne</title>
+  <meta name="description" content="Công cụ so sánh thuế TNCN và số tiền thực nhận khi nhận Lương tháng 13 / Thưởng Tết gộp một lần trong tháng so với chia trả 2–4 tháng và khi quyết toán thuế cuối năm tại Việt Nam (hỗ trợ biểu thuế 2026 5 bậc và 2025 7 bậc).">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/vi/vn-tet-bonus/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/vn-tet-bonus/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/vi/vn-tet-bonus/">
+  <meta property="og:title" content="Thuế Thưởng Tết &amp; Tháng 13 (VN)｜TaiOne">
+  <meta property="og:description" content="So sánh khấu trừ thuế TNCN khi nhận thưởng Tết / lương tháng 13 một lần, chia trả 2–4 tháng hoặc sau quyết toán năm.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/vi/vn-tet-bonus/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Thuế Thưởng Tết &amp; Tháng 13 (VN)｜TaiOne">
+  <meta name="twitter:description" content="Xem trước mức nhảy bậc thuế TNCN khi nhận thưởng Tết gộp một lần và số thuế được hoàn lại khi quyết toán.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/vi/vn-tet-bonus/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Thuế Thưởng Tết & Tháng 13 (VN)","url":"https://peterkuo.github.io/vn-tet-bonus/","applicationCategory":"FinanceApplication","inLanguage":"vi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"So sánh khấu trừ thuế TNCN khi nhận thưởng Tết một lần hoặc chia tháng tại Việt Nam.","image":"https://peterkuo.github.io/webApps/about/cards/vn-tet-bonus.svg"}</script>
+  <meta name="editorial-guide" content="vn-tet-bonus">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#9e2a2b;--pale:#fdf4f3;--line:#ebd2cf;--muted:#6e4b4a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3d2828;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f7e2df;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#4d3535}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="vn-tet-bonus"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/vn-tet-bonus/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/vn-tet-bonus/"><link rel="alternate" hreflang="vi" href="https://peterkuo.github.io/webApps/about/vi/vn-tet-bonus/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/vn-tet-bonus/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/vn-tet-bonus/">繁體中文</a><span lang="vi" aria-current="page">Tiếng Việt</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=vi"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=vi&amp;tag=regional&amp;region=VN">Công cụ Việt Nam ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Mục lục trang">
+    <b>Nội dung chính</b>
+    <a href="#start">Nhận gộp vs Chia kỳ trả</a>
+    <a href="#how">Quy tắc miễn BHXH &amp; Bậc thuế</a>
+    <a href="#screens">Giao diện máy tính &amp; điện thoại</a>
+    <a href="#details">Căn cứ pháp lý &amp; Miễn trừ</a>
+    <a href="#more">Công cụ Việt Nam khác</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Việt Nam (VN) · Thuế TNCN 2026 (5 bậc) &amp; 2025 · v001 · Beta</div>
+        <h1>Thuế Thưởng Tết &amp; Tháng 13 (VN)</h1>
+        <p>Cuối năm nhận <strong>lương tháng 13 và thưởng Tết</strong> gộp chung vào kỳ lương một tháng rất dễ khiến thu nhập tháng đó nhảy vọt lên bậc thuế TNCN cao hơn (ví dụ từ <code>10%</code> lên <code>20%</code> hoặc <code>30%</code>), làm số tiền tạm bị khấu trừ nhiều hơn hẳn. Công cụ giúp bạn tính ngay tiền thực nhận khi nhận gộp, khi chia trả thành <code>2–4 tháng</code> và khoản tiền có thể được hoàn lại khi quyết toán thuế cuối năm.</p>
+        <a class="cta" href="https://peterkuo.github.io/vn-tet-bonus/?lang=vi">Mở công cụ ngay ↗</a>
+        <a href="#screens">Xem ảnh giao diện ↓</a>
+        <small>Miễn đóng 10,5% bảo hiểm trên tiền thưởng · Cảnh báo nhảy bậc thuế · Hỗ trợ biểu 2026 (5 bậc) &amp; 2025 (7 bậc)</small>
+      </div>
+      <div class="stage" aria-label="So sánh phương án chi trả thưởng Tết và lương tháng 13"><details><summary>Xem ví dụ · Nhận gộp 1 lần trong tháng</summary><div><b>BHXH / BHYT / BHTN</b> · 0% (Miễn đóng BH)</div><div><b>Tạm thu thuế TNCN &amp; Dòng tiền</b> · Dễ bị đẩy lên bậc thuế biên cao hơn</div></details><details><summary>Xem ví dụ · Chia đều 2–4 tháng</summary><div><b>BHXH / BHYT / BHTN</b> · 0% (Miễn đóng BH)</div><div><b>Tạm thu thuế TNCN &amp; Dòng tiền</b> · Giảm mức nhảy bậc, giữ tiền mặt sớm hơn</div></details><details><summary>Xem ví dụ · Sau quyết toán thuế năm</summary><div><b>BHXH / BHYT / BHTN</b> · Chỉ tính trên lương HĐ</div><div><b>Tạm thu thuế TNCN &amp; Dòng tiền</b> · Tính lại trên tổng năm, phần thu dư được hoàn</div></details>
+        <table class="tbl">
+          <thead><tr><th>Phương án chi trả thưởng</th><th>BHXH / BHYT / BHTN</th><th>Tạm thu thuế TNCN &amp; Dòng tiền</th></tr></thead>
+          <tbody>
+            <tr><td>Nhận gộp 1 lần trong tháng</td><td>0% (Miễn đóng BH)</td><td>Dễ bị đẩy lên bậc thuế biên cao hơn</td></tr>
+            <tr><td>Chia đều 2–4 tháng</td><td>0% (Miễn đóng BH)</td><td>Giảm mức nhảy bậc, giữ tiền mặt sớm hơn</td></tr>
+            <tr><td>Sau quyết toán thuế năm</td><td>Chỉ tính trên lương HĐ</td><td>Tính lại trên tổng năm, phần thu dư được hoàn</td></tr>
+          </tbody>
+        </table>
+        <output>Lưu ý thực tế: Nếu chia đợt chi trả vắt qua tháng 12 và tháng 1 năm sau, thuế TNCN tính theo thời điểm thực chi nên mỗi phần còn được tính vào hai kỳ quyết toán năm khác nhau.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Ba chi tiết quan trọng khi tính thuế cho khoản thưởng cuối năm</h2>
+      <ol class="steps">
+        <li><strong>Tách chính xác tiền thưởng không tính đóng BHXH 10,5%</strong><span>Bảo hiểm bắt buộc (BHXH 8% + BHYT 1,5% + BHTN 1%) chỉ trích trên mức lương ghi hợp đồng theo trần quy định; lương tháng 13 và thưởng Tết được miễn đóng bảo hiểm nhưng vẫn cộng vào thu nhập chịu thuế TNCN tại tháng chi trả.</span></li>
+        <li><strong>Cảnh báo nhảy bậc thuế &amp; So sánh chia 2 / 3 / 4 tháng</strong><span>Nhập lương tháng và tiền thưởng (hoặc bấm nhanh các hệ số <code>1× / 1,5× / 2× / 3×</code>), công cụ báo ngay bậc thuế bị nhảy (ví dụ <code>10% → 20%</code>), số tiền giảm tạm thu khi chia kỳ trả và số thuế hoàn dự kiến khi quyết toán.</span></li>
+        <li><strong>Chuyển đổi giữa biểu thuế năm 2026 và năm 2025 trong mục ?</strong><span>Mặc định áp dụng biểu thuế năm 2026 theo Luật 109/2025/QH15 (5 bậc, giảm trừ 15,5 triệu / 6,2 triệu) và có thể chuyển sang biểu 2025 (7 bậc, 11 triệu / 4,4 triệu) để đối chiếu thưởng kỳ cũ.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Hướng dẫn nhập liệu &amp; Đối chiếu trên ứng dụng</h2>
+      <p>Nhập <b>Lương gross hàng tháng (triệu ₫)</b>, số tiền <b>Thưởng Tết (triệu ₫)</b> (hoặc chạm hệ số nhân tự động bên dưới), chọn số <b>Người phụ thuộc</b> và kỳ <b>So sánh chia kỳ trả</b> (2, 3 hoặc 4 tháng). Biểu đồ thanh ngang sẽ đối chiếu trực tiếp Thực nhận và Thuế TNCN của cả 3 kịch bản. Chạm vào ảnh để phóng to.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Giao diện máy tính Thuế Thưởng Tết & Tháng 13 v001 Beta: cảnh báo nhảy bậc thuế, biểu đồ so sánh nhận gộp, chia tháng và quyết toán năm"></button>
+          <figcaption>Máy tính · So sánh trực quan chênh lệch thực nhận giữa nhận gộp 1 lần, chia 2–4 tháng và quyết toán năm</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Giao diện điện thoại Thuế Thưởng Tết & Tháng 13 v001 Beta: bấm nhanh hệ số thưởng 1x đến 3x để xem tiền thực nhận"></button>
+          <figcaption>Điện thoại · Thử nhanh mức thưởng theo tháng lương để biết chính xác số tiền thực nhận sau thuế</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Căn cứ pháp lý &amp; Tuyên bố miễn trừ</h2>
+      <p class="note"><strong>Căn cứ pháp lý &amp; Giới hạn:</strong> Áp dụng theo quy định thuế TNCN Việt Nam năm 2026: Luật Thuế TNCN số 109/2025/QH15 (5 bậc 5%–35%), Nghị quyết 110/2025/UBTVQH15 (giảm trừ 15,5 triệu/tháng và 6,2 triệu/người phụ thuộc), Nghị định 161/2026/NĐ-CP (trần BHXH/BHYT 50,6 triệu từ tháng 7) và Nghị định 293/2025/NĐ-CP (trần BHTN Vùng I 106,2 triệu), kèm tùy chọn đối chiếu năm 2025 trong mục ?. Mô phỏng quyết toán giả định thu nhập 12 tháng ổn định và áp dụng trần Vùng I. Kết quả chỉ dùng tham khảo trên thiết bị, không phải tư vấn thuế hay pháp lý chính thức; vui lòng đối chiếu với nhân sự hoặc <a href="https://thuedientu.gdt.gov.vn/">Cổng Thuế điện tử eTax ↗</a>. Mã nguồn mở MIT, miễn phí.</p>
+      <a class="cta" href="https://peterkuo.github.io/vn-tet-bonus/?lang=vi">Mở công cụ ngay ↗</a>
+      <a href="https://peterkuo.github.io/vn-tet-bonus/offline.html" download>Tải bản dùng ngoại tuyến</a>
+    </section>
+
+    <section id="more">
+      <h2>Công cụ Việt Nam khác</h2>
+      <div class="more">
+        <a href="../vn-gross-net/">Tính lương Gross ↔ Net (Việt Nam)</a>
+        <a href="../vn-pit-refund/">Quyết toán thuế TNCN năm (Việt Nam)</a>
+        <a href="../vn-ot-calc/">Tính lương tăng ca VN (150-300%)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/vn-tet-bonus/blob/c9f45fa7b00a0bf590bae54889e41edf1be8825b/LICENSE">MIT</a> · <a href="https://xaydungchinhsach.chinhphu.vn/lam-viec-bao-lau-thi-duoc-thuong-tet-119221216170208444.htm">xaydungchinhsach.chinhphu.vn</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/vn-tet-bonus/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/vn-tet-bonus/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Đóng</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

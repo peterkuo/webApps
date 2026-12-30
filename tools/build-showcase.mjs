@@ -1,6 +1,7 @@
 // Generates static bilingual (en / zh-TW) SEO showcase pages for every public app
 // listed in webApps/index.html, plus about/index.html, about/zh-tw/index.html,
 // shared CSS, crisp SVG preview cards, and an updated sitemap.xml.
+import { regionalPaths } from './guide-languages.mjs';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -831,6 +832,7 @@ function buildSitemapXml(allApps) {
     `${SITE}about/zh-tw/board-games/`,
     `${SITE}about/pdf-tools/`,
     `${SITE}about/zh-tw/pdf-tools/`,
+    ...regionalPaths(allApps, true).map(p => SITE + 'about/' + p),
     ...allApps.flatMap(a => [`${SITE}about/${a.slug}/`, `${SITE}about/zh-tw/${a.slug}/`]),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`;
@@ -1514,7 +1516,7 @@ export function buildShowcase() {
   }
 
   writeFileSync(path.join(ROOT, 'sitemap.xml'), buildSitemapXml(apps), 'utf8');
-  console.log(`Built showcase: ${apps.length} apps (${apps.length * 2 + 2} pages + ${apps.length} SVG cards) + sitemap.xml`);
+  console.log(`Built showcase: ${apps.length} apps (${apps.length * 2 + 6 + regionalPaths(apps).length} pages + ${apps.length} SVG cards) + sitemap.xml`);
   return apps.length;
 }
 

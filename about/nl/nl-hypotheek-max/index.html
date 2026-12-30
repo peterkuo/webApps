@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Maximale Hypotheek &amp; NHG Calculator｜TaiOne</title>
+  <meta name="description" content="Schat je maximale Nederlandse hypotheek volgens de Nibud-normen 2025–2026, inclusief tweede inkomen, €17.000 alleenstaandenbonus, NHG-grens, energielabel en DUO-schuld.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/nl/nl-hypotheek-max/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/nl/nl-hypotheek-max/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/nl/nl-hypotheek-max/">
+  <meta property="og:title" content="Maximale Hypotheek &amp; NHG Calculator｜TaiOne">
+  <meta property="og:description" content="Bereken je leencapaciteit als starter of doorstromer met NHG (€450k/€470k), extra EBV-budget, energielabel-ruimte en DUO-maandlast.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/nl/nl-hypotheek-max/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Maximale Hypotheek &amp; NHG Calculator｜TaiOne">
+  <meta name="twitter:description" content="Nibud 2025–2026 maximale hypotheek met NHG, energielabels en DUO-studieschuld.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/nl/nl-hypotheek-max/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Maximale Hypotheek & NHG Calculator","url":"https://peterkuo.github.io/nl-hypotheek-max/","applicationCategory":"FinanceApplication","inLanguage":"nl","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Schat je maximale Nederlandse hypotheek volgens de Nibud-normen 2025–2026, inclusief tweede inkomen, €17.000 alleenstaandenbonus, NHG-grens, energielabel en DUO-schuld.","image":"https://peterkuo.github.io/webApps/about/cards/nl-hypotheek-max.svg"}</script>
+  <meta name="editorial-guide" content="nl-hypotheek-max">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b4965;--pale:#eef5fa;--line:#c8dae6;--muted:#4a6070;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="nl-hypotheek-max"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/nl-hypotheek-max/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/nl-hypotheek-max/"><link rel="alternate" hreflang="nl" href="https://peterkuo.github.io/webApps/about/nl/nl-hypotheek-max/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/nl-hypotheek-max/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/nl-hypotheek-max/">繁體中文</a><span lang="nl" aria-current="page">Nederlands</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=nl"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=nl&amp;tag=regional&amp;region=NL">Nederlandse tools ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Paginanavigatie">
+    <b>Inhoud</b>
+    <a href="#start">Overzicht</a>
+    <a href="#how">In 3 stappen</a>
+    <a href="#screens">Schermvoorbeelden</a>
+    <a href="#details">Normen &amp; bronnen</a>
+    <a href="#more">Meer voor NL</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Nederland · v002 · Beta</div>
+        <h1>Maximale Hypotheek &amp; NHG Calculator</h1>
+        <p>Benieuwd wat je in Nederland ongeveer kunt lenen voor een koopwoning? Reken snel je maximale hypotheek uit met Nibud-woonquotes, het energielabel van de woning, NHG-grenzen en de invloed van je DUO-studieschuld.</p>
+        <a class="cta" href="https://peterkuo.github.io/nl-hypotheek-max/?lang=nl">Open rekenhulp ↗</a>
+        <a href="#screens">Bekijk schermen ↓</a>
+        <small>100% lokaal in je browser · geen account of upload · werkt ook offline</small>
+      </div>
+      <div class="stage" aria-label="Nibud en NHG-normen 2025 en 2026"><details><summary>Bekijk het voorbeeld · NHG-grens (0,4% provisie)</summary><div><b>2025</b> · € 450.000</div><div><b>2026</b> · € 470.000</div></details><details><summary>Bekijk het voorbeeld · NHG met 6% EBV (verduurzaming)</summary><div><b>2025</b> · € 477.000</div><div><b>2026</b> · € 498.200</div></details><details><summary>Bekijk het voorbeeld · Alleenstaandenbonus (≥ € 28k)</summary><div><b>2025</b> · + € 17.000</div><div><b>2026</b> · + € 17.000</div></details>
+        <table class="tbl">
+          <thead><tr><th>Hypotheeknorm</th><th>2025</th><th>2026</th></tr></thead>
+          <tbody>
+            <tr><td>NHG-grens (0,4% provisie)</td><td>€ 450.000</td><td>€ 470.000</td></tr>
+            <tr><td>NHG met 6% EBV (verduurzaming)</td><td>€ 477.000</td><td>€ 498.200</td></tr>
+            <tr><td>Alleenstaandenbonus (≥ € 28k)</td><td>+ € 17.000</td><td>+ € 17.000</td></tr>
+            <tr><td>Max. energielabel-ruimte (A++++ EPG)</td><td>+ € 50.000</td><td>+ € 40.000</td></tr>
+          </tbody>
+        </table>
+        <output>Tweede inkomen telt voor 100% mee; DUO-schuld wordt gewogen op basis van je werkelijke maandlast (1,05x–1,40x).</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>In drie stappen je leencapaciteit bepalen</h2>
+      <ol class="steps">
+        <li><strong>Inkomen en normjaar invullen</strong><span>Kies normjaar 2025 of 2026 en vul één of twee bruto jaarinkomens plus de toetsrente in. Voor alleenstaanden vanaf € 28.000 telt de € 17.000-bonus automatisch mee.</span></li>
+        <li><strong>Energielabel en DUO toevoegen</strong><span>Selecteer het energielabel van de woning (E–G t/m A++++ EPG), schakel eventueel het extra EBV-budget voor verduurzaming in en vul je DUO-maandlast in.</span></li>
+        <li><strong>NHG-grens en lasten bekijken</strong><span>Zie in het staafdiagram of de lening binnen de NHG-grens (of NHG + EBV) valt, wat de geschatte bruto maandlast is en kopieer het overzicht.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Schermvoorbeelden</h2>
+      <p>De opbouw van je leencapaciteit (basisinkomen, energielabelbonus en DUO-aftrek) wordt overzichtelijk afgezet tegen de NHG-grens op zowel desktop als smartphone.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Desktopweergave van de Maximale Hypotheek &amp; NHG Calculator met capaciteitsgrafiek"></button>
+          <figcaption>Desktopweergave · Leencapaciteit vs. NHG-grens</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobiele weergave van de Maximale Hypotheek &amp; NHG Calculator"></button>
+          <figcaption>Mobiele weergave</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Normen &amp; disclaimer</h2>
+      <p class="note"><strong>Alleen ter indicatie — geen officieel hypotheek-, fiscaal of juridisch advies.</strong> Gebaseerd op de Nederlandse Nibud Financieringslastnormen en Tijdelijke regeling hypothecair krediet (2025–2026); bij een rentevaste periode korter dan 10 jaar geldt doorgaans de wettelijke toetsrente van 5,0%. Controleer je exacte biedruimte bij een erkend hypotheekadviseur of via <a href="https://www.nhg.nl/">NHG.nl ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/nl-hypotheek-max/?lang=nl">Open rekenhulp ↗</a>
+      <a href="https://peterkuo.github.io/nl-hypotheek-max/offline.html" download>Offline HTML downloaden</a>
+    </section>
+
+    <section id="more">
+      <h2>Meer rekenhulpen voor Nederland</h2>
+      <div class="more">
+        <a href="../nl-huurprijs/">WWS Huurpunten Check</a>
+        <a href="../nl-bruto-netto/">Bruto-Netto Salaris Calculator</a>
+        <a href="../nl-box3-tax/">Box 3 Vermogensbelasting</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/nl-hypotheek-max/blob/be3118ab5f6dd87a79a35ec9b0c88fe3c48df0da/LICENSE">MIT</a> · <a href="https://www.nhg.nl/voorwaarden-en-normen">nhg.nl</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/nl/nl-hypotheek-max/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/nl-hypotheek-max/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Sluiten</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

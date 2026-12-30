@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>حاسبة الإضافي 150% وبدل الإجازة (السعودية)｜TaiOne</title>
+  <meta name="description" content="حاسبة محلية دون إنترنت للعمل الإضافي وفق المادة 107 من نظام العمل السعودي (100% من الأجر الفعلي + 50% من الأجر الأساسي) وبدل رصيد الإجازة السنوية غير المستنفدة وفق المواد 109–111 (21 أو 30 يومًا/سنة)، مع دعم ساعات رمضان (6 ساعات) وحساب الرصيد من التواريخ.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ar/sa-ot-leave/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/sa-ot-leave/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ar/sa-ot-leave/">
+  <meta property="og:title" content="حاسبة الإضافي 150% وبدل الإجازة (السعودية)｜TaiOne">
+  <meta property="og:description" content="احسب أجر العمل الإضافي (100% فعلي + 50% أساسي) وبدل الإجازات المتبقية (21 أو 30 يومًا/سنة) وفق نظام العمل السعودي واطبع بيانًا منظمًا.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ar/sa-ot-leave/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة الإضافي 150% وبدل الإجازة (السعودية)｜TaiOne">
+  <meta name="twitter:description" content="تقدير دقيق لأجر الساعة الإضافية (المادة 107) وتعويض رصيد الإجازات (المواد 109–111) بالهللة الصحيحة في السعودية.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ar/sa-ot-leave/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة الإضافي 150% وبدل الإجازة (السعودية)","url":"https://peterkuo.github.io/sa-ot-leave/","applicationCategory":"FinanceApplication","inLanguage":"ar","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"حاسبة العمل الإضافي (المادة 107) وبدل الإجازة السنوية (المواد 109–111) وفق نظام العمل في المملكة العربية السعودية.","image":"https://peterkuo.github.io/webApps/about/cards/sa-ot-leave.svg"}</script>
+  <meta name="editorial-guide" content="sa-ot-leave">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#0f5e3e;--pale:#eef7f2;--line:#c6dfd1;--muted:#466155;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b31;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#d7eee2;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30453b}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="sa-ot-leave"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/sa-ot-leave/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/sa-ot-leave/"><link rel="alternate" hreflang="ar" href="https://peterkuo.github.io/webApps/about/ar/sa-ot-leave/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/sa-ot-leave/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/sa-ot-leave/">繁體中文</a><span lang="ar" aria-current="page">العربية</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ar"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ar&amp;tag=regional&amp;region=SA">أدوات السعودية ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="محتويات الصفحة">
+    <b>محتويات الصفحة</b>
+    <a href="#start">نظرة عامة ومعادلات النظام</a>
+    <a href="#how">المزايا وحساب الإضافي والإجازة</a>
+    <a href="#screens">واجهة الاستخدام واللقطات</a>
+    <a href="#details">المرجع النظامي وإخلاء المسؤولية</a>
+    <a href="#more">أدوات أخرى للسعودية</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">المملكة العربية السعودية · نظام العمل المواد 107 و109–111 (2025–2026) · v001 · Beta</div>
+        <h1>حاسبة الإضافي 150% وبدل الإجازة (السعودية)</h1>
+        <p>يخطئ الكثيرون في احتساب ساعة العمل الإضافي بنسبة 150% من الأساسي فقط! تنص <strong>المادة 107</strong> من نظام العمل السعودي على دفع <strong>100% من الأجر الفعلي</strong> (الأساسي + البدلات الثابتة) مضافًا إليه <strong>50% من الأجر الأساسي</strong>. كما تحسب الأداة تعويض <strong>رصيد الإجازة السنوية</strong> وفق المواد 109–111 على أساس الأجر اليومي الفعلي بالهللة الصحيحة.</p>
+        <a class="cta" href="https://peterkuo.github.io/sa-ot-leave/?lang=ar">افتح الأداة الآن ↗</a>
+        <a href="#screens">شاهد لقطات الشاشة ↓</a>
+        <small>ساعات العمل القياسية (8 س) ورمضان (6 س) · شريحتا 21 و30 يوم إجازة · تصدير CSV وطباعة A4 · دون إنترنت</small>
+      </div>
+      <div class="stage" aria-label="صيغ احتساب العمل الإضافي وبدل الإجازة في نظام العمل السعودي"><details><summary>عرض المثال · ساعة العمل الإضافي (المادة 107)</summary><div><b>المعادلة القانونية</b> · 100% ساعة فعلي + 50% ساعة أساسي</div><div><b>القاعدة والشريحة</b> · ÷ 240 ساعة (8 س/يوم) أو ÷ 180 ساعة (6 س في رمضان)</div></details><details><summary>عرض المثال · بدل الإجازة (&lt; 5 سنوات خدمة)</summary><div><b>المعادلة القانونية</b> · الأيام المتبقية × (الأجر الفعلي ÷ 30)</div><div><b>القاعدة والشريحة</b> · استحقاق سنوي لا يقل عن 21 يومًا بأجر كامل</div></details><details><summary>عرض المثال · بدل الإجازة (≥ 5 سنوات خدمة)</summary><div><b>المعادلة القانونية</b> · الأيام المتبقية × (الأجر الفعلي ÷ 30)</div><div><b>القاعدة والشريحة</b> · استحقاق سنوي لا يقل عن 30 يومًا بأجر كامل</div></details>
+        <table class="tbl">
+          <thead><tr><th>المستحق النظامي</th><th>المعادلة القانونية</th><th>القاعدة والشريحة</th></tr></thead>
+          <tbody>
+            <tr><td>ساعة العمل الإضافي (المادة 107)</td><td>100% ساعة فعلي + 50% ساعة أساسي</td><td>÷ 240 ساعة (8 س/يوم) أو ÷ 180 ساعة (6 س في رمضان)</td></tr>
+            <tr><td>بدل الإجازة (&lt; 5 سنوات خدمة)</td><td>الأيام المتبقية × (الأجر الفعلي ÷ 30)</td><td>استحقاق سنوي لا يقل عن 21 يومًا بأجر كامل</td></tr>
+            <tr><td>بدل الإجازة (≥ 5 سنوات خدمة)</td><td>الأيام المتبقية × (الأجر الفعلي ÷ 30)</td><td>استحقاق سنوي لا يقل عن 30 يومًا بأجر كامل</td></tr>
+          </tbody>
+        </table>
+        <output>مثال: عند راتب أساسي 6,000 ر.س وبدلات ثابتة 2,400 ر.س (فعلي 8,400 ر.س)، تبلغ ساعة الإضافي 47.50 ر.س (35 ر.س فعلي + 12.50 ر.س علاوة أساسي)، أي أعلى من حساب 150% على الأساسي وحده.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>تحويل بنود الرواتب والبدلات إلى بيان مستحقات واضح</h2>
+      <ol class="steps">
+        <li><strong>معادلة المادة 107 الدقيقة وساعات رمضان</strong><span>تفصل الأداة الأجر الأساسي عن البدلات الثابتة (السكن والنقل وغيرها) لتطبيق <code>100%</code> من الأجر الفعلي للساعة + <code>50%</code> من الأجر الأساسي للساعة، مع التبديل الفوري بين <code>8 ساعات/يوم</code> (240 ساعة/شهر) و<code>6 ساعات/يوم</code> (180 ساعة/شهر في رمضان) ومقارنة الفرق.</span></li>
+        <li><strong>بدل الإجازة السنوية وحساب الرصيد من التواريخ</strong><span>اختر مدة الخدمة (<code>21 يومًا/سنة</code> لأقل من 5 سنوات أو <code>30 يومًا/سنة</code> لـ 5 سنوات فأكثر) مع احتساب الأجر اليومي الفعلي (÷ 30)، أو افتح قسم التواريخ بتوقيت <code dir="ltr">Date.UTC()</code> لحساب الرصيد المستحق بعد خصم الأيام المستخدمة تلقائيًا.</span></li>
+        <li><strong>دقة الهللة وبيان A4 وتصدير CSV محمي</strong><span>تُجرى الحسابات بالهللات الصحيحة (<code dir="ltr">1 SAR = 100 halalas</code>) دون أخطاء تقريب، مع إمكانية طباعة كشف مستحقات متكامل على ورق <b>A4</b> أو تصدير ملف <b>CSV</b> متوافق مع العربية.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>واجهة عربية مخصصة لمراجعة مسيرات الرواتب والمخالصات</h2>
+      <p>تدعم الأداة اللغة العربية (<code>RTL</code>) والإنجليزية. أدخل الأجر الأساسي والبدلات الثابتة واختر ساعات العمل اليومية (8 أو 6 ساعات)، ثم حدد ساعات العمل الإضافي وأيام الإجازة غير المستنفدة (أو احسبها من تاريخ المباشرة ونهاية الفترة)، فتظهر النتائج فورًا مع جدول التفصيل النظامي وأزرار النسخ والطباعة والتصدير. اضغط على الصور للتكبير.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="لقطة شاشة حاسوب لحاسبة الإضافي 150% وبدل الإجازة السعودية v001 Beta تعرض مدخلات الأجر وساعات الإضافي وبيان المستحقات التفصيلي"></button>
+          <figcaption>شاشة الحاسوب · فصل أجر الساعة الفعلي عن علاوة الأساسي وتفصيل تعويض رصيد الإجازات</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="لقطة شاشة جوال لحاسبة الإضافي 150% وبدل الإجازة السعودية v001 Beta تظهر شريط الإضافي وبدل الإجازة الفوري"></button>
+          <figcaption>شاشة الجوال · احتساب سريع لمستحقات العمل الإضافي والإجازات المتبقية في ثوانٍ</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>المرجع النظامي وإخلاء المسؤولية</h2>
+      <p class="note"><strong>الأساس النظامي وإخلاء المسؤولية:</strong> تستند الحاسبة إلى المادة 107 (العمل الإضافي) والمادة 98 (ساعات رمضان) والمواد 109–111 (الإجازة السنوية والتعويض عنها) من نظام العمل السعودي لدورة 2025–2026، وتعمل محليًا بالكامل في متصفحك دون رفع أي بيانات رواتب. <strong>النتائج للاسترشاد فقط ولا تُعد استشارة قانونية أو عمالية رسمية</strong>؛ يُرجى مراجعة بنود العقد ولائحة تنظيم العمل الداخلية وإعلانات <a href="https://www.hrsd.gov.sa/">وزارة الموارد البشرية والتنمية الاجتماعية ↗</a>. الأداة مجانية ومفتوحة المصدر (MIT).</p>
+      <a class="cta" href="https://peterkuo.github.io/sa-ot-leave/?lang=ar">افتح الأداة الآن ↗</a>
+      <a href="https://peterkuo.github.io/sa-ot-leave/offline.html" download>تنزيل النسخة العاملة دون إنترنت</a>
+    </section>
+
+    <section id="more">
+      <h2>أدوات أخرى للسعودية</h2>
+      <div class="more">
+        <a href="../sa-eosb-calc/">حاسبة مكافأة نهاية الخدمة</a>
+        <a href="../sa-gosi-salary/">حاسبة التأمينات والراتب</a>
+        <a href="../sa-nitaqat-calc/">حاسبة نطاقات للتوطين</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/sa-ot-leave/blob/af63bb4e652431a31702861ebd5ee94505f1f542/LICENSE">MIT</a> · <a href="https://www.hrsd.gov.sa/sites/default/files/2025-12/awareness-guide-on-the-rights-and-duties-of-employers-and-workers.pdf">hrsd.gov.sa</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/sa-ot-leave/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/sa-ot-leave/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">إغلاق</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

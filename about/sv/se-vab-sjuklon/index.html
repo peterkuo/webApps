@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="sv" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Sjuklön, Karensavdrag &amp; VAB (Sverige)｜TaiOne</title>
+  <meta name="description" content="Beräkna arbetsgivarens sjuklön (80 %), karensavdrag (20 % av veckosjuklön), spärrregel, 5-dagars återinsjuknanderegel och VAB från Försäkringskassan (7,5 PBB) – helt lokalt och offline.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/sv/se-vab-sjuklon/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/se-vab-sjuklon/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/sv/se-vab-sjuklon/">
+  <meta property="og:title" content="Sjuklön, Karensavdrag &amp; VAB (Sverige)｜TaiOne">
+  <meta property="og:description" content="Se vad sjukfrånvaro (dag 1–14) eller vård av barn (VAB) gör med månadslönen – inklusive karensavdrag, läkarintyg dag 8 och 7,5 PBB-tak.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/sv/se-vab-sjuklon/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sjuklön, Karensavdrag &amp; VAB (Sverige)｜TaiOne">
+  <meta name="twitter:description" content="Öre-exakt svensk kalkylator för sjuklön, karensavdrag, återinsjuknanderegel och VAB (2025–2026).">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/sv/se-vab-sjuklon/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Sjuklön, Karensavdrag & VAB (Sverige)","url":"https://peterkuo.github.io/se-vab-sjuklon/","applicationCategory":"FinanceApplication","inLanguage":"sv","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Beräkna arbetsgivarens sjuklön, karensavdrag, återinsjuknanderegel och VAB från Försäkringskassan helt lokalt och offline.","image":"https://peterkuo.github.io/webApps/about/cards/se-vab-sjuklon.svg"}</script>
+  <meta name="editorial-guide" content="se-vab-sjuklon">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b4b6b;--pale:#eff5fa;--line:#cadbe8;--muted:#4d606d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf4;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="se-vab-sjuklon"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/se-vab-sjuklon/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/se-vab-sjuklon/"><link rel="alternate" hreflang="sv" href="https://peterkuo.github.io/webApps/about/sv/se-vab-sjuklon/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/se-vab-sjuklon/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/se-vab-sjuklon/">繁體中文</a><span lang="sv" aria-current="page">Svenska</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=sv"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=sv&amp;tag=regional&amp;region=SE">Verktyg för Sverige ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sidnavigering">
+    <b>Innehåll</b>
+    <a href="#start">Översikt</a>
+    <a href="#how">Så fungerar det</a>
+    <a href="#screens">Skärmdumpar</a>
+    <a href="#details">Regler &amp; offline</a>
+    <a href="#more">Fler verktyg</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Sverige · v001 · Beta</div>
+        <h1>Sjuklön, Karensavdrag &amp; VAB</h1>
+        <p>Hur mycket dras från lönen när du är sjuk eller hemma med sjukt barn (VAB)? Se exakt utbetald sjuklön efter karensavdrag (dag 1–14), tillfällig föräldrapenning från Försäkringskassan och den totala lönepåverkan för 2025–2026.</p>
+        <a class="cta" href="https://peterkuo.github.io/se-vab-sjuklon/?lang=sv">Öppna kalkylatorn ↗</a>
+        <a href="#screens">Se skärmdumpar ↓</a>
+        <small>All beräkning körs i hela ören direkt i din webbläsare, med stöd för CSV-export och A4-utskrift.</small>
+      </div>
+      <div class="stage" aria-label="Svenska regler för sjuklön, karensavdrag och VAB 2025–2026"><details><summary>Visa exempel · Sjuklön (dag 1–14)</summary><div><b>Nivå &amp; tak</b> · 80 % av lön</div><div><b>Kommentar</b> · Arbetsgivaren betalar; läkarintyg från dag 8</div></details><details><summary>Visa exempel · Karensavdrag</summary><div><b>Nivå &amp; tak</b> · 20 % av veckosjuklön</div><div><b>Kommentar</b> · Spärrregel: högst lika med bruttosjuklönen</div></details><details><summary>Visa exempel · Återinsjuknanderegel</summary><div><b>Nivå &amp; tak</b> · Inom 5 kalenderdagar</div><div><b>Kommentar</b> · Inget nytt karensavdrag vid kort glapp</div></details>
+        <table class="tbl">
+          <thead><tr><th>Ersättning / regel</th><th>Nivå &amp; tak</th><th>Kommentar</th></tr></thead>
+          <tbody>
+            <tr><td>Sjuklön (dag 1–14)</td><td>80 % av lön</td><td>Arbetsgivaren betalar; läkarintyg från dag 8</td></tr>
+            <tr><td>Karensavdrag</td><td>20 % av veckosjuklön</td><td>Spärrregel: högst lika med bruttosjuklönen</td></tr>
+            <tr><td>Återinsjuknanderegel</td><td>Inom 5 kalenderdagar</td><td>Inget nytt karensavdrag vid kort glapp</td></tr>
+            <tr><td>VAB (Tillfällig föräldrapenning)</td><td>SGI × 0,97 × 0,80</td><td>Tak 7,5 PBB: 441 000 kr (2025) / 444 000 kr (2026)</td></tr>
+            <tr><td>Sjukpenning FK (dag 15+)</td><td>10 PBB-tak</td><td>Tar vid efter arbetsgivarens sjuklöneperiod</td></tr>
+          </tbody>
+        </table>
+        <output>Prisbasbelopp (1 PBB): 58 800 kr år 2025 och 59 200 kr år 2026.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Tre steg till rätt frånvarokalkyl</h2>
+      <ol class="steps">
+        <li><strong>Ange lön, veckoarbetstid och inkomstår</strong><span>Välj månadslön eller timlön samt inkomstår (2025 eller 2026) så beräknas timlöneunderlag och veckosjuklön automatiskt.</span></li>
+        <li><strong>Fyll i sjuktimmar, datum eller VAB-timmar</strong><span>Använd snabbknapparna (0–40 timmar) eller datumfält för att automatiskt kontrollera 5-dagars återinsjuknanderegel, spärrregel och SGI-taket på 7,5 PBB.</span></li>
+        <li><strong>Granska specifikation och exportera</strong><span>Se utbetalning från arbetsgivare och Försäkringskassan var för sig, kopiera sammanfattningen, ladda ner CSV eller skriv ut på A4.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Skärmdumpar</h2>
+      <p>Visar mätare för VAB-tak (7,5 prisbasbelopp), automatiska milstolpsvarningar för dag 8 och dag 15+ samt öre-exakt specifikation.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Datorvy av Sjuklön, Karensavdrag &amp; VAB med SGI-takmätare och specifikation"></button>
+          <figcaption>Datorvy — sjuklön, karensavdrag och VAB-tak</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobilvy av Sjuklön, Karensavdrag &amp; VAB med flikar för Sjuklön, VAB och Sammanställning"></button>
+          <figcaption>Mobilvy — tre flikar och direkt beloppsremsa</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Lagrum, integritet &amp; offline</h2>
+      <p>Beräkningen följer Sjuklönelagen (1991:1047) och Försäkringskassans regler för 2025–2026 med tidszonsäker datumräkning (<code>Date.UTC</code>) och CSV-export skyddad mot formelinjektion. Fungerar offline och utan uppladdning.</p>
+      <p class="note"><strong>Ansvarsfriskrivning:</strong> Endast för lokal beräkning och vägledning – utgör inte formell juridisk rådgivning, skatterådgivning eller myndighetsbeslut. Kollektivavtal kan ha avvikande villkor. Kontrollera alltid aktuella belopp hos <a href="https://www.forsakringskassan.se/">Försäkringskassan ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/se-vab-sjuklon/?lang=sv">Öppna kalkylatorn ↗</a>
+      <a href="https://peterkuo.github.io/se-vab-sjuklon/offline.html" download>Ladda ner fristående offline-HTML</a>
+    </section>
+
+    <section id="more">
+      <h2>Fler verktyg för Sverige</h2>
+      <div class="more">
+        <a href="../se-lone-netto/">Lön efter skatt</a>
+        <a href="../se-semester-pay/">Semesterlön &amp; Ersättning</a>
+        <a href="../se-uppsagning/">Uppsägningstid — LAS &amp; Hyra</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/se-vab-sjuklon/blob/c1334cd0eac9a5750754c2991b54bc982ab70fd7/LICENSE">MIT</a> · <a href="https://www.forsakringskassan.se/privatperson/familj-och-barn/vab-for-barn-under-12-ar">forsakringskassan.se</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/se-vab-sjuklon/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/se-vab-sjuklon/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Stäng</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

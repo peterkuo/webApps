@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>คำนวณค่าโอนบ้านและภาษีขาย (ไทย)｜TaiOne</title>
+  <meta name="description" content="คำนวณค่าโอนกรรมสิทธิ์บ้าน-คอนโดที่กรมที่ดิน แยกฐานราคาประเมินกับราคาซื้อขาย เช็กสิทธิลดค่าโอน-จดจำนอง 0.01% (ถึง มิ.ย. 2570) ภาษีธุรกิจเฉพาะ 3.3% อากร 0.5% ภาษีหัก ณ ที่จ่าย และแบ่งจ่ายผู้ซื้อ-ผู้ขาย">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/th/th-land-transfer/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/th-land-transfer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/th/th-land-transfer/">
+  <meta property="og:title" content="คำนวณค่าโอนบ้านและภาษีขาย (ไทย)｜TaiOne">
+  <meta property="og:description" content="คำนวณค่าใช้จ่ายวันโอนที่กรมที่ดินครบทุกรายการ พร้อมแบ่งสัดส่วนผู้ซื้อ-ผู้ขาย 0% / 50% / 100% ตามสัญญาจะซื้อจะขาย">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/th/th-land-transfer/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="คำนวณค่าโอนบ้านและภาษีขาย (ไทย)｜TaiOne">
+  <meta name="twitter:description" content="คำนวณค่าโอนกรมที่ดิน 2% vs 0.01% ธุรกิจเฉพาะ 3.3% อากร 0.5% และหัก ณ ที่จ่าย พร้อมตารางแบ่งจ่ายผู้ซื้อ-ผู้ขาย">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/th/th-land-transfer/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"คำนวณค่าโอนบ้านและภาษีขาย (ไทย)","url":"https://peterkuo.github.io/th-land-transfer/","applicationCategory":"FinanceApplication","inLanguage":"th","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"เครื่องมือคำนวณค่าธรรมเนียมการโอนอสังหาริมทรัพย์ ณ กรมที่ดิน ภาษีธุรกิจเฉพาะ อากรแสตมป์ ภาษีหัก ณ ที่จ่าย และแบ่งจ่ายผู้ซื้อ-ผู้ขาย","image":"https://peterkuo.github.io/webApps/about/cards/th-land-transfer.svg"}</script>
+  <meta name="editorial-guide" content="th-land-transfer">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="th-land-transfer"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/th-land-transfer/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/th-land-transfer/"><link rel="alternate" hreflang="th" href="https://peterkuo.github.io/webApps/about/th/th-land-transfer/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/th-land-transfer/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/th-land-transfer/">繁體中文</a><span lang="th" aria-current="page">ไทย</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=th"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=th&amp;tag=regional&amp;region=TH">เครื่องมือเฉพาะประเทศไทย ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="สารบัญหน้า">
+    <b>สารบัญ</b>
+    <a href="#start">ภาพรวม</a>
+    <a href="#how">วิธีใช้งาน</a>
+    <a href="#screens">ภาพหน้าจอ</a>
+    <a href="#details">เกณฑ์อ้างอิง</a>
+    <a href="#more">เครื่องมืออื่น ๆ</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">ประเทศไทย (TH) · v001 · Beta</div>
+        <h1>คำนวณค่าโอนบ้านและภาษีขาย (ไทย)</h1>
+        <p>เตรียมเงินวันไปสำนักงานที่ดินได้ครบไม่พลาด แยกฐานคำนวณระหว่างราคาซื้อขายจริงกับราคาประเมินกรมที่ดินอย่างถูกต้อง เช็กสิทธิมาตรการลดค่าโอน-จดจำนอง 0.01% (ถึง 30 มิ.ย. 2570) แยกภาษีธุรกิจเฉพาะ 3.3% หรืออากรแสตมป์ 0.5% และคำนวณภาษีหัก ณ ที่จ่ายบุคคลธรรมดาตามจำนวนปีที่ถือครองพร้อมแบ่งยอดผู้ซื้อ-ผู้ขายทันที</p>
+        <a class="cta" href="https://peterkuo.github.io/th-land-transfer/?lang=th">เปิดเครื่องมือคำนวณค่าโอนบ้าน ↗</a>
+        <a href="#screens">ดูภาพหน้าจอ ↓</a>
+        <small>คำนวณบนอุปกรณ์ 100% แชร์หรือคัดลอกรายละเอียดแบ่งจ่ายได้ในคลิกเดียว</small>
+      </div>
+      <div class="stage" aria-label="ตารางค่าธรรมเนียมและภาษีวันโอนกรรมสิทธิ์กรมที่ดิน"><details><summary>ดูตัวอย่าง · ค่าธรรมเนียมการโอน</summary><div><b>อัตราที่จัดเก็บ</b> · 2.0% (หรือ 0.01%*)</div><div><b>ฐานที่ใช้คำนวณ</b> · ราคาประเมินกรมที่ดิน</div></details><details><summary>ดูตัวอย่าง · ค่าจดจำนอง (กู้ธนาคาร)</summary><div><b>อัตราที่จัดเก็บ</b> · 1.0% (หรือ 0.01%*)</div><div><b>ฐานที่ใช้คำนวณ</b> · ยอดวงเงินจำนอง</div></details><details><summary>ดูตัวอย่าง · ภาษีธุรกิจเฉพาะ (SBT)</summary><div><b>อัตราที่จัดเก็บ</b> · 3.3%</div><div><b>ฐานที่ใช้คำนวณ</b> · ค่าสูงกว่า (ซื้อขาย / ประเมิน)</div></details>
+        <table class="tbl">
+          <thead><tr><th>รายการ ณ กรมที่ดิน</th><th>อัตราที่จัดเก็บ</th><th>ฐานที่ใช้คำนวณ</th></tr></thead>
+          <tbody>
+            <tr><td>ค่าธรรมเนียมการโอน</td><td>2.0% (หรือ 0.01%*)</td><td>ราคาประเมินกรมที่ดิน</td></tr>
+            <tr><td>ค่าจดจำนอง (กู้ธนาคาร)</td><td>1.0% (หรือ 0.01%*)</td><td>ยอดวงเงินจำนอง</td></tr>
+            <tr><td>ภาษีธุรกิจเฉพาะ (SBT)</td><td>3.3%</td><td>ค่าสูงกว่า (ซื้อขาย / ประเมิน)</td></tr>
+            <tr><td>อากรแสตมป์ (ยกเว้น SBT)</td><td>0.5%</td><td>ค่าสูงกว่า (ซื้อขาย / ประเมิน)</td></tr>
+            <tr><td>หัก ณ ที่จ่าย (บุคคล / นิติฯ)</td><td>5%–35% เฉลี่ย / 1%</td><td>ราคาประเมิน / ค่าสูงกว่า</td></tr>
+          </tbody>
+        </table>
+        <output>*มาตรการลดหย่อน 0.01% สำหรับผู้ซื้อบุคคลธรรมดาไทย ที่ราคาซื้อขายและราคาประเมิน ≤ 7,000,000 บาท ถึง 30 มิ.ย. 2570</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>3 ขั้นตอนประเมินค่าใช้จ่ายวันโอน</h2>
+      <ol class="steps">
+        <li><strong>ระบุราคาซื้อขายและราคาประเมิน</strong><span>กรอกราคาซื้อขายตามสัญญาและราคาประเมินกรมที่ดิน (กดปุ่ม “เท่ากับราคาซื้อขาย” ได้หากไม่ทราบยอดประเมิน) พร้อมระบุยอดกู้ธนาคารหากไม่ได้ซื้อเงินสด</span></li>
+        <li><strong>เลือกสถานะผู้ซื้อ-ผู้ขายและปีถือครอง</strong><span>เลือกสัญชาติผู้ซื้อ สถานะผู้ขาย (บุคคลธรรมดา / นิติบุคคล) จำนวนปีที่ถือครอง และติ๊กชื่อในทะเบียนบ้าน ≥ 1 ปี ระบบจะเลือกภาษีธุรกิจเฉพาะ 3.3% หรืออากรแสตมป์ 0.5% และหักค่าใช้จ่ายเหมา 92%–50% ให้โดยอัตโนมัติ</span></li>
+        <li><strong>แบ่งสัดส่วนและแชร์สรุปยอด</strong><span>เลือกสูตรแบ่งจ่ายตามสัญญาจะซื้อจะขาย (ค่าโอน 50/50, หารครึ่งค่าโอน+ภาษี หรือผู้ซื้อจ่ายทั้งหมด) หรือปรับรายบรรทัดเป็น 0% / 50% / 100% เพื่อดูยอดสุทธิฝั่งผู้ซื้อและผู้ขายทันที</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>ตัวอย่างหน้าจอจริง</h2>
+      <p>เปรียบเทียบสัดส่วนภาระระหว่างผู้ซื้อกับผู้ขายอย่างชัดเจนทั้งบนเดสก์ท็อปและมือถือ พกไปใช้วันทำสัญญาหรือวันนัดโอนได้สะดวก</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="หน้าจอเดสก์ท็อปของเครื่องมือคำนวณค่าโอนบ้านและภาษีขาย แสดงแถบแบ่งจ่ายผู้ซื้อ-ผู้ขายและตารางค่าธรรมเนียม"></button>
+          <figcaption>หน้าจอเดสก์ท็อป — แจกแจงค่าโอน ธุรกิจเฉพาะ/อากร และหัก ณ ที่จ่าย</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="หน้าจอมือถือของเครื่องมือคำนวณค่าโอนบ้านและภาษีขาย แสดงยอดผู้ซื้อจ่ายและผู้ขายจ่าย"></button>
+          <figcaption>หน้าจอมือถือ — ปรับสูตรแบ่งจ่ายและแชร์สรุปยอด</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>เกณฑ์อ้างอิงและข้อจำกัดความรับผิดชอบ</h2>
+      <p class="note"><strong>เพื่อการประมาณการเบื้องต้นเท่านั้น — ไม่ใช่คำแนะนำทางภาษี กฎหมาย หรือการเงินอย่างเป็นทางการ:</strong> อ้างอิงหลักเกณฑ์กรมที่ดินและประมวลรัษฎากร ปี 2568–2570 (รวมมาตรการลดค่าโอน-จดจำนอง 0.01% ถึง 30 มิ.ย. 2570) โปรดตรวจสอบยอดจริงกับสำนักงานที่ดินและ <a href="https://www.thaigov.go.th/th/news/165829">ประกาศมาตรการลดค่าธรรมเนียมอสังหาริมทรัพย์ ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/th-land-transfer/?lang=th">เริ่มคำนวณค่าโอนบ้าน ↗</a>
+      <a href="https://peterkuo.github.io/th-land-transfer/offline.html" download>ดาวน์โหลดไฟล์ HTML ออฟไลน์</a>
+    </section>
+
+    <section id="more">
+      <h2>เครื่องมืออื่น ๆ สำหรับประเทศไทย</h2>
+      <div class="more">
+        <a href="../th-rental-law/">เช็กค่าเช่าและค่าไฟ สคบ. (ไทย)</a>
+        <a href="../th-income-tax/">คำนวณภาษีเงินได้บุคคลธรรมดา (ไทย)</a>
+        <a href="../th-vat-wht/">คำนวณ VAT 7% และหัก ณ ที่จ่าย (ไทย)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/th-land-transfer/blob/18da34810643c3898c8a3298c444bf1a7a3613f5/LICENSE">MIT</a> · <a href="https://www.dol.go.th/question-and-answer/form4/">dol.go.th</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/th-land-transfer/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/th-land-transfer/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">ปิด</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

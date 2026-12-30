@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Kündigungsfrist &amp; MRG (AT)｜TaiOne</title>
+  <meta name="description" content="Offline-Fristenrechner für Jobkündigung (AngG § 20 / ABGB § 1159) und Wohnungskündigung (MRG § 29) in Österreich inklusive druckfertigem Kündigungsschreiben: Quartalsende, 15./Monatsletzter, 1-Jahres-Sperrfrist bei befristeten Mietverträgen sowie Vorwärts- und Rückwärtsberechnung.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/de/at-kuendigung/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/at-kuendigung/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/de/at-kuendigung/">
+  <meta property="og:title" content="Kündigungsfrist &amp; MRG (AT)｜TaiOne">
+  <meta property="og:description" content="Österreichische Kündigungsfristen für Dienstverträge und MRG-Mietverträge vorwärts und rückwärts berechnen sowie direkt ein druckfertiges Kündigungsschreiben erstellen.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/de/at-kuendigung/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kündigungsfrist &amp; MRG (AT)｜TaiOne">
+  <meta name="twitter:description" content="Österreichische Kündigungsfristen für Dienstverträge und MRG-Mietverträge vorwärts und rückwärts berechnen sowie direkt ein druckfertiges Kündigungsschreiben erstellen.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/de/at-kuendigung/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kündigungsfrist & MRG (AT)","url":"https://peterkuo.github.io/at-kuendigung/","applicationCategory":"BusinessApplication","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Berechnet Kündigungsfristen im österreichischen Arbeitsrecht (AngG § 20 / ABGB § 1159) und Mietrecht (MRG § 29) samt druckfertigem Kündigungsschreiben.","image":"https://peterkuo.github.io/webApps/about/cards/at-kuendigung.svg"}</script>
+  <meta name="editorial-guide" content="at-kuendigung">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#201d1d;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#7d2e2e;--pale:#faf2f2;--line:#e4d3d3;--muted:#665353;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3d2d2d;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f2dfdf;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#463535}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="at-kuendigung"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-kuendigung/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-kuendigung/"><link rel="alternate" hreflang="de" href="https://peterkuo.github.io/webApps/about/de/at-kuendigung/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-kuendigung/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-kuendigung/">繁體中文</a><span lang="de" aria-current="page">Deutsch</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=de"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=de&amp;tag=regional&amp;region=AT">Österreich-Tools ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Seiteninhalt">
+    <b>Inhalt</b>
+    <a href="#start">Zugang statt Poststempel</a>
+    <a href="#how">Arbeitsrecht, MRG &amp; Briefvorlage</a>
+    <a href="#screens">Ansichten &amp; Bedienung</a>
+    <a href="#details">Rechtsgrundlagen &amp; Zustellung</a>
+    <a href="#more">Weitere Österreich-Tools</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Österreich (AT) · AngG § 20 / ABGB § 1159 / MRG § 29 · v002 · Beta</div>
+        <h1>Kündigungsfrist &amp; MRG (AT)</h1>
+        <p>In Österreich zählt für die Rechtzeitigkeit einer Kündigung das <strong>tatsächliche Einlangen beim Empfänger (Zugang)</strong>, nicht das Absendedatum – und der Endtermin muss exakt auf den gesetzlichen oder vertraglichen <em>Kündigungstermin</em> (Monatsletzter, 15. oder Quartalsende) fallen. Bei befristeten MRG-Wohnungen gilt zudem <strong>1 Jahr Bindung plus 3 Monate Kündigungsfrist</strong>. Das Tool rechnet vorwärts wie rückwärts und erzeugt sofort das passende Kündigungsschreiben.</p>
+        <a class="cta" href="https://peterkuo.github.io/at-kuendigung/?lang=de">Rechner öffnen ↗</a>
+        <a href="#screens">Ansichten ansehen ↓</a>
+        <small>Vorwärts &amp; Rückwärts · AngG/ABGB Dienstjahre-Staffel · MRG 1-Jahres-Sperrfrist · A4-Kündigungsschreiben</small>
+      </div>
+      <div class="stage" aria-label="Gesetzliche Kündigungsfristen im österreichischen Arbeits- und Mietrecht"><details><summary>Beispiel anzeigen · AN-Kündigung (Standard)</summary><div><b>Kündigungsfrist</b> · 1 Monat (oder 2–6 Mon. lt. DV)</div><div><b>Kündigungstermin</b> · Monatsletzter (Probemonat sofort)</div></details><details><summary>Beispiel anzeigen · AG-Kündigung (nach Dienstjahren)</summary><div><b>Kündigungsfrist</b> · 6 Wochen bis 5 Monate</div><div><b>Kündigungstermin</b> · Quartalsende (oder 15. / Letzter lt. DV)</div></details><details><summary>Beispiel anzeigen · MRG-Mietvertrag (befristet)</summary><div><b>Kündigungsfrist</b> · 3 Monate nach Ablauf von 1 Jahr</div><div><b>Kündigungstermin</b> · Monatsletzter (frühestens nach 16 Mon.)</div></details>
+        <table class="tbl">
+          <thead><tr><th>Vertragsart</th><th>Kündigungsfrist</th><th>Kündigungstermin</th></tr></thead>
+          <tbody>
+            <tr><td>AN-Kündigung (Standard)</td><td>1 Monat (oder 2–6 Mon. lt. DV)</td><td>Monatsletzter (Probemonat sofort)</td></tr>
+            <tr><td>AG-Kündigung (nach Dienstjahren)</td><td>6 Wochen bis 5 Monate</td><td>Quartalsende (oder 15. / Letzter lt. DV)</td></tr>
+            <tr><td>MRG-Mietvertrag (befristet)</td><td>3 Monate nach Ablauf von 1 Jahr</td><td>Monatsletzter (frühestens nach 16 Mon.)</td></tr>
+          </tbody>
+        </table>
+        <output>Bei Mietbeginn 01.09.2025 darf ein befristeter MRG-Vertrag erst nach Ablauf des ersten Jahres (ab 01.09.2026) zum Monatsletzten 31.12.2026 gekündigt werden.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Endtermin vorwärts prüfen oder spätestes Zustelldatum rückwärts ermitteln</h2>
+      <ol class="steps">
+        <li><strong>Dienstvertrag: Arbeitnehmer- &amp; Arbeitgeberkündigung (AngG § 20 / ABGB § 1159)</strong><span>Bildet die gesetzliche Dienstjahre-Staffel bei Arbeitgeberkündigung (<code>6 Wochen</code> unter 2 Jahren bis <code>5 Monate</code> ab 25 Jahren) sowie Quartalsende vs. vertraglich vereinbarten 15./Monatsletzten ab; bei Arbeitnehmerkündigung sind Standard-Monatsfrist, vereinbarte Verlängerung und Probemonat (<code>§ 19 Abs. 2 AngG</code>) wählbar.</span></li>
+        <li><strong>Wohnungsmiete nach MRG § 29 &amp; ABGB § 1116</strong><span>Prüft automatisch die einjährige gesetzliche Sperrfrist bei befristeten MRG-Wohnungen und berechnet die 3-Monats-Frist zum Monatsletzten (sowie 1 Monat bei ABGB-Ausnahmen).</span></li>
+        <li><strong>Druckfertiges Kündigungsschreiben (A4) direkt im Browser</strong><span>Übernimmt das berechnete Enddatum samt Empfangsbestätigung in eine förmliche deutsche Vorlage – lokal ausgefüllt, kopierbar und für Einschreiben oder persönliche Übergabe sauber als A4 druckbar.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Ansichten &amp; Bedienung</h2>
+      <p>Oben zwischen <b>Arbeitsvertrag</b> und <b>Mietvertrag</b> wechseln, Zugangsdatum oder gewünschtes Enddatum wählen – daneben erscheint sofort das fertige deutsche Kündigungsschreiben. Zum Vergrößern auf ein Bild klicken.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Desktop-Ansicht von Kündigungsfrist &amp; MRG (AT) v002 Beta mit Kalenderberechnung und rechts stehender Vorschau des Kündigungsschreibens"></button>
+          <figcaption>Desktop · Spätestes Zustelldatum prüfen und das Kündigungsschreiben direkt ausdrucken</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobile Hochformat-Ansicht von Kündigungsfrist &amp; MRG (AT) v002 Beta zur Rückwärtsberechnung der spätesten Abgabe beim Arbeitgeber"></button>
+          <figcaption>Mobil · Vor einem Jobwechsel rasch rückwärts berechnen, bis wann die Kündigung einlangen muss</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Rechtsgrundlagen &amp; Zustellhinweis</h2>
+      <p class="note"><strong>Wichtige rechtliche Hinweise:</strong> Grundlage sind AngG (§§ 19, 20), ABGB (§§ 1159, 1116) und MRG (§§ 29, 33). Beachten Sie: (1) Einzelne Kollektivverträge (z. B. Bau- oder Gastgewerbe) können abweichende Kündigungstermine vorsehen; (2) <strong>Wohnungskündigungen durch Mieter müssen zwingend schriftlich (eigenhändig unterschrieben) erfolgen</strong> – bloße E-Mails oder Messenger-Nachrichten ohne qualifizierte elektronische Signatur sind oft unwirksam; zudem muss der Brief vor Fristablauf beim Empfänger einlangen (Postlauf einrechnen oder eingeschrieben versenden). Unabhängige Auskunft bietet die <a href="https://www.arbeiterkammer.at/">Arbeiterkammer (AK) ↗</a>. Keine Rechtsberatung. MIT-Lizenz, kostenlos.</p>
+      <a class="cta" href="https://peterkuo.github.io/at-kuendigung/?lang=de">Rechner öffnen ↗</a>
+      <a href="https://peterkuo.github.io/at-kuendigung/offline.html" download>Offline-Version laden</a>
+    </section>
+
+    <section id="more">
+      <h2>Weitere Österreich-Tools</h2>
+      <div class="more">
+        <a href="../at-miet-kaution/">Mietkaution &amp; MRG Check (AT)</a>
+        <a href="../at-abfertigung/">Abfertigung Neu Rechner (AT)</a>
+        <a href="../at-brutto-netto/">Brutto-Netto 14× (Österreich)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/at-kuendigung/blob/cbeafb16aaed7756498b16462c0d1d5628b5b9b1/LICENSE">MIT</a> · <a href="https://arbeiterkammer.at/beratung/arbeitundrecht/beendigung/arbeitnehmer-kuendigung.html">arbeiterkammer.at</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/at-kuendigung/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/at-kuendigung/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Schließen</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

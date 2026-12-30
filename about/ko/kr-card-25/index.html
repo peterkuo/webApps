@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>연말정산 카드 25% 황금비율 계산기｜TaiOne</title>
+  <meta name="description" content="대한민국 근로소득자를 위한 연말정산 신용카드·체크카드 소득공제 계산기입니다. 조세특례제한법 제126조의2(2024~2026년 귀속 기준)에 따라 총급여 25% 최저사용금액 문턱과 15%→30%→40% 공제 순서, 7,000만 원 구간별 한도를 기기 내에서 즉시 계산합니다.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ko/kr-card-25/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/kr-card-25/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ko/kr-card-25/">
+  <meta property="og:title" content="연말정산 카드 25% 황금비율 계산기｜TaiOne">
+  <meta property="og:description" content="총급여 25% 문턱까지는 신용카드로 혜택을 챙기고, 25%를 넘긴 뒤에는 체크카드·현금영수증(30%)과 전통시장·대중교통(40%)으로 절세 효과를 극대화하세요.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ko/kr-card-25/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="연말정산 카드 25% 황금비율 계산기｜TaiOne">
+  <meta name="twitter:description" content="국세청 15%→30%→40% 문턱 차감 순서와 총급여 7,000만 원 기준 한도를 반영해 다음 결제 수단 전략을 바로 제안합니다.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ko/kr-card-25/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"연말정산 카드 25% 황금비율 계산기","url":"https://peterkuo.github.io/kr-card-25/","applicationCategory":"FinanceApplication","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"조세특례제한법 제126조의2(2024~2026년 규칙)에 따라 총급여 25% 문턱, 신용·체크·현금영수증·전통시장·대중교통 소득공제액과 최적 결제 전략을 계산하는 오프라인 웹 앱입니다.","image":"https://peterkuo.github.io/webApps/about/cards/kr-card-25.svg"}</script>
+  <meta name="editorial-guide" content="kr-card-25">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="kr-card-25"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-card-25/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-card-25/"><link rel="alternate" hreflang="ko" href="https://peterkuo.github.io/webApps/about/ko/kr-card-25/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-card-25/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-card-25/">繁體中文</a><span lang="ko" aria-current="page">한국어</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko&amp;tag=regional&amp;region=KR">대한민국 도구 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="목차">
+    <b>이 페이지 목차</b>
+    <a href="#start">25% 문턱과 핵심 개념</a>
+    <a href="#how">주요 기능 3단계</a>
+    <a href="#screens">화면 미리보기</a>
+    <a href="#details">법적 근거 및 면책</a>
+    <a href="#more">다른 대한민국 도구</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">대한민국 KR · 조세특례제한법 제126조의2 · v002</div>
+        <h1>연말정산 카드 25% 황금비율 계산기</h1>
+        <p>연말정산 신용카드 등 사용금액 소득공제는 <strong>연간 총급여의 25%를 초과한 금액</strong>부터 시작됩니다. 국세청 산식은 공제율이 가장 낮은 <strong>신용카드(15%)부터 최저사용금액 25% 문턱에 먼저 채워 넣기</strong> 때문에, 25% 이전 구간에서는 신용카드 할인·포인트를 챙기고 문턱을 넘긴 뒤부터 체크카드·현금영수증(30%)이나 전통시장·대중교통(40%)을 집중 사용하는 전략이 환급액을 높이는 데 유리합니다.</p>
+        <a class="cta" href="https://peterkuo.github.io/kr-card-25/?lang=ko">계산기 열기 ↗</a>
+        <a href="#screens">화면 미리보기 ↓</a>
+        <small>100% 기기 내 계산(서버 전송 없음) · 2024~2026 귀속 기준 · 오프라인 HTML 저장 지원</small>
+      </div>
+      <div class="stage" aria-label="연말정산 카드 소득공제율 및 한도 요약표"><details><summary>예시 보기 · 1. 신용카드</summary><div><b>공제율</b> · 15%</div><div><b>총급여 7,000만 원 이하</b> · 기본 한도 300만 원</div><div><b>총급여 7,000만 원 초과</b> · 기본 한도 250만 원</div></details><details><summary>예시 보기 · 3. 전통시장</summary><div><b>공제율</b> · 40%</div><div><b>총급여 7,000만 원 이하</b> · 추가 한도 300만 원</div><div><b>총급여 7,000만 원 초과</b> · 추가 한도 200만 원</div></details>
+        <table class="tbl">
+          <thead><tr><th>결제 수단 (차감 순서)</th><th>공제율</th><th>총급여 7,000만 원 이하</th><th>총급여 7,000만 원 초과</th></tr></thead>
+          <tbody>
+            <tr><td>1. 신용카드</td><td>15%</td><td rowspan="2">기본 한도 300만 원</td><td rowspan="2">기본 한도 250만 원</td></tr>
+            <tr><td>2. 체크카드 · 현금영수증</td><td>30%</td></tr>
+            <tr><td>3. 전통시장</td><td>40%</td><td rowspan="2">추가 한도 300만 원</td><td rowspan="2">추가 한도 200만 원</td></tr>
+            <tr><td>4. 대중교통</td><td>40%</td></tr>
+          </tbody>
+        </table>
+        <output>예시: 총급여 6,000만 원(25% 문턱 1,500만 원)일 때 신용카드 1,100만 원 + 체크카드 500만 원을 쓰면, 신용카드 1,100만 원과 체크카드 400만 원이 문턱에 먼저 차감되고 체크카드 100만 원만 30% 공제 대상이 됩니다.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>25% 황금비율을 바로 찾는 3단계</h2>
+      <ol class="steps">
+        <li><strong>25% 최저사용금액 진행률과 차감 추적</strong><span>연간 총급여를 만원 단위로 입력하면 25% 기준선이 즉시 표시되고, 각 결제 수단별로 문턱 차감에 쓰인 금액과 실제 공제 대상 금액을 표로 나눠 보여 줍니다.</span></li>
+        <li><strong>15%→30%→40% 순서 및 7,000만 원 한도 자동 전환</strong><span>국세청의 최저 공제율 우선 차감 원칙을 그대로 반영했으며, 총급여 7,000만 원 초과 여부에 따라 기본·추가 한도를 300만+300만 원 또는 250만+200만 원으로 자동 전환합니다.</span></li>
+        <li><strong>지금 바로 쓸 다음 결제 수단 안내</strong><span>현재 사용액이 0~25% 문턱 구간인지, 체크카드·현금영수증 전환 구간인지, 기본 한도 소진 후 전통시장·대중교통만 유리한 구간인지 즉시 판별해 드립니다. 결과 요약 복사와 4초 실행 취소(Undo)도 지원합니다.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>데스크톱 및 모바일 화면 미리보기</h2>
+      <p>한국어와 영어를 지원하며 모든 금액은 <strong>만원 단위</strong>로 간편하게 입력합니다. 이미지를 클릭하면 크게 확대해 확인할 수 있습니다.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="연말정산 카드 25% 황금비율 계산기 데스크톱 화면: 총급여 대비 25% 문턱 진행 바, 추천 결제 전략 배너, 만원 단위 입력칸과 15%·30%·40% 차감 내역표"></button>
+          <figcaption>데스크톱 · 25% 문턱 차감 현황과 기본·추가 공제 한도 잔여액을 한눈에 확인</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="연말정산 카드 25% 황금비율 계산기 모바일 화면: 홈택스 연말정산 미리보기 수치를 입력해 결제 전략 확인"></figcaption>
+          <figcaption>모바일 · 연말정산 미리보기 후 남은 기간에 어떤 카드를 쓸지 즉시 시뮬레이션</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>법적 근거 및 면책 고지</h2>
+      <p class="note"><strong>안내 및 면책 고지:</strong> 이 계산기는 대한민국 「조세특례제한법」 제126조의2(2024~2026년 귀속 기준)에 근거한 총급여 25% 최저사용금액, 7,000만 원 기준 기본·추가 공제 한도 및 15%·30%·40% 차감 순서를 반영합니다. 모든 입력값은 사용자 기기 내 브라우저에만 저장되며 외부 서버로 전송되지 않습니다. 도서·공연·영화관람료 등 세부 특례 항목과 최종 신고 기준은 <a href="https://www.nts.go.kr/">국세청(홈택스) ↗</a>에서 확인하시기 바랍니다. 본 결과는 참고용 추정치이며 공식 세무·법률 자문을 대신하지 않습니다.</p>
+      <a class="cta" href="https://peterkuo.github.io/kr-card-25/?lang=ko">계산기 열기 ↗</a>
+      <a href="https://peterkuo.github.io/kr-card-25/offline.html" download>오프라인 HTML 저장</a>
+    </section>
+
+    <section id="more">
+      <h2>함께 쓰면 좋은 대한민국 도구</h2>
+      <div class="more">
+        <a href="../kr-salary-net/">한국 연봉 실수령액·4대보험 계산기</a>
+        <a href="../kr-gift-tax/">증여세 10년 공제·세액 계산기 (KR)</a>
+        <a href="../kr-severance-calc/">퇴직금·주휴수당 검산기 (KR)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/kr-card-25/blob/179341a32fa36aea1edca9ecf8994f3e1db48d98/LICENSE">MIT</a> · <a href="https://www.korea.kr/news/customizedNewsView.do?newsId=148937781">korea.kr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/kr-card-25/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/kr-card-25/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">닫기</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

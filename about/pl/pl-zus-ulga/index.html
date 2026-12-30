@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Drabinka ulg ZUS (JDG)｜TaiOne</title>
+  <meta name="description" content="Zaprognozuj miesięczne koszty ZUS i składki zdrowotnej dla nowej działalności gospodarczej (JDG) w Polsce na 72 miesiące: Ulga na start (6 mies.), Preferencyjny ZUS (24 mies.), Mały ZUS Plus (do 36 mies.) oraz Duży ZUS.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/pl/pl-zus-ulga/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/pl/pl-zus-ulga/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/pl/pl-zus-ulga/">
+  <meta property="og:title" content="Drabinka ulg ZUS (JDG)｜TaiOne">
+  <meta property="og:description" content="6-letnia prognoza przejścia JDG przez Ulgę na start, Preferencyjny ZUS, Mały ZUS Plus (przychód ≤ 120 tys. zł) i Duży ZUS.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/pl/pl-zus-ulga/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Drabinka ulg ZUS (JDG)｜TaiOne">
+  <meta name="twitter:description" content="Zobacz dokładne miesiące skoków składek ZUS po starcie firmy 1. lub 2. dnia miesiąca oraz łączne oszczędności w 72 miesiące.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/pl/pl-zus-ulga/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Drabinka ulg ZUS (JDG)","url":"https://peterkuo.github.io/pl-zus-ulga/","applicationCategory":"FinanceApplication","inLanguage":"pl","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"PLN"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Zaprognozuj miesięczne koszty ZUS i składki zdrowotnej dla JDG w Polsce na 72 miesiące przez wszystkie 4 ustawowe etapy ulg.","image":"https://peterkuo.github.io/webApps/about/cards/pl-zus-ulga.svg"}</script>
+  <meta name="editorial-guide" content="pl-zus-ulga">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#8c1d33;--pale:#fbf3f5;--line:#e4cdd2;--muted:#5b4a4e;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f4e3e7;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="pl-zus-ulga"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/pl-zus-ulga/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-zus-ulga/"><link rel="alternate" hreflang="pl" href="https://peterkuo.github.io/webApps/about/pl/pl-zus-ulga/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/pl-zus-ulga/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-zus-ulga/">繁體中文</a><span lang="pl" aria-current="page">Polski</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=pl"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=pl&amp;tag=regional&amp;region=PL">Narzędzia dla Polski ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Spis treści strony">
+    <b>Na tej stronie</b>
+    <a href="#start">Przegląd</a>
+    <a href="#how">Jak to działa</a>
+    <a href="#screens">Zrzuty ekranu</a>
+    <a href="#details">Przepisy i offline</a>
+    <a href="#more">Więcej narzędzi</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">v001 · Beta · Polska</div>
+        <h1>Drabinka ulg ZUS (JDG)</h1>
+        <p>Zaplanuj koszty składek społecznych ZUS oraz składki zdrowotnej na kolejne 6 lat (72 miesiące) prowadzenia JDG w Polsce — od Ulgi na start, przez Preferencyjny ZUS i Mały ZUS Plus, aż po pełny Duży ZUS.</p>
+        <a class="cta" href="https://peterkuo.github.io/pl-zus-ulga/?lang=pl">Otwórz kalkulator ↗</a>
+        <a href="#screens">Zobacz zrzuty ↓</a>
+        <small>Uwzględnia trik 2. dnia miesiąca (+1 niepełny mies.) · eksport CSV i wydruk A4 · 100% offline.</small>
+      </div>
+      <div class="stage" aria-label="Cztery ustawowe etapy składek ZUS dla JDG w Polsce"><details><summary>Zobacz przykład · 1. Ulga na start</summary><div><b>Czas trwania</b> · 6 pełnych mies.</div><div><b>Podstawa składek</b> · Tylko składka zdrowotna (0 zł społecznych)</div></details><details><summary>Zobacz przykład · 2. Preferencyjny ZUS</summary><div><b>Czas trwania</b> · 24 pełne mies.</div><div><b>Podstawa składek</b> · 30% płacy minimalnej (bez Funduszu Pracy)</div></details><details><summary>Zobacz przykład · 3. Mały ZUS Plus</summary><div><b>Czas trwania</b> · do 36 mies.</div><div><b>Podstawa składek</b> · Zależna od dochodu (przychód ≤ 120 000 zł/rok)</div></details>
+        <table class="tbl">
+          <thead><tr><th>Etap ulgi ZUS (2025–2026)</th><th>Czas trwania</th><th>Podstawa składek</th></tr></thead>
+          <tbody>
+            <tr><td>1. Ulga na start</td><td>6 pełnych mies.</td><td>Tylko składka zdrowotna (0 zł społecznych)</td></tr>
+            <tr><td>2. Preferencyjny ZUS</td><td>24 pełne mies.</td><td>30% płacy minimalnej (bez Funduszu Pracy)</td></tr>
+            <tr><td>3. Mały ZUS Plus</td><td>do 36 mies.</td><td>Zależna od dochodu (przychód ≤ 120 000 zł/rok)</td></tr>
+            <tr><td>4. Duży ZUS</td><td>Bez limitu</td><td>60% prognoz. przec. wynagrodzenia + FP</td></tr>
+          </tbody>
+        </table>
+        <output>Liczy dokładną datę przejścia między etapami, weryfikuje warunki wykluczające (np. były pracodawca lub JDG w ostatnich 60 mies.) i sumuje 72-miesięczną oszczędność.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Jak zaplanować koszty ZUS w trzech krokach</h2>
+      <ol class="steps">
+        <li><strong>Wskaż datę startu firmy</strong><span>Wybierz rozpoczęcie 1. lub 2. dnia miesiąca — zobaczysz od razu, czy zyskujesz dodatkowy niepełny miesiąc przed startem 6 pełnych miesięcy Ulgi na start.</span></li>
+        <li><strong>Ustaw podatek i wyjątki</strong><span>Wybierz Ryczałt, Skalę 12/32% lub Liniowy 19% do składki zdrowotnej, dobrowolne chorobowe 2,45% oraz warunki Małego ZUS Plus (przychód ≤ 120 tys. zł).</span></li>
+        <li><strong>Przeglądaj prognozę 72 mies.</strong><span>Przewijaj kolejne miesiące na osi czasu, sprawdź datę najbliższego wzrostu składki oraz wyeksportuj roczny lub pełny 72-miesięczny harmonogram do CSV lub A4.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Widok na komputerze i telefonie</h2>
+      <p>Na desktopie widzisz jednocześnie kartę prognozy na bieżący miesiąc, 4-etapową drabinkę ulg oraz harmonogram kosztów; na telefonie dane dzielą się na karty Prognoza, Parametry i Harmonogram. Kliknij, aby powiększyć.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Zrzut ekranu Drabinki ulg ZUS na komputerze: prognoza 72 miesięcy, etapy ulg i harmonogram kosztów"></button>
+          <figcaption>Widok desktopowy — prognoza składek społecznych i zdrowotnej oraz drabinka 72 miesięcy</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Zrzut ekranu Drabinki ulg ZUS na smartfonie"></button>
+          <figcaption>Widok mobilny — szybki podgląd kolejnego skoku składki</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Podstawa prawna i tryb offline</h2>
+      <p class="note"><strong>Wyłącznie do szacunków lokalnych:</strong> wyliczenia opierają się na polskich stawkach ZUS i NFZ na lata 2025–2026 i nie stanowią formalnej porady prawnej, podatkowej ani księgowej. Terminy zgłoszeń ZUS ZZA / ZUA (7 dni) oraz bieżące komunikaty sprawdza <a href="https://www.zus.pl/firmy/przedsiebiorco-przeczytaj-wazne">Zakład Ubezpieczeń Społecznych (zus.pl) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/pl-zus-ulga/?lang=pl">Otwórz kalkulator ↗</a>
+      <a href="https://peterkuo.github.io/pl-zus-ulga/offline.html" download>Pobierz wersję offline (HTML)</a>
+    </section>
+
+    <section id="more">
+      <h2>Więcej narzędzi dla Polski</h2>
+      <div class="more">
+        <a href="../pl-uop-vs-b2b/">Kalkulator UoP vs B2B</a>
+        <a href="../pl-ikze-ike/">Kalkulator IKE vs IKZE</a>
+        <a href="../pl-vat-split/">Kalkulator VAT 23% i MPP</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/pl-zus-ulga/blob/b7356e0f2ebbddca6c9a98fe1f269fad58eae5f1/LICENSE">MIT</a> · <a href="https://bip.zus.pl/documents/10182/167561/ABC_platnika_skladek_skladki_na_ubezpieczenia_wlasne.pdf/cd145d00-c406-48b9-991a-4a427769282a?t=1780900512384">bip.zus.pl</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/pl/pl-zus-ulga/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/pl-zus-ulga/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Zamknij</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

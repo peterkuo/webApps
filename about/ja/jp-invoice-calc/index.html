@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>源泉10.21%＆インボイス速算｜TaiOne</title>
+  <meta name="description" content="日本のフリーランス・個人事業主向けの源泉徴収（10.21%／20.42%）とインボイス消費税（10%／8%）を双方向計算。税抜・税込・手取り逆算からA4簡易請求書の印刷・PDF保存まで端末内完結。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ja/jp-invoice-calc/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/jp-invoice-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ja/jp-invoice-calc/">
+  <meta property="og:title" content="源泉10.21%＆インボイス速算｜TaiOne">
+  <meta property="og:description" content="日本のフリーランス請求計算を一発解決！源泉徴収10.21%・20.42%とインボイス消費税を双方向換算し、A4簡易請求書もそのまま出力。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ja/jp-invoice-calc/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="源泉10.21%＆インボイス速算｜TaiOne">
+  <meta name="twitter:description" content="税抜・税込・手取り逆算の3モードで源泉徴収とインボイス消費税を1円単位まで正確計算。完全ローカル・オフライン対応。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ja/jp-invoice-calc/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"源泉10.21%＆インボイス速算","url":"https://peterkuo.github.io/jp-invoice-calc/","applicationCategory":"FinanceApplication","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"日本のフリーランス・個人事業主向けの源泉徴収（10.21%／20.42%）とインボイス消費税（10%／8%）双方向計算機。A4簡易請求書印刷対応。","image":"https://peterkuo.github.io/webApps/about/cards/jp-invoice-calc.svg"}</script>
+  <meta name="editorial-guide" content="jp-invoice-calc">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="jp-invoice-calc"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-invoice-calc/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-invoice-calc/"><link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/jp-invoice-calc/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-invoice-calc/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-invoice-calc/">繁體中文</a><span lang="ja" aria-current="page">日本語</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ja"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ja&amp;tag=regional&amp;region=JP">日本向けツール一覧 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="ページ内目次">
+    <b>目次</b>
+    <a href="#start">概要</a>
+    <a href="#how">使い方</a>
+    <a href="#screens">画面イメージ</a>
+    <a href="#details">準拠基準とオフライン版</a>
+    <a href="#more">関連ツール</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">日本税制・請求書計算・v004</div>
+        <h1>源泉10.21%＆インボイス速算</h1>
+        <p>フリーランス・個人事業主の請求書作成で迷いやすい、源泉徴収税（10.21%／20.42%）と適格請求書（インボイス）消費税を瞬時に双方向計算します。税抜報酬・税込総額・手取り振込額のどれからでも1円単位で逆算でき、そのままA4簡易請求書として印刷・PDF保存まで完結します。</p>
+        <a class="cta" href="https://peterkuo.github.io/jp-invoice-calc/?lang=ja">アプリを開く ↗</a>
+        <a href="#screens">画面イメージを見る ↓</a>
+        <small>登録不要・サーバー送信なし・完全ローカル＆オフライン対応</small>
+      </div>
+      <div class="stage" aria-label="源泉徴収とインボイス端数処理の計算早見表"><details><summary>例を見る · ¥50,000（原稿・デザイン等）</summary><div><b>消費税 (10%)</b> · ¥5,000</div><div><b>源泉徴収税額</b> · −¥5,105 (10.21%)</div><div><b>差引振込額</b> · ¥49,895</div></details><details><summary>例を見る · ¥100,000（100万円以下・標準）</summary><div><b>消費税 (10%)</b> · ¥10,000</div><div><b>源泉徴収税額</b> · −¥10,210 (10.21%)</div><div><b>差引振込額</b> · ¥99,790</div></details><details><summary>例を見る · ¥1,000,000（10.21%上限）</summary><div><b>消費税 (10%)</b> · ¥100,000</div><div><b>源泉徴収税額</b> · −¥102,100 (10.21%)</div><div><b>差引振込額</b> · ¥997,900</div></details>
+        <table class="tbl">
+          <thead><tr><th>取引パターン（税抜報酬基準）</th><th>消費税 (10%)</th><th>源泉徴収税額</th><th>差引振込額</th></tr></thead>
+          <tbody>
+            <tr><td>¥50,000（原稿・デザイン等）</td><td>¥5,000</td><td>−¥5,105 (10.21%)</td><td>¥49,895</td></tr>
+            <tr><td>¥100,000（100万円以下・標準）</td><td>¥10,000</td><td>−¥10,210 (10.21%)</td><td>¥99,790</td></tr>
+            <tr><td>¥1,000,000（10.21%上限）</td><td>¥100,000</td><td>−¥102,100 (10.21%)</td><td>¥997,900</td></tr>
+            <tr><td>¥1,500,000（100万円超 20.42%）</td><td>¥150,000</td><td>−¥204,200 (2段階)</td><td>¥1,445,800</td></tr>
+          </tbody>
+        </table>
+        <output>※ 100万円超は「102,100円＋超過分×20.42%」（1円未満切り捨て）。消費税を明確に区分すれば原則「税抜額」が源泉対象です。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>3ステップで請求金額を確定</h2>
+      <ol class="steps">
+        <li><strong>計算基準と金額を入力</strong><span>「税抜から」「税込から」「手取りから逆算」の3モードを切り替え、金額を入力します。手取り逆算では1円単位の丸め誤差を二分探索で補正し、端数のズレを防ぎます。</span></li>
+        <li><strong>税率・端数・源泉対象を選択</strong><span>消費税は10%（標準）・8%（軽減）・0%（対象外）、端数処理は切り捨て／四捨五入／切り上げに対応。源泉徴収の有無や「税抜基準／税込基準」もワンタップで切り替えられます。</span></li>
+        <li><strong>簡易請求書の印刷・共有</strong><span>宛名・品目・T番号（T＋13桁）・振込先を入力してモノクロA4請求書をPDF保存できます。「計算リンク共有」では金額と税設定だけをURLハッシュに埋め込み、取引先情報は送信しません。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>実際の操作画面</h2>
+      <p>デスクトップとスマートフォンどちらの画面サイズでも、計算基準の切替から内訳確認・簡易請求書のプレビューまで見やすく配置されています。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="源泉10.21%＆インボイス速算のデスクトップ画面"></button>
+          <figcaption>PC版：3モード双方向計算と源泉・消費税内訳パネル</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="源泉10.21%＆インボイス速算のスマートフォン画面"></button>
+          <figcaption>スマホ版：片手で金額入力・手取り逆算・内訳コピー</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>準拠基準・プライバシー・オフライン版</h2>
+      <p class="note"><strong>ご注意：</strong>本ツールの算出結果は端末内でのローカル試算目安であり、正式な税務・法律助言または申告書作成サービスではありません。入力内容や請求先情報はブラウザ内にのみ保持され、外部サーバーへ送信されることはありません。制度詳細は <a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2795.htm">国税庁タックスアンサー No.2795 ↗</a> をご確認ください。</p>
+      <a class="cta" href="https://peterkuo.github.io/jp-invoice-calc/?lang=ja">アプリを開く ↗</a>
+      <a href="https://peterkuo.github.io/jp-invoice-calc/offline.html" download>オフライン版 HTML を保存</a>
+    </section>
+
+    <section id="more">
+      <h2>日本向け関連ツール</h2>
+      <div class="more">
+        <a href="../jp-income-wall/">年収の壁 手取りレーダー（JP）</a>
+        <a href="../jp-furusato/">ふるさと納税 上限＆5自治体管理</a>
+        <a href="../jp-rirekisho/">JIS 履歴書作成</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v004 · <a href="https://github.com/peterkuo/jp-invoice-calc/blob/d3d8355f8cce2fc6c6ce6326dd8fc2320af3e8a5/LICENSE">MIT</a> · <a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm">nta.go.jp</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/jp-invoice-calc/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/jp-invoice-calc/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">閉じる</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

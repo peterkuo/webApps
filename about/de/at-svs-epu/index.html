@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>AT EPU SVS &amp; Nachzahlung｜TaiOne</title>
+  <meta name="description" content="Offline-Rechner für österreichische Ein-Personen-Unternehmen (EPU) &amp; Neue Selbständige: SVS-Beiträge (26,83 % GSVG + UV), Rücklage gegen den Nachzahlungsschock im 3. Jahr (inkl. 12-Quartals-Raten) sowie Prüfung der € 55.000 Kleinunternehmerregelung samt 10-%-Toleranz bis € 60.500.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/de/at-svs-epu/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/at-svs-epu/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/de/at-svs-epu/">
+  <meta property="og:title" content="AT EPU SVS &amp; Nachzahlung｜TaiOne">
+  <meta property="og:description" content="SVS-Nachzahlung und monatliche Rücklage für EPU in Österreich kalkulieren sowie die € 55.000 Kleinunternehmergrenze (Toleranz € 60.500) im Blick behalten.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/de/at-svs-epu/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AT EPU SVS &amp; Nachzahlung｜TaiOne">
+  <meta name="twitter:description" content="SVS-Nachzahlung und monatliche Rücklage für EPU in Österreich kalkulieren sowie die € 55.000 Kleinunternehmergrenze (Toleranz € 60.500) im Blick behalten.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/de/at-svs-epu/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"AT EPU SVS & Nachzahlung","url":"https://peterkuo.github.io/at-svs-epu/","applicationCategory":"FinanceApplication","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Berechnet SVS-GSVG-Nachzahlungsrücklagen für österreichische EPU sowie die USt-Kleinunternehmergrenze von € 55.000 / € 60.500.","image":"https://peterkuo.github.io/webApps/about/cards/at-svs-epu.svg"}</script>
+  <meta name="editorial-guide" content="at-svs-epu">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#221e1c;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#8c3228;--pale:#faf3f1;--line:#e4d4cf;--muted:#66544e;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3d2f29;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f2e1dc;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#463732}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="at-svs-epu"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-svs-epu/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-svs-epu/"><link rel="alternate" hreflang="de" href="https://peterkuo.github.io/webApps/about/de/at-svs-epu/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-svs-epu/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-svs-epu/">繁體中文</a><span lang="de" aria-current="page">Deutsch</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=de"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=de&amp;tag=regional&amp;region=AT">Österreich-Tools ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Seiteninhalt">
+    <b>Inhalt</b>
+    <a href="#start">SVS-Nachzahlung ab Jahr 3</a>
+    <a href="#how">GSVG-Sätze &amp; € 55.000 Grenze</a>
+    <a href="#screens">Ansichten &amp; Bedienung</a>
+    <a href="#details">Rechtsgrundlagen &amp; Hinweis</a>
+    <a href="#more">Weitere Österreich-Tools</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Österreich (AT) · SVS (GSVG) &amp; § 6 UStG (2025–2026) · v002 · Beta</div>
+        <h1>AT EPU SVS &amp; Nachzahlung</h1>
+        <p>In den ersten beiden Gründerjahren verlangt die SVS von Ein-Personen-Unternehmen (EPU) oft nur die niedrige Mindestvorschreibung. Sobald der erste Einkommensteuerbescheid vorliegt, droht ab dem 3. Jahr die berüchtigte <strong>Nachzahlung plus gleichzeitig höhere laufende Vorschreibung</strong>. Dieses Tool beziffert Ihre monatliche Rücklage und überwacht die neue <strong>€ 55.000-Kleinunternehmergrenze</strong>.</p>
+        <a class="cta" href="https://peterkuo.github.io/at-svs-epu/?lang=de">Rechner öffnen ↗</a>
+        <a href="#screens">Ansichten ansehen ↓</a>
+        <small>26,83 % GSVG + Fix-UV · Jungunternehmer-Schutz (Jahr 1–2) · € 55.000 / € 60.500 USt-Skala</small>
+      </div>
+      <div class="stage" aria-label="Gesetzliche GSVG-Beitragssätze der SVS für 2025 und 2026"><details><summary>Beispiel anzeigen · Pensionsversicherung (PV)</summary><div><b>Satz (2025 / 2026)</b> · 18,50 %</div><div><b>Hinweis</b> · Wird immer nachbemessen</div></details><details><summary>Beispiel anzeigen · Krankenversicherung (KV)</summary><div><b>Satz (2025 / 2026)</b> · 6,80 %</div><div><b>Hinweis</b> · Fix in Gründerjahren 1–2</div></details><details><summary>Beispiel anzeigen · Selbständigenvorsorge (SeVo)</summary><div><b>Satz (2025 / 2026)</b> · 1,53 %</div><div><b>Hinweis</b> · Unverfallbare Vorsorge</div></details>
+        <table class="tbl">
+          <thead><tr><th>SVS-Beitragszweig (GSVG)</th><th>Satz (2025 / 2026)</th><th>Hinweis</th></tr></thead>
+          <tbody>
+            <tr><td>Pensionsversicherung (PV)</td><td>18,50 %</td><td>Wird immer nachbemessen</td></tr>
+            <tr><td>Krankenversicherung (KV)</td><td>6,80 %</td><td>Fix in Gründerjahren 1–2</td></tr>
+            <tr><td>Selbständigenvorsorge (SeVo)</td><td>1,53 %</td><td>Unverfallbare Vorsorge</td></tr>
+            <tr><td>Unfallversicherung (UV)</td><td>€ 12,07–12,95 / M.</td><td>Einkommensunabhängiger Fixbetrag</td></tr>
+            <tr><td>Summe vom Gewinn</td><td>26,83 % + Fix-UV</td><td>Bis zur Höchstbeitragsgrundlage</td></tr>
+          </tbody>
+        </table>
+        <output>In den ersten 2 Gründerjahren bleibt die Krankenversicherung fix, die 18,50 % Pensionsversicherung wird dennoch rückwirkend nachbemessen.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Den doppelten Liquiditätsengpass im 3. und 4. Jahr abfedern</h2>
+      <ol class="steps">
+        <li><strong>Gründerjahre 1–2 vs. volle Nachbemessung (inkl. 12 Quartalsraten)</strong><span>Rechnet anhand von Umsatz, Betriebsausgaben und bisherigen SVS-Quartalszahlungen die erwartete Nachzahlung aus, ermittelt die sinnvolle monatliche Rücklage und zeigt die Aufteilung auf 3 Jahre (12 Quartale) für Jungunternehmer.</span></li>
+        <li><strong>Kleingewerbe-Ausnahme &amp; ASVG-Nebenberuf</strong><span>Berücksichtigt auf Wunsch die Kleingewerberegelung (<code>§ 4 Abs. 1 Z 7 GSVG</code>) sowie bei paralleler unselbständiger Beschäftigung die Differenzvorschreibung bis zur gemeinsamen Höchstbeitragsgrundlage.</span></li>
+        <li><strong>€ 55.000 Kleinunternehmerregelung (<code>§ 6 Abs. 1 Z 27 UStG</code>)</strong><span>Die Live-Anzeige markiert die neue Brutto-Umsatzgrenze von <code>€ 55.000</code> sowie das <code>+10 %</code>-Toleranzband bis <code>€ 60.500</code>, inklusive A4-Druckansicht und CSV-Export.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Ansichten &amp; Bedienung</h2>
+      <p>Jahresumsatz, Ausgaben und laufende SVS-Vorschreibung eintragen – der Rechner weist sofort Nachzahlungsbedarf, monatliche Rücklage und USt-Abstand zur € 55.000-Grenze aus. Zum Vergrößern auf ein Bild klicken.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Desktop-Ansicht von AT EPU SVS &amp; Nachzahlung v002 Beta mit Umsatz-, Ausgaben- und Nachzahlungsrücklage sowie € 55.000-USt-Anzeige"></button>
+          <figcaption>Desktop · Rücklage für die SVS-Nachzahlung laufend beiseitelegen</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobile Hochformat-Ansicht von AT EPU SVS &amp; Nachzahlung v002 Beta zur Prüfung der € 55.000- und € 60.500-Kleinunternehmergrenze"></button>
+          <figcaption>Mobil · Vor einem Jahresend-Auftrag die € 55.000- bzw. € 60.500-Grenze checken</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Rechtsgrundlagen &amp; Haftungsausschluss</h2>
+      <p class="note"><strong>Hinweis zur Berechnung:</strong> Grundlage sind das Gewerbliche Sozialversicherungsgesetz (GSVG, SVS-Tarife 2025–2026) und <code>§ 6 Abs. 1 Z 27 UStG</code> (Kleinunternehmergrenze € 55.000 / € 60.500). Tipp für die Praxis: Bei guter Auftragslage können Sie bei der SVS jederzeit eine freiwillige Erhöhung der vorläufigen Beitragsgrundlage beantragen – in der Einnahmen-Ausgaben-Rechnung mindern tatsächlich gezahlte SVS-Beiträge noch im selben Jahr den steuerpflichtigen Gewinn. Offizielle Infos bieten die <a href="https://www.svs.at/">SVS ↗</a> und die <a href="https://www.wko.at/">WKO ↗</a>. Keine Steuer- oder Rechtsberatung. MIT-Lizenz, kostenlos.</p>
+      <a class="cta" href="https://peterkuo.github.io/at-svs-epu/?lang=de">Rechner öffnen ↗</a>
+      <a href="https://peterkuo.github.io/at-svs-epu/offline.html" download>Offline-Version laden</a>
+    </section>
+
+    <section id="more">
+      <h2>Weitere Österreich-Tools</h2>
+      <div class="more">
+        <a href="../at-brutto-netto/">Brutto-Netto 14× (Österreich)</a>
+        <a href="../at-abfertigung/">Abfertigung Neu Rechner (AT)</a>
+        <a href="../at-kaufnebenkosten/">Kaufnebenkosten Rechner (Österreich)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/at-svs-epu/blob/a366c47c5903618ff119044fd52cfbc45cc90362/LICENSE">MIT</a> · <a href="https://www.svs.at/cdscontent/load?contentid=10008.765255&amp;version=1768556336">svs.at</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/at-svs-epu/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/at-svs-epu/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Schließen</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

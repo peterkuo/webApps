@@ -2,6 +2,8 @@
 
 All About pages follow the [Web App editorial constitution (Traditional Chinese)](docs/PR-CONSTITUTION.md).
 
+Every tool has an English and a Traditional Chinese guide. Regional guides also cover the main local languages. Use the language links above the article to switch editions. If a translation is unavailable, the directory opens the English guide and carries your language choice to the app where supported.
+
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
 Search 769 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.

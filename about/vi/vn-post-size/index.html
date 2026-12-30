@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Tính cân nặng quy đổi nội địa (VN)｜TaiOne</title>
+  <meta name="description" content="Công cụ tính cân nặng quy đổi thể tích (D×R×C ÷ 6000 / 5000 / 4000) và kiểm tra giới hạn hàng cồng kềnh, quá khổ khi gửi hàng nội địa Việt Nam qua VNPost / EMS, Viettel Post và Giao Hàng Tiết Kiệm (GHTK).">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/vi/vn-post-size/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/vn-post-size/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/vi/vn-post-size/">
+  <meta property="og:title" content="Tính cân nặng quy đổi nội địa (VN)｜TaiOne">
+  <meta property="og:description" content="So sánh cân thực tế và cân nặng quy đổi, kiểm tra hàng cồng kềnh hay quá khổ theo quy chuẩn VNPost, Viettel Post và GHTK.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/vi/vn-post-size/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tính cân nặng quy đổi nội địa (VN)｜TaiOne">
+  <meta name="twitter:description" content="Tính nhanh trọng lượng tính cước và gợi ý chiều cao thùng tối đa để không bị độn cước thể tích khi gửi hàng nội địa.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/vi/vn-post-size/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Tính cân nặng quy đổi nội địa (VN)","url":"https://peterkuo.github.io/vn-post-size/","applicationCategory":"UtilitiesApplication","inLanguage":"vi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"So sánh cân thực và quy đổi, kiểm tra quá khổ cho vận chuyển nội địa Việt Nam.","image":"https://peterkuo.github.io/webApps/about/cards/vn-post-size.svg"}</script>
+  <meta name="editorial-guide" content="vn-post-size">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#9e2a2b;--pale:#fdf4f3;--line:#ebd2cf;--muted:#6e4b4a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3d2828;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f7e2df;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#4d3535}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="vn-post-size"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/vn-post-size/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/vn-post-size/"><link rel="alternate" hreflang="vi" href="https://peterkuo.github.io/webApps/about/vi/vn-post-size/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/vn-post-size/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/vn-post-size/">繁體中文</a><span lang="vi" aria-current="page">Tiếng Việt</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=vi"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=vi&amp;tag=regional&amp;region=VN">Công cụ Việt Nam ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Mục lục trang">
+    <b>Nội dung chính</b>
+    <a href="#start">Giới hạn kích thước các hãng</a>
+    <a href="#how">Quy đổi thể tích &amp; Tối ưu hộp</a>
+    <a href="#screens">Giao diện máy tính &amp; điện thoại</a>
+    <a href="#details">Quy chuẩn &amp; Miễn trừ</a>
+    <a href="#more">Công cụ Việt Nam khác</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Việt Nam (VN) · Vận chuyển nội địa 2025–2026 · v001 · Beta</div>
+        <h1>Tính cân nặng quy đổi nội địa (VN)</h1>
+        <p>Khi gửi bưu kiện nhẹ nhưng đóng thùng carton to (như giày dép, thú bông, đồ gia dụng), các đơn vị vận chuyển sẽ áp dụng <strong>trọng lượng quy đổi thể tích</strong> (<code>Dài × Rộng × Cao ÷ 6000</code> hoặc <code>÷ 5000</code>, <code>÷ 4000</code>) và so sánh với cân nặng thực tế để lấy số lớn hơn. Công cụ giúp chủ shop kiểm tra ngay trọng lượng tính cước và cảnh báo ngưỡng hàng cồng kềnh trước khi gửi hàng.</p>
+        <a class="cta" href="https://peterkuo.github.io/vn-post-size/?lang=vi">Mở công cụ ngay ↗</a>
+        <a href="#screens">Xem ảnh giao diện ↓</a>
+        <small>Tích hợp định mức VNPost / EMS, Viettel Post &amp; GHTK · Gợi ý chiều cao hộp tối đa để tránh đội cước</small>
+      </div>
+      <div class="stage" aria-label="Bảng thông số quy đổi và giới hạn kích thước các đơn vị vận chuyển nội địa Việt Nam"><details><summary>Xem ví dụ · VNPost / EMS</summary><div><b>Hệ số quy đổi</b> · D×R×C ÷ 6000</div><div><b>Ngưỡng chuẩn &amp; Quá khổ</b> · Cạnh ≤ 150 cm · D+2(R+C) ≤ 300 cm · ≤ 30 kg</div></details><details><summary>Xem ví dụ · Viettel Post</summary><div><b>Hệ số quy đổi</b> · ÷6000 (bay) / ÷4000–5000</div><div><b>Ngưỡng chuẩn &amp; Quá khổ</b> · D+R+C ≥ 100 cm hoặc &gt;15 kg vào nhóm cồng kềnh</div></details><details><summary>Xem ví dụ · GHTK (Express)</summary><div><b>Hệ số quy đổi</b> · D×R×C ÷ 6000</div><div><b>Ngưỡng chuẩn &amp; Quá khổ</b> · ≤ 100 cm · ≤ 20 kg (vượt chuyển gói BBS ÷4000)</div></details>
+        <table class="tbl">
+          <thead><tr><th>Đơn vị vận chuyển</th><th>Hệ số quy đổi</th><th>Ngưỡng chuẩn &amp; Quá khổ</th></tr></thead>
+          <tbody>
+            <tr><td>VNPost / EMS</td><td>D×R×C ÷ 6000</td><td>Cạnh ≤ 150 cm · D+2(R+C) ≤ 300 cm · ≤ 30 kg</td></tr>
+            <tr><td>Viettel Post</td><td>÷6000 (bay) / ÷4000–5000</td><td>D+R+C ≥ 100 cm hoặc &gt;15 kg vào nhóm cồng kềnh</td></tr>
+            <tr><td>GHTK (Express)</td><td>D×R×C ÷ 6000</td><td>≤ 100 cm · ≤ 20 kg (vượt chuyển gói BBS ÷4000)</td></tr>
+            <tr><td>GHTK (Hàng nặng BBS)</td><td>D×R×C ÷ 4000</td><td>Cạnh tối đa 150 cm · Tối đa 50 kg</td></tr>
+          </tbody>
+        </table>
+        <output>Ví dụ: Thùng 40 × 30 × 25 cm nặng thực 2 kg → cân quy đổi (÷6000) là 5 kg (độn thêm 3 kg cước thể tích). Công cụ báo ngay chỉ cần ép chiều cao xuống ≤ 10 cm là vừa khớp cân thực tế!</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Ba tiện ích giúp chủ shop đóng gói tiết kiệm cước vận chuyển</h2>
+      <ol class="steps">
+        <li><strong>So sánh cân nặng thực tế và cân quy đổi theo 3 hệ số</strong><span>Chuyển nhanh giữa <code>÷6000 (Chuẩn / Hàng không)</code>, <code>÷5000 (Nhanh / Riêng)</code> và <code>÷4000 (Đường bộ / BBS)</code>. Hệ thống tính ngay trọng lượng tính cước cuối cùng và cho biết bạn đang bị tính thêm bao nhiêu kg do kích thước thùng.</span></li>
+        <li><strong>Kiểm tra ngưỡng hàng chuẩn hay cồng kềnh của từng hãng</strong><span>Chọn giữa <b>VNPost / EMS</b>, <b>Viettel Post</b> hoặc <b>GHTK</b> để đối chiếu thanh tỷ lệ chiều dài cạnh lớn nhất, tổng chu vi <code>Dài + 2(Rộng + Cao)</code> và trọng lượng tối đa của từng đơn vị.</span></li>
+        <li><strong>Gợi ý chiều cao hộp tối đa để không bị độn cước</strong><span>Biểu đồ khung dây SVG minh họa tỷ lệ hộp kèm mục <b>Chiều cao tối đa tránh cồng kềnh</b> (<code>Cao ≤ ... cm</code>), giúp nhân viên kho cắt bớt chiều cao thùng carton khi đóng hàng nhẹ.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Hướng dẫn nhập liệu &amp; Đối chiếu trên ứng dụng</h2>
+      <p>Chọn <b>Đơn vị vận chuyển</b> (VNPost / EMS, Viettel Post hoặc GHTK) và <b>Hệ số chia quy đổi</b> tương ứng gói cước. Tiếp theo nhập kích thước <b>Chiều dài</b>, <b>Chiều rộng</b>, <b>Chiều cao (cm)</b> cùng <b>Cân nặng thực tế (kg)</b>. Chạm vào ảnh bên dưới để phóng to xem khung mô phỏng SVG.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Giao diện máy tính Tính cân nặng quy đổi nội địa v001 Beta: chọn đơn vị vận chuyển, nhập kích thước 3 chiều và xem biểu đồ tỷ lệ giới hạn hãng"></button>
+          <figcaption>Máy tính · Kiểm tra đồng thời trọng lượng tính cước, ngưỡng cồng kềnh và chiều cao hộp tối ưu</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Giao diện điện thoại Tính cân nặng quy đổi nội địa v001 Beta: đo kích thước hộp và tính nhanh ngay tại bàn đóng gói"></button>
+          <figcaption>Điện thoại · Đo kích thước kiện hàng ngay tại kho trước khi lên đơn giao cho bưu tá</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Căn cứ quy chuẩn &amp; Tuyên bố miễn trừ</h2>
+      <p class="note"><strong>Quy chuẩn tham chiếu &amp; Giới hạn:</strong> Thông số dựa trên quy định công bố giai đoạn 2025–2026 của VNPost / EMS, Viettel Post và Giao Hàng Tiết Kiệm (GHTK). Thực tế thu cước phụ thuộc vào gói dịch vụ cụ thể, kết quả đo lại tại bưu cục, bước làm tròn trọng lượng (thường làm tròn 0,5 kg) và phụ phí vùng xa. Công cụ chạy hoàn toàn trên trình duyệt để tham khảo, không thay thế bảng giá chính thức của hãng vận chuyển; xem quy định chi tiết tại <a href="https://vnpost.vn/">Tổng công ty Bưu điện Việt Nam (VNPost) ↗</a>. Mã nguồn mở MIT, miễn phí.</p>
+      <a class="cta" href="https://peterkuo.github.io/vn-post-size/?lang=vi">Mở công cụ ngay ↗</a>
+      <a href="https://peterkuo.github.io/vn-post-size/offline.html" download>Tải bản dùng ngoại tuyến</a>
+    </section>
+
+    <section id="more">
+      <h2>Công cụ Việt Nam khác</h2>
+      <div class="more">
+        <a href="../vn-vat-invoice/">Thuế GTGT 8%·10% &amp; Hộ kinh doanh (VN)</a>
+        <a href="../vn-property-fee/">Thuế phí sang tên nhà đất (VN)</a>
+        <a href="../vn-gross-net/">Tính lương Gross ↔ Net (Việt Nam)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/vn-post-size/blob/2428e24f639323c5bb590f19d937475f3c2e81af/LICENSE">MIT</a> · <a href="https://vnpost.vn/vi/gioi-thieu/san-pham-dich-vu/chuyen-phat-trong-nuoc-dn/buu-kien">vnpost.vn</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/vn-post-size/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/vn-post-size/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Đóng</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

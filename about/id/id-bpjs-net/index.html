@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Kalkulator BPJS &amp; Gaji Bersih (Indonesia)｜TaiOne</title>
+  <meta name="description" content="Rinci potongan BPJS Kesehatan (batas Rp 12 juta) dan BPJS Ketenagakerjaan (JHT 2%/3,7%, JP 1%/2% batas 2025–2026 Rp 10.547.400, JKK tingkat risiko I–V, JKM 0,30%) untuk melihat gaji bersih sebelum PPh 21 dan total biaya perusahaan.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/id/id-bpjs-net/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/id/id-bpjs-net/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/id/id-bpjs-net/">
+  <meta property="og:title" content="Kalkulator BPJS &amp; Gaji Bersih (Indonesia)｜TaiOne">
+  <meta property="og:description" content="Hitung iuran karyawan dan pemberi kerja untuk BPJS Kesehatan, JHT, JP, JKK I–V, serta JKM dalam tampilan bulanan dan tahunan (×12).">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/id/id-bpjs-net/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalkulator BPJS &amp; Gaji Bersih (Indonesia)｜TaiOne">
+  <meta name="twitter:description" content="Cek potongan BPJS Kesehatan &amp; Ketenagakerjaan di slip gaji dan total beban SDM perusahaan sesuai batas upah 2025–2026.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/id/id-bpjs-net/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator BPJS & Gaji Bersih (Indonesia)","url":"https://peterkuo.github.io/id-bpjs-net/","applicationCategory":"FinanceApplication","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Kalkulator iuran BPJS Kesehatan dan BPJS Ketenagakerjaan (JHT, JP, JKK, JKM) karyawan vs. perusahaan sesuai Perpres 64/2020 dan PP 44–46/2015.","image":"https://peterkuo.github.io/webApps/about/cards/id-bpjs-net.svg"}</script>
+  <meta name="editorial-guide" content="id-bpjs-net">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#a82424;--pale:#fdf2f2;--line:#e7caca;--muted:#6b4b4b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3b2727;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f7dede;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#453030}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#200707d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #ccb6b6;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="id-bpjs-net"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-bpjs-net/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-bpjs-net/"><link rel="alternate" hreflang="id" href="https://peterkuo.github.io/webApps/about/id/id-bpjs-net/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-bpjs-net/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-bpjs-net/">繁體中文</a><span lang="id" aria-current="page">Bahasa Indonesia</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=id"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=id&amp;tag=regional&amp;region=ID">Alat Indonesia ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Daftar isi halaman">
+    <b>Isi Halaman</b>
+    <a href="#start">Ringkasan</a>
+    <a href="#how">Cara Kerja</a>
+    <a href="#screens">Pratinjau Layar</a>
+    <a href="#details">Dasar Hukum</a>
+    <a href="#more">Alat Lainnya</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Indonesia · Perpres 64/2020 &amp; PP 44–46/2015 · v002 · Beta</div>
+        <h1>Kalkulator BPJS &amp; Gaji Bersih (Indonesia)</h1>
+        <p>Saat negosiasi gaji atau memeriksa slip bulanan, karyawan dan HR sering perlu memisahkan mana iuran yang kena batas upah maksimal dan mana yang dihitung penuh. Alat ini memecah seluruh potongan <strong>BPJS Kesehatan</strong> (batas upah <strong>Rp 12.000.000</strong>) dan <strong>BPJS Ketenagakerjaan</strong> (JHT, JP dengan batas <strong>Rp 10.547.400</strong>, JKK tingkat I–V, serta JKM) sehingga gaji bersih sebelum PPh 21 dan total biaya perusahaan langsung terlihat.</p>
+        <a class="cta" href="https://peterkuo.github.io/id-bpjs-net/?lang=id">Buka Kalkulator ↗</a>
+        <a href="#screens">Lihat pratinjau ↓</a>
+        <small>Tampilan Bulanan &amp; Tahunan (×12) · Pilihan tingkat risiko JKK I–V · Pengaturan usia ≥58 tahun bebas JP &amp; tambahan keluarga</small>
+      </div>
+      <div class="stage" aria-label="Ringkasan tarif dan batas upah BPJS Indonesia 2025–2026"><details><summary>Lihat contoh · BPJS Kesehatan</summary><div><b>Karyawan / Perusahaan</b> · 1% / 4%</div><div><b>Batas Upah / Bulan</b> · Rp 12.000.000</div></details><details><summary>Lihat contoh · JHT (Hari Tua)</summary><div><b>Karyawan / Perusahaan</b> · 2,0% / 3,7%</div><div><b>Batas Upah / Bulan</b> · Tanpa batas</div></details><details><summary>Lihat contoh · JP (Jaminan Pensiun)</summary><div><b>Karyawan / Perusahaan</b> · 1,0% / 2,0%</div><div><b>Batas Upah / Bulan</b> · Rp 10.547.400 (2025–26)</div></details>
+        <table class="tbl">
+          <thead><tr><th>Program BPJS</th><th>Karyawan / Perusahaan</th><th>Batas Upah / Bulan</th></tr></thead>
+          <tbody>
+            <tr><td>BPJS Kesehatan</td><td>1% / 4%</td><td>Rp 12.000.000</td></tr>
+            <tr><td>JHT (Hari Tua)</td><td>2,0% / 3,7%</td><td>Tanpa batas</td></tr>
+            <tr><td>JP (Jaminan Pensiun)</td><td>1,0% / 2,0%</td><td>Rp 10.547.400 (2025–26)</td></tr>
+            <tr><td>JKK (Kecelakaan Kerja I–V)</td><td>0% / 0,24%–1,74%</td><td>Tanpa batas</td></tr>
+            <tr><td>JKM (Jaminan Kematian)</td><td>0% / 0,30%</td><td>Tanpa batas</td></tr>
+          </tbody>
+        </table>
+        <output>Contoh gaji bruto Rp 15.000.000 (JKK Tingkat I 0,24%): Kesehatan &amp; JP otomatis mentok di batas atas, total potongan karyawan sekitar Rp 525.474 sebelum PPh 21.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Tiga hal penting dalam rincian BPJS karyawan dan perusahaan</h2>
+      <ol class="steps">
+        <li><strong>Pemisahan otomatis program berbatas upah dan tanpa batas</strong><span>Iuran BPJS Kesehatan dibatasi pada upah <code>Rp 12.000.000</code> (plus opsi <code>+1%</code> per tanggungan tambahan di menu <code>?</code>), sedangkan JP memakai batas 2025–2026 sebesar <code>Rp 10.547.400</code> (dapat diganti ke batas 2024 <code>Rp 10.042.300</code> atau bebas JP untuk usia ≥58 tahun). Sementara JHT, JKK, dan JKM dihitung penuh dari gaji bruto.</span></li>
+        <li><strong>Lima tingkat risiko JKK dan JKP tanpa potongan tambahan</strong><span>Sesuaikan kelas risiko industri JKK dari Tingkat I (<code>0,24%</code> untuk kantor) hingga Tingkat V (<code>1,74%</code> untuk sektor berisiko tinggi), seluruhnya ditanggung perusahaan. Program JKP didanai lewat rekomposisi JKK/JKM dan subsidi pemerintah sehingga tidak menambah potongan tunai di slip gaji.</span></li>
+        <li><strong>Ubah tampilan Bulanan vs. Tahunan (×12) dan salin ringkasan</strong><span>Bandingkan langsung proporsi gaji bersih karyawan, potongan BPJS karyawan, dan kontribusi perusahaan lewat grafik batang SVG proporsional, lalu salin ringkasan angka dalam satu ketukan untuk kebutuhan HR atau perencanaan anggaran.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Pratinjau antarmuka Bahasa Indonesia &amp; Inggris</h2>
+      <p>Semua hitungan berjalan di browser perangkat Anda (<code>localStorage</code>) tanpa mengirim data gaji ke server luar. Klik tangkapan layar di bawah untuk memperbesar.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Tampilan desktop Kalkulator BPJS &amp; Gaji Bersih v002 Beta: input gaji bruto, pilihan JKK I–V, rincian Kesehatan/JHT/JP/JKK/JKM karyawan dan perusahaan"></button>
+          <figcaption>Desktop · Rincian lengkap potongan karyawan, iuran perusahaan, dan grafik proporsi gaji bersih</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Tampilan ponsel Kalkulator BPJS &amp; Gaji Bersih v002 Beta dengan ringkasan gaji bersih sebelum PPh 21"></button>
+          <figcaption>Ponsel · Cek cepat gaji bersih sebelum PPh 21 dan status batas atas saat membaca penawaran kerja</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Dasar Hukum &amp; Penafian</h2>
+      <p class="note"><strong>Penafian &amp; Dasar Regulasi:</strong> Kalkulator ini dibuat <strong>hanya untuk referensi estimasi lokal dan bukan merupakan nasihat hukum, pajak, atau keuangan resmi</strong>. Hasil gaji bersih merupakan estimasi <strong>sebelum pemotongan PPh 21</strong>; tarif dan batas upah mengacu pada Perpres No. 64/2020 (BPJS Kesehatan), PP No. 46/2015 (JHT), PP No. 45/2015 (batas upah JP), PP No. 44/2015 (JKK/JKM), dan PP No. 37/2021 (JKP) periode 2025–2026. Konfirmasikan UMP/UMK daerah dan potongan PPh 21 TER bersama HR atau rujuk situs resmi <a href="https://www.bpjsketenagakerjaan.go.id/" target="_blank" rel="noopener noreferrer">BPJS Ketenagakerjaan ↗</a> dan <a href="https://www.bpjs-kesehatan.go.id/" target="_blank" rel="noopener noreferrer">BPJS Kesehatan ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/id-bpjs-net/?lang=id">Buka Kalkulator BPJS &amp; Gaji Bersih ↗</a>
+      <a href="https://peterkuo.github.io/id-bpjs-net/offline.html" download>Unduh versi offline</a>
+    </section>
+
+    <section id="more">
+      <h2>Alat Indonesia Lainnya</h2>
+      <div class="more">
+        <a href="../id-pph21-ter/">Kalkulator PPh 21 TER (Indonesia)</a>
+        <a href="../id-thr-calc/">Kalkulator THR &amp; Pajak TER (Indonesia)</a>
+        <a href="../id-lembur-calc/">Kalkulator Lembur (1⁄173)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/id-bpjs-net/blob/61e0907c6951fd0bf6771646a6c553c09b195cf2/LICENSE">MIT</a> · <a href="https://www.bpjsketenagakerjaan.go.id/artikel/18913/artikel-berapa-besaran-iuran-jht%2C-jkk%2C-jkm%2C-jp-dan-jkp">bpjsketenagakerjaan.go.id</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/id-bpjs-net/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Tutup</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

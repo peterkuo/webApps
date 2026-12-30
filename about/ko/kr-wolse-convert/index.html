@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>전월세 전환율·대출 비교 계산기 (KR)｜TaiOne</title>
+  <meta name="description" content="주택임대차보호법 시행령 제9조 법정 전월세전환율 상한(min(10%, 한국은행 기준금리 + 2.0%p))을 반영한 전세↔월세 양방향 계산기입니다. 집주인 월세 요구액의 법정 상한 초과 여부를 검산하고 전세대출 이자와 월세 부담을 손익분기 금리로 비교합니다.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ko/kr-wolse-convert/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/kr-wolse-convert/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ko/kr-wolse-convert/">
+  <meta property="og:title" content="전월세 전환율·대출 비교 계산기 (KR)｜TaiOne">
+  <meta property="og:description" content="전세를 반전세·월세로 바꿀 때 법정 전환율 상한(기준금리 + 2.0%p)과 전세대출 이자 대비 유불리를 한 번에 비교하세요.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ko/kr-wolse-convert/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="전월세 전환율·대출 비교 계산기 (KR)｜TaiOne">
+  <meta name="twitter:description" content="전세→월세·월세→전세 양방향 환산, 법정 전환율 상한 초과 검산, 전세대출 이자 vs 월세 손익분기 비교.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ko/kr-wolse-convert/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"전월세 전환율·대출 비교 계산기 (KR)","url":"https://peterkuo.github.io/kr-wolse-convert/","applicationCategory":"FinanceApplication","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"주택임대차보호법 시행령 제9조 법정 전월세전환율 상한에 따라 전세·월세를 양방향 환산하고 전세대출 이자와 월세 주거비용을 비교하는 오프라인 웹 앱입니다.","image":"https://peterkuo.github.io/webApps/about/cards/kr-wolse-convert.svg"}</script>
+  <meta name="editorial-guide" content="kr-wolse-convert">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="kr-wolse-convert"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-wolse-convert/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-wolse-convert/"><link rel="alternate" hreflang="ko" href="https://peterkuo.github.io/webApps/about/ko/kr-wolse-convert/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-wolse-convert/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-wolse-convert/">繁體中文</a><span lang="ko" aria-current="page">한국어</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko&amp;tag=regional&amp;region=KR">대한민국 도구 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="목차">
+    <b>이 페이지 목차</b>
+    <a href="#start">법정 전환율과 계산 예시</a>
+    <a href="#how">핵심 기능 3가지</a>
+    <a href="#screens">화면 미리보기</a>
+    <a href="#details">법적 근거 및 면책</a>
+    <a href="#more">다른 대한민국 도구</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">대한민국 KR · 주택임대차보호법 시행령 제9조 · v002</div>
+        <h1>전월세 전환율·대출 비교 계산기 (KR)</h1>
+        <p>전세 보증금의 전부 또는 일부를 월세로 전환할 때 적용되는 법정 전월세전환율 상한은 <strong>‘연 10%’와 ‘한국은행 기준금리 + 연 2.0%p’ 중 낮은 비율</strong>입니다. 이 계산기는 전세↔월세 양방향 환산뿐 아니라 임대인 제시 월세가 법정 상한을 초과했는지 검산하고, <strong>전세대출 이자와 월세 중 어느 쪽이 유리한지</strong>까지 바로 비교해 줍니다.</p>
+        <a class="cta" href="https://peterkuo.github.io/kr-wolse-convert/?lang=ko">계산기 열기 ↗</a>
+        <a href="#screens">화면 미리보기 ↓</a>
+        <small>기준금리 + 2.0%p 상한 자동 산출 · 월세 초과 검산 · 손익분기 대출금리 계산</small>
+      </div>
+      <div class="stage" aria-label="전월세 전환율 법정 상한 및 대출 비교 산출 예시"><details><summary>예시 보기 · 한국은행 기준금리</summary><div><b>설정값</b> · 연 3.25% (조정 가능)</div><div><b>계산 결과</b> · 법정 전환율 상한 연 5.25%</div></details><details><summary>예시 보기 · 전세 3억 → 보증금 5천만</summary><div><b>설정값</b> · 차액 2억 5천만 × 5.25% ÷ 12</div><div><b>계산 결과</b> · 전환 적정 월세 약 109.38만 원</div></details><details><summary>예시 보기 · 월세→전세 역산 및 검산</summary><div><b>설정값</b> · 비교 전세금 입력</div><div><b>계산 결과</b> · 실제 전환율 및 월 초과액 즉시 표시</div></details>
+        <table class="tbl">
+          <thead><tr><th>항목 / 시뮬레이션</th><th>설정값</th><th>계산 결과</th></tr></thead>
+          <tbody>
+            <tr><td>한국은행 기준금리</td><td>연 3.25% (조정 가능)</td><td>법정 전환율 상한 연 5.25%</td></tr>
+            <tr><td>전세 3억 → 보증금 5천만</td><td>차액 2억 5천만 × 5.25% ÷ 12</td><td>전환 적정 월세 약 109.38만 원</td></tr>
+            <tr><td>월세→전세 역산 및 검산</td><td>비교 전세금 입력</td><td>실제 전환율 및 월 초과액 즉시 표시</td></tr>
+            <tr><td>전세대출·기회비용 금리</td><td>연 3.80% 가정</td><td>전세 유지 시 월·연 절감액 및 손익분기 금리 산출</td></tr>
+          </tbody>
+        </table>
+        <output>산식: 월세 = (보증금 차액 × 전환율) ÷ 12 · 환산 전세금 = 월세 보증금 + (월세 × 12 ÷ 전환율). ‘법정 상한 적용’ 버튼을 누르면 기준금리 기반 상한이 즉시 입력됩니다.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>전월세 전환과 대출 비교를 끝내는 3가지 기능</h2>
+      <ol class="steps">
+        <li><strong>전세 → 월세: 적정 월세와 상한 초과 알림</strong><span>기존 전세 보증금과 바꿀 월세 보증금을 입력하면 전환율에 따른 월 차임을 즉시 계산하며, 법정 상한을 넘는 전환율을 입력하면 초과 금액을 바로 경고합니다.</span></li>
+        <li><strong>월세 → 전세: 환산 전세금 및 실제 전환율 검산</strong><span>월세 모드로 전환해 보증금·월세와 비교 전세금을 입력하면 실제 적용된 전환율(%)을 역산해 법정 상한 이내인지 한눈에 가려냅니다.</span></li>
+        <li><strong>전세대출 이자 vs 월세 비교 및 손익분기점</strong><span>보증금 차액에 전세대출 금리(또는 예금 기회비용 금리)를 적용한 월 이자와 월세를 나란히 비교해 어느 구조가 월간·연간 얼마를 아끼는지 보여 줍니다.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>데스크톱 및 모바일 화면 미리보기</h2>
+      <p>금액은 만원 단위로 입력하며, 서울 3억 전세 예시 버튼과 결과 요약 복사·URL 해시 공유를 지원합니다. 이미지를 클릭하면 크게 확대됩니다.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="전월세 전환율·대출 비교 계산기 데스크톱 화면: 전세·월세 보증금, 한국은행 기준금리, 전환율 및 전세대출 이자 대비 월세 비교 바"></button>
+          <figcaption>데스크톱 · 적정 월세 산출, 법정 상한 이내 여부, 전세대출 이자 vs 월세 비교를 한 화면에 표시</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="전월세 전환율·대출 비교 계산기 모바일 화면: 임대차 갱신 협상 중 보증금과 월세를 조정해 비교"></button>
+          <figcaption>모바일 · 계약 갱신이나 반전세 조건 협의 시 그 자리에서 유리한 주거비 구조 확인</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>법적 근거 및 면책 고지</h2>
+      <p class="note"><strong>안내 및 면책 고지:</strong> 이 도구는 대한민국 「주택임대차보호법 시행령」 제9조(법정 전월세전환율 상한 = min(연 10%, 한국은행 기준금리 + 연 2.0%p))에 따른 본 기기 내 참고용 시뮬레이션입니다. 모든 입력값은 기기 내부에만 남으며 서버로 전송되지 않습니다. 신규 계약 여부에 따른 적용 범위나 최신 기준금리는 <a href="https://www.law.go.kr/">국가법령정보센터 ↗</a>와 <a href="https://www.bok.or.kr/">한국은행 ↗</a> 공시를 확인하시기 바랍니다. 대출 한도·중도상환수수료·월세 세액공제는 포함하지 않으며 공식 법률·세무 자문이 아닙니다.</p>
+      <a class="cta" href="https://peterkuo.github.io/kr-wolse-convert/?lang=ko">계산기 열기 ↗</a>
+      <a href="https://peterkuo.github.io/kr-wolse-convert/offline.html" download>오프라인 HTML 저장</a>
+    </section>
+
+    <section id="more">
+      <h2>함께 쓰면 좋은 대한민국 도구</h2>
+      <div class="more">
+        <a href="../kr-jeonse-guard/">전월세 깡통전세 안전점검 (KR)</a>
+        <a href="../kr-brokerage-fee/">부동산 중개보수(복비) 상한 계산기</a>
+        <a href="../kr-salary-net/">한국 연봉 실수령액·4대보험 계산기</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/kr-wolse-convert/blob/82d8706f49c7b17dc5d21d2e3f56fd1a5010ee1b/LICENSE">MIT</a> · <a href="https://housinginfo.seoul.go.kr/hmpg/rent/rent/rentDetail.do">housinginfo.seoul.go.kr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/kr-wolse-convert/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/kr-wolse-convert/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">닫기</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

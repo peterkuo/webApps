@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="hi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>भारत PPF बनाम NPS कर कैलकुलेटर｜TaiOne</title>
+  <meta name="description" content="भारत में रिटायरमेंट के लिए PPF (7.1% EEE) और NPS टियर-I (धारा 80CCD(1B) व 80CCD(2) 14% नियोक्ता योगदान) की कर बचत व कॉर्पस तुलना करें।">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/hi/in-nps-ppf/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/in-nps-ppf/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/hi/in-nps-ppf/">
+  <meta property="og:title" content="भारत PPF बनाम NPS कर कैलकुलेटर｜TaiOne">
+  <meta property="og:description" content="नई व पुरानी कर व्यवस्था में PPF बनाम NPS की टैक्स बचत, 60% कर-मुक्त निकासी व 40% एन्युटी मासिक पेंशन की सीधी तुलना करें।">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/hi/in-nps-ppf/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="भारत PPF बनाम NPS कर कैलकुलेटर｜TaiOne">
+  <meta name="twitter:description" content="नई व पुरानी कर व्यवस्था में PPF बनाम NPS की टैक्स बचत, 60% कर-मुक्त निकासी व 40% एन्युटी मासिक पेंशन की सीधी तुलना करें।">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/hi/in-nps-ppf/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"भारत PPF बनाम NPS कर कैलकुलेटर","url":"https://peterkuo.github.io/in-nps-ppf/","applicationCategory":"FinanceApplication","inLanguage":"hi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"भारत में रिटायरमेंट के लिए PPF (7.1% EEE) और NPS टियर-I (धारा 80CCD(1B) व 80CCD(2) 14% नियोक्ता योगदान) की कर बचत व कॉर्पस तुलना करें।","image":"https://peterkuo.github.io/webApps/about/cards/in-nps-ppf.svg"}</script>
+  <meta name="editorial-guide" content="in-nps-ppf">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#194b63;--pale:#eff5f8;--line:#c8dae2;--muted:#4b5f69;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="in-nps-ppf"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/in-nps-ppf/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/in-nps-ppf/"><link rel="alternate" hreflang="hi" href="https://peterkuo.github.io/webApps/about/hi/in-nps-ppf/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/in-nps-ppf/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/in-nps-ppf/">繁體中文</a><span lang="hi" aria-current="page">हिन्दी</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=hi"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=hi&amp;tag=regional&amp;region=IN">भारत के क्षेत्रीय टूल ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="पृष्ठ अनुभाग">
+    <b>इस पृष्ठ पर</b>
+    <a href="#start">परिचय</a>
+    <a href="#how">उपयोग विधि</a>
+    <a href="#screens">स्क्रीनशॉट</a>
+    <a href="#details">नियम व सीमाएँ</a>
+    <a href="#more">अन्य भारतीय टूल</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">भारत (IN) · v002 · Beta</div>
+        <h1>भारत PPF बनाम NPS कर कैलकुलेटर</h1>
+        <p>भारत में रिटायरमेंट की बचत के लिए PPF चुनें या NPS? नई और पुरानी दोनों कर व्यवस्थाओं में शुरुआती टैक्स छूट, 15 से 30 वर्षों में चक्रवृद्धि वृद्धि और निकासी के नियमों की सीधी तुलना करें।</p>
+        <a class="cta" href="https://peterkuo.github.io/in-nps-ppf/?lang=hi">कैलकुलेटर खोलें ↗</a>
+        <a href="#screens">स्क्रीनशॉट देखें ↓</a>
+        <small>FY 2025–26 (AY 2026–27) · SVG ग्रोथ ग्राफ़ · ऑफ़लाइन कार्यशील</small>
+      </div>
+      <div class="stage" aria-label="PPF बनाम NPS कर और निकासी नियम (FY 2025-26)"><details><summary>उदाहरण देखें · नई व्यवस्था में कर छूट</summary><div><b>PPF (लोक भविष्य निधि)</b> · ₹0 (80C छूट नहीं)</div><div><b>NPS टियर-I (राष्ट्रीय पेंशन प्रणाली)</b> · नियोक्ता 80CCD(2): Basic+DA का 14% तक</div></details><details><summary>उदाहरण देखें · पुरानी व्यवस्था में कर छूट</summary><div><b>PPF (लोक भविष्य निधि)</b> · धारा 80C: ₹1.5 लाख/वर्ष तक</div><div><b>NPS टियर-I (राष्ट्रीय पेंशन प्रणाली)</b> · 80C + 80CCD(1B) ₹50k + 10% 80CCD(2)</div></details><details><summary>उदाहरण देखें · प्रतिफल व लॉक-इन</summary><div><b>PPF (लोक भविष्य निधि)</b> · 7.1% प्रति वर्ष · 15 वर्ष (EEE)</div><div><b>NPS टियर-I (राष्ट्रीय पेंशन प्रणाली)</b> · बाज़ार-आधारित · 60 वर्ष आयु तक</div></details>
+        <table class="tbl">
+          <thead><tr><th>तुलना बिंदु</th><th>PPF (लोक भविष्य निधि)</th><th>NPS टियर-I (राष्ट्रीय पेंशन प्रणाली)</th></tr></thead>
+          <tbody>
+            <tr><td>नई व्यवस्था में कर छूट</td><td>₹0 (80C छूट नहीं)</td><td>नियोक्ता 80CCD(2): Basic+DA का 14% तक</td></tr>
+            <tr><td>पुरानी व्यवस्था में कर छूट</td><td>धारा 80C: ₹1.5 लाख/वर्ष तक</td><td>80C + 80CCD(1B) ₹50k + 10% 80CCD(2)</td></tr>
+            <tr><td>प्रतिफल व लॉक-इन</td><td>7.1% प्रति वर्ष · 15 वर्ष (EEE)</td><td>बाज़ार-आधारित · 60 वर्ष आयु तक</td></tr>
+            <tr><td>परिपक्वता निकासी नियम</td><td>100% कर-मुक्त एकमुश्त</td><td>60% कर-मुक्त (धारा 10(12A)) + 40% एन्युटी</td></tr>
+          </tbody>
+        </table>
+        <output>सहायता (?) में मौजूदा 80C उपयोग (EPF/ELSS), एन्युटी यील्ड दर और 4% स्वास्थ्य व शिक्षा सेस समायोजित करें।</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>तीन चरणों में PPF और NPS का अंतर समझें</h2>
+      <ol class="steps">
+        <li><strong>आयकर व्यवस्था और योगदान चुनें</strong><span>नई बनाम पुरानी कर व्यवस्था, वार्षिक निवेश, नियोक्ता 80CCD(2) प्रतिशत और अपेक्षित NPS रिटर्न चुनकर शुरुआती टैक्स बचत देखें।</span></li>
+        <li><strong>15–30 वर्ष की वृद्धि ट्रैक करें</strong><span>शुद्ध SVG प्रक्षेपवक्र ग्राफ़ पर 15, 20, 25 या 30 वर्ष चुनकर हर साल का संचित फंड और संचयी कर बचत स्क्रब करें।</span></li>
+        <li><strong>परिपक्वता व मासिक पेंशन देखें</strong><span>NPS के 60% कर-मुक्त एकमुश्त हिस्से और 40% अनिवार्य एन्युटी से मिलने वाली अनुमानित मासिक पेंशन की PPF से तुलना करें।</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>डेस्कटॉप और मोबाइल दृश्य</h2>
+      <p>कर व्यवस्था स्विच करते ही बदलता टैक्स लाभ, कॉर्पस ग्राफ़ और पेंशन विभाजन — तस्वीर बड़ा करने के लिए क्लिक करें।</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="भारत PPF बनाम NPS कर कैलकुलेटर का डेस्कटॉप स्क्रीनशॉट, जिसमें 15 से 30 वर्ष का ग्रोथ चार्ट दिख रहा है"></button>
+          <figcaption>डेस्कटॉप दृश्य — PPF बनाम NPS कर बचत व कॉर्पस तुलना</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="भारत PPF बनाम NPS कर कैलकुलेटर का मोबाइल दृश्य"></button>
+          <figcaption>मोबाइल दृश्य — एग्ज़िट स्प्लिट व मासिक पेंशन सारांश</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>कानूनी आधार और अस्वीकरण</h2>
+      <p class="note"><strong>अस्वीकरण:</strong> यह टूल केवल भारत (IN) की FY 2025–2026 (AY 2026–27) दरों के स्थानीय अनुमान के लिए है — यह आधिकारिक कानूनी, कर या निवेश सलाह नहीं है। यह PPF (7.1% EEE, ₹1.5 लाख सीमा) व NPS धारा 80CCD(1B), 80CCD(2) (नई व्यवस्था में 14%) तथा धारा 10(12A) नियमों को मॉडल करता है। निवेश निर्णय से पहले <a href="https://www.npscra.nsdl.co.in/">NSDL CRA / NPS पोर्टल ↗</a> या CA से परामर्श लें।</p>
+      <a class="cta" href="https://peterkuo.github.io/in-nps-ppf/?lang=hi">कैलकुलेटर खोलें ↗</a>
+      <a href="https://peterkuo.github.io/in-nps-ppf/offline.html" download>ऑफ़लाइन HTML डाउनलोड करें</a>
+    </section>
+
+    <section id="more">
+      <h2>अन्य भारतीय टूल देखें</h2>
+      <div class="more">
+        <a href="../in-gratuity-epf/">भारत ग्रेच्युटी और EPF कैलकुलेटर</a>
+        <a href="../in-tax-regime/">भारत आयकर: नई बनाम पुरानी व्यवस्था</a>
+        <a href="../in-capital-gains/">भारत पूंजीगत लाभ कर कैलकुलेटर</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/in-nps-ppf/blob/1815567b6660954dc8c2e7d8cdf827b1bb9859f4/LICENSE">MIT</a> · <a href="https://npstrust.org.in/sites/default/files/inline-images/05-All-Citz-Mdl-Faq.pdf">npstrust.org.in</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/in-nps-ppf/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/in-nps-ppf/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">बंद करें</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

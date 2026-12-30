@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Kalkulator Pesangon &amp; UPMK Indonesia｜TaiOne</title>
+  <meta name="description" content="Hitung Uang Pesangon (UP 1–9 bulan), Uang Penghargaan Masa Kerja (UPMK 0–10 bulan), Uang Penggantian Hak (UPH cuti 1/21 atau 1/25), pengali alasan PHK PP 35/2021 (0,5× s.d. 2×), serta PPh 21 Final pesangon PP 68/2009 bagi karyawan PKWTT.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/id/id-pesangon/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/id/id-pesangon/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/id/id-pesangon/">
+  <meta property="og:title" content="Kalkulator Pesangon &amp; UPMK Indonesia｜TaiOne">
+  <meta property="og:description" content="Rincian UP, UPMK, UPH, pengali alasan PHK PP 35/2021, dan tabel progresif PPh 21 Final PP 68/2009 dalam satu kalkulator offline.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/id/id-pesangon/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalkulator Pesangon &amp; UPMK Indonesia｜TaiOne">
+  <meta name="twitter:description" content="Simulasi kompensasi PHK dan pensiun karyawan PKWTT sesuai PP 35/2021 beserta potongan PPh 21 Final PP 68/2009.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/id/id-pesangon/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Pesangon & UPMK Indonesia","url":"https://peterkuo.github.io/id-pesangon/","applicationCategory":"FinanceApplication","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Kalkulator Uang Pesangon (UP), UPMK, UPH, pengali alasan PHK PP 35/2021, dan PPh 21 Final PP 68/2009 untuk pekerja tetap PKWTT di Indonesia.","image":"https://peterkuo.github.io/webApps/about/cards/id-pesangon.svg"}</script>
+  <meta name="editorial-guide" content="id-pesangon">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#a82424;--pale:#fdf2f2;--line:#e7caca;--muted:#6b4b4b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3b2727;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f7dede;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#453030}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#200707d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #ccb6b6;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="id-pesangon"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-pesangon/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-pesangon/"><link rel="alternate" hreflang="id" href="https://peterkuo.github.io/webApps/about/id/id-pesangon/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-pesangon/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-pesangon/">繁體中文</a><span lang="id" aria-current="page">Bahasa Indonesia</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=id"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=id&amp;tag=regional&amp;region=ID">Alat Indonesia ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Daftar isi halaman">
+    <b>Isi Halaman</b>
+    <a href="#start">Ringkasan</a>
+    <a href="#how">Cara Kerja</a>
+    <a href="#screens">Pratinjau Layar</a>
+    <a href="#details">Dasar Hukum</a>
+    <a href="#more">Alat Lainnya</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Indonesia · PP 35/2021 &amp; PP 68/2009 · v002 · Beta</div>
+        <h1>Kalkulator Pesangon &amp; UPMK Indonesia</h1>
+        <p>Dalam pemutusan hubungan kerja (PHK) atau masa pensiun karyawan tetap (PKWTT), paket kompensasi terdiri dari tiga komponen utama: <strong>Uang Pesangon (UP)</strong> 1–9 bulan, <strong>Uang Penghargaan Masa Kerja (UPMK)</strong> 0–10 bulan, dan <strong>Uang Penggantian Hak (UPH)</strong>. Besaran UP dikalikan koefisien alasan PHK sesuai <strong>PP 35/2021</strong>, lalu total pesangon dikenai tarif progresif khusus <strong>PPh 21 Final PP 68/2009</strong> yang bebas pajak untuk Rp 50 juta pertama.</p>
+        <a class="cta" href="https://peterkuo.github.io/id-pesangon/?lang=id">Buka Kalkulator ↗</a>
+        <a href="#screens">Lihat pratinjau ↓</a>
+        <small>Hitung otomatis UP &amp; UPMK dari masa kerja · 5 pilihan pengali alasan PHK · Rincian lapisan pajak Final PPh 21</small>
+      </div>
+      <div class="stage" aria-label="Ringkasan pengali alasan PHK PP 35/2021 dan lapisan pajak Final PPh 21 PP 68/2009"><details><summary>Lihat contoh · Rugi / Pailit / Pelanggaran SP3</summary><div><b>Pengali / Tarif</b> · UP  0,5×</div><div><b>Acuan Aturan</b> · PP 35/2021</div></details><details><summary>Lihat contoh · Force Majeure (tetap buka) / Efisiensi</summary><div><b>Pengali / Tarif</b> · UP  0,75×  /  1×</div><div><b>Acuan Aturan</b> · PP 35/2021</div></details><details><summary>Lihat contoh · Pensiun / Sakit Berkepanjangan &amp; Wafat</summary><div><b>Pengali / Tarif</b> · UP  1,75×  /  2×</div><div><b>Acuan Aturan</b> · PP 35/2021</div></details>
+        <table class="tbl">
+          <thead><tr><th>Alasan PHK / Lapisan Pajak</th><th>Pengali / Tarif</th><th>Acuan Aturan</th></tr></thead>
+          <tbody>
+            <tr><td>Rugi / Pailit / Pelanggaran SP3</td><td>UP <code>0,5×</code></td><td>PP 35/2021</td></tr>
+            <tr><td>Force Majeure (tetap buka) / Efisiensi</td><td>UP <code>0,75×</code> / <code>1×</code></td><td>PP 35/2021</td></tr>
+            <tr><td>Pensiun / Sakit Berkepanjangan &amp; Wafat</td><td>UP <code>1,75×</code> / <code>2×</code></td><td>PP 35/2021</td></tr>
+            <tr><td>PPh 21 Final Pesangon (dibayar ≤2 thn)</td><td><code>0% · 5% · 15% · 25%</code></td><td>PP 68/2009</td></tr>
+          </tbody>
+        </table>
+        <output>Lapisan PPh 21 Final (PP 68/2009): s.d. Rp 50 juta (0%), Rp 50–100 juta (5%), Rp 100–500 juta (15%), dan di atas Rp 500 juta (25%) tanpa pengurang PTKP.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Tiga langkah menghitung kompensasi PHK dan nilai bersih yang diterima</h2>
+      <ol class="steps">
+        <li><strong>Pemetaan otomatis tabel masa kerja UP (1–9 bln) dan UPMK (0–10 bln)</strong><span>Masukkan tahun dan sisa bulan masa kerja untuk langsung melihat hak dasar UP dan UPMK sesuai PP 35/2021 Pasal 40—termasuk ambang mulai 3 tahun untuk UPMK 2 bulan hingga 24 tahun ke atas untuk 10 bulan penuh.</span></li>
+        <li><strong>Lima tombol pengali alasan PHK dan prorata cuti tahunan UPH</strong><span>Pilih langsung pengali <code>0,5×</code>, <code>0,75×</code>, <code>1×</code>, <code>1,75×</code>, atau <code>2×</code>. Sisa cuti tahunan yang belum gugur otomatis dihitung dengan pembagi <code>1/21</code> (5 hari kerja) atau <code>1/25</code> (6 hari kerja, dapat diubah di menu <code>?</code>), ditambah hak UPH lainnya seperti ongkos pulang.</span></li>
+        <li><strong>Rincian bertahap PPh 21 Final sesuai PP 68/2009</strong><span>Pembayaran pesangon sekaligus dalam 2 tahun kalender dikenai pajak final tersendiri. Grafik susun dan tabel empat lapisan menampilkan pajak tiap rentang nominal sehingga nilai bersih akhir langsung jelas.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Pratinjau antarmuka Bahasa Indonesia &amp; Inggris</h2>
+      <p>Seluruh input gaji dan masa kerja diproses 100% di browser tanpa koneksi server eksternal. Klik gambar di bawah untuk memperbesar tampilan.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Tampilan desktop Kalkulator Pesangon &amp; UPMK v002 Beta: input upah, masa kerja, tombol alasan PHK, komponen UP/UPMK/UPH, dan tabel PPh 21 Final"></button>
+          <figcaption>Desktop · Rincian komponen UP, UPMK, UPH, dan potongan 4 lapisan PPh 21 Final dalam satu tampilan</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Tampilan ponsel Kalkulator Pesangon &amp; UPMK v002 Beta dengan nilai bersih terima dan total pajak final"></button>
+          <figcaption>Ponsel · Simulasi cepat nilai bersih paket PHK atau pensiun saat diskusi HR maupun serikat pekerja</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Dasar Hukum &amp; Penafian</h2>
+      <p class="note"><strong>Penafian &amp; Dasar Regulasi:</strong> Kalkulator ini disediakan <strong>hanya untuk referensi estimasi lokal dan bukan merupakan nasihat hukum, ketenagakerjaan, pajak, maupun HR resmi</strong>. Perhitungan berlaku untuk skema karyawan tetap (PKWTT) berdasarkan PP No. 35 Tahun 2021 (Pasal 40–57) dan PP No. 68 Tahun 2009 periode 2025–2026; uang kompensasi PKWT maupun uang pisah mengacu pada perjanjian kerja, PP, atau PKB masing-masing perusahaan. Rujuk pedoman resmi <a href="https://kemnaker.go.id/" target="_blank" rel="noopener noreferrer">Kemnaker ↗</a> dan <a href="https://www.pajak.go.id/" target="_blank" rel="noopener noreferrer">Direktorat Jenderal Pajak (DJP) ↗</a> untuk penyelesaian formal.</p>
+      <a class="cta" href="https://peterkuo.github.io/id-pesangon/?lang=id">Buka Kalkulator Pesangon &amp; UPMK ↗</a>
+      <a href="https://peterkuo.github.io/id-pesangon/offline.html" download>Unduh versi offline</a>
+    </section>
+
+    <section id="more">
+      <h2>Alat Indonesia Lainnya</h2>
+      <div class="more">
+        <a href="../id-lembur-calc/">Kalkulator Lembur (1⁄173)</a>
+        <a href="../id-thr-calc/">Kalkulator THR &amp; Pajak TER (Indonesia)</a>
+        <a href="../id-pph21-ter/">Kalkulator PPh 21 TER (Indonesia)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/id-pesangon/blob/098717563bc05bc37df5953bf3552c60e8ebbdaf/LICENSE">MIT</a> · <a href="https://jdih.kemnaker.go.id/peraturan/detail/1723/peraturan-pemerintah-nomor-35-tahun-2021/">jdih.kemnaker.go.id</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/id-pesangon/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Tutup</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

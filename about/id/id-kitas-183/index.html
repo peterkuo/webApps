@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Pajak 183 Hari &amp; KITAS (Indonesia)｜TaiOne</title>
+  <meta name="description" content="Pelacak aturan 183 hari subjek pajak dalam negeri Indonesia (WPDN vs WPLN 20% PPh 26), jendela perpanjangan KITAS/KITAP, peringatan kedaluwarsa MERP (IMK), estimasi denda overstay Rp 1 juta/hari, dan perbandingan pajak PPh 26 vs PPh 21 UU HPP.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/id/id-kitas-183/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/id/id-kitas-183/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/id/id-kitas-183/">
+  <meta property="og:title" content="Pajak 183 Hari &amp; KITAS (Indonesia)｜TaiOne">
+  <meta property="og:description" content="Pantau hitungan bergulir 12 bulan untuk ambang 183 hari pajak Indonesia, masa berlaku KITAS/KITAP &amp; MERP, serta simulasi PPh 26 vs PPh 21.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/id/id-kitas-183/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pajak 183 Hari &amp; KITAS (Indonesia)｜TaiOne">
+  <meta name="twitter:description" content="Radar 183 hari pajak WPDN/WPLN, tenggat perpanjangan KITAS/KITAP, peringatan dini MERP, dan perbandingan tarif PPh 26 vs PPh 21.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/id/id-kitas-183/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pajak 183 Hari & KITAS (Indonesia)","url":"https://peterkuo.github.io/id-kitas-183/","applicationCategory":"UtilitiesApplication","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Pelacak aturan 183 hari subjek pajak dalam negeri Indonesia (UU PPh Pasal 2) sekaligus pemantau masa berlaku KITAS/KITAP dan MERP (IMK) secara lokal di browser.","image":"https://peterkuo.github.io/webApps/about/cards/id-kitas-183.svg"}</script>
+  <meta name="editorial-guide" content="id-kitas-183">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#a82424;--pale:#fdf2f2;--line:#e7caca;--muted:#6b4b4b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3b2727;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f7dede;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#453030}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#200707d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #ccb6b6;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="id-kitas-183"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-kitas-183/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-kitas-183/"><link rel="alternate" hreflang="id" href="https://peterkuo.github.io/webApps/about/id/id-kitas-183/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-kitas-183/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-kitas-183/">繁體中文</a><span lang="id" aria-current="page">Bahasa Indonesia</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=id"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=id&amp;tag=regional&amp;region=ID">Alat Indonesia ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Daftar isi halaman">
+    <b>Isi Halaman</b>
+    <a href="#start">Ringkasan</a>
+    <a href="#how">Cara Kerja</a>
+    <a href="#screens">Pratinjau Layar</a>
+    <a href="#details">Dasar Hukum</a>
+    <a href="#more">Alat Lainnya</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Indonesia · UU PPh &amp; Permenkumham 22/2023 · v002 · Beta</div>
+        <h1>Pajak 183 Hari &amp; KITAS (Indonesia)</h1>
+        <p>Bagi tenaga kerja asing (TKA), ekspatriat, maupun pekerja jarak jauh yang keluar-masuk Indonesia, ada dua tenggat krusial yang harus dijaga bersamaan: ambang <strong>lebih dari 183 hari dalam jangka waktu 12 bulan bergulir</strong> yang mengubah status dari WPLN (PPh 26 20%) menjadi <strong>WPDN (PPh 21 progresif)</strong>, serta masa berlaku <strong>KITAS/KITAP</strong> beserta izin masuk kembali (<strong>MERP/IMK</strong>). Semua catatan perjalanan disimpan 100% lokal di browser Anda.</p>
+        <a class="cta" href="https://peterkuo.github.io/id-kitas-183/?lang=id">Buka Pelacak ↗</a>
+        <a href="#screens">Lihat pratinjau ↓</a>
+        <small>Gabung otomatis tanggal tinggal yang tumpang-tindih · Deteksi MERP kedaluwarsa lebih cepat dari KITAP · Simulasi PPh 26 vs PPh 21</small>
+      </div>
+      <div class="stage" aria-label="Ringkasan aturan 183 hari subjek pajak dan masa berlaku KITAS/KITAP Indonesia"><details><summary>Lihat contoh · Subjek Pajak 183 Hari</summary><div><b>Aturan Berlaku</b> · 12 bulan bergulir</div><div><b>Ambang / Catatan</b> · &gt;183 hari  menjadi WPDN</div></details><details><summary>Lihat contoh · Perpanjangan KITAS</summary><div><b>Aturan Berlaku</b> · H-30 sebelum habis</div><div><b>Ambang / Catatan</b> · Denda overstay Rp 1 juta/hari</div></details><details><summary>Lihat contoh · Perpanjangan KITAP</summary><div><b>Aturan Berlaku</b> · H-90 s.d. H-30</div><div><b>Ambang / Catatan</b> · MERP maks. 2 tahun sering habis duluan</div></details>
+        <table class="tbl">
+          <thead><tr><th>Parameter Pantauan</th><th>Aturan Berlaku</th><th>Ambang / Catatan</th></tr></thead>
+          <tbody>
+            <tr><td>Subjek Pajak 183 Hari</td><td>12 bulan bergulir</td><td><code>&gt;183 hari</code> menjadi WPDN</td></tr>
+            <tr><td>Perpanjangan KITAS</td><td>H-30 sebelum habis</td><td>Denda overstay Rp 1 juta/hari</td></tr>
+            <tr><td>Perpanjangan KITAP</td><td>H-90 s.d. H-30</td><td>MERP maks. 2 tahun sering habis duluan</td></tr>
+            <tr><td>Pajak Penghasilan ID</td><td>WPLN vs. WPDN</td><td>PPh 26 20% vs. PPh 21 5%–35%</td></tr>
+          </tbody>
+        </table>
+        <output>Catatan penting: banyak pemegang KITAP 5 tahun lupa bahwa MERP (Izin Masuk Kembali) hanya berlaku paling lama 2 tahun; keluar negeri setelah MERP habis dapat menggugurkan izin tinggal.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Tiga fitur utama untuk mengelola hari tinggal, izin tinggal, dan estimasi pajak</h2>
+      <ol class="steps">
+        <li><strong>Radar 183 hari dalam 12 bulan bergulir dengan tanggal acuan bebas</strong><span>Masukkan riwayat tanggal masuk dan keluar Indonesia. Pelacak otomatis menggabungkan jadwal yang tumpang-tindih, memotong hitungan sesuai jendela 12 bulan dari tanggal acuan (hari ini atau rencana perjalanan mendatang), dan memberi peringatan sebelum melewati batas 183 hari.</span></li>
+        <li><strong>Pelacak terpisah untuk KITAS/KITAP dan MERP (IMK)</strong><span>Pilih jenis izin <code>KITAS (ITAS)</code> atau <code>KITAP (ITAP)</code> dan pantau masa berlaku MERP secara independen. Jika MERP habis lebih dulu dari izin tinggal atau melewati batas waktu, muncul peringatan dini beserta estimasi denda <em>overstay</em> (<code>Rp 1.000.000/hari</code>).</span></li>
+        <li><strong>Perbandingan pajak WPLN (PPh 26 20%) vs. WPDN (PPh 21 UU HPP)</strong><span>Masukkan penghasilan bruto tahunan bersumber dari Indonesia serta status <code>PTKP</code> (<code>TK/0</code> hingga <code>K/3</code>) untuk melihat perbandingan langsung antara tarif final 20% non-residen dan tarif progresif 5%–35% subjek pajak dalam negeri.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Pratinjau antarmuka Bahasa Indonesia &amp; Inggris</h2>
+      <p>Riwayat keluar-masuk dan tanggal izin tinggal tersimpan sepenuhnya di <code>localStorage</code> perangkat Anda tanpa diunggah ke mana pun. Klik gambar di bawah untuk memperbesar.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Tampilan desktop Pajak 183 Hari &amp; KITAS v002 Beta: radar 12 bulan bergulir, status KITAS dan MERP, serta perbandingan PPh 26 vs PPh 21"></button>
+          <figcaption>Desktop · Pantau sisa kuota aman 183 hari, hitung mundur KITAS/MERP, dan simulasi pajak sekaligus</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Tampilan ponsel Pajak 183 Hari &amp; KITAS v002 Beta untuk cek status MERP dan total hari sebelum keberangkatan"></button>
+          <figcaption>Ponsel · Cek cepat masa berlaku MERP dan dampak rencana terbang terhadap batas 183 hari</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Dasar Hukum &amp; Penafian</h2>
+      <p class="note"><strong>Penafian &amp; Dasar Regulasi:</strong> Alat ini disediakan <strong>hanya untuk referensi estimasi lokal dan bukan merupakan nasihat pajak, keimigrasian, maupun hukum resmi</strong>. Logika penghitungan mengacu pada peraturan Indonesia tahun 2025–2026: UU PPh Pasal 2 ayat (3)–(4) dan PMK-18/PMK.03/2021 (kriteria 183 hari serta ketentuan pajak teritorial 4 tahun bagi WNA keahlian tertentu), UU HPP No. 7/2021 (lapisan tarif PPh 21 5%–35%), Permenkumham No. 22/2023, dan PP No. 28/2019 (tarif denda overstay imigrasi). Konsultasikan penerapan P3B/DGT dan pengurusan izin dengan konsultan pajak atau ikuti informasi resmi <a href="https://www.imigrasi.go.id/" target="_blank" rel="noopener noreferrer">Ditjen Imigrasi ↗</a> dan <a href="https://www.pajak.go.id/" target="_blank" rel="noopener noreferrer">Direktorat Jenderal Pajak (DJP) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/id-kitas-183/?lang=id">Buka Pelacak 183 Hari &amp; KITAS ↗</a>
+      <a href="https://peterkuo.github.io/id-kitas-183/offline.html" download>Unduh versi offline</a>
+    </section>
+
+    <section id="more">
+      <h2>Alat Indonesia Lainnya</h2>
+      <div class="more">
+        <a href="../id-pph21-ter/">Kalkulator PPh 21 TER (Indonesia)</a>
+        <a href="../id-bpjs-net/">Kalkulator BPJS &amp; Gaji Bersih (Indonesia)</a>
+        <a href="../id-bphtb-buy/">Kalkulator BPHTB &amp; PPh Properti</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/id-kitas-183/blob/18da1d112d645310e422cb73df96861e7127d9ea/LICENSE">MIT</a> · <a href="https://www.pajak.go.id/sites/default/files/2026-11/Penentuan%20Subjek%20Pajak%20Dalam%20Negeri%20%28SPDN%29%20dan%20Subjek%20Pajak%20Luar%20Negeri%20%28SPLN%29%20%28PER%2023%20Tahun%202025%29.pdf">pajak.go.id</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/id-kitas-183/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Tutup</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

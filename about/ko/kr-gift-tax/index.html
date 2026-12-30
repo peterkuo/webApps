@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>증여세 10년 공제·세액 계산기 (KR)｜TaiOne</title>
+  <meta name="description" content="대한민국 상속세 및 증여세법(2026년 기준)을 반영한 10년 증여재산 공제·세액 계산기입니다. 배우자 6억·성년 자녀 5,000만·미성년 2,000만·직계존속 5,000만·기타 친족 1,000만 원 공제와 혼인·출산 추가 공제(+1억 원), 10년 합산 과세 및 5단계 누진세율(10%~50%), 신고세액공제 3%를 오프라인에서 즉시 계산합니다.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ko/kr-gift-tax/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/kr-gift-tax/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ko/kr-gift-tax/">
+  <meta property="og:title" content="증여세 10년 공제·세액 계산기 (KR)｜TaiOne">
+  <meta property="og:description" content="가족 간 자금 증여 전 10년 비과세 잔여 한도, 혼인·출산 +1억 원 공제, 10년 합산 누진세율과 3% 신고세액공제까지 바로 계산해 보세요.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ko/kr-gift-tax/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="증여세 10년 공제·세액 계산기 (KR)｜TaiOne">
+  <meta name="twitter:description" content="상증세법 제53조·제53조의2·제26조 기준 10년 합산 증여세와 혼인·출산 추가 공제 오프라인 계산기.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ko/kr-gift-tax/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"증여세 10년 공제·세액 계산기 (KR)","url":"https://peterkuo.github.io/kr-gift-tax/","applicationCategory":"FinanceApplication","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"상속세 및 증여세법에 따라 10년 증여재산 공제, 혼인·출산 1억 원 추가 공제, 5단계 초과누진세율, 기한 내 3% 신고세액공제를 계산하는 오프라인 웹 앱입니다.","image":"https://peterkuo.github.io/webApps/about/cards/kr-gift-tax.svg"}</script>
+  <meta name="editorial-guide" content="kr-gift-tax">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="kr-gift-tax"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-gift-tax/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-gift-tax/"><link rel="alternate" hreflang="ko" href="https://peterkuo.github.io/webApps/about/ko/kr-gift-tax/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-gift-tax/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-gift-tax/">繁體中文</a><span lang="ko" aria-current="page">한국어</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko&amp;tag=regional&amp;region=KR">대한민국 도구 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="목차">
+    <b>이 페이지 목차</b>
+    <a href="#start">10년 공제 한도와 누진세율</a>
+    <a href="#how">핵심 기능 3가지</a>
+    <a href="#screens">화면 미리보기</a>
+    <a href="#details">세법 근거 및 면책</a>
+    <a href="#more">다른 대한민국 도구</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">대한민국 KR · 상속세 및 증여세법 제53조 · v002</div>
+        <h1>증여세 10년 공제·세액 계산기 (KR)</h1>
+        <p>대한민국 증여세는 <strong>10년 이내 동일인(직계존속은 부모 합산 등)</strong>으로부터 받은 금액을 모두 합쳐 공제 한도를 적용합니다. 배우자 6억 원·성년 자녀 5,000만 원 기본 공제에 더해 <strong>혼인·출산 증여재산 공제(+1억 원)</strong>, 10년 합산 초과누진세율, 기한 내 3% 신고세액공제까지 기기 내에서 깔끔하게 계산해 드립니다.</p>
+        <a class="cta" href="https://peterkuo.github.io/kr-gift-tax/?lang=ko">계산기 열기 ↗</a>
+        <a href="#screens">화면 미리보기 ↓</a>
+        <small>5종 친족 공제 · 혼인·출산 +1억 원 공제 · 10년 합산 과세 및 3% 신고세액공제</small>
+      </div>
+      <div class="stage" aria-label="상속세 및 증여세법 10년 공제 한도와 과세표준 세율표"><details><summary>예시 보기 · 배우자</summary><div><b>10년 기본 공제</b> · 6억 원</div><div><b>과세표준 누진세율 (제26조)</b> · 1억 원 이하: 10%</div></details><details><summary>예시 보기 · 성년 자녀 (직계비속)</summary><div><b>10년 기본 공제</b> · 5,000만 원</div><div><b>과세표준 누진세율 (제26조)</b> · 1억 초과 ~ 5억: 20% (누진공제 1,000만)</div></details><details><summary>예시 보기 · 미성년 자녀 (직계비속)</summary><div><b>10년 기본 공제</b> · 2,000만 원</div><div><b>과세표준 누진세율 (제26조)</b> · 5억 초과 ~ 10억: 30% (누진공제 6,000만)</div></details>
+        <table class="tbl">
+          <thead><tr><th>증여자 → 수증자 (제53조)</th><th>10년 기본 공제</th><th>과세표준 누진세율 (제26조)</th></tr></thead>
+          <tbody>
+            <tr><td>배우자</td><td>6억 원</td><td>1억 원 이하: 10%</td></tr>
+            <tr><td>성년 자녀 (직계비속)</td><td>5,000만 원</td><td>1억 초과 ~ 5억: 20% (누진공제 1,000만)</td></tr>
+            <tr><td>미성년 자녀 (직계비속)</td><td>2,000만 원</td><td>5억 초과 ~ 10억: 30% (누진공제 6,000만)</td></tr>
+            <tr><td>부모·조부모 / 기타 친족</td><td>존속 5,000만 · 친족 1,000만</td><td>10억 초과~30억 40% · 30억 초과 50%</td></tr>
+          </tbody>
+        </table>
+        <output>혼인·출산 추가 공제(제53조의2): 직계존속(부모·조부모)으로부터 혼인신고일 전후 2년 또는 출산·입양 2년 이내 증여 시 평생 통합 1억 원이 추가 공제됩니다(기본 5,000만 원과 합산 시 1억 5,000만 원).</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>증여 전에 세금과 남은 한도를 확인하는 3가지 방법</h2>
+      <ol class="steps">
+        <li><strong>기존 10년·이번 비과세·과세표준·잔여 한도 시각화</strong><span>친족 관계와 10년 내 기존 증여 합계를 입력하면 이번 증여 중 얼마가 비과세되고 얼마가 과세표준으로 넘어가는지 막대 그래프로 바로 보여 줍니다.</span></li>
+        <li><strong>10년 합산 과세 및 기납부세액 자동 차감</strong><span>과거 10년 내 동일 그룹 증여를 합산해 누진세율(10%~50%)을 적용하고 기존 산출세액을 차감해, 분할 증여 시 과세구간 상승까지 정확히 반영합니다.</span></li>
+        <li><strong>혼인·출산 +1억 원 및 3% 신고세액공제 토글</strong><span>직계존속 증여 시 혼인·출산 추가 공제 스위치와 증여일 말일로부터 3개월 이내 신고 시 적용되는 3% 세액공제(제69조)를 켜고 끄며 예상 납부세액을 비교할 수 있습니다.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>데스크톱 및 모바일 화면 미리보기</h2>
+      <p>금액은 만원 단위로 입력하며 <code>+1,000만</code>·<code>+5,000만</code>·<code>+1억</code> 빠른 추가 버튼과 성년 자녀 혼인 증여 1억 5,000만 원 예시를 제공합니다. 이미지를 누르면 확대됩니다.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="증여세 10년 공제·세액 계산기 데스크톱 화면: 남은 10년 비과세 한도, 예상 증여세, 친족 관계 선택, 혼인·출산 +1억 원 공제 및 누진세율 표"></button>
+          <figcaption>데스크톱 · 10년 비과세 잔여 한도와 혼인·출산 공제, 5단계 누진세율 산출 내역을 한눈에 확인</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="증여세 10년 공제·세액 계산기 모바일 화면: 빠른 금액 버튼으로 증여세 모의계산"></button>
+          <figcaption>모바일 · 가족 간 자금 지원 논의 중 +1,000만/+5,000만/+1억 버튼으로 세금 즉시 확인</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>세법 근거 및 면책 고지</h2>
+      <p class="note"><strong>안내 및 면책 고지:</strong> 이 계산기는 2026년 기준 대한민국 「상속세 및 증여세법」 제53조(증여재산 공제), 제53조의2(혼인·출산 증여재산 공제), 제26조(과세표준 및 세율), 제69조(신고세액공제 3%)를 바탕으로 작성되었습니다. 모든 금액은 브라우저 내 로컬 저장소에만 보관되며 외부 서버로 전송되지 않습니다. 세대생략 할증(30%·40%), 부담부증여, 비거주자 공제 배제 또는 재산 평가 특례에 따라 실제 세액이 달라질 수 있으므로 정확한 신고 전 <a href="https://www.nts.go.kr/">국세청(홈택스) ↗</a> 또는 세무사 상담을 확인하시기 바랍니다. 본 결과는 참고용 모의계산이며 공식 세무·법률 자문이 아닙니다.</p>
+      <a class="cta" href="https://peterkuo.github.io/kr-gift-tax/?lang=ko">계산기 열기 ↗</a>
+      <a href="https://peterkuo.github.io/kr-gift-tax/offline.html" download>오프라인 HTML 저장</a>
+    </section>
+
+    <section id="more">
+      <h2>함께 쓰면 좋은 대한민국 도구</h2>
+      <div class="more">
+        <a href="../kr-card-25/">연말정산 카드 25% 황금비율 계산기</a>
+        <a href="../kr-salary-net/">한국 연봉 실수령액·4대보험 계산기</a>
+        <a href="../kr-brokerage-fee/">부동산 중개보수(복비) 상한 계산기</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/kr-gift-tax/blob/287b8a23a244cea5255d6ebc1434f5e681d61a44/LICENSE">MIT</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7728&amp;mi=2338">nts.go.kr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/kr-gift-tax/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/kr-gift-tax/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">닫기</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

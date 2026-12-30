@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Kiểm tra 183 ngày Thuế TNCN &amp; TRC (Việt Nam)｜TaiOne</title>
+  <meta name="description" content="Công cụ đếm số ngày lưu trú tại Việt Nam theo mốc cư trú thuế 183 ngày (Nghị định 253/2026), so sánh thuế TNCN diện Cư trú (lũy tiến 5–35%) với Không cư trú (20% toàn phần) và đếm ngược hạn Giấy phép lao động / Thẻ tạm trú (TRC) theo Nghị định 219/2025.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/vi/vn-trc-183day/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/vn-trc-183day/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/vi/vn-trc-183day/">
+  <meta property="og:title" content="Kiểm tra 183 ngày Thuế TNCN &amp; TRC (Việt Nam)｜TaiOne">
+  <meta property="og:description" content="Đếm ngày cư trú 183 ngày, so sánh thuế Cư trú (5–35%) vs Không cư trú (20%) và nhắc hạn gia hạn Giấy phép lao động &amp; TRC.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/vi/vn-trc-183day/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kiểm tra 183 ngày Thuế TNCN &amp; TRC (Việt Nam)｜TaiOne">
+  <meta name="twitter:description" content="Theo dõi ngày nhập/xuất cảnh, tìm điểm hòa vốn 20% thuế suất và canh hạn gia hạn WP (45–10 ngày) &amp; TRC ngay trên trình duyệt.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/vi/vn-trc-183day/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kiểm tra 183 ngày Thuế TNCN & TRC (Việt Nam)","url":"https://peterkuo.github.io/vn-trc-183day/","applicationCategory":"FinanceApplication","inLanguage":"vi","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Đếm ngày cư trú và xem hạn thẻ tạm trú, giấy phép lao động tại Việt Nam.","image":"https://peterkuo.github.io/webApps/about/cards/vn-trc-183day.svg"}</script>
+  <meta name="editorial-guide" content="vn-trc-183day">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#9e2a2b;--pale:#fdf4f3;--line:#ebd2cf;--muted:#6e4b4a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3d2828;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f7e2df;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#4d3535}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="vn-trc-183day"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/vn-trc-183day/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/vn-trc-183day/"><link rel="alternate" hreflang="vi" href="https://peterkuo.github.io/webApps/about/vi/vn-trc-183day/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/vn-trc-183day/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/vn-trc-183day/">繁體中文</a><span lang="vi" aria-current="page">Tiếng Việt</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=vi"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=vi&amp;tag=regional&amp;region=VN">Công cụ Việt Nam ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Mục lục trang">
+    <b>Nội dung chính</b>
+    <a href="#start">Cư trú 183 ngày &amp; Thuế suất</a>
+    <a href="#how">Đếm ngày, Biểu thuế &amp; Hạn TRC</a>
+    <a href="#screens">Giao diện máy tính &amp; điện thoại</a>
+    <a href="#details">Căn cứ pháp lý &amp; Miễn trừ</a>
+    <a href="#more">Công cụ Việt Nam khác</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Việt Nam (VN) · Cư trú 183 ngày &amp; NĐ 219/2025 · v001 · Beta</div>
+        <h1>Kiểm tra 183 ngày Thuế TNCN &amp; TRC (Việt Nam)</h1>
+        <p>Người nước ngoài làm việc hoặc chuyên gia thường xuyên công tác tại Việt Nam cần theo dõi sát mốc <strong>183 ngày hiện diện</strong>, vì chỉ cần vượt ngưỡng này hoặc có thẻ tạm trú / hợp đồng thuê nhà đủ điều kiện, nghĩa vụ thuế sẽ chuyển từ <strong>Không cư trú (20% toàn phần)</strong> sang <strong>Cá nhân cư trú (biểu lũy tiến 5–35% và kê khai thu nhập toàn cầu)</strong>. Ứng dụng đồng thời theo dõi lịch gia hạn Giấy phép lao động (WP) và Thẻ tạm trú (TRC).</p>
+        <a class="cta" href="https://peterkuo.github.io/vn-trc-183day/?lang=vi">Mở công cụ ngay ↗</a>
+        <a href="#screens">Xem ảnh giao diện ↓</a>
+        <small>Tự gộp các đợt lưu trú trùng ngày · Đường cong hòa vốn thuế 20% · Nhắc hạn gia hạn WP 45–10 ngày</small>
+      </div>
+      <div class="stage" aria-label="So sánh diện Cư trú thuế và Không cư trú cùng lịch gia hạn Giấy phép lao động"><details><summary>Xem ví dụ · Thuế suất TNCN</summary><div><b>Cá nhân cư trú (≥183 ngày / TRC)</b> · Biểu lũy tiến 5–35% (5 bậc 2026)</div><div><b>Không cư trú (&lt;183 ngày)</b> · Thuế suất toàn phần 20%</div></details><details><summary>Xem ví dụ · Giảm trừ gia cảnh 2026</summary><div><b>Cá nhân cư trú (≥183 ngày / TRC)</b> · 15,5 tr bản thân + 6,2 tr/người phụ thuộc</div><div><b>Không cư trú (&lt;183 ngày)</b> · Không áp dụng giảm trừ</div></details><details><summary>Xem ví dụ · Phạm vi thu nhập tính thuế</summary><div><b>Cá nhân cư trú (≥183 ngày / TRC)</b> · Thu nhập toàn cầu (cần xét Hiệp định DTA)</div><div><b>Không cư trú (&lt;183 ngày)</b> · Thu nhập phát sinh tại Việt Nam</div></details>
+        <table class="tbl">
+          <thead><tr><th>Tiêu chí kiểm tra</th><th>Cá nhân cư trú (≥183 ngày / TRC)</th><th>Không cư trú (&lt;183 ngày)</th></tr></thead>
+          <tbody>
+            <tr><td>Thuế suất TNCN</td><td>Biểu lũy tiến 5–35% (5 bậc 2026)</td><td>Thuế suất toàn phần 20%</td></tr>
+            <tr><td>Giảm trừ gia cảnh 2026</td><td>15,5 tr bản thân + 6,2 tr/người phụ thuộc</td><td>Không áp dụng giảm trừ</td></tr>
+            <tr><td>Phạm vi thu nhập tính thuế</td><td>Thu nhập toàn cầu (cần xét Hiệp định DTA)</td><td>Thu nhập phát sinh tại Việt Nam</td></tr>
+            <tr><td>Gia hạn Giấy phép lao động</td><td>Nộp trước hết hạn 45–10 ngày (NĐ 219)</td><td>Cảnh báo tự động khi sát hạn</td></tr>
+          </tbody>
+        </table>
+        <output>Lưu ý: Với quy tắc 2026 (giảm trừ 15,5 triệu đ/tháng), ở mức lương trung bình diện Cư trú thường đóng ít thuế hơn mức 20% cho tới khi chạm ngưỡng hòa vốn thuế suất hiệu dụng!</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Ba chức năng thiết yếu cho chuyên gia nước ngoài và bộ phận nhân sự</h2>
+      <ol class="steps">
+        <li><strong>Bộ đếm 183 ngày tự khử trùng lặp &amp; hai chế độ tính kỳ</strong><span>Nhập từng đợt <b>Nhập cảnh</b> – <b>Xuất cảnh</b>, công cụ tự loại bỏ ngày trùng giữa các chuyến đi và hỗ trợ chuyển giữa <code>Năm dương lịch</code> với <code>12 tháng liên tục</code> (theo nguyên tắc tính cả ngày đến và đi tại Nghị định 253/2026/NĐ-CP).</span></li>
+        <li><strong>So sánh trực tiếp Thuế Cư trú (5–35%) vs Không cư trú (20%)</strong><span>Điền thu nhập gộp/tháng và số người phụ thuộc để xem số thuế tiết kiệm mỗi tháng, kèm biểu đồ đường cong chỉ rõ mức lương nào thì biểu lũy tiến bắt đầu vượt quá 20% (hỗ trợ chuyển đổi quy tắc 2026 và 2025 trong mục <code>?</code>).</span></li>
+        <li><strong>Đếm ngược ngày hết hạn Giấy phép lao động &amp; Thẻ tạm trú (TRC)</strong><span>Nhập ngày hết hạn WP và TRC để hệ thống tự tính mốc chuẩn bị hồ sơ trước 30 ngày và khung thời gian nộp gia hạn WP <code>45–10 ngày</code> theo Nghị định 219/2025/NĐ-CP.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Hướng dẫn nhập liệu &amp; Đối chiếu trên ứng dụng</h2>
+      <p>Chọn <b>Kỳ tính ngày</b> (Năm dương lịch hoặc 12 tháng liên tục), đánh dấu nếu có nơi ở thường xuyên / TRC tại Việt Nam rồi thêm các đợt <b>Nhập cảnh / Xuất cảnh</b> trong mục <b>Lịch sử lưu trú tại Việt Nam</b>. Kéo xuống dưới để nhập thu nhập gộp, so sánh thuế 5–35% với 20% và cài đặt nhắc hạn WP/TRC. Chạm vào ảnh để phóng to.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Giao diện máy tính Kiểm tra 183 ngày Thuế TNCN & TRC v001 Beta: thanh đếm ngày cư trú, biểu đồ đường cong thuế 20% và đếm ngược WP/TRC"></button>
+          <figcaption>Máy tính · Quan sát đồng thời tiến độ 183 ngày, đường cong hòa vốn 20% và lịch gia hạn WP/TRC</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Giao diện điện thoại Kiểm tra 183 ngày Thuế TNCN & TRC v001 Beta: kiểm tra nhanh số ngày còn lại trước mốc 183 ngày"></button>
+          <figcaption>Điện thoại · Tra cứu nhanh ngay tại sân bay xem còn bao nhiêu ngày nữa chạm ngưỡng 183 ngày</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Căn cứ pháp lý &amp; Tuyên bố miễn trừ</h2>
+      <p class="note"><strong>Căn cứ pháp lý &amp; Giới hạn:</strong> Dựa trên Luật Thuế TNCN số 109/2025/QH15, Nghị quyết 110/2025/UBTVQH15 (kèm biểu 7 bậc 2025 trong mục ?), nguyên tắc đếm ngày tại Điều 4 Nghị định 253/2026/NĐ-CP và thời hạn gia hạn Giấy phép lao động tại Nghị định 219/2025/NĐ-CP (45–10 ngày trước khi hết hạn). Cửa sổ 12 tháng liên tục mang tính hỗ trợ lập kế hoạch; kiểm tra pháp lý năm đầu tiên cần căn từ ngày nhập cảnh đầu tiên. Phép tính chưa tự trừ bảo hiểm bắt buộc tại Việt Nam hay miễn giảm theo Hiệp định tránh đánh thuế hai lần (DTA). Mọi dữ liệu chỉ lưu tại máy người dùng để tham khảo, không thay thế tư vấn thuế, di trú hay pháp lý; xem thêm tại <a href="https://chinhsachonline.chinhphu.vn/luong-nuoc-ngoai-chuyen-ve-tai-khoan-viet-nam-co-phai-nop-thue-92780.htm">Cổng Thông tin Chính sách Chính phủ ↗</a>. Mã nguồn mở MIT, miễn phí.</p>
+      <a class="cta" href="https://peterkuo.github.io/vn-trc-183day/?lang=vi">Mở công cụ ngay ↗</a>
+      <a href="https://peterkuo.github.io/vn-trc-183day/offline.html" download>Tải bản dùng ngoại tuyến</a>
+    </section>
+
+    <section id="more">
+      <h2>Công cụ Việt Nam khác</h2>
+      <div class="more">
+        <a href="../vn-gross-net/">Tính lương Gross ↔ Net (Việt Nam)</a>
+        <a href="../vn-pit-refund/">Quyết toán thuế TNCN năm (Việt Nam)</a>
+        <a href="../vn-property-fee/">Thuế phí sang tên nhà đất (VN)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/vn-trc-183day/blob/1a8f19a066de05220d56ed32522a977e7daa7f85/LICENSE">MIT</a> · <a href="https://pbgdpl.angiang.gov.vn/Lists/QuanLyVanBan/Attachments/810/luat109-2025.pdf">pbgdpl.angiang.gov.vn</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/vn-trc-183day/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/vn-trc-183day/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Đóng</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

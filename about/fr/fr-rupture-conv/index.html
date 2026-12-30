@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Calcul Rupture Conventionnelle (FR)｜TaiOne</title>
+  <meta name="description" content="Simulateur gratuit d'indemnité minimale de rupture conventionnelle (Code du travail), CSG/CRDS, contribution patronale 2026 et calendrier de rétractation et d'homologation DREETS.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/fr/fr-rupture-conv/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/fr/fr-rupture-conv/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/fr/fr-rupture-conv/">
+  <meta property="og:title" content="Calcul Rupture Conventionnelle (FR)｜TaiOne">
+  <meta property="og:description" content="Estimez l'indemnité légale minimale (1/4 et 1/3 de mois par année), le salaire de référence, le net après CSG/CRDS et les dates DREETS.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/fr/fr-rupture-conv/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calcul Rupture Conventionnelle (FR)｜TaiOne">
+  <meta name="twitter:description" content="Calcul hors ligne de l'indemnité de rupture conventionnelle et du calendrier officiel (15 jours calendaires + 15 jours ouvrables).">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/fr/fr-rupture-conv/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calcul Rupture Conventionnelle (FR)","url":"https://peterkuo.github.io/fr-rupture-conv/","applicationCategory":"FinanceApplication","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Calculateur local de l'indemnité minimale de rupture conventionnelle, du régime social 2026 et du calendrier d'homologation DREETS.","image":"https://peterkuo.github.io/webApps/about/cards/fr-rupture-conv.svg"}</script>
+  <meta name="editorial-guide" content="fr-rupture-conv">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b468c;--pale:#eef3fa;--line:#c7d6eb;--muted:#485b7a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dce8f8;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="fr-rupture-conv"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-rupture-conv/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-rupture-conv/"><link rel="alternate" hreflang="fr" href="https://peterkuo.github.io/webApps/about/fr/fr-rupture-conv/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-rupture-conv/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-rupture-conv/">繁體中文</a><span lang="fr" aria-current="page">Français</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr&amp;tag=regional&amp;region=FR">Outils France ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sommaire de la page">
+    <b>Sur cette page</b>
+    <a href="#start">Indemnité et délais</a>
+    <a href="#how">Fonctionnement</a>
+    <a href="#screens">Aperçu de l'outil</a>
+    <a href="#details">Cadre légal</a>
+    <a href="#more">Autres outils FR</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">France (FR) · Code du travail (CDI) · v002</div>
+        <h1>Calcul Rupture Conventionnelle (FR)</h1>
+        <p>Vous négociez une rupture conventionnelle en CDI ? L'indemnité spécifique ne peut jamais être inférieure au plancher légal (<code>1/4</code> puis <code>1/3</code> de mois par année d'ancienneté), et la procédure impose deux délais incompressibles avant la sortie effective. Calculez votre plancher légal, l'impact fiscal et social 2026 (CSG/CRDS à <code>9,7 %</code>, contribution patronale à <code>40 %</code>) et toutes les dates clés DREETS en un clin d'œil.</p>
+        <a class="cta" href="https://peterkuo.github.io/fr-rupture-conv/?lang=fr">Ouvrir l'outil ↗</a>
+        <a href="#screens">Voir l'interface ↓</a>
+        <small>100 % local sans envoi de salaire · Plafonds PASS 2026 intégrés · Jours fériés métropolitains inclus</small>
+      </div>
+      <div class="stage" aria-label="Repères légaux et fiscaux 2026 de la rupture conventionnelle"><details><summary>Voir l’exemple · Ancienneté jusqu'à 10 ans</summary><div><b>Base légale</b> · Art. R1234-2</div><div><b>Taux / Plafond 2026</b> · 1/4 mois / an (prorata mois)</div></details><details><summary>Voir l’exemple · Ancienneté au-delà de 10 ans</summary><div><b>Base légale</b> · Art. R1234-2</div><div><b>Taux / Plafond 2026</b> · 1/3 mois / an (prorata mois)</div></details><details><summary>Voir l’exemple · Délai de rétractation</summary><div><b>Base légale</b> · Art. L1237-13 / R1231-1</div><div><b>Taux / Plafond 2026</b> · 15 jours calendaires</div></details>
+        <table class="tbl">
+          <thead><tr><th>Paramètre réglementaire</th><th>Base légale</th><th>Taux / Plafond 2026</th></tr></thead>
+          <tbody>
+            <tr><td>Ancienneté jusqu'à 10 ans</td><td>Art. R1234-2</td><td>1/4 mois / an (prorata mois)</td></tr>
+            <tr><td>Ancienneté au-delà de 10 ans</td><td>Art. R1234-2</td><td>1/3 mois / an (prorata mois)</td></tr>
+            <tr><td>Délai de rétractation</td><td>Art. L1237-13 / R1231-1</td><td>15 jours calendaires</td></tr>
+            <tr><td>Instruction DREETS (TéléRC)</td><td>Art. L1237-14</td><td>15 jours ouvrables</td></tr>
+            <tr><td>CSG/CRDS (part supralégale)</td><td>PASS 2026 : 48 060 €</td><td>9,7 % (cotis. dès 2 PASS)</td></tr>
+            <tr><td>Contribution patronale</td><td>LFSS 2026</td><td>40 % sur part exonérée</td></tr>
+          </tbody>
+        </table>
+        <output>Ex. : 6 ans et 4 mois d'ancienneté à 3 200 € bruts/mois : plancher légal = (6 + 4/12) × (1/4) × 3 200 € = 5 066,67 € bruts.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Trois volets essentiels pour préparer votre négociation</h2>
+      <ol class="steps">
+        <li><strong>Salaire de référence le plus favorable (art. R1234-4)</strong><span>Saisissez directement votre salaire brut de référence ou utilisez l'assistant comparant la moyenne des 12 derniers mois et celle des 3 derniers mois (avec primes annuelles proratisées au douzième), en retenant automatiquement le montant le plus avantageux pour le salarié.</span></li>
+        <li><strong>Indemnité plancher, net salarié et coût employeur</strong><span>Testez une indemnité négociée (supralégale) : le calculateur ventile la part exonérée d'impôt et de cotisations, la CSG/CRDS à <code>9,7 %</code> sur la fraction dépassant le minimum légal ou conventionnel, les seuils 2, 6 et 10 PASS 2026 (<code>96 120 €</code> / <code>288 360 €</code> / <code>480 600 €</code>) et la contribution patronale de <code>40 %</code>.</span></li>
+        <li><strong>Calendrier officiel jusqu'à la fin du contrat</strong><span>À partir de la date de signature du Cerfa, obtenez la fin exacte du délai de rétractation (prorogé au jour ouvrable suivant s'il tombe un samedi, dimanche ou jour férié selon l'art. R1231-1), la date limite d'envoi sur TéléRC et la date estimée d'homologation tacite par la DREETS après 15 jours ouvrables.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Aperçu sur ordinateur et mobile</h2>
+      <p>Renseignez votre ancienneté, votre rémunération et la date de signature envisagée : l'outil affiche le montant minimal garanti, le détail net perçu vs coût employeur et la frise chronologique complète. Cliquez sur une image pour l'agrandir.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Interface ordinateur de Calcul Rupture Conventionnelle v002 : calcul de l'indemnité minimale, fiscalité 2026 et calendrier DREETS"></button>
+          <figcaption>Ordinateur · Ventilation indemnité légale, CSG/CRDS 2026 et échéancier DREETS</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Interface mobile de Calcul Rupture Conventionnelle v002 affichant le montant plancher et les dates clés"></button>
+          <figcaption>Mobile · Montant plancher et dates de fin de rétractation à portée de main</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Références légales et avertissement</h2>
+      <p class="note"><strong>Cadre légal et clause de non-responsabilité :</strong> cet outil applique les articles L1234-9, R1234-2, R1234-4, L1237-13, L1237-14 et R1231-1 du Code du travail, les constantes sociales 2026 (PASS <code>48 060 €</code>, contribution patronale <code>40 %</code> LFSS 2026) et les 11 jours fériés nationaux de France métropolitaine. Il fournit une simulation indicative locale et ne remplace pas un conseil juridique ou fiscal : vérifiez toujours votre <em>convention collective</em>, qui peut prévoir une indemnité plus élevée que le minimum légal, et déposez votre dossier sur <a href="https://www.telerc.travail.gouv.fr/">TéléRC (Ministère du Travail) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/fr-rupture-conv/?lang=fr">Ouvrir l'outil ↗</a>
+      <a href="https://peterkuo.github.io/fr-rupture-conv/offline.html" download>Télécharger la version hors ligne</a>
+    </section>
+
+    <section id="more">
+      <h2>Autres outils pour la France</h2>
+      <div class="more">
+        <a href="../fr-brut-net/">Salaire Brut → Net France</a>
+        <a href="../fr-quotient-familial/">Quotient Familial Impôts (FR)</a>
+        <a href="../fr-preavis-lettre/">Préavis de bail France (FR)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/fr-rupture-conv/blob/ef817cdb0d92adfc8dd76f190f7e799d88e63a70/LICENSE">MIT</a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F31539">service-public.gouv.fr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/fr/fr-rupture-conv/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/fr-rupture-conv/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Fermer</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

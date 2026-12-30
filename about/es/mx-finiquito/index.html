@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es-MX" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Finiquito y Liquidación (México)｜TaiOne</title>
+  <meta name="description" content="Calculadora sin conexión para comparar finiquito por renuncia voluntaria y liquidación por despido injustificado en México conforme a la Ley Federal del Trabajo (LFT Art. 48, 50, 76, 80, 87, 89 y 162), con salarios mínimos CONASAMI 2025–2026 y cálculo en centavos exactos.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/es/mx-finiquito/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/mx-finiquito/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/es/mx-finiquito/">
+  <meta property="og:title" content="Finiquito y Liquidación (México)｜TaiOne">
+  <meta property="og:description" content="Compara lado a lado finiquito y liquidación según la LFT: 90 días constitucionales, 20 días por año con SDI, prima de antigüedad topada a 2× SMG y partes proporcionales.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/es/mx-finiquito/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Finiquito y Liquidación (México)｜TaiOne">
+  <meta name="twitter:description" content="Calcula y compara finiquito y liquidación en México con salarios mínimos ZSMG/ZLFN 2025–2026, SDI y exportación CSV o A4.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/es/mx-finiquito/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Finiquito y Liquidación (México)","url":"https://peterkuo.github.io/mx-finiquito/","applicationCategory":"FinanceApplication","inLanguage":"es-MX","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Calculadora comparativa de finiquito y liquidación laboral en México conforme a la Ley Federal del Trabajo y salarios mínimos CONASAMI 2025–2026.","image":"https://peterkuo.github.io/webApps/about/cards/mx-finiquito.svg"}</script>
+  <meta name="editorial-guide" content="mx-finiquito">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#145c43;--pale:#edf7f3;--line:#c4dfd4;--muted:#496358;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b31;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#daf0e6;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30453b}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="mx-finiquito"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/mx-finiquito/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/mx-finiquito/"><link rel="alternate" hreflang="es" href="https://peterkuo.github.io/webApps/about/es/mx-finiquito/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/mx-finiquito/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/mx-finiquito/">繁體中文</a><span lang="es" aria-current="page">Español</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=es"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=es&amp;tag=regional&amp;region=MX">Herramientas de México ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Índice de la página">
+    <b>En esta página</b>
+    <a href="#start">Finiquito vs. liquidación</a>
+    <a href="#how">Cómo funciona</a>
+    <a href="#screens">Capturas de pantalla</a>
+    <a href="#details">Base legal y aviso</a>
+    <a href="#more">Más herramientas MX</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">México · LFT Art. 48, 50, 89 y 162 · v001 · Beta</div>
+        <h1>Finiquito y Liquidación (México)</h1>
+        <p>Al terminar una relación laboral en México, la diferencia económica entre una renuncia voluntaria (<strong>finiquito</strong>) y un despido injustificado (<strong>liquidación</strong>) es enorme. Mientras el finiquito cubre salarios pendientes y partes proporcionales de aguinaldo, vacaciones y prima vacacional, la liquidación suma 3 meses de indemnización constitucional, 20 días por año con SDI y prima de antigüedad sin requisito mínimo de años. Compara ambos escenarios lado a lado al centavo.</p>
+        <a class="cta" href="https://peterkuo.github.io/mx-finiquito/?lang=es">Abrir calculadora ↗</a>
+        <a href="#screens">Ver capturas ↓</a>
+        <small>Salarios mínimos CONASAMI 2025–2026 (General y Frontera Norte) · Salario Diario Integrado (SDI) · Hoja A4 y CSV seguro</small>
+      </div>
+      <div class="stage" aria-label="Comparativa de conceptos LFT entre finiquito y liquidación"><details><summary>Ver ejemplo · Días laborados, aguinaldo y vacaciones</summary><div><b>Finiquito (Renuncia)</b> · Sí (Art. 76, 80, 87)</div><div><b>Liquidación (Despido)</b> · Sí (proporcionales al día)</div></details><details><summary>Ver ejemplo · Indemnización 90 d + 20 d/año</summary><div><b>Finiquito (Renuncia)</b> · No aplica</div><div><b>Liquidación (Despido)</b> · Sí, sobre SDI (Art. 48 y 50)</div></details><details><summary>Ver ejemplo · Prima de antigüedad (12 d/año)</summary><div><b>Finiquito (Renuncia)</b> · Solo con ≥ 15 años</div><div><b>Liquidación (Despido)</b> · Siempre, desde el día 1</div></details>
+        <table class="tbl">
+          <thead><tr><th>Concepto de ley (LFT)</th><th>Finiquito (Renuncia)</th><th>Liquidación (Despido)</th></tr></thead>
+          <tbody>
+            <tr><td>Días laborados, aguinaldo y vacaciones</td><td>Sí (Art. 76, 80, 87)</td><td>Sí (proporcionales al día)</td></tr>
+            <tr><td>Indemnización 90 d + 20 d/año</td><td>No aplica</td><td>Sí, sobre SDI (Art. 48 y 50)</td></tr>
+            <tr><td>Prima de antigüedad (12 d/año)</td><td>Solo con ≥ 15 años</td><td>Siempre, desde el día 1</td></tr>
+            <tr><td>Tope 2× SMG diario (2026)</td><td>ZSMG: $630.08 MXN</td><td>ZLFN: $881.74 MXN</td></tr>
+          </tbody>
+        </table>
+        <output>Salarios mínimos CONASAMI 2026: Zona General (ZSMG) $315.04 MXN/día y Zona Libre de la Frontera Norte (ZLFN) $440.87 MXN/día; UMA 2026: $117.31 MXN/día.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Tres reglas de la LFT que definen tu liquidación</h2>
+      <ol class="steps">
+        <li><strong>Prima de antigüedad: regla de 15 años y tope de 2× SMG</strong><span>Conforme al Art. 162 de la LFT, corresponden 12 días de salario por cada año de servicio, topando la base diaria a dos veces el salario mínimo general de la zona (<code>$630.08 MXN/día</code> en ZSMG 2026). En renuncia voluntaria solo se paga al cumplir 15 años o más; en despido injustificado procede siempre.</span></li>
+        <li><strong>Salario Diario Integrado (SDI) en indemnizaciones</strong><span>El Art. 89 de la LFT establece que los 90 días constitucionales y los 20 días por año se calculan con el <b>SDI</b>, integrando aguinaldo y prima vacacional. Desde las opciones avanzadas puedes activar o desactivar los 20 días por año para simular convenios de conciliación.</span></li>
+        <li><strong>Antigüedad exacta con <code>Date.UTC()</code> y referencia de 90 UMA exentas</strong><span>Las proporciones anuales y años bisiestos se calculan en UTC para evitar desfases de horario de verano, en centavos enteros sin errores de redondeo, e incluyen el umbral referencial de <code>90 × UMA</code> por año de servicio exento de ISR (Art. 93 LISR).</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Capturas de pantalla</h2>
+      <p>Funciona sin internet, guarda el enlace local con <code>#hash</code> y exporta el desglose en CSV con protección contra inyección de fórmulas o en formato A4 listo para imprimir.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Vista de escritorio de Finiquito y Liquidación México v001 Beta: captura de sueldo y fechas de ingreso y baja, comparativa lado a lado de finiquito y liquidación, SDI y tope de 2× SMG"></button>
+          <figcaption>Escritorio · Datos de ingreso, baja y salario a la izquierda; comparativa concepto por concepto a la derecha</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Vista móvil de Finiquito y Liquidación México v001 Beta con barra superior comparativa y pestañas de datos y desglose"></button>
+          <figcaption>Móvil · Resumen superior inmediato y pestañas para revisar conceptos y base legal en cualquier momento</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Base legal y aviso</h2>
+      <p class="note"><strong>Aviso legal y fuentes oficiales:</strong> Calculado con base en la Ley Federal del Trabajo (Art. 48, 50, 76, 80, 82, 87, 89 y 162), los salarios mínimos vigentes de la CONASAMI 2025–2026 y la UMA del INEGI. Para orientación gratuita de trabajadores en México consulta a la <a href="https://www.gob.mx/profedet">Procuraduría Federal de la Defensa del Trabajo (PROFEDET) ↗</a>. Los montos mostrados son brutos (antes de retenciones de ISR o cuotas del IMSS) y tienen carácter estrictamente informativo; no constituyen asesoría legal, laboral ni fiscal. Licencia MIT.</p>
+      <a class="cta" href="https://peterkuo.github.io/mx-finiquito/?lang=es">Abrir Finiquito y Liquidación ↗</a>
+      <a href="https://peterkuo.github.io/mx-finiquito/offline.html" download>Descargar versión sin conexión</a>
+    </section>
+
+    <section id="more">
+      <h2>Más herramientas para México</h2>
+      <div class="more">
+        <a href="../mx-aguinaldo-vac/">Aguinaldo y Vacaciones (México)</a>
+        <a href="../mx-isr-neto/">ISR e IMSS Sueldo Neto (México)</a>
+        <a href="../mx-uma-convert/">Conversor UMA y SMG México</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/mx-finiquito/blob/84ac737a7ce4e33a5f875f24bfe1e7d13424bb09/LICENSE">MIT</a> · <a href="https://www.gob.mx/profedet/es/articulos/sabes-cuales-son-tus-derechos-en-caso-de-renuncia-o-despido-injustificado">gob.mx</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/mx-finiquito/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/mx-finiquito/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Cerrar</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

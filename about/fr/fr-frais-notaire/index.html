@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Frais de notaire France｜TaiOne</title>
+  <meta name="description" content="Simulateur gratuit de frais de notaire en France : décomposition détaillée dans l'ancien (~7–8 %) et le neuf / VEFA (~2–3 %) entre droits de mutation (DMTO), émoluments (art. A444-91) et débours.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/fr/fr-frais-notaire/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/fr/fr-frais-notaire/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/fr/fr-frais-notaire/">
+  <meta property="og:title" content="Frais de notaire France｜TaiOne">
+  <meta property="og:description" content="Estimez vos frais d'acquisition immobilière dans l'ancien ou le neuf (VEFA) : droits départementaux (5,00 % / 4,50 % / 3,80 %), émoluments réglementés et débours.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/fr/fr-frais-notaire/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Frais de notaire France｜TaiOne">
+  <meta name="twitter:description" content="Décomposez précisément les frais de notaire dans l'ancien et le neuf en France (Code de commerce art. A444-91 et DMTO 2025/2026).">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/fr/fr-frais-notaire/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Frais de notaire France","url":"https://peterkuo.github.io/fr-frais-notaire/","applicationCategory":"FinanceApplication","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Calculateur local des frais d'acquisition immobilière (frais de notaire) en France dans l'ancien et le neuf : droits de mutation, émoluments proportionnels et débours.","image":"https://peterkuo.github.io/webApps/about/cards/fr-frais-notaire.svg"}</script>
+  <meta name="editorial-guide" content="fr-frais-notaire">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b468c;--pale:#eef3fa;--line:#c7d6eb;--muted:#485b7a;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dce8f8;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="fr-frais-notaire"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-frais-notaire/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-frais-notaire/"><link rel="alternate" hreflang="fr" href="https://peterkuo.github.io/webApps/about/fr/fr-frais-notaire/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-frais-notaire/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-frais-notaire/">繁體中文</a><span lang="fr" aria-current="page">Français</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=fr&amp;tag=regional&amp;region=FR">Outils France ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sommaire de la page">
+    <b>Sur cette page</b>
+    <a href="#start">Ancien vs Neuf</a>
+    <a href="#how">Fonctionnement</a>
+    <a href="#screens">Aperçu de l'outil</a>
+    <a href="#details">Barème légal</a>
+    <a href="#more">Autres outils FR</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">France (FR) · Acquisition immobilière · v003 · Beta</div>
+        <h1>Frais de notaire France</h1>
+        <p>Vous achetez un bien immobilier en France ? Près de 80 % des « frais de notaire » sont en réalité des impôts et taxes reversés à l'État et aux collectivités. Décomposez au centime près votre budget total entre l'<strong>ancien</strong> (environ <code>7 à 8 %</code>) et le <strong>neuf / VEFA</strong> (environ <code>2 à 3 %</code>), en distinguant droits de mutation, émoluments proportionnels du notaire et débours.</p>
+        <a class="cta" href="https://peterkuo.github.io/fr-frais-notaire/?lang=fr">Ouvrir l'outil ↗</a>
+        <a href="#screens">Voir l'interface ↓</a>
+        <small>100 % local sans envoi de prix d'achat · Barème proportionnel art. A444-91 &amp; taux départementaux DMTO intégrés</small>
+      </div>
+      <div class="stage" aria-label="Barème des droits de mutation et émoluments proportionnels de notaire"><details><summary>Voir l’exemple · Taxe départementale (DMTO)</summary><div><b>Ancien</b> · 5,00 % / 4,50 % / 3,80 %*</div><div><b>Neuf / VEFA</b> · TPF réduite 0,715 %</div></details><details><summary>Voir l’exemple · Taxe communale + frais d'assiette</summary><div><b>Ancien</b> · 1,20 % + 2,37 % du dép.</div><div><b>Neuf / VEFA</b> · Inclus dans TPF</div></details><details><summary>Voir l’exemple · Contribution de sécurité immobilière</summary><div><b>Ancien</b> · 0,10 % (min. 15 €)</div><div><b>Neuf / VEFA</b> · 0,10 % (min. 15 €)</div></details>
+        <table class="tbl">
+          <thead><tr><th>Composante des frais</th><th>Ancien</th><th>Neuf / VEFA</th></tr></thead>
+          <tbody>
+            <tr><td>Taxe départementale (DMTO)</td><td>5,00 % / 4,50 % / 3,80 %*</td><td>TPF réduite 0,715 %</td></tr>
+            <tr><td>Taxe communale + frais d'assiette</td><td>1,20 % + 2,37 % du dép.</td><td>Inclus dans TPF</td></tr>
+            <tr><td>Contribution de sécurité immobilière</td><td>0,10 % (min. 15 €)</td><td>0,10 % (min. 15 €)</td></tr>
+            <tr><td>Émoluments HT (tranches A444-91)</td><td>3,870 % → 0,799 % (+ TVA 20 %)</td><td>Idem (min. 90 € HT)</td></tr>
+            <tr><td>Débours &amp; formalités (estimatif)</td><td>~1 200 € (paramétrable)</td><td>~1 200 € (paramétrable)</td></tr>
+          </tbody>
+        </table>
+        <output>*Loi de finances 2025 : taux majoritaire porté à 5,00 % dans la majorité des départements, 4,50 % (standard / primo-accédant exonéré selon département) ou 3,80 % (Indre 36 / Mayotte 976).</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Trois postes à anticiper avant de signer le compromis</h2>
+      <ol class="steps">
+        <li><strong>Droits et taxes selon la nature du bien et le département</strong><span>Dans l'ancien, sélectionnez le taux départemental applicable (<code>5,00 %</code> relevé loi de finances 2025, <code>4,50 %</code> taux standard ou primo-accédant maintenu par certains départements, ou <code>3,80 %</code> dans l'Indre et à Mayotte), auquel s'ajoutent <code>1,20 %</code> pour la commune, <code>2,37 %</code> de frais d'assiette et la CSI (<code>0,10 %</code>). En neuf/VEFA, seule la taxe de publicité foncière réduite (<code>0,715 %</code>) et la CSI s'appliquent.</span></li>
+        <li><strong>Émoluments réglementés par tranches (art. A444-91)</strong><span>Calcul exact des 4 tranches dégressives HT — <code>3,870 %</code> (≤ 6 500 €), <code>1,596 %</code> (6 500–17 000 €), <code>1,064 %</code> (17 000–60 000 €) et <code>0,799 %</code> (&gt; 60 000 €), avec plancher de <code>90 € HT</code>, remise facultative de <code>20 %</code> au-delà de <code>100 000 €</code> et TVA à <code>20 %</code>.</span></li>
+        <li><strong>Débours administratifs ajustables et coût global d'achat</strong><span>Personnalisez la provision pour débours et formalités (par défaut <code>1 200 €</code>) et obtenez instantanément le pourcentage réel des frais ainsi que le budget total à financer.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Aperçu sur ordinateur et mobile</h2>
+      <p>Comparez en un clic le coût d'un même bien dans l'ancien ou dans le neuf, observez la répartition graphique entre impôts, honoraires réglementés et débours, et ajustez l'abattement primo-accédant ou les frais de garantie. Cliquez sur une image pour l'agrandir.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Interface ordinateur de Frais de notaire France v003 montrant la décomposition entre droits de mutation, émoluments et débours"></button>
+          <figcaption>Ordinateur · Décomposition complète des frais de notaire dans l'ancien et le neuf</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Interface mobile de Frais de notaire France v003 pour estimer son budget lors d'une visite immobilière"></button>
+          <figcaption>Mobile · Calcul immédiat du budget total lors d'une visite de bien</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Références légales et avertissement</h2>
+      <p class="note"><strong>Cadre réglementaire et clause de non-responsabilité :</strong> ce simulateur repose sur l'article A444-91 du Code de commerce (tarif réglementé des notaires) et les taux français de droits de mutation à titre onéreux (DMTO) incluant l'option départementale jusqu'à <code>5,00 %</code> issue de la loi de finances 2025. Il fonctionne 100 % localement sans collecter vos projets d'achat et fournit une estimation indicative : il ne constitue pas un devis notarial ni un conseil juridique ou fiscal. Demandez une provision chiffrée à votre étude notariale ou consultez <a href="https://www.service-public.fr/particuliers/vosdroits/F17701">Service-Public.fr (frais de notaire) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/fr-frais-notaire/?lang=fr">Ouvrir l'outil ↗</a>
+      <a href="https://peterkuo.github.io/fr-frais-notaire/offline.html" download>Télécharger la version hors ligne</a>
+    </section>
+
+    <section id="more">
+      <h2>Autres outils pour la France</h2>
+      <div class="more">
+        <a href="../fr-preavis-lettre/">Préavis de bail France (FR)</a>
+        <a href="../fr-depot-garantie/">Restitution Dépôt de Garantie (10 %)</a>
+        <a href="../fr-quotient-familial/">Quotient Familial Impôts (FR)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v003 · <a href="https://github.com/peterkuo/fr-frais-notaire/blob/99e0c90d7c5c0060b3500378d4e54eb71c1a099a/LICENSE">MIT</a> · <a href="https://www.economie.gouv.fr/particuliers/gerer-mon-argent/investir-dans-limmobilier/achat-dun-bien-immobilier-quels-frais-de-notaire-devez-vous-payer?xtor=ES-39-%5BBI_235_20210928%5D-20210928-%5Bhttps%3A%2F%2Fwww.economie.gouv.fr%2Fparticuliers%2Ffrais-notaire-achat-immobilier%5D">economie.gouv.fr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/fr/fr-frais-notaire/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/fr-frais-notaire/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Fermer</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

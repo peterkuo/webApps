@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Wypowiedzenie i Ekwiwalent za Urlop｜TaiOne</title>
+  <meta name="description" content="Wyznacz okres wypowiedzenia umowy o pracę i dokładny ostatni dzień zatrudnienia (art. 34, 36, 36¹ Kodeksu pracy) oraz policz ekwiwalent pieniężny za niewykorzystany urlop (art. 171 KP, współczynnik 20,92 / 20,75 / 20,83).">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/pl/pl-wypowiedzenie/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/pl/pl-wypowiedzenie/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/pl/pl-wypowiedzenie/">
+  <meta property="og:title" content="Wypowiedzenie i Ekwiwalent za Urlop｜TaiOne">
+  <meta property="og:description" content="Kalkulator okresu wypowiedzenia (2 tyg. / 1 mies. / 3 mies. oraz okres próbny) i ekwiwalentu za urlop wg polskiego Kodeksu pracy.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/pl/pl-wypowiedzenie/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wypowiedzenie i Ekwiwalent za Urlop｜TaiOne">
+  <meta name="twitter:description" content="Sprawdź datę rozwiązania umowy, ostrzeżenie o przekroczeniu progu stażu w trakcie wypowiedzenia oraz kwotę ekwiwalentu za urlop.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/pl/pl-wypowiedzenie/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Wypowiedzenie i Ekwiwalent za Urlop","url":"https://peterkuo.github.io/pl-wypowiedzenie/","applicationCategory":"FinanceApplication","inLanguage":"pl","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"PLN"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Wyznacz okres wypowiedzenia umowy o pracę i ostatni dzień zatrudnienia oraz oblicz ekwiwalent za niewykorzystany urlop według polskiego Kodeksu pracy.","image":"https://peterkuo.github.io/webApps/about/cards/pl-wypowiedzenie.svg"}</script>
+  <meta name="editorial-guide" content="pl-wypowiedzenie">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#8c1d33;--pale:#fbf3f5;--line:#e4cdd2;--muted:#5b4a4e;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f4e3e7;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="pl-wypowiedzenie"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/pl-wypowiedzenie/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-wypowiedzenie/"><link rel="alternate" hreflang="pl" href="https://peterkuo.github.io/webApps/about/pl/pl-wypowiedzenie/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/pl-wypowiedzenie/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-wypowiedzenie/">繁體中文</a><span lang="pl" aria-current="page">Polski</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=pl"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=pl&amp;tag=regional&amp;region=PL">Narzędzia dla Polski ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Spis treści strony">
+    <b>Na tej stronie</b>
+    <a href="#start">Przegląd</a>
+    <a href="#how">Jak to działa</a>
+    <a href="#screens">Zrzuty ekranu</a>
+    <a href="#details">Przepisy i offline</a>
+    <a href="#more">Więcej narzędzi</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">v001 · Beta · Polska</div>
+        <h1>Wypowiedzenie i Ekwiwalent za Urlop</h1>
+        <p>Sprawdź długość okresu wypowiedzenia oraz dokładny ostatni dzień pracy według Kodeksu pracy (art. 34, 36 i 36¹ KP), a także policz ekwiwalent pieniężny za niewykorzystany urlop wypoczynkowy (art. 171 KP) z aktualnym współczynnikiem urlopowym.</p>
+        <a class="cta" href="https://peterkuo.github.io/pl-wypowiedzenie/?lang=pl">Otwórz kalkulator ↗</a>
+        <a href="#screens">Zobacz zrzuty ↓</a>
+        <small>Kontrola uchwały SN o stażu · eksport CSV i karta A4 · 100% lokalnie bez wysyłania dat.</small>
+      </div>
+      <div class="stage" aria-label="Okresy wypowiedzenia i współczynniki urlopowe w Polsce"><details><summary>Zobacz przykład · Staż &lt; 6 miesięcy (art. 36 KP)</summary><div><b>Wymiar</b> · 2 tygodnie</div><div><b>Koniec okresu / Współczynnik</b> · Kończy się zawsze w sobotę</div></details><details><summary>Zobacz przykład · Staż 6 mies. – 3 lata / ≥ 3 lata</summary><div><b>Wymiar</b> · 1 mies. / 3 mies.</div><div><b>Koniec okresu / Współczynnik</b> · Ostatni dzień miesiąca (lub skrócenie art. 36¹)</div></details><details><summary>Zobacz przykład · Okres próbny (art. 34 KP)</summary><div><b>Wymiar</b> · 3 dni / 1 tydz. / 2 tyg.</div><div><b>Koniec okresu / Współczynnik</b> · Dni robocze bez niedziel i świąt (z Wigilią)</div></details>
+        <table class="tbl">
+          <thead><tr><th>Zasada Kodeksu pracy</th><th>Wymiar</th><th>Koniec okresu / Współczynnik</th></tr></thead>
+          <tbody>
+            <tr><td>Staż &lt; 6 miesięcy (art. 36 KP)</td><td>2 tygodnie</td><td>Kończy się zawsze w sobotę</td></tr>
+            <tr><td>Staż 6 mies. – 3 lata / ≥ 3 lata</td><td>1 mies. / 3 mies.</td><td>Ostatni dzień miesiąca (lub skrócenie art. 36¹)</td></tr>
+            <tr><td>Okres próbny (art. 34 KP)</td><td>3 dni / 1 tydz. / 2 tyg.</td><td>Dni robocze bez niedziel i świąt (z Wigilią)</td></tr>
+            <tr><td>Ekwiwalent (współczynnik, art. 171)</td><td>20,92 (2026 r.)</td><td>20,75 (II–XII 2025 r.) · 20,83 (I 2025 r.)</td></tr>
+          </tbody>
+        </table>
+        <output>Automatycznie wykrywa przypadek, gdy sam bieg okresu wypowiedzenia powoduje przekroczenie progu 6 miesięcy lub 3 lat stażu (uchwała SN).</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Jak wyliczyć termin i ekwiwalent w trzech krokach</h2>
+      <ol class="steps">
+        <li><strong>Wskaż umowę i daty</strong><span>Wybierz umowę na czas nieokreślony/określony lub okres próbny, podaj datę zatrudnienia oraz datę złożenia wypowiedzenia.</span></li>
+        <li><strong>Podaj pensję i urlop</strong><span>Wpisz wynagrodzenie zasadnicze brutto (opcjonalnie zmienne premie z 3 miesięcy), wymiar etatu (1/1, 3/4, 1/2, 1/3, 1/4) oraz zaległe dni lub godziny urlopu.</span></li>
+        <li><strong>Odbierz harmonogram i kartę A4</strong><span>Sprawdź datę początku i końca biegu wypowiedzenia, stawkę dzienną i godzinową ekwiwalentu brutto oraz pobierz CSV lub kartę A4.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Widok na komputerze i telefonie</h2>
+      <p>Na desktopie formularz sąsiaduje z harmonogramem rozwiązania umowy i wyliczeniem ekwiwalentu; na telefonie szybko przełączysz się na kartę Wynik i karta A4. Kliknij obrazek, aby powiększyć.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Zrzut ekranu kalkulatora Wypowiedzenie i Ekwiwalent na komputerze: daty wypowiedzenia i tabela ekwiwalentu"></button>
+          <figcaption>Widok desktopowy — harmonogram wypowiedzenia i rozbicie ekwiwalentu za urlop</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Zrzut ekranu kalkulatora Wypowiedzenie i Ekwiwalent na smartfonie"></button>
+          <figcaption>Widok mobilny — czytelne zestawienie terminów i kwot na telefonie</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Podstawa prawna i tryb offline</h2>
+      <p class="note"><strong>Wyłącznie do celów orientacyjnych:</strong> kalkulator stosuje przepisy ustawy Kodeks pracy (art. 30 § 2¹, art. 34, art. 36, art. 36¹, art. 171) oraz rozporządzenia MPiPS z 8.01.1997 r. (ze współczynnikami 2025–2026) i nie stanowi porady prawnej. Wyjaśnienia prawa pracy publikuje <a href="https://www.gov.pl/web/rodzina/prawo-pracy">Ministerstwo Rodziny, Pracy i Polityki Społecznej (gov.pl) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/pl-wypowiedzenie/?lang=pl">Otwórz kalkulator ↗</a>
+      <a href="https://peterkuo.github.io/pl-wypowiedzenie/offline.html" download>Pobierz wersję offline (HTML)</a>
+    </section>
+
+    <section id="more">
+      <h2>Więcej narzędzi dla Polski</h2>
+      <div class="more">
+        <a href="../pl-pit-netto/">Kalkulator UoP Brutto–Netto</a>
+        <a href="../pl-l4-chorobowe/">Kalkulator Wynagrodzenia L4</a>
+        <a href="../pl-uop-vs-b2b/">Kalkulator UoP vs B2B</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/pl-wypowiedzenie/blob/50284a31b762e8a33bbf8140814debc27514980d/LICENSE">MIT</a> · <a href="https://www.gov.pl/web/rodzina/ustanie-stosunku-pracy">gov.pl</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/pl/pl-wypowiedzenie/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/pl-wypowiedzenie/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Zamknij</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

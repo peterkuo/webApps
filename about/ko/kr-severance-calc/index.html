@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>퇴직금·주휴수당 검산기 (KR)｜TaiOne</title>
+  <meta name="description" content="근로자퇴직급여 보장법 및 근로기준법에 따른 법정 퇴직금과 주휴수당 검산기입니다. 퇴사 전 3개월 실제 일수(89~92일), 상여금·미사용 연차수당 3/12 가산, 1일 통상임금 비교를 반영하고 2026년 최저시급 10,320원 기준으로 주휴수당 과소지급 여부를 확인합니다.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ko/kr-severance-calc/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/kr-severance-calc/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ko/kr-severance-calc/">
+  <meta property="og:title" content="퇴직금·주휴수당 검산기 (KR)｜TaiOne">
+  <meta property="og:description" content="퇴직금 평균임금 3개월 실제 일수(89~92일)와 상여금 3/12, 주 15시간 이상 아르바이트 주휴수당 미지급 여부를 오프라인으로 정확히 검산하세요.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ko/kr-severance-calc/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="퇴직금·주휴수당 검산기 (KR)｜TaiOne">
+  <meta name="twitter:description" content="법정 퇴직금(상여금·연차수당 3/12 + 통상임금 비교)과 2026년 최저시급 10,320원 기준 주휴수당 감사 계산기.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ko/kr-severance-calc/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"퇴직금·주휴수당 검산기 (KR)","url":"https://peterkuo.github.io/kr-severance-calc/","applicationCategory":"UtilitiesApplication","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"근로자퇴직급여 보장법과 근로기준법(2026년 최저시급 10,320원)에 따라 법정 퇴직금과 주휴수당을 기기 내에서 검산하는 오프라인 웹 앱입니다.","image":"https://peterkuo.github.io/webApps/about/cards/kr-severance-calc.svg"}</script>
+  <meta name="editorial-guide" content="kr-severance-calc">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",sans-serif;--accent:#1f4e68;--pale:#eff5f9;--line:#cbdbe5;--muted:#4e616d;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="kr-severance-calc"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-severance-calc/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-severance-calc/"><link rel="alternate" hreflang="ko" href="https://peterkuo.github.io/webApps/about/ko/kr-severance-calc/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/kr-severance-calc/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/kr-severance-calc/">繁體中文</a><span lang="ko" aria-current="page">한국어</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ko&amp;tag=regional&amp;region=KR">대한민국 도구 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="목차">
+    <b>이 페이지 목차</b>
+    <a href="#start">법정 공식과 2026 기준</a>
+    <a href="#how">핵심 검산 기능 3단계</a>
+    <a href="#screens">화면 미리보기</a>
+    <a href="#details">법적 근거 및 면책</a>
+    <a href="#more">다른 대한민국 도구</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">대한민국 KR · 퇴직급여법 &amp; 2026 최저시급 10,320원 · v002</div>
+        <h1>퇴직금·주휴수당 검산기 (KR)</h1>
+        <p>퇴직할 때나 주 15시간 이상 아르바이트를 할 때 가장 자주 누락되는 두 가지 법정 수당을 한 화면에서 검산합니다. <strong>퇴직금</strong>은 마지막 근무일 다음 날 기준 직전 3개월 실제 일수(89~92일)와 상여금·연차수당 3/12, 1일 통상임금 하한 비교까지 정확히 반영하며, <strong>주휴수당</strong>은 2026년 최저시급 10,320원 대비 과소지급 차액을 바로 잡아냅니다.</p>
+        <a class="cta" href="https://peterkuo.github.io/kr-severance-calc/?lang=ko">검산기 열기 ↗</a>
+        <a href="#screens">화면 미리보기 ↓</a>
+        <small>89~92일 실제 일수 계산 · 상여금·연차수당 3/12 가산 · 주휴수당 과소지급 감사</small>
+      </div>
+      <div class="stage" aria-label="대한민국 법정 퇴직금 및 주휴수당 핵심 산식표"><details><summary>예시 보기 · 법정 퇴직금</summary><div><b>지급 요건</b> · 계속근로 1년 이상 · 주 15시간 이상</div><div><b>산식 및 2026년 기준</b> · 적용 일급 × 30일 × (총 재직일수 ÷ 365)</div></details><details><summary>예시 보기 · 1일 평균임금</summary><div><b>지급 요건</b> · 퇴사일 직전 3개월(실제 89~92일)</div><div><b>산식 및 2026년 기준</b> · (3개월 급여 + 상여금×3/12 + 연차수당×3/12) ÷ 실제 일수</div></details><details><summary>예시 보기 · 주휴수당</summary><div><b>지급 요건</b> · 주 소정근로 15시간 이상 · 개근</div><div><b>산식 및 2026년 기준</b> · (주 소정근로시간 ÷ 40) × 8시간 × 시급 (최대 8시간)</div></details>
+        <table class="tbl">
+          <thead><tr><th>법정 급여</th><th>지급 요건</th><th>산식 및 2026년 기준</th></tr></thead>
+          <tbody>
+            <tr><td>법정 퇴직금</td><td>계속근로 1년 이상 · 주 15시간 이상</td><td>적용 일급 × 30일 × (총 재직일수 ÷ 365)</td></tr>
+            <tr><td>1일 평균임금</td><td>퇴사일 직전 3개월(실제 89~92일)</td><td>(3개월 급여 + 상여금×3/12 + 연차수당×3/12) ÷ 실제 일수</td></tr>
+            <tr><td>주휴수당</td><td>주 소정근로 15시간 이상 · 개근</td><td>(주 소정근로시간 ÷ 40) × 8시간 × 시급 (최대 8시간)</td></tr>
+            <tr><td>2026년 최저시급</td><td>고용노동부 2026년 고시</td><td>시간당 10,320원 (주휴 포함 환산 12,384원)</td></tr>
+          </tbody>
+        </table>
+        <output>근로기준법 제2조에 따라 산출된 1일 평균임금이 1일 통상임금보다 낮을 경우, 법적으로 더 높은 1일 통상임금을 기준으로 퇴직금을 지급해야 합니다.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>퇴직 정산서와 주급을 정확히 검산하는 3단계</h2>
+      <ol class="steps">
+        <li><strong>실제 일수(89~92일) 및 상여금·연차수당 3/12 정밀 반영</strong><span>단순히 90일로 나누는 약식 계산과 달리, 입사일과 퇴사일(마지막 근무일 다음 날)을 입력하면 해당 3개월의 실제 달력 일수를 산출하고 연간 상여금 및 전년도 미사용 연차수당의 3/12을 정확히 가산합니다.</span></li>
+        <li><strong>1일 통상임금 비교 및 자격 요건 자동 판정</strong><span>최근 3개월 임금이 줄어 평균임금이 낮아졌을 때 1일 통상임금을 입력하면 더 큰 금액으로 자동 적용되며, 1년 이상·주 15시간 이상 충족 여부도 함께 점검합니다.</span></li>
+        <li><strong>주휴수당 감사 및 월 환산 부족액 확인</strong><span>‘주휴수당 감사’ 탭에서 <code>2026 최저시급 10,320원</code> 버튼과 근로시간을 선택하고 실제 수령한 주급을 입력하면, 주휴 포함 실질 시급과 월 환산 부족액을 즉시 계산해 줍니다.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>데스크톱 및 모바일 화면 미리보기</h2>
+      <p>상단 탭으로 ‘퇴직금 검산’과 ‘주휴수당 감사’를 오가며, 검산 내역 복사와 URL 해시 공유도 지원합니다. 이미지를 누르면 확대해 볼 수 있습니다.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="퇴직금·주휴수당 검산기 데스크톱 화면: 입사일·퇴사일·3개월 급여·상여금 입력과 법정 퇴직금 상세 산출 내역"></button>
+          <figcaption>데스크톱 · 3개월 산정 기간과 평균임금·통상임금 비교 결과를 상세 표로 확인</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="퇴직금·주휴수당 검산기 모바일 화면: 2026 최저시급과 근로시간 입력으로 주휴수당 과소지급 확인"></button>
+          <figcaption>모바일 · 아르바이트 주급이나 퇴직 정산서를 받은 자리에서 누락 금액 즉시 검산</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>법적 근거 및 면책 고지</h2>
+      <p class="note"><strong>안내 및 면책 고지:</strong> 이 검산기는 「근로자퇴직급여 보장법」, 「근로기준법」 및 고용노동부 고시 2026년 최저임금(시급 10,320원)을 기준으로 제작되었습니다. 모든 입력값은 기기 내 브라우저에서만 계산·저장되며 서버로 전송되지 않습니다. 퇴직소득세 원천징수나 계속근로기간 예외 사유 등 구체적인 노무·세무 판단은 <a href="https://www.moel.go.kr/">고용노동부 ↗</a> 안내를 참고하시기 바랍니다. 본 결과는 참고용 단순 검산치이며 공식 법률·노무·세무 자문이 아닙니다.</p>
+      <a class="cta" href="https://peterkuo.github.io/kr-severance-calc/?lang=ko">검산기 열기 ↗</a>
+      <a href="https://peterkuo.github.io/kr-severance-calc/offline.html" download>오프라인 HTML 저장</a>
+    </section>
+
+    <section id="more">
+      <h2>함께 쓰면 좋은 대한민국 도구</h2>
+      <div class="more">
+        <a href="../kr-annual-leave/">연차 일수·미사용 수당 계산기 (KR)</a>
+        <a href="../kr-salary-net/">한국 연봉 실수령액·4대보험 계산기</a>
+        <a href="../kr-card-25/">연말정산 카드 25% 황금비율 계산기</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/kr-severance-calc/blob/8ccecdfab159066e88159bcf2d795d8a244a38af/LICENSE">MIT</a> · <a href="https://1350.moel.go.kr/home/hp/data/faqView.do?faq_idx=1000000808">1350.moel.go.kr</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/kr-severance-calc/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/kr-severance-calc/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">닫기</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

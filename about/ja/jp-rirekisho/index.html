@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>JIS 履歴書作成｜TaiOne</title>
+  <meta name="description" content="会員登録なし・完全ローカルで作成できるJIS規格（A4／B5）履歴書ビルダー。生年月日から早生まれ（4月1日以前）を含めて学歴を和暦・西暦で自動計算し、30×40mm証明写真のトリミングとPDF保存まで対応。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/">
+  <meta property="og:title" content="JIS 履歴書作成｜TaiOne">
+  <meta property="og:description" content="日本の就活履歴書で和暦計算に迷わない！学歴・職歴の自動換算と証明写真トリミングまで一括。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JIS 履歴書作成｜TaiOne">
+  <meta name="twitter:description" content="厚労省様式例・JIS A4/B5対応。早生まれ判定付き和暦学歴自動計算とローカル証明写真トリミングで安全にPDF出力。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JIS 履歴書作成","url":"https://peterkuo.github.io/jp-rirekisho/","applicationCategory":"BusinessApplication","inLanguage":"ja","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"サーバー送信なし・完全オフライン対応の日本JIS A4/B5履歴書作成アプリ。早生まれ考慮の和暦学歴自動計算と証明写真ローカル整形に対応。","image":"https://peterkuo.github.io/webApps/about/cards/jp-rirekisho.svg"}</script>
+  <meta name="editorial-guide" content="jp-rirekisho">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;--accent:#23446b;--pale:#f0f4f9;--line:#ccd7e4;--muted:#4e5f73;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#27384d;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfe7f2;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#314357}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="jp-rirekisho"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/"><link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/jp-rirekisho/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-rirekisho/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/">繁體中文</a><span lang="ja" aria-current="page">日本語</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=ja"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=ja&amp;tag=regional&amp;region=JP">日本向けツール一覧 ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="ページ内目次">
+    <b>目次</b>
+    <a href="#start">概要</a>
+    <a href="#how">使い方</a>
+    <a href="#screens">画面イメージ</a>
+    <a href="#details">準拠様式とオフライン版</a>
+    <a href="#more">関連ツール</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">日本規格・就職転職書類・v003 · Beta</div>
+        <h1>JIS 履歴書作成</h1>
+        <p>就活・転職で個人情報や証明写真を外部サービスへ登録することに不安がある方へ。ブラウザ内だけでJIS規格（A4／B5）および厚生労働省推奨様式の履歴書を作成し、早生まれを考慮した学歴自動計算から3:4証明写真トリミング、PDF印刷まで完全に端末内で完結します。</p>
+        <a class="cta" href="https://peterkuo.github.io/jp-rirekisho/?lang=ja">アプリを開く ↗</a>
+        <a href="#screens">画面イメージを見る ↓</a>
+        <small>登録不要・データ＆顔写真はサーバー送信ゼロ・完全ローカル動作</small>
+      </div>
+      <div class="stage" aria-label="JIS規格サイズ・学年判定・改元境界の仕様一覧"><details><summary>例を見る · 用紙サイズ</summary><div><b>準拠ルール・仕様</b> · A4（210×297mm）／B5（182×257mm）</div><div><b>切替・自動処理</b> · 印刷用 @page 自動追従</div></details><details><summary>例を見る · 学年境界（早生まれ）</summary><div><b>準拠ルール・仕様</b> · 学校教育法（4月2日〜翌4月1日生まれ）</div><div><b>切替・自動処理</b> · 浪人・留年 +1/+2年加算可</div></details><details><summary>例を見る · 元号境界（改元）</summary><div><b>準拠ルール・仕様</b> · 2019年4月＝平成31年／5月＝令和元年</div><div><b>切替・自動処理</b> · 和暦 ⇄ 西暦 ワンタップ一括変換</div></details>
+        <table class="tbl">
+          <thead><tr><th>対応項目</th><th>準拠ルール・仕様</th><th>切替・自動処理</th></tr></thead>
+          <tbody>
+            <tr><td>用紙サイズ</td><td>A4（210×297mm）／B5（182×257mm）</td><td>印刷用 @page 自動追従</td></tr>
+            <tr><td>学年境界（早生まれ）</td><td>学校教育法（4月2日〜翌4月1日生まれ）</td><td>浪人・留年 +1/+2年加算可</td></tr>
+            <tr><td>元号境界（改元）</td><td>2019年4月＝平成31年／5月＝令和元年</td><td>和暦 ⇄ 西暦 ワンタップ一括変換</td></tr>
+            <tr><td>証明写真</td><td>30×40mm（3:4比率）Canvasトリミング</td><td>中央／顔上寄せ切替・端末内保存</td></tr>
+          </tbody>
+        </table>
+        <output>※ 厚生労働省「新たな履歴書様式例」（性別欄の任意化）を標準採用。従来の通勤時間・扶養家族欄の表示も切り替えられます。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>3ステップで美しいJIS履歴書を作成</h2>
+      <ol class="steps">
+        <li><strong>基本情報と証明写真を入力</strong><span>氏名・ふりがな・生年月日・住所などを入力し、写真を選ぶとブラウザ内のCanvas処理で自動的に3:4比率へ整形されます。</span></li>
+        <li><strong>学歴タイムラインを自動反映</strong><span>生年月日と最終学歴（高校〜大学院修士）、浪人・留年年数を選ぶと、早生まれ判定を含めた入学・卒業年月が和暦／西暦で自動生成されます。</span></li>
+        <li><strong>A4／B5プレビューからPDF保存</strong><span>入力と並行してリアルタイムに履歴書プレビューを確認でき、ブラウザの「印刷 / PDF保存」から余白なしのきれいなPDFファイルに出力できます。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>実際の操作画面</h2>
+      <p>デスクトップでは左に入力フォーム・右にJIS履歴書のリアルタイムプレビューを並べて編集でき、スマホでも入力タブとプレビュータブを軽快に往復できます。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="JIS 履歴書作成のデスクトップ画面"></button>
+          <figcaption>PC版：入力フォームとJIS規格リアルタイムプレビューの2画面構成</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="JIS 履歴書作成のスマートフォン画面"></button>
+          <figcaption>スマホ版：学歴自動計算とワンタップでの和暦／西暦切替</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>準拠様式・プライバシー・オフライン版</h2>
+      <p class="note"><strong>ご注意：</strong>本ツールはブラウザ内のみで動作する参考作成・学年試算ツールであり、公式の証明や法的な意見を提供するものではありません。提出先企業の指定様式がある場合はそちらを優先してください。すべての入力テキストと証明写真画像は端末内のブラウザ（localStorage）にのみ保存されます。参照基準：<a href="https://www.mhlw.go.jp/stf/newpage_18048.html">厚生労働省「新たな履歴書様式例の作成について」↗</a>、学校教育法および元号を改める政令。</p>
+      <a class="cta" href="https://peterkuo.github.io/jp-rirekisho/?lang=ja">アプリを開く ↗</a>
+      <a href="https://peterkuo.github.io/jp-rirekisho/offline.html" download>オフライン版 HTML を保存</a>
+    </section>
+
+    <section id="more">
+      <h2>日本向け関連ツール</h2>
+      <div class="more">
+        <a href="../jp-wareki-lens/">和暦・卒業年・厄年 早見ルーラー</a>
+        <a href="../jp-rent-audit/">賃貸初期費用監査機</a>
+        <a href="../jp-invoice-calc/">源泉10.21%＆インボイス速算</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v003 · <a href="https://github.com/peterkuo/jp-rirekisho/blob/9a671fef27b20b037b8ecdc5a8e2ab1155ba6696/LICENSE">MIT</a> · <a href="https://www.hellowork.mhlw.go.jp/doc/kouroushourirekisho.pdf">hellowork.mhlw.go.jp</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/jp-rirekisho/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">閉じる</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>INSS e IRRF Líquido (Brasil)｜TaiOne</title>
+  <meta name="description" content="Calcule seu salário líquido CLT no Brasil com INSS progressivo por faixa (7,5% a 14%) e compare automaticamente Deduções Legais versus Desconto Simplificado do IRRF (2025 e 2026).">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/pt/br-inss-irrf/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/br-inss-irrf/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/pt/br-inss-irrf/">
+  <meta property="og:title" content="INSS e IRRF Líquido (Brasil)｜TaiOne">
+  <meta property="og:description" content="Simule seu holerite CLT líquido com INSS progressivo (2026) e comparação automática entre dedução legal e desconto simplificado no IRRF.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/pt/br-inss-irrf/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="INSS e IRRF Líquido (Brasil)｜TaiOne">
+  <meta name="twitter:description" content="Calculadora offline de salário líquido CLT (INSS + IRRF 2025 e 2026) para o Brasil.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/pt/br-inss-irrf/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"INSS e IRRF Líquido (Brasil)","url":"https://peterkuo.github.io/br-inss-irrf/","applicationCategory":"FinanceApplication","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Calculadora offline de salário líquido CLT no Brasil com faixas progressivas de INSS e comparativo de IRRF (deduções legais vs. desconto simplificado).","image":"https://peterkuo.github.io/webApps/about/cards/br-inss-irrf.svg"}</script>
+  <meta name="editorial-guide" content="br-inss-irrf">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#0f5c43;--pale:#eef6f2;--line:#c4ddd1;--muted:#476258;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#d8ece2;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="br-inss-irrf"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/br-inss-irrf/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/br-inss-irrf/"><link rel="alternate" hreflang="pt" href="https://peterkuo.github.io/webApps/about/pt/br-inss-irrf/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/br-inss-irrf/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/br-inss-irrf/">繁體中文</a><span lang="pt" aria-current="page">Português</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=pt"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=pt&amp;tag=regional&amp;region=BR">Ferramentas do Brasil ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Sumário da página">
+    <b>Nesta página</b>
+    <a href="#start">Visão geral</a>
+    <a href="#how">Como funciona</a>
+    <a href="#screens">Telas do app</a>
+    <a href="#details">Fontes e offline</a>
+    <a href="#more">Mais apps BR</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">v002 · Beta</div>
+        <h1>INSS e IRRF Líquido (Brasil)</h1>
+        <p>Veja na hora quanto sobra no bolso em um salário CLT: o app calcula cada fatia do INSS progressivo até o teto e escolhe automaticamente entre Deduções Legais e Desconto Simplificado para pagar menos IRRF.</p>
+        <a class="cta" href="https://peterkuo.github.io/br-inss-irrf/?lang=pt">Abrir calculadora ↗</a>
+        <a href="#screens">Ver capturas de tela ↓</a>
+        <small>100% no navegador · funciona offline · Português e English</small>
+      </div>
+      <div class="stage" aria-label="Faixas progressivas do INSS 2026"><details><summary>Ver exemplo · Até R$ 1.621,00</summary><div><b>Alíquota</b> · 7,5%</div><div><b>Parcela a deduzir</b> · R$ 0,00</div></details><details><summary>Ver exemplo · R$ 1.621,01 a R$ 2.902,84</summary><div><b>Alíquota</b> · 9,0%</div><div><b>Parcela a deduzir</b> · R$ 24,32</div></details><details><summary>Ver exemplo · R$ 2.902,85 a R$ 4.354,27</summary><div><b>Alíquota</b> · 12,0%</div><div><b>Parcela a deduzir</b> · R$ 111,40</div></details>
+        <table class="tbl">
+          <thead><tr><th>Faixa INSS 2026</th><th>Alíquota</th><th>Parcela a deduzir</th></tr></thead>
+          <tbody>
+            <tr><td>Até R$ 1.621,00</td><td>7,5%</td><td>R$ 0,00</td></tr>
+            <tr><td>R$ 1.621,01 a R$ 2.902,84</td><td>9,0%</td><td>R$ 24,32</td></tr>
+            <tr><td>R$ 2.902,85 a R$ 4.354,27</td><td>12,0%</td><td>R$ 111,40</td></tr>
+            <tr><td>R$ 4.354,28 a R$ 8.475,55 (teto)</td><td>14,0%</td><td>R$ 198,49</td></tr>
+          </tbody>
+        </table>
+        <output>IRRF 2026: isenção até R$ 5.000,00 e redutor até R$ 7.350,00 (Lei nº 15.270/2025) · Simplificado R$ 607,20</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Como o cálculo funciona em 3 passos</h2>
+      <ol class="steps">
+        <li><strong>Informe salário e dependentes</strong><span>Digite o salário bruto mensal (ou toque em atalhos como salário mínimo e teto do INSS), ajuste o número de dependentes (R$ 189,59 cada) e inclua eventuais pensões alimentícias dedutíveis.</span></li>
+        <li><strong>Compare os dois métodos de IRRF</strong><span>Veja lado a lado a base de cálculo e o imposto pelas Deduções Legais (INSS + dependentes) frente ao Desconto Simplificado (R$ 607,20): o menor imposto é aplicado automaticamente.</span></li>
+        <li><strong>Acompanhe faixas e tabelas 2026/2025</strong><span>Confira as quatro fatias progressivas do INSS, o gráfico de salário líquido de R$ 1,5 mil a R$ 15 mil e alterne entre a tabela 2026 (Lei nº 15.270/2025) e a de 2025 para medir o ganho.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Como é a interface no dia a dia</h2>
+      <p>Painel direto com leitura do salário líquido, destaque de qual dedução do IRRF venceu e curva gráfica de ganho líquido por faixa salarial.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Tela de computador do INSS e IRRF Líquido mostrando comparativo de IRRF e tabela progressiva do INSS"></button>
+          <figcaption>Computador (1280×800): comparativo de IRRF e fatias progressivas do INSS</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Tela de celular do INSS e IRRF Líquido com presets de salário mínimo e teto do INSS"></button>
+          <figcaption>Celular (390×844): conferência rápida de holerite e propostas</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Base legal, privacidade e uso offline</h2>
+      <p class="note"><strong>Aviso importante:</strong> Cálculo local apenas para referência e não substitui orientação contábil, fiscal ou jurídica oficial. Utiliza a Portaria Interministerial MPS/MF nº 13/2026 (INSS 2026), Portaria MPS/MF nº 6/2025 (INSS 2025), Lei nº 15.270/2025 e as faixas da Receita Federal. Consulte sempre os valores oficiais nas <a href="https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026">Tabelas de IRRF da Receita Federal ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/br-inss-irrf/?lang=pt">Abrir calculadora ↗</a>
+      <a href="https://peterkuo.github.io/br-inss-irrf/offline.html" download>Baixar versão offline (.html)</a>
+    </section>
+
+    <section id="more">
+      <h2>Outras ferramentas do Brasil</h2>
+      <div class="more">
+        <a href="../br-clt-vs-pj/">Comparador CLT vs PJ (Brasil)</a>
+        <a href="../br-decimo-terceiro/">Calculadora 13º Salário (Brasil)</a>
+        <a href="../br-ferias-calc/">Férias e Abono CLT (Brasil)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/br-inss-irrf/blob/bfc171139313df6460a73e0174857de1daa2d1d6/LICENSE">MIT</a> · <a href="https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal">gov.br</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/br-inss-irrf/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/br-inss-irrf/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Fechar</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

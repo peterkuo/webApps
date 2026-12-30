@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Kalkulator PPh 21 TER (Indonesia)｜TaiOne</title>
+  <meta name="description" content="Kalkulator PPh 21 Tarif Efektif Rata-rata (TER) sesuai PP No. 58/2023 dan PMK No. 168/2023: petakan status PTKP (TK/0–K/3) ke TER Kategori A, B, atau C untuk Januari–November, simulasikan lonjakan pajak bulan THR/bonus, dan hitung rekonsiliasi Pasal 17 bulan Desember.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/id/id-pph21-ter/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/id/id-pph21-ter/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/id/id-pph21-ter/">
+  <meta property="og:title" content="Kalkulator PPh 21 TER (Indonesia)｜TaiOne">
+  <meta property="og:description" content="Hitung potongan PPh 21 TER Kategori A/B/C bulanan, lonjakan pajak saat cair THR, serta kurang atau lebih potong Pasal 17 di bulan Desember.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/id/id-pph21-ter/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kalkulator PPh 21 TER (Indonesia)｜TaiOne">
+  <meta name="twitter:description" content="Simulasi PPh 21 TER bulanan (TK/0–K/3), dampak THR, grafik tangga tarif TER, dan rekonsiliasi tahunan Pasal 17 bulan Desember.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/id/id-pph21-ter/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator PPh 21 TER (Indonesia)","url":"https://peterkuo.github.io/id-pph21-ter/","applicationCategory":"FinanceApplication","inLanguage":"id","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"IDR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Kalkulator PPh 21 TER bulanan (PP No. 58/2023 & PMK No. 168/2023), simulasi THR/bonus, dan penghitungan ulang Pasal 17 bulan Desember.","image":"https://peterkuo.github.io/webApps/about/cards/id-pph21-ter.svg"}</script>
+  <meta name="editorial-guide" content="id-pph21-ter">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#a82424;--pale:#fdf2f2;--line:#e7caca;--muted:#6b4b4b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#3b2727;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#f7dede;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#453030}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#200707d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #ccb6b6;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="id-pph21-ter"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-pph21-ter/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-pph21-ter/"><link rel="alternate" hreflang="id" href="https://peterkuo.github.io/webApps/about/id/id-pph21-ter/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/id-pph21-ter/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/id-pph21-ter/">繁體中文</a><span lang="id" aria-current="page">Bahasa Indonesia</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=id"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=id&amp;tag=regional&amp;region=ID">Alat Indonesia ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Daftar isi halaman">
+    <b>Isi Halaman</b>
+    <a href="#start">Ringkasan</a>
+    <a href="#how">Cara Kerja</a>
+    <a href="#screens">Pratinjau Layar</a>
+    <a href="#details">Dasar Hukum</a>
+    <a href="#more">Alat Lainnya</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Indonesia · PP 58/2023 &amp; PMK 168/2023 · v002 · Beta</div>
+        <h1>Kalkulator PPh 21 TER (Indonesia)</h1>
+        <p>Sejak berlakunya <strong>PPh 21 Tarif Efektif Rata-rata (TER)</strong>, pemotongan pajak gaji Januari–November langsung mengalikan penghasilan bruto bulanan dengan persentase TER kategori A, B, atau C. Masalahnya, saat menerima <strong>THR atau bonus</strong>, lonjakan bruto satu bulan sering mendorong potongan ke lapisan TER jauh lebih tinggi hingga baru diseimbangkan kembali lewat <strong>penghitungan ulang Pasal 17 di bulan Desember</strong>.</p>
+        <a class="cta" href="https://peterkuo.github.io/id-pph21-ter/?lang=id">Buka Kalkulator ↗</a>
+        <a href="#screens">Lihat pratinjau ↓</a>
+        <small>Tabel resmi TER Kategori A/B/C · Grafik tangga tarif &amp; sisa ruang sebelum naik lapis · Rekonsiliasi Desember</small>
+      </div>
+      <div class="stage" aria-label="Ringkasan kategori TER PPh 21 dan rekonsiliasi Pasal 17 Desember"><details><summary>Lihat contoh · Kategori A</summary><div><b>Status PTKP</b> · TK/0  ·  TK/1  ·  K/0</div><div><b>PTKP Tahunan</b> · Rp 54 jt – Rp 58,5 jt</div></details><details><summary>Lihat contoh · Kategori B</summary><div><b>Status PTKP</b> · TK/2  ·  TK/3  ·  K/1  ·  K/2</div><div><b>PTKP Tahunan</b> · Rp 63 jt – Rp 67,5 jt</div></details><details><summary>Lihat contoh · Kategori C</summary><div><b>Status PTKP</b> · K/3</div><div><b>PTKP Tahunan</b> · Rp 72 jt</div></details>
+        <table class="tbl">
+          <thead><tr><th>Kategori TER</th><th>Status PTKP</th><th>PTKP Tahunan</th></tr></thead>
+          <tbody>
+            <tr><td>Kategori A</td><td><code>TK/0</code> · <code>TK/1</code> · <code>K/0</code></td><td>Rp 54 jt – Rp 58,5 jt</td></tr>
+            <tr><td>Kategori B</td><td><code>TK/2</code> · <code>TK/3</code> · <code>K/1</code> · <code>K/2</code></td><td>Rp 63 jt – Rp 67,5 jt</td></tr>
+            <tr><td>Kategori C</td><td><code>K/3</code></td><td>Rp 72 jt</td></tr>
+            <tr><td>Rekonsiliasi Des</td><td>Biaya Jabatan 5% (maks. 6 jt) + Pensiun</td><td>PKP × Tarif Pasal 17 (5%–35%)</td></tr>
+          </tbody>
+        </table>
+        <output>Contoh gaji bruto Rp 15 juta/bln (TK/0, Kategori A): Januari–November dipotong tarif TER lapisan menengah, tetapi saat cair 1× THR (bruto Rp 30 juta) tarif bulan itu melonjak sehingga sering memicu status lebih potong pada Desember.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Tiga cara memantau potongan TER bulanan hingga penyesuaian Desember</h2>
+      <ol class="steps">
+        <li><strong>Pemetaan otomatis PTKP ke TER A/B/C dan ruang aman kenaikan gaji</strong><span>Pilih status PTKP dari <code>TK/0</code> hingga <code>K/3</code> untuk menerapkan tabel TER resmi (0%–34%). Grafik tangga tarif menunjukkan posisi Anda saat ini serta berapa sisa rupiah sebelum menyentuh tarif TER berikutnya—berguna sebelum negosiasi kenaikan gaji atau tunjangan.</span></li>
+        <li><strong>Simulasi dampak THR/bonus dan pengurang iuran pensiun</strong><span>Tekan tombol cepat <code>1× Bruto</code> atau masukkan nominal THR/bonus tahunan untuk melihat lonjakan tarif TER di bulan pencairan, serta centang estimasi iuran pensiun karyawan (<code>BPJS ~3%</code> untuk JHT 2% + JP 1%) guna perhitungan neto Desember.</span></li>
+        <li><strong>Penghitungan ulang Pasal 17 Desember lengkap dengan pembulatan PKP</strong><span>Rincian tahunan otomatis menghitung total bruto setahun, Biaya Jabatan (5%, maksimal Rp 6.000.000/tahun), iuran pensiun, PKP yang dibulatkan ke bawah ke ribuan penuh, pajak Pasal 17 setahun, dan saldo kurang atau lebih potong di bulan Desember.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Pratinjau antarmuka Bahasa Indonesia &amp; Inggris</h2>
+      <p>Seluruh simulasi gaji, PTKP, dan THR tersimpan 100% lokal di browser (<code>localStorage</code>) tanpa unggahan data ke server mana pun. Klik gambar untuk memperbesar.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Tampilan desktop Kalkulator PPh 21 TER v002 Beta: pilihan PTKP, gaji bruto, simulasi THR, tangga tarif TER, dan rekonsiliasi Pasal 17 Desember"></button>
+          <figcaption>Desktop · Pantau potongan Jan–Nov, lonjakan bulan THR, dan rekonsiliasi Desember dalam satu layar</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Tampilan ponsel Kalkulator PPh 21 TER v002 Beta dengan potongan bulanan dan perkiraan gaji bersih"></button>
+          <figcaption>Ponsel · Cek cepat apakah tambahan tunjangan akan mendorong penghasilan ke lapis TER lebih tinggi</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Dasar Hukum &amp; Penafian</h2>
+      <p class="note"><strong>Penafian &amp; Dasar Regulasi:</strong> Kalkulator ini dibuat <strong>hanya untuk referensi estimasi lokal dan bukan merupakan nasihat pajak, hukum, maupun keuangan resmi</strong>. Penghitungan mengacu pada PP No. 58/2023, PMK No. 168/2023 (tabel TER Kategori A/B/C), PMK No. 101/PMK.010/2016 (PTKP), dan UU No. 7/2021 HPP (tarif progresif Pasal 17) periode 2025–2026 dengan asumsi pegawai tetap bekerja penuh 12 bulan. Verifikasikan Bukti Potong 1721-A1 resmi dengan HR atau <a href="https://www.pajak.go.id/" target="_blank" rel="noopener noreferrer">Direktorat Jenderal Pajak (DJP) ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/id-pph21-ter/?lang=id">Buka Kalkulator PPh 21 TER ↗</a>
+      <a href="https://peterkuo.github.io/id-pph21-ter/offline.html" download>Unduh versi offline</a>
+    </section>
+
+    <section id="more">
+      <h2>Alat Indonesia Lainnya</h2>
+      <div class="more">
+        <a href="../id-thr-calc/">Kalkulator THR &amp; Pajak TER (Indonesia)</a>
+        <a href="../id-bpjs-net/">Kalkulator BPJS &amp; Gaji Bersih (Indonesia)</a>
+        <a href="../id-kitas-183/">Pajak 183 Hari &amp; KITAS (Indonesia)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/id-pph21-ter/blob/a1c92d3c0d1bb5e3d19e911b57b2b74291824d89/LICENSE">MIT</a> · <a href="https://pajak.go.id/gambar/publikasi/F0UJk1fBm-0b9y8GhbX7CcnwV8JVuYsRKnl7fohvbUyxYH40MHJN8gSL3sPYTmDwCOaaEdmECnZw3SN5PZq_CaH5qtanpbyPPXYF7KYy-naW?n=Aspek+Perpajakan+Koperasi+Merah+Putih.pdf">pajak.go.id</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/id-pph21-ter/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Tutup</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

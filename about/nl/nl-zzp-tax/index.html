@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>ZZP Belasting &amp; KOR-vrijstelling Calculator｜TaiOne</title>
+  <meta name="description" content="Bereken wat je als Nederlandse zzp’er netto overhoudt voor 2025 en 2026: inclusief afbouw zelfstandigenaftrek, startersaftrek, 12,7% MKB-winstvrijstelling, Zvw en €20.000 KOR-check.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/nl/nl-zzp-tax/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/nl/nl-zzp-tax/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/nl/nl-zzp-tax/">
+  <meta property="og:title" content="ZZP Belasting &amp; KOR-vrijstelling Calculator｜TaiOne">
+  <meta property="og:description" content="Schat je zzp-inkomstenbelasting, Zvw-bijdrage en netto besteedbaar inkomen in 2025–2026, plus directe controle op de KOR-grens van €20.000.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/nl/nl-zzp-tax/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ZZP Belasting &amp; KOR-vrijstelling Calculator｜TaiOne">
+  <meta name="twitter:description" content="Nederlandse zzp-belastingcalculator voor box 1, Zvw, ondernemersaftrek en €20.000 KOR.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/nl/nl-zzp-tax/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ZZP Belasting & KOR-vrijstelling Calculator","url":"https://peterkuo.github.io/nl-zzp-tax/","applicationCategory":"FinanceApplication","inLanguage":"nl","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Bereken wat je als Nederlandse zzp’er netto overhoudt voor 2025 en 2026: inclusief afbouw zelfstandigenaftrek, startersaftrek, 12,7% MKB-winstvrijstelling, Zvw en €20.000 KOR-check.","image":"https://peterkuo.github.io/webApps/about/cards/nl-zzp-tax.svg"}</script>
+  <meta name="editorial-guide" content="nl-zzp-tax">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#1b4965;--pale:#eef5fa;--line:#c8dae6;--muted:#4a6070;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#263842;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31434e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="nl-zzp-tax"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/nl-zzp-tax/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/nl-zzp-tax/"><link rel="alternate" hreflang="nl" href="https://peterkuo.github.io/webApps/about/nl/nl-zzp-tax/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/nl-zzp-tax/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/nl-zzp-tax/">繁體中文</a><span lang="nl" aria-current="page">Nederlands</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=nl"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=nl&amp;tag=regional&amp;region=NL">Nederlandse tools ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Paginanavigatie">
+    <b>Inhoud</b>
+    <a href="#start">Overzicht</a>
+    <a href="#how">In 3 stappen</a>
+    <a href="#screens">Schermvoorbeelden</a>
+    <a href="#details">Regels &amp; bronnen</a>
+    <a href="#more">Meer voor NL</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Nederland · v002 · Beta</div>
+        <h1>ZZP Belasting &amp; KOR-vrijstelling Calculator</h1>
+        <p>Hoeveel houd je als eenmanszaak of freelancer in Nederland écht netto over na de verdere afbouw van de zelfstandigenaftrek? Bereken direct je inkomstenbelasting, bijdrage Zvw en of je onder de € 20.000 KOR-btw-grens blijft.</p>
+        <a class="cta" href="https://peterkuo.github.io/nl-zzp-tax/?lang=nl">Open rekenhulp ↗</a>
+        <a href="#screens">Bekijk schermen ↓</a>
+        <small>100% lokaal in je browser · geen account of upload · werkt ook offline</small>
+      </div>
+      <div class="stage" aria-label="Ondernemersaftrek en Zvw-tarieven 2025 en 2026"><details><summary>Bekijk het voorbeeld · Zelfstandigenaftrek (1.225 u)</summary><div><b>2025</b> · € 2.470</div><div><b>2026</b> · € 1.200</div></details><details><summary>Bekijk het voorbeeld · Startersaftrek (eerste 5 jr)</summary><div><b>2025</b> · € 2.123</div><div><b>2026</b> · € 2.123</div></details><details><summary>Bekijk het voorbeeld · MKB-winstvrijstelling</summary><div><b>2025</b> · 12,7%</div><div><b>2026</b> · 12,7%</div></details>
+        <table class="tbl">
+          <thead><tr><th>ZZP-constante (NL)</th><th>2025</th><th>2026</th></tr></thead>
+          <tbody>
+            <tr><td>Zelfstandigenaftrek (1.225 u)</td><td>€ 2.470</td><td>€ 1.200</td></tr>
+            <tr><td>Startersaftrek (eerste 5 jr)</td><td>€ 2.123</td><td>€ 2.123</td></tr>
+            <tr><td>MKB-winstvrijstelling</td><td>12,7%</td><td>12,7%</td></tr>
+            <tr><td>Bijdrage Zvw (max. grondslag)</td><td>5,26% (€ 75.864)</td><td>4,85% (€ 79.409)</td></tr>
+          </tbody>
+        </table>
+        <output>Inclusief directe € 20.000 KOR-omzetmeter (excl. btw) met praktisch B2C- vs. B2B-advies.</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>In drie stappen je zzp-netto berekenen</h2>
+      <ol class="steps">
+        <li><strong>Omzet en kosten invullen</strong><span>Kies belastingjaar 2025 of 2026 en vul je jaaromzet en zakelijke kosten (excl. btw) in. De KOR-meter toont meteen hoeveel ruimte er nog tot € 20.000 is.</span></li>
+        <li><strong>Urencriterium en starter checken</strong><span>Schakel het urencriterium (1.225 uur) en eventueel de startersaftrek (€ 2.123) in. De 12,7% MKB-winstvrijstelling en aftrekbeperking worden automatisch toegepast.</span></li>
+        <li><strong>Netto-curve en waterval bekijken</strong><span>Bekijk je netto-inkomen per jaar en per maand, de netto-curve tot € 120k winst en klap desgewenst de stapsgewijze Belastingdienst-berekening open.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Schermvoorbeelden</h2>
+      <p>Zie in één oogopslag het verschil tussen 2025 en 2026 door de afbouw van de zelfstandigenaftrek, inclusief de verdeling tussen netto, inkomstenbelasting en Zvw.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Desktopweergave van de ZZP Belasting &amp; KOR-vrijstelling Calculator met netto-curve"></button>
+          <figcaption>Desktopweergave · Netto-curve, Zvw &amp; € 20.000 KOR-meter</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobiele weergave van de ZZP Belasting &amp; KOR-vrijstelling Calculator"></button>
+          <figcaption>Mobiele weergave</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Regels &amp; disclaimer</h2>
+      <p class="note"><strong>Alleen ter indicatie — geen officieel belasting-, btw- of juridisch advies.</strong> Gebaseerd op de Nederlandse Belastingdienst-normen 2025–2026 voor ondernemers onder de AOW-leeftijd (inclusief box 1-schijven, algemene heffingskorting, arbeidskorting en Zvw). Controleer je definitieve aangifte of KOR-aanmelding altijd met een boekhouder of via <a href="https://www.belastingdienst.nl/wps/wcm/connect/nl/ondernemers/ondernemers">Belastingdienst.nl/ondernemers ↗</a>.</p>
+      <a class="cta" href="https://peterkuo.github.io/nl-zzp-tax/?lang=nl">Open rekenhulp ↗</a>
+      <a href="https://peterkuo.github.io/nl-zzp-tax/offline.html" download>Offline HTML downloaden</a>
+    </section>
+
+    <section id="more">
+      <h2>Meer rekenhulpen voor Nederland</h2>
+      <div class="more">
+        <a href="../nl-box3-tax/">Box 3 Vermogensbelasting</a>
+        <a href="../nl-bruto-netto/">Bruto-Netto Salaris Calculator</a>
+        <a href="../nl-30-ruling/">30%-regeling Netto Calculator</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v002 · <a href="https://github.com/peterkuo/nl-zzp-tax/blob/43251e68287fd428bd7ce0c1a7d4e9b645ec5f21/LICENSE">MIT</a> · <a href="https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/winst/inkomstenbelasting/veranderingen-inkomstenbelasting-2026/ondernemersaftrek-2026/zelfstandigenaftrek-2026">belastingdienst.nl</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/nl/nl-zzp-tax/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/nl-zzp-tax/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Sluiten</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

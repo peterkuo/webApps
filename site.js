@@ -245,12 +245,27 @@ inspect.onclick = async () => {
     if (typeof document.querySelectorAll !== 'function') return;
     const entries = [...document.querySelectorAll('.entry')];
     if (!entries.length) return;
-    const isZh = () => /^zh-(TW|HK|MO|Hant)/i.test(document.documentElement.lang);
-    const guideHref = slug => {
-      if (isZh()) return './about/zh-tw/' + slug + '/';
-      const lang = document.documentElement.lang;
-      return './about/' + slug + '/' + (lang && lang !== 'en' ? '?lang=' + encodeURIComponent(lang) : '');
+const guideEditions = {"jp-invoice-calc":["ja"],"jp-rent-audit":["ja"],"jp-rirekisho":["ja"],"jp-taikyo-check":["ja"],"de-sepa-qr":["de"],"de-kuendigung":["de"],"de-nebenkosten-check":["de"],"fr-preavis-lettre":["fr"],"fr-rupture-conv":["fr"],"ca-pr-citizenship":["fr"],"jp-income-wall":["ja"],"jp-furusato":["ja"],"jp-post-size":["ja"],"jp-wareki-lens":["ja"],"jp-med-cap":["ja"],"de-kleinunternehmer":["de"],"de-minijob-midijob":["de"],"de-elterngeld":["de"],"de-mietminderung":["de"],"de-steuerklasse":["de"],"de-rundfunk-check":["de"],"de-pfand-porto":["de"],"kr-card-25":["ko"],"kr-salary-net":["ko"],"jp-noshi-guide":["ja"],"kr-brokerage-fee":["ko"],"kr-jeonse-guard":["ko"],"kr-severance-calc":["ko"],"kr-wolse-convert":["ko"],"kr-annual-leave":["ko"],"kr-age-man":["ko"],"kr-delivery-box":["ko"],"kr-gift-tax":["ko"],"fr-auto-entrepreneur":["fr"],"fr-brut-net":["fr"],"fr-cerfa-attestation":["fr"],"fr-colissimo-size":["fr"],"fr-depot-garantie":["fr"],"fr-frais-km":["fr"],"fr-frais-notaire":["fr"],"fr-quotient-familial":["fr"],"ca-ccb-check":["fr"],"ca-cpp-oas":["fr"],"ca-gst-hst":["fr"],"ca-land-transfer":["fr"],"ca-post-box":["fr"],"ca-prov-tax":["fr"],"ca-rent-increase":["fr"],"ca-rrsp-tfsa":["fr"],"ca-t2125-home":["fr"],"sg-absd-stamp":["zh-CN"],"sg-bto-grant":["zh-CN"],"sg-cdc-gst":["zh-CN"],"sg-coe-parf":["zh-CN"],"sg-compass-check":["zh-CN"],"sg-cpf-split":["zh-CN"],"sg-income-tax":["zh-CN"],"sg-mom-notice":["zh-CN"],"sg-singpost-size":["zh-CN"],"sg-tenancy-stamp":["zh-CN"],"nl-30-ruling":["nl"],"nl-box3-tax":["nl"],"nl-bruto-netto":["nl"],"nl-eigen-risico":["nl"],"nl-huurprijs":["nl"],"nl-hypotheek-max":["nl"],"nl-postnl-size":["nl"],"nl-toeslagen-check":["nl"],"nl-transitie-pay":["nl"],"nl-zzp-tax":["nl"],"ch-cross-border":["de","fr","it"],"ch-hypothek-trag":["de","fr","it"],"ch-krankenkasse":["de","fr","it"],"ch-kuendigung":["de","fr","it"],"ch-lohn-netto":["de","fr","it"],"ch-mwst-check":["de","fr","it"],"ch-pillar-3a":["de","fr","it"],"ch-post-paket":["de","fr","it"],"ch-quellensteuer":["de","fr","it"],"ch-rent-ref":["de","fr","it"],"es-alquiler-fianza":["es"],"es-autonomo-fee":["es"],"es-baja-medica":["es"],"es-beckham-law":["es"],"es-correos-size":["es"],"es-finiquito":["es"],"es-irpf-neto":["es"],"es-itp-buy":["es"],"es-iva-trimestre":["es"],"es-paro-check":["es"],"it-affitto-notice":["it"],"it-cedolare-secca":["it"],"it-forfettario":["it"],"it-imu-calc":["it"],"it-naspi-calc":["it"],"it-poste-size":["it"],"it-prima-casa":["it"],"it-ral-netto":["it"],"it-rientro-cervelli":["it"],"it-tfr-calc":["it"],"br-aluguel-igpm":["pt"],"br-clt-vs-pj":["pt"],"br-correios-size":["pt"],"br-decimo-terceiro":["pt"],"br-ferias-calc":["pt"],"br-fgts-saque":["pt"],"br-inss-irrf":["pt"],"br-itbi-buy":["pt"],"br-mei-das":["pt"],"br-rescisao":["pt"],"id-bphtb-buy":["id"],"id-bpjs-net":["id"],"id-kitas-183":["id"],"id-lembur-calc":["id"],"id-pesangon":["id"],"id-jne-vol":["id"],"id-pph21-ter":["id"],"id-ppn-calc":["id"],"id-thr-calc":["id"],"id-umkm-tax":["id"],"in-capital-gains":["hi"],"in-ctc-inhand":["hi"],"in-gratuity-epf":["hi"],"in-gst-invoice":["hi"],"in-hra-exempt":["hi"],"in-indiapost-size":["hi"],"in-nps-ppf":["hi"],"in-rent-agreement":["hi"],"in-stamp-duty":["hi"],"in-tax-regime":["hi"],"th-buddhist-year":["th"],"vn-bhxh-lump":["vi"],"vn-gross-net":["vi"],"my-income-tax":["ms"],"my-tenancy-stamp":["ms"],"my-zakat-rebate":["ms"],"ph-rent-control":["fil"],"ph-retirement-ra7641":["fil"],"ph-vat-ewt":["fil"],"no-feriepenger":["nb"],"se-postnord-size":["sv"],"no-ask-skatt":["nb"],"no-bolig-doc":["nb"],"no-elbil-mva":["nb"],"no-mva-enk":["nb"],"pl-uop-vs-b2b":["pl"],"pl-najem-ryczalt":["pl"],"pl-pcc-buy":["pl"],"at-brutto-netto":["de"],"at-abfertigung":["de"],"at-kaufnebenkosten":["de"],"at-pendlerpauschale":["de"],"at-post-paket":["de"],"be-opzeg-notice":["nl","fr"],"be-ecocheque-meal":["nl","fr"],"pt-nhr-ifici":["pt"],"pt-iva-calc":["pt"],"pt-rescisao-calc":["pt"],"dk-aktieskat":["da"],"dk-korselsfradrag":["da"],"dk-moms-freelance":["da"],"dk-postnord-size":["da"],"mx-aguinaldo-vac":["es"],"mx-isai-buy":["es"],"ae-gratuity-eos":["ar"],"ae-traffic-salik":["ar"],"sa-iqama-fees":["ar"],"sa-rett-vat":["ar"],"sa-spl-size":["ar"],"th-income-tax":["th"],"th-land-transfer":["th"],"th-ot-calc":["th"],"th-rental-law":["th"],"th-severance-pay":["th"],"th-sso-salary":["th"],"th-vat-wht":["th"],"th-visa-90day":["th"],"vn-ot-calc":["vi"],"vn-severance-pay":["vi"],"vn-pit-refund":["vi"],"vn-post-size":["vi"],"vn-property-fee":["vi"],"vn-tet-bonus":["vi"],"vn-trc-183day":["vi"],"vn-vat-invoice":["vi"],"th-post-calc":["th"],"se-bolan-amortering":["sv"],"dk-lon-netto":["da"],"my-epf-pcb":["ms"],"pl-pit-netto":["pl"],"se-lone-netto":["sv"],"my-ea-ot-leave":["ms"],"my-roadtax-calc":["ms"],"my-stamp-rpgt":["ms"],"my-poslaju-size":["ms"],"my-sst-invoice":["ms"],"my-dsr-loan":["ms"],"ph-13th-separation":["fil"],"ph-bir-8pct":["fil"],"ph-cgt-dst":["fil"],"ph-ot-nightdiff":["fil"],"ph-pagibig-loan":["fil"],"ph-post-size":["fil"],"ph-train-net":["fil"],"se-isk-skatt":["sv"],"se-semester-pay":["sv"],"se-uppsagning":["sv"],"no-formuesskatt":["nb"],"no-oppsigelse":["nb"],"no-posten-size":["nb"],"no-skatt-netto":["nb"],"no-sykepenger":["nb"],"pl-ikze-ike":["pl"],"pl-inpost-size":["pl"],"pl-vat-split":["pl"],"pl-l4-chorobowe":["pl"],"pl-wypowiedzenie":["pl"],"at-familienbonus":["de"],"at-miet-kaution":["de"],"pl-zus-ulga":["pl"],"be-bpost-size":["nl","fr"],"be-huur-index":["nl","fr"],"be-btw-freelance":["nl","fr"],"se-vab-sjuklon":["sv"],"pt-arrendamento":["pt"],"pt-ctt-size":["pt"],"pt-irs-netto":["pt"],"pt-imi-calc":["pt"],"pt-recibos-verdes":["pt"],"dk-bolig-skat":["da"],"dk-feriepenge":["da"],"dk-forskerordning":["da"],"dk-leje-depositum":["da"],"dk-opsigelse":["da"],"mx-finiquito":["es"],"mx-resico-tax":["es"],"pt-mais-valias":["pt"],"mx-envio-vol":["es"],"mx-infonavit-pts":["es"],"mx-ptu-calc":["es"],"ae-ejari-chiller":["ar"],"ae-epg-size":["ar"],"ae-golden-visa":["ar"],"ae-iloe-salary":["ar"],"ae-ot-leave":["ar"],"ae-rera-rent":["ar"],"mx-uma-convert":["es"],"sa-ejar-rent":["ar"],"sa-eosb-calc":["ar"],"sa-gosi-salary":["ar"],"sa-hijri-date":["ar"],"sa-ot-leave":["ar"],"sa-zakat-cit":["ar"],"at-nova-car":["de"],"ae-dld-buy":["ar"],"at-svs-epu":["de"],"be-atn-car":["nl","fr"],"be-bruto-netto":["nl","fr"],"be-registratie":["nl","fr"],"be-kadastraal-ov":["nl","fr"],"se-moms-calc":["sv"],"be-vakantiegeld":["nl","fr"],"pt-imt-buy":["pt"],"mx-isr-neto":["es"],"mx-iva-retencion":["es"],"se-pantbrev-lagfart":["sv"],"se-rot-rut":["sv"],"at-kuendigung":["de"],"ae-vat-corp":["ar"],"sa-nitaqat-calc":["ar"],"de-deutschlandticket":["de"],"be-flex-train":["nl","fr"],"br-vale-transporte":["pt"],"es-abono-unico":["es"],"id-jak-transit":["id"],"no-ruter-reis":["nb"],"pl-bilet-miejski":["pl"],"in-delhi-metro":["hi"],"it-atm-milano":["it"],"mx-metrobus":["es"],"my-my50-pass":["ms"],"ph-lrt-mrt-fare":["fil"],"pt-passe-verde":["pt"],"sa-riyadh-pass":["ar"],"se-sl-kort":["sv"],"th-bts-mrt-pass":["th"],"vn-metro-pass":["vi"]};
+    const localNames = {nl:'Nederlands',ms:'Bahasa Melayu',nb:'Norsk bokmål',da:'Dansk',sv:'Svenska',pl:'Polski',fil:'Filipino',fr:'Français',it:'Italiano',ar:'العربية',es:'Español',hi:'हिन्दी',id:'Bahasa Indonesia',de:'Deutsch',ja:'日本語',ko:'한국어',pt:'Português',th:'ไทย',vi:'Tiếng Việt','zh-CN':'简体中文'};
+    const readerLanguage = () => {
+      const active = document.documentElement.lang;
+      const requested = new URL(location.href).searchParams.get('lang');
+      const auto = document.getElementById('language')?.value === 'auto';
+      const source = requested || (auto ? navigator.language : '');
+      const base = (source || '').split('-')[0];
+      const extra = base === 'no' ? 'nb' : base === 'tl' ? 'fil' : base;
+      if (['nl','ms','nb','da','sv','pl','fil'].includes(extra)) return extra;
+      return /^zh-(TW|HK|MO|Hant)/i.test(active) ? 'zh-TW' : active;
     };
+    function guideLanguage(slug, lang) {
+      return lang === 'zh-TW' || guideEditions[slug]?.includes(lang) ? lang : 'en';
+    }
+    function guideHref(slug, lang) {
+      const target = guideLanguage(slug, lang);
+      const prefix = target === 'en' ? '' : target.toLowerCase() + '/';
+      const query = target === 'en' && lang && lang !== 'en' ? '?lang=' + encodeURIComponent(lang) : '';
+      return './about/' + prefix + slug + '/' + query;
+    }
     const links = [];
     for (const entry of entries) {
       const m = (entry.getAttribute('href') || '').match(/peterkuo\.github\.io\/([\w-]+)\//);
@@ -279,7 +294,7 @@ inspect.onclick = async () => {
     function addGuide(actions, slug, name) {
       const a = document.createElement('a');
       a.className = 'guide-link';
-      a.href = guideHref(slug);
+      a.href = guideHref(slug, readerLanguage());
       a.textContent = 'i';
       a.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:999px;border:1px solid currentColor;opacity:.62;font:700 13px/1 Georgia,serif;text-decoration:none;flex:none';
       a.addEventListener('mouseenter', () => { a.style.opacity = '1'; });
@@ -289,11 +304,11 @@ inspect.onclick = async () => {
     }
 
     function syncLang() {
-      const zh = isZh();
-      const label = zh ? '查看工具介紹頁' : 'Read product guide in English';
+      const lang = readerLanguage();
       for (const [a, slug, name] of links) {
-        a.href = guideHref(slug);
-        a.hreflang = zh ? 'zh-TW' : 'en';
+        a.href = guideHref(slug, lang);
+        a.hreflang = guideLanguage(slug, lang);
+        const label = a.hreflang === 'zh-TW' ? '查看工具介紹頁' : a.hreflang === 'en' ? 'Read product guide in English' : 'About · ' + localNames[a.hreflang];
         a.title = name ? label + ' · ' + name.textContent : label;
         a.setAttribute('aria-label', a.title);
       }

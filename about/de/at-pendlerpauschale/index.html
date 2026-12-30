@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>Pendlerpauschale｜TaiOne</title>
+  <meta name="description" content="Offline-Rechner für Österreichs Pendlerpauschale (Kleines &amp; Großes Pendlerpauschale nach § 16 EStG) sowie den Pendlereuro (€ 2/km in 2025, € 6/km ab 2026): inklusive Homeoffice-Aliquotierung (4/8/11 Tage), Grenzsteuersatz-Schätzung und Öffi-Ticket-Abzug.">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/de/at-pendlerpauschale/">
+  <link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/at-pendlerpauschale/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/de/at-pendlerpauschale/">
+  <meta property="og:title" content="Pendlerpauschale｜TaiOne">
+  <meta property="og:description" content="Kleines und Großes Pendlerpauschale sowie Pendlereuro (2025: € 2/km vs. 2026: € 6/km) inklusive Homeoffice-Tage-Staffelung offline berechnen.">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/de/at-pendlerpauschale/desktop.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pendlerpauschale｜TaiOne">
+  <meta name="twitter:description" content="Kleines und Großes Pendlerpauschale sowie Pendlereuro (2025: € 2/km vs. 2026: € 6/km) inklusive Homeoffice-Tage-Staffelung offline berechnen.">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/de/at-pendlerpauschale/desktop.png">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pendlerpauschale","url":"https://peterkuo.github.io/at-pendlerpauschale/","applicationCategory":"FinanceApplication","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"Berechnung von Kleinem und Großem Pendlerpauschale (§ 16 EStG) sowie Pendlereuro (§ 33 EStG) für 2025 und 2026 in Österreich.","image":"https://peterkuo.github.io/webApps/about/cards/at-pendlerpauschale.svg"}</script>
+  <meta name="editorial-guide" content="at-pendlerpauschale">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2225;font:17px/1.75 system-ui,-apple-system,"Segoe UI",sans-serif;--accent:#235b73;--pale:#eff6f9;--line:#cde0e7;--muted:#4f636c;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-inline-end:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:190px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-inline-end:1px solid var(--line);padding-inline-end:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#2a3b43;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.38;text-wrap:balance}h1{font-size:clamp(29px,3vw,38px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:25px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:42em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 0 8px;margin-inline-end:14px}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:31em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:end}
+    .tbl th:first-child,.tbl td:first-child{text-align:start;font-weight:700}
+    .tbl th{background:#dfecf2;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 10.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#32454e}
+    .note{background:var(--pale);border-inline-start:3px solid var(--accent);padding:14px 18px;font-size:15.5px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:28px;margin:6px 0 9px}h2{font-size:22px}.cta{margin:14px 0 4px;margin-inline-end:10px;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+<meta name="editorial-guide" content="at-pendlerpauschale"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-pendlerpauschale/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-pendlerpauschale/"><link rel="alternate" hreflang="de" href="https://peterkuo.github.io/webApps/about/de/at-pendlerpauschale/"><link rel="stylesheet" href="../../regional.css"></head>
+<body><div class="lang-editions"><a lang="en" hreflang="en" href="https://peterkuo.github.io/webApps/about/at-pendlerpauschale/">English</a><a lang="zh-TW" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/at-pendlerpauschale/">繁體中文</a><span lang="de" aria-current="page">Deutsch</span></div>
+<header>
+  <a href="https://peterkuo.github.io/webApps/?lang=de"><b>TaiOne</b><span>webApps</span></a>
+  <a href="https://peterkuo.github.io/webApps/?lang=de&amp;tag=regional&amp;region=AT">Österreich-Tools ↗</a>
+</header>
+
+<div class="wrap">
+  <nav aria-label="Seiteninhalt">
+    <b>Inhalt</b>
+    <a href="#start">Pendlereuro 2026 verdreifacht</a>
+    <a href="#how">Stufen, Homeoffice &amp; Öffi-Ticket</a>
+    <a href="#screens">Ansichten &amp; Bedienung</a>
+    <a href="#details">Verbindlichkeit &amp; Rechtsgrundlage</a>
+    <a href="#more">Weitere Österreich-Tools</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">Österreich (AT) · § 16 &amp; § 33 EStG (2025 vs. 2026) · v001 · Beta</div>
+        <h1>Pendlerpauschale</h1>
+        <p>Wie viel bringt der Arbeitsweg bei der Arbeitnehmerveranlagung in FinanzOnline – besonders bei teilweisem Homeoffice? Wichtig für die Planung: Ab <strong>2026 steigt der direkt von der Steuer abziehbare Pendlereuro von € 2 auf € 6 pro Kilometer</strong> einfacher Fahrtstrecke im Jahr. Der Rechner ermittelt Pauschale, Pendlereuro und die geschätzte Netto-Steuerersparnis offline.</p>
+        <a class="cta" href="https://peterkuo.github.io/at-pendlerpauschale/?lang=de">Rechner öffnen ↗</a>
+        <a href="#screens">Ansichten ansehen ↓</a>
+        <small>Kleines (≥ 20 km) &amp; Großes (≥ 2 km) · Drittel-Staffel (4/8/11 Tage) · Pendlereuro 2025 (€ 2) vs. 2026 (€ 6) · Öffi-Ticket-Abzug</small>
+      </div>
+      <div class="stage" aria-label="Jahresbeträge des vollen Pendlerpauschales ab 11 Pendlertagen pro Monat"><details><summary>Beispiel anzeigen · 2 – 20 km</summary><div><b>Kleines</b> · € 0</div><div><b>Großes</b> · € 372 / Jahr</div></details><details><summary>Beispiel anzeigen · &gt; 20 – 40 km</summary><div><b>Kleines</b> · € 696 / Jahr</div><div><b>Großes</b> · € 1.476 / Jahr</div></details><details><summary>Beispiel anzeigen · &gt; 40 – 60 km</summary><div><b>Kleines</b> · € 1.356 / Jahr</div><div><b>Großes</b> · € 2.568 / Jahr</div></details>
+        <table class="tbl">
+          <thead><tr><th>Einfache Wegstrecke (aufgerundet)</th><th>Kleines</th><th>Großes</th></tr></thead>
+          <tbody>
+            <tr><td>2 – 20 km</td><td>€ 0</td><td>€ 372 / Jahr</td></tr>
+            <tr><td>&gt; 20 – 40 km</td><td>€ 696 / Jahr</td><td>€ 1.476 / Jahr</td></tr>
+            <tr><td>&gt; 40 – 60 km</td><td>€ 1.356 / Jahr</td><td>€ 2.568 / Jahr</td></tr>
+            <tr><td>&gt; 60 km</td><td>€ 2.016 / Jahr</td><td>€ 3.672 / Jahr</td></tr>
+          </tbody>
+        </table>
+        <output>Zusätzlich wirkt der Pendlereuro direkt steuermindernd: Bei 30 km einfacher Strecke und vollem Anspruch steigt er von € 60 (2025) auf € 180 (2026).</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>Homeoffice-Drittelung und Arbeitgeber-Öffi-Ticket sofort gegenrechnen</h2>
+      <ol class="steps">
+        <li><strong>Kleines vs. Großes Pendlerpauschale &amp; Rundungsregel</strong><span>Rundet die einfache Wegstrecke nach <code>§ 2 PendlerVO</code> automatisch auf volle Kilometer auf: Ist ein öffentliches Verkehrsmittel zumutbar, greift ab <code>20 km</code> das Kleine Pendlerpauschale; bei Unzumutbarkeit ab <code>2 km</code> das Große.</span></li>
+        <li><strong>Aliquotierung bei Homeoffice und Teilzeit</strong><span>Ab <code>11 Tagen</code> pro Monat stehen <strong>3/3 (100 %)</strong> zu, bei <code>8–10 Tagen</code> <strong>2/3</strong> und bei <code>4–7 Tagen</code> <strong>1/3</strong> (inklusive anteiligem Pendlereuro); unter <code>4 Tagen</code> entfällt der Anspruch für den Monat.</span></li>
+        <li><strong>Grenzsteuersatz &amp; Klimaticket-Gegenrechnung</strong><span>Während das Pendlerpauschale die Steuerbemessungsgrundlage senkt, wird der Pendlereuro direkt von der Steuer abgezogen. Optional lassen sich Grenzsteuersatz (<code>0 %–55 %</code>), Werkverkehr und vom Arbeitgeber übernommene Öffi-Tickets einbeziehen.</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>Ansichten &amp; Bedienung</h2>
+      <p>Steuerjahr (<b>2025 / 2026</b>), Art des Pauschales, einfache Entfernung in Kilometern und monatliche Pendlertage wählen – die aktive Entfernungsstufe und der Steuervorteil werden sofort hervorgehoben. Zum Vergrößern auf ein Bild klicken.</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="Desktop-Ansicht von Pendlerpauschale v001 Beta mit Kilometereingabe, Homeoffice-Tage-Staffel sowie Gegenüberstellung von Pendlerpauschale und Pendlereuro"></button>
+          <figcaption>Desktop · Auswirkung eines zusätzlichen Homeoffice-Tags auf die 11-Tage-Grenze prüfen</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="Mobile Hochformat-Ansicht von Pendlerpauschale v001 Beta zur schnellen Abschätzung bei Wohnungssuche oder Jobwechsel"></button>
+          <figcaption>Mobil · Vor einem Umzug über die 20-km- oder 40-km-Grenze den Steuervorteil abschätzen</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>Verbindlichkeit &amp; Rechtsgrundlagen</h2>
+      <p class="note"><strong>Wichtiger Hinweis zur Rechtsverbindlichkeit:</strong> Dieser Rechner basiert auf <code>§ 16 Abs. 1 Z 6 EStG</code>, <code>§ 33 Abs. 5 Z 4 EStG</code> und der Pendlerverordnung (PendlerVO) und dient ausschließlich der persönlichen Orientierung. <strong>Für die Lohnverrechnung beim Arbeitgeber (Formular L 34 EDV) und die Arbeitnehmerveranlagung in FinanzOnline ist ausschließlich der offizielle Ausdruck aus dem <a href="https://pendlerrechner.bmf.gv.at/">BMF Pendlerrechner ↗</a> rechtlich maßgeblich</strong>, da dort Wohn- und Arbeitsadresse sowie Fahrplandaten verbindlich geprüft werden. MIT-Lizenz, kostenlos und ohne Datenübertragung.</p>
+      <a class="cta" href="https://peterkuo.github.io/at-pendlerpauschale/?lang=de">Rechner öffnen ↗</a>
+      <a href="https://peterkuo.github.io/at-pendlerpauschale/offline.html" download>Offline-Version laden</a>
+    </section>
+
+    <section id="more">
+      <h2>Weitere Österreich-Tools</h2>
+      <div class="more">
+        <a href="../at-brutto-netto/">Brutto-Netto 14× (Österreich)</a>
+        <a href="../at-familienbonus/">AT Familienbonus Plus</a>
+        <a href="../at-nova-car/">NoVA &amp; Kfz-Steuer</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/at-pendlerpauschale/blob/d83b78c6cb8c697a54e7d9a22d3f32ab28967d85/LICENSE">MIT</a> · <a href="https://www.bmf.gv.at/themen/steuern/arbeitnehmerveranlagung/pendlerfoerderung-das-pendlerpauschale/allgemeines-zum-pendlerpauschale.html-2">bmf.gv.at</a></span>
+  <div class="row">
+    <a href="https://peterkuo.github.io/webApps/about/at-pendlerpauschale/">English</a>
+    <a href="https://peterkuo.github.io/webApps/about/zh-tw/at-pendlerpauschale/">繁體中文</a>
+  </div>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">Schließen</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>
