@@ -888,3 +888,36 @@ test('regional languages are additive, discoverable and linked to the intended p
     assert.doesNotMatch(page, /file:\/\/|localhost|_codex-review|project-docs|Antigravity/i);
   }
 });
+
+test('Typing Studio guides teach the same three keys and expose the lesson before JavaScript runs', () => {
+  const origin = 'https://peterkuo.github.io/';
+  for (const [folder, locale, entry] of [['', 'en', 'en'], ['zh-tw/', 'zh-TW', 'zh-tw']]) {
+    const path = 'about/' + folder + 'typing-studio/';
+    const url = origin + 'webApps/' + path;
+    const source = readFileSync(path + 'index.html', 'utf8');
+    const title = source.match(/<title>([^<]+)<\/title>/)[1];
+    const heading = source.match(/<h1>([^<]+)<\/h1>/)[1];
+    const description = source.match(/<meta name="description" content="([^"]+)"/)[1];
+    assert.equal(source.match(/<h1\b/g).length, 1);
+    assert.match(title, folder ? /注音盲打.*螢幕/ : /Zhuyin.*English Keyboard/);
+    assert.ok(source.includes('rel="canonical" href="' + url + '"'));
+    assert.ok(readFileSync('sitemap.xml', 'utf8').includes('<loc>' + url + '</loc>'));
+    for (const [meta, value] of [['title', title], ['description', description], ['image', url + 'desktop.png']]) {
+      assert.ok(source.includes('property="og:' + meta + '" content="' + value + '"'));
+      assert.ok(source.includes('name="twitter:' + meta + '" content="' + value + '"'));
+    }
+    const schema = [...source.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+    const article = schema.find(x => x['@type'] === 'Article');
+    assert.equal(article.headline, heading);
+    assert.equal(article.inLanguage, locale);
+    assert.equal(article.description, description);
+    assert.equal(article.url, url);
+    assert.equal(article.about.url, origin + 'typing-studio/');
+    assert.ok(source.includes('href="' + origin + 'typing-studio/lang/' + entry + '/"'));
+    const expected = folder ? ['左手無名指','右手中指','左手中指'] : ['Left ring','Right middle','Left middle'];
+    const keys = [...source.matchAll(/data-key="(\d)"><kbd>\1<\/kbd><b>(.)<\/b><span>([^<]+)<\/span>/gu)];
+    assert.equal(keys.map(m => m[1]).join(''), '283');
+    assert.equal(keys.map(m => m[2]).join(''), 'ㄉㄚˇ');
+    assert.deepEqual(keys.map(m => m[3]), expected);
+  }
+});
