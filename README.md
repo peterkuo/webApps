@@ -4,7 +4,7 @@ All About pages follow the [Web App editorial constitution (Traditional Chinese)
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 746 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 756 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -72,6 +72,16 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Othello Brilliant](https://peterkuo.github.io/othello-brilliant/) | [othello-brilliant](https://github.com/peterkuo/othello-brilliant) |
 | [Quoridor Brilliant](https://peterkuo.github.io/quoridor-brilliant/) | [quoridor-brilliant](https://github.com/peterkuo/quoridor-brilliant) |
 | [Hive Brilliant](https://peterkuo.github.io/hive-brilliant/) | [hive-brilliant](https://github.com/peterkuo/hive-brilliant) |
+| [Random Number Generator](https://peterkuo.github.io/random-number/) | [random-number](https://github.com/peterkuo/random-number) |
+| [Seat Draw](https://peterkuo.github.io/seat-draw/) | [seat-draw](https://github.com/peterkuo/seat-draw) |
+| [Secret Match](https://peterkuo.github.io/secret-match/) | [secret-match](https://github.com/peterkuo/secret-match) |
+| [Swinging Sticks](https://peterkuo.github.io/swinging-sticks/) | [swinging-sticks](https://github.com/peterkuo/swinging-sticks) |
+| [Team Maker](https://peterkuo.github.io/team-maker/) | [team-maker](https://github.com/peterkuo/team-maker) |
+| [Real Hourly](https://peterkuo.github.io/real-hourly/) | [real-hourly](https://github.com/peterkuo/real-hourly) |
+| [Belgium SNCB NMBS Flex Season Ticket 2026 Calculator](https://peterkuo.github.io/be-flex-train/) | [be-flex-train](https://github.com/peterkuo/be-flex-train) |
+| [Brazil CLT Vale-Transporte 6% Cap Calculator 2026](https://peterkuo.github.io/br-vale-transporte/) | [br-vale-transporte](https://github.com/peterkuo/br-vale-transporte) |
+| [Spain Abono Único vs. Madrid CRTM & Metrobús Calculator (ES)](https://peterkuo.github.io/es-abono-unico/) | [es-abono-unico](https://github.com/peterkuo/es-abono-unico) |
+| [Jakarta JakLingko Rp 10,000 Integrated Fare Calculator (ID)](https://peterkuo.github.io/id-jak-transit/) | [id-jak-transit](https://github.com/peterkuo/id-jak-transit) |
 | [ID Forge](https://peterkuo.github.io/id-forge/) | [id-forge](https://github.com/peterkuo/id-forge) |
 | [Liquid Hourglass](https://peterkuo.github.io/liquid-hourglass/) | [liquid-hourglass](https://github.com/peterkuo/liquid-hourglass) |
 | [List Shuffle](https://peterkuo.github.io/list-shuffle/) | [list-shuffle](https://github.com/peterkuo/list-shuffle) |
