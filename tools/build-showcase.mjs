@@ -838,6 +838,7 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'se-sl-kort', 'th-bts-mrt-pass', 'vn-metro-pass',
   'no-ruter-reis', 'nz-at-hop-cap', 'pl-bilet-miejski', 'in-delhi-metro', 'it-atm-milano', 'mx-metrobus', 'my-my50-pass', 'ph-lrt-mrt-fare', 'pt-passe-verde', 'sa-riyadh-pass',
   'random-number', 'seat-draw', 'secret-match', 'swinging-sticks', 'team-maker', 'real-hourly', 'be-flex-train', 'br-vale-transporte', 'es-abono-unico', 'id-jak-transit',
   'id-forge', 'liquid-hourglass', 'list-shuffle', 'lucky-numbers', 'newton-cradle', 'oil-drop', 'pick-a-stick', 'prayer-wheel', 'probability-lab', 'random-date',

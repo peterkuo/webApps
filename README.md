@@ -4,7 +4,7 @@ All About pages follow the [Web App editorial constitution (Traditional Chinese)
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 766 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 769 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -72,6 +72,9 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Othello Brilliant](https://peterkuo.github.io/othello-brilliant/) | [othello-brilliant](https://github.com/peterkuo/othello-brilliant) |
 | [Quoridor Brilliant](https://peterkuo.github.io/quoridor-brilliant/) | [quoridor-brilliant](https://github.com/peterkuo/quoridor-brilliant) |
 | [Hive Brilliant](https://peterkuo.github.io/hive-brilliant/) | [hive-brilliant](https://github.com/peterkuo/hive-brilliant) |
+| [Stockholm SL Commuter Pass vs. Single Ticket Calculator (SE)](https://peterkuo.github.io/se-sl-kort/) | [se-sl-kort](https://github.com/peterkuo/se-sl-kort) |
+| [Bangkok BTS Xtreme Savings vs. Pay-As-You-Go Calculator (TH)](https://peterkuo.github.io/th-bts-mrt-pass/) | [th-bts-mrt-pass](https://github.com/peterkuo/th-bts-mrt-pass) |
+| [Vietnam Metro Monthly Pass vs. Cashless & Cash Single Tickets Calculator (VN)](https://peterkuo.github.io/vn-metro-pass/) | [vn-metro-pass](https://github.com/peterkuo/vn-metro-pass) |
 | [Oslo Ruter Reis vs 30-Day Ticket 2026 Calculator](https://peterkuo.github.io/no-ruter-reis/) | [no-ruter-reis](https://github.com/peterkuo/no-ruter-reis) |
 | [Auckland AT HOP Fare Cap](https://peterkuo.github.io/nz-at-hop-cap/) | [nz-at-hop-cap](https://github.com/peterkuo/nz-at-hop-cap) |
 | [Warsaw WTP Commuter Pass vs. Karta Warszawiaka & Single Ticket Calculator (PL)](https://peterkuo.github.io/pl-bilet-miejski/) | [pl-bilet-miejski](https://github.com/peterkuo/pl-bilet-miejski) |

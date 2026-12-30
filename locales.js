@@ -30562,3 +30562,150 @@ for (const [code, labels] of Object.entries({
     "summary765": "ประเมินค่าเดินทาง Riyadh Darb ตามความถี่ในการเดินทาง"
   }
 })) Object.assign(messages[code], labels);
+
+for (const [code, labels] of Object.entries({
+  "en": {
+    "app766": "Stockholm SL Commuter Pass vs. Single Ticket Calculator (SE)",
+    "summary766": "Include weekend trips to see when a Stockholm SL pass pays off.",
+    "app767": "Bangkok BTS Xtreme Savings vs. Pay-As-You-Go Calculator (TH)",
+    "summary767": "Compare Bangkok BTS Xtreme Savings with paying per ride.",
+    "app768": "Vietnam Metro Monthly Pass vs. Cashless & Cash Single Tickets Calculator (VN)",
+    "summary768": "Compare Vietnam metro passes with cash and cashless singles."
+  },
+  "zh-TW": {
+    "app766": "瑞典斯德哥爾摩 SL 交通卡與單程票損益試算 (SE)",
+    "summary766": "計入週末與額外旅程，看看斯德哥爾摩 SL 月票何時回本。",
+    "app767": "泰國曼谷 BTS 30 天次票與單程票損益試算 (TH)",
+    "summary767": "按單程價格與趟數，比較曼谷 BTS 套票和逐次付費。",
+    "app768": "越南胡志明市／河內捷運月票 vs 非現金／現金單程票試算 (VN)",
+    "summary768": "按每週搭車天數，比較越南地鐵月票、現金和電子單程票。"
+  },
+  "zh-CN": {
+    "app766": "瑞典斯德哥尔摩 SL 交通卡与单程票损益试算 (SE)",
+    "summary766": "根据出行频率估算 Stockholm SL 的乘车费用。",
+    "app767": "泰国曼谷 BTS 30 天次票与单程票损益试算 (TH)",
+    "summary767": "根据出行频率估算 Bangkok BTS 的乘车费用。",
+    "app768": "越南胡志明市／河内地铁月票 vs 非现金／现金单程票试算 (VN)",
+    "summary768": "根据出行频率估算 Vietnam Metro 的乘车费用。"
+  },
+  "ja": {
+    "app766": "スウェーデン・ストックホルム SL 定期券・一回券 損益比較計算 (SE)",
+    "summary766": "乗車頻度に応じて Stockholm SL の交通費を試算。",
+    "app767": "タイ・バンコク BTS 回数券・一回券 損益比較計算 (TH)",
+    "summary767": "乗車頻度に応じて Bangkok BTS の交通費を試算。",
+    "app768": "ベトナム・ホーチミン／ハノイ都市鉄道 定期券 vs 回数・片道運賃 比較計算 (VN)",
+    "summary768": "乗車頻度に応じて Vietnam Metro の交通費を試算。"
+  },
+  "ko": {
+    "app766": "스웨덴 스톡홀름 SL 정기권 vs 1회권 통근 손익 계산기 (SE)",
+    "summary766": "이용 빈도에 따른 Stockholm SL 교통비를 계산하세요.",
+    "app767": "태국 방콕 BTS 횟수권 vs 1회권 통근 손익 계산기 (TH)",
+    "summary767": "이용 빈도에 따른 Bangkok BTS 교통비를 계산하세요.",
+    "app768": "베트남 호치민·하노이 메트로 정기권 vs 비현금·현금 1회권 비교 계산기 (VN)",
+    "summary768": "이용 빈도에 따른 Vietnam Metro 교통비를 계산하세요."
+  },
+  "es": {
+    "app766": "Calculadora Abono SL Estocolmo vs. Billete Sencillo (SE)",
+    "summary766": "Calcula el coste de Stockholm SL según la frecuencia de tus viajes.",
+    "app767": "Calculadora Paquetes BTS Bangkok vs. Billete Sencillo (TH)",
+    "summary767": "Calcula el coste de Bangkok BTS según la frecuencia de tus viajes.",
+    "app768": "Calculadora Abono Mensual Metro Vietnam (HCMC y Hanói) vs. Billete Sencillo (VN)",
+    "summary768": "Calcula el coste de Vietnam Metro según la frecuencia de tus viajes."
+  },
+  "pt": {
+    "app766": "Calculadora Passe SL Estocolmo vs. Bilhete Único (SE)",
+    "summary766": "Estime o custo de Stockholm SL conforme a frequência das viagens.",
+    "app767": "Calculadora Pacotes BTS Bangkok vs. Bilhete Único (TH)",
+    "summary767": "Estime o custo de Bangkok BTS conforme a frequência das viagens.",
+    "app768": "Calculadora Passe Mensal Metrô Vietnã (HCMC e Hanói) vs. Bilhete Avulso (VN)",
+    "summary768": "Estime o custo de Vietnam Metro conforme a frequência das viagens."
+  },
+  "fr": {
+    "app766": "Calculateur Abonnement SL Stockholm vs Ticket Unitaire (SE)",
+    "summary766": "Estimez le coût de Stockholm SL selon la fréquence de vos trajets.",
+    "app767": "Calculateur Forfaits BTS Bangkok vs Ticket Unitaire (TH)",
+    "summary767": "Estimez le coût de Bangkok BTS selon la fréquence de vos trajets.",
+    "app768": "Calculateur Abonnement Mensuel Métro Vietnam (HCMC & Hanoï) vs Ticket Unitaire (VN)",
+    "summary768": "Estimez le coût de Vietnam Metro selon la fréquence de vos trajets."
+  },
+  "de": {
+    "app766": "Stockholm SL Zeitkarte vs. Einzelticket Rechner (SE)",
+    "summary766": "Fahrtkosten für Stockholm SL nach Fahrhäufigkeit schätzen.",
+    "app767": "Bangkok BTS Xtreme Savings vs. Einzelticket Rechner (TH)",
+    "summary767": "Fahrtkosten für Bangkok BTS nach Fahrhäufigkeit schätzen.",
+    "app768": "Vietnam Metro Monatskarte (HCMC & Hanoi) vs. Einzelticket Rechner (VN)",
+    "summary768": "Fahrtkosten für Vietnam Metro nach Fahrhäufigkeit schätzen."
+  },
+  "it": {
+    "app766": "Calcolatore Abbonamento SL Stoccolma vs Biglietto Singolo (SE)",
+    "summary766": "Stima il costo di Stockholm SL in base alla frequenza dei viaggi.",
+    "app767": "Calcolatore Pacchetti BTS Bangkok vs Biglietto Singolo (TH)",
+    "summary767": "Stima il costo di Bangkok BTS in base alla frequenza dei viaggi.",
+    "app768": "Calcolatore Abbonamento Mensile Metro Vietnam (HCMC e Hanoi) vs Biglietto Singolo (VN)",
+    "summary768": "Stima il costo di Vietnam Metro in base alla frequenza dei viaggi."
+  },
+  "ru": {
+    "app766": "Калькулятор проездного SL Стокгольм vs разовые билеты (SE)",
+    "summary766": "Оцените расходы на Stockholm SL по частоте поездок.",
+    "app767": "Калькулятор пакетов BTS Бангкок vs разовые билеты (TH)",
+    "summary767": "Оцените расходы на Bangkok BTS по частоте поездок.",
+    "app768": "Калькулятор проездного метро Вьетнама (Хошимин и Ханой) vs разовые билеты (VN)",
+    "summary768": "Оцените расходы на Vietnam Metro по частоте поездок."
+  },
+  "tr": {
+    "app766": "Stockholm SL Paso ve Tekli Bilet Hesaplayıcı (SE)",
+    "summary766": "Stockholm SL için yolculuk sıklığına göre maliyeti hesaplayın.",
+    "app767": "Bangkok BTS Paketleri ve Tekli Bilet Hesaplayıcı (TH)",
+    "summary767": "Bangkok BTS için yolculuk sıklığına göre maliyeti hesaplayın.",
+    "app768": "Vietnam Metro Aylık Paso (HCMC & Hanoi) vs Tekli Bilet Hesaplayıcı (VN)",
+    "summary768": "Vietnam Metro için yolculuk sıklığına göre maliyeti hesaplayın."
+  },
+  "ar": {
+    "app766": "حاسبة بطاقة مواصلات SL ستوكهولم مقابل التذاكر الفردية (SE)",
+    "summary766": "قدّر تكلفة Stockholm SL بحسب عدد الرحلات.",
+    "app767": "حاسبة باقات BTS بانكوك مقابل التذاكر الفردية (TH)",
+    "summary767": "قدّر تكلفة Bangkok BTS بحسب عدد الرحلات.",
+    "app768": "حاسبة تذكرة مترو فيتنام الشهرية (هوشي منه وهانوي) مقابل التذاكر الفردية (VN)",
+    "summary768": "قدّر تكلفة Vietnam Metro بحسب عدد الرحلات."
+  },
+  "hi": {
+    "app766": "स्टॉकहोम SL कम्यूटर पास बनाम सिंगल टिकट कैलकुलेटर (SE)",
+    "summary766": "यात्रा की आवृत्ति से Stockholm SL का खर्च जानें।",
+    "app767": "बैंकॉक BTS एक्सट्रीम सेविंग्स बनाम सिंगल टिकट कैलकुलेटर (TH)",
+    "summary767": "यात्रा की आवृत्ति से Bangkok BTS का खर्च जानें।",
+    "app768": "वियतनाम मेट्रो मासिक पास (HCMC और हनोई) बनाम सिंगल टिकट कैलकुलेटर (VN)",
+    "summary768": "यात्रा की आवृत्ति से Vietnam Metro का खर्च जानें।"
+  },
+  "bn": {
+    "app766": "স্টকহোম SL কমিউটার পাস বনাম সিঙ্গেল টিকিট ক্যালকুলেটর (SE)",
+    "summary766": "যাত্রার সংখ্যা থেকে Stockholm SL খরচ হিসাব করুন।",
+    "app767": "ব্যাংকক BTS এক্সট্রিম সেভিংস বনাম সিঙ্গেল টিকিট ক্যালকুলেটর (TH)",
+    "summary767": "যাত্রার সংখ্যা থেকে Bangkok BTS খরচ হিসাব করুন।",
+    "app768": "ভিয়েতনাম মেট্রো মাসিক পাস (HCMC ও হ্যানয়) বনাম সিঙ্গেল টিকিট ক্যালকুলেটর (VN)",
+    "summary768": "যাত্রার সংখ্যা থেকে Vietnam Metro খরচ হিসাব করুন।"
+  },
+  "id": {
+    "app766": "Kalkulator Kartu SL Stockholm vs Tiket Tunggal (SE)",
+    "summary766": "Hitung biaya Stockholm SL sesuai frekuensi perjalanan.",
+    "app767": "Kalkulator Paket BTS Bangkok vs Tiket Tunggal (TH)",
+    "summary767": "Hitung biaya Bangkok BTS sesuai frekuensi perjalanan.",
+    "app768": "Kalkulator Tiket Bulanan Metro Vietnam (HCMC & Hanoi) vs Tiket Sekali Jalan (VN)",
+    "summary768": "Hitung biaya Vietnam Metro sesuai frekuensi perjalanan."
+  },
+  "vi": {
+    "app766": "Tính Vé Tháng SL Stockholm và Vé Lẻ (SE)",
+    "summary766": "Ước tính chi phí Stockholm SL theo tần suất đi lại.",
+    "app767": "Tính Gói Lượt BTS Bangkok và Vé Lẻ (TH)",
+    "summary767": "Ước tính chi phí Bangkok BTS theo tần suất đi lại.",
+    "app768": "Tính Vé Tháng Metro TP.HCM & Hà Nội vs Vé Lượt Không Tiền Mặt (VN)",
+    "summary768": "Ước tính chi phí Vietnam Metro theo tần suất đi lại."
+  },
+  "th": {
+    "app766": "คำนวณบัตรโดยสาร SL สตอกโฮล์ม เทียบตั๋วเที่ยวเดียว (SE)",
+    "summary766": "ประเมินค่าเดินทาง Stockholm SL ตามความถี่ในการเดินทาง",
+    "app767": "คำนวณแพ็กเกจ BTS Xtreme Savings เทียบจ่ายตามจริง (TH)",
+    "summary767": "ประเมินค่าเดินทาง Bangkok BTS ตามความถี่ในการเดินทาง",
+    "app768": "คำนวณบัตรรายเดือนรถไฟฟ้าเวียดนาม (โฮจิมินห์และฮานอย) เทียบตั๋วเที่ยวเดียว (VN)",
+    "summary768": "ประเมินค่าเดินทาง Vietnam Metro ตามความถี่ในการเดินทาง"
+  }
+})) Object.assign(messages[code], labels);
