@@ -4,7 +4,7 @@ All About pages follow the [Web App editorial constitution (Traditional Chinese)
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 736 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 746 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -72,6 +72,16 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Othello Brilliant](https://peterkuo.github.io/othello-brilliant/) | [othello-brilliant](https://github.com/peterkuo/othello-brilliant) |
 | [Quoridor Brilliant](https://peterkuo.github.io/quoridor-brilliant/) | [quoridor-brilliant](https://github.com/peterkuo/quoridor-brilliant) |
 | [Hive Brilliant](https://peterkuo.github.io/hive-brilliant/) | [hive-brilliant](https://github.com/peterkuo/hive-brilliant) |
+| [ID Forge](https://peterkuo.github.io/id-forge/) | [id-forge](https://github.com/peterkuo/id-forge) |
+| [Liquid Hourglass](https://peterkuo.github.io/liquid-hourglass/) | [liquid-hourglass](https://github.com/peterkuo/liquid-hourglass) |
+| [List Shuffle](https://peterkuo.github.io/list-shuffle/) | [list-shuffle](https://github.com/peterkuo/list-shuffle) |
+| [Lucky Numbers](https://peterkuo.github.io/lucky-numbers/) | [lucky-numbers](https://github.com/peterkuo/lucky-numbers) |
+| [Newton’s Cradle](https://peterkuo.github.io/newton-cradle/) | [newton-cradle](https://github.com/peterkuo/newton-cradle) |
+| [Liquid Drop Timer](https://peterkuo.github.io/oil-drop/) | [oil-drop](https://github.com/peterkuo/oil-drop) |
+| [Pick a Stick](https://peterkuo.github.io/pick-a-stick/) | [pick-a-stick](https://github.com/peterkuo/pick-a-stick) |
+| [Prayer Wheel](https://peterkuo.github.io/prayer-wheel/) | [prayer-wheel](https://github.com/peterkuo/prayer-wheel) |
+| [Probability Lab](https://peterkuo.github.io/probability-lab/) | [probability-lab](https://github.com/peterkuo/probability-lab) |
+| [Random Date](https://peterkuo.github.io/random-date/) | [random-date](https://github.com/peterkuo/random-date) |
 | [Chaotic Pendulum](https://peterkuo.github.io/chaos-pendulum/) | [chaos-pendulum](https://github.com/peterkuo/chaos-pendulum) |
 | [Coin Flip](https://peterkuo.github.io/coin-flip/) | [coin-flip](https://github.com/peterkuo/coin-flip) |
 | [Decision Wheel](https://peterkuo.github.io/decision-wheel/) | [decision-wheel](https://github.com/peterkuo/decision-wheel) |

@@ -838,6 +838,7 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'id-forge', 'liquid-hourglass', 'list-shuffle', 'lucky-numbers', 'newton-cradle', 'oil-drop', 'pick-a-stick', 'prayer-wheel', 'probability-lab', 'random-date',
   'chaos-pendulum', 'coin-flip', 'decision-wheel', 'dice-tray', 'fair-sample', 'gilt-steed', 'hourglass', 'apr-lab', 'energy-lab', 'de-deutschlandticket',
   'checkers-brilliant', 'dots-and-boxes-brilliant', 'draughts-brilliant', 'draughts-master', 'draughts',
   'gomoku-brilliant', 'hex-brilliant', 'hive-brilliant', 'othello-brilliant', 'quoridor-brilliant',
