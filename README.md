@@ -832,6 +832,73 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [AT Notice & MRG Lease](https://peterkuo.github.io/at-kuendigung/) | [at-kuendigung](https://github.com/peterkuo/at-kuendigung) |
 | [UAE VAT 5% & Corp Tax 9%](https://peterkuo.github.io/ae-vat-corp/) | [ae-vat-corp](https://github.com/peterkuo/ae-vat-corp) |
 | [Saudi Nitaqat Estimator (SA)](https://peterkuo.github.io/sa-nitaqat-calc/) | [sa-nitaqat-calc](https://github.com/peterkuo/sa-nitaqat-calc) |
+| [UAE Customs Duty and 5% VAT Calculator (2026)](https://peterkuo.github.io/ae-customs-import/) | [ae-customs-import](https://github.com/peterkuo/ae-customs-import) |
+| [Austria 2026 Electricity Bill and SNAP 20% Grid Discount Calculator (AT 2026)](https://peterkuo.github.io/at-strom-snap/) | [at-strom-snap](https://github.com/peterkuo/at-strom-snap) |
+| [Brazil Remessa Conforme and Import Tax Calculator (2026)](https://peterkuo.github.io/br-remessa-conforme/) | [br-remessa-conforme](https://github.com/peterkuo/br-remessa-conforme) |
+| [Switzerland Cross-Border Shopping Duty and VAT Calculator (CHF 150, 2026)](https://peterkuo.github.io/ch-einkaufszoll/) | [ch-einkaufszoll](https://github.com/peterkuo/ch-einkaufszoll) |
+| [Switzerland Parcel Import VAT and Customs Fee Calculator (2026)](https://peterkuo.github.io/ch-paket-zoll/) | [ch-paket-zoll](https://github.com/peterkuo/ch-paket-zoll) |
+| [Switzerland Municipal Electricity Tariff and Solar Feed-In (CH 2026)](https://peterkuo.github.io/ch-strom-gemeinde/) | [ch-strom-gemeinde](https://github.com/peterkuo/ch-strom-gemeinde) |
+| [Denmark A-kasse Dagpenge Calculator](https://peterkuo.github.io/dk-dagpenge/) | [dk-dagpenge](https://github.com/peterkuo/dk-dagpenge) |
+| [Spain SEPE Unemployment Subsidy and CAE Calculator (ES 2026)](https://peterkuo.github.io/es-subsidio-sepe/) | [es-subsidio-sepe](https://github.com/peterkuo/es-subsidio-sepe) |
+| [Indonesia Import Parcel Duty, VAT and Income Tax Calculator (2026)](https://peterkuo.github.io/id-import-parcel/) | [id-import-parcel](https://github.com/peterkuo/id-import-parcel) |
+| [Indonesia PLN Prepaid Electricity Token kWh Calculator (PBJT-TL and VA Class, ID)](https://peterkuo.github.io/id-pln-token/) | [id-pln-token](https://github.com/peterkuo/id-pln-token) |
+| [India Customs Baggage and Gold Duty Calculator (CBIC 2026)](https://peterkuo.github.io/in-customs-baggage/) | [in-customs-baggage](https://github.com/peterkuo/in-customs-baggage) |
+| [Japan TEPCO Electricity Tier Calculator](https://peterkuo.github.io/jp-electricity-tier/) | [jp-electricity-tier](https://github.com/peterkuo/jp-electricity-tier) |
+| [South Korea KEPCO Electricity Bill Calculator](https://peterkuo.github.io/kr-kepco-bill/) | [kr-kepco-bill](https://github.com/peterkuo/kr-kepco-bill) |
+| [Korea Overseas Direct Purchase Duty and VAT Calculator (2026)](https://peterkuo.github.io/kr-overseas-duty/) | [kr-overseas-duty](https://github.com/peterkuo/kr-overseas-duty) |
+| [Mexico Express Import Tax Calculator (RGCE 2026)](https://peterkuo.github.io/mx-importacion-express/) | [mx-importacion-express](https://github.com/peterkuo/mx-importacion-express) |
+| [Malaysia LVG 10%, Import Duty and SST Calculator (2026)](https://peterkuo.github.io/my-lvg-import/) | [my-lvg-import](https://github.com/peterkuo/my-lvg-import) |
+| [Malaysia TNB RP4 Domestic Electricity Bill and ToU Calculator (MY)](https://peterkuo.github.io/my-tnb-bill/) | [my-tnb-bill](https://github.com/peterkuo/my-tnb-bill) |
+| [Netherlands Dynamic vs Fixed Electricity Contract Calculator (NL 2026)](https://peterkuo.github.io/nl-energie-dynamisch/) | [nl-energie-dynamisch](https://github.com/peterkuo/nl-energie-dynamisch) |
+| [Philippines BOC Import Duty, De Minimis and 12% VAT Calculator (2026)](https://peterkuo.github.io/ph-boc-import/) | [ph-boc-import](https://github.com/peterkuo/ph-boc-import) |
+| [Poland Unemployment Benefit and Activation Allowance (PL 2026)](https://peterkuo.github.io/pl-bezrobotny/) | [pl-bezrobotny](https://github.com/peterkuo/pl-bezrobotny) |
+| [Portugal Unemployment Benefit Calculator (Segurança Social 2026)](https://peterkuo.github.io/pt-subsidio-desemprego/) | [pt-subsidio-desemprego](https://github.com/peterkuo/pt-subsidio-desemprego) |
+| [Saudi Arabia Import Duty and 15% VAT Calculator (2026)](https://peterkuo.github.io/sa-import-duty/) | [sa-import-duty](https://github.com/peterkuo/sa-import-duty) |
+| [Thailand MEA PEA Electricity Bill and Ft Calculator](https://peterkuo.github.io/th-power-ft/) | [th-power-ft](https://github.com/peterkuo/th-power-ft) |
+| [Vietnam EVN Residential Electricity Bill and VAT Calculator (5-Tier and 6-Tier, VN)](https://peterkuo.github.io/vn-evn-bill/) | [vn-evn-bill](https://github.com/peterkuo/vn-evn-bill) |
+| [UAE Maternity, Parental and Sick Leave Pay Calculator](https://peterkuo.github.io/ae-maternity-sick/) | [ae-maternity-sick](https://github.com/peterkuo/ae-maternity-sick) |
+| [Austria Childcare Allowance (Kinderbetreuungsgeld) Calculator 2026](https://peterkuo.github.io/at-kinderbetreuungsgeld/) | [at-kinderbetreuungsgeld](https://github.com/peterkuo/at-kinderbetreuungsgeld) |
+| [Austria Prescription Fee and REGO Cap Calculator (2026)](https://peterkuo.github.io/at-rezeptgebuehr/) | [at-rezeptgebuehr](https://github.com/peterkuo/at-rezeptgebuehr) |
+| [Flanders Childcare Fee and Tax Credit Calculator (2026)](https://peterkuo.github.io/be-kinderopvang/) | [be-kinderopvang](https://github.com/peterkuo/be-kinderopvang) |
+| [Belgium Maximumfactuur (MAF) Medical Cap Calculator (2026)](https://peterkuo.github.io/be-maximumfactuur/) | [be-maximumfactuur](https://github.com/peterkuo/be-maximumfactuur) |
+| [Belgium Parental Leave and RVA Allowance Calculator](https://peterkuo.github.io/be-ouderschapsverlof/) | [be-ouderschapsverlof](https://github.com/peterkuo/be-ouderschapsverlof) |
+| [CA CWELCC Childcare 2026](https://peterkuo.github.io/ca-cwelcc-childcare/) | [ca-cwelcc-childcare](https://github.com/peterkuo/ca-cwelcc-childcare) |
+| [Canada CDCP Dental Co-Pay and Fee-Guide Gap Calculator (2026)](https://peterkuo.github.io/ca-dental-gap/) | [ca-dental-gap](https://github.com/peterkuo/ca-dental-gap) |
+| [Canada EI Maternity and Parental Benefits Calculator 2026](https://peterkuo.github.io/ca-ei-parental/) | [ca-ei-parental](https://github.com/peterkuo/ca-ei-parental) |
+| [Switzerland KVG Franchise, Co-Pay and Premium Subsidy (IPV) Calculator (2026)](https://peterkuo.github.io/ch-ipv-praemien/) | [ch-ipv-praemien](https://github.com/peterkuo/ch-ipv-praemien) |
+| [Switzerland Kita Subsidy and Tax Deduction Calculator (2026)](https://peterkuo.github.io/ch-kita-subvention/) | [ch-kita-subvention](https://github.com/peterkuo/ch-kita-subvention) |
+| [Swiss Maternity and Paternity EO Calculator (MSE and EAE)](https://peterkuo.github.io/ch-mutterschaft-eo/) | [ch-mutterschaft-eo](https://github.com/peterkuo/ch-mutterschaft-eo) |
+| [Germany ALG I Unemployment 2026](https://peterkuo.github.io/de-alg1/) | [de-alg1](https://github.com/peterkuo/de-alg1) |
+| [Germany GKV Co-Payment Cap and Exemption Calculator (2026)](https://peterkuo.github.io/de-zuzahlung/) | [de-zuzahlung](https://github.com/peterkuo/de-zuzahlung) |
+| [Denmark Barselsdagpenge and Parental Leave Planner](https://peterkuo.github.io/dk-barsel-plan/) | [dk-barsel-plan](https://github.com/peterkuo/dk-barsel-plan) |
+| [Denmark Childcare Free Place 2026 (Økonomisk friplads)](https://peterkuo.github.io/dk-friplads/) | [dk-friplads](https://github.com/peterkuo/dk-friplads) |
+| [Denmark Medicine Subsidy and CTR Calculator (2026)](https://peterkuo.github.io/dk-medicintilskud/) | [dk-medicintilskud](https://github.com/peterkuo/dk-medicintilskud) |
+| [Spain SNS Pharmacy Co-Payment and Monthly Cap Calculator (2026)](https://peterkuo.github.io/es-copago-farmacia/) | [es-copago-farmacia](https://github.com/peterkuo/es-copago-farmacia) |
+| [Spain 2.0TD Electricity Bill Simulator (ES 2026)](https://peterkuo.github.io/es-luz-2td/) | [es-luz-2td](https://github.com/peterkuo/es-luz-2td) |
+| [Spain Maternity and Guardería Tax Credit](https://peterkuo.github.io/es-maternidad-guarderia/) | [es-maternidad-guarderia](https://github.com/peterkuo/es-maternidad-guarderia) |
+| [Spain Birth and Childcare Leave Calculator 2026](https://peterkuo.github.io/es-permiso-nacimiento/) | [es-permiso-nacimiento](https://github.com/peterkuo/es-permiso-nacimiento) |
+| [France Childcare CMG 2026 and Crèche PSU Comparator](https://peterkuo.github.io/fr-cmg-garde/) | [fr-cmg-garde](https://github.com/peterkuo/fr-cmg-garde) |
+| [France Assurance Maladie and Mutuelle % BR Calculator (2026)](https://peterkuo.github.io/fr-remboursement-sante/) | [fr-remboursement-sante](https://github.com/peterkuo/fr-remboursement-sante) |
+| [India Ayushman Bharat PM-JAY and 70+ Vay Vandana Cover Calculator (2026)](https://peterkuo.github.io/in-pmjay-cover/) | [in-pmjay-cover](https://github.com/peterkuo/in-pmjay-cover) |
+| [Italy Bonus Asilo Nido 2026 Calculator](https://peterkuo.github.io/it-bonus-nido/) | [it-bonus-nido](https://github.com/peterkuo/it-bonus-nido) |
+| [Italy Parental Leave INPS Calculator (2026)](https://peterkuo.github.io/it-congedo-parentale/) | [it-congedo-parentale](https://github.com/peterkuo/it-congedo-parentale) |
+| [Italy ARERA Electricity Bill and Tariff Bands (IT 2026)](https://peterkuo.github.io/it-luce-fasce/) | [it-luce-fasce](https://github.com/peterkuo/it-luce-fasce) |
+| [Japan Childcare Leave Benefit and Child Allowance Calculator](https://peterkuo.github.io/jp-childcare-benefit/) | [jp-childcare-benefit](https://github.com/peterkuo/jp-childcare-benefit) |
+| [Korea Idolbom Childcare Cost 2026](https://peterkuo.github.io/kr-idolbom-cost/) | [kr-idolbom-cost](https://github.com/peterkuo/kr-idolbom-cost) |
+| [South Korea Parental Leave Benefit and 6+6 Calculator](https://peterkuo.github.io/kr-parental-leave/) | [kr-parental-leave](https://github.com/peterkuo/kr-parental-leave) |
+| [Dutch Parental Leave and WAZO 2026 Calculator](https://peterkuo.github.io/nl-ouderschapsverlof/) | [nl-ouderschapsverlof](https://github.com/peterkuo/nl-ouderschapsverlof) |
+| [Norway Kindergarten Fee and Discount Calculator (Barnehage)](https://peterkuo.github.io/no-barnehage/) | [no-barnehage](https://github.com/peterkuo/no-barnehage) |
+| [Norway Parental Benefit (Foreldrepenger) 100% vs 80% Calculator](https://peterkuo.github.io/no-foreldrepenger/) | [no-foreldrepenger](https://github.com/peterkuo/no-foreldrepenger) |
+| [Norway Frikort and Healthcare Co-Payment Cap Calculator (2026)](https://peterkuo.github.io/no-frikort/) | [no-frikort](https://github.com/peterkuo/no-frikort) |
+| [NZ FamilyBoost Childcare Rebate 2026](https://peterkuo.github.io/nz-familyboost/) | [nz-familyboost](https://github.com/peterkuo/nz-familyboost) |
+| [New Zealand Paid Parental Leave Calculator](https://peterkuo.github.io/nz-parental-pay/) | [nz-parental-pay](https://github.com/peterkuo/nz-parental-pay) |
+| [Philippines PhilHealth and HMO Hospital Bill Gap Calculator (2026)](https://peterkuo.github.io/ph-philhealth-gap/) | [ph-philhealth-gap](https://github.com/peterkuo/ph-philhealth-gap) |
+| [Philippines SSS Maternity Benefit Calculator (2026)](https://peterkuo.github.io/ph-sss-maternity/) | [ph-sss-maternity](https://github.com/peterkuo/ph-sss-maternity) |
+| [Poland Aktywny Rodzic 2026 Calculator](https://peterkuo.github.io/pl-aktywny-rodzic/) | [pl-aktywny-rodzic](https://github.com/peterkuo/pl-aktywny-rodzic) |
+| [Poland Maternity and Parental Benefit Calculator](https://peterkuo.github.io/pl-macierzynski/) | [pl-macierzynski](https://github.com/peterkuo/pl-macierzynski) |
+| [Portugal Parental Leave 2026 Calculator](https://peterkuo.github.io/pt-licenca-parental/) | [pt-licenca-parental](https://github.com/peterkuo/pt-licenca-parental) |
+| [Portugal Electricity Bill and Power Tier Simulator (PT 2026)](https://peterkuo.github.io/pt-luz-potencia/) | [pt-luz-potencia](https://github.com/peterkuo/pt-luz-potencia) |
+| [Saudi SEC Electricity Bill Calculator](https://peterkuo.github.io/sa-electricity/) | [sa-electricity](https://github.com/peterkuo/sa-electricity) |
 
 ## Development
 

@@ -950,5 +950,215 @@
     "id",
     "vi",
     "th"
+  ],
+  "ae-customs-import": [
+    "ar"
+  ],
+  "at-strom-snap": [
+    "de"
+  ],
+  "br-remessa-conforme": [
+    "pt"
+  ],
+  "ch-einkaufszoll": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "ch-paket-zoll": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "ch-strom-gemeinde": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "dk-dagpenge": [
+    "da"
+  ],
+  "es-subsidio-sepe": [
+    "es"
+  ],
+  "id-import-parcel": [
+    "id"
+  ],
+  "id-pln-token": [
+    "id"
+  ],
+  "in-customs-baggage": [
+    "hi"
+  ],
+  "jp-electricity-tier": [
+    "ja"
+  ],
+  "kr-kepco-bill": [
+    "ko"
+  ],
+  "kr-overseas-duty": [
+    "ko"
+  ],
+  "mx-importacion-express": [
+    "es"
+  ],
+  "my-lvg-import": [
+    "ms"
+  ],
+  "my-tnb-bill": [
+    "ms"
+  ],
+  "nl-energie-dynamisch": [
+    "nl"
+  ],
+  "ph-boc-import": [
+    "fil"
+  ],
+  "pl-bezrobotny": [
+    "pl"
+  ],
+  "pt-subsidio-desemprego": [
+    "pt"
+  ],
+  "sa-import-duty": [
+    "ar"
+  ],
+  "th-power-ft": [
+    "th"
+  ],
+  "vn-evn-bill": [
+    "vi"
+  ],
+  "ae-maternity-sick": [
+    "ar"
+  ],
+  "at-kinderbetreuungsgeld": [
+    "de"
+  ],
+  "at-rezeptgebuehr": [
+    "de"
+  ],
+  "be-kinderopvang": [
+    "nl",
+    "fr"
+  ],
+  "be-maximumfactuur": [
+    "nl",
+    "fr"
+  ],
+  "be-ouderschapsverlof": [
+    "nl",
+    "fr"
+  ],
+  "ca-cwelcc-childcare": [
+    "fr"
+  ],
+  "ca-dental-gap": [
+    "fr"
+  ],
+  "ca-ei-parental": [
+    "fr"
+  ],
+  "ch-ipv-praemien": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "ch-kita-subvention": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "ch-mutterschaft-eo": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "de-alg1": [
+    "de"
+  ],
+  "de-zuzahlung": [
+    "de"
+  ],
+  "dk-barsel-plan": [
+    "da"
+  ],
+  "dk-friplads": [
+    "da"
+  ],
+  "dk-medicintilskud": [
+    "da"
+  ],
+  "es-copago-farmacia": [
+    "es"
+  ],
+  "es-luz-2td": [
+    "es"
+  ],
+  "es-maternidad-guarderia": [
+    "es"
+  ],
+  "es-permiso-nacimiento": [
+    "es"
+  ],
+  "fr-cmg-garde": [
+    "fr"
+  ],
+  "fr-remboursement-sante": [
+    "fr"
+  ],
+  "in-pmjay-cover": [
+    "hi"
+  ],
+  "it-bonus-nido": [
+    "it"
+  ],
+  "it-congedo-parentale": [
+    "it"
+  ],
+  "it-luce-fasce": [
+    "it"
+  ],
+  "jp-childcare-benefit": [
+    "ja"
+  ],
+  "kr-idolbom-cost": [
+    "ko"
+  ],
+  "kr-parental-leave": [
+    "ko"
+  ],
+  "nl-ouderschapsverlof": [
+    "nl"
+  ],
+  "no-barnehage": [
+    "nb"
+  ],
+  "no-foreldrepenger": [
+    "nb"
+  ],
+  "no-frikort": [
+    "nb"
+  ],
+  "ph-philhealth-gap": [
+    "fil"
+  ],
+  "ph-sss-maternity": [
+    "fil"
+  ],
+  "pl-aktywny-rodzic": [
+    "pl"
+  ],
+  "pl-macierzynski": [
+    "pl"
+  ],
+  "pt-licenca-parental": [
+    "pt"
+  ],
+  "pt-luz-potencia": [
+    "pt"
+  ],
+  "sa-electricity": [
+    "ar"
   ]
 }

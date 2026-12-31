@@ -6063,5 +6063,541 @@ window.FEEDBACK_APPS = [
     "zh-CN": "爱尔兰 NCS 托育补助试算",
     "ja": "アイルランド NCS 保育補助計算",
     "ko": "아일랜드 NCS 보육 보조금 계산기"
+  },
+  {
+    "slug": "ae-customs-import",
+    "en": "UAE Customs Duty and 5% VAT Calculator (2026)",
+    "zh-TW": "阿聯酋個人包裹與跨境電商關稅、5% VAT 試算 (2026)",
+    "zh-CN": "阿联酋个人包裹与跨境电商关税、5% VAT 计算器 (2026)",
+    "ja": "UAE 関税・5% VAT 個人輸入計算機 (2026)",
+    "ko": "UAE 관세·5% VAT 개인통관 계산기 (2026)"
+  },
+  {
+    "slug": "at-strom-snap",
+    "en": "Austria 2026 Electricity Bill and SNAP 20% Grid Discount Calculator (AT 2026)",
+    "zh-TW": "奧地利 2026 電費與 SNAP 20% 夏季正午電網折扣試算 (AT 2026)",
+    "zh-CN": "奥地利 2026 电费与 SNAP 20% 夏季正午电网折扣试算 (AT 2026)",
+    "ja": "オーストリア 2026 電気料金・SNAP 20% 夏季正午送電割引計算 (AT 2026)",
+    "ko": "오스트리아 2026 전기요금·SNAP 20% 여름 낮 전력망 할인 계산기 (AT 2026)"
+  },
+  {
+    "slug": "br-remessa-conforme",
+    "en": "Brazil Remessa Conforme and Import Tax Calculator (2026)",
+    "zh-TW": "巴西 Remessa Conforme 進口稅與內含 ICMS 試算 (2026)",
+    "zh-CN": "巴西 Remessa Conforme 进口税与内含 ICMS 计算器 (2026)",
+    "ja": "ブラジル Remessa Conforme 輸入税・ICMS 計算機 (2026)",
+    "ko": "브라질 Remessa Conforme 수입세·ICMS 계산기 (2026)"
+  },
+  {
+    "slug": "ch-einkaufszoll",
+    "en": "Switzerland Cross-Border Shopping Duty and VAT Calculator (CHF 150, 2026)",
+    "zh-TW": "瑞士跨境購物免稅額 CHF 150 與關稅增值稅試算 (2026)",
+    "zh-CN": "瑞士跨境购物免税额 CHF 150 与关税增值税计算器 (2026)",
+    "ja": "スイス越境ショッピング免税枠 CHF 150・関税・VAT計算機 (2026)",
+    "ko": "스위스 국경 쇼핑 면세 한도 CHF 150·관세·부가세 계산기 (2026)"
+  },
+  {
+    "slug": "ch-paket-zoll",
+    "en": "Switzerland Parcel Import VAT and Customs Fee Calculator (2026)",
+    "zh-TW": "瑞士跨境網購包裹進口稅與郵政清關費試算 (2026)",
+    "zh-CN": "瑞士跨境网购包裹进口税与邮政清关费计算器 (2026)",
+    "ja": "スイス国際小包・輸入付加価値税・通関手数料計算機 (2026)",
+    "ko": "스위스 해외직구 소포 수입부가세·통관수수료 계산기 (2026)"
+  },
+  {
+    "slug": "ch-strom-gemeinde",
+    "en": "Switzerland Municipal Electricity Tariff and Solar Feed-In (CH 2026)",
+    "zh-TW": "瑞士各市鎮電價與太陽能躉購試算 (CH 2026)",
+    "zh-CN": "瑞士各市镇电价与太阳能上网电价试算 (CH 2026)",
+    "ja": "スイス自治体電気料金・太陽光売電シミュレーター (CH 2026)",
+    "ko": "스위스 지자체 전기요금·태양광 발전차액 계산기 (CH 2026)"
+  },
+  {
+    "slug": "dk-dagpenge",
+    "en": "Denmark A-kasse Dagpenge Calculator",
+    "zh-TW": "丹麥 A-kasse 失業給付（Dagpenge）試算",
+    "zh-CN": "丹麦 A-kasse 失业津贴（Dagpenge）试算",
+    "ja": "デンマーク失業給付（Dagpenge）試算",
+    "ko": "덴마크 실업급여(Dagpenge) 계산기"
+  },
+  {
+    "slug": "es-subsidio-sepe",
+    "en": "Spain SEPE Unemployment Subsidy and CAE Calculator (ES 2026)",
+    "zh-TW": "西班牙 SEPE 失業補助金與就業支援津貼試算 (ES 2026)",
+    "zh-CN": "西班牙 SEPE 失业补助金与就业支持津贴试算 (ES 2026)",
+    "ja": "スペイン SEPE 失業手当・就労支援給付シミュレーター (ES 2026)",
+    "ko": "스페인 SEPE 실업부조 및 취업지원수당 계산기 (ES 2026)"
+  },
+  {
+    "slug": "id-import-parcel",
+    "en": "Indonesia Import Parcel Duty, VAT and Income Tax Calculator (2026)",
+    "zh-TW": "印尼跨境包裹關稅、PPN 與進口所得稅試算 (2026)",
+    "zh-CN": "印尼跨境包裹关税、PPN 及进口所得税计算器 (2026)",
+    "ja": "インドネシア国際小包 関税・PPN・輸入所得税計算機 (2026)",
+    "ko": "인도네시아 해외직구 관세·PPN·수입소득세 계산기 (2026)"
+  },
+  {
+    "slug": "id-pln-token",
+    "en": "Indonesia PLN Prepaid Electricity Token kWh Calculator (PBJT-TL and VA Class, ID)",
+    "zh-TW": "印尼 PLN 預付電費代幣 kWh 試算（PBJT-TL 與 VA 等級，ID）",
+    "zh-CN": "印尼 PLN 预付电费代币 kWh 计算器（PBJT-TL 与 VA 等级，ID）",
+    "ja": "インドネシア PLN プリペイド電気トークン kWh 計算機（PBJT-TL・VA別、ID）",
+    "ko": "인도네시아 PLN 선불 전기 토큰 kWh 계산기 (PBJT-TL·VA 등급, ID)"
+  },
+  {
+    "slug": "in-customs-baggage",
+    "en": "India Customs Baggage and Gold Duty Calculator (CBIC 2026)",
+    "zh-TW": "印度海關行李與黃金免稅試算 (CBIC 2026)",
+    "zh-CN": "印度海关行李与黄金免税计算器 (CBIC 2026)",
+    "ja": "インド税関手荷物・金宝飾品免税計算機 (CBIC 2026)",
+    "ko": "인도 세관 수하물·금 장신구 면세 계산기 (CBIC 2026)"
+  },
+  {
+    "slug": "jp-electricity-tier",
+    "en": "Japan TEPCO Electricity Tier Calculator",
+    "zh-TW": "日本東電 3 段電費與安培試算",
+    "zh-CN": "日本东电三阶梯电费与安培计算器",
+    "ja": "東京電力 従量電灯B 電気代シミュレーター",
+    "ko": "일본 도쿄전력 누진제·암페어 전기요금 계산기"
+  },
+  {
+    "slug": "kr-kepco-bill",
+    "en": "South Korea KEPCO Electricity Bill Calculator",
+    "zh-TW": "韓國 KEPCO 住宅累進電費試算",
+    "zh-CN": "韩国 KEPCO 住宅累进电费计算器",
+    "ja": "韓国 KEPCO 住宅用電気料金計算機",
+    "ko": "한국전력(KEPCO) 주택용 전기요금 계산기"
+  },
+  {
+    "slug": "kr-overseas-duty",
+    "en": "Korea Overseas Direct Purchase Duty and VAT Calculator (2026)",
+    "zh-TW": "韓國海外直購關稅・增值稅・個消稅試算 (2026)",
+    "zh-CN": "韩国海淘关税・增值税・个消税计算器 (2026)",
+    "ja": "韓国海外直購 関税・付加価値税・簡易税率計算機 (2026)",
+    "ko": "해외직구 관세·부가세·간이세율 계산기 (2026)"
+  },
+  {
+    "slug": "mx-importacion-express",
+    "en": "Mexico Express Import Tax Calculator (RGCE 2026)",
+    "zh-TW": "墨西哥快遞與郵政進口稅試算 (RGCE 2026)",
+    "zh-CN": "墨西哥快递与邮政进口税计算器 (RGCE 2026)",
+    "ja": "メキシコ国際宅配・郵便輸入税計算機 (RGCE 2026)",
+    "ko": "멕시코 특송·우편 수입세 계산기 (RGCE 2026)"
+  },
+  {
+    "slug": "my-lvg-import",
+    "en": "Malaysia LVG 10%, Import Duty and SST Calculator (2026)",
+    "zh-TW": "馬來西亞 LVG 10% 低價商品稅、進口關稅與 SST 試算 (2026)",
+    "zh-CN": "马来西亚 LVG 10% 低价商品税、进口关税与 SST 计算器 (2026)",
+    "ja": "マレーシア LVG 10% 低額輸入品税・関税・SST 計算機 (2026)",
+    "ko": "말레이시아 LVG 10% 저가수입품세·관세·SST 계산기 (2026)"
+  },
+  {
+    "slug": "my-tnb-bill",
+    "en": "Malaysia TNB RP4 Domestic Electricity Bill and ToU Calculator (MY)",
+    "zh-TW": "馬來西亞 TNB RP4 住宅電費與 ToU 試算（含 EEI／KWTBB／SST／AFA，MY）",
+    "zh-CN": "马来西亚 TNB RP4 住宅电费与 ToU 计算器（含 EEI／KWTBB／SST／AFA，MY）",
+    "ja": "マレーシア TNB RP4 家庭用電気料金・ToU 計算機（EEI・SST・AFA対応、MY）",
+    "ko": "말레이시아 TNB RP4 주택용 전기요금·ToU 계산기 (EEI·SST·AFA, MY)"
+  },
+  {
+    "slug": "nl-energie-dynamisch",
+    "en": "Netherlands Dynamic vs Fixed Electricity Contract Calculator (NL 2026)",
+    "zh-TW": "荷蘭動態電價與固定合約比較試算 (NL 2026)",
+    "zh-CN": "荷兰动态电价与固定合同比较试算 (NL 2026)",
+    "ja": "オランダ動的電気契約・固定契約比較計算 (NL 2026)",
+    "ko": "네덜란드 동적 전기계약 vs 고정계약 비교 계산기 (NL 2026)"
+  },
+  {
+    "slug": "ph-boc-import",
+    "en": "Philippines BOC Import Duty, De Minimis and 12% VAT Calculator (2026)",
+    "zh-TW": "菲律賓海關關稅、₱10,000 免稅門檻與 12% VAT 試算 (2026)",
+    "zh-CN": "菲律宾海关关税、₱10,000 免税门槛与 12% VAT 计算器 (2026)",
+    "ja": "フィリピン関税・デミニミス₱10,000・12% VAT計算機 (2026)",
+    "ko": "필리핀 관세·₱10,000 면세 한도·12% VAT 계산기 (2026)"
+  },
+  {
+    "slug": "pl-bezrobotny",
+    "en": "Poland Unemployment Benefit and Activation Allowance (PL 2026)",
+    "zh-TW": "波蘭失業救濟金與再就業津貼試算 (PL 2026)",
+    "zh-CN": "波兰失业救济金与再就业津贴试算 (PL 2026)",
+    "ja": "ポーランド失業手当・再就職手当シミュレーター (PL 2026)",
+    "ko": "폴란드 실업급여·조기재취업수당 계산기 (PL 2026)"
+  },
+  {
+    "slug": "pt-subsidio-desemprego",
+    "en": "Portugal Unemployment Benefit Calculator (Segurança Social 2026)",
+    "zh-TW": "葡萄牙失業給付試算器（Segurança Social 2026）",
+    "zh-CN": "葡萄牙失业救济金计算器（Segurança Social 2026）",
+    "ja": "ポルトガル失業手当シミュレーター（Segurança Social 2026）",
+    "ko": "포르투갈 실업급여 계산기 (Segurança Social 2026)"
+  },
+  {
+    "slug": "sa-import-duty",
+    "en": "Saudi Arabia Import Duty and 15% VAT Calculator (2026)",
+    "zh-TW": "沙烏地阿拉伯個人進口關稅與 15% VAT 試算 (2026)",
+    "zh-CN": "沙特阿拉伯个人进口关税与 15% VAT 计算器 (2026)",
+    "ja": "サウジアラビア個人輸入関税・15% VAT 計算機 (2026)",
+    "ko": "사우디아라비아 개인 수입 관세 및 15% VAT 계산기 (2026)"
+  },
+  {
+    "slug": "th-power-ft",
+    "en": "Thailand MEA PEA Electricity Bill and Ft Calculator",
+    "zh-TW": "泰國 MEA PEA 電費、Ft 燃料費與 7% VAT 試算",
+    "zh-CN": "泰国 MEA PEA 电费、Ft 燃料费与 7% 增值税计算器",
+    "ja": "タイ MEA PEA 電気代・Ft燃料調整費・VAT 7% 計算機",
+    "ko": "태국 MEA PEA 전기요금·Ft 연료조정비·VAT 7% 계산기"
+  },
+  {
+    "slug": "vn-evn-bill",
+    "en": "Vietnam EVN Residential Electricity Bill and VAT Calculator (5-Tier and 6-Tier, VN)",
+    "zh-TW": "越南 EVN 住宅累進電費與 VAT 試算（5 段新制／6 段舊制，VN）",
+    "zh-CN": "越南 EVN 住宅阶梯电费与 VAT 计算器（5 档新制／6 档旧制，VN）",
+    "ja": "ベトナム EVN 家庭用累進電気料金・VAT 計算機（5段階／6段階、VN）",
+    "ko": "베트남 EVN 가정용 누진 전기요금·부가세 계산기 (5단계·6단계, VN)"
+  },
+  {
+    "slug": "ae-maternity-sick",
+    "en": "UAE Maternity, Parental and Sick Leave Pay Calculator",
+    "zh-TW": "阿聯酋產假、育嬰假與病假薪資試算",
+    "zh-CN": "阿联酋产假、育婴假与病假薪资计算器",
+    "ja": "UAE 産休・育児・病欠手当計算機",
+    "ko": "UAE 출산·육아·병가 급여 계산기"
+  },
+  {
+    "slug": "at-kinderbetreuungsgeld",
+    "en": "Austria Childcare Allowance (Kinderbetreuungsgeld) Calculator 2026",
+    "zh-TW": "奧地利育兒津貼（Kinderbetreuungsgeld）試算 2026",
+    "zh-CN": "奥地利育儿津贴（Kinderbetreuungsgeld）试算 2026",
+    "ja": "オーストリア育児手当（Kinderbetreuungsgeld）計算機 2026",
+    "ko": "오스트리아 육아수당(Kinderbetreuungsgeld) 계산기 2026"
+  },
+  {
+    "slug": "at-rezeptgebuehr",
+    "en": "Austria Prescription Fee and REGO Cap Calculator (2026)",
+    "zh-TW": "奧地利處方費與 REGO 上限試算 (2026)",
+    "zh-CN": "奥地利处方费与 REGO 上限试算 (2026)",
+    "ja": "オーストリア処方箋料・REGO上限計算機 (2026)",
+    "ko": "오스트리아 처방전 비용 및 REGO 상한 계산기 (2026)"
+  },
+  {
+    "slug": "be-kinderopvang",
+    "en": "Flanders Childcare Fee and Tax Credit Calculator (2026)",
+    "zh-TW": "比利時法蘭德斯托育費與稅額扣抵試算",
+    "zh-CN": "比利时法兰德斯托育费与税额扣抵试算",
+    "ja": "ベルギー・フランダース保育料＆税控除計算",
+    "ko": "벨기에 플랑드르 보육료 및 세액공제 계산기"
+  },
+  {
+    "slug": "be-maximumfactuur",
+    "en": "Belgium Maximumfactuur (MAF) Medical Cap Calculator (2026)",
+    "zh-TW": "比利時醫療自付額上限 Maximumfactuur (MAF) 試算 (2026)",
+    "zh-CN": "比利时医疗自付额上限 Maximumfactuur (MAF) 试算 (2026)",
+    "ja": "ベルギー医療費自己負担上限 MAF 計算機 (2026)",
+    "ko": "벨기에 의료비 본인부담 상한 MAF 계산기 (2026)"
+  },
+  {
+    "slug": "be-ouderschapsverlof",
+    "en": "Belgium Parental Leave and RVA Allowance Calculator",
+    "zh-TW": "比利時育嬰假與 RVA 津貼試算",
+    "zh-CN": "比利时育儿假与 RVA 津贴试算",
+    "ja": "ベルギー育児休業・RVA 手当計算機",
+    "ko": "벨기에 육아휴직·RVA 수당 계산기"
+  },
+  {
+    "slug": "ca-cwelcc-childcare",
+    "en": "CA CWELCC Childcare 2026",
+    "zh-TW": "加拿大托育補助與 T778 抵稅 2026",
+    "zh-CN": "加拿大托育补贴与 T778 抵税 2026",
+    "ja": "カナダ保育補助・T778控除 2026",
+    "ko": "캐나다 보육 보조금·T778 공제 2026"
+  },
+  {
+    "slug": "ca-dental-gap",
+    "en": "Canada CDCP Dental Co-Pay and Fee-Guide Gap Calculator (2026)",
+    "zh-TW": "加拿大 CDCP 牙科共付與價差自付試算 (2026)",
+    "zh-CN": "加拿大 CDCP 牙科共付及诊所价差计算器 (2026)",
+    "ja": "カナダ CDCP 歯科自己負担・料金差額計算機 (2026)",
+    "ko": "캐나다 CDCP 치과 본인부담금·진료비 차액 계산기 (2026)"
+  },
+  {
+    "slug": "ca-ei-parental",
+    "en": "Canada EI Maternity and Parental Benefits Calculator 2026",
+    "zh-TW": "加拿大 EI 產假與育嬰假給付試算 2026",
+    "zh-CN": "加拿大 EI 产假与育儿假津贴计算器 2026",
+    "ja": "カナダ EI 出産・育児給付計算 2026",
+    "ko": "캐나다 EI 출산·육아휴직 수당 계산기 2026"
+  },
+  {
+    "slug": "ch-ipv-praemien",
+    "en": "Switzerland KVG Franchise, Co-Pay and Premium Subsidy (IPV) Calculator (2026)",
+    "zh-TW": "瑞士 KVG 健保自付額、共付與保費補助 (IPV) 試算 (2026)",
+    "zh-CN": "瑞士 KVG 医保免赔额、共付与保费补贴 (IPV) 试算 (2026)",
+    "ja": "スイスKVG医療保険免責額・自己負担・保険料補助(IPV)計算機 (2026)",
+    "ko": "스위스 KVG 건강보험 공제액·본인부담·보험료 보조(IPV) 계산기 (2026)"
+  },
+  {
+    "slug": "ch-kita-subvention",
+    "en": "Switzerland Kita Subsidy and Tax Deduction Calculator (2026)",
+    "zh-TW": "瑞士托兒補助與聯邦育兒扣除試算（伯恩／蘇黎世 2026）",
+    "zh-CN": "瑞士托儿补助与联邦育儿扣除试算（伯恩／苏黎世 2026）",
+    "ja": "スイス保育補助・連邦育児控除計算機（ベルン・チューリッヒ 2026）",
+    "ko": "스위스 보육 보조금·연방 육아공제 계산기 (베른·취리히 2026)"
+  },
+  {
+    "slug": "ch-mutterschaft-eo",
+    "en": "Swiss Maternity and Paternity EO Calculator (MSE and EAE)",
+    "zh-TW": "瑞士產假與陪產假 EO 津貼試算",
+    "zh-CN": "瑞士产假与陪产假 EO 津贴试算",
+    "ja": "スイス産休・育休 EO 手当計算機（MSE・EAE）",
+    "ko": "스위스 출산·배우자 휴가 EO 수당 계산기"
+  },
+  {
+    "slug": "de-alg1",
+    "en": "Germany ALG I Unemployment 2026",
+    "zh-TW": "德國失業金 ALG I 試算 2026",
+    "zh-CN": "德国失业金 ALG I 计算器 2026",
+    "ja": "ドイツ失業手当 ALG I 計算 2026",
+    "ko": "독일 실업급여 ALG I 계산기 2026"
+  },
+  {
+    "slug": "de-zuzahlung",
+    "en": "Germany GKV Co-Payment Cap and Exemption Calculator (2026)",
+    "zh-TW": "德國健保自付額上限與免付試算 (2026)",
+    "zh-CN": "德国医保自付额上限与免付试算 (2026)",
+    "ja": "ドイツ法定医療保険自己負担上限計算機 (2026)",
+    "ko": "독일 건강보험 본인부담금 상한 계산기 (2026)"
+  },
+  {
+    "slug": "dk-barsel-plan",
+    "en": "Denmark Barselsdagpenge and Parental Leave Planner",
+    "zh-TW": "丹麥育嬰津貼與 24+24 育嬰假規劃試算",
+    "zh-CN": "丹麦育儿津贴与 24+24 育儿假规划试算",
+    "ja": "デンマーク育児休業手当・24+24週プランナー",
+    "ko": "덴마크 육아휴직 수당·24+24주 플래너"
+  },
+  {
+    "slug": "dk-friplads",
+    "en": "Denmark Childcare Free Place 2026 (Økonomisk friplads)",
+    "zh-TW": "丹麥托育補助試算 2026 (Økonomisk friplads)",
+    "zh-CN": "丹麦托育补助计算器 2026 (Økonomisk friplads)",
+    "ja": "デンマーク保育料減免計算 2026 (Økonomisk friplads)",
+    "ko": "덴마크 보육료 감면 계산기 2026 (Økonomisk friplads)"
+  },
+  {
+    "slug": "dk-medicintilskud",
+    "en": "Denmark Medicine Subsidy and CTR Calculator (2026)",
+    "zh-TW": "丹麥處方藥 CTR 補助與自付上限試算 (2026)",
+    "zh-CN": "丹麦处方药 CTR 补贴与自付上限试算 (2026)",
+    "ja": "デンマーク処方薬CTR補助・自己負担上限計算機 (2026)",
+    "ko": "덴마크 처방약 CTR 보조금·본인부담 상한 계산기 (2026)"
+  },
+  {
+    "slug": "es-copago-farmacia",
+    "en": "Spain SNS Pharmacy Co-Payment and Monthly Cap Calculator (2026)",
+    "zh-TW": "西班牙醫保處方藥共付與月上限試算 (2026)",
+    "zh-CN": "西班牙医保处方药共付与月上限试算 (2026)",
+    "ja": "スペインSNS処方薬自己負担・月額上限計算機 (2026)",
+    "ko": "스페인 SNS 처방약 본인부담금·월 상한 계산기 (2026)"
+  },
+  {
+    "slug": "es-luz-2td",
+    "en": "Spain 2.0TD Electricity Bill Simulator (ES 2026)",
+    "zh-TW": "西班牙 2.0TD 住宅電費與雙契約功率試算 (ES 2026)",
+    "zh-CN": "西班牙 2.0TD 住宅电费与双契约功率试算 (ES 2026)",
+    "ja": "スペイン 2.0TD 電気料金・二段階契約電力シミュレーター (ES 2026)",
+    "ko": "스페인 2.0TD 가정용 전기요금·이중 계약전력 계산기 (ES 2026)"
+  },
+  {
+    "slug": "es-maternidad-guarderia",
+    "en": "Spain Maternity and Guardería Tax Credit",
+    "zh-TW": "西班牙母親與托兒所退稅試算",
+    "zh-CN": "西班牙母亲与托儿所退税试算",
+    "ja": "スペイン母親・託児所税額控除",
+    "ko": "스페인 모성·보육 세액공제 계산기"
+  },
+  {
+    "slug": "es-permiso-nacimiento",
+    "en": "Spain Birth and Childcare Leave Calculator 2026",
+    "zh-TW": "西班牙生育與育兒假津貼試算 2026",
+    "zh-CN": "西班牙生育与育儿假津贴试算 2026",
+    "ja": "スペイン出産・育児休暇給付計算機 2026",
+    "ko": "스페인 출산·육아휴직 수당 계산기 2026"
+  },
+  {
+    "slug": "fr-cmg-garde",
+    "en": "France Childcare CMG 2026 and Crèche PSU Comparator",
+    "zh-TW": "法國 2026 托育補助 CMG 與托兒所 PSU 試算",
+    "zh-CN": "法国 2026 托育补助 CMG 与托儿所 PSU 计算器",
+    "ja": "フランス保育補助 CMG 2026・保育園 PSU 比較",
+    "ko": "프랑스 보육수당 CMG 2026 · 크레슈 PSU 비교"
+  },
+  {
+    "slug": "fr-remboursement-sante",
+    "en": "France Assurance Maladie and Mutuelle % BR Calculator (2026)",
+    "zh-TW": "法國健保與 Mutuelle 醫療報銷試算 (2026)",
+    "zh-CN": "法国医保与 Mutuelle 医疗报销试算 (2026)",
+    "ja": "フランス公的医療保険・相互扶助保険 還付計算機 (2026)",
+    "ko": "프랑스 건강보험·뮤추엘 의료비 환급 계산기 (2026)"
+  },
+  {
+    "slug": "in-pmjay-cover",
+    "en": "India Ayushman Bharat PM-JAY and 70+ Vay Vandana Cover Calculator (2026)",
+    "zh-TW": "印度 Ayushman Bharat PM-JAY 與 70+ 長者醫療保障試算 (2026)",
+    "zh-CN": "印度 Ayushman Bharat PM-JAY 与 70+ 老人医疗保障试算 (2026)",
+    "ja": "インド PM-JAY・70歳以上高齢者医療保障計算機 (2026)",
+    "ko": "인도 PM-JAY 및 70세 이상 의료보장 계산기 (2026)"
+  },
+  {
+    "slug": "it-bonus-nido",
+    "en": "Italy Bonus Asilo Nido 2026 Calculator",
+    "zh-TW": "義大利 2026 托兒補助試算（Bonus Nido）",
+    "zh-CN": "意大利 2026 托儿补助试算（Bonus Nido）",
+    "ja": "イタリア 2026 保育園補助金計算（Bonus Nido）",
+    "ko": "이탈리아 2026 보육 보조금 계산기 (Bonus Nido)"
+  },
+  {
+    "slug": "it-congedo-parentale",
+    "en": "Italy Parental Leave INPS Calculator (2026)",
+    "zh-TW": "義大利育兒假 INPS 津貼試算（2026）",
+    "zh-CN": "意大利育儿假 INPS 津贴计算器（2026）",
+    "ja": "イタリア育児休業給付金 INPS 計算機（2026）",
+    "ko": "이탈리아 육아휴직 INPS 수당 계산기 (2026)"
+  },
+  {
+    "slug": "it-luce-fasce",
+    "en": "Italy ARERA Electricity Bill and Tariff Bands (IT 2026)",
+    "zh-TW": "義大利 ARERA 住宅電費與三時段費率比較 (IT 2026)",
+    "zh-CN": "意大利 ARERA 住宅电费与三时段费率比较 (IT 2026)",
+    "ja": "イタリア ARERA 電気料金・時間帯別プラン比較 (IT 2026)",
+    "ko": "이탈리아 ARERA 전기요금·시간대별 요금제 비교 (IT 2026)"
+  },
+  {
+    "slug": "jp-childcare-benefit",
+    "en": "Japan Childcare Leave Benefit and Child Allowance Calculator",
+    "zh-TW": "日本育兒休業給付金・手取り10割・兒童津貼試算",
+    "zh-CN": "日本育儿休业给付金・手取り10割・儿童津贴计算器",
+    "ja": "育児休業給付金・出生後休業支援・児童手当 計算機",
+    "ko": "일본 육아휴업급여·출생후휴업지원·아동수당 계산기"
+  },
+  {
+    "slug": "kr-idolbom-cost",
+    "en": "Korea Idolbom Childcare Cost 2026",
+    "zh-TW": "韓國 2026 居家托育費用試算",
+    "zh-CN": "韩国 2026 居家托育费用试算",
+    "ja": "韓国アイドルボム保育料計算機 2026",
+    "ko": "아이돌봄서비스 비용 계산기 2026"
+  },
+  {
+    "slug": "kr-parental-leave",
+    "en": "South Korea Parental Leave Benefit and 6+6 Calculator",
+    "zh-TW": "韓國育嬰留停津貼與 6+6 父母育兒計算機",
+    "zh-CN": "韩国育儿休假津贴与 6+6 父母育儿计算器",
+    "ja": "韓国育児休業給付金・6+6 両親育児計算機",
+    "ko": "대한민국 육아휴직급여·6+6 부모육아휴직 계산기"
+  },
+  {
+    "slug": "nl-ouderschapsverlof",
+    "en": "Dutch Parental Leave and WAZO 2026 Calculator",
+    "zh-TW": "荷蘭育嬰假與 WAZO 2026 津貼試算",
+    "zh-CN": "荷兰育儿假与 WAZO 2026 津贴试算",
+    "ja": "オランダ育児休業・WAZO 2026 手当計算機",
+    "ko": "네덜란드 육아휴직·WAZO 2026 수당 계산기"
+  },
+  {
+    "slug": "no-barnehage",
+    "en": "Norway Kindergarten Fee and Discount Calculator (Barnehage)",
+    "zh-TW": "挪威幼兒園上限費與減免試算",
+    "zh-CN": "挪威幼儿园上限费与减免试算",
+    "ja": "ノルウェー保育園上限料金・減免計算",
+    "ko": "노르웨이 어린이집 상한 요금 및 감면 계산기"
+  },
+  {
+    "slug": "no-foreldrepenger",
+    "en": "Norway Parental Benefit (Foreldrepenger) 100% vs 80% Calculator",
+    "zh-TW": "挪威育嬰津貼（Foreldrepenger）100% vs 80% 試算",
+    "zh-CN": "挪威育儿津贴（Foreldrepenger）100% vs 80% 试算",
+    "ja": "ノルウェー育児休業給付金（Foreldrepenger）100%・80% 計算機",
+    "ko": "노르웨이 육아휴직 급여(Foreldrepenger) 100% vs 80% 계산기"
+  },
+  {
+    "slug": "no-frikort",
+    "en": "Norway Frikort and Healthcare Co-Payment Cap Calculator (2026)",
+    "zh-TW": "挪威 Frikort 醫療自付額上限試算（2026）",
+    "zh-CN": "挪威 Frikort 医疗自付额上限试算（2026）",
+    "ja": "ノルウェー医療費自己負担上限（Frikort）計算機",
+    "ko": "노르웨이 의료비 본인부담 상한제(Frikort) 계산기"
+  },
+  {
+    "slug": "nz-familyboost",
+    "en": "NZ FamilyBoost Childcare Rebate 2026",
+    "zh-TW": "紐西蘭托兒退稅 FamilyBoost 2026",
+    "zh-CN": "新西兰托儿退税 FamilyBoost 2026",
+    "ja": "NZ保育還付 FamilyBoost 2026",
+    "ko": "뉴질랜드 보육 환급 FamilyBoost 2026"
+  },
+  {
+    "slug": "nz-parental-pay",
+    "en": "New Zealand Paid Parental Leave Calculator",
+    "zh-TW": "紐西蘭法定育嬰假津貼試算",
+    "zh-CN": "新西兰法定育婴假津贴试算",
+    "ja": "ニュージーランド有給育児休業手当計算機",
+    "ko": "뉴질랜드 유급 육아휴직 수당 계산기"
+  },
+  {
+    "slug": "ph-philhealth-gap",
+    "en": "Philippines PhilHealth and HMO Hospital Bill Gap Calculator (2026)",
+    "zh-TW": "菲律賓 PhilHealth 與 HMO 住院帳單自付差額試算 (2026)",
+    "zh-CN": "菲律宾 PhilHealth 与 HMO 住院账单自付差额计算器 (2026)",
+    "ja": "フィリピン PhilHealth・HMO 入院費自己負担計算機 (2026)",
+    "ko": "필리핀 PhilHealth·HMO 병원비 본인부담금 계산기 (2026)"
+  },
+  {
+    "slug": "ph-sss-maternity",
+    "en": "Philippines SSS Maternity Benefit Calculator (2026)",
+    "zh-TW": "菲律賓 SSS 產假津貼與雇主補差試算（2026）",
+    "zh-CN": "菲律宾 SSS 产假津贴与雇主补差试算（2026）",
+    "ja": "フィリピンSSS出産手当・給与差額計算機",
+    "ko": "필리핀 SSS 출산휴가 급여·급여차액 계산기"
+  },
+  {
+    "slug": "pl-aktywny-rodzic",
+    "en": "Poland Aktywny Rodzic 2026 Calculator",
+    "zh-TW": "波蘭 2026 積極父母育兒補助試算",
+    "zh-CN": "波兰 2026 积极父母育儿补助试算",
+    "ja": "ポーランド Aktywny Rodzic 2026 計算機",
+    "ko": "폴란드 Aktywny Rodzic 2026 보육수당 계산기"
+  },
+  {
+    "slug": "pl-macierzynski",
+    "en": "Poland Maternity and Parental Benefit Calculator",
+    "zh-TW": "波蘭產假與育兒津貼試算",
+    "zh-CN": "波兰产假与育儿津贴试算",
+    "ja": "ポーランド産休・育休手当計算機",
+    "ko": "폴란드 출산·육아휴직 수당 계산기"
+  },
+  {
+    "slug": "pt-licenca-parental",
+    "en": "Portugal Parental Leave 2026 Calculator",
+    "zh-TW": "葡萄牙育嬰假與社保津貼 2026 試算",
+    "zh-CN": "葡萄牙育儿假与社保津贴 2026 计算器",
+    "ja": "ポルトガル育児休業・社会保障手当 2026 計算機",
+    "ko": "포르투갈 육아휴직·사회보장 수당 2026 계산기"
+  },
+  {
+    "slug": "pt-luz-potencia",
+    "en": "Portugal Electricity Bill and Power Tier Simulator (PT 2026)",
+    "zh-TW": "葡萄牙住宅電費與契約功率試算 (PT 2026)",
+    "zh-CN": "葡萄牙住宅电费与契约功率试算 (PT 2026)",
+    "ja": "ポルトガル電気料金・契約電力シミュレーター (PT 2026)",
+    "ko": "포르투갈 가정용 전기요금·계약전력 계산기 (PT 2026)"
+  },
+  {
+    "slug": "sa-electricity",
+    "en": "Saudi SEC Electricity Bill Calculator",
+    "zh-TW": "沙烏地阿拉伯 SEC 電費試算",
+    "zh-CN": "沙特阿拉伯 SEC 电费计算器",
+    "ja": "サウジアラビア SEC 電気料金計算機",
+    "ko": "사우디아라비아 SEC 전기요금 계산기"
   }
 ];

@@ -1,7 +1,7 @@
 // Generates static bilingual (en / zh-TW) SEO showcase pages for every public app
 // listed in webApps/index.html, plus about/index.html, about/zh-tw/index.html,
 // shared CSS, crisp SVG preview cards, and an updated sitemap.xml.
-import { regionalPaths } from './guide-languages.mjs';
+import { editions, pathFor, regionalPaths } from './guide-languages.mjs';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -255,6 +255,9 @@ function buildAppPage(app, lang, allApps) {
   const c = copyFor(app, lang);
   const enUrl = `${SITE}about/${app.slug}/`;
   const zhUrl = `${SITE}about/zh-tw/${app.slug}/`;
+  const extraLangs = editions[app.slug] || [];
+  const extraHreflangs = extraLangs.map(l => `\n  <link rel="alternate" hreflang="${l}" href="${SITE}about/${pathFor(app.slug, l)}">`).join('');
+  const extraLangLinks = extraLangs.map(l => `\n        <a href="${SITE}about/${pathFor(app.slug, l)}">${l.toUpperCase()}</a>`).join('');
   const canonical = isZh ? zhUrl : enUrl;
   const altUrl = isZh ? enUrl : zhUrl;
   const baseToAbout = isZh ? '../../' : '../';
@@ -348,7 +351,7 @@ function buildAppPage(app, lang, allApps) {
   <link rel="canonical" href="${canonical}">
   <link rel="alternate" hreflang="x-default" href="${enUrl}">
   <link rel="alternate" hreflang="en" href="${enUrl}">
-  <link rel="alternate" hreflang="zh-Hant" href="${zhUrl}">
+  <link rel="alternate" hreflang="zh-Hant" href="${zhUrl}">${extraHreflangs}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="TaiOne · webApps">
   <meta property="og:url" content="${canonical}">
@@ -372,7 +375,7 @@ function buildAppPage(app, lang, allApps) {
         <span>TaiOne · webApps</span>
       </a>
       <nav class="nav-links" aria-label="${isZh ? '導覽' : 'Navigation'}">
-        <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>
+        <a href="${SITE}?lang=${lang}">${isZh ? '全部工具目錄' : 'App directory'}</a>${extraLangLinks}
         <a href="${isZh ? `${SITE}about/zh-tw/pdf-tools/` : `${SITE}about/pdf-tools/`}">📄 ${isZh ? 'PDF 專區' : 'PDF Suite'}</a>
         <a href="${isZh ? `${SITE}about/zh-tw/board-games/` : `${SITE}about/board-games/`}">♟ ${isZh ? '離線棋院' : 'Board & Chess'}</a>
         <a href="${isZh ? `${SITE}about/zh-tw/` : `${SITE}about/`}">${isZh ? '所有介紹頁' : 'All guides'}</a>
