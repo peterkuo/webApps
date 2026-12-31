@@ -361,6 +361,7 @@ function buildAppPage(app, lang, allApps) {
   <meta name="twitter:image" content="${ogImg}">
   <link rel="icon" href="${baseToAbout}../icons/app-192.png">
   <link rel="stylesheet" href="${baseToAbout}style.css">${isZh ? '' : '\n  <script defer src="' + baseToAbout + 'route.js"></script>'}
+  <meta name="editorial-guide" content="${esc(app.slug)}">
   <script type="application/ld+json">${JSON.stringify(appLd)}</script>
   <script type="application/ld+json">${JSON.stringify(faqLd)}</script>
 </head>

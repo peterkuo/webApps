@@ -74,6 +74,39 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Othello Brilliant](https://peterkuo.github.io/othello-brilliant/) | [othello-brilliant](https://github.com/peterkuo/othello-brilliant) |
 | [Quoridor Brilliant](https://peterkuo.github.io/quoridor-brilliant/) | [quoridor-brilliant](https://github.com/peterkuo/quoridor-brilliant) |
 | [Hive Brilliant](https://peterkuo.github.io/hive-brilliant/) | [hive-brilliant](https://github.com/peterkuo/hive-brilliant) |
+| [AU Child Care Subsidy 2026](https://peterkuo.github.io/au-ccs-cost/) | [au-ccs-cost](https://github.com/peterkuo/au-ccs-cost) |
+| [Australia Electricity and Solar FiT Comparator (DMO and VDO)](https://peterkuo.github.io/au-solar-dmo/) | [au-solar-dmo](https://github.com/peterkuo/au-solar-dmo) |
+| [Bounce Grid](https://peterkuo.github.io/bounce-grid/) | [bounce-grid](https://github.com/peterkuo/bounce-grid) |
+| [Breakfast Rush](https://peterkuo.github.io/breakfast-rush/) | [breakfast-rush](https://github.com/peterkuo/breakfast-rush) |
+| [Color Collapse](https://peterkuo.github.io/color-collapse/) | [color-collapse](https://github.com/peterkuo/color-collapse) |
+| [Cross Beat](https://peterkuo.github.io/cross-beat/) | [cross-beat](https://github.com/peterkuo/cross-beat) |
+| [Fib Slide](https://peterkuo.github.io/fib-slide/) | [fib-slide](https://github.com/peterkuo/fib-slide) |
+| [Grid Snake](https://peterkuo.github.io/grid-snake/) | [grid-snake](https://github.com/peterkuo/grid-snake) |
+| [Hong Kong Electricity Bill Calculator (CLP and HK Electric)](https://peterkuo.github.io/hk-electric-bill/) | [hk-electric-bill](https://github.com/peterkuo/hk-electric-bill) |
+| [Ireland Smart Meter Electricity Plan Calculator (CRU 2026)](https://peterkuo.github.io/ie-smart-energy/) | [ie-smart-energy](https://github.com/peterkuo/ie-smart-energy) |
+| [Lane Rush](https://peterkuo.github.io/lane-rush/) | [lane-rush](https://github.com/peterkuo/lane-rush) |
+| [Last Train](https://peterkuo.github.io/last-train/) | [last-train](https://github.com/peterkuo/last-train) |
+| [LCD Beat](https://peterkuo.github.io/lcd-beat/) | [lcd-beat](https://github.com/peterkuo/lcd-beat) |
+| [Lights Out](https://peterkuo.github.io/lights-out/) | [lights-out](https://github.com/peterkuo/lights-out) |
+| [Mini Sokoban](https://peterkuo.github.io/mini-sokoban/) | [mini-sokoban](https://github.com/peterkuo/mini-sokoban) |
+| [Mono Drop](https://peterkuo.github.io/mono-drop/) | [mono-drop](https://github.com/peterkuo/mono-drop) |
+| [New Zealand Power Plan Calculator](https://peterkuo.github.io/nz-power-plan/) | [nz-power-plan](https://github.com/peterkuo/nz-power-plan) |
+| [Pinball Line](https://peterkuo.github.io/pinball-line/) | [pinball-line](https://github.com/peterkuo/pinball-line) |
+| [Pipe Panic](https://peterkuo.github.io/pipe-panic/) | [pipe-panic](https://github.com/peterkuo/pipe-panic) |
+| [Pocket Rings](https://peterkuo.github.io/pocket-rings/) | [pocket-rings](https://github.com/peterkuo/pocket-rings) |
+| [Shaft 99](https://peterkuo.github.io/shaft-99/) | [shaft-99](https://github.com/peterkuo/shaft-99) |
+| [Taiwan Cross-Border Parcel Duty and VAT Calculator (2026)](https://peterkuo.github.io/tw-crossborder-duty/) | [tw-crossborder-duty](https://github.com/peterkuo/tw-crossborder-duty) |
+| [Twin Drop](https://peterkuo.github.io/twin-drop/) | [twin-drop](https://github.com/peterkuo/twin-drop) |
+| [UK High Income Child Benefit Charge Calculator (2026/27)](https://peterkuo.github.io/uk-child-benefit-charge/) | [uk-child-benefit-charge](https://github.com/peterkuo/uk-child-benefit-charge) |
+| [UK Energy Price Cap Calculator](https://peterkuo.github.io/uk-energy-cap/) | [uk-energy-cap](https://github.com/peterkuo/uk-energy-cap) |
+| [UK Tax-Free Childcare and 30-Hour Calculator](https://peterkuo.github.io/uk-taxfree-childcare/) | [uk-taxfree-childcare](https://github.com/peterkuo/uk-taxfree-childcare) |
+| [California PGandE TOU Rate Compare (E-TOU-C vs EV2-A)](https://peterkuo.github.io/us-ca-power-tou/) | [us-ca-power-tou](https://github.com/peterkuo/us-ca-power-tou) |
+| [Vector Swarm](https://peterkuo.github.io/vector-swarm/) | [vector-swarm](https://github.com/peterkuo/vector-swarm) |
+| [Australia Paid Parental Leave and 12% Super 2026](https://peterkuo.github.io/au-parental-pay/) | [au-parental-pay](https://github.com/peterkuo/au-parental-pay) |
+| [Hong Kong Public Medical Fee and HK$10,000 Annual Cap](https://peterkuo.github.io/hk-medical-cap/) | [hk-medical-cap](https://github.com/peterkuo/hk-medical-cap) |
+| [Ireland Drugs Payment Scheme and Med 1 Tax Relief](https://peterkuo.github.io/ie-drug-cap/) | [ie-drug-cap](https://github.com/peterkuo/ie-drug-cap) |
+| [Ireland Maternity, Paternity and Parent's Benefit Calculator](https://peterkuo.github.io/ie-maternity-benefit/) | [ie-maternity-benefit](https://github.com/peterkuo/ie-maternity-benefit) |
+| [Ireland NCS Childcare Subsidy Calculator](https://peterkuo.github.io/ie-ncs-childcare/) | [ie-ncs-childcare](https://github.com/peterkuo/ie-ncs-childcare) |
 | [Stockholm SL Commuter Pass vs. Single Ticket Calculator (SE)](https://peterkuo.github.io/se-sl-kort/) | [se-sl-kort](https://github.com/peterkuo/se-sl-kort) |
 | [Bangkok BTS Xtreme Savings vs. Pay-As-You-Go Calculator (TH)](https://peterkuo.github.io/th-bts-mrt-pass/) | [th-bts-mrt-pass](https://github.com/peterkuo/th-bts-mrt-pass) |
 | [Vietnam Metro Monthly Pass vs. Cashless & Cash Single Tickets Calculator (VN)](https://peterkuo.github.io/vn-metro-pass/) | [vn-metro-pass](https://github.com/peterkuo/vn-metro-pass) |

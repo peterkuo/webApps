@@ -5799,5 +5799,269 @@ window.FEEDBACK_APPS = [
     "zh-CN": "昆虫棋妙手大师",
     "ja": "ハイブ妙手マスター",
     "ko": "하이브 묘수 마스터"
+  },
+  {
+    "slug": "au-ccs-cost",
+    "en": "AU Child Care Subsidy 2026",
+    "zh-TW": "澳洲托兒補助 CCS 2026",
+    "zh-CN": "澳大利亚托儿补贴 CCS 2026",
+    "ja": "豪州保育補助金 CCS 2026",
+    "ko": "호주 보육 보조금 CCS 2026"
+  },
+  {
+    "slug": "au-solar-dmo",
+    "en": "Australia Electricity and Solar FiT Comparator (DMO and VDO)",
+    "zh-TW": "澳洲電費與太陽能上網電價比較（DMO 與 VDO）",
+    "zh-CN": "澳大利亚电费与太阳能上网电价比较（DMO 与 VDO）",
+    "ja": "オーストラリア電気料金・太陽光売電比較（DMO・VDO）",
+    "ko": "호주 전기요금 및 태양광 발전차액 비교 (DMO·VDO)"
+  },
+  {
+    "slug": "bounce-grid",
+    "en": "Bounce Grid",
+    "zh-TW": "反彈陣列",
+    "zh-CN": "反弹阵列",
+    "ja": "バウンスグリッド",
+    "ko": "바운스 그리드"
+  },
+  {
+    "slug": "breakfast-rush",
+    "en": "Breakfast Rush",
+    "zh-TW": "早餐尖峰",
+    "zh-CN": "早餐尖峰",
+    "ja": "ブレックファストラッシュ",
+    "ko": "아침 러시"
+  },
+  {
+    "slug": "color-collapse",
+    "en": "Color Collapse",
+    "zh-TW": "色塊連鎖",
+    "zh-CN": "色块连锁",
+    "ja": "カラーコラプス",
+    "ko": "컬러 콜랩스"
+  },
+  {
+    "slug": "cross-beat",
+    "en": "Cross Beat",
+    "zh-TW": "過街高手",
+    "zh-CN": "过街高手",
+    "ja": "クロスビート",
+    "ko": "크로스 비트"
+  },
+  {
+    "slug": "fib-slide",
+    "en": "Fib Slide",
+    "zh-TW": "費氏滑盤",
+    "zh-CN": "斐氏滑盘",
+    "ja": "フィボスライド",
+    "ko": "피보 슬라이드"
+  },
+  {
+    "slug": "grid-snake",
+    "en": "Grid Snake",
+    "zh-TW": "極限長蛇",
+    "zh-CN": "极限长蛇",
+    "ja": "グリッドスネーク",
+    "ko": "그리드 스네이크"
+  },
+  {
+    "slug": "hk-electric-bill",
+    "en": "Hong Kong Electricity Bill Calculator (CLP and HK Electric)",
+    "zh-TW": "香港電費計算機（中電 CLP／港燈 HKE 2026）",
+    "zh-CN": "香港电费计算器（中电 CLP／港灯 HKE 2026）",
+    "ja": "香港の電気料金計算機（中電 CLP・港灯 HKE）",
+    "ko": "홍콩 전기요금 계산기 (CLP·HK Electric 2026)"
+  },
+  {
+    "slug": "ie-smart-energy",
+    "en": "Ireland Smart Meter Electricity Plan Calculator (CRU 2026)",
+    "zh-TW": "愛爾蘭智慧電表電費方案比較（CRU 2026）",
+    "zh-CN": "爱尔兰智能电表电费方案比较（CRU 2026）",
+    "ja": "アイルランド スマートメーター電気料金プラン比較（CRU 2026）",
+    "ko": "아일랜드 스마트 미터 전기요금제 비교 계산기 (CRU 2026)"
+  },
+  {
+    "slug": "lane-rush",
+    "en": "Lane Rush",
+    "zh-TW": "極速換道",
+    "zh-CN": "极速换道",
+    "ja": "レーンラッシュ",
+    "ko": "레인 러시"
+  },
+  {
+    "slug": "last-train",
+    "en": "Last Train",
+    "zh-TW": "精準停車",
+    "zh-CN": "精准停车",
+    "ja": "ラストトレイン",
+    "ko": "라스트 트레인"
+  },
+  {
+    "slug": "lcd-beat",
+    "en": "LCD Beat",
+    "zh-TW": "LCD 雙鍵節拍",
+    "zh-CN": "LCD 双键节拍",
+    "ja": "LCD ビート",
+    "ko": "LCD 비트"
+  },
+  {
+    "slug": "lights-out",
+    "en": "Lights Out",
+    "zh-TW": "全暗挑戰",
+    "zh-CN": "全暗挑战",
+    "ja": "ライツアウト",
+    "ko": "라이츠 아웃"
+  },
+  {
+    "slug": "mini-sokoban",
+    "en": "Mini Sokoban",
+    "zh-TW": "倉庫搬運工",
+    "zh-CN": "仓库搬运工",
+    "ja": "ミニ倉庫番",
+    "ko": "미니 소코반"
+  },
+  {
+    "slug": "mono-drop",
+    "en": "Mono Drop",
+    "zh-TW": "極簡落塊",
+    "zh-CN": "极简落块",
+    "ja": "モノドロップ",
+    "ko": "모노 드롭"
+  },
+  {
+    "slug": "nz-power-plan",
+    "en": "New Zealand Power Plan Calculator",
+    "zh-TW": "紐西蘭電費方案試算（低用量退場與免費時段）",
+    "zh-CN": "新西兰电费方案计算器（低用量退场与免费时段）",
+    "ja": "ニュージーランド電気料金プラン比較（低使用量廃止）",
+    "ko": "뉴질랜드 전기요금 플랜 계산기 (저사용량 폐지)"
+  },
+  {
+    "slug": "pinball-line",
+    "en": "Pinball Line",
+    "zh-TW": "夜市彈珠台",
+    "zh-CN": "夜市弹珠台",
+    "ja": "ピンボールライン",
+    "ko": "핀볼 라인"
+  },
+  {
+    "slug": "pipe-panic",
+    "en": "Pipe Panic",
+    "zh-TW": "管線危機",
+    "zh-CN": "管线危机",
+    "ja": "パイプパニック",
+    "ko": "파이프 패닉"
+  },
+  {
+    "slug": "pocket-rings",
+    "en": "Pocket Rings",
+    "zh-TW": "水中套圈圈",
+    "zh-CN": "水中套圈圈",
+    "ja": "ポケットリング",
+    "ko": "포켓 링"
+  },
+  {
+    "slug": "shaft-99",
+    "en": "Shaft 99",
+    "zh-TW": "極簡墜落",
+    "zh-CN": "极简坠落",
+    "ja": "シャフト 99",
+    "ko": "샤프트 99"
+  },
+  {
+    "slug": "tw-crossborder-duty",
+    "en": "Taiwan Cross-Border Parcel Duty and VAT Calculator (2026)",
+    "zh-TW": "台灣跨境網購關稅・貨物稅・營業稅試算 (2026)",
+    "zh-CN": "台湾跨境网购关税・货物税・营业税计算器 (2026)",
+    "ja": "台湾 越境EC 関税・貨物税・営業税計算機 (2026)",
+    "ko": "대만 해외직구 관세·물품세·부가세 계산기 (2026)"
+  },
+  {
+    "slug": "twin-drop",
+    "en": "Twin Drop",
+    "zh-TW": "雙生方塊",
+    "zh-CN": "双生方块",
+    "ja": "ツインドロップ",
+    "ko": "트윈 드롭"
+  },
+  {
+    "slug": "uk-child-benefit-charge",
+    "en": "UK High Income Child Benefit Charge Calculator (2026/27)",
+    "zh-TW": "英國高收入兒童福利追回稅試算 (2026/27)",
+    "zh-CN": "英国高收入儿童福利追回税计算器 (2026/27)",
+    "ja": "英国 高所得児童手当追徴税 (HICBC) 計算機 (2026/27)",
+    "ko": "영국 고소득 아동수당 환수세 (HICBC) 계산기 (2026/27)"
+  },
+  {
+    "slug": "uk-energy-cap",
+    "en": "UK Energy Price Cap Calculator",
+    "zh-TW": "英國 Ofgem 能源價格上限試算",
+    "zh-CN": "英国 Ofgem 能源价格上限计算器",
+    "ja": "英国 Ofgem 光熱費上限シミュレーター",
+    "ko": "영국 Ofgem 에너지 요금 상한 계산기"
+  },
+  {
+    "slug": "uk-taxfree-childcare",
+    "en": "UK Tax-Free Childcare and 30-Hour Calculator",
+    "zh-TW": "英國免稅托育與 30 小時補助試算",
+    "zh-CN": "英国免税托育与 30 小时补助试算",
+    "ja": "英国非課税保育・30時間補助計算",
+    "ko": "영국 비과세 보육 및 30시간 지원 계산기"
+  },
+  {
+    "slug": "us-ca-power-tou",
+    "en": "California PGandE TOU Rate Compare (E-TOU-C vs EV2-A)",
+    "zh-TW": "加州 PG&E 分時電價比較（E-TOU-C vs EV2-A）",
+    "zh-CN": "加州 PG&E 分时电价比较（E-TOU-C vs EV2-A）",
+    "ja": "カリフォルニア PG&E 時間帯別電気料金比較（E-TOU-C vs EV2-A）",
+    "ko": "캘리포니아 PG&E 시간대별 전기요금 비교 (E-TOU-C vs EV2-A)"
+  },
+  {
+    "slug": "vector-swarm",
+    "en": "Vector Swarm",
+    "zh-TW": "幾何蜂群",
+    "zh-CN": "几何蜂群",
+    "ja": "ベクタースウォーム",
+    "ko": "벡터 스웜"
+  },
+  {
+    "slug": "au-parental-pay",
+    "en": "Australia Paid Parental Leave and 12% Super 2026",
+    "zh-TW": "澳洲 2026 帶薪育嬰假與 12% 退休金試算",
+    "zh-CN": "澳大利亚 2026 带薪育儿假与 12% 养老金试算",
+    "ja": "オーストラリア有給育児休業給付・12%スーパー 2026",
+    "ko": "호주 유급 육아휴직 급여·12% 슈퍼 2026"
+  },
+  {
+    "slug": "hk-medical-cap",
+    "en": "Hong Kong Public Medical Fee and HK$10,000 Annual Cap",
+    "zh-TW": "香港公營醫療收費與全年 HK$10,000 上限試算",
+    "zh-CN": "香港公营医疗收费与全年 HK$10,000 上限试算",
+    "ja": "香港公立医療費・年間1万香港ドル上限計算機",
+    "ko": "홍콩 공공의료비·연간 HK$10,000 상한 계산기"
+  },
+  {
+    "slug": "ie-drug-cap",
+    "en": "Ireland Drugs Payment Scheme and Med 1 Tax Relief",
+    "zh-TW": "愛爾蘭處方藥上限（DPS €80）與醫療稅務減免試算",
+    "zh-CN": "爱尔兰处方药上限（DPS €80）与医疗税务减免试算",
+    "ja": "アイルランド処方薬上限・医療費税額控除計算機",
+    "ko": "아일랜드 처방약 상한(DPS) 및 의료비 세액공제 계산기"
+  },
+  {
+    "slug": "ie-maternity-benefit",
+    "en": "Ireland Maternity, Paternity and Parent's Benefit Calculator",
+    "zh-TW": "愛爾蘭產假、陪產假與育兒津貼試算",
+    "zh-CN": "爱尔兰产假、陪产假与育儿津贴试算",
+    "ja": "アイルランド産休・育休手当計算機",
+    "ko": "아일랜드 출산·육아휴직 수당 계산기"
+  },
+  {
+    "slug": "ie-ncs-childcare",
+    "en": "Ireland NCS Childcare Subsidy Calculator",
+    "zh-TW": "愛爾蘭 NCS 托育補助試算",
+    "zh-CN": "爱尔兰 NCS 托育补助试算",
+    "ja": "アイルランド NCS 保育補助計算",
+    "ko": "아일랜드 NCS 보육 보조금 계산기"
   }
 ];
