@@ -1,1 +1,1 @@
-const RELEASE = 'v257';
+const RELEASE = 'v258';
