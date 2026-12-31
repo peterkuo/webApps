@@ -6599,5 +6599,253 @@ window.FEEDBACK_APPS = [
     "zh-CN": "沙特阿拉伯 SEC 电费计算器",
     "ja": "サウジアラビア SEC 電気料金計算機",
     "ko": "사우디아라비아 SEC 전기요금 계산기"
+  },
+  {
+    "slug": "sa-maternity-sick",
+    "en": "Saudi Maternity & Sick Leave Pay 2026 Calculator",
+    "zh-TW": "沙烏地阿拉伯產假、GOSI 津貼與病假 2026 試算",
+    "zh-CN": "沙特阿拉伯产假、GOSI 津贴与病假 2026 试算",
+    "ja": "サウジアラビア出産・GOSI・病気休暇 2026 計算機",
+    "ko": "사우디아라비아 출산·GOSI·병가 급여 2026 계산기"
+  },
+  {
+    "slug": "sa-medical-copay",
+    "en": "Saudi CHI Medical Insurance Co-Payment & Cap Calculator (2026)",
+    "zh-TW": "沙烏地阿拉伯 CHI 強制健保共付額與年度上限試算 (2026)",
+    "zh-CN": "沙特阿拉伯 CHI 强制医保共付额与年度上限试算 (2026)",
+    "ja": "サウジアラビア CHI 医療保険自己負担・年間上限計算機 (2026)",
+    "ko": "사우디아라비아 CHI 의료보험 본인부담금·연간한도 계산기 (2026)"
+  },
+  {
+    "slug": "se-foraldrapenning",
+    "en": "Sweden Parental Benefit (Föräldrapenning) 2026 Calculator",
+    "zh-TW": "瑞典育兒津貼（Föräldrapenning）2026 試算",
+    "zh-CN": "瑞典育儿津贴（Föräldrapenning）2026 试算",
+    "ja": "スウェーデン育児手当（Föräldrapenning）2026 計算機",
+    "ko": "스웨덴 육아휴직 수당(Föräldrapenning) 2026 계산기"
+  },
+  {
+    "slug": "se-kvartspris",
+    "en": "Sweden Kvartspris & Effekttariff Electricity Calculator (SE 2026)",
+    "zh-TW": "瑞典 15 分鐘電價與尖峰功率費試算 (SE 2026)",
+    "zh-CN": "瑞典 15 分钟电价与尖峰功率费计算器 (SE 2026)",
+    "ja": "スウェーデン15分スポット電気料金・ピーク電力費計算 (SE 2026)",
+    "ko": "스웨덴 15분 스팟 전기요금·피크 전력요금 계산기 (SE 2026)"
+  },
+  {
+    "slug": "se-lakemedel",
+    "en": "Sweden Prescription Drug Cap & High-Cost Staircase Calculator (2026)",
+    "zh-TW": "瑞典處方藥高費用保護與自付階梯試算 (2026)",
+    "zh-CN": "瑞典处方药高费用保护与自付阶梯试算 (2026)",
+    "ja": "スウェーデン処方薬高額医療費保護計算機 (2026)",
+    "ko": "스웨덴 처방약 고액비용보호 상한 계산기 (2026)"
+  },
+  {
+    "slug": "se-maxtaxa",
+    "en": "Sweden Preschool & After-School Maxtaxa 2026",
+    "zh-TW": "瑞典托育上限費 Maxtaxa 2026",
+    "zh-CN": "瑞典托育上限费 Maxtaxa 2026",
+    "ja": "スウェーデン保育上限 Maxtaxa 2026",
+    "ko": "스웨덴 보육료 상한 Maxtaxa 2026"
+  },
+  {
+    "slug": "se-tandvard",
+    "en": "Sweden Dental Care & Tiotandvård 67+ Calculator (2026)",
+    "zh-TW": "瑞典牙科補助與 67+ 十趴牙醫試算 (2026)",
+    "zh-CN": "瑞典牙科补助与 67+ 十成牙医试算 (2026)",
+    "ja": "スウェーデン歯科補助・67歳以上10%負担計算機 (2026)",
+    "ko": "스웨덴 치과 보조금·67+ 10% 본인부담 계산기 (2026)"
+  },
+  {
+    "slug": "sg-medishield-gap",
+    "en": "Singapore MediShield Life & MediSave Out-of-Pocket Gap Calculator (2026)",
+    "zh-TW": "新加坡終身健保 MediShield Life 與 MediSave 現金缺口試算 (2026)",
+    "zh-CN": "新加坡终身健保 MediShield Life 与 MediSave 现金缺口试算 (2026)",
+    "ja": "シンガポール MediShield Life・MediSave 自己負担ギャップ計算機 (2026)",
+    "ko": "싱가포르 MediShield Life·MediSave 본인부담 갭 계산기 (2026)"
+  },
+  {
+    "slug": "sg-shared-parental",
+    "en": "Singapore Shared Parental Leave Calculator",
+    "zh-TW": "新加坡共享父母假計算器",
+    "zh-CN": "新加坡共享父母假计算器",
+    "ja": "シンガポール共同育児休業計算ツール",
+    "ko": "싱가포르 공동 육아휴직 계산기"
+  },
+  {
+    "slug": "th-import-duty",
+    "en": "Thailand Import Duty & 7% VAT Calculator (2026)",
+    "zh-TW": "泰國 2026 跨境網購進口關稅與 7% VAT 試算",
+    "zh-CN": "泰国 2026 跨境网购进口关税与 7% VAT 计算器",
+    "ja": "タイ 2026 輸入関税・7% VAT 計算機",
+    "ko": "태국 2026 해외직구 관세·7% VAT 계산기"
+  },
+  {
+    "slug": "th-maternity-child",
+    "en": "Thailand Maternity Leave & SSO Child Allowance Calculator",
+    "zh-TW": "泰國產假與社保育兒津貼試算",
+    "zh-CN": "泰国产假与社保育儿津贴试算",
+    "ja": "タイ産休・社会保険育児手当計算機",
+    "ko": "태국 출산휴가 및 사회보장 육아수당 계산기"
+  },
+  {
+    "slug": "tw-childcare-subsidy",
+    "en": "Taiwan Childcare Subsidy & Parental Leave",
+    "zh-TW": "台灣育嬰留停與托育補助試算",
+    "zh-CN": "台湾育婴留停与托育补助试算",
+    "ja": "台湾 育児休業手当・保育補助 計算機",
+    "ko": "대만 육아휴직 수당·보육 보조금 계산기"
+  },
+  {
+    "slug": "uk-maternity-pay",
+    "en": "UK Statutory Maternity Pay & OMP Calculator",
+    "zh-TW": "英國法定產假津貼與 OMP 試算",
+    "zh-CN": "英国法定产假津贴与 OMP 试算",
+    "ja": "英国法定産休手当・OMP 計算機",
+    "ko": "영국 법정 출산휴가 수당·OMP 계산기"
+  },
+  {
+    "slug": "uk-ssp",
+    "en": "UK Statutory Sick Pay (SSP)",
+    "zh-TW": "英國法定病假薪資 (SSP) 試算",
+    "zh-CN": "英国法定病假工资 (SSP) 试算",
+    "ja": "英国法定傷病手当 (SSP) 計算",
+    "ko": "영국 법정 병가 수당 (SSP) 계산기"
+  },
+  {
+    "slug": "us-aca-cliff",
+    "en": "2026 US ACA Subsidy Cliff & APTC Calculator",
+    "zh-TW": "美國 ACA 健保補貼懸崖與 APTC 償還試算 (2026)",
+    "zh-CN": "美国 ACA 医保补贴悬崖与 APTC 偿还试算 (2026)",
+    "ja": "米国 ACA 医療保険補助金クリフ・APTC返還計算機 (2026)",
+    "ko": "미국 ACA 건강보험 보조금 절벽 및 APTC 환수 계산기 (2026)"
+  },
+  {
+    "slug": "us-ca-paid-leave",
+    "en": "California Paid Family Leave & SDI Calculator",
+    "zh-TW": "加州有薪家庭假與 SDI 試算",
+    "zh-CN": "加州带薪家庭假与 SDI 试算",
+    "ja": "カリフォルニア州有給家族休暇・SDI 計算機",
+    "ko": "캘리포니아 유급가족휴가·SDI 계산기"
+  },
+  {
+    "slug": "us-ca-unemployment",
+    "en": "California Unemployment (EDD)",
+    "zh-TW": "加州失業救濟金試算",
+    "zh-CN": "加州失业救济金计算器",
+    "ja": "カリフォルニア失業保険計算",
+    "ko": "캘리포니아 실업수당 계산기"
+  },
+  {
+    "slug": "vn-bhyt-cap",
+    "en": "Vietnam BHYT 5-Year Co-Payment Cap Calculator (2026)",
+    "zh-TW": "越南健保 5 年連續免自付封頂試算 (2026)",
+    "zh-CN": "越南医保 5 年连续免自付封顶试算 (2026)",
+    "ja": "ベトナム健康保険5年連続自己負担上限計算機 (2026)",
+    "ko": "베트남 건강보험 5년 연속 본인부담 상한 계산기 (2026)"
+  },
+  {
+    "slug": "vn-import-parcel",
+    "en": "Vietnam Cross-Border Import Parcel Duty & VAT Calculator (2026)",
+    "zh-TW": "越南跨境包裹進口關稅與增值稅試算 (2026)",
+    "zh-CN": "越南跨境包裹进口关税与增值税试算 (2026)",
+    "ja": "ベトナム越境小包 輸入関税・VAT 計算機 (2026)",
+    "ko": "베트남 해외직구 소포 관세·부가가치세 계산기 (2026)"
+  },
+  {
+    "slug": "vn-maternity-bhxh",
+    "en": "Vietnam BHXH Maternity Benefit Calculator",
+    "zh-TW": "越南社會保險（BHXH）生育津貼試算",
+    "zh-CN": "越南社会保险（BHXH）生育津贴计算",
+    "ja": "ベトナム社会保険（BHXH）出産手当計算機",
+    "ko": "베트남 사회보험(BHXH) 출산수당 계산기"
+  },
+  {
+    "slug": "shortcuts",
+    "en": "iPhone Shortcuts",
+    "zh-TW": "iPhone 捷徑館",
+    "zh-CN": "iPhone 快捷指令馆",
+    "ja": "iPhone ショートカット館",
+    "ko": "iPhone 단축어 도서관"
+  },
+  {
+    "slug": "ae-dewa-bill",
+    "en": "Dubai DEWA Bill Calculator",
+    "zh-TW": "杜拜 DEWA 水電與市政費試算",
+    "zh-CN": "迪拜 DEWA 水电与市政费计算器",
+    "ja": "ドバイ DEWA 光熱費・市政費計算機",
+    "ko": "두바이 DEWA 전기·수도 요금 계산기"
+  },
+  {
+    "slug": "ae-nol-pass",
+    "en": "Dubai RTA Nol Pass Calculator",
+    "zh-TW": "杜拜 RTA Nol 交通卡與月票試算",
+    "zh-CN": "迪拜 RTA Nol 交通卡与通票计算器",
+    "ja": "ドバイ RTA Nol カード・定期券比較",
+    "ko": "두바이 RTA 놀 카드·정기권 비교 계산기"
+  },
+  {
+    "slug": "fr-navigo",
+    "en": "Paris Navigo Mois vs Liberté+ 2026 Calculator",
+    "zh-TW": "巴黎 Navigo 月票與 Liberté+ 交通費試算",
+    "zh-CN": "巴黎 Navigo 月票与 Liberté+ 交通费计算器",
+    "ja": "パリ Navigo 月額定期 vs Liberté+ 比較計算",
+    "ko": "파리 나비고 월정기권 vs Liberté+ 비교 계산기"
+  },
+  {
+    "slug": "ie-leap-taxsaver",
+    "en": "Dublin Leap Cap vs TaxSaver",
+    "zh-TW": "都柏林 Leap 交通上限與 TaxSaver 試算",
+    "zh-CN": "都柏林 Leap 交通封顶与 TaxSaver 计算器",
+    "ja": "ダブリン Leap 上限・TaxSaver 比較",
+    "ko": "더블린 Leap 요금 상한·TaxSaver 계산기"
+  },
+  {
+    "slug": "nl-ns-dal",
+    "en": "Netherlands NS Flex 2026 Subscription Calculator",
+    "zh-TW": "荷蘭 NS Flex 2026 火車月票方案試算",
+    "zh-CN": "荷兰 NS Flex 2026 火车月票方案计算器",
+    "ja": "オランダ NS Flex 2026 鉄道定期比較計算",
+    "ko": "네덜란드 NS Flex 2026 기차 정기권 비교 계산기"
+  },
+  {
+    "slug": "salary-offer",
+    "en": "Salary Offer — Total Compensation & True Hourly Comparator",
+    "zh-TW": "工作 Offer 總包對照表 — 年薪配股特休通勤與真實時薪比較",
+    "zh-CN": "工作 Offer 总包对照表 — 年薪配股年假通勤与真实时薪比较",
+    "ja": "オファー年収・実質時給比較表 — 総報酬・有給・通勤コスト対比",
+    "ko": "오퍼 총보상·실질시급 비교표 — 연봉·주식·연차·출퇴근 통합 대조"
+  },
+  {
+    "slug": "cashflow-calendar",
+    "en": "Cashflow Calendar — Monthly Low-Water-Mark & Buffer Planner",
+    "zh-TW": "家庭月度現金流日曆 — 發薪扣款最低水位與安全預備金試算",
+    "zh-CN": "家庭月度现金流日历 — 发薪扣款最低水位与安全备用金试算",
+    "ja": "月次キャッシュフロー日めくり表 — 最低残高・引落タイミング資金計画",
+    "ko": "월간 현금흐름 달력 — 급여·자동이체 최저잔액 및 안전예비금 계산기"
+  },
+  {
+    "slug": "ch-halbtax-plus",
+    "en": "Switzerland SBB Halbtax PLUS & GA 2026 Calculator",
+    "zh-TW": "瑞士 SBB Halbtax PLUS 半價卡與 GA 年票試算",
+    "zh-CN": "瑞士 SBB Halbtax PLUS 半价卡与 GA 年票计算器",
+    "ja": "スイス SBB Halbtax PLUS・GA 年間パス比較計算",
+    "ko": "스위스 SBB Halbtax PLUS·GA 패스 비교 계산기"
+  },
+  {
+    "slug": "debt-payoff",
+    "en": "Debt Payoff — Snowball vs Avalanche Multi-Debt Planner",
+    "zh-TW": "多筆債務清償表 — 雪球法 vs 雪崩法省息與提前還清試算",
+    "zh-CN": "多笔债务清偿表 — 雪球法 vs 雪崩法省息与提前结清试算",
+    "ja": "借入返済プランナー — スノーボール vs アバランチ完済・利息比較",
+    "ko": "다중 부채 상환 플래너 — 눈덩이 vs 눈사태 완제·이자 절감 비교"
+  },
+  {
+    "slug": "dk-pendler20",
+    "en": "Denmark Pendler20 vs. Pendlerkort & Rejsekort Calculator (DK)",
+    "zh-TW": "丹麥 Pendler20 與通勤月票／Rejsekort 損益試算 (DK)",
+    "zh-CN": "丹麦 Pendler20 与通勤月票／Rejsekort 损益试算 (DK)",
+    "ja": "デンマーク Pendler20・定期券・Rejsekort 損益分岐計算 (DK)",
+    "ko": "덴마크 Pendler20·정기권·Rejsekort 통근 손익분기 계산기 (DK)"
   }
 ];

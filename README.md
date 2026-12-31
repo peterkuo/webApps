@@ -6,7 +6,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 769 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 900 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -900,6 +900,37 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Portugal Electricity Bill and Power Tier Simulator (PT 2026)](https://peterkuo.github.io/pt-luz-potencia/) | [pt-luz-potencia](https://github.com/peterkuo/pt-luz-potencia) |
 | [Saudi SEC Electricity Bill Calculator](https://peterkuo.github.io/sa-electricity/) | [sa-electricity](https://github.com/peterkuo/sa-electricity) |
 
+| [Saudi Maternity & Sick Leave Pay 2026 Calculator](https://peterkuo.github.io/sa-maternity-sick/) | [sa-maternity-sick](https://github.com/peterkuo/sa-maternity-sick) |
+| [Saudi CHI Medical Insurance Co-Payment & Cap Calculator (2026)](https://peterkuo.github.io/sa-medical-copay/) | [sa-medical-copay](https://github.com/peterkuo/sa-medical-copay) |
+| [Sweden Parental Benefit (Föräldrapenning) 2026 Calculator](https://peterkuo.github.io/se-foraldrapenning/) | [se-foraldrapenning](https://github.com/peterkuo/se-foraldrapenning) |
+| [Sweden Kvartspris & Effekttariff Electricity Calculator (SE 2026)](https://peterkuo.github.io/se-kvartspris/) | [se-kvartspris](https://github.com/peterkuo/se-kvartspris) |
+| [Sweden Prescription Drug Cap & High-Cost Staircase Calculator (2026)](https://peterkuo.github.io/se-lakemedel/) | [se-lakemedel](https://github.com/peterkuo/se-lakemedel) |
+| [Sweden Preschool & After-School Maxtaxa 2026](https://peterkuo.github.io/se-maxtaxa/) | [se-maxtaxa](https://github.com/peterkuo/se-maxtaxa) |
+| [Sweden Dental Care & Tiotandvård 67+ Calculator (2026)](https://peterkuo.github.io/se-tandvard/) | [se-tandvard](https://github.com/peterkuo/se-tandvard) |
+| [Singapore MediShield Life & MediSave Out-of-Pocket Gap Calculator (2026)](https://peterkuo.github.io/sg-medishield-gap/) | [sg-medishield-gap](https://github.com/peterkuo/sg-medishield-gap) |
+| [Singapore Shared Parental Leave Calculator](https://peterkuo.github.io/sg-shared-parental/) | [sg-shared-parental](https://github.com/peterkuo/sg-shared-parental) |
+| [Thailand Import Duty & 7% VAT Calculator (2026)](https://peterkuo.github.io/th-import-duty/) | [th-import-duty](https://github.com/peterkuo/th-import-duty) |
+| [Thailand Maternity Leave & SSO Child Allowance Calculator](https://peterkuo.github.io/th-maternity-child/) | [th-maternity-child](https://github.com/peterkuo/th-maternity-child) |
+| [Taiwan Childcare Subsidy & Parental Leave](https://peterkuo.github.io/tw-childcare-subsidy/) | [tw-childcare-subsidy](https://github.com/peterkuo/tw-childcare-subsidy) |
+| [UK Statutory Maternity Pay & OMP Calculator](https://peterkuo.github.io/uk-maternity-pay/) | [uk-maternity-pay](https://github.com/peterkuo/uk-maternity-pay) |
+| [UK Statutory Sick Pay (SSP)](https://peterkuo.github.io/uk-ssp/) | [uk-ssp](https://github.com/peterkuo/uk-ssp) |
+| [2026 US ACA Subsidy Cliff & APTC Calculator](https://peterkuo.github.io/us-aca-cliff/) | [us-aca-cliff](https://github.com/peterkuo/us-aca-cliff) |
+| [California Paid Family Leave & SDI Calculator](https://peterkuo.github.io/us-ca-paid-leave/) | [us-ca-paid-leave](https://github.com/peterkuo/us-ca-paid-leave) |
+| [California Unemployment (EDD)](https://peterkuo.github.io/us-ca-unemployment/) | [us-ca-unemployment](https://github.com/peterkuo/us-ca-unemployment) |
+| [Vietnam BHYT 5-Year Co-Payment Cap Calculator (2026)](https://peterkuo.github.io/vn-bhyt-cap/) | [vn-bhyt-cap](https://github.com/peterkuo/vn-bhyt-cap) |
+| [Vietnam Cross-Border Import Parcel Duty & VAT Calculator (2026)](https://peterkuo.github.io/vn-import-parcel/) | [vn-import-parcel](https://github.com/peterkuo/vn-import-parcel) |
+| [Vietnam BHXH Maternity Benefit Calculator](https://peterkuo.github.io/vn-maternity-bhxh/) | [vn-maternity-bhxh](https://github.com/peterkuo/vn-maternity-bhxh) |
+| [iPhone Shortcuts](https://peterkuo.github.io/shortcuts/) | [shortcuts](https://github.com/peterkuo/shortcuts) |
+| [Dubai DEWA Bill Calculator](https://peterkuo.github.io/ae-dewa-bill/) | [ae-dewa-bill](https://github.com/peterkuo/ae-dewa-bill) |
+| [Dubai RTA Nol Pass Calculator](https://peterkuo.github.io/ae-nol-pass/) | [ae-nol-pass](https://github.com/peterkuo/ae-nol-pass) |
+| [Paris Navigo Mois vs Liberté+ 2026 Calculator](https://peterkuo.github.io/fr-navigo/) | [fr-navigo](https://github.com/peterkuo/fr-navigo) |
+| [Dublin Leap Cap vs TaxSaver](https://peterkuo.github.io/ie-leap-taxsaver/) | [ie-leap-taxsaver](https://github.com/peterkuo/ie-leap-taxsaver) |
+| [Netherlands NS Flex 2026 Subscription Calculator](https://peterkuo.github.io/nl-ns-dal/) | [nl-ns-dal](https://github.com/peterkuo/nl-ns-dal) |
+| [Salary Offer — Total Compensation & True Hourly Comparator](https://peterkuo.github.io/salary-offer/) | [salary-offer](https://github.com/peterkuo/salary-offer) |
+| [Cashflow Calendar — Monthly Low-Water-Mark & Buffer Planner](https://peterkuo.github.io/cashflow-calendar/) | [cashflow-calendar](https://github.com/peterkuo/cashflow-calendar) |
+| [Switzerland SBB Halbtax PLUS & GA 2026 Calculator](https://peterkuo.github.io/ch-halbtax-plus/) | [ch-halbtax-plus](https://github.com/peterkuo/ch-halbtax-plus) |
+| [Debt Payoff — Snowball vs Avalanche Multi-Debt Planner](https://peterkuo.github.io/debt-payoff/) | [debt-payoff](https://github.com/peterkuo/debt-payoff) |
+| [Denmark Pendler20 vs. Pendlerkort & Rejsekort Calculator (DK)](https://peterkuo.github.io/dk-pendler20/) | [dk-pendler20](https://github.com/peterkuo/dk-pendler20) |
 ## Development
 
 The suggested Home Screen name follows the current interface language. For a new listing, pair each appN with summaryN in all 18 locales, include the English summary in the static entry, and add search terms in app.js. Run `node tools/offline.mjs` after editing `tools/directory-names.json` or the base manifest. Keep `home-names.js`, all 18 manifests and the offline HTML together.
