@@ -6,7 +6,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 900 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 903 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -931,6 +931,12 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Switzerland SBB Halbtax PLUS & GA 2026 Calculator](https://peterkuo.github.io/ch-halbtax-plus/) | [ch-halbtax-plus](https://github.com/peterkuo/ch-halbtax-plus) |
 | [Debt Payoff — Snowball vs Avalanche Multi-Debt Planner](https://peterkuo.github.io/debt-payoff/) | [debt-payoff](https://github.com/peterkuo/debt-payoff) |
 | [Denmark Pendler20 vs. Pendlerkort & Rejsekort Calculator (DK)](https://peterkuo.github.io/dk-pendler20/) | [dk-pendler20](https://github.com/peterkuo/dk-pendler20) |
+| [Tensegrity Table](https://peterkuo.github.io/tensegrity-table/) | [tensegrity-table](https://github.com/peterkuo/tensegrity-table) |
+
+| [Sport Muscle Map](https://peterkuo.github.io/sport-muscle-map/) | [sport-muscle-map](https://github.com/peterkuo/sport-muscle-map) |
+
+| [Optical Prism](https://peterkuo.github.io/optical-prism/) | [optical-prism](https://github.com/peterkuo/optical-prism) |
+
 ## Development
 
 The suggested Home Screen name follows the current interface language. For a new listing, pair each appN with summaryN in all 18 locales, include the English summary in the static entry, and add search terms in app.js. Run `node tools/offline.mjs` after editing `tools/directory-names.json` or the base manifest. Keep `home-names.js`, all 18 manifests and the offline HTML together.

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>張拉整體懸浮台｜TaiOne</title>
+  <meta name="description" content="桌板看起來懸在半空，靠哪些線保持平衡？按下桌面再放手，或撥動其中一條拉索，比較中央短索和外圍三條拉索對桌面傾斜的影響。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/tensegrity-table/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/tensegrity-table/">
+  <meta property="og:title" content="張拉整體懸浮台｜TaiOne">
+  <meta property="og:description" content="桌板看起來懸在半空，靠哪些線保持平衡？按下桌面再放手，或撥動其中一條拉索，比較中央短索和外圍三條拉索對桌面傾斜的影響。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/tensegrity-table.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="張拉整體懸浮台｜TaiOne">
+  <meta name="twitter:description" content="桌板看起來懸在半空，靠哪些線保持平衡？按下桌面再放手，或撥動其中一條拉索，比較中央短索和外圍三條拉索對桌面傾斜的影響。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/tensegrity-table.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"張拉整體懸浮台","url":"https://peterkuo.github.io/tensegrity-table/","applicationCategory":"EducationalApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"桌板看起來懸在半空，靠哪些線保持平衡？按下桌面再放手，或撥動其中一條拉索，比較中央短索和外圍三條拉索對桌面傾斜的影響。","image":"https://peterkuo.github.io/webApps/about/cards/tensegrity-table.svg"}</script>
+  <meta name="editorial-guide" content="tensegrity-table">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#2c4251;--pale:#f0f4f7;--line:#cad6df;--muted:#485a67;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #2c4251;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273642;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dde6ed;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#31414d}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#091118d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b8c4cd;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/tensegrity-table/"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/tensegrity-table/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/tensegrity-table/"></head>
+<body>
+<header><a href="../"><b>TaiOne</b><span>作品介紹</span></a><a lang="en" href="../../tensegrity-table/">English</a><a href="../../../?lang=zh-TW">全部工具 ↗</a></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">原理與隱私</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">互動物理實驗　·　示範版本 v001</div>
+        <h1>張拉整體懸浮台</h1>
+        <p>桌板看起來懸在半空，靠哪些線保持平衡？按下桌面再放手，或撥動其中一條拉索，比較中央短索和外圍三條拉索對桌面傾斜的影響。</p>
+        <a class="cta" href="https://peterkuo.github.io/tensegrity-table/?lang=zh-TW">立即開啟體驗 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>WebGL 2 解析光線追蹤（含 Canvas 2D 保底）・三款美術館工藝材質・支援匯入個人桌面照片融合</small>
+      </div>
+      <div class="stage" aria-label="張拉整體六自由度鋼索物理與互動機制">
+        <table class="tbl">
+          <thead><tr><th>物理／互動項目</th><th>力學模型</th><th>視覺與聲學反饋</th></tr></thead>
+          <tbody>
+            <tr><td>中央短承重索</td><td>由下懸臂向下吊掛上層懸臂</td><td>承擔主要垂直重力，形成懸空視錯覺</td></tr>
+            <tr><td>外圍三條平衡索</td><td>120° 對稱分布，單向受拉</td><td>僅在伸長大於原長時施力，下壓即微彎鬆弛</td></tr>
+            <tr><td>六自由度剛體模擬</td><td>Rodrigues 旋轉 ＋ 8 子步 RK2</td><td>放手後展現流暢的空間彈性回彈與歸位</td></tr>
+            <tr><td>撥動編織鋼索</td><td>橫向駐波與動態張力音高</td><td>橫滑鋼索激發可見震顫與隨張力變化的金屬泛音</td></tr>
+            <tr><td>靜止零耗電休眠</td><td>自動檢測平衡狀態</td><td>回穩靜止即停 <code>rAF</code> 並暫停 Web Audio</td></tr>
+          </tbody>
+        </table>
+        <output>支援切換「拉絲銀鋁與霧黑」「北美胡桃木鑲黃銅」「太空灰陽極氧化鈦」三款雕塑材質。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>全解析光線追蹤質感與實景桌面融合</h2>
+      <ol class="steps">
+        <li><strong>零遮擋 3/4 美術館視角</strong><span>100% 無迴圈解析幾何光線追蹤繪製對向 CNC 拉絲懸臂、倒角等邊三角台面、8 顆車削黃銅壓接套管與亞像素抗鋸齒編織鋼索。</span></li>
+        <li><strong>按壓、扭轉與撥弦三種互動</strong><span>可直接按壓或扭轉上層懸浮台，觀察外圍鋼索失去張力而鬆弛；也可像撥琴弦般橫滑任一條鋼索聆聽清脆泛音。</span></li>
+        <li><strong>實景書桌照片環境反射與鎖定</strong><span>在「？」選單匯入或拖放真實書桌照片，金屬元件會即時反射環境色溫並投影至透明承影桌面，拖放縮放對齊後可一鍵鎖定構圖。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>採全螢幕無干擾雕塑舞台設計，桌機與手機皆可即時互動、切換材質並支援 18 國語言；點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="張拉整體懸浮台 v001 電腦畫面：懸空等邊三角台面、對向懸臂、中央承重鋼索與外圍三條平衡鋼索"></button>
+          <figcaption>電腦 · 3/4 視角呈現中央短承重索與 120° 三平衡索懸浮結構</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="張拉整體懸浮台 v001 手機直式畫面：單手觸控按壓懸浮台與撥動鋼索"></button>
+          <figcaption>手機 · 直式視角支援觸控按壓回彈與撥弦泛音</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>物理原理與隱私說明</h2>
+      <p class="note">拉索只能拉，不能推。按下桌面時，看看哪條線先鬆開。放手後，再觀察桌面怎麼回到平衡位置。匯入的照片只在本機瀏覽器處理。線上版使用 GoatCounter 統計固定網址的瀏覽次數。離線版不傳送瀏覽統計。</p>
+      <a class="cta" href="https://peterkuo.github.io/tensegrity-table/?lang=zh-TW">立即體驗張拉整體懸浮台 ↗</a>
+      <a href="https://peterkuo.github.io/tensegrity-table/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>更多精選應用</h2>
+      <div class="more">
+        <a href="../newton-cradle/">牛頓擺</a>
+        <a href="../chaos-pendulum/">混沌擺</a>
+        <a href="../hourglass/">胡桃木沙漏</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/tensegrity-table/blob/b7c75c4451f077f216677e2db269c9a592c94e2d/LICENSE">MIT</a></span>
+  <a href="../../tensegrity-table/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

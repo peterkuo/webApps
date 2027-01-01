@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>光學三稜鏡台｜TaiOne</title>
+  <meta name="description" content="拖動三稜鏡，看看白光如何分成一道彩虹。慢慢轉動底座，找出光譜移動方向改變的位置，再換一種玻璃比較色帶的寬度。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/optical-prism/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/optical-prism/">
+  <meta property="og:title" content="光學三稜鏡台｜TaiOne">
+  <meta property="og:description" content="拖動三稜鏡，看看白光如何分成一道彩虹。慢慢轉動底座，找出光譜移動方向改變的位置，再換一種玻璃比較色帶的寬度。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/optical-prism.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="光學三稜鏡台｜TaiOne">
+  <meta name="twitter:description" content="拖動三稜鏡，看看白光如何分成一道彩虹。慢慢轉動底座，找出光譜移動方向改變的位置，再換一種玻璃比較色帶的寬度。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/optical-prism.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"光學三稜鏡台","url":"https://peterkuo.github.io/optical-prism/","applicationCategory":"SimulationApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"拖動三稜鏡，看看白光如何分成一道彩虹。慢慢轉動底座，找出光譜移動方向改變的位置，再換一種玻璃比較色帶的寬度。","image":"https://peterkuo.github.io/webApps/about/cards/optical-prism.svg"}</script>
+  <meta name="editorial-guide" content="optical-prism">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#26466d;--pale:#f0f5fb;--line:#c5d5e6;--muted:#465a73;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#27384d;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dce7f4;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2f4054}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/optical-prism/"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/optical-prism/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/optical-prism/"></head>
+<body>
+<header><a href="../"><b>TaiOne</b><span>作品介紹</span></a><a lang="en" href="../../optical-prism/">English</a><a href="../../../?lang=zh-TW">全部工具 ↗</a></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">原理與隱私</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">互動物理實驗　·　示範版本 v001</div>
+        <h1>光學三稜鏡台</h1>
+        <p>拖動三稜鏡，看看白光如何分成一道彩虹。慢慢轉動底座，找出光譜移動方向改變的位置，再換一種玻璃比較色帶的寬度。</p>
+        <a class="cta" href="https://peterkuo.github.io/optical-prism/?lang=zh-TW">立即開啟體驗 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>三種光學介質（SF11／BK7／鑽石）・2° 游標棘輪音・廷得耳光束微塵・實景桌面彩虹投映</small>
+      </div>
+      <div class="stage" aria-label="光學三稜鏡台幾何與光學參數一覽">
+        <table class="tbl">
+          <thead><tr><th>物理／機械模組</th><th>規格設計</th><th>互動效果</th></tr></thead>
+          <tbody>
+            <tr><td>14 平面倒角晶體</td><td>半空間凸多面體全解析求交，零步進雜訊</td><td>呈現三垂直稜與六道 45° 拋光高光</td></tr>
+            <tr><td>16 波長柯西色散</td><td>依 <i>n</i>(<i>λ</i>) = <i>A</i> + <i>B</i>/<i>λ</i><sup>2</sup> 追蹤 395–680 nm</td><td>展開連續牛頓彩虹扇與最多三次全反射</td></tr>
+            <tr><td>三種光學材料</td><td>重火石玻璃 SF11、皇冠玻璃 BK7、鑽石晶體</td><td>色散寬度與臨界全反射角隨材質即時改變</td></tr>
+            <tr><td>黃銅測角雲台</td><td>2°／10°／30° 車削游標刻度與三爪黃銅壓角柱</td><td>左右拖曳具軸承慣性與每 2° 微刻度棘輪聲</td></tr>
+            <tr><td>白光入射仰角</td><td>含廷得耳微塵閃爍的準直暖白入射光束</td><td>上下拖曳左側光路調整仰角與桌面彩虹落點</td></tr>
+          </tbody>
+        </table>
+        <output>開屏預設停駐於最佳彩虹偏向角（零背景耗電）；停穩後自動釋放動畫循環與音訊資源。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>精密黃銅游標雲台與實景桌面彩虹投映</h2>
+      <ol class="steps">
+        <li><strong>十九世紀測角儀工藝</strong><span>解析圓錐台呈現霧黑陽極底座、2°／10°／30° 蝕刻刻度黃銅旋轉斜環、絲絨黑承座與三爪黃銅壓角柱，旋轉時可聆聽精密軸承的微刻度棘輪聲與臨界角水晶泛音。</span></li>
+        <li><strong>晶體三通道折射與全反射</strong><span>同步追蹤每條光線在晶體內部的折射與菲涅耳反射，切換 SF11 重火石玻璃、BK7 皇冠玻璃或鑽石介質，直觀對比不同阿貝數與折射率下的光譜張角。</span></li>
+        <li><strong>實景照片折射與彩虹投射</strong><span>於「？」選單匯入或拖放個人桌面照片，三稜鏡會以 R／G／B 三通道色散真實折射背景影像，並將旋轉的連續牛頓彩虹光譜與底座柔影投映於真實桌面上。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>可自由切換暗棚光學實驗室或自訂實景書桌背景，桌機與手機皆保留寬裕手勢旋轉區。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="光學三稜鏡台 v001 電腦畫面：等邊玻璃三稜鏡架於黃銅測角雲台，準直白光穿透後展開連續彩虹光譜"></button>
+          <figcaption>電腦 · 左右拖曳旋轉黃銅測角台，或上下撥動左側入射白光改變彩虹投射角度</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="光學三稜鏡台 v001 手機直式畫面：單指拖曳雲台探索最小偏向角與內部全反射光路"></button>
+          <figcaption>手機 · 直式版面完整保留晶體倒角折射、游標刻度環與桌面彩色光斑</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>原理依據與隱私聲明</h2>
+      <p class="note">不同波長的光在同一種玻璃裡折射角度不同。固定光源，再緩慢轉動三稜鏡，觀察紅光和紫光離開稜鏡時的方向。匯入的照片只在本機瀏覽器處理。線上版使用 GoatCounter 統計固定網址的瀏覽次數。離線版不傳送瀏覽統計。</p>
+      <a class="cta" href="https://peterkuo.github.io/optical-prism/?lang=zh-TW">立即開啟體驗 ↗</a>
+      <a href="https://peterkuo.github.io/optical-prism/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他相關作品</h2>
+      <div class="more">
+        <a href="../newton-cradle/">牛頓擺</a>
+        <a href="../chaos-pendulum/">混沌擺</a>
+        <a href="../hourglass/">胡桃木沙漏</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/optical-prism/blob/164d6f711b8846dc9b20d192435efbcdd328571c/LICENSE">MIT</a></span>
+  <a href="../../optical-prism/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

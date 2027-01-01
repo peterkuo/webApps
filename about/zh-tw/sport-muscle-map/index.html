@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>運動肌群平衡圖｜TaiOne</title>
+  <meta name="description" content="打羽球和游泳時，哪些肌群都會用到？從 64 項運動中挑兩項，在人體圖上比較左右兩側，再切換慣用手看看差異。圖上顏色代表範例動作的估算值，無法測量你的實際負荷。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/sport-muscle-map/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/sport-muscle-map/">
+  <meta property="og:title" content="運動肌群平衡圖｜TaiOne">
+  <meta property="og:description" content="打羽球和游泳時，哪些肌群都會用到？從 64 項運動中挑兩項，在人體圖上比較左右兩側，再切換慣用手看看差異。圖上顏色代表範例動作的估算值，無法測量你的實際負荷。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/sport-muscle-map.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="運動肌群平衡圖｜TaiOne">
+  <meta name="twitter:description" content="打羽球和游泳時，哪些肌群都會用到？從 64 項運動中挑兩項，在人體圖上比較左右兩側，再切換慣用手看看差異。圖上顏色代表範例動作的估算值，無法測量你的實際負荷。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/sport-muscle-map.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"運動肌群平衡圖","url":"https://peterkuo.github.io/sport-muscle-map/","applicationCategory":"HealthApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"打羽球和游泳時，哪些肌群都會用到？從 64 項運動中挑兩項，在人體圖上比較左右兩側，再切換慣用手看看差異。圖上顏色代表範例動作的估算值，無法測量你的實際負荷。","image":"https://peterkuo.github.io/webApps/about/cards/sport-muscle-map.svg"}</script>
+  <meta name="editorial-guide" content="sport-muscle-map">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1f5c4d;--pale:#eff7f4;--line:#c4dcd4;--muted:#425d55;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1f5c4d;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#253d36;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    .tbl th:first-child,.tbl td:first-child{font-weight:700;white-space:nowrap}
+    .tbl th{background:#dcece6;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2c423b}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/sport-muscle-map/"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/sport-muscle-map/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/sport-muscle-map/"></head>
+<body>
+<header><a href="../"><b>TaiOne</b><span>作品介紹</span></a><a lang="en" href="../../sport-muscle-map/">English</a><a href="../../../?lang=zh-TW">全部工具 ↗</a></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">資料來源</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">運動與動作　·　示範版本 v001</div>
+        <h1>運動肌群平衡圖</h1>
+        <p>打羽球和游泳時，哪些肌群都會用到？從 64 項運動中挑兩項，在人體圖上比較左右兩側，再切換慣用手看看差異。圖上顏色代表範例動作的估算值，無法測量你的實際負荷。</p>
+        <a class="cta" href="https://peterkuo.github.io/sport-muscle-map/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>純前端零建置・一鍵切換慣用左手鏡像・18 種語言・可下載離線單檔 HTML</small>
+      </div>
+      <div class="stage" aria-label="運動肌群平衡圖三大分析模式與雙側機制一覽">
+        <table class="tbl">
+          <thead><tr><th>分析模式</th><th>互動操作</th><th>核心判定指標</th></tr></thead>
+          <tbody>
+            <tr><td>左右平衡鏡</td><td>選分類／運動與最多 5 項代表動作</td><td>最高負荷、最大左右差、高負荷（≥ 40%）肌群數</td></tr>
+            <tr><td>慣用手鏡像</td><td>一鍵切換「慣用右手／慣用左手」</td><td>即時對調左右 <code>[L, R]</code> 雙側配對數值</td></tr>
+            <tr><td>雙運動對比</td><td>並排任選運動 A 與運動 B（可對調）</td><td>共同吃重（重疊）、互補肌群、雙雙冷區</td></tr>
+            <tr><td>點肌群反查</td><td>點擊正面或背面人體圖任一肌群</td><td>64 項運動中該肌群負荷排行與平均負荷</td></tr>
+            <tr><td>證據強度標記</td><td>每項運動顯示資料依據</td><td>具肌電實測（EMG）／部分佐證／模型估算</td></tr>
+          </tbody>
+        </table>
+        <output>內建明細排序切換（負荷高→低／左右差），手機直式版提供「人體圖／明細」雙頁籤方便單手查閱。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>如何比較兩項運動的肌群分布</h2>
+      <ol class="steps">
+        <li><strong>25 組雙側肌群與代表動作拆解</strong><span>將全身拆為肩頸、胸背、手臂、核心與下肢共 25 組左右獨立肌群；除了全項平均負荷，也能點選如跳殺、發球、自由式或硬舉等代表動作單獨觀察發力分布。</span></li>
+        <li><strong>兩項運動的重疊與差異</strong><span>同時比較兩項運動時，系統自動把各肌群標記為「重疊（兩者皆高負荷）」、「A 強／B 強（互補）」與「冷區（兩者皆偏低）」，讓你看出兩項運動有哪些相似之處。</span></li>
+        <li><strong>離線使用</strong><span>所有 64 項運動資料、自繪 2D 人體向量圖與 18 語介面皆內嵌於靜態網頁中，瀏覽器本機即可完成運算；下載離線版 HTML 後不需網路也能隨時打開查詢。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>桌機版左側呈現正背面 2D 人體熱力圖與證據徽章，右側同步顯示三模式控制列、KPI 卡片與肌群負荷明細；手機版則將人體圖與明細拆為頂部切換標籤，方便單手操作。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="運動肌群平衡圖 v001 電腦畫面：左側正背面 2D 雙側肌群熱力圖與慣用手切換，右側運動分類、代表動作與左右負荷明細"></button>
+          <figcaption>電腦 · 左側 2D 雙側人體熱力圖與右側指標卡及負荷排序明細並排顯示</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="運動肌群平衡圖 v001 手機直式畫面：頂部三模式分頁與人體圖／明細切換、正背面人體熱力圖"></button>
+          <figcaption>手機 · 直式介面可快速切換三種分析模式與「人體圖／明細」檢視</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>資料來源與免責聲明</h2>
+      <p class="note"><strong>資料授權與科學定位：</strong>應用程式碼與自繪 2D 人體 SVG 採 MIT License 授權；64 項運動雙側肌群資料子集改編自 <a href="https://booca.org">Booca All Sports (booca.org) ↗</a>（依 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 ↗</a> 授權使用與署名，原作者未參與或背書本工具），整理為最多 5 項代表動作與 <code>[左, 右]</code> 雙側配對格式。多數數值屬生物力學模型近似估算（僅部分動作具實驗室 EMG 肌電實測佐證），僅供科普、自我探索與運動規劃發想參考，<strong>不構成醫療診斷、復健指示或專業訓練處方</strong>。</p>
+      <p class="note"><strong>隱私保護</strong>　運動選項與偏好在瀏覽器中處理。線上版使用 GoatCounter 統計固定網址的瀏覽次數。離線版不傳送瀏覽統計。</p>
+      <a class="cta" href="https://peterkuo.github.io/sport-muscle-map/?lang=zh-TW">開啟運動肌群平衡圖 ↗</a>
+      <a href="https://peterkuo.github.io/sport-muscle-map/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>相關運動與健康工具</h2>
+      <div class="more">
+        <a href="../gym-log/">重訓紀錄</a>
+        <a href="../plate-calc/">槓鈴配重計算機</a>
+        <a href="../stretch-flow/">伸展拉筋引導</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/sport-muscle-map/blob/eda349deb362111972851c41ce06a9056d8238c9/LICENSE">程式碼 MIT</a></span>
+  <a href="../../sport-muscle-map/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

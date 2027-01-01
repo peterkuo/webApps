@@ -844,6 +844,9 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'optical-prism',
+  'sport-muscle-map',
+  'tensegrity-table',
   'ae-customs-import',
   'ae-dewa-bill',
   'ae-dld-buy',
