@@ -1,6 +1,7 @@
 // Static game guide. Only use live directory entries as destinations.
 const topics = [
   ['一起逛夜市','Around the night market',[
+    ["goldfish-net","一人追著魚跑，一人停下來等魚游過來。哪一張紙網撐得久？","Chase a fish, then try waiting in one spot. Which paper scoop lasts longer?"],
     ['pinball-line','你會把彈簧拉到底，還是留一點力？兩人各試一次，比比落點。','Would you pull the spring all the way back? Try two strengths and compare where the ball lands.'],
     ['pocket-rings','如果只剩三次按壓，你會用哪邊的水柱把圈推上去？','Three presses left. Which jet would you use to nudge a ring onto a peg?'],
     ['breakfast-rush','一人記點單、一人出餐。交換工作後，誰比較容易忘了翻面？','One player remembers the orders and the other cooks. Switch jobs. Who forgets to flip first?'],
@@ -9,6 +10,7 @@ const topics = [
     ['cross-beat','在路上要躲車，到了水面卻要跟著浮台走。哪次換步最難？','Dodge traffic, then ride the moving platforms. Which change of pace caught you out?']
   ]],
   ['比手快，也比眼尖','Quick hands, sharp eyes',[
+    ["six-frames","如果只剩最後一張，你會等火車進站，還是拍下跳起來的貓？","One frame left. Would you wait for the train or catch the cat mid-jump?"],
     ['lane-rush','先猜下一個空隙會開在哪條車道，再把手機交給對方試試。','Call out the next gap in traffic. Hand the controls over and see who spots it first.'],
     ['bounce-grid','試著讓球分別碰到板子中央和邊緣。反彈方向有什麼不同？','Catch the ball at the centre of the paddle, then at its edge. How does the rebound change?'],
     ['vector-swarm','幾何圖形一出現，你會看哪裡找出可以穿過去的縫？','Where do you look for a gap as the shapes close in?'],

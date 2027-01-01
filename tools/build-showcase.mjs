@@ -857,6 +857,8 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'goldfish-net',
+  'six-frames',
   'attachment-style',
   'salvo-dos',
   'melody-dictation',
