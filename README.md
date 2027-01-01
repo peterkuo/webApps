@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 938 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 943 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -1012,6 +1012,16 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Mole Pop](https://peterkuo.github.io/whack-mole/) | [whack-mole](https://github.com/peterkuo/whack-mole) |
 
 | [Spark Wire](https://peterkuo.github.io/wire-loop/) | [wire-loop](https://github.com/peterkuo/wire-loop) |
+
+| [Dojo Duel 91](https://peterkuo.github.io/pixel-fighter/) | [pixel-fighter](https://github.com/peterkuo/pixel-fighter) |
+
+| [Bubble Cavern 86](https://peterkuo.github.io/bubble-trap/) | [bubble-trap](https://github.com/peterkuo/bubble-trap) |
+
+| [Lunar Pad 79](https://peterkuo.github.io/lunar-pad/) | [lunar-pad](https://github.com/peterkuo/lunar-pad) |
+
+| [Spore Trail](https://peterkuo.github.io/centi-grid/) | [centi-grid](https://github.com/peterkuo/centi-grid) |
+
+| [Prism Hop](https://peterkuo.github.io/qbert-hop/) | [qbert-hop](https://github.com/peterkuo/qbert-hop) |
 
 ## Development
 
