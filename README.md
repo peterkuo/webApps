@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 915 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 919 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -966,6 +966,14 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Rest Prescription](https://peterkuo.github.io/rest-deficit/) | [rest-deficit](https://github.com/peterkuo/rest-deficit) |
 
 | [Money Script Ledger](https://peterkuo.github.io/money-script/) | [money-script](https://github.com/peterkuo/money-script) |
+
+| [Defrag 98](https://peterkuo.github.io/defrag-98/) | [defrag-98](https://github.com/peterkuo/defrag-98) |
+
+| [Pocket Pet](https://peterkuo.github.io/pocket-pet/) | [pocket-pet](https://github.com/peterkuo/pocket-pet) |
+
+| [Critter Swap](https://peterkuo.github.io/critter-swap/) | [critter-swap](https://github.com/peterkuo/critter-swap) |
+
+| [Tile 2048](https://peterkuo.github.io/tile-2048/) | [tile-2048](https://github.com/peterkuo/tile-2048) |
 
 ## Development
 
