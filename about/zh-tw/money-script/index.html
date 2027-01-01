@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>消費直覺帳本｜TaiOne</title>
+  <meta name="description" content="買一杯咖啡很乾脆，看到運費卻猶豫了嗎？從 16 個日常情境回想自己怎麼做決定，看看你在意的是安心、體驗、價格，還是和誰一起享用。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/money-script/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/money-script/">
+  <meta property="og:title" content="消費直覺帳本｜TaiOne">
+  <meta property="og:description" content="買一杯咖啡很乾脆，看到運費卻猶豫了嗎？從 16 個日常情境回想自己怎麼做決定，看看你在意的是安心、體驗、價格，還是和誰一起享用。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/money-script.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="消費直覺帳本｜TaiOne">
+  <meta name="twitter:description" content="買一杯咖啡很乾脆，看到運費卻猶豫了嗎？從 16 個日常情境回想自己怎麼做決定，看看你在意的是安心、體驗、價格，還是和誰一起享用。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/money-script.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"消費直覺帳本","url":"https://peterkuo.github.io/money-script/","applicationCategory":"LifestyleApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"買一杯咖啡很乾脆，看到運費卻猶豫了嗎？從 16 個日常情境回想自己怎麼做決定，看看你在意的是安心、體驗、價格，還是和誰一起享用。","image":"https://peterkuo.github.io/webApps/about/cards/money-script.svg"}</script>
+  <meta name="editorial-guide" content="money-script">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#4e5e4b;--pale:#f3f5f0;--line:#d1d8cc;--muted:#4d5a4b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#313b2f;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:left}
+    .tbl th{background:#e2e7dc;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#354033}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#121711d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #bec6bb;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/money-script/"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/money-script/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/money-script/"></head>
+<body>
+<header><a href="../"><b>TaiOne</b><span>作品介紹</span></a><a lang="en" href="../../money-script/">English</a><a href="../../../?lang=zh-TW">全部工具 ↗</a></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">消費習慣與自我探索　·　示範版本 v001</div>
+        <h1>消費直覺帳本</h1>
+        <p>買一杯咖啡很乾脆，看到運費卻猶豫了嗎？從 16 個日常情境回想自己怎麼做決定，看看你在意的是安心、體驗、價格，還是和誰一起享用。</p>
+        <a class="cta" href="https://peterkuo.github.io/money-script/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>16 個消費情境，四種偏好，另存 1080 × 1350 PNG 圖卡。</small>
+      </div>
+      <div class="stage" aria-label="消費直覺四型維度與心理特徵對照">
+        <table class="tbl">
+          <thead><tr><th>代碼</th><th>消費直覺類型</th><th>核心安心來源與花錢開關</th></tr></thead>
+          <tbody>
+            <tr><td>SEC</td><td>安全感囤積型</td><td>帳戶餘裕與備品緩衝；願意投資降低未來風險的好物</td></tr>
+            <tr><td>MOM</td><td>當下體驗型</td><td>療癒儀式與難忘記憶；氣氛對了就果斷犒賞此刻</td></tr>
+            <tr><td>VAL</td><td>價值精算型</td><td>品質配得上價格；不在意總價，介意不合理的運費溢價</td></tr>
+            <tr><td>REL</td><td>關係慷慨型</td><td>對自己克制，但聚餐或挑親友禮物時願意多付一份溫柔</td></tr>
+          </tbody>
+        </table>
+        <output>選一筆最近的消費，想想當時為什麼願意付款。換成另一種情況，你會做一樣的決定嗎？</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>比較不同情況下的消費選擇</h2>
+      <ol class="steps">
+        <li><strong>雙軸四象限座標定位</strong><span>完成 16 題後同時給出主／副消費直覺、四維 0–100% 刻度與 SVG 四象限座標落點，並列出專屬的「花錢開關」、「安心底線」與「溫和理財小提醒」。</span></li>
+        <li><strong>四型消費直覺百科對照</strong><span>右欄可切換瀏覽四種類型的日常瞬間與核心信念，無論你是精打細算還是重視氛圍，都能看見每種直覺背後的保護機制。</span></li>
+        <li><strong>下載 1080 × 1350 帳本圖卡</strong><span>存下這一次的結果。下次一起規劃聚餐時，可以和朋友聊聊各自在意的細節。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>首頁可先查看四種偏好，答完後再比較各項結果。點選圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="消費直覺帳本電腦畫面：左欄測驗介紹與右欄四象限直覺帳本預覽"></button>
+          <figcaption>電腦 · 左側 16 題探索入口與斷點續答按鈕，右側即時預覽四象限座標架構</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="消費直覺帳本手機直式畫面：單手點選五段同意度與自動進度推進"></button>
+          <figcaption>手機 · 寬大選項熱區與柔和進度條，通勤兩分鐘即可完成四維消費直覺盤點</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>量表靈感、隱私保護與免責聲明</h2>
+      <p class="note"><strong>隱私與免責聲明：</strong><strong>結果僅供個人反思，不作財務建議或心理診斷。</strong>瀏覽器會保留作答進度。使用共用裝置時，請留意紀錄和下載的圖卡。線上版透過 GoatCounter 統計造訪次數，也能下載離線版使用。部分語系的題目和長文會以英文顯示。程式採 MIT 授權。</p>
+      <a class="cta" href="https://peterkuo.github.io/money-script/?lang=zh-TW">立即開啟體驗 ↗</a>
+      <a href="https://peterkuo.github.io/money-script/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>延伸探索</h2>
+      <div class="more">
+        <a href="../reframe-ask/">換個問法</a>
+        <a href="../attachment-style/">依附風格測驗</a>
+        <a href="../mbti-test/">16型人格測驗</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/money-script/blob/50a6ca14998f5ab646e0fb4a97ea4cdcb11f9da2/LICENSE">MIT</a></span>
+  <a href="../../money-script/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>
