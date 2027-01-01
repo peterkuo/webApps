@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>坦克堡壘｜TaiOne</title>
+  <meta name="description" content="基地就在畫面下方。穿過磚牆與草叢，找出敵方戰車的來路。打開一條捷徑前，先看看會不會讓基地失去掩護。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/tank-bastion/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/tank-bastion/">
+  <meta property="og:title" content="坦克堡壘｜TaiOne">
+  <meta property="og:description" content="基地就在畫面下方。穿過磚牆與草叢，找出敵方戰車的來路。打開一條捷徑前，先看看會不會讓基地失去掩護。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/tank-bastion.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="坦克堡壘｜TaiOne">
+  <meta name="twitter:description" content="基地就在畫面下方。穿過磚牆與草叢，找出敵方戰車的來路。打開一條捷徑前，先看看會不會讓基地失去掩護。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/tank-bastion.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"坦克堡壘","url":"https://peterkuo.github.io/tank-bastion/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"基地就在畫面下方。穿過磚牆與草叢，找出敵方戰車的來路。打開一條捷徑前，先看看會不會讓基地失去掩護。","image":"https://peterkuo.github.io/webApps/about/cards/tank-bastion.svg"}</script>
+  <meta name="editorial-guide" content="tank-bastion">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#2f4f3e;--pale:#eff5f1;--line:#c6d8cd;--muted:#455e50;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #2f4f3e;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b30;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dbe8df;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2f4438}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#08160ed9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b5cabd;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/tank-bastion/"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/tank-bastion/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/tank-bastion/"></head>
+<body>
+<header><a href="../"><b>TaiOne</b><span>作品介紹</span></a><a lang="en" href="../../tank-bastion/">English</a><a href="../../../?lang=zh-TW">全部工具 ↗</a></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">懷舊小遊戲　·　示範版本 v001</div>
+        <h1>坦克堡壘</h1>
+        <p>基地就在畫面下方。穿過磚牆與草叢，找出敵方戰車的來路。打開一條捷徑前，先看看會不會讓基地失去掩護。</p>
+        <a class="cta" href="https://peterkuo.github.io/tank-bastion/?lang=zh-TW">立即開啟遊玩 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>8-BIT 經典深色＋GEO 明亮幾何雙主題・Web Audio 戰車進行曲 BGM・18 國語言與離線可玩</small>
+      </div>
+      <div class="stage" aria-label="坦克堡壘地形、敵軍與砲彈規則">
+        <table class="tbl">
+          <thead><tr><th>戰場要素</th><th>特性／種類</th><th>攻防影響</th></tr></thead>
+          <tbody>
+            <tr><td>星核基地（★）</td><td>底部中央核心</td><td>被己方或敵方砲彈擊中即戰敗，務必留磚護牆</td></tr>
+            <tr><td>磚牆 / 鋼板 / 草叢</td><td>三種掩體地形</td><td>磚牆可轟開通道、鋼板無敵擋彈、草叢可隱蔽車身</td></tr>
+            <tr><td>三種敵軍戰車</td><td>標準 / 突擊 / 重裝</td><td>高速突擊車機動逼近，厚甲重戰車需多次命中</td></tr>
+            <tr><td>砲彈空中對消</td><td><code>Space</code> / 開火鍵</td><td>雙方砲彈迎面相撞會直接抵消，關鍵時刻可救基地</td></tr>
+            <tr><td>轉角對齊輔助</td><td>Lane Assist</td><td>轉彎自動微調車身對齊網格通道，不卡磚角</td></tr>
+          </tbody>
+        </table>
+        <output>清光當前波次所有敵軍戰車即自動推進下一張關卡地圖並修復基地外圍磚牆，累計最高分。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>經典操作手感與晶片音樂重現</h2>
+      <ol class="steps">
+        <li><strong>紅白機般俐落的轉角輔助</strong><span>四向移動（方向鍵／WASD）支援轉角自動微調，避免戰車被一兩個像素的牆角卡死；手機版提供左下十字鍵與右下大顆開火鈕。</span></li>
+        <li><strong>雙風格主題與戰績分享</strong><span>可一鍵切換復古深色 <code>8-BIT</code> 與清爽明亮 <code>GEO</code> 幾何風，支援桌機全螢幕（<code>F</code> 鍵）與一鍵複製／分享關卡戰績。</span></li>
+        <li><strong>熱血戰車進行曲與 8-bit 音效</strong><span>純前端 Web Audio 合成開局進行曲 BGM，以及開火、碎磚、打鐵、爆破與過關復古音效，完全免下載外部音檔。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>電腦版採左側 13×13 戰場搭配右側計分與操控遙測欄，手機版則精簡為頂部敵數／生命／分數 HUD 與下方雙手觸控板；點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="坦克堡壘 v001 電腦畫面：13×13 像素磚牆與鋼板戰場、星核基地與右側戰況分數板"></button>
+          <figcaption>電腦 · 13×13 堡壘戰場與右側即時分數／剩餘敵軍面板</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="坦克堡壘 v001 手機直式畫面：頂部剩餘戰車與生命 HUD、戰場畫布與下方方向鍵開火鈕"></button>
+          <figcaption>手機 · 雙拇指十字方向鍵與大面積開火按鈕</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>設計背景與隱私說明</h2>
+      <p class="note"><strong>遊戲與隱私</strong>　線上版使用 GoatCounter 統計造訪次數。可以下載單檔離線遊玩。程式採 MIT 授權。</p>
+      <a class="cta" href="https://peterkuo.github.io/tank-bastion/?lang=zh-TW">立即遊玩坦克堡壘 ↗</a>
+      <a href="https://peterkuo.github.io/tank-bastion/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>更多精選應用</h2>
+      <div class="more">
+        <a href="../salvo-dos/">DOS 彈道砲擊</a>
+        <a href="../six-frames/">底片剩六張</a>
+        <a href="../goldfish-net/">夜市撈金魚</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/tank-bastion/blob/5ebcdb32c2562c1f2a127ed03d66017ba009696c/LICENSE">MIT</a></span>
+  <a href="../../tank-bastion/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

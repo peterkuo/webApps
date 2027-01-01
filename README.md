@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 919 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 923 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -974,6 +974,14 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Critter Swap](https://peterkuo.github.io/critter-swap/) | [critter-swap](https://github.com/peterkuo/critter-swap) |
 
 | [Tile 2048](https://peterkuo.github.io/tile-2048/) | [tile-2048](https://github.com/peterkuo/tile-2048) |
+
+| [Gold Claw](https://peterkuo.github.io/gold-claw/) | [gold-claw](https://github.com/peterkuo/gold-claw) |
+
+| [Bubble Pop](https://peterkuo.github.io/bubble-pop/) | [bubble-pop](https://github.com/peterkuo/bubble-pop) |
+
+| [Slime Volley](https://peterkuo.github.io/slime-volley/) | [slime-volley](https://github.com/peterkuo/slime-volley) |
+
+| [Tank Bastion](https://peterkuo.github.io/tank-bastion/) | [tank-bastion](https://github.com/peterkuo/tank-bastion) |
 
 ## Development
 
