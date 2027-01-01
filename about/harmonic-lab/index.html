@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="editorial-guide" content="harmonic-lab">
+<title>Harmonic &amp; Tuning Lab | TaiOne</title>
+<meta name="description" content="Keep the pitch fixed and switch from flute to clarinet. Then use 12 sliders to find the components that give each sound its character.">
+<link rel="canonical" href="https://peterkuo.github.io/webApps/about/harmonic-lab/">
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/harmonic-lab/">
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/harmonic-lab/">
+<link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/harmonic-lab/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Harmonic &amp; Tuning Lab">
+<meta property="og:description" content="Keep the pitch fixed and switch from flute to clarinet. Then use 12 sliders to find the components that give each sound its character.">
+<meta property="og:url" content="https://peterkuo.github.io/webApps/about/harmonic-lab/">
+<meta property="og:image" content="https://peterkuo.github.io/webApps/about/harmonic-lab/desktop.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/harmonic-lab/desktop.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Harmonic & Tuning Lab","description":"Keep the pitch fixed and switch from flute to clarinet. Then use 12 sliders to find the components that give each sound its character.","inLanguage":"en","url":"https://peterkuo.github.io/webApps/about/harmonic-lab/","image":"https://peterkuo.github.io/webApps/about/harmonic-lab/desktop.png","author":{"@type":"Person","name":"TaiOne"},"about":{"@type":"WebApplication","name":"Harmonic & Tuning Lab","url":"https://peterkuo.github.io/harmonic-lab/","softwareVersion":"v001"}}</script>
+<link rel="icon" href="../../icons/app-192.png">
+<link rel="stylesheet" href="../field.css">
+<style>.gallery a{min-width:0}.cases li+li{margin-top:.6em}.cases ol{margin-top:0;padding-inline-start:1.4em}.cases p{max-width:65ch}.gallery img{cursor:zoom-in}footer a,nav a{display:inline-flex;align-items:center;min-height:44px}.body{padding-block:32px}header a{min-height:44px;display:inline-flex;align-items:center}.open{min-height:44px}@media(max-width:620px){.hero,.body{gap:18px}.gallery{grid-template-columns:minmax(0,2.6fr) minmax(0,1fr)}header,main,footer{padding-inline:18px}nav a,nav b{padding-inline:3px}}</style>
+<script defer src="../route.js"></script>
+</head>
+<body>
+<header><a href="../">TaiOne　/　About</a><nav aria-label="Language"><a lang="zh-TW" hreflang="zh-TW" href="../zh-tw/harmonic-lab/">繁體中文</a><b aria-current="page">English</b></nav></header>
+<main>
+<section class="hero"><div><div class="eyebrow">Sound design　·　v001</div>
+<h1>Harmonic &amp; Tuning Lab</h1><p>Keep the pitch fixed and switch from flute to clarinet. Then use 12 sliders to find the components that give each sound its character.</p>
+<a class="open" href="https://peterkuo.github.io/harmonic-lab/?lang=en">Open Harmonic &amp; Tuning Lab ↗</a></div>
+<div class="gallery"><a href="desktop.png"><img src="desktop.png" alt="Desktop waveform with harmonic controls">Desktop ⤢</a><a href="mobile.png"><img src="mobile.png" alt="Phone view of the base pitch, presets and sliders">Simulated phone ⤢</a></div></section>
+<section class="body"><div><h2>What changes when one slider moves?</h2><p>Start with a pure tone. Its smooth wave gives you a baseline for seeing how other frequencies reshape the peaks and valleys.</p></div>
+<div class="cases"><ol><li>Choose Pure Sine, leave the base at A3 and select Play timbre.</li><li>Switch to Clarinet (Odd). Check which sliders rose and tap a numbered label to hear that component in isolation.</li><li>Open Just vs 12-TET to compare the pulsing sound of the same interval under two tuning systems.</li></ol><p class="result">Move one slider at a time so you can connect a change in the waveform to a change in sound.</p></div></section>
+<section class="body"><h2>Reading the result</h2><div class="cases"><p>The label 1f marks the fundamental frequency. The component marked 2f vibrates twice as fast. The preview adds the components in the proportions you set.</p><p class="warn">Instrument presets are synthesized examples. Your speakers also affect what you hear.</p></div></section>
+<section class="refs"><h2>Data and privacy</h2><p>An online share link includes your base frequency and slider settings so another listener can reopen the mix. The online app counts page visits using GoatCounter with a fixed path. The offline copy sends no analytics.</p></section>
+<section class="refs"><h2>Related guides</h2><div class="links"><a href="../tuner/">Tuner</a> <a href="../tone-wheel/">Tone Wheel</a> <a href="../pitch-snipe/">Pitch Snipe</a></div></section>
+</main>
+<footer>TaiOne · v001 · f11769c · <a href="https://github.com/peterkuo/harmonic-lab/blob/f11769c1d81ef63ea1959807f7509e835a99a745/LICENSE">Code under MIT</a> · <a download href="https://peterkuo.github.io/harmonic-lab/offline.html">Download offline HTML</a> · <a href="../../?lang=en">All tools</a></footer>
+<dialog aria-label="Screenshot"><button type="button" aria-label="Close">×</button><img alt=""></dialog>
+<script>
+const dlg=document.querySelector('dialog'),shot=dlg.querySelector('img');
+for(const a of document.querySelectorAll('.gallery a'))a.onclick=e=>{e.preventDefault();shot.src=a.href;shot.alt=a.querySelector('img').alt;dlg.showModal()};
+dlg.onclick=()=>dlg.close();
+</script>
+</body></html>
