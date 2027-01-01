@@ -1,12 +1,18 @@
 # webApps
 
+[Retro Mini-Games](https://peterkuo.github.io/webApps/about/retro-games/) · [懷舊小遊戲](https://peterkuo.github.io/webApps/about/zh-tw/retro-games/)
+
+Explore 50 years of video game history on a phone or computer. Take turns at a night market pinball table, then tell your kids where you first played.
+
+把 50 年電玩史裝進手機與電腦。和孩子輪流玩一局夜市彈珠台，聊聊你第一次玩遊戲的地方。
+
 All About pages follow the [Web App editorial constitution (Traditional Chinese)](docs/PR-CONSTITUTION.md).
 
 Every tool has an English and a Traditional Chinese guide. Regional guides also cover the main local languages. Use the language links above the article to switch editions. If a translation is unavailable, the directory opens the English guide and carries your language choice to the app where supported.
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 909 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 910 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -948,6 +954,8 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Mode Palette Lab](https://peterkuo.github.io/mode-palette/) | [mode-palette](https://github.com/peterkuo/mode-palette) |
 
 | [Melody Dictation Pad](https://peterkuo.github.io/melody-dictation/) | [melody-dictation](https://github.com/peterkuo/melody-dictation) |
+
+| [Salvo DOS](https://peterkuo.github.io/salvo-dos/) | [salvo-dos](https://github.com/peterkuo/salvo-dos) |
 
 ## Development
 

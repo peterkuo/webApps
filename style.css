@@ -411,3 +411,4 @@ nav .group,.regional-toggle{scroll-margin-top:70px}
   .facet-entry svg{width:17px;height:17px}
   .facet-entry small{font-size:12px;padding:2px 3px}
 }
+.group .retro-guide{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;font-size:.92em;color:inherit;text-underline-offset:4px}

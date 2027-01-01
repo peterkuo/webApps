@@ -2,6 +2,7 @@
 // listed in webApps/index.html, plus about/index.html, about/zh-tw/index.html,
 // shared CSS, crisp SVG preview cards, and an updated sitemap.xml.
 import { editions, pathFor, regionalPaths } from './guide-languages.mjs';
+import { buildRetroPage } from './retro-guide.mjs';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -311,7 +312,7 @@ function buildAppPage(app, lang, allApps) {
     '@type': 'WebApplication',
     name: c.name,
     url: `${ORIGIN}${app.slug}/`,
-    applicationCategory: studio ? "EducationalApplication" : ['twoPlayer','cardGames','partyGames','puzzles'].includes(app.cat) ? 'GameApplication' : 'UtilitiesApplication',
+    applicationCategory: studio ? "EducationalApplication" : ['twoPlayer','cardGames','partyGames','puzzles','retroGames'].includes(app.cat) ? 'GameApplication' : 'UtilitiesApplication',
     operatingSystem: 'Any (iOS, Android, Windows, macOS, Linux)',
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -489,6 +490,8 @@ function buildHubPage(lang, allApps, directoryGroups) {
     return `<div class="pick-card"><div><strong>${esc(isZh ? a.nameZh : a.nameEn)}</strong><p>${esc(p[lang])}</p></div><div class="pick-actions"><a class="pick-open" href="${hrefLive}">▶ ${isZh ? '立即開啟' : 'Open'}</a><a class="pick-more" href="${hrefGuide}">${isZh ? '看介紹' : 'Guide'}</a></div></div>`;
   }).filter(Boolean).join('');
 
+  const retroHref = './retro-games/';
+  const retroCount = directoryGroups.retroGames.length;
   const boardApps = allApps.filter(a => a.cat === 'twoPlayer');
   const masterCount = boardApps.filter(a => a.slug.endsWith('-master')).length;
   const boardHref = isZh ? `${SITE}about/zh-tw/board-games/` : `${SITE}about/board-games/`;
@@ -543,6 +546,7 @@ function buildHubPage(lang, allApps, directoryGroups) {
       <nav class="nav-links">
         <a href="${SITE}?lang=${lang}">${isZh ? '快速工具清單' : 'Quick directory'}</a>
         <a href="${pdfHref}">📄 ${isZh ? 'PDF 專區' : 'PDF Suite'}</a>
+        <a href="${retroHref}">${isZh ? '懷舊小遊戲' : 'Retro Mini-Games'}</a>
         <a href="${boardHref}">♟ ${isZh ? '離線棋院' : 'Board & Chess'}</a>
         <a href="${ORIGIN}">${isZh ? 'BlinkView 與所有專案' : 'BlinkView & Home'}</a>
         <a href="${altUrl}" hreflang="${isZh ? 'en' : 'zh-Hant'}">${isZh ? 'English' : '繁體中文'}</a>
@@ -551,8 +555,15 @@ function buildHubPage(lang, allApps, directoryGroups) {
   </header>
   <main class="wrap" style="padding-top:34px;padding-bottom:44px">
     <p class="eyebrow">TAIONE · ${allApps.length} ${isZh ? '款免費工具' : 'FREE WEB APPS'}</p>
-    <h1>${isZh ? '每一款小工具，都為了一個真實的日常痛點而生' : 'Every little tool built to solve one real everyday problem'}</h1>
+    <h1>${isZh ? '日常用得到的工具，一家人玩得起勁的小遊戲' : 'Tools for everyday tasks and games to share'}</h1>
     <p class="lead">${isZh ? '免安裝 無廣告 開源 免費 可自行下載離線使用。點選任一款工具查看特色介紹、使用情境與離線單檔下載。' : 'No install · Ad-free · Open source · Free · Downloadable for offline use. Pick any tool to see what it solves and try it instantly.'}</p>
+    <a class="board-banner" style="margin:1.5rem 0;background:#182039;color:#fff" href="${retroHref}">
+      <div>
+        <h2 style="color:#ffdb77">${isZh ? '懷舊小遊戲' : 'Retro Mini-Games'} (${retroCount})</h2>
+        <p style="color:#fff">${isZh ? '把 50 年電玩史裝進手機與電腦。從夜市彈珠台開始，和孩子一人玩一局，聊聊你小時候在哪裡玩、怎麼玩。' : 'Explore 50 years of video game history on your phone or computer. Start with night market pinball and take turns with your kids. Where did you first play?'}</p>
+      </div>
+      <span class="btn btn-primary">${isZh ? '挑一款一起玩' : 'Pick a game'} →</span>
+    </a>
     <section class="picks-box" aria-labelledby="picks-title">
       <div class="picks-head">
         <h2 id="picks-title">★ ${isZh ? '作者精選推薦（TaiOne’s Picks）' : 'TaiOne’s Picks — Start Here'}</h2>
@@ -836,6 +847,8 @@ function buildSitemapXml(allApps) {
     `${SITE}about/zh-tw/board-games/`,
     `${SITE}about/pdf-tools/`,
     `${SITE}about/zh-tw/pdf-tools/`,
+    `${SITE}about/retro-games/`,
+    `${SITE}about/zh-tw/retro-games/`,
     ...regionalPaths(allApps, true).map(p => SITE + 'about/' + p),
     ...allApps.flatMap(a => [`${SITE}about/${a.slug}/`, `${SITE}about/zh-tw/${a.slug}/`]),
   ];
@@ -844,6 +857,7 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'salvo-dos',
   'melody-dictation',
   'mode-palette',
   'interval-ear',
@@ -1779,6 +1793,26 @@ export function writeTraditionalGuide(app, apps, zhDir) {
   writeFileSync(file, buildAppPage(app, 'zh-TW', apps), 'utf8');
 }
 
+function writeRetroPages(aboutDir, apps, groups) {
+  for (const lang of ['en', 'zh-TW']) {
+    const dir = path.join(aboutDir, lang === 'en' ? '' : 'zh-tw', 'retro-games');
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(path.join(dir, 'index.html'), buildRetroPage(lang, apps, groups), 'utf8');
+  }
+}
+
+// Update collection pages without regenerating editorial guides.
+export function refreshRetroCollection() {
+  const { apps, directoryGroups } = loadDirectoryData();
+  const aboutDir = path.join(ROOT, 'about');
+  writeRetroPages(aboutDir, apps, directoryGroups);
+  for (const lang of ['en', 'zh-TW']) {
+    const dir = path.join(aboutDir, lang === 'en' ? '' : 'zh-tw');
+    writeFileSync(path.join(dir, 'index.html'), buildHubPage(lang, apps, directoryGroups), 'utf8');
+  }
+  writeFileSync(path.join(ROOT, 'sitemap.xml'), buildSitemapXml(apps), 'utf8');
+}
+
 export function buildShowcase() {
   const { apps, directoryGroups } = loadDirectoryData();
   const aboutDir = path.join(ROOT, 'about');
@@ -1786,6 +1820,7 @@ export function buildShowcase() {
   mkdirSync(cardsDir, { recursive: true });
   mkdirSync(path.join(aboutDir, 'zh-tw'), { recursive: true });
 
+  writeRetroPages(aboutDir, apps, directoryGroups);
   writeFileSync(path.join(aboutDir, 'style.css'), buildStyleCss(), 'utf8');
   writeFileSync(path.join(aboutDir, 'index.html'), buildHubPage('en', apps, directoryGroups), 'utf8');
   writeFileSync(path.join(aboutDir, 'zh-tw', 'index.html'), buildHubPage('zh-TW', apps, directoryGroups), 'utf8');
@@ -1809,7 +1844,7 @@ export function buildShowcase() {
   }
 
   writeFileSync(path.join(ROOT, 'sitemap.xml'), buildSitemapXml(apps), 'utf8');
-  console.log(`Built showcase: ${apps.length} apps (${apps.length * 2 + 6 + regionalPaths(apps).length} pages + ${apps.length} SVG cards) + sitemap.xml`);
+  console.log(`Built showcase: ${apps.length} apps (${apps.length * 2 + 8 + regionalPaths(apps).length} pages + ${apps.length} SVG cards) + sitemap.xml`);
   return apps.length;
 }
 

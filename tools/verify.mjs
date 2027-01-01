@@ -64,18 +64,18 @@ test('one portable file with same version and full license', () => {
   assert.match(read('index.html'), /href="\.\/offline.html" download=/);
 });
 
-test('909 public destinations are unique and equally accessible offline', () => {
+test('910 public destinations are unique and equally accessible offline', () => {
   const paths = file => [...read(file).matchAll(/<a class="entry [a-z]+"(?:\s+data-region="[A-Z]{2}")?\s+href="([^"]+)"(?:\s+data-region="[A-Z]{2}")?>/g)].map(m=>m[1]);
   const links=paths('index.html');
-  assert.equal(links.length,909);
-  assert.equal(new Set(links).size,909);
+  assert.equal(links.length,910);
+  assert.equal(new Set(links).size,910);
   for (const link of links) assert.ok(read('README.md').includes('('+link+')'), link);
   for (const url of links) assert.match(url,/^https:\/\/peterkuo\.github\.io\/[\w-]+\/$/);
   assert.deepEqual(paths('offline.html'),links);
   for (const file of ['index.html','offline.html','app.js','site.js']) {
     assert.doesNotMatch(read(file),/localhost|127\.0\.0\.1|192\.168\.|catalog\.local|catalog\.json/i);
   }
-  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length, 19 + 6 + links.length * 2 + Object.values(editions).flat().length);
+  assert.equal([...read('sitemap.xml').matchAll(/<loc>/g)].length, 19 + 8 + links.length * 2 + Object.values(editions).flat().length);
   assert.ok(existsSync('about/index.html') && existsSync('about/zh-tw/index.html'));
   assert.ok(existsSync('about/board-games/index.html') && existsSync('about/zh-tw/board-games/index.html'));
   assert.ok(existsSync('about/pdf-tools/index.html') && existsSync('about/zh-tw/pdf-tools/index.html'));

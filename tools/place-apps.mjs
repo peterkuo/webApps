@@ -4,7 +4,7 @@ import {pathToFileURL} from 'node:url';
 import {resolve,join} from 'node:path';
 
 const legacy = {
-  board:'twoPlayer', mahjong:'cardGames', cards:'cardGames', puzzle:'puzzles',
+  board:'twoPlayer', mahjong:'cardGames', cards:'cardGames', puzzle:'puzzles', retroGames:'retroGames',
   party:'partyGames', typing:'typingTools', study:'typingTools', music:'music',
   photo:'lights', notes:'writingTools', pdf:'writingTools', present:'writingTools',
   data:'writingTools', security:'writingTools', time:'timeTools', plan:'timeTools',

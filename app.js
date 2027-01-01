@@ -13,6 +13,7 @@ language.add(new Option('', 'auto'));
 for (const [code, text] of Object.entries(messages)) language.add(new Option(text.name,code));
 
 const searchTerms = {
+  "salvo-dos": "salvo-dos aim wind angle power trajectory artillery 砲擊 仰角 風向 力道 彈道 雙人 輪流 Salvo DOS DOS 彈道砲擊 DOS 弹道炮击 DOS 弾道砲撃 DOS 탄도 포격 Salvo DOS — Artillería Salvo DOS — Artilharia Salvo DOS — Artillerie Salvo DOS — Artillerie Salvo DOS — Artiglieria Salvo DOS — Артиллерия Salvo DOS — Topçu Salvo DOS — مدفعية Salvo DOS — तोपखाना Salvo DOS — কামান Salvo DOS — Artileri Salvo DOS — Pháo kích Salvo DOS — ปืนใหญ่",
   "melody-dictation": "melody-dictation scale degrees dictation hearing ear training number pitch melody 旋律 聽寫 級數 音高 練耳 Melody Dictation Pad 旋律聽寫本 旋律听写本 メロディ聴音ノート 멜로디 청음 노트 Cuaderno de Dictado Melódico Caderno de Ditado Melódico Cahier de Dictée Mélodique Melodiediktat-Heft Quaderno di Dettato Melodico Тетрадь мелодических диктантов Melodi Dikte Defteri دفتر إملاء الألحان मेलोडी श्रुतलेख पैड মেলোডি শ্রুতিলিপি প্যাড Buku Dikte Melodi Sổ Nghe Chép Giai Điệu สมุดฝึกฟังและจดทำนอง",
   "mode-palette": "mode-palette mode palette musical modes tonic Dorian Ionian Lydian quiz 調式 調色盤 主音 特徵音 多利亞 盲聽 Mode Palette Lab 調式色彩實驗室 调式色彩实验室 モード色彩ラボ 선법 색채 실험실 Paleta de Modos Musicales Paleta de Modos Musicais Palette des Modes Musicaux Kirchentonarten-Labor Tavolozza dei Modi Musicali Лаборатория музыкальных ладов Mod Renk Laboratuvarı مختبر ألوان المقامات والأنماط मोड पैलेट लैब মোড প্যালেট ল্যাব Laboratorium Warna Modus Phòng Thí Nghiệm Điệu Thức ห้องทดลองสีสันโหมดดนตรี",
   "interval-ear": "interval-ear interval ear training distance pitch octave harmony rising falling 音程 八度 音高 聽辨 上行 下行 和聲 練耳 Interval Ear Lab 音程聽辨室 音程听辨室 音程耳トレ室 음정 청음 훈련실 Laboratorio de Intervalos Laboratório de Intervalos Atelier d'Intervalles Intervall-Gehörlabor Laboratorio di Intervalli Тренажёр интервалов Aralık Kulak Eğitimi مختبر تمييز المسافات الموسيقية स्वर अंतराल श्रवण लैब স্বর ব্যবধান শ্রবণ ল্যাব Latihan Pendengaran Interval Phòng Luyện Nghe Quãng Nhạc ห้องฝึกฟังขั้นคู่เสียง",
@@ -1043,7 +1044,7 @@ function readInitialAudience() {
 let activeAudience = readInitialAudience();
 
 
-const TAGS = ["board","master-ai","brilliant","typing","notes","present","data","security","plan","calc","mahjong","cards","puzzle","party","calm","quotes","pdf","photo","study","time","music","finance","law","measure","care","utility","audience","regional"];
+const TAGS = ["board","master-ai","brilliant","typing","notes","present","data","security","plan","calc","mahjong","cards","puzzle","retroGames","party","calm","quotes","pdf","photo","study","time","music","finance","law","measure","care","utility","audience","regional"];
 
 const FEATURED_SLUGS = [
   'xiangqi-master', 'chess-master', 'gomoku-master', 'riichi-mahjong', 'texas-holdem', 'note-paper', 'simple-stopwatch', 'big-text-board', 'countdown', 'same-frame', 'find-me', 'dice', 'mental-math', 'mental-bullets', 'us-plan-showdown'
@@ -1079,6 +1080,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Cards & Poker",
     "puzzle": "Puzzle & Daily",
+    "retroGames": "Retro Mini-Games",
     "party": "Party",
     "pdf": "PDF & Docs",
     "photo": "Photo & Camera",
@@ -1101,6 +1103,7 @@ const TAG_NAMES = {
     "mahjong": "麻將",
     "cards": "撲克與紙牌",
     "puzzle": "益智與每日",
+    "retroGames": "懷舊小遊戲",
     "party": "聚會破冰",
     "pdf": "PDF 與文件",
     "photo": "相機與修圖",
@@ -1123,6 +1126,7 @@ const TAG_NAMES = {
     "mahjong": "麻将",
     "cards": "扑克与纸牌",
     "puzzle": "益智与每日",
+    "retroGames": "怀旧小游戏",
     "party": "聚会破冰",
     "pdf": "PDF 与文档",
     "photo": "相机与修图",
@@ -1145,6 +1149,7 @@ const TAG_NAMES = {
     "mahjong": "麻雀",
     "cards": "トランプ・カード",
     "puzzle": "パズル・毎日",
+    "retroGames": "レトロミニゲーム",
     "party": "パーティー",
     "pdf": "PDF・書類",
     "photo": "カメラ・画像",
@@ -1167,6 +1172,7 @@ const TAG_NAMES = {
     "mahjong": "마작",
     "cards": "카드·포커",
     "puzzle": "퍼즐·데일리",
+    "retroGames": "레트로 미니게임",
     "party": "파티",
     "pdf": "PDF·문서",
     "photo": "카메라·사진",
@@ -1189,6 +1195,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Cartas y póker",
     "puzzle": "Puzles",
+    "retroGames": "Minijuegos retro",
     "party": "Fiesta",
     "pdf": "PDF y Docs",
     "photo": "Foto y Cámara",
@@ -1211,6 +1218,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Cartas e pôquer",
     "puzzle": "Quebra-cabeças",
+    "retroGames": "Minijogos retrô",
     "party": "Festa",
     "pdf": "PDF e Docs",
     "photo": "Foto e Câmera",
@@ -1233,6 +1241,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Cartes et poker",
     "puzzle": "Casse-tête",
+    "retroGames": "Mini-jeux rétro",
     "party": "Soirée",
     "pdf": "PDF & Docs",
     "photo": "Photo & Caméra",
@@ -1255,6 +1264,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Karten & Poker",
     "puzzle": "Rätsel",
+    "retroGames": "Retro-Minispiele",
     "party": "Party",
     "pdf": "PDF & Docs",
     "photo": "Foto & Kamera",
@@ -1277,6 +1287,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Carte e poker",
     "puzzle": "Rompicapo",
+    "retroGames": "Minigiochi retrò",
     "party": "Festa",
     "pdf": "PDF e Docs",
     "photo": "Foto e Camera",
@@ -1299,6 +1310,7 @@ const TAG_NAMES = {
     "mahjong": "Маджонг",
     "cards": "Карты и покер",
     "puzzle": "Головоломки",
+    "retroGames": "Ретро-мини-игры",
     "party": "Вечеринка",
     "pdf": "PDF и Доки",
     "photo": "Фото",
@@ -1321,6 +1333,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Kart ve Poker",
     "puzzle": "Bulmaca",
+    "retroGames": "Retro Mini Oyunlar",
     "party": "Parti",
     "pdf": "PDF & Belge",
     "photo": "Fotoğraf",
@@ -1343,6 +1356,7 @@ const TAG_NAMES = {
     "mahjong": "ماجونغ",
     "cards": "ورق وبوكر",
     "puzzle": "ألغاز",
+    "retroGames": "ألعاب صغيرة كلاسيكية",
     "party": "حفلات",
     "pdf": "PDF ومستندات",
     "photo": "تصوير وصور",
@@ -1365,6 +1379,7 @@ const TAG_NAMES = {
     "mahjong": "माहजोंग",
     "cards": "कार्ड व पोकर",
     "puzzle": "पहेली",
+    "retroGames": "रेट्रो मिनी-गेम",
     "party": "पार्टी",
     "pdf": "PDF व दस्तावेज़",
     "photo": "कैमरा व फ़ोटो",
@@ -1387,6 +1402,7 @@ const TAG_NAMES = {
     "mahjong": "মাহজং",
     "cards": "কার্ড ও পোকার",
     "puzzle": "পাজল",
+    "retroGames": "রেট্রো মিনি গেম",
     "party": "পার্টি",
     "pdf": "PDF ও ডক্স",
     "photo": "ক্যামেরা ও ছবি",
@@ -1409,6 +1425,7 @@ const TAG_NAMES = {
     "mahjong": "Mahjong",
     "cards": "Kartu & Poker",
     "puzzle": "Teka-teki",
+    "retroGames": "Gim Mini Retro",
     "party": "Pesta",
     "pdf": "PDF & Dok",
     "photo": "Foto & Kamera",
@@ -1431,6 +1448,7 @@ const TAG_NAMES = {
     "mahjong": "Mạt chược",
     "cards": "Bài & Poker",
     "puzzle": "Giải đố",
+    "retroGames": "Trò chơi nhỏ hoài cổ",
     "party": "Tiệc tùng",
     "pdf": "PDF & Tài liệu",
     "photo": "Ảnh & Camera",
@@ -1453,6 +1471,7 @@ const TAG_NAMES = {
     "mahjong": "ไพ่นกกระจอก",
     "cards": "ไพ่และโป๊กเกอร์",
     "puzzle": "ปริศนา",
+    "retroGames": "มินิเกมย้อนยุค",
     "party": "ปาร์ตี้",
     "pdf": "PDF และเอกสาร",
     "photo": "กล้องและภาพ",
@@ -1492,7 +1511,7 @@ const topicLabels = {
   "th": ["เกม","เรียนรู้และสร้างสรรค์","งาน","ชีวิตประจำวัน","สุขภาวะ","การเงินและกฎหมาย","ไปที่หมวดหมู่","เดินหมากยอดเยี่ยม"],
 };
 const topicTags = [
-  ['board','master-ai','brilliant','mahjong','cards','puzzle','party'],
+  ['board','master-ai','brilliant','mahjong','cards','puzzle','retroGames','party'],
   ['study','typing','music','photo'],
   ['notes','pdf','present','data','security'],
   ['time','plan','measure','utility'],
@@ -1507,7 +1526,8 @@ const TAG_SETS = {
   board: new Set(['chess-brilliant','xiangqi-brilliant','shogi-brilliant','go-9x9-brilliant','go-19x19-brilliant','checkers-brilliant','dots-and-boxes-brilliant','draughts','draughts-brilliant','draughts-master','gomoku-brilliant','hex-brilliant','othello-brilliant','quoridor-brilliant','hive-brilliant',"xiangqi","xiangqi-master","chess","chess-master","othello","othello-master","gomoku","gomoku-master","connect-four","battleship","amazons","checkers","dark-chess","go-19x19","go-19x19-master","go-9x9","go-9x9-master","mancala","quoridor","shogi","shogi-master","backgammon","backgammon-master","dots-and-boxes","hive","nine-mens-morris","hex","hex-master","quarto","stratego","ultimate-ttt","chinese-checkers","chess-clock"]),
   mahjong: new Set(["taiwan-mahjong","riichi-mahjong","hongkong-mahjong","mcr-mahjong","sichuan-mahjong"]),
   cards: new Set(["big-two","texas-holdem","omaha","pick-red","chinese-poker","belote","canasta","cheat","daifugo","durak","five-card-draw","five-card-stud","oh-hell","old-maid","pyramid-solitaire","blackjack","bridge","color-wild","crazy-eights","cribbage","dou-dizhu","euchre","freecell","gin-rummy","hearts","ninety-nine","rummy-500","sevens","skat","solitaire","spades","spider-solitaire","teen-patti","ten-and-half","tractor","tripeaks-solitaire","twenty-four","chip-tray","solitaire-klondike","tarot-spread"]),
-  puzzle: new Set(["chroma-daily","word-guess-daily","sudoku-zen","beam-daily","fold-clap","daily-cut","brim-drop","orbit-golf","last-sliver","dodge-99","make-ten","block-zen","one-stroke","ray-mirror","table-mines","sand-sort","slide-wood","schulte-chain","brain-pulse","still-here","align-dial","pixel-peel","nature-heuristics","mental-bullets","ear-wordle","echo-ring","pitch-snipe","twenty-four","freecell","solitaire","spider-solitaire","pyramid-solitaire","tripeaks-solitaire","mental-math","letter-shards","net-fold","voxel-view","block-blast-zen","nonogram-picross","solitaire-klondike","water-sort-zen","mahjong-solitaire","minesweeper-pro","origami-fold-guide",'bounce-grid','breakfast-rush','color-collapse','cross-beat','fib-slide','grid-snake','lane-rush','last-train','lcd-beat','lights-out','mini-sokoban','mono-drop','pinball-line','pipe-panic','pocket-rings','shaft-99','twin-drop','vector-swarm']),
+  puzzle: new Set(["chroma-daily","word-guess-daily","sudoku-zen","beam-daily","fold-clap","daily-cut","brim-drop","orbit-golf","last-sliver","dodge-99","make-ten","block-zen","one-stroke","ray-mirror","table-mines","sand-sort","slide-wood","schulte-chain","brain-pulse","still-here","align-dial","pixel-peel","nature-heuristics","mental-bullets","ear-wordle","echo-ring","pitch-snipe","twenty-four","freecell","solitaire","spider-solitaire","pyramid-solitaire","tripeaks-solitaire","mental-math","letter-shards","net-fold","voxel-view","block-blast-zen","nonogram-picross","solitaire-klondike","water-sort-zen","mahjong-solitaire","minesweeper-pro","origami-fold-guide","color-collapse","fib-slide","lights-out","mini-sokoban","mono-drop","pipe-panic","twin-drop"]),
+  retroGames: new Set(["lane-rush","fib-slide","twin-drop","vector-swarm","mono-drop","grid-snake","bounce-grid","mini-sokoban","shaft-99","cross-beat","color-collapse","lights-out","pipe-panic","pocket-rings","last-train","pinball-line","lcd-beat","breakfast-rush",'salvo-dos']),
   party: new Set(["rock-paper-scissors","liars-dice","dice","drinks","lucky-top","stage-draw","sync-check","undercover-pass","finger-roulette","tilt-charades","high-low-stage","blackbox-bomb","blind-arrow","stand-up-crowd","stage-buzzer","flip-score","bingo-cage","quiz-buzzer","split-clash","code-defuse","doodle-relay","hot-word","secret-ballot","blind-ten","stage-cue","iching-coins","scrolling-text","chip-tray","big-text-board","face-to-face","bill-split","charades-headband","mbti-test","turn-timer","meme-caption",'coin-flip','decision-wheel','dice-tray','list-shuffle','lucky-numbers','pick-a-stick','secret-match','team-maker']),
   pdf: new Set(["pdf-forge","sign-local","print-sheet","doc-cam","quick-quote","resume-craft","jp-rirekisho","text-diff","watermark-shield","labor-receipt","desk-stand","list-match","de-kuendigung","de-nebenkosten-check","de-kleinunternehmer","de-mietminderung","uk-flight-uk261","uk-section21-notice","uk-deposit-check","fr-preavis-lettre","tw-legal-letter","us-deposit-law","us-medbill-shield","sos-card","parcel-board","spot-report","off-duty-slip","owe-you-one","emboss-label","fr-cerfa-attestation","file-locker","lead-sheet","md-studio","pdf-to-cbz","table-to-csv","text-cleaner"]),
   photo: new Set(["same-frame","snap-polish","batch-pix","film-carousel","id-photo-crop","night-light","fill-light","lightbox","chat-blur","sky-swatch","delay-mirror","swatch-fan","screen-check","neg-loupe","camera-lucida","personal-color","handsfree-log","doc-cam","print-sheet","watermark-shield","clapperboard","booth-caliper","pin-guide","meter-pair","pulse-read","clear-loupe","freeze-glass","film-lut-lab","collage-grid","device-mockup","exif-stripper","pixel-sprite-pad","redaction-pen","carousel-maker","before-after-wipe","flipbook-anim","palette-extract","photo-grid-split","thumbnail-composer","favicon-forge","img-kb-fit","meme-caption","pdf-to-cbz","stitch-long","svg-trace","svg-trace-vector"]),
@@ -1521,7 +1541,7 @@ const TAG_SETS = {
   utility: new Set(['my-poslaju-size','ph-post-size','ie-anpost-size','no-posten-size','pl-inpost-size','be-bpost-size','pt-ctt-size','mx-envio-vol','ae-epg-size','pack-list','th-post-calc','vn-post-size','se-postnord-size','at-post-paket','dk-postnord-size','sa-spl-size','scratch-paper',"note-paper","scrolling-text","qr-maker","zh-convert","parcel-board","spot-report","list-match","desk-stand","emboss-label","teleprompter","off-duty-slip","door-note","offline-answering","shelf-pick","wash-label","filter-tag","screen-check","night-light","handsfree-log","secret-scale","life-dial","snap-urgency","jp-noshi-guide","tw-roc-date","jp-wareki-lens","kr-age-man","de-sepa-qr","de-rundfunk-check","talisman-maker","tw-post-calc","tw-red-envelope","fr-colissimo-size","film-lut-lab","pass-forge","ca-post-box","collage-grid","device-mockup","dead-pixel","exif-stripper","json-forge","mic-cam-check","mind-map","pet-toxic-check","pixel-sprite-pad","qr-studio","redaction-pen","ring-cut","carousel-maker","citation-forge","flow-chart","before-after-wipe","coffee-brew","file-locker","flipbook-anim","free-board","gamepad-check","kanban-board","oven-convert","palette-extract","batch-renamer","fx-pocket-cheat","gap-checker","sketch-whiteboard","sql-sandbox","tarot-spread","thumbnail-composer","world-meet","audio-trim","cron-craft","csv-join","favicon-forge","hash-verify","ics-builder","img-kb-fit","laundry-care","leave-time","log-lens","park-pin","plug-voltage","pod-recorder","recipe-scaler","room-floorplan","srt-studio","stitch-long","svg-trace","svg-trace-vector","table-to-csv","text-cleaner","time-tracker","totp-lab","sg-cdc-gst","es-correos-size","it-poste-size","nz-healthy-homes","nz-nzpost-size","br-correios-size","id-kitas-183","id-jne-vol","in-indiapost-size","in-rent-agreement","th-buddhist-year",'de-deutschlandticket','random-date','be-flex-train','br-vale-transporte','es-abono-unico','id-jak-transit','no-ruter-reis','nz-at-hop-cap','pl-bilet-miejski','in-delhi-metro','it-atm-milano','mx-metrobus','my-my50-pass','ph-lrt-mrt-fare','pt-passe-verde','sa-riyadh-pass','se-sl-kort','th-bts-mrt-pass','vn-metro-pass','au-ccs-cost','au-solar-dmo','hk-electric-bill','ie-smart-energy','nz-power-plan','uk-child-benefit-charge','uk-energy-cap','uk-taxfree-childcare','us-ca-power-tou','ie-ncs-childcare','at-strom-snap','ch-einkaufszoll','ch-strom-gemeinde','id-pln-token','in-customs-baggage','jp-electricity-tier','kr-kepco-bill','my-tnb-bill','nl-energie-dynamisch','th-power-ft','vn-evn-bill','at-kinderbetreuungsgeld','be-kinderopvang','ca-cwelcc-childcare','ch-kita-subvention','dk-friplads','es-luz-2td','es-maternidad-guarderia','fr-cmg-garde','it-bonus-nido','it-luce-fasce','jp-childcare-benefit','kr-idolbom-cost','no-barnehage','nz-familyboost','pl-aktywny-rodzic','pt-luz-potencia','sa-electricity','se-kvartspris','se-maxtaxa','shortcuts','ae-dewa-bill','ae-nol-pass','fr-navigo','ie-leap-taxsaver','nl-ns-dal','ch-halbtax-plus','dk-pendler20'])
 };
 const CAT_FALLBACK = {
-  twoPlayer:'board', cardGames:'cards', partyGames:'party', puzzles:'puzzle',
+  twoPlayer:'board', cardGames:'cards', partyGames:'party', puzzles:'puzzle', retroGames:'retroGames',
   mathTools:'finance', writingTools:'pdf', timeTools:'time', typingTools:'study',
   lights:'photo', measures:'measure', music:'music', fun:'care', calm:'calm', quotes:'quotes', other:'utility'
 };
@@ -1550,7 +1570,7 @@ function readInitialTags() {
     : (search.match(/(?:^\?|&)tag=([^&]+)/i) || [])[1];
   const fromHash = ((location.hash || '').match(/(?:^|[#&])tag=([^&]+)/i) || [])[1];
   const raw = decodeURIComponent(fromQuery || fromHash || '');
-  return new Set(raw.split(',').map(s => s.trim().toLowerCase()).filter(t => TAGS.includes(t)));
+  return new Set(raw.split(',').map(value => TAGS.find(tag => tag.toLowerCase() === value.trim().toLowerCase())).filter(Boolean));
 }
 let activeTags = readInitialTags();
 
@@ -2470,7 +2490,7 @@ function matchesEntry(item,group) {
   const lang = document.documentElement.lang || 'en';
   const tNames = TAG_NAMES[lang] || TAG_NAMES.en;
   const tagWords = item.tags.map(t => t + ' ' + (tNames[t] || '') + ' ' + (TAG_NAMES.en[t] || '')).join(' ');
-  const text = [item.name(), englishLabels['app'+item.i], item.id, item.region, tagWords, item.beta ? 'beta' : '', group, searchTerms[item.id],
+  const text = [item.name(), englishLabels['app'+item.i], item.id, item.region, tagWords, item.tags.includes('retroGames') ? '懷舊小遊戲 懷舊遊戲 電玩史 復古 街機 retro arcade 8-bit' : '', item.beta ? 'beta' : '', group, searchTerms[item.id],
     item.entry.querySelector('small').textContent, englishLabels['summary'+item.i],
     item.entry.href, item.entry.querySelector('code').textContent];
   return matchesSearch(text,query.value);
