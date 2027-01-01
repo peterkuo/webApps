@@ -6,7 +6,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 906 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 909 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -942,6 +942,12 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Scale Keys Atlas](https://peterkuo.github.io/scale-keys/) | [scale-keys](https://github.com/peterkuo/scale-keys) |
 
 | [Chord Ear Lab](https://peterkuo.github.io/chord-ear/) | [chord-ear](https://github.com/peterkuo/chord-ear) |
+
+| [Interval Ear Lab](https://peterkuo.github.io/interval-ear/) | [interval-ear](https://github.com/peterkuo/interval-ear) |
+
+| [Mode Palette Lab](https://peterkuo.github.io/mode-palette/) | [mode-palette](https://github.com/peterkuo/mode-palette) |
+
+| [Melody Dictation Pad](https://peterkuo.github.io/melody-dictation/) | [melody-dictation](https://github.com/peterkuo/melody-dictation) |
 
 ## Development
 
