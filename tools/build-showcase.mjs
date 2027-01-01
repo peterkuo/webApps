@@ -857,6 +857,9 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'pong-72',
+  'side-viper',
+  'sky-raider',
   'tank-bastion',
   'slime-volley',
   'bubble-pop',
