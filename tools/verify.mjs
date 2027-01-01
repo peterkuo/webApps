@@ -787,8 +787,27 @@ test('featured keyboard uses the 18 Typing Studio defaults and standard finger p
   assert.equal(layouts.de[1][20],'Y');
   assert.equal(layouts.fr[1].slice(0,6).join(''),'AZERTY');
   const picks = source.split('const FEATURED_SLUGS = [')[1].split('];')[0].match(/[a-z0-9-]+/g);
-  assert.equal(new Set(picks).size,15);
+  assert.equal(picks.length,17);
+  assert.equal(new Set(picks).size,picks.length);
+  assert.deepEqual(picks.slice(0,2),['img-kb-fit','sync-check']);
   assert.ok(picks.includes('find-me') && !picks.includes('typing-studio'));
+});
+
+test('bilingual About picks link each featured tool and its guide once', async () => {
+  const { AUTHOR_PICKS } = await import('./showcase-data.mjs');
+  const slugs = AUTHOR_PICKS.map(p => p.slug);
+  assert.equal(new Set(slugs).size,10);
+  assert.equal(slugs.length,10);
+  assert.deepEqual(slugs.slice(0,3),['typing-studio','img-kb-fit','sync-check']);
+  for (const lang of ['en','zh-TW']) {
+    const dir = lang === 'en' ? '' : 'zh-tw/';
+    const section = read('about/'+dir+'index.html').split('id="picks-title"')[1].split('</section>')[0];
+    assert.equal(section.split('class="pick-card"').length-1,slugs.length);
+    for (const slug of slugs) {
+      assert.equal(section.split('href="https://peterkuo.github.io/'+slug+'/?lang='+lang+'"').length-1,1);
+      assert.equal(section.split('href="https://peterkuo.github.io/webApps/about/'+dir+slug+'/"').length-1,1);
+    }
+  }
 });
 
 test('browse order covers each entry once, respects regions and keeps board variants together', () => {

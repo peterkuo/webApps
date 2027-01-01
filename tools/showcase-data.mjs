@@ -2027,6 +2027,16 @@ export const AUTHOR_PICKS = [
     'zh-TW': '跟著畫面上的雙手練注音。附 40 分鐘教案和可列印的指法圖。'
   },
   {
+    slug: 'img-kb-fit',
+    en: 'Need a photo under 200 KB for an application? Set the file size limit and compress it in your browser.',
+    'zh-TW': '報名照片不能超過 200 KB？輸入檔案大小上限，直接在瀏覽器裡壓縮圖片。'
+  },
+  {
+    slug: 'sync-check',
+    en: 'Answer five questions and send a friend the link. See where you agree and share your scorecard.',
+    'zh-TW': '先答 5 題，再把連結傳給好友。看看哪一題最有默契，還能分享成績圖卡。'
+  },
+  {
     slug: 'xiangqi-master',
     en: '3000+ ELO KuihuaFish NNUE grandmaster engine running offline right inside your browser.',
     'zh-TW': '內建 3000+ ELO 神經網路特級大師引擎，搭飛機斷網也能跟頂尖棋力對弈與覆盤。'

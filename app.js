@@ -1080,6 +1080,7 @@ let activeAudience = readInitialAudience();
 const TAGS = ["board","master-ai","brilliant","typing","notes","present","data","security","plan","calc","mahjong","cards","puzzle","retroGames","party","calm","quotes","pdf","photo","study","time","music","finance","law","measure","care","utility","audience","regional"];
 
 const FEATURED_SLUGS = [
+  'img-kb-fit', 'sync-check',
   'xiangqi-master', 'chess-master', 'gomoku-master', 'riichi-mahjong', 'texas-holdem', 'note-paper', 'simple-stopwatch', 'big-text-board', 'countdown', 'same-frame', 'find-me', 'dice', 'mental-math', 'mental-bullets', 'us-plan-showdown'
 ];
 
