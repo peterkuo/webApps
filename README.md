@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 926 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 933 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -988,6 +988,20 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Side Viper](https://peterkuo.github.io/side-viper/) | [side-viper](https://github.com/peterkuo/side-viper) |
 
 | [Paddle 72](https://peterkuo.github.io/pong-72/) | [pong-72](https://github.com/peterkuo/pong-72) |
+
+| [Star Rocks](https://peterkuo.github.io/star-rocks/) | [star-rocks](https://github.com/peterkuo/star-rocks) |
+
+| [Maze Chomp](https://peterkuo.github.io/maze-chomp/) | [maze-chomp](https://github.com/peterkuo/maze-chomp) |
+
+| [Girder Climber](https://peterkuo.github.io/barrel-climb/) | [barrel-climb](https://github.com/peterkuo/barrel-climb) |
+
+| [Tunnel Miner](https://peterkuo.github.io/dig-tunnel/) | [dig-tunnel](https://github.com/peterkuo/dig-tunnel) |
+
+| [Blast Grid](https://peterkuo.github.io/bomb-grid/) | [bomb-grid](https://github.com/peterkuo/bomb-grid) |
+
+| [Clay Shot 84](https://peterkuo.github.io/duck-target/) | [duck-target](https://github.com/peterkuo/duck-target) |
+
+| [Jump Runner 85](https://peterkuo.github.io/jump-world/) | [jump-world](https://github.com/peterkuo/jump-world) |
 
 ## Development
 
