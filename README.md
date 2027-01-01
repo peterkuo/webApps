@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 910 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 911 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -956,6 +956,8 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Melody Dictation Pad](https://peterkuo.github.io/melody-dictation/) | [melody-dictation](https://github.com/peterkuo/melody-dictation) |
 
 | [Salvo DOS](https://peterkuo.github.io/salvo-dos/) | [salvo-dos](https://github.com/peterkuo/salvo-dos) |
+
+| [Attachment Style Quiz](https://peterkuo.github.io/attachment-style/) | [attachment-style](https://github.com/peterkuo/attachment-style) |
 
 ## Development
 
