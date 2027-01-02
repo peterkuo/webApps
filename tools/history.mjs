@@ -1,9 +1,10 @@
 // Archive a confirmed published commit, never the live DOM or the working copy.
 import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const index = 'history/index.json';
+const MAX_HISTORY = 10;
 const git = (...args) => execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024});
 const read = path => readFileSync(path,'utf8').replaceAll('\r\n','\n');
 const blocked = () => JSON.parse(read('tools/blocked-versions.json'));
@@ -64,9 +65,15 @@ export function archiveRelease(commit) {
   if (existsSync(file) && read(file)!==html) throw Error('Refusing to overwrite '+file);
   rows.push({version,date,commit});
   rows.sort((a,b)=>Number(b.version.slice(1))-Number(a.version.slice(1)));
+  const removed = [];
+  while (rows.length > MAX_HISTORY) {
+    const old = rows.pop();
+    const oldFile = 'history/'+old.version+'.html';
+    if (existsSync(oldFile)) { rmSync(oldFile); removed.push(oldFile); }
+  }
   writeFileSync(file,html);
   writeFileSync(index,JSON.stringify(rows,null,2)+'\n');
-  return [index,file];
+  return [index,file,...removed];
 }
 
 if (process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
