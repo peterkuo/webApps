@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>日本薪資實領（手取り）與社會保險稅金試算器（2026 年令和 8 年改正）｜TaiOne</title>
+  <meta name="description" content="100% 本機離線精算日本 2026 年（令和 8 年 4 月施行）薪資實領額（手取り）：實裝協會健保東京支部 9.85%、新設子ども・子育て支援金 0.23%（本人 0.115%）、雇用保險 0.50%、令和 8 年所得稅基礎控除新級距（104萬/67萬/62萬）與住民稅。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-tedori-calc/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/jp-tedori-calc/">
+  <meta property="og:title" content="日本薪資實領（手取り）與社會保險稅金試算器（2026 年令和 8 年改正）｜TaiOne">
+  <meta property="og:description" content="把年收拆成健保、子ども・子育て支援金、介護險、厚生年金、雇用保險、所得稅與住民稅 7 大扣除項目，內建繁體中文介面。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/jp-tedori-calc.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="日本薪資實領（手取り）與社會保險稅金試算器（2026 年令和 8 年改正）｜TaiOne">
+  <meta name="twitter:description" content="採用 2026 年 4 月最新社保費率與國稅廳令和 8 年分所得稅基礎控除級距，100% 離線估算日本稅後實領年收與月薪。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/jp-tedori-calc.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"日本薪資實領（手取り）與社會保險稅金試算器（2026 年令和 8 年改正）","url":"https://peterkuo.github.io/jp-tedori-calc/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純本機 BigInt 精算日本令和 8 年（2026 年 4 月）最新社會保險料率、子ども・子育て支援金、所得稅與個人住民稅後之實領薪資。","image":"https://peterkuo.github.io/webApps/about/cards/jp-tedori-calc.svg"}</script>
+  <meta name="editorial-guide" content="jp-tedori-calc">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1f4e5f;--pale:#eef5f8;--line:#c4d8e0;--muted:#465f6b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1f4e5f;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#d8e8ef;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/jp-tedori-calc/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/jp-tedori-calc/"><link rel="alternate" hreflang="ja" href="https://peterkuo.github.io/webApps/about/ja/jp-tedori-calc/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/jp-tedori-calc/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/jp-tedori-calc/">English</a> <b aria-current="page">繁體中文</b> <a hreflang="ja" lang="ja" href="https://peterkuo.github.io/webApps/about/ja/jp-tedori-calc/">日本語</a></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">日本 JP · 令和 8 年 (2026/04) 社保與所得稅改正　·　示範版本 v001 · Beta</div>
+        <h1>日本薪資實領（手取り）與社會保險稅金試算器（2026 年令和 8 年改正）</h1>
+        <p>談日本工作 Offer 或評估年度加薪時，帳面年收（額面）往往得先扣除約 20%–30% 的社保與稅金才是真正實領的「手取り」。本試算器採用<strong>2026 年（令和 8 年）4 月施行之協會健保東京支部費率、新設「子ども・子育て支援金（個人 0.115%）」與國稅廳最新所得稅基礎控除級距</strong>，為你精確拆解每一筆薪資條扣除項目。</p>
+        <a class="cta" href="https://peterkuo.github.io/jp-tedori-calc/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>內建繁體中文／日文／英文切換・分離顯示「子ども・子育て支援金」明細・100% 離線不傳送個資</small>
+      </div>
+      <div class="stage" aria-label="2026 年（令和 8 年 4 月）日本薪資社會保險與稅制核心參數表">
+        <table class="tbl">
+          <thead><tr><th>扣除項目</th><th>本人負擔率／級距</th><th>適用上限／備註</th></tr></thead>
+          <tbody>
+            <tr><td>健康保險（協會健保東京）</td><td>4.925%（勞資各半 9.85%）</td><td>標準報酬月額上限 ¥1,390,000</td></tr>
+            <tr><td>子ども・子育て支援金（新設）</td><td>0.115%（合計 0.23%）</td><td>2026 年 4 月起薪資單獨立扣款</td></tr>
+            <tr><td>介護保險（40–64 歲）</td><td>0.81%（合計 1.62%）</td><td>未滿 40 歲或 65 歲以上為 0%</td></tr>
+            <tr><td>厚生年金保險</td><td>9.15%（合計 18.30%）</td><td>標準報酬月額上限 ¥650,000</td></tr>
+            <tr><td>雇用保險（一般事業）</td><td>0.50%（5/1,000）</td><td>2026 年 4 月法定勞動者負擔率</td></tr>
+            <tr><td>令和 8 年所得稅基礎控除</td><td>¥104萬 / ¥67萬 / ¥62萬</td><td>依合計所得 ≤489萬/655萬/2,350萬分級</td></tr>
+          </tbody>
+        </table>
+        <output>個人住民稅採所得割 10% ＋ 均等割與森林環境稅 ¥5,000（基礎控除 ¥430,000）；所得稅加計復興特別所得稅 2.1%，給與所得控除最低保障 ¥740,000。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>為何必須升級到 2026 年（令和 8 年）新版演算法？</h2>
+      <ol class="steps">
+        <li><strong>反映國稅廳令和 8 年分所得稅基礎控除上調</strong><span>將過時的令和 7 年舊制數字正式更新為國稅廳令和 8 年施行之最新分級：給與所得控除最低保障提高至 <strong>¥740,000</strong>（上限 ¥1,950,000），所得稅基礎控除依所得級距分設 <strong>¥1,040,000 / ¥670,000 / ¥620,000</strong>（高所得逾 ¥23,500,000 階段遞減）。</span></li>
+        <li><strong>獨立拆列 2026 年 4 月新設「子ども・子育て支援金」</strong><span>配合少子化對策財源新制，自 2026 年 4 月起薪資條會新增 0.23%（本人負擔 <code>0.115%</code>）的支援金項目；本工具將其與健康保險分離呈現，讓你清楚比對稅前與稅後變化。</span></li>
+        <li><strong>BigInt 精確計算與完整本地隱私</strong><span>支援扶養親屬與個人住民稅（東京基準）並立計算，所有數據均在您的裝置內執行，預設不將年收寫入網址或雲端；可匯出 CSV 與 A4 單頁列印留存。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>提供完整繁體中文、日文與英文介面，直觀呈現「總額面 → 社保與稅金扣除明細 → 實領年薪與實領月薪」的完整水流。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="日本薪資實領（手取り）與社會保險稅金試算器（2026 年令和 8 年改正） · 桌機"></button>
+          <figcaption>電腦 · 左欄輸入年收、年齡是否滿 40 歲與扶養人數，右側清楚列示每項社會保險、支援金、所得稅與實領額</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="日本薪資實領（手取り）與社會保險稅金試算器（2026 年令和 8 年改正） · 手機模擬"></button>
+          <figcaption>手機 · 談薪面試或核對新年度薪資單時，單手即可快速試算稅後實領</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據、隱私設計與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>本試算器依據全國健康保險協會（協会けんぽ）東京支部令和 8 年度保險料率表、厚生勞動省 2026 年 4 月雇用保險料率公告及國稅廳《令和 8 年分所得税改正》規範編製（適用 2026 年 4 月至 2027 年 3 月）。未納入故鄉納稅、住宅貸款減稅、醫療費控除或特定健康保險組合之差異費率。所有試算 100% 於本機離線完成、零資料上傳。結果僅供薪資估算參考，不構成正式報稅或薪資核發憑證。</p>
+      <a class="cta" href="https://peterkuo.github.io/jp-tedori-calc/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+      <a href="https://peterkuo.github.io/jp-tedori-calc/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他日本工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/jp-invoice-calc/">日本源泉10.21%與發票試算</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rent-audit/">日本租屋初期費用檢查</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/jp-rirekisho/">日本履歷表</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/jp-tedori-calc/blob/3bf95acbe1549299d0e60f7ca67a19e77dc52816/LICENSE">MIT</a></span>
+  <a href="../../jp-tedori-calc/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

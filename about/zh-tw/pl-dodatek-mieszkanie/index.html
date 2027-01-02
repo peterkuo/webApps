@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>波蘭住房津貼試算器 (Dodatek Mieszkaniowy 2026)｜TaiOne</title>
+  <meta name="description" content="依波蘭《住房津貼法》與 2026 年 GUS 最新公告平均薪資（8,903.56 PLN）精算 Dodatek Mieszkaniowy：完整判定 40%/30% 所得門檻、標準坪數與 +30% 面積懸崖、自付比例（15%/12%/10%）、1:1 遞減與 70% 上限。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-dodatek-mieszkanie/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/pl-dodatek-mieszkanie/">
+  <meta property="og:title" content="波蘭住房津貼試算器 (Dodatek Mieszkaniowy 2026)｜TaiOne">
+  <meta property="og:description" content="套用 2026 年最新波蘭 GUS 所得門檻（單身 3,561.42 PLN／多人戶每人 2,671.07 PLN），100% 本機離線試算住房津貼資格與每月金額。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/pl-dodatek-mieszkanie.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="波蘭住房津貼試算器 (Dodatek Mieszkaniowy 2026)｜TaiOne">
+  <meta name="twitter:description" content="支援波蘭文、英文與繁體中文三語介面，離線精算 Dodatek Mieszkaniowy 所得門檻、規範面積與 70% 給付上限。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/pl-dodatek-mieszkanie.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"波蘭住房津貼試算器 (Dodatek Mieszkaniowy 2026)","url":"https://peterkuo.github.io/pl-dodatek-mieszkanie/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純瀏覽器本機運算的波蘭 2026 Dodatek Mieszkaniowy 住房津貼資格與每月金額試算工具。","image":"https://peterkuo.github.io/webApps/about/cards/pl-dodatek-mieszkanie.svg"}</script>
+  <meta name="editorial-guide" content="pl-dodatek-mieszkanie">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1b5e43;--pale:#eff8f3;--line:#bfd9cc;--muted:#3d5e50;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1b5e43;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#223b30;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#d7ece0;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2b4238}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b4cfc1;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/pl-dodatek-mieszkanie/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/pl-dodatek-mieszkanie/"><link rel="alternate" hreflang="pl" href="https://peterkuo.github.io/webApps/about/pl/pl-dodatek-mieszkanie/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/pl-dodatek-mieszkanie/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/pl-dodatek-mieszkanie/">English</a> <b aria-current="page">繁體中文</b> <a hreflang="pl" lang="pl" href="https://peterkuo.github.io/webApps/about/pl/pl-dodatek-mieszkanie/">Polski</a></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">波蘭 PL · 2026 GUS 8,903.56 PLN 基準　·　示範版本 v001 · Beta</div>
+        <h1>波蘭住房津貼試算器 (Dodatek Mieszkaniowy 2026)</h1>
+        <p>在波蘭租屋或居住公寓，想申請市鎮發放的住房津貼（<em>Dodatek Mieszkaniowy</em>），卻不確定房子坪數有沒有超標、或是收入略高於標準還有沒有機會？<strong>波蘭住房津貼試算器</strong>依 2026 年 2 月最新 GUS 公告薪資門檻，精算合法居住面積、家庭自付額、<strong>1 茲羅提抵 1 茲羅提（Złotówka za Złotówkę）</strong>遞減與 70% 上限。</p>
+        <a class="cta" href="https://peterkuo.github.io/pl-dodatek-mieszkanie/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>內建波蘭文／英文／繁體中文三語切換・100% 瀏覽器本機精算・預設不存檔、不外洩住戶隱私</small>
+      </div>
+      <div class="stage" aria-label="2026 波蘭住房津貼戶口人數、標準面積與自付額比例表">
+        <table class="tbl">
+          <thead><tr><th>戶籍人數</th><th>規範面積（最大 +30%）</th><th>所得門檻／人月</th><th>自付比例</th></tr></thead>
+          <tbody>
+            <tr><td>1 人戶</td><td>35 m²（上限 45.5 m²）</td><td>3,561.42 PLN（40%）</td><td>15%</td></tr>
+            <tr><td>2 人戶</td><td>40 m²（上限 52.0 m²）</td><td>2,671.07 PLN（30%）</td><td>12%</td></tr>
+            <tr><td>3 人戶</td><td>45 m²（上限 58.5 m²）</td><td>2,671.07 PLN（30%）</td><td>12%</td></tr>
+            <tr><td>4 人戶</td><td>55 m²（上限 71.5 m²）</td><td>2,671.07 PLN（30%）</td><td>12%</td></tr>
+            <tr><td>5 人／6 人戶</td><td>65 m²（84.5）／70 m²（91.0）</td><td>2,671.07 PLN（30%）</td><td>10%</td></tr>
+          </tbody>
+        </table>
+        <output>第 6 人起每增 1 人標準面積 +5 m²；實際面積超過規範 1.30 倍即失去資格（0.00 PLN），介於 1.00–1.30 倍則依比例折算可補貼房費。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>四道法定檢核與 1:1 遞減規則</h2>
+      <ol class="steps">
+        <li><strong>2026 GUS 所得門檻與 1:1 超額遞減</strong><span>依波蘭統計局（GUS）公告 2025 年全國平均薪資 <code>8,903.56 PLN</code>（<strong>M.P. 2026 poz. 192</strong>），2026/02/09–2027/02/08 適用單人戶 <code>3,561.42 PLN</code>（40%）、多人戶每人 <code>2,671.07 PLN</code>（30%）門檻。收入若略微超標並不直接歸零，而是依第 6 條第 8 項以超額部分 1:1 扣減津貼。</span></li>
+        <li><strong>房屋面積 +30% 懸崖與房費折算</strong><span>實際居住面積超過規範面積 <code>30%</code>（如 1 人住超過 45.5 m²）即喪失申請資格；若在規範面積與上限之間，合格住房支出（房租基準＋管理費／水電等法定項目）會乘以 <code>規範面積 / 實際面積</code> 進行等比例縮減。</span></li>
+        <li><strong>70% 最高上限與 44.52 PLN 最低核發門檻</strong><span>算出的津貼金額依法不得超過合格住房支出的 <strong>70%</strong>（第 6 條第 10 項），且若核定金額低於全國平均薪資 0.5%（即 <strong>44.52 PLN</strong>，第 7 條第 6 項）則不予發放（顯示為 <code>0.00 PLN</code>）。支援繁體中文介面、CSV 匯出、A4 列印與離線單檔下載。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>正式版直接支援繁體中文（台灣）、波蘭文與英文；所有輸入與檢核即時運算，未經使用者開啟本機儲存前零寫入瀏覽器空間。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="波蘭住房津貼試算器 (Dodatek Mieszkaniowy 2026) · 桌機"></button>
+          <figcaption>電腦 · 即時檢核面積 +30% 上限、1:1 超額遞減與 70% 核發上限</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="波蘭住房津貼試算器 (Dodatek Mieszkaniowy 2026) · 手機模擬"></button>
+          <figcaption>手機 · 租屋看房或向市鎮公所申請前，單手即可完成資格初篩</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>本工具依據 2001 年 6 月 21 日波蘭《住房津貼法》（<em>Ustawa z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych</em>）第 3、5、6、7 條及波蘭中央統計局局長公告（<strong>M.P. z 2026 r. poz. 192</strong>，有效期間 2026-02-09 至 2027-02-08）編製。所有試算 100% 於您的瀏覽器本機執行，絕不上傳家庭所得與住房資料，分享按鈕預設不附帶個人參數；試算結果僅供參考，不構成正式法律或行政認定，實際資格與金額請向當地市／區公所（Urząd Gminy / Miasta / OPS）確認。MIT 開源授權。</p>
+      <a class="cta" href="https://peterkuo.github.io/pl-dodatek-mieszkanie/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+      <a href="https://peterkuo.github.io/pl-dodatek-mieszkanie/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他波蘭工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pl-uop-vs-b2b/">波蘭受僱 UoP 與 B2B 實領計算（波蘭）</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pl-najem-ryczalt/">波蘭房東租金平稅 Ryczałt（波蘭）</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/pl-pcc-buy/">波蘭二手房 PCC 2% 與公證費（波蘭）</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/pl-dodatek-mieszkanie/blob/24c08b12de38524bfce27ac0a84bc025fcb26e87/LICENSE">MIT</a></span>
+  <a href="../../pl-dodatek-mieszkanie/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

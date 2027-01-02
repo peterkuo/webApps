@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 967 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 980 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -1070,6 +1070,32 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [India Freelancer Presumptive Tax Calculator FY 2025–26 & 2026–27 (Sec 44ADA / 44AD)](https://peterkuo.github.io/in-freelance-presumptive/) | [in-freelance-presumptive](https://github.com/peterkuo/in-freelance-presumptive) |
 
 | [India NPPA Medicine Ceiling Price & Overcharge Calculator (2026)](https://peterkuo.github.io/in-medicine-ceiling/) | [in-medicine-ceiling](https://github.com/peterkuo/in-medicine-ceiling) |
+
+| [Japan Health Insurance Continuation (任意継続 vs 国保) Calculator 2026](https://peterkuo.github.io/jp-hoken-retire/) | [jp-hoken-retire](https://github.com/peterkuo/jp-hoken-retire) |
+
+| [Japan Salary Take-Home (手取り) & Social Insurance Calculator 2026](https://peterkuo.github.io/jp-tedori-calc/) | [jp-tedori-calc](https://github.com/peterkuo/jp-tedori-calc) |
+
+| [Mexico Overtime & ISR Exemption Calculator (Horas Extra 2026)](https://peterkuo.github.io/mx-horas-extra/) | [mx-horas-extra](https://github.com/peterkuo/mx-horas-extra) |
+
+| [Mexico IMSS Family Health Insurance Calculator (Modalidad 33, 2026)](https://peterkuo.github.io/mx-imss-familia/) | [mx-imss-familia](https://github.com/peterkuo/mx-imss-familia) |
+
+| [Netherlands Solar Saldering 2026 vs 2027 Calculator](https://peterkuo.github.io/nl-zonnepanelen/) | [nl-zonnepanelen](https://github.com/peterkuo/nl-zonnepanelen) |
+
+| [New Zealand Accommodation Supplement Calculator (2026–27)](https://peterkuo.github.io/nz-accommodation-js/) | [nz-accommodation-js](https://github.com/peterkuo/nz-accommodation-js) |
+
+| [New Zealand PIE (PIR) & FIF Overseas Share Tax Calculator (2026–27)](https://peterkuo.github.io/nz-pie-fif-tax/) | [nz-pie-fif-tax](https://github.com/peterkuo/nz-pie-fif-tax) |
+
+| [New Zealand Public Holiday Pay & Alternative Day Calculator (2026)](https://peterkuo.github.io/nz-public-holiday/) | [nz-public-holiday](https://github.com/peterkuo/nz-public-holiday) |
+
+| [Philippines DOLE Minimum Wage & Holiday OT Audit 2026](https://peterkuo.github.io/ph-minwage-audit/) | [ph-minwage-audit](https://github.com/peterkuo/ph-minwage-audit) |
+
+| [Poland Housing Allowance (Dodatek Mieszkaniowy) Calculator (2026)](https://peterkuo.github.io/pl-dodatek-mieszkanie/) | [pl-dodatek-mieszkanie](https://github.com/peterkuo/pl-dodatek-mieszkanie) |
+
+| [Thailand SSO Old-Age Pension Calculator (2026)](https://peterkuo.github.io/th-sso-pension/) | [th-sso-pension](https://github.com/peterkuo/th-sso-pension) |
+
+| [UK PAYE Take-Home Pay & 60% Tax Trap Calculator (2026/27)](https://peterkuo.github.io/uk-paye-net/) | [uk-paye-net](https://github.com/peterkuo/uk-paye-net) |
+
+| [Vietnam Household BHYT Health Insurance Calculator (2026)](https://peterkuo.github.io/vn-bhyt-family/) | [vn-bhyt-family](https://github.com/peterkuo/vn-bhyt-family) |
 
 ## Development
 

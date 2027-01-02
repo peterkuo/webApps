@@ -857,6 +857,19 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'vn-bhyt-family',
+  'uk-paye-net',
+  'th-sso-pension',
+  'pl-dodatek-mieszkanie',
+  'ph-minwage-audit',
+  'nz-public-holiday',
+  'nz-pie-fif-tax',
+  'nz-accommodation-js',
+  'nl-zonnepanelen',
+  'mx-imss-familia',
+  'mx-horas-extra',
+  'jp-tedori-calc',
+  'jp-hoken-retire',
   'in-medicine-ceiling',
   'in-freelance-presumptive',
   'ie-myfuturefund',

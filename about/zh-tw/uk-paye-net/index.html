@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>英國 PAYE 實領薪資與 £100k 60% 稅率陷阱試算器 (2026/27)｜TaiOne</title>
+  <meta name="description" content="100% 離線的英國 2026/27 PAYE 實領薪資試算器（英格蘭、威爾斯與北愛爾蘭 1257L）：拆解所得稅 20%/40%/45%、Class 1 國民保險 8%/2%、SLC Plan 2 學貸，並模擬透過退休金提撥化解 £100,000–£125,140 實質 60% 邊際稅率陷阱。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/uk-paye-net/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/uk-paye-net/">
+  <meta property="og:title" content="英國 PAYE 實領薪資與 £100k 60% 稅率陷阱試算器 (2026/27)｜TaiOne">
+  <meta property="og:description" content="年薪破 £100,000 時每多賺 £2 就少 £1 免稅額，實質邊際所得稅衝上 60%！立即離線試算 2026/27 英國實領月薪與退休金節稅策略。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/uk-paye-net.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="英國 PAYE 實領薪資與 £100k 60% 稅率陷阱試算器 (2026/27)｜TaiOne">
+  <meta name="twitter:description" content="精確 BigInt 便士運算英國 2026/27 所得稅、NIC、Plan 2 學貸與職場退休金減稅效果。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/uk-paye-net.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"英國 PAYE 實領薪資與 £100k 60% 稅率陷阱試算器 (2026/27)","url":"https://peterkuo.github.io/uk-paye-net/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純瀏覽器本機運算英國 2026/27 PAYE 稅後實領薪資（1257L），含 £100,000 免稅額遞減（60% 陷阱）、Class 1 NI 與 SLC Plan 2 還款。","image":"https://peterkuo.github.io/webApps/about/cards/uk-paye-net.svg"}</script>
+  <meta name="editorial-guide" content="uk-paye-net">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#244d61;--pale:#eff6f8;--line:#c5dae1;--muted:#465f6b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #244d61;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dcebf0;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/uk-paye-net/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/uk-paye-net/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/uk-paye-net/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/uk-paye-net/">English</a> <b aria-current="page">繁體中文</b></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">英國 rUK (1257L) · HMRC 2026/27 所得稅與 NIC　·　示範版本 v001 · Beta</div>
+        <h1>英國 PAYE 實領薪資與 £100k 60% 稅率陷阱試算器 (2026/27)</h1>
+        <p>英國（英格蘭、威爾斯與北愛爾蘭）標準個人免稅額為 <strong>£12,570</strong>，但只要調整後淨所得（ANI）超過 <strong>£100,000</strong>，每多賺 £2 就會被收回 £1 免稅額，直到 <strong>£125,140</strong> 完全歸零——導致這段區間的實質邊際所得稅率高達 <strong>60%</strong>（若加計 2% NIC 更高達 62%）。本工具即時拆解年薪、月薪實領金額，並可調整 0%–50% 退休金提撥，直觀比較把免稅額救回來的節稅效益。</p>
+        <a class="cta" href="https://peterkuo.github.io/uk-paye-net/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>內建繁體中文與英文雙語介面・精確 BigInt 便士運算・涵蓋 SLC Plan 2 學貸與職場退休金</small>
+      </div>
+      <div class="stage" aria-label="2026/27 英國 rUK 所得稅、國民保險與學貸級距表">
+        <table class="tbl">
+          <thead><tr><th>扣繳項目（1257L / Cat A）</th><th>2026/27 級距範圍</th><th>法定稅率／扣繳率</th></tr></thead>
+          <tbody>
+            <tr><td>個人免稅額 (PA)</td><td>年所得 ≤ £100,000</td><td>£12,570（0% 所得稅）</td></tr>
+            <tr><td>免稅額遞減陷阱區</td><td>£100,000 – £125,140</td><td>每 £2 減 £1 免稅額（實質 60% 邊際稅）</td></tr>
+            <tr><td>基本稅率 (Basic)</td><td>£12,571 – £50,270（£37,700 寬度）</td><td>20% 所得稅</td></tr>
+            <tr><td>較高稅率 (Higher)</td><td>£50,271 – £125,140</td><td>40% 所得稅</td></tr>
+            <tr><td>附加稅率 (Additional)</td><td>超過 £125,140</td><td>45% 所得稅</td></tr>
+            <tr><td>Class 1 NIC (受僱者)</td><td>£12,570–£50,270 / 逾 £50,270</td><td>8% / 2%</td></tr>
+            <tr><td>學貸 SLC Plan 2</td><td>超過 £29,385／年</td><td>超過門檻部分扣繳 9%</td></tr>
+          </tbody>
+        </table>
+        <output>適用英格蘭、威爾斯與北愛爾蘭 2026-04-06 至 2027-04-05 稅務年度（蘇格蘭另採獨立所得稅級距）。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>三大薪資拆解與「60% 稅率陷阱」脫困指南</h2>
+      <ol class="steps">
+        <li><strong>精確拆解每年／每月實領金額與有效稅率</strong><span>輸入總年薪後，即時以年額與月額同步呈現所得稅、Class 1 國民保險、職場退休金與 SLC Plan 2 學貸扣款，清楚掌握實際入帳薪資。</span></li>
+        <li><strong>視覺化呈現免稅額保留比例與邊際稅率</strong><span>一旦年薪進入 £100,000–£125,140 區間，會明確警示被沒收的免稅額英鎊數，避免與 £100k 兒童福利或免費托育懸崖同時踩雷。</span></li>
+        <li><strong>模擬 0%–50% 職場退休金提撥降稅效果</strong><span>支援 Net Pay 與 Relief at Source 提撥扣減 ANI，透過滑桿或步進鍵直接測試需要提撥幾成薪資到退休金帳戶，就能將課稅所得壓回 £100,000 以下。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>提供繁體中文（台灣）與英文介面切換，支援 UTF-8 CSV 匯出、A4 列印與隱私安全分享連結。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="英國 PAYE 實領薪資與 £100k 60% 稅率陷阱試算器 (2026/27) · 桌機"></button>
+          <figcaption>電腦 · 左側拆解所得稅、NIC、學貸與免稅額保留額，右側調整薪資與退休金提撥率</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="英國 PAYE 實領薪資與 £100k 60% 稅率陷阱試算器 (2026/27) · 手機模擬"></button>
+          <figcaption>手機 · 談薪資 Offer 或調整年度 Bonus 退休金提撥時，即時試算實拿淨額</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據、隱私設計與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>本試算器依據英國稅務海關總署（HMRC）2026–27 稅務年度 <a href="https://www.gov.uk/income-tax-rates">GOV.UK Income Tax Rates ↗</a>、Class 1 National Insurance（Category A）及學生貸款公司（SLC）Plan 2 門檻（£29,385／年）編寫，適用標準稅碼 <code>1257L</code> 且不含蘇格蘭所得稅級距。程式 100% 於瀏覽器本機離線運行，絕不上傳任何個人薪資資訊，預設不將輸入數值寫入分享網址。試算結果僅供參考，不構成正式法律、稅務或財務建議。MIT 開源授權。</p>
+      <a class="cta" href="https://peterkuo.github.io/uk-paye-net/?lang=zh-TW">開啟英國 PAYE 實領薪資試算器 ↗</a>
+      <a href="https://peterkuo.github.io/uk-paye-net/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他英國工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/uk-flight-uk261/">英國 UK261 航班延誤索賠信</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/uk-100k-trap/">英國 £100k 稅務陷阱與托育補助</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/uk-sdlt-calc/">英國房產印花稅試算（SDLT/LBTT/LTT）</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/uk-paye-net/blob/65d0ce6bc844f580581c0f7aa48bc5e25958122f/LICENSE">MIT</a></span>
+  <a href="../../uk-paye-net/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>
