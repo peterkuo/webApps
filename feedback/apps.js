@@ -6847,5 +6847,269 @@ window.FEEDBACK_APPS = [
     "zh-CN": "丹麦 Pendler20 与通勤月票／Rejsekort 损益试算 (DK)",
     "ja": "デンマーク Pendler20・定期券・Rejsekort 損益分岐計算 (DK)",
     "ko": "덴마크 Pendler20·정기권·Rejsekort 통근 손익분기 계산기 (DK)"
+  },
+  {
+    "slug": "at-familienbeihilfe",
+    "en": "Austria Familienbeihilfe and Kinderabsetzbetrag Calculator (2026)",
+    "zh-TW": "奧地利家庭津貼 (Familienbeihilfe) 與兒童稅收抵免試算器 (2026)",
+    "zh-CN": "奥地利家庭津贴 (Familienbeihilfe) 与儿童税收抵免计算器 (2026)",
+    "ja": "オーストリア家族手当 (Familienbeihilfe) 計算機 (2026)",
+    "ko": "오스트리아 가족수당 (Familienbeihilfe) 계산기 (2026)"
+  },
+  {
+    "slug": "at-geringfuegig-kombi",
+    "en": "Austria Geringfügig-Kombi and ÖGK Nachzahlung Calculator (2026)",
+    "zh-TW": "奧地利微額兼職合併與 ÖGK 社保補繳計算機（2026）",
+    "zh-CN": "奥地利微额兼职合并与 ÖGK 社保补缴计算器（2026）",
+    "ja": "オーストリア少額就労合算・ÖGK追徴計算機（2026）",
+    "ko": "오스트리아 소액근로 합산 및 ÖGK 추징 계산기 (2026)"
+  },
+  {
+    "slug": "at-pflegegeld",
+    "en": "Austria Pflegegeld and 24-Hour Care Subsidy Calculator (2026)",
+    "zh-TW": "奧地利長照護理津貼 (Pflegegeld) 與 24 小時看護補助計算機 2026",
+    "zh-CN": "奥地利护理津贴 (Pflegegeld) 与 24 小时看护补助计算器 2026",
+    "ja": "オーストリア介護手当 (Pflegegeld)・24時間介護助成計算機 2026",
+    "ko": "오스트리아 간병수당 (Pflegegeld) & 24시간 돌봄 보조금 계산기 2026"
+  },
+  {
+    "slug": "at-wohnbeihilfe-wien",
+    "en": "Vienna Housing Benefit (Wohnbeihilfe Neu) Calculator 2026",
+    "zh-TW": "維也納租屋補助 (Wohnbeihilfe Neu) 計算機 2026",
+    "zh-CN": "维也纳租房补助 (Wohnbeihilfe Neu) 计算器 2026",
+    "ja": "ウィーン住宅手当 (Wohnbeihilfe Neu) 計算機 2026",
+    "ko": "빈 주거보조금 (Wohnbeihilfe Neu) 계산기 2026"
+  },
+  {
+    "slug": "au-aged-care",
+    "en": "Australia Support at Home Aged Care Calculator 2026 (Levels 1–8)",
+    "zh-TW": "澳洲居家照護 Support at Home 補助與自付試算 2026（1–8 級）",
+    "zh-CN": "澳大利亚居家照护 Support at Home 补助与自付试算 2026（1–8 级）",
+    "ja": "オーストラリア Support at Home 介護予算・自己負担計算機 2026（レベル1–8）",
+    "ko": "호주 Support at Home 노인돌봄 예산·본인부담금 계산기 2026 (1–8등급)"
+  },
+  {
+    "slug": "au-flight-consumer",
+    "en": "Australia ACL Flight Refund and Montreal Liability",
+    "zh-TW": "澳洲航班退票與蒙特婁公約賠償",
+    "zh-CN": "澳大利亚航班退票与蒙特利尔公约赔偿",
+    "ja": "オーストラリア航空払戻・モントリオール条約上限",
+    "ko": "호주 항공 환불 및 몬트리올 협약 보상 한도"
+  },
+  {
+    "slug": "au-import-gst",
+    "en": "Australia Import GST (10%) and Customs Duty",
+    "zh-TW": "澳洲進口 GST（10%）與關稅試算",
+    "zh-CN": "澳大利亚进口 GST（10%）与关税计算",
+    "ja": "オーストラリア輸入GST（10%）＆関税計算",
+    "ko": "호주 수입 GST(10%) 및 관세 계산기"
+  },
+  {
+    "slug": "au-novated-ev",
+    "en": "Australia FBT-Exempt EV Novated Lease Calculator (2026)",
+    "zh-TW": "澳洲電動車薪資打包免 FBT 與 RFBA 試算 (2026)",
+    "zh-CN": "澳大利亚电动车薪资打包免 FBT 与 RFBA 计算器 (2026)",
+    "ja": "オーストラリア EV ノベーテッドリース FBT 免除・RFBA 計算機 (2026)",
+    "ko": "호주 전기차 노베이티드 리스 FBT 면제·RFBA 계산기 (2026)"
+  },
+  {
+    "slug": "be-capaciteitstarief",
+    "en": "Belgium Flanders Capaciteitstarief Peak Power Calculator (2026)",
+    "zh-TW": "比利時法蘭德斯 Capaciteitstarief 尖峰容量電費試算 (2026)",
+    "zh-CN": "比利时佛兰德斯 Capaciteitstarief 峰值容量电费计算器 (2026)",
+    "ja": "ベルギー・フランダース 容量料金 (Capaciteitstarief) 計算機 (2026)",
+    "ko": "벨기에 플랑드르 피크 전력 용량요금 (Capaciteitstarief) 계산기 (2026)"
+  },
+  {
+    "slug": "be-eindejaarspremie",
+    "en": "Belgium PC 200 Eindejaarspremie (13th Month) 2026",
+    "zh-TW": "比利時 PC 200 年終獎金（第 13 個月）試算器 (2026)",
+    "zh-CN": "比利时 PC 200 年终奖金（第 13 个月）计算器 (2026)",
+    "ja": "ベルギー PC 200 年末賞与（13ヶ月目）計算機 (2026)",
+    "ko": "벨기에 PC 200 연말 상여금 (13번째 월급) 계산기 (2026)"
+  },
+  {
+    "slug": "be-flight-eu261",
+    "en": "Belgium EU261 Flight Delay Compensation",
+    "zh-TW": "比利時 EU261 航班延誤賠償",
+    "zh-CN": "比利时 EU261 航班延误赔偿",
+    "ja": "ベルギー EU261 航空遅延補償",
+    "ko": "벨기에 EU261 항공 지연 보상"
+  },
+  {
+    "slug": "be-import-bpost",
+    "en": "Belgium Import VAT (BTW 21%) and bpost Customs Fee",
+    "zh-TW": "比利時海關關稅、21% 進口增值稅與 bpost 清關費",
+    "zh-CN": "比利时海关关税、21% 进口增值税与 bpost 清关费",
+    "ja": "ベルギー関税・輸入付加価値税（BTW 21%）＆bpost手数料",
+    "ko": "벨기에 관세·수입부가세(BTW 21%) 및 bpost 통관 수수료"
+  },
+  {
+    "slug": "be-zonnepanelen",
+    "en": "Belgium Solar Digital Meter and Self-Consumption Calculator (2026)",
+    "zh-TW": "比利時太陽能數位電錶與自用回本計算機 (2026)",
+    "zh-CN": "比利时太阳能数字电表与自用回本计算器 (2026)",
+    "ja": "ベルギー太陽光デジタルメーター・自家消費計算機 (2026)",
+    "ko": "벨기에 태양광 디지털 계량기·자가소비 계산기 (2026)"
+  },
+  {
+    "slug": "br-bolsa-familia",
+    "en": "Brazil Bolsa Família and Regra de Proteção Calculator (2026)",
+    "zh-TW": "巴西家庭補助金 (Bolsa Família) 與保護規則試算器 (2026)",
+    "zh-CN": "巴西家庭补助金 (Bolsa Família) 与保护规则计算器 (2026)",
+    "ja": "ブラジル ボルサ・ファミリア (Bolsa Família) 給付計算機 (2026)",
+    "ko": "브라질 볼사 파밀리아 (Bolsa Família) 급여 계산기 (2026)"
+  },
+  {
+    "slug": "br-cartao-rotativo",
+    "en": "Brazil Credit Card Rotativo 100% Cap Calculator (2026)",
+    "zh-TW": "巴西信用卡循環息 100% 法定上限與分期比較試算 (2026)",
+    "zh-CN": "巴西信用卡循环息 100% 法定上限与分期比较计算器 (2026)",
+    "ja": "ブラジル クレジットカード循環利息100%上限・分割比較計算機 (2026)",
+    "ko": "브라질 신용카드 리볼빙 이자 100% 상한·할부 비교 계산기 (2026)"
+  },
+  {
+    "slug": "br-conta-luz",
+    "en": "Brazil ANEEL Electricity Bill and Tariff Flag Calculator (2026)",
+    "zh-TW": "巴西 ANEEL 電費帳單與電價旗號試算 (2026)",
+    "zh-CN": "巴西 ANEEL 电费账单与电价旗号计算器 (2026)",
+    "ja": "ブラジル ANEEL 電気代・タリフフラグ計算機 (2026)",
+    "ko": "브라질 ANEEL 전기요금·요금깃발(Bandeira) 계산기 (2026)"
+  },
+  {
+    "slug": "br-horas-extras-dsr",
+    "en": "Brazil CLT Overtime, Night Shift and DSR Calculator (2026)",
+    "zh-TW": "巴西 CLT 加班費、夜班減時與 DSR 連動試算器 (2026)",
+    "zh-CN": "巴西 CLT 加班费、夜班减时与 DSR 联动计算器 (2026)",
+    "ja": "ブラジル CLT 残業代・深夜割増・DSR 計算機 (2026)",
+    "ko": "브라질 CLT 연장근로·야간수당·DSR 계산기 (2026)"
+  },
+  {
+    "slug": "br-renda-fixa-cdb-lci",
+    "en": "Brazil CDB vs LCI/LCA Tax Equivalence Calculator (2026)",
+    "zh-TW": "巴西固定收益 CDB vs LCI/LCA 稅後報酬與等效利率試算器 (2026)",
+    "zh-CN": "巴西固定收益 CDB vs LCI/LCA 税后收益与等效利率计算器 (2026)",
+    "ja": "ブラジル債券 CDB vs LCI/LCA 税引後利回り比較計算機 (2026)",
+    "ko": "브라질 채권 CDB vs LCI/LCA 세후 수익률 비교 계산기 (2026)"
+  },
+  {
+    "slug": "ca-cbbsa-customs",
+    "en": "Canada CBSA Parcel Duty and GST HST ($20-$40-$150)",
+    "zh-TW": "加拿大 CBSA 包裹關稅與 GST·HST（$20·$40·$150）",
+    "zh-CN": "加拿大 CBSA 包裹关税与 GST·HST（$20·$40·$150）",
+    "ja": "カナダ CBSA 関税・GST・HST 計算（$20・$40・$150）",
+    "ko": "캐나다 CBSA 관세·GST·HST 계산기 ($20·$40·$150)"
+  },
+  {
+    "slug": "ca-flight-appr",
+    "en": "Canada APPR Flight Delay and Denied Boarding Compensation",
+    "zh-TW": "加拿大 APPR 航班延誤與拒載賠償",
+    "zh-CN": "加拿大 APPR 航班延误与拒载赔偿",
+    "ja": "カナダ APPR 航空遅延・搭乗拒否補償",
+    "ko": "캐나다 APPR 항공 지연·탑승 거부 보상"
+  },
+  {
+    "slug": "ca-resp-grant",
+    "en": "Canada RESP and CESG Grant Calculator (2026)",
+    "zh-TW": "加拿大 RESP 與 CESG 教育補助試算器 (2026)",
+    "zh-CN": "加拿大 RESP 与 CESG 教育补助计算器 (2026)",
+    "ja": "カナダ RESP・CESG 教育補助金計算機 (2026)",
+    "ko": "캐나다 RESP·CESG 교육보조금 계산기 (2026)"
+  },
+  {
+    "slug": "ch-betreuungsurlaub",
+    "en": "Switzerland Care Leave (Betreuungsurlaub) and EO Allowance Calculator (2026)",
+    "zh-TW": "瑞士重病子女照顧假 (Betreuungsurlaub) 與 EO 津貼計算機 2026",
+    "zh-CN": "瑞士重病子女照顾假 (Betreuungsurlaub) 与 EO 津贴计算器 2026",
+    "ja": "スイス重病児介護休暇 (Betreuungsurlaub)・EO手当計算機 2026",
+    "ko": "스위스 중증 자녀 돌봄휴가 (Betreuungsurlaub) & EO 수당 계산기 2026"
+  },
+  {
+    "slug": "ch-flight-eu261",
+    "en": "Switzerland EU261 Flight Delay Compensation",
+    "zh-TW": "瑞士 EU261 航班誤點與取消賠償試算",
+    "zh-CN": "瑞士 EU261 航班延误与取消赔偿计算器",
+    "ja": "スイス EU261 航空遅延・欠航補償計算",
+    "ko": "스위스 EU261 항공 지연·결항 보상 계산기"
+  },
+  {
+    "slug": "de-brutto-netto",
+    "en": "Germany Brutto-Netto Salary and Social Security Calculator (2026)",
+    "zh-TW": "德國薪資稅後與社保試算器 2026 (Brutto-Netto)",
+    "zh-CN": "德国税前税后工资与社保计算器 2026 (Brutto-Netto)",
+    "ja": "ドイツ給与手取り・社会保険計算機 2026 (Brutto-Netto)",
+    "ko": "독일 급여 실수령액 및 사회보험 계산기 2026 (Brutto-Netto)"
+  },
+  {
+    "slug": "de-erbschaftsteuer",
+    "en": "Germany Inheritance and Gift Tax (Erbschaftsteuer)",
+    "zh-TW": "德國遺產稅與贈與稅（Erbschaftsteuer）",
+    "zh-CN": "德国遗产税与赠与税（Erbschaftsteuer）",
+    "ja": "ドイツ相続税・贈与税（Erbschaftsteuer）計算",
+    "ko": "독일 상속세·증여세(Erbschaftsteuer) 계산기"
+  },
+  {
+    "slug": "de-flight-eu261",
+    "en": "Germany EU261 Flight and DB Rail Delay Compensation",
+    "zh-TW": "德國 EU261 航班與德鐵誤點賠償",
+    "zh-CN": "德国 EU261 航班与德铁延误赔偿",
+    "ja": "ドイツ EU261 航空・DB鉄道遅延補償",
+    "ko": "독일 EU261 항공·DB 철도 지연 보상"
+  },
+  {
+    "slug": "de-kinderzuschlag",
+    "en": "Germany Kinderzuschlag (KiZ) Calculator (2026)",
+    "zh-TW": "德國兒童補助金 (Kinderzuschlag / KiZ) 試算器 (2026)",
+    "zh-CN": "德国儿童补助金 (Kinderzuschlag / KiZ) 计算器 (2026)",
+    "ja": "ドイツ 児童加算手当 (Kinderzuschlag / KiZ) 計算機 (2026)",
+    "ko": "독일 아동수당 가산금 (Kinderzuschlag / KiZ) 계산기 (2026)"
+  },
+  {
+    "slug": "de-pflege-kombi",
+    "en": "Germany Pflegeversicherung Kombinationsleistung Calculator (2026)",
+    "zh-TW": "德國長照保險組合給付試算器 2026 (§ 38 SGB XI)",
+    "zh-CN": "德国长照保险组合给付计算器 2026 (§ 38 SGB XI)",
+    "ja": "ドイツ介護保険併用給付計算機 2026 (§ 38 SGB XI)",
+    "ko": "독일 장기요양보험 조합급여 계산기 2026 (§ 38 SGB XI)"
+  },
+  {
+    "slug": "de-pv-eeg",
+    "en": "Germany PV EEG Feed-In Tariff and Self-Consumption Calculator (2026)",
+    "zh-TW": "德國太陽能 EEG 2026 躉購費率與自發自用計算機",
+    "zh-CN": "德国太阳能 EEG 2026 上网电价与自发自用计算器",
+    "ja": "ドイツ太陽光 EEG 2026 売電単価・自家消費計算機",
+    "ko": "독일 태양광 EEG 2026 발전차액지원금·자가소비 계산기"
+  },
+  {
+    "slug": "de-wohngeld",
+    "en": "Germany Wohngeld-Plus Housing Benefit Calculator (2026)",
+    "zh-TW": "德國住房補貼 Wohngeld-Plus 試算器 2026 (§ 19 WoGG)",
+    "zh-CN": "德国住房补贴 Wohngeld-Plus 计算器 2026 (§ 19 WoGG)",
+    "ja": "ドイツ住宅手当 Wohngeld-Plus 計算機 2026 (§ 19 WoGG)",
+    "ko": "독일 주거급여 Wohngeld-Plus 계산기 2026 (§ 19 WoGG)"
+  },
+  {
+    "slug": "dk-boligstoette",
+    "en": "Denmark Housing Benefit Calculator 2026 (Boligsikring)",
+    "zh-TW": "丹麥租屋補助試算 2026（Boligsikring）",
+    "zh-CN": "丹麦租房补贴试算 2026（Boligsikring）",
+    "ja": "デンマーク住宅手当計算機 2026（Boligsikring）",
+    "ko": "덴마크 주거급여 계산기 2026 (Boligsikring)"
+  },
+  {
+    "slug": "dk-flight-eu261",
+    "en": "Denmark EU261 Flight Delay Compensation",
+    "zh-TW": "丹麥 EU261 航班延誤賠償試算",
+    "zh-CN": "丹麦 EU261 航班延误赔偿试算",
+    "ja": "デンマーク EU261 航空遅延補償",
+    "ko": "덴마크 EU261 항공 지연 보상"
+  },
+  {
+    "slug": "dk-storebaelt",
+    "en": "Denmark Storebælt Bridge Toll and Commuter Calculator 2026",
+    "zh-TW": "丹麥大貝爾特橋過橋費與通勤免費區間計算機 2026",
+    "zh-CN": "丹麦大贝尔特桥过桥费与通勤免费区间计算器 2026",
+    "ja": "デンマーク・ストアベルト橋通行料・通勤割引計算機 2026",
+    "ko": "덴마크 스토레벨트 다리 통행료·통근 할인 계산기 2026"
   }
 ];

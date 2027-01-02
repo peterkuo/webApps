@@ -1100,6 +1100,39 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [UK Carer's Allowance Earnings Limit Cliff Calculator (2026/27)](https://peterkuo.github.io/uk-carer-earnings/) | [uk-carer-earnings](https://github.com/peterkuo/uk-carer-earnings) |
 
 | [UK Universal Credit Taper & Work Allowance Calculator (2026/27)](https://peterkuo.github.io/uk-universal-credit/) | [uk-universal-credit](https://github.com/peterkuo/uk-universal-credit) |
+| [Austria Familienbeihilfe and Kinderabsetzbetrag Calculator (2026)](https://peterkuo.github.io/at-familienbeihilfe/) | [at-familienbeihilfe](https://github.com/peterkuo/at-familienbeihilfe) |
+| [Austria Geringfügig-Kombi and ÖGK Nachzahlung Calculator (2026)](https://peterkuo.github.io/at-geringfuegig-kombi/) | [at-geringfuegig-kombi](https://github.com/peterkuo/at-geringfuegig-kombi) |
+| [Austria Pflegegeld and 24-Hour Care Subsidy Calculator (2026)](https://peterkuo.github.io/at-pflegegeld/) | [at-pflegegeld](https://github.com/peterkuo/at-pflegegeld) |
+| [Vienna Housing Benefit (Wohnbeihilfe Neu) Calculator 2026](https://peterkuo.github.io/at-wohnbeihilfe-wien/) | [at-wohnbeihilfe-wien](https://github.com/peterkuo/at-wohnbeihilfe-wien) |
+| [Australia Support at Home Aged Care Calculator 2026 (Levels 1–8)](https://peterkuo.github.io/au-aged-care/) | [au-aged-care](https://github.com/peterkuo/au-aged-care) |
+| [Australia ACL Flight Refund and Montreal Liability](https://peterkuo.github.io/au-flight-consumer/) | [au-flight-consumer](https://github.com/peterkuo/au-flight-consumer) |
+| [Australia Import GST (10%) and Customs Duty](https://peterkuo.github.io/au-import-gst/) | [au-import-gst](https://github.com/peterkuo/au-import-gst) |
+| [Australia FBT-Exempt EV Novated Lease Calculator (2026)](https://peterkuo.github.io/au-novated-ev/) | [au-novated-ev](https://github.com/peterkuo/au-novated-ev) |
+| [Belgium Flanders Capaciteitstarief Peak Power Calculator (2026)](https://peterkuo.github.io/be-capaciteitstarief/) | [be-capaciteitstarief](https://github.com/peterkuo/be-capaciteitstarief) |
+| [Belgium PC 200 Eindejaarspremie (13th Month) 2026](https://peterkuo.github.io/be-eindejaarspremie/) | [be-eindejaarspremie](https://github.com/peterkuo/be-eindejaarspremie) |
+| [Belgium EU261 Flight Delay Compensation](https://peterkuo.github.io/be-flight-eu261/) | [be-flight-eu261](https://github.com/peterkuo/be-flight-eu261) |
+| [Belgium Import VAT (BTW 21%) and bpost Customs Fee](https://peterkuo.github.io/be-import-bpost/) | [be-import-bpost](https://github.com/peterkuo/be-import-bpost) |
+| [Belgium Solar Digital Meter and Self-Consumption Calculator (2026)](https://peterkuo.github.io/be-zonnepanelen/) | [be-zonnepanelen](https://github.com/peterkuo/be-zonnepanelen) |
+| [Brazil Bolsa Família and Regra de Proteção Calculator (2026)](https://peterkuo.github.io/br-bolsa-familia/) | [br-bolsa-familia](https://github.com/peterkuo/br-bolsa-familia) |
+| [Brazil Credit Card Rotativo 100% Cap Calculator (2026)](https://peterkuo.github.io/br-cartao-rotativo/) | [br-cartao-rotativo](https://github.com/peterkuo/br-cartao-rotativo) |
+| [Brazil ANEEL Electricity Bill and Tariff Flag Calculator (2026)](https://peterkuo.github.io/br-conta-luz/) | [br-conta-luz](https://github.com/peterkuo/br-conta-luz) |
+| [Brazil CLT Overtime, Night Shift and DSR Calculator (2026)](https://peterkuo.github.io/br-horas-extras-dsr/) | [br-horas-extras-dsr](https://github.com/peterkuo/br-horas-extras-dsr) |
+| [Brazil CDB vs LCI/LCA Tax Equivalence Calculator (2026)](https://peterkuo.github.io/br-renda-fixa-cdb-lci/) | [br-renda-fixa-cdb-lci](https://github.com/peterkuo/br-renda-fixa-cdb-lci) |
+| [Canada CBSA Parcel Duty and GST HST ($20-$40-$150)](https://peterkuo.github.io/ca-cbbsa-customs/) | [ca-cbbsa-customs](https://github.com/peterkuo/ca-cbbsa-customs) |
+| [Canada APPR Flight Delay and Denied Boarding Compensation](https://peterkuo.github.io/ca-flight-appr/) | [ca-flight-appr](https://github.com/peterkuo/ca-flight-appr) |
+| [Canada RESP and CESG Grant Calculator (2026)](https://peterkuo.github.io/ca-resp-grant/) | [ca-resp-grant](https://github.com/peterkuo/ca-resp-grant) |
+| [Switzerland Care Leave (Betreuungsurlaub) and EO Allowance Calculator (2026)](https://peterkuo.github.io/ch-betreuungsurlaub/) | [ch-betreuungsurlaub](https://github.com/peterkuo/ch-betreuungsurlaub) |
+| [Switzerland EU261 Flight Delay Compensation](https://peterkuo.github.io/ch-flight-eu261/) | [ch-flight-eu261](https://github.com/peterkuo/ch-flight-eu261) |
+| [Germany Brutto-Netto Salary and Social Security Calculator (2026)](https://peterkuo.github.io/de-brutto-netto/) | [de-brutto-netto](https://github.com/peterkuo/de-brutto-netto) |
+| [Germany Inheritance and Gift Tax (Erbschaftsteuer)](https://peterkuo.github.io/de-erbschaftsteuer/) | [de-erbschaftsteuer](https://github.com/peterkuo/de-erbschaftsteuer) |
+| [Germany EU261 Flight and DB Rail Delay Compensation](https://peterkuo.github.io/de-flight-eu261/) | [de-flight-eu261](https://github.com/peterkuo/de-flight-eu261) |
+| [Germany Kinderzuschlag (KiZ) Calculator (2026)](https://peterkuo.github.io/de-kinderzuschlag/) | [de-kinderzuschlag](https://github.com/peterkuo/de-kinderzuschlag) |
+| [Germany Pflegeversicherung Kombinationsleistung Calculator (2026)](https://peterkuo.github.io/de-pflege-kombi/) | [de-pflege-kombi](https://github.com/peterkuo/de-pflege-kombi) |
+| [Germany PV EEG Feed-In Tariff and Self-Consumption Calculator (2026)](https://peterkuo.github.io/de-pv-eeg/) | [de-pv-eeg](https://github.com/peterkuo/de-pv-eeg) |
+| [Germany Wohngeld-Plus Housing Benefit Calculator (2026)](https://peterkuo.github.io/de-wohngeld/) | [de-wohngeld](https://github.com/peterkuo/de-wohngeld) |
+| [Denmark Housing Benefit Calculator 2026 (Boligsikring)](https://peterkuo.github.io/dk-boligstoette/) | [dk-boligstoette](https://github.com/peterkuo/dk-boligstoette) |
+| [Denmark EU261 Flight Delay Compensation](https://peterkuo.github.io/dk-flight-eu261/) | [dk-flight-eu261](https://github.com/peterkuo/dk-flight-eu261) |
+| [Denmark Storebælt Bridge Toll and Commuter Calculator 2026](https://peterkuo.github.io/dk-storebaelt/) | [dk-storebaelt](https://github.com/peterkuo/dk-storebaelt) |
 
 ## Development
 

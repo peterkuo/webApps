@@ -1273,5 +1273,101 @@
   ],
   "vn-bhyt-family": [
     "vi"
+  ],
+  "at-familienbeihilfe": [
+    "de"
+  ],
+  "at-geringfuegig-kombi": [
+    "de"
+  ],
+  "at-pflegegeld": [
+    "de"
+  ],
+  "at-wohnbeihilfe-wien": [
+    "de"
+  ],
+  "be-capaciteitstarief": [
+    "nl",
+    "fr"
+  ],
+  "be-eindejaarspremie": [
+    "nl",
+    "fr"
+  ],
+  "be-flight-eu261": [
+    "nl",
+    "fr"
+  ],
+  "be-import-bpost": [
+    "nl",
+    "fr"
+  ],
+  "be-zonnepanelen": [
+    "nl",
+    "fr"
+  ],
+  "br-bolsa-familia": [
+    "pt"
+  ],
+  "br-cartao-rotativo": [
+    "pt"
+  ],
+  "br-conta-luz": [
+    "pt"
+  ],
+  "br-horas-extras-dsr": [
+    "pt"
+  ],
+  "br-renda-fixa-cdb-lci": [
+    "pt"
+  ],
+  "ca-cbbsa-customs": [
+    "fr"
+  ],
+  "ca-flight-appr": [
+    "fr"
+  ],
+  "ca-resp-grant": [
+    "fr"
+  ],
+  "ch-betreuungsurlaub": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "ch-flight-eu261": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "de-brutto-netto": [
+    "de"
+  ],
+  "de-erbschaftsteuer": [
+    "de"
+  ],
+  "de-flight-eu261": [
+    "de"
+  ],
+  "de-kinderzuschlag": [
+    "de"
+  ],
+  "de-pflege-kombi": [
+    "de"
+  ],
+  "de-pv-eeg": [
+    "de"
+  ],
+  "de-wohngeld": [
+    "de"
+  ],
+  "dk-boligstoette": [
+    "da"
+  ],
+  "dk-flight-eu261": [
+    "da"
+  ],
+  "dk-storebaelt": [
+    "da"
   ]
 }

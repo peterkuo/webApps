@@ -3,7 +3,7 @@
   <rect x="48" y="48" width="1104" height="534" rx="36" fill="#fcfcf8" stroke="#eadfc5" stroke-width="3"/>
   <rect x="96" y="108" width="116" height="116" rx="28" fill="#f5efe0" stroke="#eadfc5" stroke-width="2"/>
   <g transform="translate(120 132) scale(2.85)" fill="none" stroke="#a8741a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm2 4h8v3H8V7Zm0 6h2m3 0h2m-7 3h2m3 0h2"/></g>
-  <text x="248" y="156" fill="#a8741a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · v001</text>
+  <text x="248" y="156" fill="#a8741a" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">TAIONE · WEBAPPS · v002</text>
   <text x="248" y="216" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="54" font-weight="750">Hong Kong Public Medical Fee and HK$10,000 Annual Cap</text>
   <text x="96" y="308" fill="#664812" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="34" font-weight="600" opacity="0.88">香港公營醫療收費與全年 HK$10,000 上限試算</text>
   <text x="96" y="372" fill="#465851" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="26">Track Hong Kong public hospital fees against the HKD 10,000 annual cap, </text>
