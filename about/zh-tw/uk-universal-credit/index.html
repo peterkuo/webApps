@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>英國統一福利金 (Universal Credit) 2026/27 遞減與免稅額試算器｜TaiOne</title>
+  <meta name="description" content="100% 離線的英國 DWP 統一福利金 (Universal Credit) 2026/27 試算器：涵蓋 2026 年 4 月廢除二孩上限新制（每名子女 £303.94/月）、單身／伴侶標準津貼、高／低工作免稅額、55% 收入遞減率、雙週薪 1/2/3 發薪日評核模擬與 £6k–£16k 資產扣除費。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/uk-universal-credit/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/uk-universal-credit/">
+  <meta property="og:title" content="英國統一福利金 (Universal Credit) 2026/27 遞減與免稅額試算器｜TaiOne">
+  <meta property="og:description" content="2026 年 4 月起廢除二孩上限！即時試算英國 Universal Credit 55% 收入遞減、£710/£427 工作免稅額與發薪日波動影響。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/uk-universal-credit.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="英國統一福利金 (Universal Credit) 2026/27 遞減與免稅額試算器｜TaiOne">
+  <meta name="twitter:description" content="精確 BigInt 便士運算英國 2026/27 統一福利金各項津貼、55p 遞減率與資產視同所得費率（£4.35/£250）。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/uk-universal-credit.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"英國統一福利金 (Universal Credit) 2026/27 遞減與免稅額試算器","url":"https://peterkuo.github.io/uk-universal-credit/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純瀏覽器本機運算英國 DWP 2026/27 統一福利金 (Universal Credit)，涵蓋廢除二孩上限、工作免稅額、55% 遞減、發薪日模擬與資產扣除。","image":"https://peterkuo.github.io/webApps/about/cards/uk-universal-credit.svg"}</script>
+  <meta name="editorial-guide" content="uk-universal-credit">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1f4961;--pale:#eff5f9;--line:#c5d8e4;--muted:#465d6b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1f4961;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dceaf2;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/uk-universal-credit/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/uk-universal-credit/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/uk-universal-credit/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/uk-universal-credit/">English</a> <b aria-current="page">繁體中文</b></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">英國 GB · DWP 2026/27 統一福利金（廢除二孩上限新制）　·　示範版本 v001 · Beta</div>
+        <h1>英國統一福利金 (Universal Credit) 2026/27 遞減與免稅額試算器</h1>
+        <p>英國自 <strong>2026 年 4 月 6 日</strong>起正式廢除統一福利金（Universal Credit）二孩上限，所有子女皆可領取每月 <strong>£303.94</strong> 津貼。本工具依 DWP 2026/27 最新標準津貼、高／低工作免稅額（<strong>£710.00 / £427.00</strong>）、超過免稅額後之 <strong>55% 收入遞減率</strong>、資產扣除費（£6k–£16k），以及雙週薪家庭最容易踩雷的「單一評核期遇上 3 次發薪日」波動情境，協助精確掌握每月實領福利金額。</p>
+        <a class="cta" href="https://peterkuo.github.io/uk-universal-credit/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>內建繁體中文與英文雙語介面・涵蓋身心障礙兒童加給與 2017 前過渡加碼・100% 本機執行</small>
+      </div>
+      <div class="stage" aria-label="2026/27 英國統一福利金標準額度、免稅額與資產門檻表">
+        <table class="tbl">
+          <thead><tr><th>月度核定項目</th><th>2026/27 法定額度</th><th>遞減與認定規則</th></tr></thead>
+          <tbody>
+            <tr><td>標準津貼（單身 &lt;25 / 25+）</td><td>£338.58 / £424.90</td><td>伴侶雙方 &lt;25 為 £528.34 · 至少一方 25+ 為 £666.97</td></tr>
+            <tr><td>子女津貼（含廢除二孩上限）</td><td>£303.94／名／月</td><td>2017/4/6 前首胎另加 £47.94；身障加給 £164.79 / £514.71</td></tr>
+            <tr><td>工作免稅額（Work Allowance）</td><td>£710.00 / £427.00</td><td>無房租補助享 £710；含房租補助享 £427（超過後扣 55%）</td></tr>
+            <tr><td>資產儲蓄扣除（Tariff）</td><td>£6,000.01 – £16,000</td><td>每 £250（不足亦進位）月扣 £4.35；逾 £16,000 歸零</td></tr>
+          </tbody>
+        </table>
+        <output>內建評核期（Assessment Period）1 / 2 / 3 次發薪日模擬，呈現領雙週薪或四週薪家庭在多發薪月份的福利扣減衝擊。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>三大核心試算與 DWP 評核期防呆功能</h2>
+      <ol class="steps">
+        <li><strong>完整計算家庭基本額度與子女／身障加給</strong><span>依單身或伴侶年齡自動套用標準津貼，並反映 2026 年 4 月廢除二孩上限政策，支援 2017 年前出生首胎過渡加碼與低／高階身心障礙兒童津貼。</span></li>
+        <li><strong>精算工作免稅額與 55p 收入遞減率</strong><span>針對有扶養子女或工作能力受限家戶套用 £710.00 或 £427.00 工作免稅額，超出部分僅扣除 55%，並可切換單期「1 / 2 / 3 次發薪日」觀察淨薪入帳對該月 UC 核定額的實際影響。</span></li>
+        <li><strong>精確進位計算 £6,000–£16,000 資產扣除費</strong><span>依 <code>SI 2013/376</code> 法條，£6,000 以下儲蓄完全不計，£6,000.01 至 £16,000 間每增加 £250（未滿 £250 亦採 CEIL 進位）每月視同所得扣除 £4.35，超過 £16,000 則當月資格歸零。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>支援繁體中文（台灣）與英文介面即時切換，並提供 UTF-8 CSV 匯出、A4 列印與隱私安全連結分享。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="英國統一福利金 (Universal Credit) 2026/27 遞減與免稅額試算器 · 桌機"></button>
+          <figcaption>電腦 · 左側呈現各項津貼加總與遞減細項，右側調整家庭結構、子女人數、淨薪與儲蓄資產</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="英國統一福利金 (Universal Credit) 2026/27 遞減與免稅額試算器 · 手機模擬"></button>
+          <figcaption>手機 · 雙週領薪遇上同月三次入帳前，隨時模擬該期統一福利金變動幅度</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據、隱私設計與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>本試算器依據英國 DWP <a href="https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027">Benefit and Pension Rates 2026 to 2027 ↗</a>、<code>Universal Credit Regulations 2013 (SI 2013/376)</code> 及《2026 年統一福利金（廢除二孩上限）法》編寫，適用 2026-04-06 至 2027-04-05 年度。程式 100% 於瀏覽器本機離線執行，零網路傳輸，絕不保存或上傳任何家庭所得與儲蓄資訊。試算結果未包含地方房租上限（LHA）等個別評定項目，僅供試算參考，不構成正式法律或福利申領保證，實際核發金額以 DWP 官方審核為準。MIT 開源授權。</p>
+      <a class="cta" href="https://peterkuo.github.io/uk-universal-credit/?lang=zh-TW">開啟英國統一福利金試算器 ↗</a>
+      <a href="https://peterkuo.github.io/uk-universal-credit/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他英國工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/uk-flight-uk261/">英國 UK261 航班延誤索賠信</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/uk-100k-trap/">英國 £100k 稅務陷阱與托育補助</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/uk-sdlt-calc/">英國房產印花稅試算（SDLT/LBTT/LTT）</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/uk-universal-credit/blob/b44531d43dd206b45696065a864e9bfc4077666d/LICENSE">MIT</a></span>
+  <a href="../../uk-universal-credit/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

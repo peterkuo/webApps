@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 980 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 982 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -1096,6 +1096,10 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [UK PAYE Take-Home Pay & 60% Tax Trap Calculator (2026/27)](https://peterkuo.github.io/uk-paye-net/) | [uk-paye-net](https://github.com/peterkuo/uk-paye-net) |
 
 | [Vietnam Household BHYT Health Insurance Calculator (2026)](https://peterkuo.github.io/vn-bhyt-family/) | [vn-bhyt-family](https://github.com/peterkuo/vn-bhyt-family) |
+
+| [UK Carer's Allowance Earnings Limit Cliff Calculator (2026/27)](https://peterkuo.github.io/uk-carer-earnings/) | [uk-carer-earnings](https://github.com/peterkuo/uk-carer-earnings) |
+
+| [UK Universal Credit Taper & Work Allowance Calculator (2026/27)](https://peterkuo.github.io/uk-universal-credit/) | [uk-universal-credit](https://github.com/peterkuo/uk-universal-credit) |
 
 ## Development
 
