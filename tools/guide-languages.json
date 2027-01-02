@@ -1222,5 +1222,29 @@
   ],
   "vn-vat-invoice": [
     "vi"
+  ],
+  "be-groeipakket": [
+    "nl",
+    "fr"
+  ],
+  "ca-grocery-cwb": [
+    "fr"
+  ],
+  "ca-on-overtime": [
+    "fr"
+  ],
+  "ch-ahv-13": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "fr-prime-activite": [
+    "fr"
+  ],
+  "in-freelance-presumptive": [
+    "hi"
+  ],
+  "in-medicine-ceiling": [
+    "hi"
   ]
 }

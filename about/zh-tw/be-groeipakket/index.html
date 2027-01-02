@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>比利時法蘭德斯兒童津貼 (Groeipakket) 試算器 (2026)｜TaiOne</title>
+  <meta name="description" content="100% 本機離線試算 2026/09–2027/08 比利時法蘭德斯（Vlaanderen）Groeipakket 兒童津貼：含 EUR 190.66 基本額、依 T-2 家庭所得與子女數判定的社會補助（Sociale toeslag），以及 2026 新制 8 月開學津貼資格審查。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/be-groeipakket/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/be-groeipakket/">
+  <meta property="og:title" content="比利時法蘭德斯兒童津貼 (Groeipakket) 試算器 (2026)｜TaiOne">
+  <meta property="og:description" content="精算 2026–2027 學年度法蘭德斯 Groeipakket 每月兒童津貼基本額、社會補助門檻與 8 月開學津貼新制。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/be-groeipakket.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="比利時法蘭德斯兒童津貼 (Groeipakket) 試算器 (2026)｜TaiOne">
+  <meta name="twitter:description" content="自動辨識法蘭德斯轄區與 2026 開學津貼資格限制，網站以 GoatCounter 統計瀏覽次數，可下載 HTML 離線試算的 BigInt 歐分兒童津貼試算工具。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/be-groeipakket.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"比利時法蘭德斯兒童津貼 (Groeipakket) 試算器 (2026)","url":"https://peterkuo.github.io/be-groeipakket/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"離線精算 2026/09–2027/08 比利時法蘭德斯 Groeipakket 基本額（EUR 190.66/月）、社會補助（Sociale toeslag）與 2026 年改制後之 8 月開學津貼（Schoolbonus）。","image":"https://peterkuo.github.io/webApps/about/cards/be-groeipakket.svg"}</script>
+  <meta name="editorial-guide" content="be-groeipakket">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#234f45;--pale:#eef6f4;--line:#c4dcd6;--muted:#46615b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #234f45;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#daeae6;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/be-groeipakket/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/be-groeipakket/"><link rel="alternate" hreflang="nl" href="https://peterkuo.github.io/webApps/about/nl/be-groeipakket/"><link rel="alternate" hreflang="fr" href="https://peterkuo.github.io/webApps/about/fr/be-groeipakket/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/be-groeipakket/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/be-groeipakket/">English</a> <b aria-current="page">繁體中文</b> <a hreflang="nl" lang="nl" href="https://peterkuo.github.io/webApps/about/nl/be-groeipakket/">Nederlands</a> <a hreflang="fr" lang="fr" href="https://peterkuo.github.io/webApps/about/fr/be-groeipakket/">Français</a></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">比利時 BE（法蘭德斯） · Groeipakket 2026-09–2027-08　·　示範版本 v001 · Beta</div>
+        <h1>比利時法蘭德斯兒童津貼 (Groeipakket) 試算器 (2026)</h1>
+        <p>專為居住於比利時法蘭德斯（Vlaanderen）的家庭設計，對應 <strong>2026 年 9 月至 2027 年 8 月</strong>新制金額：除每人每月 <strong>EUR 190.66</strong> 基本額外，直接依 T-2 家庭應稅所得與子女數判斷是否可領社會補助，以及 2026 年改革後的 8 月開學津貼資格。</p>
+        <a class="cta" href="https://peterkuo.github.io/be-groeipakket/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>荷蘭文／英文／繁體中文三語介面・BigInt 歐分計算・自動排除布魯塞爾與瓦隆區誤用</small>
+      </div>
+      <div class="stage" aria-label="2026-09 起法蘭德斯 Groeipakket 基本額與社會補助門檻表">
+        <table class="tbl">
+          <thead><tr><th>家庭所得與子女人數（T-2 年）</th><th>社會補助（每人/月）</th><th>加基本額合計</th></tr></thead>
+          <tbody>
+            <tr><td>基本額（2019/01/01 後出生）</td><td>—</td><td>EUR 190.66</td></tr>
+            <tr><td>1–2 名子女 · &lt; EUR 42,020.32</td><td>EUR 76.09</td><td>EUR 266.75</td></tr>
+            <tr><td>1–2 名子女 · 42,020.32–49,023.71</td><td>EUR 38.53</td><td>EUR 229.19</td></tr>
+            <tr><td>3+ 名子女 · &lt; EUR 42,020.32</td><td>EUR 111.83</td><td>EUR 302.49</td></tr>
+            <tr><td>3+ 名子女 · 42,020.32–79,041.20</td><td>EUR 88.01</td><td>EUR 278.67</td></tr>
+          </tbody>
+        </table>
+        <output>2026 開學津貼（Schoolbonus，8 月發放）新制：僅限「7 月份具備社會補助資格」者領取（0–4 歲 EUR 23.82／5–11 歲 EUR 41.70／12–17 歲 EUR 59.57／18–24 歲 EUR 71.48）。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>三大法蘭德斯專屬檢核規則</h2>
+      <ol class="steps">
+        <li><strong>轄區邊界防呆（僅限法蘭德斯）</strong><span>比利時家庭津貼分區管理；本試算器嚴格限定法蘭德斯新制（2019 年後出生兒童），若切換至布魯塞爾（Famiris/Iriscare）或瓦隆區（AVIQ/Famiwal）會立即警示不適用並歸零。</span></li>
+        <li><strong>2026 年 8 月開學津貼資格綁定</strong><span>自 2026 年改革起，年度開學津貼不再普發；工具會先檢核您 7 月是否符合 <em>sociale toeslag</em> 門檻，符合才依各年齡層級距加總發放額度。</span></li>
+        <li><strong>隱私潔淨分享與離線可用</strong><span>家庭所得與子女明細只留在您自己的瀏覽器記憶體中計算，分享連結不附帶個人數值；可一鍵匯出 CSV 或下載單檔離線版留存。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>提供荷蘭文（預設）、英文與繁體中文三語切換，桌機版可同時檢視每月領取總額與年度開學津貼加總。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="比利時法蘭德斯兒童津貼 (Groeipakket) 試算器 (2026) · 桌機"></button>
+          <figcaption>電腦 · 輸入各年齡段子女數與 T-2 所得，即時顯示每月及全年津貼明細</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="比利時法蘭德斯兒童津貼 (Groeipakket) 試算器 (2026) · 手機模擬"></button>
+          <figcaption>手機 · 一目了然確認家庭是否跨過社會補助與開學津貼所得門檻</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>本試算依據 <a href="https://www.groeipakket.be/">法蘭德斯官方 Groeipakket 公告 ↗</a>（<code>be-vlaanderen-groeipakket-2026-09</code> 費率，適用期間 2026 年 9 月 1 日至 2027 年 8 月 31 日）編寫，不含 2019 年前出生舊制過渡金額、特殊照顧補助或幼托補助（<em>kinderopvangtoeslag</em>）。100% 於瀏覽器本機執行、網站以 GoatCounter 統計瀏覽次數，可下載 HTML 離線試算；試算結果僅供參考，實際核發金額以您的法蘭德斯支付機構（Uitbetaler）審查為準，不構成正式法律或稅務建議。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/be-groeipakket/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+      <a href="https://peterkuo.github.io/be-groeipakket/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他比利時工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/be-opzeg-notice/">比利時法定通知期週數</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/be-ecocheque-meal/">比利時餐券與環保券試算</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/be-bpost-size/">比利時 bpost 尺寸郵資</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/be-groeipakket/blob/d884db01b040bff87d394b2d8f84e02aa56db1c3/LICENSE">MIT</a></span>
+  <a href="../../be-groeipakket/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

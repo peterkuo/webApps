@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>澳洲 PAYG 稅後實領薪資與 12% 退休金試算器 (2026–27)｜TaiOne</title>
+  <meta name="description" content="依據澳洲 ATO 2026–27 財政年度（2026/07/01 起最低稅率調降至 15%）稅務居民累進稅率、2% Medicare Levy 與低收入漸進區間、以及 12% 超級退休金保證提撥（Superannuation Guarantee），100% 本機試算每週、雙週、每月與全年稅後實領薪資。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/au-payg-net/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/au-payg-net/">
+  <meta property="og:title" content="澳洲 PAYG 稅後實領薪資與 12% 退休金試算器 (2026–27)｜TaiOne">
+  <meta property="og:description" content="零上傳試算澳洲 2026–27 新制 15% 最低稅率、2% 醫療稅與 Base + 12% vs Package 含退休金方案的稅後實領薪資。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/au-payg-net.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="澳洲 PAYG 稅後實領薪資與 12% 退休金試算器 (2026–27)｜TaiOne">
+  <meta name="twitter:description" content="依 ATO 2026 年 7 月起新稅階與 12% 退休金標準，本機精算稅後淨薪與雇主提撥退休金額。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/au-payg-net.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"澳洲 PAYG 稅後實領薪資與 12% 退休金試算器 (2026–27)","url":"https://peterkuo.github.io/au-payg-net/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"AUD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純靜態本機試算澳洲 2026–27 財政年度 PAYG 稅務居民個人所得稅（15% 起跳）、2% Medicare Levy 與 12% Superannuation Guarantee 稅後實領薪資。","image":"https://peterkuo.github.io/webApps/about/cards/au-payg-net.svg"}</script>
+  <meta name="editorial-guide" content="au-payg-net">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1f4e5f;--pale:#eff6f8;--line:#c5dae1;--muted:#465f6b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dcebf0;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/au-payg-net/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/au-payg-net/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/au-payg-net/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/au-payg-net/">English</a> <b aria-current="page">繁體中文</b></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">澳洲 AU · 2026–27 PAYG 與 12% 退休金　·　示範版本 v001 · Beta</div>
+        <h1>澳洲 PAYG 稅後實領薪資與 12% 退休金試算器 (2026–27)</h1>
+        <p>澳洲自 2026 年 7 月 1 日起調降最低所得稅率至 <strong>15%</strong>，並維持 <strong>12% 雇主提撥退休金（SG）</strong>。談澳洲職缺年薪時常遇到「含退休金總包（Package）」與「底薪外加（+ Super）」兩種報價，本工具 100% 本機幫你算清真實稅後月領與每週實拿金額。</p>
+        <a class="cta" href="https://peterkuo.github.io/au-payg-net/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>精確 BigInt 澳幣分位運算・支援繁體中文與英文介面・支援 CSV 匯出、A4 列印與離線單檔</small>
+      </div>
+      <div class="stage" aria-label="2026–27 澳洲稅務居民個人所得稅與 Medicare Levy 法定級距表">
+        <table class="tbl">
+          <thead><tr><th>2026–27 應稅年所得（AUD）</th><th>邊際稅率</th><th>累計定額 ＋ 超額累進</th></tr></thead>
+          <tbody>
+            <tr><td>AUD 0 – 18,200</td><td>0%</td><td>免稅門檻（Tax-Free Threshold）</td></tr>
+            <tr><td>AUD 18,201 – 45,000</td><td>15%</td><td>2026 年 7 月起由 16% 調降至 15%</td></tr>
+            <tr><td>AUD 45,001 – 135,000</td><td>30%</td><td>AUD 4,020 ＋ 超過 45,000 部分之 30%</td></tr>
+            <tr><td>AUD 135,001 – 190,000</td><td>37%</td><td>AUD 31,020 ＋ 超過 135,000 部分之 37%</td></tr>
+            <tr><td>超過 AUD 190,000</td><td>45%</td><td>AUD 51,370 ＋ 超過 190,000 部分之 45%</td></tr>
+            <tr><td>2% Medicare Levy 國民醫療稅</td><td>0% / 10% / 2%</td><td>≤ 27,222 免繳；27,223–34,027 漸進；&gt; 34,027 全額 2%</td></tr>
+          </tbody>
+        </table>
+        <output>若雇主報價為「Package 含 12% 退休金」，應稅底薪為 Package × 100 ÷ 112，兩者差額即為 12% Super 提撥。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>三大重點：Package 拆帳、Medicare 低收入漸進門檻與零薪資留存</h2>
+      <ol class="steps">
+        <li><strong>一鍵切換 Base + Super 與 Package 含金</strong><span>收到澳洲 Offer 時，只需切換 <code>Base + 12% Super</code> 或 <code>Package (incl. 12% Super)</code>，就能立刻比較實際應稅底薪、預扣稅額、12% 退休金金額與每周／雙週／每月淨收入。</span></li>
+        <li><strong>精確計算 2% Medicare Levy 漸進區間</strong><span>非高薪或兼職工作者若應稅所得介於 <code>AUD 27,222</code> 至 <code>AUD 34,027</code>，系統會自動套用超過門檻部分 <code>10%</code> 的減免漸進公式，而非直接粗估扣滿 2%。</span></li>
+        <li><strong>不寫入網址與本地儲存的薪資隱私</strong><span>考量薪資屬於敏感個資，預設開啟零 URL 參數分享（<code>privacy.share = none</code>），點擊分享按鈕也不會將年薪帶入網址，瀏覽器儲存亦採明確選擇後才啟用。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>支援繁體中文（台灣）與英文切換，左側同步拆出每週、雙週、每月與年度稅後實領、所得稅、醫療稅與退休金總額。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="澳洲 PAYG 稅後實領薪資與 12% 退休金試算器 (2026–27) · 桌機"></button>
+          <figcaption>電腦 · 左側列出年／月／雙週／週實領與所得稅拆項，右側快速切換薪資方案</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="澳洲 PAYG 稅後實領薪資與 12% 退休金試算器 (2026–27) · 手機模擬"></button>
+          <figcaption>手機 · 面試談薪或核對 Offer Letter 報價時，馬上換算稅後月領收入</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據、隱私保護與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>本工具依據澳洲《Income Tax Rates Act 1986》及 <a href="https://www.ato.gov.au/tax-rates-and-codes/tax-rates-australian-residents">澳洲稅務局 ATO 2026–27 財政年度稅務居民所得稅率 ↗</a>、Medicare Levy 漸進標準與 12% Superannuation Guarantee 規定（規則集 <code>au-ato-payg-2026-27</code>，適用期間 2026-07-01 至 2027-06-30）編製。所有計算 100% 在瀏覽器本機執行，網站以 GoatCounter 統計瀏覽次數，可下載 HTML 離線試算。本工具不含 HECS/HELP 學貸預扣、LITO 低所得抵減或非稅務居民稅率，僅供薪資試算參考，不構成正式法律或稅務建議，實際報稅與扣繳以 ATO 官方核定為準。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/au-payg-net/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+      <a href="https://peterkuo.github.io/au-payg-net/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他澳洲工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/au-auspost-size/">澳洲郵政尺寸與運費試算</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/au-bond-notice/">澳洲租屋押金與退租期</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/au-hecs-help/">澳洲 HECS-HELP 學貸還款</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/au-payg-net/blob/94eb8e13944cd93aa7d7852ed84f5854840b7464/LICENSE">MIT</a></span>
+  <a href="../../au-payg-net/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

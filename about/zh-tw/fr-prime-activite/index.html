@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>法國 CAF 勞動津貼 Prime d'activité 試算 (2026)｜TaiOne</title>
+  <meta name="description" content="100% 離線精算 2026 年 4 月調升後法國 CAF / MSA 勞動津貼（Prime d'activité）：基本定額 638.28 €、勞動所得保留 59.85%、個人勞動紅利（Bonification）調高至 240.63 €、單親隔離加給、住房扣減與 15.00 € 最低撥付門檻。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-prime-activite/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/fr-prime-activite/">
+  <meta property="og:title" content="法國 CAF 勞動津貼 Prime d'activité 試算 (2026)｜TaiOne">
+  <meta property="og:description" content="納入 Décret n° 2026-222 最新 638.28 € 基準與 240.63 € 個人紅利上限，支援繁中／法／英切換與離線使用。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/fr-prime-activite.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="法國 CAF 勞動津貼 Prime d'activité 試算 (2026)｜TaiOne">
+  <meta name="twitter:description" content="採用整數歐分 BigInt 精算 2026 年 4 月調升版法國 CAF Prime d'activité 月領補助金額。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/fr-prime-activite.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"法國 CAF 勞動津貼 Prime d'activité 試算 (2026)","url":"https://peterkuo.github.io/fr-prime-activite/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純本機試算 2026 年 4 月調升後法國 CAF/MSA 勞動津貼 Prime d'activité（基本額 638.28 歐元、個人紅利 240.63 歐元與 59.85% 保留率）。","image":"https://peterkuo.github.io/webApps/about/cards/fr-prime-activite.svg"}</script>
+  <meta name="editorial-guide" content="fr-prime-activite">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#234f52;--pale:#eef6f6;--line:#c4dbdc;--muted:#465f6b;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#d7ecec;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/fr-prime-activite/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/fr-prime-activite/"><link rel="alternate" hreflang="fr" href="https://peterkuo.github.io/webApps/about/fr/fr-prime-activite/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/fr-prime-activite/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/fr-prime-activite/">English</a> <b aria-current="page">繁體中文</b> <a hreflang="fr" lang="fr" href="https://peterkuo.github.io/webApps/about/fr/fr-prime-activite/">Français</a></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">法國 FR · Décret n° 2026-222 &amp; CSS L841-1 / D843-1　·　示範版本 v001 · Beta</div>
+        <h1>法國 CAF 勞動津貼 Prime d'activité 試算 (2026)</h1>
+        <p>2026 年 4 月 1 日法國 CAF 與 MSA 同步調升 <strong>Prime d'activité</strong> 參數：單人基本定額（<em>montant forfaitaire</em>）調至 <strong>638.28 €</strong>，個人勞動紅利（<em>bonification individuelle</em>）上限更由 29.101% 大幅提高至 <strong>37.7%（240.63 €）</strong>。輸入淨月薪與家庭組成即可一秒精算。</p>
+        <a class="cta" href="https://peterkuo.github.io/fr-prime-activite/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>內建繁體中文、法文、英文三語介面・採用整數歐分 BigInt 精算・零雲端追蹤與離線支援</small>
+      </div>
+      <div class="stage" aria-label="2026 年 4 月法國 Prime d'activité 核心法定參數">
+        <table class="tbl">
+          <thead><tr><th>2026-04 起法定項目</th><th>最新基準金額／比率</th><th>說明</th></tr></thead>
+          <tbody>
+            <tr><td>基本定額（Base MF）</td><td>638.28 €／月</td><td>伴侶 150%（957.42 €）、第 3–4 人各 +30%、第 5 人起 +40%</td></tr>
+            <tr><td>單親隔離加給（1 名子女）</td><td>1,092.84 €／月</td><td>每多 1 名受扶養子女 +273.21 €（128.412% + 42.804%×n）</td></tr>
+            <tr><td>勞動所得保留比率</td><td>59.85%（D843-3）</td><td>僅計 40.15% 薪資抵扣津貼，鼓勵投入就業</td></tr>
+            <tr><td>個人紅利（Bonification）</td><td>最高 240.63 €／月</td><td>月薪 709.18 € 至 1,658.76 € 線性爬升至 37.7% Base MF</td></tr>
+            <tr><td>住房定額扣減（Forfait logement）</td><td>76.59 / 153.19 / 189.57 €</td><td>依 1 / 2 / 3+ 人，領 APL 或免租金住屋適用</td></tr>
+          </tbody>
+        </table>
+        <output>若最終試算月領金額嚴格低於 15.00 €（Art. D843-4），CAF 依法不予核發撥款。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>四個關鍵項目的組成邏輯</h2>
+      <ol class="steps">
+        <li><strong>家庭定額與單親隔離係數</strong><span>一般家庭依人數放大基本額 638.28 €（150% / 180% / 210%）；單親家長（<em>parent isolé</em>）則依「128.412% + 42.804% × 子女人數」套用大幅加乘，確保基本生活基準。</span></li>
+        <li><strong>59.85% 勞動所得保留與 240.63 € 紅利爬坡</strong><span>受僱人淨實領（<em>montant net social</em>）的 59.85% 會直接加上個人紅利：超過 59 倍法定時薪（709.18 €）開始起跳，在 138 倍時薪（1,658.76 €）達到最高 240.63 €／月。</span></li>
+        <li><strong>住房定額與 15.00 € 起付門檻</strong><span>若同時領取 CAF 租屋補助（APL/ALF/ALS）或無貸款自有／免費居住，須計入對應人數的住房定額（與 RSA 住房定額數值不同）；合計低於 15.00 € 時歸零不撥付。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>支援繁體中文、法文與英文三語切換，一屏呈現家庭基本額、個人紅利、住房定額扣減與實領總額，並支援 CSV 匯出與 A4 列印。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="法國 CAF 勞動津貼 Prime d'activité 試算 (2026) · 桌機"></button>
+          <figcaption>電腦 · 左欄調整家庭型態、月淨薪資與其他收入，右側拆解基本額、59.85% 保留與個人紅利</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="法國 CAF 勞動津貼 Prime d'activité 試算 (2026) · 手機模擬"></button>
+          <figcaption>手機 · 調薪或兼職時數變動時，快速確認對季度 CAF 勞動津貼的影響幅度</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>本試算依據法國《社會安全法典》（CSS Art. L841-1 et s.、D843-1 à D844-1）、第 2026-222 號法令（2026 年 4 月 1 日生效）、<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2882">Service-Public.gouv.fr F2882 ↗</a> 及 CAF 官方費率編寫。100% 瀏覽器本機執行、網站以 GoatCounter 統計瀏覽次數，可下載 HTML 離線試算，僅於主動同意時保存設定於本機。試算結果僅供參考，實際金額以 CAF / MSA 每季申報審查決定為準，不構成正式法律或財務建議。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/fr-prime-activite/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+      <a href="https://peterkuo.github.io/fr-prime-activite/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他法國工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/fr-preavis-lettre/">法國租約解約通知信（FR）</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/fr-rupture-conv/">法國合意解約資遣費試算（FR）</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/fr-auto-entrepreneur/">法國微企 URSSAF 試算 (FR)</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/fr-prime-activite/blob/46521115995781e1ea229d363a08a8e91754ce81/LICENSE">MIT</a></span>
+  <a href="../../fr-prime-activite/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

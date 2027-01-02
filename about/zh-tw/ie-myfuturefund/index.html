@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>愛爾蘭 MyFutureFund 自動提撥退休金試算 2026｜TaiOne</title>
+  <meta name="description" content="100% 離線精算 2026 年元旦上路的愛爾蘭 MyFutureFund（NAERSA 自動加入退休金制度）：包含 23–60 歲與年薪 €20,000 自動納保判定、€80,000 提撥薪資上限、10 年四階段 3.5%→14% 勞雇政三方提撥比例，以及與傳統 PRSA 減稅效益對比。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/ie-myfuturefund/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/ie-myfuturefund/">
+  <meta property="og:title" content="愛爾蘭 MyFutureFund 自動提撥退休金試算 2026｜TaiOne">
+  <meta property="og:description" content="自提 €3、雇主對等 €3、國家再補 €1！一秒算出你在愛爾蘭 2026 MyFutureFund 每年實扣薪資、雇主與政府補助總額，並比較傳統 PRSA 20%/40% 退稅。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/ie-myfuturefund.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="愛爾蘭 MyFutureFund 自動提撥退休金試算 2026｜TaiOne">
+  <meta name="twitter:description" content="100% 本機試算愛爾蘭 NAERSA MyFutureFund 10 年漸進提撥階梯、自願加入門檻與 PRSA 比較。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/ie-myfuturefund.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"愛爾蘭 MyFutureFund 自動提撥退休金試算 2026","url":"https://peterkuo.github.io/ie-myfuturefund/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"純本機試算愛爾蘭 2026 MyFutureFund（NAERSA）自動加入退休儲蓄提撥：勞工、雇主 1:1 對等與國家每 €3 補 €1 階梯及 PRSA 比較。","image":"https://peterkuo.github.io/webApps/about/cards/ie-myfuturefund.svg"}</script>
+  <meta name="editorial-guide" content="ie-myfuturefund">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#175941;--pale:#eef7f3;--line:#c3dfd3;--muted:#425f53;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#223c32;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#d8ede4;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#2c433a}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/ie-myfuturefund/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/ie-myfuturefund/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/ie-myfuturefund/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/ie-myfuturefund/">English</a> <b aria-current="page">繁體中文</b></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">愛爾蘭 IE · NAERSA 2026 正式上路　·　示範版本 v001 · Beta</div>
+        <h1>愛爾蘭 MyFutureFund 自動提撥退休金試算 2026</h1>
+        <p>愛爾蘭 <strong>MyFutureFund（NAERSA 自動加入退休儲蓄計畫）</strong>自 2026 年 1 月 1 日正式施行：勞工每自提 <strong>€3</strong>，雇主對等提撥 <strong>€3</strong>，國家再補貼 <strong>€1</strong>，帳戶立刻入帳 <strong>€7</strong>。本繁體中文工具一鍵精算 10 年漸進提撥階梯與應計薪資 €80,000 上限，並直覺對比傳統 PRSA 退稅效果。</p>
+        <a class="cta" href="https://peterkuo.github.io/ie-myfuturefund/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>內建完整繁體中文／英文介面・100% 瀏覽器本機運算・網站以 GoatCounter 統計瀏覽次數，可下載 HTML 離線試算・支援 CSV 與 A4 列印</small>
+      </div>
+      <div class="stage" aria-label="愛爾蘭 MyFutureFund 10 年四階段法定提撥比例表">
+        <table class="tbl">
+          <thead><tr><th>施行階段</th><th>勞工＋雇主＋政府</th><th>合計提撥率（上限 €80k）</th></tr></thead>
+          <tbody>
+            <tr><td>第 1–3 年（2026–2028 現制）</td><td>1.5% ＋ 1.5% ＋ 0.5%</td><td>3.5%（€3 變 €7）</td></tr>
+            <tr><td>第 4–6 年（2029–2031）</td><td>3.0% ＋ 3.0% ＋ 1.0%</td><td>7.0%</td></tr>
+            <tr><td>第 7–9 年（2032–2034）</td><td>4.5% ＋ 4.5% ＋ 1.5%</td><td>10.5%</td></tr>
+            <tr><td>第 10 年起（2035 及以後）</td><td>6.0% ＋ 6.0% ＋ 2.0%</td><td>14.0%</td></tr>
+            <tr><td>自動納保 vs 自願加入</td><td>23–60 歲且年薪 ≥€20k</td><td>18–22/61–66 歲或 &lt;€20k 可自願加入</td></tr>
+          </tbody>
+        </table>
+        <output>若年薪超過 €80,000，超額部分不計入強制提撥基數；只要符合資格且自願加入，雇主仍須強制 1:1 對等提撥。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>三大核心試算亮點與 PRSA 實質比較</h2>
+      <ol class="steps">
+        <li><strong>自動加入與自願納保即時判定</strong><span>輸入年齡、合計年薪與是否已參加雇主職場退休金，立即判定屬於「強制自動納保（23–60 歲、年薪 ≥ €20,000）」或「可自願加入（18–22 歲、61–66 歲或未滿 €20,000）」，清楚顯示每月與每年個人實付淨額。</span></li>
+        <li><strong>MyFutureFund 國家補貼 vs PRSA 所得稅減免</strong><span>由於 MyFutureFund 採用「國家每 €3 補 €1（等同 25% 槓桿）」而非所得稅抵減，工具會依據你選擇的 20% 或 40% 邊際稅率，算出若改投傳統 PRSA 取得相同帳戶金額的等值淨成本，協助 40% 高稅率族群評估最優配置。</span></li>
+        <li><strong>預覽 4 個施行階段與離線保存</strong><span>一鍵切換第 1–3 年到第 10 年起四個提撥階段，預覽未來薪資扣除變化；全程於本機瀏覽器計算，支援下載離線單檔與匯出 UTF-8 CSV。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>提供完整繁體中文與英文即時切換；桌機版並排展示勞雇政三方堆疊條圖與各階段金額，手機版採分頁導覽。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="愛爾蘭 MyFutureFund 自動提撥退休金試算 2026 · 桌機"></button>
+          <figcaption>電腦 · 一眼看清勞工自提、雇主 1:1 匹配、國家 €1/€3 補貼及 PRSA 稅率對照</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="愛爾蘭 MyFutureFund 自動提撥退休金試算 2026 · 手機模擬"></button>
+          <figcaption>手機 · 單手切換提撥階段與年薪條件，即時掌握實扣與入帳金額</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>計算規則依據愛爾蘭《Automatic Enrolment Retirement Savings System Act 2024》、<a href="https://www.gov.ie/en/campaigns/0ab04-automatic-enrolment-for-pensions-hub/">Gov.ie / NAERSA 官方專區 ↗</a> 與 <a href="https://www.citizensinformation.ie/en/money-and-tax/personal-finance/pensions/auto-enrolment/">Citizens Information ↗</a> 2026–2028 第一階段法定費率編寫。100% 瀏覽器本機執行、網站以 GoatCounter 統計瀏覽次數，可下載 HTML 離線試算；試算結果僅供財務試算參考，不構成投資、退休理財或稅務建議。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/ie-myfuturefund/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+      <a href="https://peterkuo.github.io/ie-myfuturefund/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他愛爾蘭工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/ie-bik-car/">愛爾蘭公司車 BIK 福利稅</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/ie-pension-relief/">愛爾蘭退休金減稅上限</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/ie-vat-split/">愛爾蘭 VAT 拆算與登記門檻</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/ie-myfuturefund/blob/4b9dc424176a2f73730c36d31355cdec9f2e5c1c/LICENSE">MIT</a></span>
+  <a href="../../ie-myfuturefund/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 953 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 967 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -1042,6 +1042,34 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Beat Drum](https://peterkuo.github.io/taiko-tap/) | [taiko-tap](https://github.com/peterkuo/taiko-tap) |
 
 | [Relic Keep](https://peterkuo.github.io/topdown-quest/) | [topdown-quest](https://github.com/peterkuo/topdown-quest) |
+
+| [Australia PAYG Take-Home Pay & 12% Super Calculator (2026–27)](https://peterkuo.github.io/au-payg-net/) | [au-payg-net](https://github.com/peterkuo/au-payg-net) |
+
+| [Australia Commonwealth Rent Assistance (CRA) Calculator (2026)](https://peterkuo.github.io/au-rent-assistance/) | [au-rent-assistance](https://github.com/peterkuo/au-rent-assistance) |
+
+| [Australia Retail Award (MA000004) Penalty Rates Calculator (2026)](https://peterkuo.github.io/au-retail-award/) | [au-retail-award](https://github.com/peterkuo/au-retail-award) |
+
+| [Belgium Flanders Groeipakket Calculator (2026)](https://peterkuo.github.io/be-groeipakket/) | [be-groeipakket](https://github.com/peterkuo/be-groeipakket) |
+
+| [Canada Groceries & Essentials Benefit + CWB Calculator (2026)](https://peterkuo.github.io/ca-grocery-cwb/) | [ca-grocery-cwb](https://github.com/peterkuo/ca-grocery-cwb) |
+
+| [Ontario ESA Overtime & Holiday Pay Calculator (2026)](https://peterkuo.github.io/ca-on-overtime/) | [ca-on-overtime](https://github.com/peterkuo/ca-on-overtime) |
+
+| [Switzerland 13th AHV Pension Calculator (December 2026)](https://peterkuo.github.io/ch-ahv-13/) | [ch-ahv-13](https://github.com/peterkuo/ch-ahv-13) |
+
+| [France CAF Prime d'Activité Calculator (2026)](https://peterkuo.github.io/fr-prime-activite/) | [fr-prime-activite](https://github.com/peterkuo/fr-prime-activite) |
+
+| [Hong Kong Domestic Helper Employer Cost & LSP Calculator (2026)](https://peterkuo.github.io/hk-fdh-helper/) | [hk-fdh-helper](https://github.com/peterkuo/hk-fdh-helper) |
+
+| [Hong Kong Working Family Allowance (WFA) Calculator (2026–27)](https://peterkuo.github.io/hk-working-family/) | [hk-working-family](https://github.com/peterkuo/hk-working-family) |
+
+| [Hong Kong CCSV Elderly Care Voucher Calculator (2026–27)](https://peterkuo.github.io/hk-care-voucher/) | [hk-care-voucher](https://github.com/peterkuo/hk-care-voucher) |
+
+| [Ireland MyFutureFund Auto-Enrolment Pension Calculator 2026](https://peterkuo.github.io/ie-myfuturefund/) | [ie-myfuturefund](https://github.com/peterkuo/ie-myfuturefund) |
+
+| [India Freelancer Presumptive Tax Calculator FY 2025–26 & 2026–27 (Sec 44ADA / 44AD)](https://peterkuo.github.io/in-freelance-presumptive/) | [in-freelance-presumptive](https://github.com/peterkuo/in-freelance-presumptive) |
+
+| [India NPPA Medicine Ceiling Price & Overcharge Calculator (2026)](https://peterkuo.github.io/in-medicine-ceiling/) | [in-medicine-ceiling](https://github.com/peterkuo/in-medicine-ceiling) |
 
 ## Development
 

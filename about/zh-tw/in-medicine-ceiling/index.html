@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>印度 NPPA 藥品上限價與超收檢測試算 (2026)｜TaiOne</title>
+  <meta name="description" content="100% 本機試算印度 2026 年 NPPA 藥品價格管制令（DPCO 2013）法定最高零售價（MRP）：整合 2026 年 4 月 1 日 WPI 微調 +0.64956%、16% 藥局零售利潤、GST 2.0 降稅（一般藥 5%／救命抗癌藥 0%）、Para 20 非列管藥品 10% 年漲幅上限及 Sec 7A 15% 超收年息。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/in-medicine-ceiling/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/in-medicine-ceiling/">
+  <meta property="og:title" content="印度 NPPA 藥品上限價與超收檢測試算 (2026)｜TaiOne">
+  <meta property="og:description" content="核對印度基本藥物價格上限、2026/04/01 WPI 調幅、5%／0% GST 2.0 稅率換算，一鍵算出藥房實收價格是否超收與 15% 利息追償金額。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/in-medicine-ceiling.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="印度 NPPA 藥品上限價與超收檢測試算 (2026)｜TaiOne">
+  <meta name="twitter:description" content="支援繁體中文、印地文與英文，純本機換算印度 NPPA 藥品法定上限價與超收利息。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/in-medicine-ceiling.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"印度 NPPA 藥品上限價與超收檢測試算 (2026)","url":"https://peterkuo.github.io/in-medicine-ceiling/","applicationCategory":"FinanceApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"依據印度 NPPA DPCO 2013、2026 年 4 月 1 日 WPI 調整率 +0.64956%、GST 2.0 稅制與 ECA Sec 7A 試算藥品法定最高零售價與超收利息。","image":"https://peterkuo.github.io/webApps/about/cards/in-medicine-ceiling.svg"}</script>
+  <meta name="editorial-guide" content="in-medicine-ceiling">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#1b4f72;--pale:#eef5fa;--line:#c3d8e8;--muted:#425e73;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #1b4f72;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#d7e7f4;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/in-medicine-ceiling/"><link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/in-medicine-ceiling/"><link rel="alternate" hreflang="hi" href="https://peterkuo.github.io/webApps/about/hi/in-medicine-ceiling/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/in-medicine-ceiling/"><style>header{display:flex;gap:.75rem;flex-wrap:wrap}header .lang-editions{position:static;display:flex;flex-wrap:wrap;gap:12px;width:auto;max-width:100%;margin:0}header .lang-editions a{min-height:44px;display:inline-flex;align-items:center}header .lang-editions b{align-self:center}.gallery img{height:auto}</style></head>
+<body>
+<header><a href="https://peterkuo.github.io/webApps/about/zh-tw/">TaiOne / 作品介紹</a><nav dir="ltr" class="lang-editions"><a hreflang="en" lang="en" href="https://peterkuo.github.io/webApps/about/in-medicine-ceiling/">English</a> <b aria-current="page">繁體中文</b> <a hreflang="hi" lang="hi" href="https://peterkuo.github.io/webApps/about/hi/in-medicine-ceiling/">हिन्दी</a></nav></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">印度 IN · NPPA DPCO 2013 &amp; 2026 WPI 調整　·　示範版本 v001 · Beta</div>
+        <h1>印度 NPPA 藥品上限價與超收檢測試算 (2026)</h1>
+        <p>在印度買藥或進口學名藥，如何判斷藥局標價有沒有超過國家藥品定價局（NPPA）的法定最高零售價（MRP）？本工具完整納入 2026 年 4 月 1 日 <code>+0.64956%</code> 批發物價指數（WPI）調整、16% 零售毛利與 GST 2.0 降稅率，一秒換算單顆與整排包裝上限價並抓出超收。</p>
+        <a class="cta" href="https://peterkuo.github.io/in-medicine-ceiling/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>內建繁中／印地文／英文三語介面・支援單排顆數（Pack Size）換算・計算 ECA Sec 7A 15% 年息</small>
+      </div>
+      <div class="stage" aria-label="印度 2026 NPPA 藥品價格管制核心公式與稅率對照">
+        <table class="tbl">
+          <thead><tr><th>定價／監管機制</th><th>2026 法定基準</th><th>適用情境與計算方式</th></tr></thead>
+          <tbody>
+            <tr><td>列管基本藥（DPCO Para 4/7）</td><td>上限價 + 16% 零售利潤</td><td>Ptr（批發價）推算含稅 MRP 基準</td></tr>
+            <tr><td>2026/04/01 WPI 年度調整</td><td>固定上調 +0.64956%</td><td>依 DPCO Para 16(2) 自動換算年度新上限</td></tr>
+            <tr><td>GST 2.0 稅率級距（56 屆會議）</td><td>一般藥 5%／抗癌救命藥 0%</td><td>由舊制 12% 調降；含 36 項罕病與癌症藥免稅</td></tr>
+            <tr><td>非列管藥品（DPCO Para 20）</td><td>12 個月最高漲幅 10%</td><td>超過前一年同月 MRP × 1.10 即屬違規超收</td></tr>
+            <tr><td>超收追償利息（ECA Sec 7A）</td><td>單利年息 15% p.a.</td><td>按超收金額與延遲天數精算應返還總額</td></tr>
+          </tbody>
+        </table>
+        <output>支援輸入單顆／單瓶基準價及整排藥錠顆數（Pack Size），自動放大比對整盒（Strip）含稅上限 MRP 與實際收據差額。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>涵蓋最新 GST 2.0 減稅與藥排單位換算的專業核價</h2>
+      <ol class="steps">
+        <li><strong>整合 2025/09 GST 2.0 與 2026/04 WPI 微調</strong><span>反映第 56 屆 GST 委員會將一般藥品由 12% 降至 <code>5%</code>、36 種救命與抗癌藥物降至 <code>0%</code> 的重大減稅（並保留 12% 舊制庫存對照），同步套用 2026 年 4 月起生效的 <code>+0.64956%</code> WPI 調整率。</span></li>
+        <li><strong>列管藥品 vs 非列管藥品雙軌檢測</strong><span>列管基本藥物（Scheduled）依上限價與整排顆數直接換算含稅 MRP；非列管藥品（Non-Scheduled）則依 DPCO Para 20 檢核過去 12 個月漲幅是否突破 10% 紅線。</span></li>
+        <li><strong>超收差額與 15% 利息精確試算</strong><span>一旦實付價格高於法定天花板，立即依據《Essential Commodities Act》第 7A 條及 DPCO Para 15，以單利 <code>15% p.a.</code> 計算超收本金與應計利息，並提供獨立離線 HTML 與 CSV 匯出。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>提供繁體中文（台灣）、印地文與英文切換，電腦版並排顯示藥品參數設定與法定 MRP／超收診斷面板，手機版可於藥局櫃檯現場快速比對。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="印度 NPPA 藥品上限價與超收檢測試算 (2026) · 桌機"></button>
+          <figcaption>電腦 · 清楚顯示不含稅天花板、含 GST 上限 MRP、超收金額及 15% 年息明細</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="印度 NPPA 藥品上限價與超收檢測試算 (2026) · 手機模擬"></button>
+          <figcaption>手機 · 藥局領藥時核對藥排外盒 MRP 是否超過 NPPA 法定上限</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>法規依據與免責聲明</h2>
+      <p class="note"><strong>法規依據與聲明：</strong>試算邏輯依據印度國家藥品定價局（NPPA）《Drugs (Prices Control) Order, 2013》（Para 4、7、15、16(2)、20）、2026 年 4 月 1 日 WPI +0.64956% 調整公告、第 56 屆 GST 委員會藥品稅率公告及《Essential Commodities Act》第 7A 條編製。本工具 100% 於瀏覽器本機執行、網站以 GoatCounter 統計瀏覽次數，可下載 HTML 離線試算任何處方或購藥價格資料；結果僅供價格核對試算參考，不構成正式法律、醫療或消保鑑定依據，實際申訴請以 NPPA Pharma Sahi Daam 官方資料庫為準。MIT 開源免費。</p>
+      <a class="cta" href="https://peterkuo.github.io/in-medicine-ceiling/?lang=zh-TW">開啟繁體中文工具 ↗</a>
+      <a href="https://peterkuo.github.io/in-medicine-ceiling/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>其他印度工具</h2>
+      <div class="more">
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/in-capital-gains/">印度股票與房產資本利得稅</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/in-ctc-inhand/">印度薪資 CTC→每月實領拆解</a>
+        <a href="https://peterkuo.github.io/webApps/about/zh-tw/in-gratuity-epf/">印度 Gratuity 與 EPF 試算</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · Beta · <a href="https://github.com/peterkuo/in-medicine-ceiling/blob/a8df74bee08b985471554162dbe99f7b4a0652f9/LICENSE">MIT</a></span>
+  <a href="../../in-medicine-ceiling/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>

@@ -857,6 +857,20 @@ function buildSitemapXml(allApps) {
 
 // These published documents own their copy, dated evidence and interactive examples.
 export const editorialGuides = new Set([
+  'in-medicine-ceiling',
+  'in-freelance-presumptive',
+  'ie-myfuturefund',
+  'hk-care-voucher',
+  'hk-working-family',
+  'hk-fdh-helper',
+  'fr-prime-activite',
+  'ch-ahv-13',
+  'ca-on-overtime',
+  'ca-grocery-cwb',
+  'be-groeipakket',
+  'au-retail-award',
+  'au-rent-assistance',
+  'au-payg-net',
   'topdown-quest',
   'taiko-tap',
   'mini-town',
