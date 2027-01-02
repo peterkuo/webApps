@@ -12,7 +12,7 @@ Every tool has an English and a Traditional Chinese guide. Regional guides also 
 
 [Open the app directory](https://peterkuo.github.io/webApps/)
 
-Search 943 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
+Search 953 browser tools for iPhone, iPad, Android phones and tablets, and desktop browsers. Tap the name, description, version, icon or arrow to open a tool. You can still select text and scroll without opening a tool. The directory and all destination links work independently of the developer’s computer.
 
 - Use **A−** or **A+** to choose one of five text sizes. **A** restores the default (large on tablets, standard on phones and computers). This directory remembers the setting in your browser independently of the tools you open.
 - Browse by category or sort by update, creation, localized name, recent use or favorites. Use the arrow to reverse dates and the star to pin tools in Favorites first. Dates reflect the first project commit and the published commit recorded in the directory. Checking versions does not change these dates.
@@ -1022,6 +1022,26 @@ On the official site, [GoatCounter](https://www.goatcounter.com/help/privacy) co
 | [Spore Trail](https://peterkuo.github.io/centi-grid/) | [centi-grid](https://github.com/peterkuo/centi-grid) |
 
 | [Prism Hop](https://peterkuo.github.io/qbert-hop/) | [qbert-hop](https://github.com/peterkuo/qbert-hop) |
+
+| [Dirt Jump](https://peterkuo.github.io/excite-hill/) | [excite-hill](https://github.com/peterkuo/excite-hill) |
+
+| [Vine Run](https://peterkuo.github.io/rope-swing/) | [rope-swing](https://github.com/peterkuo/rope-swing) |
+
+| [Pixel Pairs](https://peterkuo.github.io/retro-pairs/) | [retro-pairs](https://github.com/peterkuo/retro-pairs) |
+
+| [Quest 86](https://peterkuo.github.io/pixel-rpg/) | [pixel-rpg](https://github.com/peterkuo/pixel-rpg) |
+
+| [Alley Brawl](https://peterkuo.github.io/street-brawl/) | [street-brawl](https://github.com/peterkuo/street-brawl) |
+
+| [Area Cut](https://peterkuo.github.io/line-claim/) | [line-claim](https://github.com/peterkuo/line-claim) |
+
+| [Air Disk](https://peterkuo.github.io/air-hockey/) | [air-hockey](https://github.com/peterkuo/air-hockey) |
+
+| [Tiny Town](https://peterkuo.github.io/mini-town/) | [mini-town](https://github.com/peterkuo/mini-town) |
+
+| [Beat Drum](https://peterkuo.github.io/taiko-tap/) | [taiko-tap](https://github.com/peterkuo/taiko-tap) |
+
+| [Relic Keep](https://peterkuo.github.io/topdown-quest/) | [topdown-quest](https://github.com/peterkuo/topdown-quest) |
 
 ## Development
 

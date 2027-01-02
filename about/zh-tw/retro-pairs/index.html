@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TaiOne">
+  <title>懷舊翻牌記憶｜TaiOne</title>
+  <meta name="description" content="翻開兩張牌時，試著把圖案和位置一起唸出來。就算這回沒配對，下一回也多了兩個線索。">
+  <link rel="canonical" href="https://peterkuo.github.io/webApps/about/zh-tw/retro-pairs/">
+
+
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaiOne · webApps">
+  <meta property="og:url" content="https://peterkuo.github.io/webApps/about/zh-tw/retro-pairs/">
+  <meta property="og:title" content="懷舊翻牌記憶｜TaiOne">
+  <meta property="og:description" content="翻開兩張牌時，試著把圖案和位置一起唸出來。就算這回沒配對，下一回也多了兩個線索。">
+  <meta property="og:image" content="https://peterkuo.github.io/webApps/about/cards/retro-pairs.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="懷舊翻牌記憶｜TaiOne">
+  <meta name="twitter:description" content="翻開兩張牌時，試著把圖案和位置一起唸出來。就算這回沒配對，下一回也多了兩個線索。">
+  <meta name="twitter:image" content="https://peterkuo.github.io/webApps/about/cards/retro-pairs.svg">
+  <link rel="icon" href="../../../icons/app-192.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"懷舊翻牌記憶","url":"https://peterkuo.github.io/retro-pairs/","applicationCategory":"GameApplication","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"TaiOne","url":"https://peterkuo.github.io/"},"description":"翻開兩張牌時，試著把圖案和位置一起唸出來。就算這回沒配對，下一回也多了兩個線索。","image":"https://peterkuo.github.io/webApps/about/cards/retro-pairs.svg"}</script>
+  <meta name="editorial-guide" content="retro-pairs">
+  <style>
+    *{box-sizing:border-box}body{margin:0;color:#1c2227;font:17px/1.8 system-ui,"Microsoft JhengHei",sans-serif;--accent:#23456b;--pale:#eef3f9;--line:#c6d4e5;--muted:#465c74;font-variant-numeric:tabular-nums}
+    a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}button,input,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}:focus-visible{outline:3px solid #23456b;outline-offset:3px}
+    header,.wrap,footer{margin:auto;width:min(1160px,92%)}header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header,footer{padding:16px 0;font-size:15px}header{border-bottom:1px solid var(--line)}header a{color:inherit;text-decoration:none}header b{font-size:21px;color:var(--accent);margin-right:9px}header span{font:15px monospace}
+    .wrap{display:grid;grid-template-columns:180px 1fr;gap:42px;align-items:start}main{min-width:0}
+    nav{position:sticky;top:24px;border-right:1px solid var(--line);padding-right:16px;margin-top:36px;font-size:15px}nav b{display:block;color:var(--muted);margin:0 12px 12px;font-size:14px}nav a{display:block;text-decoration:none;color:#273b47;padding:8px 12px;border-radius:6px;margin:3px 0}nav a[aria-current],nav a:hover{color:var(--accent);background:var(--pale);font-weight:700}
+    section{padding:32px 0;border-bottom:1px solid var(--line);scroll-margin-top:10px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.45;text-wrap:balance}h1{font-size:clamp(30px,3vw,39px);margin:10px 0 14px;font-weight:750;letter-spacing:-.02em}h2{font-size:26px;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}p{max-width:41em;text-wrap:pretty}p+p{margin-top:10px}small,.muted,figcaption{color:var(--muted);font-size:15px}
+    .eyebrow{font-size:14px;font-weight:650;color:var(--accent)}.cta{display:inline-block;background:var(--accent);color:white;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:7px;margin:20px 14px 8px 0}.cta:hover{filter:brightness(.92)}
+    .hero{display:grid;grid-template-columns:1.08fr 1fr;gap:32px;align-items:center}.hero p{max-width:29em}.hero small{display:block}
+    .stage{overflow-x:auto;border:1px solid var(--line);background:var(--pale);border-radius:12px;padding:18px;min-width:0}
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:9px;overflow:hidden;font-size:13.5px}
+    .tbl th,.tbl td{padding:6px 9px;border-bottom:1px solid var(--line);text-align:right}
+    .tbl th:first-child,.tbl td:first-child{text-align:left;font-weight:700}
+    .tbl th{background:#dbe6f3;font-size:13px}
+    .stage output{display:block;font-size:13px;color:var(--muted);margin-top:8px}
+    .gallery{display:grid;grid-template-columns:minmax(0,1fr) 27%;gap:24px;align-items:center;margin-top:22px}.gallery figure{margin:0}.gallery button{padding:0;display:block;width:100%;overflow:hidden;border:1px solid var(--line);background:white;cursor:zoom-in}.gallery img{display:block;width:100%;height:auto}figcaption{font-size:14px;text-align:center;margin-top:8px}
+    .steps{margin:18px 0 0;padding:0;counter-reset:step}.steps li{list-style:none;display:grid;grid-template-columns:1.6em 9.5em 1fr;align-items:baseline;gap:15px;border-top:1px solid var(--line);padding:13px 0;counter-increment:step}.steps li:before{content:counter(step);font:700 15px/1.7 system-ui;text-align:center;color:var(--accent);background:var(--pale);border-radius:50%}.steps strong{font-weight:650}.steps span{color:#30454e}
+    .note{background:var(--pale);border-left:3px solid var(--accent);padding:14px 18px;font-size:16px;max-width:100%;margin-top:18px}
+    .more{display:flex;gap:12px 28px;flex-wrap:wrap}
+    dialog{border:0;border-radius:9px;padding:12px;max-width:96vw}dialog::backdrop{background:#071920d9}dialog button{display:block;margin:0 0 10px auto;padding:7px 13px;border:1px solid #b6c6cc;border-radius:7px;background:white;font-weight:600}dialog img{max-width:90vw;max-height:76vh;display:block;height:auto}
+    footer{font-size:14px}
+    @media(max-width:990px){.wrap{display:block}nav{position:static;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:10px 0;border:0;border-bottom:1px solid var(--line)}nav b{display:none}nav a{padding:5px 9px;margin:0;font-size:14px}}
+    @media(max-width:760px){.hero,.gallery{grid-template-columns:minmax(0,1fr);gap:18px}nav{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}nav a{padding:4px 0}header{padding:10px 0;font-size:14px}header b{font-size:19px}body{font-size:16px}h1{font-size:29px;margin:6px 0 9px}h2{font-size:23px}.cta{margin:14px 10px 4px 0;font-size:15px;padding:9px 12px}section{padding:23px 0}.gallery figure+figure{width:70%;margin:auto}.stage{padding:14px}.steps li{grid-template-columns:1.6em 1fr;gap:4px 12px}.steps span{grid-column:2}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media(max-width:760px){header{gap:12px}header a{display:inline-flex;align-items:center;min-height:44px}header a:first-child{margin-right:auto}header span{display:none}.wrap nav a{padding:8px 2px;min-height:44px}footer{gap:12px;flex-wrap:wrap}}</style>
+<link rel="alternate" hreflang="zh-TW" href="https://peterkuo.github.io/webApps/about/zh-tw/retro-pairs/"><link rel="alternate" hreflang="en" href="https://peterkuo.github.io/webApps/about/retro-pairs/"><link rel="alternate" hreflang="x-default" href="https://peterkuo.github.io/webApps/about/retro-pairs/"></head>
+<body>
+<header><a href="../"><b>TaiOne</b><span>作品介紹</span></a><a lang="en" href="../../retro-pairs/">English</a><a href="../../../?lang=zh-TW">全部工具 ↗</a></header>
+
+<div class="wrap">
+  <nav aria-label="本頁目錄">
+    <b>本頁內容</b>
+    <a href="#start">認識作品</a>
+    <a href="#how">操作方式</a>
+    <a href="#screens">畫面示例</a>
+    <a href="#details">使用須知</a>
+    <a href="#more">相關作品</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <div>
+        <div class="eyebrow">懷舊小遊戲　·　示範版本 v001</div>
+        <h1>懷舊翻牌記憶</h1>
+        <p>翻開兩張牌時，試著把圖案和位置一起唸出來。就算這回沒配對，下一回也多了兩個線索。</p>
+        <a class="cta" href="https://peterkuo.github.io/retro-pairs/?lang=zh-TW">立即開啟遊玩 ↗</a>
+        <a href="#screens">看操作畫面 ↓</a>
+        <small>4×3 / 4×4 / 6×4 三種網格・方向鍵 / WASD ＋空白鍵・復古卡匣深藍與 Pocket LCD 雙主題</small>
+      </div>
+      <div class="stage" aria-label="懷舊翻牌記憶網格難度與連擊規則表">
+        <table class="tbl">
+          <thead><tr><th>遊戲規格</th><th>難度／操控配置</th><th>計分與流暢體驗</th></tr></thead>
+          <tbody>
+            <tr><td>入門 4×3 網格</td><td>12 張牌（6 對圖示）</td><td>快速熱身，所有視窗維持方正卡片比例</td></tr>
+            <tr><td>標準 4×4 網格</td><td>16 張牌（8 對圖示）</td><td>記憶與節奏並重，適合短休一局</td></tr>
+            <tr><td>進階 6×4 網格</td><td>24 張牌（12 對全登場）</td><td>12 種原創懷舊圖示全開考驗記憶極限</td></tr>
+            <tr><td>連擊與零等待</td><td>連續配對得 <code>100 × Combo</code></td><td>翻錯無須乾等，點擊第三張牌秒收即翻</td></tr>
+            <tr><td>三棲與全螢幕</td><td>方向鍵／WASD＋空白鍵・<code>F</code> 全螢幕</td><td>本機 Web Audio 合成 8-bit 翻牌與通關音效</td></tr>
+          </tbody>
+        </table>
+        <output>內建 18 國語系與「一句話玩法歷史小卡」，全視口保持零捲軸、卡片方正不變形。</output>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>為快節奏與直覺記憶打磨的經典神經衰弱</h2>
+      <ol class="steps">
+        <li><strong>零等待快節奏翻牌手感</strong><span>記住兩張不匹配的牌面後，不需要停手等自動蓋回，直接點擊下一張想看的牌就會立即蓋上前兩張並翻開新牌。</span></li>
+        <li><strong>100 × Combo 連擊倍率與 8-bit 音階</strong><span>連續配對成功會觸發逐步升高的 Web Audio 8-bit 連擊音階，分數倍率也跟著節節攀升。</span></li>
+        <li><strong>復古卡匣深藍與 Pocket LCD 雙主題</strong><span>可隨時切換深藍卡匣霓虹質感或懷舊單色掌機液晶風格，桌機支援 <code>F</code> 鍵放大全螢幕。</span></li>
+      </ol>
+    </section>
+
+    <section id="screens">
+      <h2>桌機與手機操作畫面</h2>
+      <p>無論手機直屏、橫屏或桌機寬螢幕，卡片皆自動維持方正比例與零溢位配置。點擊圖片可放大檢視。</p>
+      <div class="gallery">
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="desktop.png" width="1280" height="800" alt="懷舊翻牌記憶 v001 電腦畫面：整齊排列的方正復古牌面、連擊計分列與網格難度切換"></button>
+          <figcaption>電腦 · 4×3 至 6×4 三種盤面一屏完整容納，支援鍵盤游標與全螢幕</figcaption>
+        </figure>
+        <figure>
+          <button type="button"><img loading="lazy" decoding="async" src="mobile.png" width="390" height="844" alt="懷舊翻牌記憶 v001 手機直式畫面：方正大卡片與清晰的配對連擊狀態顯示"></button>
+          <figcaption>手機 · 大面積觸控牌面不易誤觸，單手即可流暢連擊通關</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="details">
+      <h2>計分規則與隱私聲明</h2>
+      <p class="note"><strong>遊戲與隱私</strong>　線上版使用 GoatCounter 統計造訪次數。可以下載單檔離線遊玩。程式採 MIT 授權。</p>
+      <a class="cta" href="https://peterkuo.github.io/retro-pairs/?lang=zh-TW">立即開啟遊玩 ↗</a>
+      <a href="https://peterkuo.github.io/retro-pairs/offline.html" download>下載離線版</a>
+    </section>
+
+    <section id="more">
+      <h2>延伸遊玩</h2>
+      <div class="more">
+        <a href="../simon-tone/">1978 四色記憶盤</a>
+        <a href="../six-frames/">底片剩六張</a>
+        <a href="../goldfish-net/">夜市撈金魚</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <span>TaiOne · webApps · v001 · <a href="https://github.com/peterkuo/retro-pairs/blob/cbf5b9ae943f76ba909917f34bff94144362c714/LICENSE">MIT</a></span>
+  <a href="../../retro-pairs/">English version</a>
+</footer>
+
+<dialog id="lb"><button type="button" id="lbClose">關閉</button><img id="lbImg" alt=""></dialog>
+<script>
+(() => {
+  const dlg = document.getElementById('lb'), img = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery button').forEach(k => k.addEventListener('click', () => {
+    const p = k.querySelector('img'); img.src = p.src; img.alt = p.alt; dlg.showModal();
+  }));
+  document.getElementById('lbClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  const links = [...document.querySelectorAll('nav a')];
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(x => x.toggleAttribute('aria-current', x.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-15% 0px -70% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => io.observe(s));
+})();
+</script>
+</body>
+</html>
