@@ -2077,6 +2077,7 @@ export const CATEGORY_LABELS = {
   twoPlayer:    { en: 'Board Games & Duels',          'zh-TW': '棋類與對決' },
   cardGames:    { en: 'Cards, Mahjong & Solitaire',   'zh-TW': '撲克、麻將與接龍' },
   partyGames:   { en: 'Party & Icebreakers',          'zh-TW': '聚會與破冰' },
+  originalGames:{ en: 'Original Games',               'zh-TW': '創新遊戲區' },
   retroGames:   { en: 'Retro Mini-Games',             'zh-TW': '懷舊小遊戲' },
   puzzles:      { en: 'Puzzles & Daily',              'zh-TW': '益智與每日挑戰' },
   mathTools:    { en: 'Finance, Tax & Law',           'zh-TW': '理財、報稅與法規' },

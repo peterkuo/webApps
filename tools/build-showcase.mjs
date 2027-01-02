@@ -312,7 +312,7 @@ function buildAppPage(app, lang, allApps) {
     '@type': 'WebApplication',
     name: c.name,
     url: `${ORIGIN}${app.slug}/`,
-    applicationCategory: studio ? "EducationalApplication" : ['twoPlayer','cardGames','partyGames','puzzles','retroGames'].includes(app.cat) ? 'GameApplication' : 'UtilitiesApplication',
+    applicationCategory: studio ? "EducationalApplication" : ['twoPlayer','cardGames','partyGames','originalGames','puzzles','retroGames'].includes(app.cat) ? 'GameApplication' : 'UtilitiesApplication',
     operatingSystem: 'Any (iOS, Android, Windows, macOS, Linux)',
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
