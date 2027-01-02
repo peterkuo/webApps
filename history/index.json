@@ -1,5 +1,10 @@
 [
   {
+    "version": "v280",
+    "date": "2027-01-02",
+    "commit": "3e6df9dd1ac6aaa54ac32ea57ead6c82012a5c13"
+  },
+  {
     "version": "v279",
     "date": "2027-01-02",
     "commit": "6953e7609945198f39d9edc850ac451de2779547"
@@ -43,10 +48,5 @@
     "version": "v271",
     "date": "2027-01-01",
     "commit": "bb8d1df7b0f67a91b6e80b686b96db33a6d2dd15"
-  },
-  {
-    "version": "v270",
-    "date": "2027-01-01",
-    "commit": "e9fd2a19b307caf6fc08d908b9e168a7029bb4c9"
   }
 ]
